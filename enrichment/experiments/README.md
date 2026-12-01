@@ -120,9 +120,72 @@ Average questions per chunk stayed about 3.2 to 3.3.
   2. keywords, with the chunk and its path only (no document, so no words leak in from other places);
   3. related words, with the chunk and its path only.
   Each prompt has fewer rules, replies are short (so no cut-off JSON), and one task can be redone without the others.
-- **vLLM later**, to compare against this plain-Transformers baseline. It helps because: (a) it runs many prompts at once, and a single prompt
+- **vLLM next**, to compare against this plain-Transformers baseline (vLLM is for speed only, not quality; the version is chosen below).
+  It helps because: (a) it runs many prompts at once, and a single prompt
   leaves the GPU mostly waiting on memory reads; (b) prefix caching reuses the saved notes (KV cache) of the shared rules and document.
   For this, the prompt order must be: rules, whole document, then the path and chunk, because only an identical start can be reused.
+- **Improve the process by comparing models** (decided): same sample of chunks, same prompts, several models, scored with our own quality test.
+  See "Choosing the models" below.
 - Review the other four companies the same way as Aventro.
 - Possible improvement: let the keyword check also accept words from the section path.
 - A100 comparison was planned but not done (see problem 7). Baseline to beat: H200, plain Transformers, 5.15 s per chunk on average.
+
+## Choosing the models for the comparison
+
+Order of work: (1) pilot vLLM on the cluster, (2) choose the models, (3) choose the test sample of chunks,
+(4) fix the prompts (the three-prompt split above), (5) run every model on the same sample and score the results with
+our own quality test. Step 2 is done and written here. The quality test (step 5) is not built yet.
+
+### Criteria
+
+A model must pass all six gates to be a candidate:
+
+| # | Gate |
+|---|---|
+| 1 | Open weights, an instruct or chat version, and a license that allows research use |
+| 2 | Full-precision (bfloat16) weights of 70 GB or less, so up to about 32B parameters. This leaves over 60 GB of the H200's 141 GB for the saved notes (KV cache) |
+| 3 | Context window at least 1.5 times our longest prompt. Estimate for the worst case: the longest document (CloudWay-24 "Mumbai Inbound & Outbound Flights", 21,820 characters, mostly a table of codes) is about 7,000 tokens, plus the biggest chunk, the rules and a 2,048-token reply, so about 11,000 tokens. The window should be at least 16,000. The token count is an estimate and still has to be measured with the tokenizer on the cluster |
+| 4 | Supported by the vLLM version we can run, and it really loads in the vLLM pilot (so far only "listed as supported") |
+| 5 | Downloadable on the cluster now, with no access request pending |
+| 6 | Thinking can be switched off (or the model has no thinking mode). Thinking mode adds a long reasoning passage before the answer, which multiplies the time and mixes into the reply. Reasoning ability is still wanted, and thinking on or off can be a separate small test |
+
+Then, to choose between candidates: (7) the published instruction-following score (IFEval), used only to shortlist, because the
+scores come from different set-ups and modes; (8) our own quality test on the sample, which makes the decision.
+
+Fair test rules: same sample, same prompts, bfloat16 for every model, `do_sample=False`, same output limit.
+For the report we record, for each model: parameters (billions), seconds per chunk, and the quality score,
+and plot size against quality and speed against quality.
+
+### The four models (decided)
+
+Each step from one model to the next changes one thing: size (1 to 2), generation (2 to 3), maker (3 to 4).
+
+| | Model | Parameters | bfloat16 size | Context window | License | IFEval (published) | Thinking |
+|---|---|---|---|---|---|---|---|
+| 1 | Qwen2.5-7B-Instruct (baseline) | 7.6B | 15 GB | 32,768 | Apache 2.0 | 71.2 | none |
+| 2 | Qwen2.5-32B-Instruct | 32.8B | 65 GB | 32,768 | Apache 2.0 | 79.5 | none |
+| 3 | Qwen3-32B | 32.8B | 65 GB | 40,960 | Apache 2.0 | 83.2 (thinking off), 85.0 (on) | off with `enable_thinking=False` |
+| 4 | Mistral-Small-3.2-24B-Instruct-2506 | 24.0B | 48 GB | 131,072 | Apache 2.0 | not published (internal instruction-following score 84.78%) | none |
+
+All four are dense models (no mixture-of-experts), so "size" means the same thing for each. None needs an access request on Hugging Face.
+Sources: Qwen2.5 Technical Report (IFEval), Qwen3 Technical Report Table 22 (IFEval), the model cards and `config.json` files (windows, sizes).
+
+### vLLM version: 0.11.2
+
+The cluster's GPU driver (570.86.15) supports up to CUDA 12.8, and we cannot change it. vLLM's install docs say the standard package
+was built for CUDA 12.8 up to 0.11.2, and for CUDA 12.9 from 0.12.0 on (later releases need CUDA 13). I also checked vLLM's wheel
+index for versions 0.17.1 to 0.32.0, and none has a CUDA 12.8 build. So we use **vLLM 0.11.2**, in its own environment (`~/vllm-env`)
+so it does not change the PyTorch in `~/enrich-env`, which holds the plain-Transformers baseline.
+
+### Considered and left out
+
+| Model | Why |
+|---|---|
+| Qwen3.5-27B (Feb 2026, IFEval 95.0, mode not stated) | needs vLLM 0.17.0 or newer, which has no CUDA 12.8 build |
+| Gemma 4 31B (Apr 2026, Apache 2.0) | too new for vLLM 0.11.2 (released later than that vLLM) |
+| Gemma 3 27B | gated on Hugging Face (manual access request), fails gate 5 |
+| Qwen2.5-14B-Instruct (IFEval 81.0) | a good extra point for the size line if there is time |
+| Qwen3-30B-A3B-Instruct-2507, Qwen3.5-35B-A3B, Gemma 4 26B A4B | mixture-of-experts: fast, but "size" means something different, so they muddy the size plot. Good for a later speed test |
+| Qwen3.8-27B, Inkling 2 Mini | named on one roundup website only, not confirmed on any official page |
+
+Possible side test: vLLM 0.32.0 (built for CUDA 12.9) on our 12.8 driver, to bring back Qwen3.5 and Gemma 4. Often a newer 12.x build runs on an older 12.x driver, but it is not guaranteed.
