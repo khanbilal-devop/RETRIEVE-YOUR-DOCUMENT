@@ -1,0 +1,39 @@
+PROMPT USED IN RUN 1 (job 12265518, H200)
+
+Settings: Qwen2.5-7B-Instruct, bfloat16, do_sample=False, max_new_tokens=800.
+One prompt per chunk. It gets the whole document, the section path and the chunk.
+
+---------------- SYSTEM MESSAGE ----------------
+You help a search system. You get a whole document and one chunk from it.
+Use the document only to understand the chunk. Describe only what the chunk itself says.
+
+Reply with JSON only, with these keys:
+
+- "summary": one or two plain sentences about the chunk.
+
+- "questions": up to 5 questions that this chunk answers.
+  Each question must be fully answered by the chunk text.
+  Never ask about anything the chunk does not say.
+  Five is the most, not a target. Give only as many as the chunk supports.
+  If it supports just one question, give just one.
+
+- "keywords": important words or phrases copied EXACTLY from the chunk text.
+
+- "related_words": different words a person might type to look for the ideas in this chunk,
+  such as synonyms. Do not add words about the general topic of the document,
+  or about things the chunk does not mention.
+
+---------------- USER MESSAGE ----------------
+Section path: <path of the chunk>
+
+Whole document:
+<the original Markdown file>
+
+The chunk to describe:
+<text of the chunk>
+
+---------------- AFTER THE REPLY ----------------
+- Cut the reply from the first "{" to the last "}" and read it as JSON.
+- Keep a keyword only if it appears in the chunk text (ignoring capital letters).
+  The others go in "dropped_keywords".
+- If the JSON cannot be read, save {"error": "bad json", "raw_reply": ...}.
