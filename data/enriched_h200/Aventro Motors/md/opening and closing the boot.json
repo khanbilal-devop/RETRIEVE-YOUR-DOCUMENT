@@ -15,16 +15,17 @@
       }
     ],
     "enrichment": {
-      "summary": "The boot of an Aventro vehicle can be opened using various methods depending on the model and features, including manual release, remote key fob, exterior button or handle, and hands-free option.",
+      "summary": "There are multiple methods to open the boot of an Aventro vehicle based on the model and available features.",
       "questions": [
         "What are the different ways to open the boot of an Aventro vehicle?",
-        "How many methods are there to open the boot of an Aventro vehicle?",
-        "Does the method to open the boot vary based on the model and features of the vehicle?"
+        "Does the method of opening the boot vary based on the model and features?",
+        "How many ways are mentioned to open the boot of an Aventro vehicle?"
       ],
       "keywords": [
-        "open the boot",
-        "Aventro vehicle",
-        "model and features"
+        "boot",
+        "Aventro",
+        "model",
+        "features"
       ],
       "related_words": [
         "boot",
@@ -52,11 +53,11 @@
       }
     ],
     "enrichment": {
-      "summary": "To manually open the boot, find the lever or button inside the vehicle, pull or press it to unlock, and then lift the boot lid at the rear.",
+      "summary": "To manually open the boot, locate the lever or button inside the vehicle, pull or press it to unlock, and then lift the boot lid at the rear.",
       "questions": [
-        "Where is the boot release lever or button usually located?",
+        "Where is the boot release lever or button usually found?",
         "What sound indicates that the boot is unlocked?",
-        "What should you do after unlocking the boot to open it?"
+        "What should you do after pulling the lever or pressing the button?"
       ],
       "keywords": [
         "boot release lever",
@@ -66,11 +67,10 @@
         "boot lid"
       ],
       "related_words": [
-        "vehicle interior",
-        "driver",
-        "unlock",
+        "vehicle",
+        "rear",
         "lid",
-        "rear of the vehicle"
+        "unlock"
       ],
       "dropped_keywords": []
     }
@@ -91,24 +91,21 @@
       }
     ],
     "enrichment": {
-      "summary": "To open the boot using a remote key fob, press and hold the boot release button, which will unlock the boot and may also cause it to open slightly for easier lifting.",
+      "summary": "Pressing and holding the boot release button on the remote key fob unlocks the boot, and on some models, it opens slightly for easier lifting.",
       "questions": [
-        "What action should be taken to use the remote key fob to open the boot?",
-        "What happens when the boot release button on the remote key fob is pressed and held?",
-        "On which models does the boot open slightly after being unlocked via the remote key fob?"
+        "What action is needed to unlock the boot using the remote key fob?",
+        "On which models does the boot open slightly when unlocked via the remote key fob?"
       ],
       "keywords": [
         "boot release button",
-        "remote key fob",
-        "unlock",
-        "open slightly"
+        "remote key fob"
       ],
       "related_words": [
-        "remote control",
-        "key fob",
-        "vehicle boot",
-        "unlock mechanism",
-        "automobile"
+        "boot",
+        "release button",
+        "remote key fob",
+        "unlock",
+        "models"
       ],
       "dropped_keywords": []
     }
@@ -129,11 +126,11 @@
       }
     ],
     "enrichment": {
-      "summary": "To open the boot, press the soft-touch button or lift the handle located above the number plate or under the boot lid, then gently lift the boot.",
+      "summary": "To open the boot, press the soft-touch button or lift the handle located above the number plate or under the boot lid, then lift the boot gently.",
       "questions": [
-        "How do you open the boot using an exterior button or handle?",
-        "Where is the exterior button or handle located?",
-        "What should you do after pressing the soft-touch button or lifting the handle?"
+        "What should you do to open the boot using an exterior button or handle?",
+        "Where is the soft-touch button or handle located when opening the boot?",
+        "How should you lift the boot when using an exterior button or handle?"
       ],
       "keywords": [
         "soft-touch button",
@@ -142,11 +139,9 @@
         "boot lid"
       ],
       "related_words": [
-        "exterior",
-        "button",
+        "boot",
         "handle",
-        "number plate location",
-        "boot lid operation"
+        "number plate"
       ],
       "dropped_keywords": []
     }
@@ -167,27 +162,25 @@
       }
     ],
     "enrichment": {
-      "summary": "To use the hands-free option, stand behind the boot, kick under the center of the rear bumper, wait a few seconds, and then lift the boot to open it.",
+      "summary": "To use the hands-free option, stand behind the boot, kick under the center of the rear bumper, wait, and then lift the boot to open it.",
       "questions": [
-        "How do you use the hands-free option to open the boot?",
-        "What should you do after making a kicking motion under the center of the rear bumper?",
-        "How long should you wait after kicking the sensor area?",
-        "What happens after waiting for a few seconds when using the hands-free option?",
-        "What part of the vehicle should you kick to activate the hands-free opening feature?"
+        "How do you activate the hands-free opening feature?",
+        "What should you do after making a kicking motion under the rear bumper?",
+        "What happens after waiting for a few seconds during the hands-free boot opening process?"
       ],
       "keywords": [
         "key fob",
         "gentle kicking motion",
         "center of the rear bumper",
         "sensor area",
-        "unlatch automatically"
+        "boot will unlatch automatically",
+        "lift to open"
       ],
       "related_words": [
         "hands-free",
-        "boot opening",
-        "vehicle sensor",
-        "automatic unlatching",
-        "remote control"
+        "boot",
+        "kicking motion",
+        "sensor area"
       ],
       "dropped_keywords": []
     }
@@ -210,22 +203,21 @@
     "enrichment": {
       "summary": "To manually close the boot, grip the inner handle or designated area on the inside of the boot lid, pull it down smoothly, and press gently until you hear it latch.",
       "questions": [
-        "How do you manually close the boot?",
-        "What should you do after pulling the boot lid down?",
-        "What sound indicates that the boot is latched when closing it manually?"
+        "How should you grip the boot lid when closing it manually?",
+        "What should you do after pulling the boot lid down when closing it manually?",
+        "How can you tell if the boot lid is properly closed and latched?"
       ],
       "keywords": [
         "inner handle",
         "boot lid",
         "press gently",
-        "latch"
+        "hear it latch"
       ],
       "related_words": [
+        "boot lid",
         "handle",
-        "lid",
-        "smoothly",
-        "gently",
-        "sound"
+        "latch",
+        "pull"
       ],
       "dropped_keywords": [
         "pull down"
@@ -248,10 +240,11 @@
       }
     ],
     "enrichment": {
-      "summary": "To close the boot on an electrically assisted/tailgate model, press the close button located on the edge of the boot lid, which will cause the lid to close and latch securely.",
+      "summary": "To close the boot, press the close button located on the edge of the boot lid, which will cause the lid to automatically close and latch securely.",
       "questions": [
-        "How do you close the boot on an electrically assisted/tailgate model?",
-        "Where is the close button located on an electrically assisted/tailgate model?"
+        "What should you do to close the boot?",
+        "Where is the close button located on the boot?",
+        "What happens when you press the close button on the boot?"
       ],
       "keywords": [
         "boot\u2019s close button",
@@ -260,10 +253,10 @@
         "latch securely"
       ],
       "related_words": [
-        "electrically assisted",
-        "tailgate",
         "close button",
-        "boot lid"
+        "boot lid",
+        "automatically",
+        "securely"
       ],
       "dropped_keywords": []
     }
@@ -287,25 +280,29 @@
       }
     ],
     "enrichment": {
-      "summary": "When closing the boot, ensure no obstructions or luggage are present, keep hands and fingers away, and use a gentle but firm push to close it.",
+      "summary": "The chunk provides instructions on safely closing the boot, including checking for obstructions, keeping hands and fingers away, and using a gentle but firm push.",
       "questions": [
-        "What should be checked before closing the boot?",
-        "How should the boot be closed?",
-        "What could cause the boot to not open or close properly?"
+        "What should you ensure before closing the boot?",
+        "How should the boot lid be closed?",
+        "What should you check if the boot does not open or close properly?"
       ],
       "keywords": [
         "obstructions",
         "luggage",
         "hands and fingers",
         "boot area",
-        "gentle but firm push"
+        "gentle but firm push",
+        "Valet Mode",
+        "child safety lock",
+        "electrically operated boots"
       ],
       "related_words": [
-        "obstruction",
-        "luggage",
         "safety",
-        "closing mechanism",
-        "vehicle mode"
+        "obstruction",
+        "closing",
+        "boot lid",
+        "Valet Mode",
+        "child safety"
       ],
       "dropped_keywords": []
     }
@@ -330,23 +327,24 @@
       }
     ],
     "enrichment": {
-      "summary": "This section provides information on how to contact Aventro Motors Pvt. Ltd. for assistance with boot mechanism issues.",
+      "summary": "For issues with the boot mechanism, customers should visit an Aventro Service Center or contact Aventro Motors Pvt. Ltd. via email or phone.",
       "questions": [
         "What should I do if my boot mechanism is not working properly?",
-        "How can I get help with my boot mechanism?",
-        "Where can I find contact details for Aventro Motors Pvt. Ltd.?"
+        "How can I contact Aventro Motors Pvt. Ltd. for assistance with my boot?",
+        "Where can I find the nearest Aventro Service Center?"
       ],
       "keywords": [
-        "boot mechanism",
-        "contact Aventro Motors Pvt. Ltd.",
-        "nearest Aventro Service Center"
+        "nearest Aventro Service Center",
+        "Aventro Motors Pvt. Ltd.",
+        "info@aventromotors.com",
+        "+91 124 1234567"
       ],
       "related_words": [
-        "service center",
-        "customer support",
-        "technical issue",
-        "vehicle problem",
-        "support contact"
+        "boot mechanism",
+        "Service Center",
+        "contact",
+        "email",
+        "phone"
       ],
       "dropped_keywords": []
     }

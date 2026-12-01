@@ -15,27 +15,24 @@
       }
     ],
     "enrichment": {
-      "summary": "This section provides an automotive parts list along with their industry standard prices in Indian Rupees and lakh Rupees.",
+      "summary": "This section provides a list of automotive parts along with their industry standard prices in Indian Rupees and in lakh.",
       "questions": [
-        "What is the Automotive Parts List & Prices section about?",
-        "What does the section provide for each part?",
-        "How are the prices presented in the section?"
+        "What does this section provide?",
+        "What are the units used for pricing the parts?"
       ],
       "keywords": [
-        "Automotive Parts List",
-        "Industry Standard Reference",
-        "Prices"
+        "Automotive Parts List"
       ],
       "related_words": [
-        "parts list",
-        "industry standards",
-        "pricing",
-        "automotive components",
-        "OEM parts"
+        "parts",
+        "prices",
+        "industry standard",
+        "reference"
       ],
       "dropped_keywords": [
+        "Industry Standard Price",
         "INR",
-        "lakh Rupees"
+        "lakh"
       ]
     }
   },
@@ -55,27 +52,35 @@
       }
     ],
     "enrichment": {
-      "summary": "The table lists various automotive parts along with their descriptions and industry-standard prices in both INR and lakh.",
+      "summary": "The table lists various automotive parts along with their descriptions and industry standard prices in both INR and lakh.",
       "questions": [
-        "What are the industry-standard prices for windshield wipers?",
+        "What are the industry standard prices for windshield wipers?",
         "What is the range of prices for dashboard displays?",
-        "What does an infotainment system include and what is its price range?",
+        "What does the infotainment system include?",
         "What is the price range for AC compressors?",
         "What is the price range for shock absorbers?"
       ],
       "keywords": [
         "Windshield Wipers",
-        "Dashboard Display",
-        "Infotainment System",
-        "AC Compressor",
-        "Shock Absorber"
+        "High-quality silicone blade with motor",
+        "Digital LCD/Cluster Display Unit",
+        "Touchscreen, Bluetooth, Android Auto/CarPlay",
+        "OEM rotary/vane",
+        "Gas-filled, per piece, front/rear",
+        "Aluminium core, OE specifications",
+        "12V\u201314V OEM, assembly",
+        "Painted/Unpainted, OEM grade, front/rear",
+        "Fabric/PU Leather, with recline, per piece"
       ],
       "related_words": [
-        "automotive parts",
-        "industry standard",
-        "price range",
+        "industry",
+        "standard",
+        "price",
+        "INR",
+        "lakh",
         "OEM",
-        "parts list"
+        "front/rear",
+        "per piece"
       ],
       "dropped_keywords": []
     }
@@ -96,34 +101,32 @@
       }
     ],
     "enrichment": {
-      "summary": "The notes section provides details on pricing, part compatibility, and the reference date for the prices.",
+      "summary": "The prices listed are inclusive of GST but exclude installation charges, are based on industry estimates, and may vary by location and model. All parts are OEM grade and compatible with Aventro Motors models.",
       "questions": [
-        "What are the conditions for the listed prices?",
-        "Are the prices for all parts the same across different locations?",
-        "What is the compatibility of the parts listed?",
-        "When were the prices last updated?",
-        "What additional charges are not included in the listed prices?"
+        "What are the prices inclusive of?",
+        "Are the prices final?",
+        "What is the source of the prices?",
+        "Are all parts compatible with Aventro Motors models?",
+        "When were the prices last updated?"
       ],
       "keywords": [
-        "Prices",
         "inclusive of GST",
-        "exclusive of installation charges",
+        "installation charges",
         "reference only",
-        "may vary by location and model",
+        "location and model",
         "OEM grade",
-        "compatible with Aventro Motors models",
+        "Aventro Motors models",
         "June 2024",
         "Industry Estimates"
       ],
       "related_words": [
         "GST",
         "installation charges",
-        "location",
-        "model",
-        "OEM",
-        "compatibility",
-        "update date",
-        "industry standards"
+        "industry estimates",
+        "OEM grade",
+        "compatible",
+        "models",
+        "June 2024"
       ],
       "dropped_keywords": []
     }
@@ -148,11 +151,11 @@
       }
     ],
     "enrichment": {
-      "summary": "Aventro Motors Pvt. Ltd. is located at Aventro Tower, Sector 18, Gurgaon, Haryana, India, and can be contacted via phone at +91 124 1234567 or email at info@aventromotors.com. They also provide a link to find authorized service centers across India.",
+      "summary": "Aventro Motors Pvt. Ltd. is located at Aventro Tower, Sector 18, Gurgaon, Haryana, and can be contacted via phone at +91 124 1234567 or email at info@aventromotors.com. They also provide a link to find authorized service centers across India.",
       "questions": [
-        "What is the contact information for Aventro Motors Pvt. Ltd.? ",
-        "Where is Aventro Motors Pvt. Ltd. located? ",
-        "How can customers reach out to Aventro Motors Pvt. Ltd.? "
+        "What is the contact number for Aventro Motors Pvt. Ltd.?",
+        "How can one reach Aventro Motors Pvt. Ltd. by email?",
+        "Where can one find authorized service centers for Aventro Motors Pvt. Ltd.?"
       ],
       "keywords": [
         "Aventro Motors Pvt. Ltd.",
@@ -164,11 +167,9 @@
         "info@aventromotors.com"
       ],
       "related_words": [
-        "contact details",
-        "service centers",
-        "India",
-        "Gurgaon",
-        "Haryana"
+        "contact",
+        "email",
+        "service centers"
       ],
       "dropped_keywords": []
     }

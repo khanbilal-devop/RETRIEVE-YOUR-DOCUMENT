@@ -1,0 +1,68 @@
+Mon Nov 30 23:26:45 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 570.86.15              Driver Version: 570.86.15      CUDA Version: 12.8     |
+|-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  NVIDIA H200                    On  |   00000000:CB:00.0 Off |                    0 |
+| N/A   51C    P0             87W /  700W |       1MiB / 143771MiB |      0%      Default |
+|                                         |                        |             Disabled |
++-----------------------------------------+------------------------+----------------------+
+                                                                                         
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|  No running processes found                                                             |
++-----------------------------------------------------------------------------------------+
+70 files already done, 164 left
+Loading weights:   0%|          | 0/339 [00:00<?, ?it/s]Loading weights:  21%|██        | 70/339 [00:00<00:00, 699.11it/s]Loading weights:  41%|████▏     | 140/339 [00:00<00:00, 614.58it/s]Loading weights:  60%|█████▉    | 203/339 [00:00<00:00, 619.85it/s]Loading weights:  78%|███████▊  | 266/339 [00:00<00:00, 584.71it/s]Loading weights: 100%|██████████| 339/339 [00:00<00:00, 644.59it/s]
+saved Cendara University / dept_of_philosophy_catalog.json | 21 chunks | 423s
+saved Cendara University / dept_of_psychology_catalog.json | 48 chunks | 600s
+saved Cendara University / dept_of_public_health.json | 80 chunks | 765s
+saved Cendara University / diversity_and_inclusion.json | 93 chunks | 825s
+saved Cendara University / employee_handbook.json | 121 chunks | 922s
+saved Cendara University / enrollment_process.json | 135 chunks | 963s
+saved Cendara University / entrance_exxam_guidelines.json | 156 chunks | 1024s
+saved Cendara University / faculty_directory.json | 184 chunks | 1121s
+saved Cendara University / fee_structure.json | 199 chunks | 1194s
+saved Cendara University / financial_aid.json | 231 chunks | 1291s
+saved Cendara University / infrastructure.json | 244 chunks | 1357s
+saved Cendara University / international_student_guide.json | 282 chunks | 1472s
+saved Cendara University / placement_report.json | 302 chunks | 1536s
+saved Cendara University / professional_development_policy.json | 318 chunks | 1690s
+saved Cendara University / program_catalog.json | 353 chunks | 1777s
+saved Cendara University / research_overview.json | 370 chunks | 1835s
+saved Cendara University / sports_programs.json | 388 chunks | 1911s
+saved Cendara University / student_exchange_program.json | 403 chunks | 2023s
+saved Cendara University / student_handbook.json | 430 chunks | 2231s
+saved Cendara University / university_overview.json | 445 chunks | 2276s
+saved CloudWay-24 / airbus a350.json | 453 chunks | 2398s
+saved CloudWay-24 / airbus a380.json | 460 chunks | 2428s
+saved CloudWay-24 / armed forces discount program.json | 467 chunks | 2487s
+saved CloudWay-24 / awards & recognitions.json | 474 chunks | 2544s
+saved CloudWay-24 / baggage allowance.json | 482 chunks | 2567s
+saved CloudWay-24 / boarding process.json | 492 chunks | 2595s
+saved CloudWay-24 / boeing 787 dreamliner.json | 501 chunks | 2623s
+saved CloudWay-24 / cancel your booking.json | 508 chunks | 2644s
+saved CloudWay-24 / careers at cloudway 24.json | 543 chunks | 2988s
+saved CloudWay-24 / change your seat.json | 553 chunks | 3013s
+saved CloudWay-24 / check your visa and passport requirements.json | 561 chunks | 3034s
+saved CloudWay-24 / cloudway 24 - passenger rights.json | 571 chunks | 3060s
+saved CloudWay-24 / co-brand credit cards.json | 576 chunks | 3084s
+saved CloudWay-24 / damaged baggage policy.json | 586 chunks | 3109s
+saved CloudWay-24 / dangerous goods policy.json | 592 chunks | 3127s
+saved CloudWay-24 / delayed baggage.json | 600 chunks | 3149s
+saved CloudWay-24 / employee free tickets & discounts policy.json | 609 chunks | 3169s
+saved CloudWay-24 / employee insurance policy.json | 615 chunks | 3190s
+saved CloudWay-24 / feedback or complaints.json | 624 chunks | 3212s
+saved CloudWay-24 / fine-dining menus.json | 635 chunks | 3241s
+saved CloudWay-24 / flying with children.json | 644 chunks | 3264s
+saved CloudWay-24 / how to book a flight.json | 657 chunks | 3291s
+saved CloudWay-24 / how to earn skypoints.json | 667 chunks | 3319s
+saved CloudWay-24 / lounge access.json | 676 chunks | 3344s
+saved CloudWay-24 / modify trip dates.json | 688 chunks | 3366s
+slurmstepd: error: *** JOB 12271129 ON d4052 CANCELLED AT 2026-12-01T00:26:52 DUE TO TIME LIMIT ***

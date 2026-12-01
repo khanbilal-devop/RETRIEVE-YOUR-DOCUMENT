@@ -15,24 +15,23 @@
       }
     ],
     "enrichment": {
-      "summary": "Aventro Motors Pvt. Ltd. offers the convenience of booking a test drive for any of their cars and having it delivered to your doorstep in India.",
+      "summary": "Aventro Motors Pvt. Ltd. offers the convenience of booking a test drive for any of their cars and having it brought to your doorstep in India.",
       "questions": [
-        "What service does Aventro Motors Pvt. Ltd. offer for test drives?",
-        "Can I have a test drive of an Aventro car brought to my location?",
-        "Where can I book a test drive for an Aventro car?",
-        "Is the test drive service available in India?"
+        "What can customers do with Aventro Motors Pvt. Ltd.? ",
+        "How can customers book a test drive? ",
+        "Where can the test drive car be delivered? "
       ],
       "keywords": [
         "Aventro Motors Pvt. Ltd.",
-        "test drive",
+        "book a test drive",
+        "chosen model",
         "doorstep",
         "India"
       ],
       "related_words": [
         "test drive",
-        "car delivery",
-        "convenience",
-        "home",
+        "car",
+        "doorstep",
         "India"
       ],
       "dropped_keywords": []
@@ -54,17 +53,16 @@
       }
     ],
     "enrichment": {
-      "summary": "The process involves choosing a car model, picking a convenient time, having the car brought to the customer's location, and then exploring and experiencing the vehicle.",
+      "summary": "The process involves choosing a car model, picking a convenient time, having the car brought to the customer's location, and exploring the vehicle.",
       "questions": [
-        "How many models can I choose from?",
+        "How many models can customers choose from?",
         "What types of vehicles are available?",
-        "When can the test drive be scheduled?",
-        "Who brings the car to my location?",
-        "What can I do during the test drive?"
+        "Who brings the car to the customer?",
+        "What can customers do during the test drive?"
       ],
       "keywords": [
         "Choose Your Car",
-        "20 models",
+        "Select from 20 models",
         "Hatchback",
         "Sedan",
         "SUV",
@@ -72,21 +70,21 @@
         "Diesel",
         "Electric",
         "Hybrid",
-        "Pick a Convenient Time",
-        "Preferred date and time",
-        "We Bring the Car to You",
         "Our representative",
+        "arrive at your location",
         "Explore & Experience",
-        "Explore features",
-        "Ask questions",
-        "Experience the drive"
+        "explore features",
+        "ask questions",
+        "experience the drive"
       ],
       "related_words": [
+        "test drive",
         "car models",
-        "vehicle types",
-        "test drive scheduling",
-        "test drive representative",
-        "test drive experience"
+        "convenient time",
+        "representative",
+        "location",
+        "features",
+        "drive"
       ],
       "dropped_keywords": []
     }
@@ -111,20 +109,23 @@
       }
     ],
     "enrichment": {
-      "summary": "Customers can book a test drive either by filling out a form or contacting Aventro Motors Pvt. Ltd. through their phone number or email address.",
+      "summary": "The customer can either fill out a form or call or email the company to request a test drive.",
       "questions": [
-        "How can customers book a test drive?",
-        "What are the contact details for booking a test drive?"
+        "What are the contact methods for requesting a test drive?",
+        "What is the phone number for contacting Aventro Motors Pvt. Ltd.?",
+        "What is the email address for contacting Aventro Motors Pvt. Ltd.?"
       ],
       "keywords": [
         "fill in the form",
         "contact us directly",
+        "Phone",
         "+91 124 1234567",
+        "Email",
         "info@aventromotors.com"
       ],
       "related_words": [
-        "contact information",
-        "test drive booking",
+        "contact",
+        "test drive",
         "phone number",
         "email address"
       ],
@@ -147,19 +148,17 @@
       }
     ],
     "enrichment": {
-      "summary": "When submitting an email request for a test drive, the sender should include 'Test Drive at Doorstep Request' in the subject line.",
+      "summary": "When submitting an email request for a test drive, include 'Test Drive at Doorstep Request' in the subject line.",
       "questions": [
         "What should be included in the subject line when requesting a test drive via email?"
       ],
       "keywords": [
-        "submitting via email",
-        "subject line",
         "Test Drive at Doorstep Request"
       ],
       "related_words": [
+        "subject line",
         "email request",
-        "test drive",
-        "subject line content"
+        "test drive"
       ],
       "dropped_keywords": []
     }
@@ -184,11 +183,11 @@
       }
     ],
     "enrichment": {
-      "summary": "The required details for booking a test drive include personal information, car preferences, timing, location, and optional special requests.",
+      "summary": "The required details for booking a test drive include full name, mobile number, email address, preferred model and variant, preferred date and time, complete address for the test drive, and any special requests or comments.",
       "questions": [
-        "What details are needed to book a test drive?",
-        "What information should be provided when requesting a test drive?",
-        "What specific details are required for a test drive request?"
+        "What details are required to book a test drive?",
+        "What information needs to be provided when requesting a test drive?",
+        "What specific details should be included in an email request for a test drive?"
       ],
       "keywords": [
         "Full Name",
@@ -200,11 +199,14 @@
         "Any Special Requests/Comments"
       ],
       "related_words": [
-        "personal information",
-        "car preferences",
-        "timing",
-        "location",
-        "special requests"
+        "test drive",
+        "booking",
+        "details",
+        "model",
+        "variant",
+        "date",
+        "time",
+        "address"
       ],
       "dropped_keywords": []
     }

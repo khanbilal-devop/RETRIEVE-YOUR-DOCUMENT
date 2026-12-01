@@ -15,13 +15,10 @@
       }
     ],
     "enrichment": {
-      "summary": "The undergraduate program at Cendara University offers three tracks: Software Engineering, Artificial Intelligence, and Cybersecurity, each with specific course offerings.",
+      "summary": "The undergraduate program at Cendara University offers three tracks: Software Engineering, Artificial Intelligence, and Cybersecurity.",
       "questions": [
-        "What are the three tracks offered in the B.Sc. in Computer Science program at Cendara University?",
-        "Which courses are part of the Software Engineering track?",
-        "What are the prerequisites for the Artificial Intelligence track courses?",
-        "What does the Cybersecurity track cover?",
-        "Are there any special topics courses available in the Computer Science program?"
+        "What are the three tracks offered in the undergraduate program at Cendara University?",
+        "Which tracks are available in the undergraduate program at Cendara University?"
       ],
       "keywords": [
         "Software Engineering",
@@ -29,11 +26,9 @@
         "Cybersecurity"
       ],
       "related_words": [
+        "undergraduate",
         "tracks",
-        "courses",
-        "prerequisites",
-        "computer science",
-        "undergraduate program"
+        "program"
       ],
       "dropped_keywords": []
     }
@@ -54,7 +49,7 @@
       }
     ],
     "enrichment": {
-      "summary": "CS101 provides an introduction to the core concepts of computer science, covering algorithms, programming basics, hardware, operating systems, and current trends, suitable for beginners.",
+      "summary": "CS101 provides an introduction to computer science covering algorithms, programming, hardware, operating systems, and current trends, suitable for beginners.",
       "questions": [
         "What topics are covered in CS101?",
         "Who is the target audience for CS101?",
@@ -70,11 +65,12 @@
         "little or no prior programming experience"
       ],
       "related_words": [
-        "computer science basics",
-        "introductory course",
-        "fundamental concepts",
-        "beginner programming",
-        "hardware basics"
+        "computer science",
+        "algorithms",
+        "programming",
+        "hardware",
+        "operating systems",
+        "trends"
       ],
       "dropped_keywords": []
     }
@@ -95,15 +91,14 @@
       }
     ],
     "enrichment": {
-      "summary": "CS115 is an introductory course that teaches structured problem-solving and algorithmic thinking using Python. It covers basic programming concepts like variable types, control structures, functions, simple data structures, and debugging.",
+      "summary": "CS115 teaches structured problem-solving and algorithmic thinking using Python, covering variable types, control structures, functions, simple data structures, and debugging practices.",
       "questions": [
         "What programming language is used in CS115?",
         "What are the main topics covered in CS115?",
-        "Are there any prerequisites for CS115?",
         "How many credit hours is CS115 worth?"
       ],
       "keywords": [
-        "structured problem-solving",
+        "Introduction to structured problem-solving",
         "algorithmic thinking",
         "Python",
         "variable types",
@@ -113,11 +108,14 @@
         "debugging practices"
       ],
       "related_words": [
-        "Python programming",
-        "beginner programming",
-        "computer science fundamentals",
+        "structured problem-solving",
+        "algorithmic thinking",
+        "Python",
+        "variable types",
+        "control structures",
+        "functions",
         "data structures",
-        "programming concepts"
+        "debugging"
       ],
       "dropped_keywords": []
     }
@@ -142,8 +140,7 @@
       "questions": [
         "What are the main topics covered in CS130?",
         "What is the emphasis of CS130?",
-        "Which data structures are taught in CS130?",
-        "What kind of algorithms are covered in CS130?",
+        "What are the prerequisites for CS130?",
         "How many credit hours is CS130 worth?"
       ],
       "keywords": [
@@ -158,7 +155,8 @@
         "algorithms",
         "analysis",
         "complexity",
-        "programming"
+        "prerequisites",
+        "credit hours"
       ],
       "dropped_keywords": []
     }
@@ -179,7 +177,7 @@
       }
     ],
     "enrichment": {
-      "summary": "CS205 covers mathematical foundations such as logic, set theory, combinatorics, graph theory, and proofs, which are relevant to computer science applications. It requires either CS101 or instructor consent and is worth 3 credit hours.",
+      "summary": "CS205 covers mathematical foundations such as logic, set theory, combinatorics, graph theory, and proofs, which are relevant to computer science applications.",
       "questions": [
         "What topics are covered in CS205?",
         "Are there any prerequisites for CS205?",
@@ -192,24 +190,21 @@
         "combinatorics",
         "graph theory",
         "proofs",
-        "computer science applications",
-        "CS101",
-        "instructor consent"
+        "computer science applications"
       ],
       "related_words": [
-        "mathematics",
-        "computer science",
+        "mathematical",
         "foundations",
-        "proofs",
-        "theory",
-        "set",
         "logic",
+        "set",
+        "theory",
         "combinatorics",
-        "graph"
+        "graph",
+        "theory",
+        "proofs",
+        "applications"
       ],
-      "dropped_keywords": [
-        "3 credit hours"
-      ]
+      "dropped_keywords": []
     }
   },
   {
@@ -228,11 +223,11 @@
       }
     ],
     "enrichment": {
-      "summary": "CS210: Object-Oriented Programming teaches the principles of object-oriented programming using Java, covering classes, objects, inheritance, polymorphism, encapsulation, interfaces, and software design patterns.",
+      "summary": "CS210 covers the principles of object-oriented programming using Java, focusing on classes, objects, inheritance, polymorphism, encapsulation, interfaces, and software design patterns.",
       "questions": [
-        "What programming language is used in the CS210 course?",
-        "What are the main topics covered in the CS210 course?",
-        "What are the prerequisites for taking the CS210 course?"
+        "What programming language is used in CS210?",
+        "What are the main topics covered in CS210?",
+        "What are the prerequisites for CS210?"
       ],
       "keywords": [
         "object-oriented programming",
@@ -242,15 +237,17 @@
         "inheritance",
         "polymorphism",
         "encapsulation",
-        "interfaces",
-        "software design patterns"
+        "interfaces"
       ],
       "related_words": [
-        "Java programming",
-        "OOP concepts",
-        "programming paradigms",
-        "computer science fundamentals",
-        "software development"
+        "programming",
+        "Java",
+        "classes",
+        "objects",
+        "inheritance",
+        "polymorphism",
+        "encapsulation",
+        "interfaces"
       ],
       "dropped_keywords": []
     }
@@ -271,13 +268,23 @@
       }
     ],
     "enrichment": {
-      "summary": "CS235: Computer Organization and Architecture is a course that focuses on the study of computer hardware and system organization, covering digital logic, assembly language, processor design, memory hierarchy, and input/output systems. It requires completion of CS130 as a prerequisite and is worth 3 credit hours.",
+      "summary": "CS235: Computer Organization and Architecture is a course that covers computer hardware and system organization, including digital logic, assembly language, processor design, memory hierarchy, and input/output systems. It requires CS130 as a prerequisite and is worth 3 credit hours.",
       "questions": [
-        "What does the CS235 course cover?",
-        "What are the prerequisites for CS235?",
-        "How many credit hours is the CS235 course worth?"
+        "What topics are covered in CS235?",
+        "What is the prerequisite for CS235?",
+        "How many credit hours is CS235 worth?"
       ],
       "keywords": [
+        "Study of computer hardware and system organization",
+        "digital logic",
+        "assembly language",
+        "processor design",
+        "memory hierarchy",
+        "input/output systems",
+        "CS130",
+        "3"
+      ],
+      "related_words": [
         "computer hardware",
         "system organization",
         "digital logic",
@@ -285,22 +292,8 @@
         "processor design",
         "memory hierarchy",
         "input/output systems",
-        "prerequisites",
-        "CS130",
-        "credit hours",
-        "3"
-      ],
-      "related_words": [
-        "computer architecture",
-        "hardware components",
-        "processor",
-        "memory",
-        "input/output",
-        "logic gates",
-        "assembly programming",
-        "data structures",
-        "software engineering",
-        "electrical engineering"
+        "prerequisite",
+        "credit hours"
       ],
       "dropped_keywords": []
     }
@@ -321,16 +314,14 @@
       }
     ],
     "enrichment": {
-      "summary": "CS250: Introduction to Software Engineering covers software design and development methodologies, including requirement analysis, version control, Agile principles, system modeling, testing, and documentation.",
+      "summary": "CS250 covers software design and development methodologies, including requirement analysis, version control, Agile principles, system modeling, testing, and documentation.",
       "questions": [
         "What are the main topics covered in CS250?",
         "Which methodologies are taught in CS250?",
-        "What are the prerequisites for taking CS250?",
-        "How many credit hours is CS250 worth?"
+        "What are the prerequisites for CS250?"
       ],
       "keywords": [
-        "software design",
-        "development methodologies",
+        "Software design and development methodologies",
         "requirement analysis",
         "version control",
         "Agile principles",
@@ -339,11 +330,14 @@
         "documentation"
       ],
       "related_words": [
-        "software engineering",
-        "Agile",
-        "version control systems",
-        "requirements gathering",
-        "testing strategies"
+        "software design",
+        "development methodologies",
+        "requirement analysis",
+        "version control",
+        "Agile principles",
+        "system modeling",
+        "testing",
+        "documentation"
       ],
       "dropped_keywords": []
     }
@@ -364,22 +358,20 @@
       }
     ],
     "enrichment": {
-      "summary": "CS271: Principles of Cybersecurity is an introductory course covering secure coding, cryptography basics, network security, and ethical issues in cybersecurity. It requires CS130 as a prerequisite and is worth 3 credit hours.",
+      "summary": "CS271 is an introductory course covering cybersecurity concepts, including secure coding, cryptography basics, network security, and ethical issues.",
       "questions": [
-        "What are the main topics covered in CS271: Principles of Cybersecurity?",
-        "What is the prerequisite for taking CS271: Principles of Cybersecurity?",
-        "How many credit hours is CS271: Principles of Cybersecurity worth?"
+        "What are the main topics covered in CS271?",
+        "What are the prerequisites for taking CS271?",
+        "How many credit hours is CS271 worth?"
       ],
       "keywords": [
-        "introductory course",
+        "An introductory course",
         "cybersecurity concepts",
         "secure coding",
         "cryptography basics",
         "network security",
         "ethical issues",
-        "prerequisites",
         "CS130",
-        "credit hours",
         "3"
       ],
       "related_words": [
@@ -387,10 +379,7 @@
         "secure coding",
         "cryptography",
         "network security",
-        "ethical issues",
-        "computer science course",
-        "introductory course",
-        "prerequisites"
+        "ethics"
       ],
       "dropped_keywords": []
     }
@@ -411,26 +400,29 @@
       }
     ],
     "enrichment": {
-      "summary": "CS290: Database Systems introduces students to relational database design, SQL, normalization, transactions, and database application development through hands-on lab projects.",
+      "summary": "CS290: Database Systems introduces students to relational database design, SQL, normalization, transactions, and database application development with hands-on lab projects.",
       "questions": [
         "What topics are covered in the CS290: Database Systems course?",
-        "Are there any hands-on components in the CS290: Database Systems course?",
-        "What are the prerequisites for enrolling in the CS290: Database Systems course?"
+        "Are there any hands-on lab projects in the CS290: Database Systems course?",
+        "What are the prerequisites for the CS290: Database Systems course?"
       ],
       "keywords": [
+        "Introduction",
         "relational database design",
         "SQL",
         "normalization",
         "transactions",
         "database application development",
-        "hands-on lab projects"
+        "hands-on lab projects",
+        "prerequisites"
       ],
       "related_words": [
-        "database design",
-        "SQL queries",
-        "data normalization",
-        "transaction management",
-        "database development"
+        "database",
+        "SQL",
+        "normalization",
+        "transactions",
+        "application development",
+        "lab projects"
       ],
       "dropped_keywords": []
     }
@@ -451,31 +443,25 @@
       }
     ],
     "enrichment": {
-      "summary": "CS310: Theory of Computation is a course that covers automata, formal languages, Turing machines, decidability, and computational complexity. It requires CS205 as a prerequisite and is worth 3 credit hours.",
+      "summary": "CS310: Theory of Computation covers automata, formal languages, Turing machines, decidability, and computational complexity.",
       "questions": [
         "What topics are covered in CS310: Theory of Computation?",
-        "What is the prerequisite for CS310: Theory of Computation?",
-        "How many credit hours is CS310: Theory of Computation worth?"
+        "What are the prerequisites for CS310: Theory of Computation?"
       ],
       "keywords": [
-        "automata",
+        "Study of automata",
         "formal languages",
         "Turing machines",
         "decidability",
         "computational complexity",
-        "prerequisites",
-        "CS205",
-        "credit hours",
-        "3"
+        "CS205"
       ],
       "related_words": [
-        "computer science",
-        "theory",
-        "computation",
-        "automata theory",
-        "formal language theory",
+        "automata",
+        "languages",
         "Turing machines",
-        "complexity theory"
+        "decidability",
+        "complexity"
       ],
       "dropped_keywords": []
     }
@@ -496,36 +482,26 @@
       }
     ],
     "enrichment": {
-      "summary": "CS330: Operating Systems covers the concepts and architectures of operating systems, focusing on process management, CPU scheduling, memory management, file systems, and concurrency. It requires completion of CS235 as a prerequisite and is worth 4 credit hours.",
+      "summary": "CS330: Operating Systems covers the concepts and architectures of operating systems, focusing on process management, CPU scheduling, memory management, file systems, and concurrency.",
       "questions": [
         "What are the main topics covered in CS330: Operating Systems?",
-        "What is the prerequisite for taking CS330: Operating Systems?",
-        "How many credit hours is CS330: Operating Systems worth?"
+        "What are the prerequisites for taking CS330: Operating Systems?"
       ],
       "keywords": [
         "concepts and architectures",
+        "process management",
+        "CPU scheduling",
+        "memory management",
+        "file systems",
+        "concurrency"
+      ],
+      "related_words": [
         "operating systems",
         "process management",
         "CPU scheduling",
         "memory management",
         "file systems",
-        "concurrency",
-        "prerequisites",
-        "CS235",
-        "credit hours",
-        "4"
-      ],
-      "related_words": [
-        "operating system",
-        "process",
-        "scheduling",
-        "memory",
-        "file",
-        "concurrent",
-        "computer science",
-        "course",
-        "university",
-        "prerequisite"
+        "concurrency"
       ],
       "dropped_keywords": []
     }
@@ -546,10 +522,10 @@
       }
     ],
     "enrichment": {
-      "summary": "CS355: Artificial Intelligence Foundations introduces students to artificial intelligence, covering search algorithms, knowledge representation, reasoning, machine learning basics, and ethical issues.",
+      "summary": "CS355: Artificial Intelligence Foundations introduces students to AI, covering search algorithms, knowledge representation, reasoning, machine learning basics, and ethical issues.",
       "questions": [
         "What topics are covered in CS355: Artificial Intelligence Foundations?",
-        "What are the prerequisites for taking CS355: Artificial Intelligence Foundations?",
+        "What are the prerequisites for CS355: Artificial Intelligence Foundations?",
         "How many credit hours is CS355: Artificial Intelligence Foundations worth?"
       ],
       "keywords": [
@@ -558,15 +534,21 @@
         "knowledge representation",
         "reasoning",
         "machine learning basics",
-        "ethical issues in AI"
+        "ethical issues in AI",
+        "prerequisites",
+        "CS130",
+        "credit hours",
+        "3"
       ],
       "related_words": [
         "AI",
-        "search",
-        "representation",
+        "search algorithms",
+        "knowledge representation",
         "reasoning",
-        "learning",
-        "ethics"
+        "machine learning",
+        "ethics",
+        "prerequisites",
+        "credit hours"
       ],
       "dropped_keywords": []
     }
@@ -587,28 +569,28 @@
       }
     ],
     "enrichment": {
-      "summary": "CS370: Mobile App Development is a course that teaches students how to design and implement mobile applications for iOS and Android platforms, focusing on user interfaces, mobile frameworks, and cross-platform tools. The course requires completion of CS210 as a prerequisite and is worth 3 credit hours.",
+      "summary": "CS370: Mobile App Development focuses on designing and implementing mobile applications for iOS and Android, emphasizing user interfaces, mobile frameworks, and cross-platform tools.",
       "questions": [
         "What are the main topics covered in CS370: Mobile App Development?",
-        "Which platforms are targeted in the mobile app development course at Cendara University?",
-        "What are the prerequisites for enrolling in CS370: Mobile App Development?",
-        "How many credit hours is the CS370: Mobile App Development course worth?",
-        "What specific aspects of mobile app development does the course focus on?"
+        "Which platforms are targeted in the CS370: Mobile App Development course?",
+        "What are the prerequisites for taking CS370: Mobile App Development?"
       ],
       "keywords": [
+        "Design and implementation",
+        "iOS and Android",
+        "user interfaces",
+        "mobile frameworks",
+        "cross-platform tools",
+        "prerequisites",
+        "credit hours"
+      ],
+      "related_words": [
         "mobile applications",
         "iOS",
         "Android",
         "user interfaces",
-        "mobile frameworks",
-        "cross-platform tools"
-      ],
-      "related_words": [
-        "iOS development",
-        "Android development",
-        "mobile UI/UX",
         "frameworks",
-        "cross-platform"
+        "tools"
       ],
       "dropped_keywords": []
     }
@@ -629,33 +611,35 @@
       }
     ],
     "enrichment": {
-      "summary": "CS395 is an undergraduate course that provides in-depth study of new and emerging areas in computer science, with topics changing each semester. Possible subjects include Internet of Things, Blockchain, or Advanced Web Development.",
+      "summary": "CS395 is an undergraduate course that explores new and emerging areas in computer science, with topics changing each semester and potentially covering Internet of Things, Blockchain, or Advanced Web Development.",
       "questions": [
-        "What are the possible topics covered in CS395?",
+        "What are the potential topics covered in CS395?",
         "How often do the topics in CS395 change?",
         "What is the credit hour count for CS395?"
       ],
       "keywords": [
-        "in-depth study",
+        "Offers in-depth study",
         "new and emerging areas",
         "computer science",
+        "topics vary each semester",
         "Internet of Things",
         "Blockchain",
         "Advanced Web Development",
         "Junior standing",
-        "instructor approval"
+        "instructor approval",
+        "3"
       ],
       "related_words": [
-        "computer science courses",
-        "undergraduate special topics",
-        "emerging technologies",
-        "IoT",
-        "blockchain technology",
-        "web development"
+        "computer science",
+        "emerging areas",
+        "semester",
+        "topics",
+        "Internet of Things",
+        "Blockchain",
+        "Web Development",
+        "undergraduate"
       ],
-      "dropped_keywords": [
-        "3 credit hours"
-      ]
+      "dropped_keywords": []
     }
   },
   {
@@ -674,34 +658,33 @@
       }
     ],
     "enrichment": {
-      "summary": "CS401: Software Project (Capstone) is a senior-level course where students work in teams to complete a software project that integrates their knowledge from previous courses. The course covers various stages of the project, including proposal, development, testing, deployment, and presentation.",
+      "summary": "CS401 is a senior-level course where students work on a team-based software project that integrates their knowledge from previous courses. The course covers various stages of the project, including proposal, development, testing, deployment, and presentation.",
       "questions": [
-        "What does the CS401 course involve?",
+        "What does the CS401 course cover?",
         "Who are the prerequisites for taking CS401?",
         "How many credit hours is the CS401 course worth?"
       ],
       "keywords": [
-        "team-based",
+        "Team-based",
         "software project",
-        "curriculum",
+        "integrating knowledge",
         "project proposal",
         "development",
         "testing",
         "deployment",
-        "presentation",
-        "senior standing",
-        "CS250"
+        "presentation"
       ],
       "related_words": [
-        "software engineering",
-        "capstone project",
-        "teamwork",
-        "curriculum integration",
-        "project management"
+        "team-based",
+        "software",
+        "project",
+        "proposal",
+        "development",
+        "testing",
+        "deployment",
+        "presentation"
       ],
-      "dropped_keywords": [
-        "4 credit hours"
-      ]
+      "dropped_keywords": []
     }
   },
   {
@@ -720,31 +703,25 @@
       }
     ],
     "enrichment": {
-      "summary": "The chunk describes two elective courses for the Software Engineering track: 'Advanced Software Engineering' focuses on advanced concepts in software engineering, while 'DevOps and Continuous Integration' covers techniques and tools for continuous integration and DevOps practices.",
+      "summary": "The electives for the Software Engineering track include 'Advanced Software Engineering' and 'DevOps and Continuous Integration'.",
       "questions": [
-        "What are the prerequisites for CS425: Advanced Software Engineering?",
-        "What topics are covered in CS425: Advanced Software Engineering?",
-        "What are the prerequisites for CS432: DevOps and Continuous Integration?",
-        "What topics are covered in CS432: DevOps and Continuous Integration?"
+        "What are the electives for the Software Engineering track?",
+        "What is the description of CS425: Advanced Software Engineering?",
+        "What is the prerequisite for CS425: Advanced Software Engineering?"
       ],
       "keywords": [
+        "CS425",
         "Advanced Software Engineering",
-        "DevOps and Continuous Integration"
+        "DevOps",
+        "Continuous Integration"
       ],
       "related_words": [
-        "software engineering",
+        "electives",
+        "Software Engineering",
         "DevOps",
-        "continuous integration",
-        "project management",
-        "testing"
+        "Continuous Integration"
       ],
-      "dropped_keywords": [
-        "prerequisites",
-        "software architecture",
-        "project management",
-        "refactoring",
-        "automated testing"
-      ]
+      "dropped_keywords": []
     }
   },
   {
@@ -770,21 +747,20 @@
         "What are the prerequisites for CS445?"
       ],
       "keywords": [
-        "CS441",
-        "Machine Learning"
+        "Natural Language Processing"
       ],
       "related_words": [
         "machine learning",
-        "natural language processing",
-        "algorithms",
-        "neural networks",
-        "feature selection"
+        "natural language processing"
       ],
       "dropped_keywords": [
-        "prerequisites",
+        "principles",
+        "algorithms",
         "supervised",
         "unsupervised",
-        "neural networks"
+        "neural networks",
+        "feature selection",
+        "model evaluation"
       ]
     }
   },
@@ -804,32 +780,23 @@
       }
     ],
     "enrichment": {
-      "summary": "CS460 covers techniques and tools for ethical hacking and penetration testing, while CS466 focuses on network security and forensic analysis.",
+      "summary": "CS460 covers techniques and tools for ethical hacking and penetration testing, while CS466 focuses on network security and forensics.",
       "questions": [
-        "What are the main topics covered in CS460: Ethical Hacking and Penetration Testing?",
-        "What are the prerequisites for CS460: Ethical Hacking and Penetration Testing?",
-        "What are the main topics covered in CS466: Network Security and Forensics?",
-        "What are the prerequisites for CS466: Network Security and Forensics?"
+        "What are the main topics covered in CS460?",
+        "What are the prerequisites for CS460?",
+        "What are the main topics covered in CS466?"
       ],
       "keywords": [
-        "Ethical Hacking",
-        "Penetration Testing",
-        "Network Security",
-        "Forensics"
+        "Ethical Hacking and Penetration Testing",
+        "Network Security and Forensics"
       ],
       "related_words": [
-        "cybersecurity",
-        "hacking",
-        "security",
-        "forensic analysis",
-        "penetration testing"
+        "ethical hacking",
+        "penetration testing",
+        "network security",
+        "forensics"
       ],
-      "dropped_keywords": [
-        "Techniques",
-        "Tools",
-        "Vulnerability Assessment",
-        "Incident Reporting"
-      ]
+      "dropped_keywords": []
     }
   },
   {
@@ -848,7 +815,7 @@
       }
     ],
     "enrichment": {
-      "summary": "CS425: Advanced Software Engineering covers advanced software engineering concepts such as software architecture, project management, refactoring, and automated testing practices.",
+      "summary": "CS425: Advanced Software Engineering covers advanced software engineering concepts like software architecture, project management, refactoring, and automated testing practices.",
       "questions": [
         "What are the main topics covered in CS425: Advanced Software Engineering?",
         "What are the prerequisites for taking CS425: Advanced Software Engineering?"
@@ -857,14 +824,15 @@
         "software architecture",
         "project management",
         "refactoring",
-        "automated testing practices"
+        "automated testing practices",
+        "CS250"
       ],
       "related_words": [
         "software engineering",
-        "advanced concepts",
-        "project management",
-        "testing practices",
-        "architecture"
+        "architecture",
+        "management",
+        "testing",
+        "practices"
       ],
       "dropped_keywords": [
         "Advanced Software Engineering"
@@ -887,11 +855,10 @@
       }
     ],
     "enrichment": {
-      "summary": "CS441: Machine Learning covers principles and algorithms in machine learning, including supervised and unsupervised learning, neural networks, feature selection, model evaluation, and practical applications. It requires prerequisites of CS355 and CS205 and is worth 3 credit hours.",
+      "summary": "CS441: Machine Learning covers principles and algorithms in machine learning, including supervised and unsupervised learning, neural networks, feature selection, model evaluation, and practical applications.",
       "questions": [
         "What are the main topics covered in CS441: Machine Learning?",
-        "What are the prerequisites for taking CS441: Machine Learning?",
-        "How many credit hours is CS441: Machine Learning worth?"
+        "What are the prerequisites for taking CS441: Machine Learning?"
       ],
       "keywords": [
         "principles and algorithms",
@@ -900,22 +867,17 @@
         "neural networks",
         "feature selection",
         "model evaluation",
-        "practical applications",
-        "CS355",
-        "CS205"
+        "practical applications"
       ],
       "related_words": [
         "machine learning",
-        "algorithms",
+        "supervised learning",
+        "unsupervised learning",
         "neural networks",
         "feature selection",
-        "model evaluation",
-        "prerequisites",
-        "credit hours"
+        "model evaluation"
       ],
-      "dropped_keywords": [
-        "3 credit hours"
-      ]
+      "dropped_keywords": []
     }
   },
   {
@@ -934,15 +896,13 @@
       }
     ],
     "enrichment": {
-      "summary": "The course CS460: Ethical Hacking and Penetration Testing covers techniques and tools for ethical hacking and includes vulnerability assessment and incident reporting within legal and ethical guidelines.",
+      "summary": "The course CS460 covers techniques and tools for ethical hacking and penetration testing, focusing on vulnerability assessment and incident reporting while adhering to legal and ethical standards.",
       "questions": [
-        "What does the course CS460 cover?",
+        "What are the main topics covered in CS460?",
         "What are the prerequisites for taking CS460?",
-        "How many credit hours is the CS460 course worth?"
+        "How many credit hours is CS460 worth?"
       ],
       "keywords": [
-        "techniques",
-        "tools",
         "ethical hacking",
         "penetration testing",
         "vulnerability assessment",
@@ -950,11 +910,11 @@
         "legal and ethical frameworks"
       ],
       "related_words": [
-        "hacking",
-        "testing",
-        "security",
-        "vulnerabilities",
+        "ethical hacking",
+        "penetration testing",
+        "vulnerability",
         "reporting",
+        "legal",
         "frameworks"
       ],
       "dropped_keywords": []
@@ -976,14 +936,14 @@
       }
     ],
     "enrichment": {
-      "summary": "CS501: Advanced Algorithms is an in-depth course focusing on various algorithmic techniques and analysis methods.",
+      "summary": "CS501 covers advanced algorithm design and analysis techniques such as greedy algorithms, dynamic programming, network flows, NP-completeness, and approximation algorithms.",
       "questions": [
-        "What topics are covered in CS501: Advanced Algorithms?",
-        "What are the prerequisites for enrolling in CS501: Advanced Algorithms?",
-        "How many credit hours is CS501: Advanced Algorithms worth?"
+        "What are the main topics covered in CS501?",
+        "What are the prerequisites for CS501?",
+        "How many credit hours is CS501 worth?"
       ],
       "keywords": [
-        "in-depth study",
+        "In-depth study",
         "algorithm design",
         "analysis",
         "greedy algorithms",
@@ -994,10 +954,13 @@
       ],
       "related_words": [
         "algorithms",
-        "analysis",
-        "computer science",
         "design",
-        "optimization"
+        "analysis",
+        "greedy",
+        "programming",
+        "flows",
+        "completeness",
+        "approximation"
       ],
       "dropped_keywords": []
     }
@@ -1018,10 +981,10 @@
       }
     ],
     "enrichment": {
-      "summary": "CS505 covers methodologies and practices for conducting research in computer science, focusing on literature review, research proposal, data collection and analysis, and academic writing. It requires graduate standing and is worth 2 credit hours.",
+      "summary": "CS505 covers research methods in computer science, focusing on literature review, research proposal, data collection and analysis, and academic writing. It requires graduate standing and is worth 2 credit hours.",
       "questions": [
         "What are the main topics covered in CS505?",
-        "Who can take CS505?",
+        "What is the prerequisite for taking CS505?",
         "How many credit hours is CS505 worth?"
       ],
       "keywords": [
@@ -1033,19 +996,20 @@
         "data collection",
         "analysis",
         "academic writing",
-        "graduate standing"
+        "graduate standing",
+        "2"
       ],
       "related_words": [
         "research methods",
         "computer science",
-        "graduate course",
         "literature review",
-        "data analysis",
-        "academic writing"
+        "research proposal",
+        "data collection",
+        "analysis",
+        "academic writing",
+        "graduate standing"
       ],
-      "dropped_keywords": [
-        "2 credit hours"
-      ]
+      "dropped_keywords": []
     }
   },
   {
@@ -1064,11 +1028,11 @@
       }
     ],
     "enrichment": {
-      "summary": "CS510: Machine Learning covers advanced topics in machine learning such as supervised and unsupervised learning, deep learning, support vector machines, and practical applications, with practical labs included.",
+      "summary": "CS510 covers advanced topics in machine learning, including supervised and unsupervised learning, deep learning, support vector machines, and practical applications through labs.",
       "questions": [
-        "What are the main topics covered in CS510: Machine Learning?",
+        "What are the main topics covered in CS510?",
         "Does CS510 include practical labs?",
-        "What are the prerequisites for enrolling in CS510: Machine Learning?"
+        "What are the prerequisites for CS510?"
       ],
       "keywords": [
         "Advanced topics",
@@ -1085,7 +1049,7 @@
         "unsupervised learning",
         "deep learning",
         "support vector machines",
-        "practical exercises"
+        "practical labs"
       ],
       "dropped_keywords": []
     }
@@ -1106,11 +1070,10 @@
       }
     ],
     "enrichment": {
-      "summary": "CS515 covers advanced topics in database systems, including database theory, distributed databases, NoSQL, data warehousing, and big data management techniques.",
+      "summary": "CS515 covers database theory, distributed databases, NoSQL, data warehousing, and big data management techniques.",
       "questions": [
-        "What are the main topics covered in CS515?",
-        "What are the prerequisites for taking CS515?",
-        "How many credit hours is CS515 worth?"
+        "What topics are covered in CS515?",
+        "What are the prerequisites for CS515?"
       ],
       "keywords": [
         "database theory",
@@ -1120,10 +1083,9 @@
         "big data management techniques"
       ],
       "related_words": [
-        "database systems",
-        "advanced database concepts",
-        "data management",
-        "NoSQL databases",
+        "databases",
+        "theory",
+        "techniques",
         "big data"
       ],
       "dropped_keywords": []
@@ -1145,30 +1107,34 @@
       }
     ],
     "enrichment": {
-      "summary": "CS538: Artificial Intelligence Seminar is a weekly seminar series covering various AI research topics such as robotics, natural language processing, computer vision, and ethics in intelligent systems. It requires enrollment in an M.Sc./Ph.D. program or instructor approval and is worth 1 credit hour.",
+      "summary": "CS538 is a weekly seminar series covering research topics in AI, such as robotics, natural language processing, computer vision, and ethics in intelligent systems. It requires enrollment in M.Sc./Ph.D. or instructor approval and is worth 1 credit hour.",
       "questions": [
         "What are the main topics covered in CS538?",
         "Who can enroll in CS538?",
         "How many credit hours is CS538 worth?"
       ],
       "keywords": [
-        "weekly seminar series",
+        "Weekly seminar series",
+        "research topics",
+        "AI",
         "robotics",
         "natural language processing",
         "computer vision",
         "ethics in intelligent systems",
-        "M.Sc./Ph.D.",
+        "enrolled in M.Sc./Ph.D.",
         "instructor approval"
       ],
       "related_words": [
         "seminar",
-        "research topics",
-        "intelligent systems",
-        "enrollment",
-        "credit hours"
+        "topics",
+        "AI",
+        "robotics",
+        "processing",
+        "vision",
+        "ethics",
+        "systems"
       ],
       "dropped_keywords": [
-        "AI research topics",
         "1 credit hour"
       ]
     }
@@ -1189,12 +1155,13 @@
       }
     ],
     "enrichment": {
-      "summary": "CS542: Cybersecurity Principles is a course that covers various aspects of cybersecurity, including threats, defense mechanisms, cryptography, secure protocols, and regulatory frameworks.",
+      "summary": "CS542: Cybersecurity Principles covers cybersecurity threats, defense mechanisms, cryptography, secure protocols, and regulatory frameworks.",
       "questions": [
         "What topics are covered in CS542: Cybersecurity Principles?",
-        "What are the prerequisites for taking CS542: Cybersecurity Principles?"
+        "What are the prerequisites for CS542: Cybersecurity Principles?"
       ],
       "keywords": [
+        "Comprehensive survey",
         "cybersecurity threats",
         "defense mechanisms",
         "cryptography",
@@ -1228,11 +1195,11 @@
       }
     ],
     "enrichment": {
-      "summary": "CS590: Thesis Research is an independent research course where students work under faculty supervision to complete a thesis or dissertation. They define their own research problems, conduct investigations, and present their findings.",
+      "summary": "CS590: Thesis Research is an independent research course where students work under faculty supervision to complete a thesis or dissertation, defining their own problems, conducting investigations, and presenting their findings. It requires completion of required graduate coursework and advisor approval, and is worth 6 credit hours.",
       "questions": [
         "What does the CS590: Thesis Research course entail?",
-        "How long are the credit hours for CS590: Thesis Research?",
-        "What are the prerequisites for enrolling in CS590: Thesis Research?"
+        "What are the prerequisites for enrolling in CS590: Thesis Research?",
+        "How many credit hours is the CS590: Thesis Research course worth?"
       ],
       "keywords": [
         "Independent research",
@@ -1247,15 +1214,19 @@
       ],
       "related_words": [
         "research",
+        "supervision",
         "thesis",
         "dissertation",
-        "supervision",
-        "independent study",
-        "graduate coursework",
-        "advisor",
-        "findings"
+        "problems",
+        "investigations",
+        "findings",
+        "coursework",
+        "approval",
+        "credit"
       ],
-      "dropped_keywords": []
+      "dropped_keywords": [
+        "6 credit hours"
+      ]
     }
   },
   {
@@ -1274,29 +1245,29 @@
       }
     ],
     "enrichment": {
-      "summary": "CS560: Distributed Systems is a course that covers distributed computing architectures, synchronization, fault tolerance, distributed storage, and cloud computing. It is designed for graduate students and counts for 3 credit hours.",
+      "summary": "CS560: Distributed Systems focuses on distributed computing architectures, synchronization, fault tolerance, distributed storage, and cloud computing.",
       "questions": [
-        "What topics are covered in the CS560: Distributed Systems course?",
-        "Who can take the CS560: Distributed Systems course?",
-        "How many credit hours is the CS560: Distributed Systems course worth?"
+        "What topics are covered in CS560: Distributed Systems?",
+        "What are the prerequisites for CS560: Distributed Systems?",
+        "How many credit hours is CS560: Distributed Systems worth?"
       ],
       "keywords": [
-        "distributed computing architectures",
+        "Distributed computing architectures",
         "synchronization",
         "fault tolerance",
         "distributed storage",
-        "cloud computing",
-        "graduate standing"
+        "cloud computing"
       ],
       "related_words": [
-        "distributed systems",
-        "cloud computing",
-        "computing architectures",
-        "graduate courses",
-        "credit hours"
+        "distributed computing",
+        "architecture",
+        "synchronization",
+        "tolerance",
+        "storage",
+        "cloud"
       ],
       "dropped_keywords": [
-        "3 credit hours"
+        "Distributed Systems"
       ]
     }
   },
@@ -1319,7 +1290,7 @@
       "summary": "CS570 covers techniques in image processing, object detection, pattern recognition, and hardware acceleration for computer vision tasks.",
       "questions": [
         "What are the main topics covered in CS570?",
-        "What are the prerequisites for enrolling in CS570?",
+        "What are the prerequisites for CS570?",
         "How many credit hours is CS570 worth?"
       ],
       "keywords": [
@@ -1330,11 +1301,11 @@
         "computer vision tasks"
       ],
       "related_words": [
-        "computer vision",
-        "image analysis",
-        "machine learning for vision",
-        "pattern matching",
-        "digital signal processing"
+        "image processing",
+        "object detection",
+        "pattern recognition",
+        "hardware acceleration",
+        "computer vision"
       ],
       "dropped_keywords": []
     }
@@ -1355,30 +1326,38 @@
       }
     ],
     "enrichment": {
-      "summary": "CS580 covers rotating advanced topics in emerging areas like quantum computing, advanced machine learning, or ethical AI, with 3 credit hours.",
+      "summary": "CS580 covers rotating advanced topics in emerging areas like quantum computing, advanced machine learning, or ethical AI.",
       "questions": [
-        "What are the possible topics covered in CS580?",
-        "How many credit hours is CS580 worth?",
-        "Are there specific prerequisites for CS580?"
+        "What are the topics covered in CS580?",
+        "How many credit hours is CS580 worth?"
       ],
       "keywords": [
-        "rotating",
-        "advanced topics",
-        "emerging areas",
-        "quantum computing",
-        "advanced machine learning",
-        "ethical AI"
+        "Rotating",
+        "advanced",
+        "topics",
+        "emerging",
+        "areas",
+        "quantum",
+        "computing",
+        "machine",
+        "learning",
+        "ethical",
+        "AI"
       ],
       "related_words": [
+        "rotating",
+        "advanced",
         "topics",
-        "courses",
-        "credit",
-        "computer science",
-        "emerging technologies"
+        "emerging",
+        "areas",
+        "quantum",
+        "computing",
+        "machine",
+        "learning",
+        "ethical",
+        "AI"
       ],
-      "dropped_keywords": [
-        "3 credit hours"
-      ]
+      "dropped_keywords": []
     }
   },
   {
@@ -1403,8 +1382,8 @@
     "enrichment": {
       "summary": "Contact information for the Department of Computer Science at Cendara University includes an email address and a phone number.",
       "questions": [
-        "What is the contact information for the Department of Computer Science at Cendara University?",
-        "How can I reach out to the Department of Computer Science at Cendara University?"
+        "What is the email address for contacting the Department of Computer Science at Cendara University?",
+        "What is the phone number for contacting the Department of Computer Science at Cendara University?"
       ],
       "keywords": [
         "Department of Computer Science",
@@ -1415,9 +1394,9 @@
       "related_words": [
         "contact",
         "email",
-        "phone number",
-        "advising",
-        "university department"
+        "phone",
+        "Department of Computer Science",
+        "Cendara University"
       ],
       "dropped_keywords": []
     }

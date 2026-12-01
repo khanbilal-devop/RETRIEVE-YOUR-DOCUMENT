@@ -1,0 +1,76 @@
+Tue Dec  1 03:06:47 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 570.86.15              Driver Version: 570.86.15      CUDA Version: 12.8     |
+|-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  NVIDIA H200                    On  |   00000000:9B:00.0 Off |                    0 |
+| N/A   39C    P0             83W /  700W |       1MiB / 143771MiB |      0%      Default |
+|                                         |                        |             Disabled |
++-----------------------------------------+------------------------+----------------------+
+                                                                                         
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|  No running processes found                                                             |
++-----------------------------------------------------------------------------------------+
+162 files already done, 72 left
+Loading weights:   0%|          | 0/339 [00:00<?, ?it/s]Loading weights:  27%|██▋       | 93/339 [00:00<00:00, 910.06it/s]Loading weights:  63%|██████▎   | 212/339 [00:00<00:00, 1071.81it/s]Loading weights:  94%|█████████▍| 320/339 [00:00<00:00, 1074.67it/s]Loading weights: 100%|██████████| 339/339 [00:00<00:00, 1108.01it/s]
+saved Velvera Technologies / velvra_expanded_catalog.json | 32 chunks | 423s
+saved Velvera Technologies / warranty_and_service.json | 45 chunks | 664s
+saved Velvera Technologies / watch_usage_guide.json | 64 chunks | 773s
+saved ZX Bank / (upi) - zx bank asia.json | 71 chunks | 910s
+saved ZX Bank / about zx bank ltd.json | 82 chunks | 941s
+saved ZX Bank / agra branch network overview.json | 88 chunks | 974s
+saved ZX Bank / agriculture loan.json | 97 chunks | 1016s
+saved ZX Bank / ahmedabad branch network.json | 104 chunks | 1035s
+saved ZX Bank / apply for a cheque book.json | 112 chunks | 1057s
+saved ZX Bank / ask zia - your 24:7 banking assistant.json | 121 chunks | 1110s
+saved ZX Bank / atm locations at major hospitals.json | 142 chunks | 1207s
+saved ZX Bank / atm locations at major movie theaters.json | 162 chunks | 1351s
+saved ZX Bank / atm locations at major petrol pumps.json | 184 chunks | 1671s
+saved ZX Bank / atm locations at major shopping malls.json | 205 chunks | 1847s
+saved ZX Bank / atm locations at tech parks in major indian cities.json | 227 chunks | 2013s
+saved ZX Bank / atm locations in sri lanka.json | 239 chunks | 2038s
+saved ZX Bank / atms at famous restaurants.json | 261 chunks | 2330s
+saved ZX Bank / atms at major colleges & universities.json | 282 chunks | 2417s
+saved ZX Bank / atms at railway stations and airports.json | 304 chunks | 2467s
+saved ZX Bank / awards & recognitions.json | 311 chunks | 2504s
+saved ZX Bank / bangalore branch network.json | 317 chunks | 2660s
+saved ZX Bank / bangladesh atm locations.json | 319 chunks | 2667s
+saved ZX Bank / bangladesh branch network.json | 325 chunks | 2692s
+saved ZX Bank / bank atms in bhutan.json | 329 chunks | 2701s
+saved ZX Bank / bank branches in patna.json | 335 chunks | 2723s
+saved ZX Bank / beach road atms list (major indian cities).json | 340 chunks | 2736s
+saved ZX Bank / bill payments.json | 348 chunks | 2759s
+saved ZX Bank / branch network in bhopal.json | 354 chunks | 2778s
+saved ZX Bank / branch network in bhutan.json | 360 chunks | 2796s
+saved ZX Bank / branch network in delhi.json | 366 chunks | 3068s
+saved ZX Bank / branch network in indore.json | 372 chunks | 3086s
+saved ZX Bank / branch network in nepal.json | 378 chunks | 3110s
+saved ZX Bank / branches in kolkata.json | 384 chunks | 3129s
+saved ZX Bank / branches in nagpur.json | 390 chunks | 3148s
+saved ZX Bank / cross-border payments.json | 397 chunks | 3165s
+saved ZX Bank / current account overview.json | 406 chunks | 3192s
+saved ZX Bank / fraud transaction.json | 413 chunks | 3210s
+saved ZX Bank / health insurance.json | 424 chunks | 3237s
+saved ZX Bank / hyderabad branch network.json | 430 chunks | 3267s
+saved ZX Bank / jaipur branch network.json | 436 chunks | 3285s
+saved ZX Bank / kanpur branch network.json | 442 chunks | 3303s
+saved ZX Bank / lucknow branch network.json | 448 chunks | 3327s
+saved ZX Bank / nepal atm locations.json | 459 chunks | 3350s
+saved ZX Bank / netbanking guide.json | 467 chunks | 3375s
+saved ZX Bank / network in chennai.json | 473 chunks | 3393s
+saved ZX Bank / network in coimbatore.json | 479 chunks | 3412s
+saved ZX Bank / network in ludhiana.json | 485 chunks | 3432s
+saved ZX Bank / network in mumbai.json | 492 chunks | 3459s
+saved ZX Bank / open a locker.json | 501 chunks | 3480s
+saved ZX Bank / personal loan information.json | 510 chunks | 3508s
+saved ZX Bank / personal relationship manager assistant program.json | 518 chunks | 3526s
+saved ZX Bank / pune branch network.json | 524 chunks | 3548s
+saved ZX Bank / safety features.json | 535 chunks | 3569s
+slurmstepd: error: *** JOB 12271131 ON d4052 CANCELLED AT 2026-12-01T04:07:03 DUE TO TIME LIMIT ***

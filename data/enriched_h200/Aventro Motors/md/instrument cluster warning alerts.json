@@ -15,28 +15,28 @@
       }
     ],
     "enrichment": {
-      "summary": "The instrument cluster in Aventro Motors vehicles displays various symbols and indicator lights to inform the driver about the status of different vehicle systems, indicating performance, potential malfunctions, or urgent warnings.",
+      "summary": "The instrument cluster in Aventro Motors vehicles informs the driver about the status of various vehicle systems through symbols or indicator lights, which provide information on system performance, potential malfunctions, or urgent warnings.",
       "questions": [
         "What is the purpose of the instrument cluster in Aventro Motors vehicles?",
-        "What types of information do the symbols or indicator lights provide?",
-        "What should drivers do if they see a red warning light?"
+        "What kind of information do the symbols or indicator lights provide?"
       ],
       "keywords": [
         "instrument cluster",
         "Aventro Motors vehicles",
-        "vehicle systems",
-        "performance",
+        "system performance",
         "malfunctions",
         "urgent warnings"
       ],
       "related_words": [
         "vehicle systems",
-        "warning lights",
-        "driver information",
-        "vehicle performance",
-        "malfunction indicators"
+        "driver",
+        "status",
+        "performance",
+        "malfunction",
+        "warnings"
       ],
       "dropped_keywords": [
+        "symbols",
         "indicator lights"
       ]
     }
@@ -59,11 +59,9 @@
     "enrichment": {
       "summary": "A list of common warning alerts for Aventro Motors cars and their meanings is provided.",
       "questions": [
-        "What is the meaning of the Engine Warning Light?",
-        "What does the Battery Warning Light indicate?",
-        "What does the Oil Pressure Warning Light mean?",
-        "What does the Brake System Warning Light signify?",
-        "What does the Airbag Warning Light indicate?"
+        "What is the list about?",
+        "Where can I find the meanings of the warning alerts?",
+        "What kind of alerts are listed?"
       ],
       "keywords": [
         "common warning alerts",
@@ -71,9 +69,9 @@
         "meanings"
       ],
       "related_words": [
-        "vehicle warning lights",
-        "car warning symbols",
-        "automotive diagnostics"
+        "warning alerts",
+        "Aventro Motors",
+        "meanings"
       ],
       "dropped_keywords": []
     }
@@ -94,30 +92,24 @@
       }
     ],
     "enrichment": {
-      "summary": "The Engine Warning Light (Check Engine) indicates an issue with the engine or emissions control system and requires immediate diagnosis.",
+      "summary": "The Engine Warning Light indicates an issue with the engine or emissions control system and requires prompt diagnosis.",
       "questions": [
-        "What does the Engine Warning Light (Check Engine) signify?",
-        "What should be done when the Engine Warning Light comes on?",
-        "Is the Engine Warning Light a red or yellow/amber light?",
-        "How urgent is the situation when the Engine Warning Light appears?",
-        "What system is potentially affected by the Engine Warning Light?"
+        "What does the Engine Warning Light indicate?",
+        "What should be done when the Engine Warning Light comes on?"
       ],
       "keywords": [
-        "problem",
         "engine",
         "emissions control system",
         "immediate diagnosis"
       ],
       "related_words": [
-        "engine trouble",
-        "emissions issue",
-        "vehicle diagnostics",
-        "mechanical problem",
-        "urgent repair"
+        "engine",
+        "emissions",
+        "diagnosis",
+        "warning light"
       ],
       "dropped_keywords": [
-        "Engine Warning Light",
-        "Check Engine"
+        "Engine Warning Light"
       ]
     }
   },
@@ -137,30 +129,26 @@
       }
     ],
     "enrichment": {
-      "summary": "The battery warning light indicates that the battery is not charging correctly, which can be due to alternator failure, battery problems, or wiring issues.",
+      "summary": "The battery warning light indicates that the battery is not charging properly, which could be due to alternator failure, battery issues, or wiring problems.",
       "questions": [
         "What does the battery warning light mean?",
-        "Why might the battery not be charging properly?",
-        "What are some possible causes of the battery warning light?",
-        "Can wiring problems cause the battery warning light to come on?",
-        "Is alternator failure one of the reasons for the battery warning light?"
+        "What could cause the battery to not charge properly?"
       ],
       "keywords": [
+        "battery",
         "not charging properly",
         "alternator failure",
         "battery issues",
         "wiring problems"
       ],
       "related_words": [
+        "battery",
         "charging",
         "alternator",
-        "battery",
         "wiring",
-        "vehicle system"
+        "failure"
       ],
-      "dropped_keywords": [
-        "battery warning light"
-      ]
+      "dropped_keywords": []
     }
   },
   {
@@ -179,28 +167,25 @@
       }
     ],
     "enrichment": {
-      "summary": "The oil pressure warning light indicates low oil pressure, and the driver should stop the engine and check the oil levels immediately to prevent engine damage.",
+      "summary": "The oil pressure warning light indicates low oil pressure and requires stopping the engine and checking the oil levels to prevent engine damage.",
       "questions": [
         "What does the oil pressure warning light mean?",
-        "What should the driver do if the oil pressure warning light comes on?",
-        "How can stopping the engine and checking oil levels help prevent engine damage?"
+        "What should you do if the oil pressure warning light comes on?",
+        "How can you prevent engine damage when the oil pressure warning light is on?"
       ],
       "keywords": [
-        "low oil pressure",
-        "stop the engine",
-        "check oil levels",
-        "engine damage"
+        "Low oil pressure",
+        "Stop the engine",
+        "Check oil levels",
+        "Avoid engine damage"
       ],
       "related_words": [
         "oil pressure",
-        "engine damage prevention",
-        "vehicle maintenance",
-        "check engine oil",
-        "automotive troubleshooting"
+        "engine damage",
+        "check oil",
+        "stop engine"
       ],
-      "dropped_keywords": [
-        "oil pressure warning light"
-      ]
+      "dropped_keywords": []
     }
   },
   {
@@ -219,10 +204,10 @@
       }
     ],
     "enrichment": {
-      "summary": "The brake system warning light indicates potential issues like low brake fluid, worn brake pads, or an engaged handbrake.",
+      "summary": "The brake system warning light indicates possible issues like low brake fluid, worn brake pads, or an engaged handbrake.",
       "questions": [
-        "What does the brake system warning light signify?",
-        "What are some possible causes for the brake system warning light to come on?"
+        "What does the brake system warning light mean?",
+        "What are the possible issues indicated by the brake system warning light?"
       ],
       "keywords": [
         "Possible issues",
@@ -231,11 +216,11 @@
         "handbrake engaged"
       ],
       "related_words": [
-        "brake fluid",
-        "brake pads",
-        "handbrake",
         "brake system",
-        "warning light"
+        "warning light",
+        "fluid",
+        "brake pads",
+        "handbrake"
       ],
       "dropped_keywords": []
     }
@@ -256,27 +241,23 @@
       }
     ],
     "enrichment": {
-      "summary": "The ABS warning light indicates a problem with the Anti-lock Braking System, where normal brakes can still work but ABS will not.",
+      "summary": "The ABS warning light indicates a malfunction in the Anti-lock Braking System, where normal brakes may still work but ABS will not.",
       "questions": [
-        "What does the ABS warning light mean?",
-        "Can the brakes still work if the ABS warning light is on?",
-        "What is the Anti-lock Braking System (ABS)?"
+        "What does the ABS warning light indicate?",
+        "Can the normal brakes still work if the ABS system malfunctions?",
+        "What is the ABS warning light symbol?"
       ],
       "keywords": [
         "Anti-lock Braking System",
-        "malfunction",
-        "normal brakes",
-        "ABS will not"
+        "malfunction"
       ],
       "related_words": [
         "brakes",
-        "vehicle safety",
-        "warning light",
-        "anti-lock braking",
-        "system malfunction"
+        "ABS",
+        "malfunction"
       ],
       "dropped_keywords": [
-        "ABS warning light"
+        "ABS Warning Light"
       ]
     }
   },
@@ -296,7 +277,7 @@
       }
     ],
     "enrichment": {
-      "summary": "The airbag warning light indicates a potential issue with the airbag system, which could result in airbags failing to deploy during a collision.",
+      "summary": "The airbag warning light indicates a potential issue with the airbag system, which could prevent airbags from deploying during a collision.",
       "questions": [
         "What does the airbag warning light mean?",
         "Can the airbags still deploy if the warning light is on?"
@@ -307,10 +288,9 @@
       ],
       "related_words": [
         "airbag",
-        "safety",
         "collision",
         "deploy",
-        "vehicle system"
+        "warning light"
       ],
       "dropped_keywords": [
         "airbag warning light"
@@ -345,10 +325,9 @@
       ],
       "related_words": [
         "overheating",
-        "coolant levels",
-        "safety",
-        "vehicle stop",
-        "check"
+        "coolant",
+        "vehicle",
+        "safety"
       ],
       "dropped_keywords": [
         "Coolant Temperature Warning Light"
@@ -371,10 +350,13 @@
       }
     ],
     "enrichment": {
-      "summary": "The transmission warning light indicates a transmission malfunction, which could be due to overheating or a system fault, and requires immediate attention.",
+      "summary": "The transmission warning light indicates a transmission malfunction, possible overheating, or system fault, requiring immediate attention.",
       "questions": [
         "What does the transmission warning light mean?",
-        "Why is immediate attention required when the transmission warning light comes on?"
+        "Why is immediate attention required for the transmission warning light?",
+        "What are the possible causes for the transmission warning light?",
+        "What should a driver do when they see the transmission warning light?",
+        "How urgent is the situation when the transmission warning light comes on?"
       ],
       "keywords": [
         "transmission malfunction",
@@ -383,11 +365,11 @@
         "immediate attention"
       ],
       "related_words": [
-        "transmission issue",
-        "vehicle malfunction",
-        "urgent attention",
-        "engine overheating",
-        "mechanical problem"
+        "transmission",
+        "malfunction",
+        "overheating",
+        "system",
+        "attention"
       ],
       "dropped_keywords": [
         "Transmission Warning Light"
@@ -410,7 +392,7 @@
       }
     ],
     "enrichment": {
-      "summary": "The Tire Pressure Monitoring System (TPMS) light indicates that one or more tires have low pressure or there is a sensor malfunction.",
+      "summary": "The TPMS light indicates that one or more tires have low pressure or there is a sensor malfunction.",
       "questions": [
         "What does the TPMS light mean?",
         "Why might the TPMS light come on?",
@@ -423,11 +405,10 @@
         "sensor malfunction"
       ],
       "related_words": [
-        "tire pressure",
+        "tire",
+        "pressure",
         "sensor",
-        "malfunction",
-        "warning light",
-        "vehicle system"
+        "malfunction"
       ],
       "dropped_keywords": [
         "Tire Pressure Monitoring System",
@@ -451,21 +432,22 @@
       }
     ],
     "enrichment": {
-      "summary": "The Traction Control Warning Light indicates that the traction control system is active or there is an issue with the system.",
+      "summary": "The Traction Control Warning Light indicates that the traction control system is active or there is an issue with it.",
       "questions": [
-        "What does the Traction Control Warning Light signify?",
-        "When should the Traction Control Warning Light be checked?",
-        "What actions should be taken if the Traction Control Warning Light is on?"
+        "What does the Traction Control Warning Light mean?",
+        "When would the Traction Control Warning Light be on?",
+        "Is the Traction Control Warning Light a red or yellow light?"
       ],
       "keywords": [
-        "traction control system",
-        "system fault"
+        "traction control system"
       ],
       "related_words": [
-        "traction control",
-        "vehicle system",
-        "warning light",
-        "system malfunction"
+        "traction",
+        "control",
+        "warning",
+        "light",
+        "system",
+        "fault"
       ],
       "dropped_keywords": [
         "Traction Control Warning Light"
@@ -491,7 +473,7 @@
       "summary": "The ESP/BAS warning light indicates a problem with the Electronic Stability Program or Brake Assist System.",
       "questions": [
         "What does the ESP/BAS warning light mean?",
-        "Which systems are indicated by the ESP/BAS warning light?"
+        "Which systems are affected by the ESP/BAS warning light?"
       ],
       "keywords": [
         "ESP/BAS",
@@ -499,9 +481,9 @@
         "Brake Assist System"
       ],
       "related_words": [
-        "warning light",
-        "vehicle systems",
-        "Aventro Motors"
+        "Electronic Stability Program",
+        "Brake Assist System",
+        "warning light"
       ],
       "dropped_keywords": []
     }
@@ -532,9 +514,10 @@
         "steering may feel heavy"
       ],
       "related_words": [
-        "steering issue",
-        "heavy steering",
-        "power steering failure"
+        "power steering",
+        "malfunction",
+        "steering",
+        "heavy"
       ],
       "dropped_keywords": [
         "power steering warning light"
@@ -557,23 +540,24 @@
       }
     ],
     "enrichment": {
-      "summary": "The fuel level warning light indicates that the fuel level is low and suggests refueling soon.",
+      "summary": "The fuel level warning light indicates a low fuel level and requires refueling soon.",
       "questions": [
         "What does the fuel level warning light mean?",
         "When should I refill my car according to the fuel level warning light?"
       ],
       "keywords": [
+        "Low fuel level",
         "refuel soon"
       ],
       "related_words": [
-        "low fuel",
-        "fill up",
-        "gasoline",
-        "petrol",
-        "tank empty"
+        "fuel",
+        "warning",
+        "level",
+        "refill",
+        "soon"
       ],
       "dropped_keywords": [
-        "fuel level warning light"
+        "Fuel Level Warning Light"
       ]
     }
   },
@@ -595,7 +579,7 @@
     "enrichment": {
       "summary": "The Glow Plug Warning Light (Diesel) indicates either the pre-heating of the diesel engine or a problem with the glow plug system.",
       "questions": [
-        "What does the Glow Plug Warning Light (Diesel) signify?",
+        "What does the Glow Plug Warning Light (Diesel) indicate?",
         "Is the Glow Plug Warning Light (Diesel) related to engine pre-heating?",
         "Can the Glow Plug Warning Light (Diesel) indicate a fault in the glow plug system?"
       ],
@@ -607,9 +591,7 @@
       "related_words": [
         "diesel engine",
         "glow plugs",
-        "engine pre-heating",
-        "vehicle warning",
-        "engine malfunction"
+        "engine pre-heating"
       ],
       "dropped_keywords": [
         "Glow Plug Warning Light"
@@ -635,19 +617,20 @@
       "summary": "The Hybrid/Electric System Warning Light indicates a malfunction in the hybrid or electric powertrain and requires service.",
       "questions": [
         "What does the Hybrid/Electric System Warning Light mean?",
-        "When should the Hybrid/Electric System Warning Light be addressed?"
+        "What action is required when the Hybrid/Electric System Warning Light is on?"
       ],
       "keywords": [
         "Hybrid/EV Symbol",
         "malfunction",
         "hybrid or electric powertrain",
-        "service required"
+        "Service required"
       ],
       "related_words": [
-        "hybrid car warning",
-        "electric vehicle alert",
-        "powertrain issue",
-        "service needed"
+        "hybrid",
+        "electric",
+        "powertrain",
+        "malfunction",
+        "service"
       ],
       "dropped_keywords": []
     }
@@ -668,24 +651,24 @@
       }
     ],
     "enrichment": {
-      "summary": "The service reminder light, represented by a spanner/wrench symbol, indicates that regular maintenance is needed for the vehicle.",
+      "summary": "The service reminder light, represented by a spanner/wrench symbol, indicates that regular maintenance is needed.",
       "questions": [
-        "What does the spanner/wrench symbol mean in the instrument cluster?",
-        "When does the service reminder light appear in the instrument cluster?"
+        "What does the spanner/wrench symbol mean?",
+        "When does the service reminder light appear?",
+        "What action should be taken when the service reminder light is on?"
       ],
       "keywords": [
         "Spanner/Wrench symbol",
         "regular maintenance"
       ],
       "related_words": [
-        "maintenance reminder",
-        "vehicle service",
+        "service reminder",
+        "maintenance",
         "spanner",
-        "wrench"
+        "wrench",
+        "vehicle"
       ],
-      "dropped_keywords": [
-        "service reminder light"
-      ]
+      "dropped_keywords": []
     }
   },
   {
@@ -704,21 +687,19 @@
       }
     ],
     "enrichment": {
-      "summary": "The Seatbelt Reminder Light indicates that either the driver or passenger seatbelt is not fastened, depending on the sensor used.",
+      "summary": "The Seatbelt Reminder Light indicates that either the driver or passenger seatbelt is not fastened, depending on the sensor.",
       "questions": [
         "What does the Seatbelt Reminder Light mean?",
-        "Who does the Seatbelt Reminder Light refer to (driver or passenger)?",
-        "How does the Seatbelt Reminder Light determine whether the driver or passenger seatbelt is not fastened?"
+        "Who is the Seatbelt Reminder Light indicating the seatbelt is not fastened for?"
       ],
       "keywords": [
         "Driver or passenger",
-        "not fastened"
+        "depending on sensor"
       ],
       "related_words": [
         "seatbelt",
-        "safety",
-        "warning light",
-        "sensor"
+        "sensor",
+        "reminder"
       ],
       "dropped_keywords": [
         "Seatbelt Reminder Light"
@@ -741,23 +722,21 @@
       }
     ],
     "enrichment": {
-      "summary": "The Door Ajar Warning Light indicates that one or more doors in the vehicle are not fully closed.",
+      "summary": "The Door Ajar Warning Light indicates that one or more doors are not fully closed.",
       "questions": [
         "What does the Door Ajar Warning Light mean?",
         "How many doors can be open when the Door Ajar Warning Light is on?"
       ],
       "keywords": [
         "Car with Doors Open",
-        "not fully closed"
+        "one or more doors are not fully closed"
       ],
       "related_words": [
         "doors",
-        "open",
-        "vehicle"
+        "not fully closed",
+        "warning light"
       ],
-      "dropped_keywords": [
-        "Door Ajar Warning Light"
-      ]
+      "dropped_keywords": []
     }
   },
   {
@@ -776,21 +755,18 @@
       }
     ],
     "enrichment": {
-      "summary": "The Washer Fluid Warning Light indicates that the windshield washer fluid level is low.",
+      "summary": "The Washer Fluid Warning Light indicates that the windshield washer fluid is low.",
       "questions": [
         "What does the Washer Fluid Warning Light mean?",
         "Why is the Washer Fluid Warning Light important?"
       ],
       "keywords": [
-        "windshield washer fluid",
-        "low"
+        "windshield washer fluid"
       ],
       "related_words": [
         "washer fluid",
-        "windshield wiper fluid",
-        "low level",
-        "indicator light",
-        "vehicle warning"
+        "windshield",
+        "low"
       ],
       "dropped_keywords": [
         "Washer Fluid Warning Light"
@@ -817,7 +793,7 @@
       "questions": [
         "What does the high beam indicator mean?",
         "Is the high beam indicator a warning?",
-        "What color is the high beam indicator?"
+        "What type of information does the high beam indicator provide?"
       ],
       "keywords": [
         "high beam headlights",
@@ -828,8 +804,7 @@
         "headlights",
         "indicator",
         "information",
-        "warning",
-        "high beams"
+        "warning"
       ],
       "dropped_keywords": [
         "high beam indicator"
@@ -852,21 +827,20 @@
       }
     ],
     "enrichment": {
-      "summary": "Red warning lights require immediate attention and should be checked by a dealer or the owner's manual, while yellow/amber lights indicate caution and need to be checked soon. Hybrid/electric models have specific alerts related to battery, charging, and electric drive functions.",
+      "summary": "Red warning lights require immediate attention by stopping the vehicle safely and consulting a dealer or the owner's manual, while yellow/amber lights indicate caution and need for prompt checking. Hybrid/electric models have specific alerts related to battery, charging, and electric drive functions.",
       "questions": [
         "What should be done if a red warning light appears?",
         "What do yellow/amber lights indicate?",
-        "What kind of alerts do hybrid/electric models have?"
+        "What specific alerts do hybrid/electric models have?"
       ],
       "keywords": [
         "red warning light",
         "stop the vehicle",
         "safe location",
-        "consult",
-        "Aventro Motors dealer",
+        "consult your Aventro Motors dealer",
         "owner's manual",
         "yellow/amber lights",
-        "caution",
+        "indicate caution",
         "check the system soon",
         "hybrid/electric models",
         "specific alerts",
@@ -875,11 +849,12 @@
         "electric drive functions"
       ],
       "related_words": [
-        "vehicle warning lights",
-        "automotive safety",
-        "car diagnostics",
-        "vehicle maintenance",
-        "electric car alerts"
+        "warning light",
+        "vehicle",
+        "safety",
+        "service",
+        "electric",
+        "hybrid"
       ],
       "dropped_keywords": []
     }
@@ -900,11 +875,11 @@
       }
     ],
     "enrichment": {
-      "summary": "The chunk provides contact information for assistance related to vehicle issues.",
+      "summary": "The contact information for Aventro Service Centers and support is provided.",
       "questions": [
-        "What should I do if I encounter a red warning light?",
-        "How can I get help with my vehicle?",
-        "What is the phone number to call for support?"
+        "What should I do if I need assistance?",
+        "How can I get help with my Aventro vehicle?",
+        "Where can I go for service if I encounter issues?"
       ],
       "keywords": [
         "Aventro Service Center",
@@ -915,8 +890,8 @@
         "service center",
         "support",
         "contact",
-        "phone number",
-        "vehicle issues"
+        "nearest",
+        "call"
       ],
       "dropped_keywords": []
     }

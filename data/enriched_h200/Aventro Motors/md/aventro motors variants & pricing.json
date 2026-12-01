@@ -15,25 +15,24 @@
       }
     ],
     "enrichment": {
-      "summary": "Aventro Motors' head office is located at Aventro Tower, Sector 18, Gurgaon, Haryana, with contact details including a phone number and email address.",
+      "summary": "Aventro Motors' head office is located at Aventro Tower, Sector 18, Gurgaon, Haryana, with the postal code 122018. The contact number is +91 124 1234567 and the email is info@aventromotors.com.",
       "questions": [
-        "What is the contact information for Aventro Motors?",
+        "What is the contact number of Aventro Motors?",
+        "What is the email address of Aventro Motors?",
         "Where is Aventro Motors' head office located?"
       ],
       "keywords": [
-        "Head Office",
         "Aventro Tower",
         "Sector 18",
         "Gurgaon",
         "Haryana",
+        "122018",
         "+91 124 1234567",
         "info@aventromotors.com"
       ],
       "related_words": [
-        "contact information",
-        "headquarters",
-        "address",
-        "phone number",
+        "head office",
+        "contact",
         "email"
       ],
       "dropped_keywords": []
@@ -55,7 +54,7 @@
       }
     ],
     "enrichment": {
-      "summary": "Aventro Motors provides a diverse selection of 20 car models, each offered in various types of fuel (Petrol, Diesel, Electric, Hybrid) and trim levels (Base, X, ZX).",
+      "summary": "Aventro Motors provides a variety of 20 car models, each offered in different fuel types (Petrol, Diesel, Electric, Hybrid) and trim levels (Base, X, ZX).",
       "questions": [
         "How many car models does Aventro Motors offer?",
         "What types of fuel are available for Aventro Motors' car models?",
@@ -64,22 +63,22 @@
       "keywords": [
         "Aventro Motors",
         "20 models",
-        "variants",
+        "multiple variants",
         "Petrol",
         "Diesel",
         "Electric",
         "Hybrid",
-        "trims",
         "Base",
         "X",
         "ZX"
       ],
       "related_words": [
-        "car models",
+        "models",
+        "variants",
+        "trims",
         "fuel types",
-        "trim levels",
-        "automobiles",
-        "vehicle options"
+        "car models",
+        "trim levels"
       ],
       "dropped_keywords": []
     }
@@ -100,19 +99,19 @@
       }
     ],
     "enrichment": {
-      "summary": "The Aero hatchback by Aventro Motors is available in various fuel types and trims, with prices ranging from 6.5 lakh for the base petrol trim to 14.5 lakh for the ZX electric trim.",
+      "summary": "The Aero hatchback by Aventro Motors is available in various variants and trims, with prices ranging from 6.5 lakh for the base petrol trim to 14.5 lakh for the ZX electric trim.",
       "questions": [
         "What are the prices for the different trims of the Aero hatchback?",
-        "How much does the base petrol trim of the Aero hatchback cost?",
+        "How much does the base petrol version of the Aero hatchback cost?",
         "What is the price difference between the base and X trims for the Aero hatchback?",
-        "What is the most expensive trim of the Aero hatchback and how much does it cost?",
-        "Which fuel type has the highest-priced trim in the Aero hatchback lineup?"
+        "What is the most expensive trim of the Aero hatchback and which variant is it?",
+        "What is the price of the ZX trim for the electric variant of the Aero hatchback?"
       ],
       "keywords": [
-        "base",
+        "Petrol",
+        "Base",
         "X",
         "ZX",
-        "Petrol",
         "Diesel",
         "Electric",
         "Hybrid",
@@ -120,15 +119,19 @@
         "Lakh"
       ],
       "related_words": [
-        "car model",
-        "trim levels",
-        "fuel types",
-        "pricing",
-        "automobiles"
+        "Aero",
+        "Petrol",
+        "Base",
+        "X",
+        "ZX",
+        "Diesel",
+        "Electric",
+        "Hybrid",
+        "Price",
+        "Lakh"
       ],
       "dropped_keywords": [
-        "Aero",
-        "hatchback"
+        "Aero"
       ]
     }
   },
@@ -148,35 +151,38 @@
       }
     ],
     "enrichment": {
-      "summary": "The Bolt Sedan by Aventro Motors is available in various fuel types and trims, with prices ranging from 8.2 lakh for the base petrol variant to 16.2 lakh for the ZX electric trim.",
+      "summary": "The Bolt Sedan by Aventro Motors is available in various variants and trims, each with its own price ranging from 8.2 lakh to 16.2 lakh.",
       "questions": [
-        "What are the prices of the different trims for the Bolt Sedan?",
-        "How much does the base petrol variant of the Bolt Sedan cost?",
-        "What is the price difference between the base and ZX trims for the Bolt Sedan?",
-        "Which is the most expensive trim for the Bolt Sedan and how much does it cost?",
-        "What is the price of the ZX hybrid trim for the Bolt Sedan?"
+        "What are the prices of the different trims for the Petrol variant of the Bolt Sedan?",
+        "How much does the Base trim of the Diesel variant of the Bolt Sedan cost?",
+        "What is the price difference between the Base and ZX trims of the Electric variant of the Bolt Sedan?",
+        "What is the price of the ZX trim for the Hybrid variant of the Bolt Sedan?",
+        "What is the price range for the Bolt Sedan in different variants?"
       ],
       "keywords": [
         "Petrol",
-        "Diesel",
-        "Electric",
-        "Hybrid",
         "Base",
+        "8.2",
         "X",
+        "8.7",
         "ZX",
-        "Price",
-        "Lakh"
+        "9.2",
+        "Diesel",
+        "10.2",
+        "Electric",
+        "15.2",
+        "Hybrid",
+        "11.7"
       ],
       "related_words": [
-        "car models",
-        "pricing",
-        "variants",
-        "Aventro Motors",
-        "sedan"
+        "Bolt",
+        "Sedan",
+        "Price",
+        "Lakh",
+        "Variant",
+        "Trim"
       ],
-      "dropped_keywords": [
-        "Bolt Sedan"
-      ]
+      "dropped_keywords": []
     }
   },
   {
@@ -195,13 +201,13 @@
       }
     ],
     "enrichment": {
-      "summary": "The Zoom SUV by Aventro Motors is available in various fuel types and trims, with prices ranging from 12.0 to 20.0 lakhs.",
+      "summary": "The Zoom SUV from Aventro Motors is available in various variants and trims, with prices ranging from 12.0 to 20.0 lakhs.",
       "questions": [
-        "What are the prices for the different trims of the Zoom SUV?",
+        "What are the prices of the Zoom SUV in different variants?",
         "How much does the base petrol version of the Zoom SUV cost?",
-        "What is the price difference between the X and ZX trims of the Zoom SUV?",
-        "Which is the most expensive trim of the Zoom SUV and how much does it cost?",
-        "What is the price of the diesel ZX trim of the Zoom SUV?"
+        "What is the price difference between the X trim and the Base trim for the Zoom SUV?",
+        "Which is the most expensive variant of the Zoom SUV?",
+        "What is the price of the ZX trim for the diesel version of the Zoom SUV?"
       ],
       "keywords": [
         "Petrol",
@@ -215,11 +221,17 @@
         "Lakh"
       ],
       "related_words": [
-        "car model",
-        "trim options",
-        "fuel types",
-        "pricing",
-        "automobile"
+        "Zoom",
+        "SUV",
+        "Petrol",
+        "Diesel",
+        "Electric",
+        "Hybrid",
+        "Base",
+        "X",
+        "ZX",
+        "Price",
+        "Lakh"
       ],
       "dropped_keywords": [
         "Zoom",
@@ -247,31 +259,25 @@
       "questions": [
         "What are the prices for the different trims of the Nova hatchback?",
         "How much does the base petrol trim of the Nova hatchback cost?",
-        "What is the price difference between the base and X trims for the Nova hatchback?",
-        "What is the most expensive trim of the Nova hatchback and how much does it cost?",
-        "Which fuel type has the cheapest base trim for the Nova hatchback?"
+        "What is the price of the ZX electric trim of the Nova hatchback?"
       ],
       "keywords": [
         "Petrol",
-        "Diesel",
-        "Electric",
-        "Hybrid",
         "Base",
-        "X",
+        "6.3",
+        "Diesel",
         "ZX",
-        "Price",
-        "Lakh"
+        "Electric",
+        "13.3"
       ],
       "related_words": [
-        "car model",
-        "trim options",
-        "fuel types",
-        "pricing",
-        "automobile"
+        "hatchback",
+        "trim",
+        "price",
+        "lakh"
       ],
       "dropped_keywords": [
-        "Nova",
-        "hatchback"
+        "Nova"
       ]
     }
   },
@@ -291,31 +297,34 @@
       }
     ],
     "enrichment": {
-      "summary": "The Swift Sedan by Aventro Motors is available in various fuel types and trims, with prices ranging from 7.6 lakh for the base petrol trim to 15.6 lakh for the ZX electric trim.",
+      "summary": "The Swift Sedan by Aventro Motors is available in various variants including Petrol, Diesel, Electric, and Hybrid, with prices ranging from 7.6 to 15.6 lakhs.",
       "questions": [
-        "What are the prices for the different trims of the Swift Sedan?",
-        "How much does the base petrol trim of the Swift Sedan cost?",
-        "What is the price of the ZX electric trim of the Swift Sedan?"
+        "What are the prices for the Petrol, Diesel, Electric, and Hybrid variants of the Swift Sedan?",
+        "How much does the base variant of the Swift Sedan cost?",
+        "What is the price difference between the base and X trim for the Swift Sedan?",
+        "What is the price of the ZX trim for the Swift Sedan?",
+        "What is the price of the Electric ZX trim for the Swift Sedan?"
       ],
       "keywords": [
-        "petrol",
+        "Petrol",
         "Diesel",
         "Electric",
-        "Hybrid"
+        "Hybrid",
+        "Base",
+        "X",
+        "ZX",
+        "Price",
+        "Lakh"
       ],
       "related_words": [
-        "car models",
-        "trim options",
-        "fuel types",
-        "pricing details",
-        "automobile variants"
+        "Swift",
+        "Sedan",
+        "variants",
+        "trim",
+        "price",
+        "Lakh"
       ],
-      "dropped_keywords": [
-        "Swift Sedan",
-        "base petrol trim",
-        "ZX electric trim",
-        "prices"
-      ]
+      "dropped_keywords": []
     }
   },
   {
@@ -334,29 +343,41 @@
       }
     ],
     "enrichment": {
-      "summary": "The Glory SUV by Aventro Motors is available in various fuel types and trims, with prices ranging from 13.5 lakh for the base petrol trim to 21.5 lakh for the ZX electric trim.",
+      "summary": "The Glory SUV from Aventro Motors is available in various variants and trims, with prices ranging from 13.5 lakh for the base petrol version to 21.5 lakh for the ZX electric trim.",
       "questions": [
-        "What are the prices for the Glory SUV in different trims?",
+        "What are the prices for the Glory SUV in different variants?",
         "How much does the base petrol version of the Glory SUV cost?",
-        "What is the price difference between the base and ZX trims for the Glory SUV?",
-        "Which is the most expensive trim for the Glory SUV and what is its price?",
-        "What is the price of the diesel ZX trim for the Glory SUV?"
+        "What is the price of the ZX electric trim for the Glory SUV?",
+        "What is the price difference between the petrol and diesel versions of the Glory SUV?",
+        "What is the price of the ZX hybrid trim for the Glory SUV?"
       ],
-      "keywords": [],
+      "keywords": [
+        "Petrol",
+        "Diesel",
+        "Electric",
+        "Hybrid",
+        "Base",
+        "X",
+        "ZX",
+        "Price",
+        "Lakh"
+      ],
       "related_words": [
+        "Glory",
+        "SUV",
         "petrol",
         "diesel",
         "electric",
         "hybrid",
-        "trim",
-        "price"
+        "base",
+        "X",
+        "ZX",
+        "Price",
+        "Lakh"
       ],
       "dropped_keywords": [
-        "Glory SUV",
-        "base petrol",
-        "ZX electric",
-        "13.5 lakh",
-        "21.5 lakh"
+        "Glory",
+        "SUV"
       ]
     }
   },
@@ -376,31 +397,35 @@
       }
     ],
     "enrichment": {
-      "summary": "The Storm SUV by Aventro Motors is available in various variants including Petrol, Diesel, Electric, and Hybrid, with prices ranging from 14.8 lakh to 22.8 lakh.",
+      "summary": "The Storm SUV by Aventro Motors is available in various variants and trims, with prices ranging from 14.8 lakh for the base petrol variant to 22.8 lakh for the ZX electric trim.",
       "questions": [
-        "What are the prices of the different variants of the Storm SUV?",
+        "What are the prices for the different variants and trims of the Storm SUV?",
         "How much does the base petrol variant of the Storm SUV cost?",
-        "What is the price of the ZX trim for the diesel variant of the Storm SUV?",
-        "Which is the most expensive variant of the Storm SUV and how much does it cost?",
-        "What is the price difference between the base and ZX trim for the electric variant of the Storm SUV?"
+        "What is the price of the ZX electric trim for the Storm SUV?",
+        "What is the price difference between the petrol and diesel variants of the Storm SUV?",
+        "How much does the ZX hybrid trim of the Storm SUV cost?"
       ],
       "keywords": [
         "Petrol",
         "Diesel",
         "Electric",
-        "Hybrid"
+        "Hybrid",
+        "Base",
+        "X",
+        "ZX",
+        "Price",
+        "Lakh"
       ],
       "related_words": [
-        "Aventro Motors",
         "SUV",
-        "price",
-        "trim",
-        "variant"
+        "variants",
+        "trims",
+        "prices",
+        "Lakh"
       ],
       "dropped_keywords": [
-        "Storm SUV",
-        "14.8 lakh",
-        "22.8 lakh"
+        "Storm",
+        "SUV"
       ]
     }
   },
@@ -420,31 +445,31 @@
       }
     ],
     "enrichment": {
-      "summary": "The Pulse hatchback from Aventro Motors is available in various fuel types and trims, with prices ranging from 5.5 lakh for the base petrol trim to 13.5 lakh for the ZX electric trim.",
+      "summary": "The Pulse hatchback is available in various variants and trims, with prices ranging from 5.5 lakh for the base petrol trim to 13.5 lakh for the ZX electric trim.",
       "questions": [
-        "What are the prices for the different trims of the Pulse hatchback?",
-        "How much does the base petrol trim of the Pulse hatchback cost?",
-        "What is the price of the ZX electric trim of the Pulse hatchback?"
+        "What are the prices for the Pulse hatchback in different variants?",
+        "How much does the base petrol variant of the Pulse hatchback cost?",
+        "What is the price of the ZX electric variant of the Pulse hatchback?"
       ],
       "keywords": [
         "Petrol",
-        "Diesel",
-        "Electric",
-        "Hybrid",
         "Base",
         "X",
         "ZX",
-        "Price",
-        "Lakh"
+        "Diesel",
+        "Electric",
+        "Hybrid"
       ],
       "related_words": [
-        "car model",
-        "trim options",
-        "pricing"
+        "Pulse",
+        "hatchback",
+        "variants",
+        "trims",
+        "prices",
+        "Lakh"
       ],
       "dropped_keywords": [
-        "Pulse",
-        "hatchback"
+        "Pulse"
       ]
     }
   },
@@ -464,13 +489,11 @@
       }
     ],
     "enrichment": {
-      "summary": "The Spark hatchback from Aventro Motors is available in various fuel types and trims, with prices ranging from 4.9 lakh for the base petrol trim to 12.9 lakh for the ZX electric trim.",
+      "summary": "The Spark hatchback from Aventro Motors is available in various variants and trims, with prices ranging from 4.9 lakh for the base petrol trim to 12.9 lakh for the ZX electric trim.",
       "questions": [
         "What are the prices for the different trims of the Spark hatchback?",
         "How much does the base petrol trim of the Spark hatchback cost?",
-        "What is the price difference between the base and ZX trims for the Spark hatchback?",
-        "What is the price of the electric ZX trim for the Spark hatchback?",
-        "What is the price of the hybrid ZX trim for the Spark hatchback?"
+        "What is the price of the ZX electric trim of the Spark hatchback?"
       ],
       "keywords": [
         "base",
@@ -480,16 +503,14 @@
         "Diesel",
         "Electric",
         "Hybrid",
-        "Price (Lakh)"
+        "Price",
+        "Lakh"
       ],
       "related_words": [
         "hatchback",
         "trim",
-        "petrol",
-        "diesel",
-        "electric",
-        "hybrid",
-        "price"
+        "price",
+        "Lakh"
       ],
       "dropped_keywords": [
         "Spark",
@@ -513,29 +534,32 @@
       }
     ],
     "enrichment": {
-      "summary": "The Edge sedan by Aventro Motors is available in various fuel types and trims, with prices ranging from 9.8 lakh for the base petrol trim to 17.8 lakh for the ZX electric trim.",
+      "summary": "The Edge sedan by Aventro Motors is available in various variants including Petrol, Diesel, Electric, and Hybrid, with prices ranging from 9.8 lakh for the base petrol trim to 17.8 lakh for the ZX electric trim.",
       "questions": [
         "What are the prices for the different trims of the Edge sedan?",
         "How much does the base petrol trim of the Edge sedan cost?",
-        "What is the price of the ZX electric trim of the Edge sedan?"
+        "What is the price of the ZX electric trim of the Edge sedan?",
+        "Which trims are available for the Edge sedan?",
+        "What is the price difference between the base and ZX trims for the diesel variant of the Edge sedan?"
       ],
       "keywords": [
         "Petrol",
-        "Diesel",
-        "Electric",
-        "Hybrid",
         "Base",
-        "X",
+        "10.3",
+        "Diesel",
         "ZX",
-        "Price",
-        "Lakh"
+        "14.8",
+        "Electric"
       ],
       "related_words": [
         "sedan",
-        "trim",
-        "fuel types",
-        "pricing",
-        "automobile"
+        "variants",
+        "prices",
+        "trims",
+        "petrol",
+        "diesel",
+        "electric",
+        "hybrid"
       ],
       "dropped_keywords": [
         "Edge"
@@ -566,10 +590,10 @@
       }
     ],
     "enrichment": {
-      "summary": "Aventro Motors offers its car models in seven colors: Arctic White, Sterling Silver, Midnight Black, Azure Blue, Fiery Red, Sunburst Orange, and Forest Green. However, the availability of specific colors may differ by model and variant.",
+      "summary": "Aventro Motors offers its car models in seven colors: Arctic White, Sterling Silver, Midnight Black, Azure Blue, Fiery Red, Sunburst Orange, and Forest Green. Specific color availability may vary by model and variant.",
       "questions": [
         "What colors are available for all car models at Aventro Motors?",
-        "How many colors are offered for all car models at Aventro Motors?"
+        "How many colors are available for all car models at Aventro Motors?"
       ],
       "keywords": [
         "Arctic White",
@@ -582,10 +606,9 @@
       ],
       "related_words": [
         "colors",
-        "car models",
-        "Aventro Motors",
-        "variations",
-        "availability"
+        "available",
+        "models",
+        "Aventro Motors"
       ],
       "dropped_keywords": []
     }

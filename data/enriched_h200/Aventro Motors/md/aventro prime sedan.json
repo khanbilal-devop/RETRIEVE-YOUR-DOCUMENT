@@ -17,8 +17,8 @@
     "enrichment": {
       "summary": "Aventro Motors Pvt. Ltd. is located at Aventro Tower, Sector 18, Gurgaon, Haryana, and can be contacted via phone at +91 124 1234567 or email at info@aventromotors.com.",
       "questions": [
-        "What is the contact information for Aventro Motors Pvt. Ltd.?",
-        "Where is Aventro Motors Pvt. Ltd. located?"
+        "What is the address of Aventro Motors Pvt. Ltd.? ",
+        "How can one contact Aventro Motors Pvt. Ltd.? "
       ],
       "keywords": [
         "Aventro Motors Pvt. Ltd.",
@@ -30,11 +30,10 @@
         "info@aventromotors.com"
       ],
       "related_words": [
-        "contact details",
-        "company address",
-        "phone number",
-        "email address",
-        "location"
+        "address",
+        "contact",
+        "phone",
+        "email"
       ],
       "dropped_keywords": []
     }
@@ -55,30 +54,31 @@
       }
     ],
     "enrichment": {
-      "summary": "The Aventro Prime is a luxurious sedan that combines style, comfort, and technology. It offers a sleek design, ample space inside, and various advanced features in four types of powertrains: Petrol, Diesel, Electric, and Hybrid.",
+      "summary": "The Aventro Prime is an advanced sedan that combines style, comfort, and technology for modern drivers seeking luxury and performance. It offers a sleek design, a spacious interior, and is available in four types of powertrains: Petrol, Diesel, Electric, and Hybrid.",
       "questions": [
-        "What are the key features of the Aventro Prime?",
-        "How many powertrain options does the Aventro Prime have?",
-        "What types of powertrains are available for the Aventro Prime?"
+        "What are the four types of powertrains available for the Aventro Prime?",
+        "Who is the Aventro Prime designed for?"
       ],
       "keywords": [
         "advanced sedan",
-        "style",
-        "comfort",
-        "technology",
-        "luxury",
-        "performance",
         "sleek aerodynamic profile",
         "spacious interior",
         "state-of-the-art features",
-        "four efficient powertrains"
+        "four efficient powertrains",
+        "Petrol",
+        "Diesel",
+        "Electric",
+        "Hybrid"
       ],
       "related_words": [
         "sedan",
-        "powertrain",
-        "luxury car",
-        "electric vehicle",
-        "hybrid car"
+        "powertrains",
+        "sleek",
+        "spacious",
+        "state-of-the-art",
+        "efficient",
+        "Petrol",
+        "Diesel"
       ],
       "dropped_keywords": []
     }
@@ -102,7 +102,7 @@
       "summary": "The Aventro Prime Sedan has a seating capacity of 5 and comes with various safety features including 6 airbags, ABS with EBD, ESP, and Hill Hold Assist. It also has a length of 4675 mm, a width of 1815 mm, a height of 1445 mm, and a boot space of 450 liters.",
       "questions": [
         "What is the seating capacity of the Aventro Prime Sedan?",
-        "What safety features are included in the Aventro Prime Sedan?",
+        "What are the safety features of the Aventro Prime Sedan?",
         "What are the dimensions of the Aventro Prime Sedan?",
         "How much boot space does the Aventro Prime Sedan have?"
       ],
@@ -120,7 +120,7 @@
       ],
       "related_words": [
         "sedan",
-        "seating",
+        "seating capacity",
         "safety features",
         "dimensions",
         "boot space"
@@ -144,13 +144,11 @@
       }
     ],
     "enrichment": {
-      "summary": "The Aventro Prime Sedan comes with several standard features across all variants, including a multi-function steering wheel, auto climate control, LED headlamps, alloy wheels, and a touch infotainment system. The higher trims offer additional features like a larger infotainment screen, advanced driver assistance systems, and leather seats.",
+      "summary": "The Aventro Prime Sedan offers several standard features across all variants, including a multi-function steering wheel, auto climate control, LED headlamps, alloy wheels, and a touch infotainment system. The ZX variant includes additional features like a 360\u00b0 camera and leather seats.",
       "questions": [
-        "What are the standard features in the Aventro Prime Sedan across all variants?",
-        "Which features are included in the X and ZX trims of the Aventro Prime Sedan?",
-        "What is the difference between the infotainment systems in the X and ZX trims?",
-        "What safety features are available in the X and ZX trims?",
-        "What kind of upholstery is available in the X and ZX trims?"
+        "What are the standard features in all variants of the Aventro Prime Sedan?",
+        "Which variant includes a 360\u00b0 camera?",
+        "What type of upholstery is included in the ZX variant?"
       ],
       "keywords": [
         "Multi-function Steering Wheel",
@@ -167,10 +165,10 @@
       "related_words": [
         "steering wheel",
         "climate control",
-        "LED lights",
+        "LED headlamps",
         "alloy wheels",
         "infotainment system",
-        "driver assist",
+        "ADAS",
         "parking camera",
         "upholstery",
         "wireless charging",
@@ -195,7 +193,7 @@
       }
     ],
     "enrichment": {
-      "summary": "The Aventro Prime Sedan is available in four variants: Petrol, Diesel, Electric, and Hybrid, each with different prices for the Base, X, and ZX trims.",
+      "summary": "The Aventro Prime Sedan is available in four variants: Petrol, Diesel, Electric, and Hybrid, with their respective ex-showroom prices listed.",
       "questions": [
         "What are the ex-showroom prices for the Prime Petrol variant?",
         "What are the ex-showroom prices for the Prime Diesel variant?",
@@ -205,18 +203,41 @@
       "keywords": [
         "Prime Petrol",
         "Base",
+        "10.2",
         "X",
+        "10.7",
         "ZX",
+        "11.2",
         "Prime Diesel",
+        "Base",
+        "14.2",
+        "X",
+        "14.7",
+        "ZX",
+        "15.2",
         "Prime Electric",
-        "Prime Hybrid"
+        "Base",
+        "17.2",
+        "X",
+        "17.7",
+        "ZX",
+        "18.2",
+        "Prime Hybrid",
+        "Base",
+        "13.7",
+        "X",
+        "14.2",
+        "ZX",
+        "14.7"
       ],
       "related_words": [
         "ex-showroom",
         "prices",
         "variants",
-        "trim",
-        "fuel types"
+        "Petrol",
+        "Diesel",
+        "Electric",
+        "Hybrid"
       ],
       "dropped_keywords": []
     }
@@ -237,26 +258,29 @@
       }
     ],
     "enrichment": {
-      "summary": "The X Trim of the Aventro Prime Sedan includes an 11-inch floating infotainment system, ADAS Level 1, wireless smartphone integration, and premium fabric upholstery.",
+      "summary": "The X Trim of the Aventro Prime Sedan includes an 11-inch Floating Infotainment System, ADAS Level 1, wireless smartphone integration, and premium fabric upholstery.",
       "questions": [
-        "What additional features does the X Trim have compared to the Base trim?",
+        "What additional features does the X Trim have compared to the Base?",
         "What is the size of the infotainment system in the X Trim?",
         "Does the X Trim include wireless smartphone integration?",
         "What type of upholstery is included in the X Trim?",
         "What level of ADAS is included in the X Trim?"
       ],
       "keywords": [
-        "11-inch Floating Infotainment System",
-        "Advanced Driver Assistance System (ADAS) Level 1",
+        "11-inch",
+        "Floating Infotainment System",
+        "Advanced Driver Assistance System",
+        "Level 1",
         "Wireless Smartphone Integration",
         "Premium Fabric Upholstery"
       ],
       "related_words": [
         "infotainment",
         "smartphone",
+        "fabric",
         "upholstery",
-        "trim level",
-        "advanced driver assistance"
+        "level",
+        "system"
       ],
       "dropped_keywords": []
     }
@@ -296,9 +320,11 @@
       "related_words": [
         "surround view camera",
         "infotainment system",
+        "harman-kardon",
+        "audio",
         "safety suite",
         "leather seats",
-        "driver's seat"
+        "powered seat"
       ],
       "dropped_keywords": []
     }
@@ -323,15 +349,19 @@
       }
     ],
     "enrichment": {
-      "summary": "This text provides examples of Aventro Service Centers in Gurugram and Mumbai, encouraging customers to visit for service, support, or a test drive.",
+      "summary": "This chunk provides information on how to find the nearest Aventro Service Center for service, support, or a test drive, including examples.",
       "questions": [
-        "Where can I find an Aventro Service Center?",
-        "What services can I get at an Aventro Service Center?"
+        "How can I find my nearest Aventro Service Center?",
+        "What services are available at Aventro Service Centers?"
       ],
       "keywords": [
         "nearest Aventro Service Center",
         "service",
-        "test drive"
+        "test drive",
+        "Aventro Service Center, Gurugram",
+        "Sector 50, Gurugram, Haryana",
+        "Aventro Service Center, Mumbai",
+        "Andheri East, Mumbai, Maharashtra"
       ],
       "related_words": [
         "service center",
@@ -359,21 +389,19 @@
       }
     ],
     "enrichment": {
-      "summary": "To get a complete list of service centers, one can visit the official website or contact customer care.",
+      "summary": "To get a full list of service centers, one can visit the official website or contact customer care.",
       "questions": [
-        "Where can I find the full list of service locations?",
-        "How can I get information about service center locations?"
+        "How can I get a full list of service locations?",
+        "What are the ways to obtain a complete list of service centers?"
       ],
       "keywords": [
-        "full service location list",
         "official website",
-        "contact customer care"
+        "customer care"
       ],
       "related_words": [
         "service center",
-        "locations",
         "website",
-        "customer care"
+        "contact"
       ],
       "dropped_keywords": []
     }
@@ -394,23 +422,24 @@
       }
     ],
     "enrichment": {
-      "summary": "The contact information provided includes a phone number, email, and website for Aventro Motors Pvt. Ltd.",
+      "summary": "The contact information provided includes a phone number, email, and website for Aventro Motors.",
       "questions": [
-        "What is the phone number to contact Aventro Motors?",
-        "How can I reach out to Aventro Motors via email?",
+        "What is the phone number for contacting Aventro Motors?",
+        "How can someone reach out to Aventro Motors via email?",
         "What is the website of Aventro Motors?"
       ],
       "keywords": [
+        "Contact",
         "+91 124 1234567",
         "info@aventromotors.com",
         "www.aventromotors.com"
       ],
       "related_words": [
-        "contact details",
-        "customer support",
-        "email address",
+        "contact",
+        "email",
+        "website",
         "phone number",
-        "website"
+        "Aventro Motors"
       ],
       "dropped_keywords": []
     }

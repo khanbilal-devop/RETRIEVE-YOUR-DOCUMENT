@@ -21,23 +21,21 @@
     "enrichment": {
       "summary": "This section provides typical details and industry average prices for commonly replaced automotive parts, which apply to Aventro and most mainstream passenger vehicles in India.",
       "questions": [
-        "What are the typical details and industry average prices for commonly replaced automotive parts?",
-        "Which companies' vehicles are these prices applicable to?",
-        "How do prices vary for these automotive parts?"
+        "What does this section provide?",
+        "Which companies does this information apply to?",
+        "In which country are these prices relevant?"
       ],
       "keywords": [
-        "typical details",
         "industry average prices",
-        "commonly replaced automotive parts",
         "mainstream passenger vehicles",
         "India"
       ],
       "related_words": [
         "automotive parts",
-        "replacement parts",
-        "vehicle maintenance",
-        "market prices",
-        "price variation"
+        "prices",
+        "make/model",
+        "specification",
+        "market"
       ],
       "dropped_keywords": []
     }
@@ -58,10 +56,10 @@
       }
     ],
     "enrichment": {
-      "summary": "An air filter is described as filtering airborne particles from entering the engine, which is essential for clean air intake and maintaining engine health. The average market price for an air filter ranges from \u20b9500 to \u20b91,200.",
+      "summary": "An air filter is described as filtering airborne particles from entering the engine, which is essential for clean air intake and engine health, with an average market price ranging from \u20b9500 to \u20b91,200.",
       "questions": [
         "What is the function of an air filter?",
-        "Why is an air filter important for an engine?",
+        "Why is an air filter important for the engine?",
         "What is the average market price range for an air filter?"
       ],
       "keywords": [
@@ -72,10 +70,10 @@
       ],
       "related_words": [
         "airborne particles",
-        "engine intake",
-        "filtering",
-        "vehicle maintenance",
-        "part replacement"
+        "engine",
+        "clean air",
+        "market price",
+        "range"
       ],
       "dropped_keywords": []
     }
@@ -96,23 +94,24 @@
       }
     ],
     "enrichment": {
-      "summary": "An oil filter removes contaminants from engine oil to protect internal components and maintain lubrication quality, with an average market price ranging from \u20b9300 to \u20b9800.",
+      "summary": "An oil filter removes contaminants from engine oil to protect engine internals and maintain lubrication quality, with an average market price ranging from \u20b9300 to \u20b9800.",
       "questions": [
-        "What is the function of an oil filter?",
+        "What does an oil filter remove from engine oil?",
         "How much does an oil filter typically cost?"
       ],
       "keywords": [
-        "removes contaminants",
+        "Removes contaminants",
         "engine oil",
         "protect engine internals",
         "maintain lubrication quality",
-        "\u20b9300 \u2013 \u20b9800"
+        "\u20b9300",
+        "\u20b9800"
       ],
       "related_words": [
-        "engine maintenance",
-        "lubricant",
-        "filter",
         "contaminants",
+        "engine oil",
+        "protection",
+        "lubrication",
         "price range"
       ],
       "dropped_keywords": []
@@ -134,13 +133,11 @@
       }
     ],
     "enrichment": {
-      "summary": "A fuel injector delivers fuel to engine cylinders in precise amounts for efficient combustion, with an average market price ranging from \u20b92,000 to \u20b96,000 per injector. Most vehicles have 3 to 4 injectors, but diesel vehicles may have more and at a higher price.",
+      "summary": "A fuel injector delivers fuel to engine cylinders in precise amounts for efficient combustion, with an average market price ranging from \u20b92,000 to \u20b96,000 per injector.",
       "questions": [
         "What is the function of a fuel injector?",
-        "How many fuel injectors are typically found in a vehicle?",
-        "What is the price range for a fuel injector?",
-        "Do diesel vehicles have more fuel injectors than petrol vehicles?",
-        "Are diesel fuel injectors more expensive?"
+        "What is the average market price range for a fuel injector?",
+        "How many fuel injectors are typically found in most vehicles?"
       ],
       "keywords": [
         "Delivers fuel",
@@ -148,18 +145,18 @@
         "precise amounts",
         "efficient combustion",
         "\u20b92,000 \u2013 \u20b96,000",
-        "3\u20134 injectors"
+        "per injector",
+        "3\u20134 injectors",
+        "petrol"
       ],
       "related_words": [
         "fuel delivery",
         "combustion efficiency",
-        "vehicle parts",
+        "vehicle maintenance",
         "engine components",
-        "petrol vs diesel"
+        "market price range"
       ],
-      "dropped_keywords": [
-        "diesel vehicles"
-      ]
+      "dropped_keywords": []
     }
   },
   {
@@ -180,26 +177,31 @@
     "enrichment": {
       "summary": "Spark plugs initiate the ignition of the fuel-air mixture in petrol engines and typically cost between \u20b9200 and \u20b9600 each. The number needed varies depending on the engine, usually ranging from 3 to 4 for small cars and up to 6 to 8 for high-end or premium vehicles.",
       "questions": [
-        "What is the function of a spark plug in a petrol engine?",
-        "What is the average market price range for a spark plug?",
-        "How many spark plugs are generally required for a small car?",
-        "How many spark plugs might be needed for a high-end or premium vehicle?",
-        "What factors determine the number of spark plugs needed?"
+        "What is the function of a spark plug?",
+        "What is the price range for a spark plug?",
+        "How many spark plugs are generally needed for a small car?",
+        "How many spark plugs are typically required for a high-end or premium vehicle?"
       ],
       "keywords": [
-        "initiates ignition",
+        "Initiates ignition",
         "fuel-air mixture",
         "petrol engines",
         "\u20b9200 \u2013 \u20b9600",
-        "3\u20134 for small cars",
-        "6\u20138 for high-end/premium"
+        "per spark plug",
+        "Number required",
+        "depends on engine",
+        "typically 3\u20134 for small cars",
+        "up to 6\u20138 for high-end/premium"
       ],
       "related_words": [
         "ignition",
-        "petrol engine",
-        "spark plug cost",
-        "engine requirements",
-        "vehicle type"
+        "fuel-air mixture",
+        "petrol engines",
+        "spark plug",
+        "price range",
+        "small cars",
+        "high-end",
+        "premium vehicles"
       ],
       "dropped_keywords": []
     }
@@ -220,10 +222,10 @@
       }
     ],
     "enrichment": {
-      "summary": "Alloy wheels are lightweight and stylish, enhancing the appearance of a vehicle and potentially improving its performance. They typically cost between \u20b94,000 and \u20b910,000 per wheel, depending on their size and design.",
+      "summary": "Alloy wheels are lightweight and stylish, enhancing both aesthetics and performance, with an average price range of \u20b94,000 to \u20b910,000 per wheel depending on size and design.",
       "questions": [
         "What are alloy wheels used for?",
-        "How much do alloy wheels usually cost?",
+        "How much do alloy wheels typically cost?",
         "Do alloy wheels affect a car's performance?"
       ],
       "keywords": [
@@ -233,17 +235,19 @@
         "performance",
         "\u20b94,000",
         "\u20b910,000",
-        "size 13\u201d\u201317\u201d"
+        "size 13"
       ],
       "related_words": [
         "wheels",
-        "styling",
+        "alloys",
+        "aesthetics",
         "performance",
-        "vehicle appearance",
-        "cost"
+        "price",
+        "SUVs",
+        "sedans"
       ],
       "dropped_keywords": [
-        "Alloy wheels"
+        "size 17"
       ]
     }
   },
@@ -263,35 +267,32 @@
       }
     ],
     "enrichment": {
-      "summary": "Headlamps are main front lights for visibility and road safety, available in halogen, LED, or projector types, with average prices ranging from \u20b92,000 to \u20b915,000 per unit depending on the technology used.",
+      "summary": "Headlamps are main front lights for visibility and road safety, available in halogen, LED, or projector types, with average prices ranging from \u20b92,000 to \u20b915,000 per unit depending on the technology.",
       "questions": [
-        "What are headlamps and why are they important?",
+        "What are headlamps used for?",
         "What types of headlamps are available?",
         "What is the price range for halogen headlamps?",
         "What is the price range for LED/projector headlamps?",
         "How does the price of headlamps vary?"
       ],
       "keywords": [
+        "Main front lights",
+        "visibility and road safety",
+        "halogen",
+        "LED/Projector",
+        "\u20b92,000 \u2013 \u20b94,500",
+        "\u20b95,000 \u2013 \u20b915,000"
+      ],
+      "related_words": [
+        "headlamps",
         "visibility",
         "road safety",
         "halogen",
         "LED",
         "projector",
-        "\u20b92,000",
-        "\u20b94,500",
-        "\u20b95,000",
-        "\u20b915,000"
+        "price range"
       ],
-      "related_words": [
-        "front lights",
-        "automotive lighting",
-        "vehicle safety",
-        "lighting technologies",
-        "price ranges"
-      ],
-      "dropped_keywords": [
-        "headlamps"
-      ]
+      "dropped_keywords": []
     }
   },
   {
@@ -310,11 +311,11 @@
       }
     ],
     "enrichment": {
-      "summary": "Tail lamps consist of rear light assemblies that include brake, indicator, and reversing lights, with an average market price ranging from \u20b91,500 to \u20b95,000 per unit. Prices can be higher for LED tail lamp units and assemblies with dynamic indicators.",
+      "summary": "Tail lamps consist of rear light assemblies that include brake, indicator, and reversing lights, with an average market price range of \u20b91,500 to \u20b95,000 per unit.",
       "questions": [
-        "What does a tail lamp assembly include?",
+        "What does a tail lamp consist of?",
         "What is the average market price range for tail lamps?",
-        "How much can the price increase for certain types of tail lamps?"
+        "Can the price of LED tail lamps be higher than the average market price?"
       ],
       "keywords": [
         "Rear light assemblies",
@@ -322,17 +323,15 @@
         "indicator",
         "reversing lights",
         "\u20b91,500",
-        "\u20b95,000",
-        "LED tail lamp units",
-        "dynamic indicators"
+        "\u20b95,000"
       ],
       "related_words": [
+        "tail lamps",
         "rear lights",
         "brake lights",
         "indicators",
         "reversing lights",
-        "LED lights",
-        "dynamic indicators"
+        "LED"
       ],
       "dropped_keywords": []
     }
@@ -355,30 +354,30 @@
       }
     ],
     "enrichment": {
-      "summary": "The disclaimer states that all prices listed are approximate and for standard parts, and that they are subject to GST with additional labor charges possible. It also advises contacting the nearest Aventro Service Center or checking the vehicle manual for OEM pricing and specific vehicle compatibility.",
+      "summary": "The disclaimer states that all prices are approximate and include GST, while labor charges may be additional. It also advises contacting the nearest Aventro Service Center or checking the vehicle manual for OEM pricing and specific vehicle compatibility.",
       "questions": [
-        "What is the status of the prices listed?",
+        "What are the prices based on?",
         "Are there any additional costs besides the listed prices?",
-        "Where should I go for Aventro OEM pricing information?",
-        "How can I find out if the parts are compatible with my specific vehicle?",
-        "What is the current year referenced in the disclaimer?"
+        "Where can I find Aventro OEM pricing information?",
+        "How can I determine specific vehicle compatibility?",
+        "What is included in the listed prices?"
       ],
       "keywords": [
-        "prices",
+        "All prices above",
         "approximate",
-        "standard parts",
         "GST",
         "labor charges",
-        "Aventro Service Center",
-        "vehicle manual",
-        "OEM pricing"
+        "nearest Aventro Service Center",
+        "vehicle manual"
       ],
       "related_words": [
-        "pricing",
+        "prices",
         "GST",
-        "service center",
+        "labor charges",
+        "OEM pricing",
         "vehicle compatibility",
-        "parts list"
+        "Service Center",
+        "manual"
       ],
       "dropped_keywords": []
     }
@@ -398,26 +397,27 @@
       }
     ],
     "enrichment": {
-      "summary": "Aventro Motors Pvt. Ltd.'s contact information includes their address at Aventro Tower in Gurgaon, India, and their contact number and email for customer inquiries. They also provide a link to find a service center nearby.",
+      "summary": "Aventro Motors Pvt. Ltd.'s contact information includes their address, phone number, and email.",
       "questions": [
-        "What is the contact number for Aventro Motors Pvt. Ltd.? ",
-        "How can I contact Aventro Motors Pvt. Ltd. via email? ",
-        "Where is Aventro Motors Pvt. Ltd. located? "
+        "What is Aventro Motors Pvt. Ltd.'s contact number?",
+        "How can someone reach out to Aventro Motors Pvt. Ltd. via email?",
+        "Where is Aventro Motors Pvt. Ltd. located?"
       ],
       "keywords": [
         "Aventro Motors Pvt. Ltd.",
         "Aventro Tower",
+        "Sector 18",
         "Gurgaon",
         "Haryana",
         "+91 124 1234567",
         "info@aventromotors.com"
       ],
       "related_words": [
-        "contact information",
+        "contact",
         "service center",
-        "customer support",
+        "email",
         "address",
-        "email"
+        "phone number"
       ],
       "dropped_keywords": []
     }

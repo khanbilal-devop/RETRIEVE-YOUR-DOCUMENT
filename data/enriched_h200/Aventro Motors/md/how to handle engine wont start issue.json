@@ -15,30 +15,23 @@
       }
     ],
     "enrichment": {
-      "summary": "This guide provides a step-by-step process to diagnose and resolve issues when an Aventro vehicle's engine won't start, including basic checks and when to call roadside assistance.",
+      "summary": "This guide provides steps to diagnose and resolve issues when an Aventro vehicle's engine won't start, or to gather information before contacting an Aventro Service Center.",
       "questions": [
-        "What should I do if my Aventro vehicle's engine won't start?",
-        "How can I check the basics to see why my Aventro vehicle's engine won't start?",
-        "What are the symptoms of a bad battery in an Aventro vehicle?",
-        "What actions should I take if the battery in my Aventro vehicle seems to be the issue?",
-        "When should I call Aventro Roadside Assistance?"
+        "What should you do when your Aventro vehicle's engine refuses to start?",
+        "How can you gather information before contacting an Aventro Service Center?"
       ],
       "keywords": [
         "Aventro vehicle",
         "step-by-step guide",
-        "diagnose",
-        "resolve",
-        "contact",
-        "Aventro Service Center"
+        "contacting an Aventro Service Center"
       ],
       "related_words": [
         "vehicle",
         "engine",
         "start",
-        "diagnosis",
-        "troubleshooting",
-        "service center",
-        "roadside assistance"
+        "guide",
+        "contact",
+        "service center"
       ],
       "dropped_keywords": [
         "engine won't start"
@@ -61,24 +54,29 @@
       }
     ],
     "enrichment": {
-      "summary": "This chunk provides instructions on how to check the gear position, handle a steering lock, and use the key or start button to attempt starting the vehicle.",
+      "summary": "Instructions include ensuring the car is in Park or Neutral, gently turning the steering wheel if locked, and retrying the ignition or pressing the brake/clutch for a push-button start.",
       "questions": [
+        "What gear position should the car be in?",
         "What should you do if the steering is locked while trying to start the car?",
-        "How should you operate the key or start button for a push-button start vehicle?",
-        "What is the recommended gear position for starting an automatic or manual transmission vehicle?"
+        "How should you retry the ignition if it's a push-button start?"
       ],
       "keywords": [
-        "gear position",
-        "steering lock",
-        "key/start button",
-        "push-button start"
+        "Gear Position",
+        "Park",
+        "Neutral",
+        "Steering Lock",
+        "Gently turn",
+        "Key/Start Button",
+        "Switch ignition off",
+        "Press brake/clutch"
       ],
       "related_words": [
-        "vehicle start",
-        "car won't start",
+        "car",
+        "steering",
         "ignition",
-        "transmission",
-        "start mechanism"
+        "start button",
+        "brake",
+        "clutch"
       ],
       "dropped_keywords": []
     }
@@ -99,35 +97,37 @@
       }
     ],
     "enrichment": {
-      "summary": "If the vehicle's engine won't start, check for dim or no dashboard lights, headlights, or infotainment, and attempt to jump-start the vehicle or ensure the battery pack is charged for electric variants.",
+      "summary": "If the vehicle shows no lights or display, has slow or absent cranking sounds, or makes a clicking noise, the battery might be the issue. Check the dashboard lights, try using headlights or infotainment, and if necessary, attempt to jump-start the vehicle or ensure the battery pack is charged for electric variants.",
       "questions": [
-        "What are the symptoms of a potential battery issue?",
-        "How can I check if the battery is the cause of the engine not starting?",
-        "What should I do if I have access to another healthy battery?",
-        "How can I ensure the battery pack is charged for an electric vehicle?",
-        "What actions can I take if the vehicle has an electric variant?"
+        "What are the symptoms indicating a potential battery issue?",
+        "How can one check if the battery is the cause of the engine not starting?",
+        "What should be done if the vehicle has a battery issue?",
+        "Is there any specific action required for electric vehicle battery packs?",
+        "Can jump-starting help if the battery is the problem?"
       ],
       "keywords": [
-        "Symptoms",
         "No lights/display",
         "slow/absent cranking sounds",
         "clicking noise",
         "Inspect dashboard",
         "dim or no lights",
-        "headlights",
+        "try using headlights",
         "infotainment",
-        "jump-start",
+        "jump-starting",
         "healthy battery",
         "Battery Pack",
         "adequate charge",
         "Fast Charging"
       ],
       "related_words": [
-        "vehicle battery",
-        "engine not starting",
+        "battery",
+        "vehicle",
+        "cranking",
+        "lights",
+        "headlights",
+        "infotainment",
         "jump-starting",
-        "electric vehicle battery",
-        "fast charging"
+        "charge"
       ],
       "dropped_keywords": []
     }
@@ -148,30 +148,28 @@
       }
     ],
     "enrichment": {
-      "summary": "This chunk outlines steps to check the fuel level in non-diesel vehicles, ensure no air lock or recent filter changes in diesel vehicles, and verify the main battery charge in hybrid and electric vehicles when the engine won't start.",
+      "summary": "The chunk describes how to check the fuel level in non-diesel vehicles, ensure there's no air lock or recent filter change in diesel vehicles, and verify the main battery charge in hybrid/electric vehicles when the engine won't start.",
       "questions": [
-        "What should you do if the fuel gauge shows low fuel or an empty tank?",
-        "How can you ensure the fuel system is correct in diesel vehicles?",
-        "What is the recommended action for hybrid and electric vehicles regarding their main battery?"
+        "What should be checked in non-diesel vehicles when the engine won't start?",
+        "What specific issues should be looked for in diesel vehicles?",
+        "How should the main battery be verified in hybrid/electric vehicles?"
       ],
       "keywords": [
-        "Low Fuel",
-        "Empty Tank",
+        "Low Fuel/Empty Tank",
         "fuel gauge",
         "fill if necessary",
+        "Diesel Vehicles",
         "air lock",
         "recent filter change",
-        "main battery charge",
-        "hybrid",
-        "electric"
+        "Hybrid/Electric",
+        "main battery charge"
       ],
       "related_words": [
         "fuel level",
         "diesel",
-        "filter",
-        "battery charge",
-        "hybrid vehicle",
-        "electric vehicle"
+        "hybrid",
+        "electric",
+        "battery charge"
       ],
       "dropped_keywords": []
     }
@@ -192,31 +190,31 @@
       }
     ],
     "enrichment": {
-      "summary": "If the starter motor makes a single click or no sound at all despite having a good battery, check for blown fuses and test the brightness of interior lights when the key is turned; if the lights stay bright, the issue may be with the starter relay or motor.",
+      "summary": "If the starter motor produces a single click or no sound despite a good battery, check for blown fuses and test interior lights; if the lights stay bright, the issue might be with the starter relay or motor.",
       "questions": [
-        "What are the symptoms of a faulty starter motor when the battery is good?",
+        "What are the symptoms of a faulty starter motor?",
         "How should I check for blown fuses related to the starter motor?",
-        "What should I do if the interior lights stay bright when the key is turned on?",
-        "What does it indicate if the starter motor makes a single click but the lights stay bright?",
-        "What component should be suspected if the starter motor is making a single click and the lights stay bright?"
+        "What should I do if the interior lights stay bright when the key is turned?"
       ],
       "keywords": [
-        "single click",
-        "silence",
-        "good battery",
-        "blown fuses",
-        "starter relay"
+        "Single click",
+        "Silence",
+        "Blown fuses",
+        "User manual location",
+        "Interior lights",
+        "Bright",
+        "Starter relay",
+        "Motor"
       ],
       "related_words": [
-        "starter",
-        "battery",
-        "fuses",
+        "starter motor",
+        "blown fuses",
         "interior lights",
-        "key turned"
+        "bright",
+        "relay",
+        "motor"
       ],
-      "dropped_keywords": [
-        "starter motor"
-      ]
+      "dropped_keywords": []
     }
   },
   {
@@ -235,11 +233,10 @@
       }
     ],
     "enrichment": {
-      "summary": "If engine/malfunction warning lights appear on the dashboard, note down their symbol and color for service personnel.",
+      "summary": "If warning lights appear on the dashboard, note down the symbol or color for service personnel.",
       "questions": [
-        "What should you do if engine/malfunction warning lights appear on the dashboard?",
-        "How can you assist service personnel when engine/malfunction warning lights are present?",
-        "What specific information should be noted when engine/malfunction warning lights are observed?"
+        "What should be done if warning lights appear on the dashboard?",
+        "How should the symbols or colors of the warning lights be recorded?"
       ],
       "keywords": [
         "Engine/Malfunction lights",
@@ -249,9 +246,7 @@
       "related_words": [
         "dashboard",
         "warning lights",
-        "service personnel",
-        "symbols",
-        "colors"
+        "service personnel"
       ],
       "dropped_keywords": []
     }
@@ -272,17 +267,17 @@
       }
     ],
     "enrichment": {
-      "summary": "The chunk describes three types of sounds you might hear when trying to start your Aventro vehicle's engine and what they indicate.",
+      "summary": "The chunk describes three types of sounds and their corresponding issues: rapid clicking indicates battery or starter problems, engine cranking without starting suggests fuel, ignition, or electrical issues, and no sound at all points to battery, ignition switch, or starter problems.",
       "questions": [
-        "What does rapid clicking sound indicate?",
+        "What does rapid clicking indicate?",
         "What could cause the engine to crank but not start?",
-        "What does it mean if there is no sound at all when trying to start the engine?"
+        "What are the potential causes if there is no sound at all?"
       ],
       "keywords": [
         "Rapid Clicking",
         "Battery/starter issues",
         "Engine Cranking",
-        "fuel, ignition, or electrical problems",
+        "Possible fuel, ignition, or electrical problems",
         "No Sound at all",
         "Battery, ignition switch, or starter"
       ],
@@ -292,7 +287,8 @@
         "sound",
         "battery",
         "starter",
-        "engine",
+        "fuel",
+        "ignition",
         "problems"
       ],
       "dropped_keywords": []
@@ -314,17 +310,18 @@
       }
     ],
     "enrichment": {
-      "summary": "This section describes how to check and address potential issues with loose or corroded battery terminals, blown fuses, relays, and security systems that could prevent the engine from starting.",
+      "summary": "This section describes how to check and address issues related to loose or corroded battery terminals, blown fuses, relays, and security systems.",
       "questions": [
-        "What should be done if the battery terminals are loose?",
+        "What should be done if battery terminals are loose?",
         "How should corroded battery terminals be handled?",
         "What action is recommended if fuses are blown?",
         "What is suggested for testing relays?",
-        "What should be done with aftermarket alarms or immobilizers if they are causing issues?"
+        "What should be done with aftermarket alarms/immobilizers?"
       ],
       "keywords": [
         "Loose Battery Terminals",
         "Corroded Terminals",
+        "Fuses",
         "Relays",
         "Security Systems"
       ],
@@ -336,9 +333,7 @@
         "alarms",
         "immobilizers"
       ],
-      "dropped_keywords": [
-        "Blown Fuses"
-      ]
+      "dropped_keywords": []
     }
   },
   {
@@ -357,25 +352,24 @@
       }
     ],
     "enrichment": {
-      "summary": "If the vehicle still fails to start after performing basic troubleshooting steps, the next step is to contact Aventro Roadside Assistance. The service center's location can be found through the provided link, and the helpline number is +91 124 1234567.",
+      "summary": "If the car still won\u2019t start after performing various checks, contact Aventro Roadside Assistance by finding the nearest Aventro Service Center or calling +91 124 1234567.",
       "questions": [
-        "What should I do if my car still won't start after trying the troubleshooting steps?",
-        "How can I find the nearest Aventro Service Center?",
-        "What is the phone number for Aventro Roadside Assistance?"
+        "What should I do if the car still won\u2019t start after performing various checks?",
+        "How can I contact Aventro Roadside Assistance?",
+        "What is the helpline number for Aventro Roadside Assistance?"
       ],
       "keywords": [
-        "contact",
-        "Aventro Roadside Assistance",
+        "contact Aventro Roadside Assistance",
         "nearest Aventro Service Center",
-        "helpline",
         "+91 124 1234567"
       ],
       "related_words": [
-        "vehicle",
-        "troubleshooting",
-        "service center",
-        "phone number",
-        "assistance"
+        "contact",
+        "nearest",
+        "helpline",
+        "Aventro Roadside Assistance",
+        "Service Center",
+        "phone number"
       ],
       "dropped_keywords": []
     }

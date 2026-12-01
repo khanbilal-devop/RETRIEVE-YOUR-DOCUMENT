@@ -17,23 +17,23 @@
     "enrichment": {
       "summary": "This guide offers an overview of Cendara University's main campus, including building locations, parking areas, emergency stations, and essential facilities.",
       "questions": [
-        "What does this guide provide an overview of?",
+        "What does this guide provide?",
         "What types of resources are highlighted in the guide?"
       ],
       "keywords": [
         "Cendara University",
-        "campus",
+        "main campus",
         "building locations",
         "parking areas",
         "emergency stations",
         "essential facilities"
       ],
       "related_words": [
-        "university campus",
-        "campus map",
+        "campus",
         "buildings",
-        "parking",
-        "emergency services"
+        "locations",
+        "facilities",
+        "resources"
       ],
       "dropped_keywords": []
     }
@@ -54,67 +54,29 @@
       }
     ],
     "enrichment": {
-      "summary": "The document lists several academic buildings at Cendara University, including their abbreviations, locations, and the departments or offices they house.",
+      "summary": "Cendara University has several academic buildings including Ivory Academic Hall, Harrow Science Complex, Calderwood Engineering Center, Sylvan Library & Archives, Lorraine Arts & Media Building, Farrow Business Pavilion, and Bramley Social Sciences Block, each serving specific departments and offices.",
       "questions": [
-        "What departments are located in Ivory Academic Hall?",
+        "What are the departments served by Ivory Academic Hall?",
         "Where is the Harrow Science Complex located?",
-        "Which departments are housed in the Calderwood Engineering Center?",
-        "What services are provided in the Sylvan Library & Archives?",
-        "What kind of studies can be found in the Lorraine Arts & Media Building?"
+        "Which departments are served by the Calderwood Engineering Center?",
+        "What services does the Sylvan Library & Archives provide?",
+        "What departments are served by the Lorraine Arts & Media Building?"
       ],
       "keywords": [
         "Ivory Academic Hall",
-        "IVH",
-        "Central Quad",
-        "Mathematics",
-        "Philosophy",
-        "Academic Advising",
         "Harrow Science Complex",
-        "HSC",
-        "Science Drive",
-        "Biology",
-        "Chemistry",
-        "Physics",
-        "Science Labs",
         "Calderwood Engineering Center",
-        "CEC",
-        "West Avenue",
-        "Civil",
-        "Mechanical",
-        "Electrical Engineering",
         "Sylvan Library & Archives",
-        "SLA",
-        "Library Lane",
-        "Library Services",
-        "Special Collections",
-        "Study Spaces",
         "Lorraine Arts & Media Building",
-        "LAM",
-        "East Promenade",
-        "Fine Arts",
-        "Media Studies",
-        "Art Galleries",
         "Farrow Business Pavilion",
-        "FBP",
-        "Commerce Circle",
-        "Business",
-        "Marketing",
-        "Finance",
-        "Student Entrepreneur Hub",
-        "Bramley Social Sciences Block",
-        "BSS",
-        "North Quad",
-        "Psychology",
-        "Sociology",
-        "Political Science"
+        "Bramley Social Sciences Block"
       ],
       "related_words": [
-        "university",
-        "campus",
+        "academic",
         "buildings",
-        "locations",
         "departments",
-        "offices"
+        "offices",
+        "location"
       ],
       "dropped_keywords": []
     }
@@ -137,11 +99,12 @@
     "enrichment": {
       "summary": "The Walker Administration Building handles Registrar, Financial Aid, and Admissions services, while the Student Services Center offers Counseling, Career Center, and International Office services. Mariner Dining Hall serves as the main cafeteria, food court, and coffee shop, and the Unity Student Union provides spaces for Student Government, Lounges, and Event Spaces. The Campus Bookstore sells textbooks, merchandise, and technology products, and the Health & Wellness Clinic offers medical care, counseling, and wellness programs.",
       "questions": [
-        "What services are provided by the Walker Administration Building?",
+        "What are the functions of the Walker Administration Building?",
         "Where is the Student Services Center located and what services does it offer?",
         "What are the functions of Mariner Dining Hall?",
-        "What facilities are available at the Unity Student Union?",
-        "What does the Campus Bookstore sell?"
+        "Where is the Unity Student Union located and what services does it provide?",
+        "What does the Campus Bookstore sell?",
+        "What services does the Health & Wellness Clinic offer?"
       ],
       "keywords": [
         "Walker Administration Building",
@@ -176,13 +139,13 @@
         "Wellness Programs"
       ],
       "related_words": [
-        "campus facilities",
-        "university services",
-        "student support",
-        "dining options",
+        "administration",
+        "student",
+        "services",
+        "dining",
+        "union",
         "bookstore",
-        "health services",
-        "administrative offices"
+        "wellness"
       ],
       "dropped_keywords": []
     }
@@ -203,13 +166,13 @@
       }
     ],
     "enrichment": {
-      "summary": "Evergreen Residence Hall is located in North Crescent and has 400 double rooms with a communal kitchen and study lounge. Willow Hall is situated on East Lawn and offers 350 suite-style rooms with a fitness center and laundry facilities. Aspen Apartments are on South Grounds and provide 200 apartment-style units with on-site parking and a garden.",
+      "summary": "Evergreen Residence Hall has 400 double rooms, a communal kitchen, and a study lounge. Willow Hall is located on East Lawn and offers suite-style accommodations with a fitness center and laundry facilities. Aspen Apartments provide apartment-style living with on-site parking and a garden.",
       "questions": [
         "What are the features of Evergreen Residence Hall?",
-        "Where is Evergreen Residence Hall located?",
-        "How many students can Evergreen Residence Hall accommodate?",
-        "What are the features of Willow Hall?",
-        "Where is Willow Hall located?"
+        "How many students can live in Evergreen Residence Hall?",
+        "Where is Willow Hall located?",
+        "What amenities does Willow Hall have?",
+        "How many students can live in Aspen Apartments?"
       ],
       "keywords": [
         "Evergreen Residence Hall",
@@ -220,7 +183,6 @@
         "study lounge",
         "Willow Hall",
         "East Lawn",
-        "350",
         "suite-style",
         "fitness center",
         "laundry",
@@ -233,12 +195,11 @@
       ],
       "related_words": [
         "residence hall",
-        "dormitory",
-        "student accommodation",
-        "campus housing",
-        "university residence",
-        "room and board",
-        "on-campus living"
+        "accommodations",
+        "students",
+        "features",
+        "location",
+        "capacity"
       ],
       "dropped_keywords": []
     }
@@ -259,30 +220,69 @@
       }
     ],
     "enrichment": {
-      "summary": "The document describes several parking lots at Cendara University, including their locations, types, capacities, and nearby buildings.",
+      "summary": "Cendara University has five parking lots with specific capacities and nearby buildings. The Red Maple Lot can accommodate 350 student/faculty vehicles near HSC and IVH, while Cedar Row Parking offers 100 visitor spots near MDH and SLA. South Gate Garage provides 450 all-permit spaces near WAB, CEC, and USU. Residence Lot has 180 resident-only spots near Evergreen and Willow Hall, and Commerce Deck offers 120 faculty/staff spots near FBP and BSS.",
       "questions": [
-        "What are the details of the Red Maple Lot (P1)?",
-        "Where is the Cedar Row Parking (P2) located and who can use it?",
-        "What is the capacity of the South Gate Garage (P3) and which buildings are nearby?",
-        "Which buildings are near the Residence Lot (P4) and who can park there?",
-        "What type of parking area is the Commerce Deck (P5) and where is it located?"
+        "What are the capacities of the different parking lots?",
+        "Which buildings are near the Red Maple Lot?",
+        "How many visitor spots are there at Cedar Row Parking?",
+        "What type of permit is required for South Gate Garage?",
+        "Which parking lot is reserved for residents?"
       ],
       "keywords": [
-        "Red Maple Lot (P1)",
+        "Red Maple Lot",
+        "P1",
+        "Science Drive",
+        "350",
+        "HSC",
+        "IVH",
+        "Cedar Row Parking",
+        "P2",
         "Cedar Walk",
-        "Visitor",
-        "450"
+        "100",
+        "MDH",
+        "SLA",
+        "South Gate Garage",
+        "P3",
+        "Main Entrance",
+        "450",
+        "WAB",
+        "CEC",
+        "USU",
+        "Residence Lot",
+        "P4",
+        "North Crescent",
+        "180",
+        "Evergreen",
+        "Willow Hall",
+        "Commerce Deck",
+        "P5",
+        "Commerce Circle",
+        "120",
+        "FBP",
+        "BSS"
       ],
       "related_words": [
-        "parking lots",
+        "parking",
         "capacity",
         "buildings",
-        "science drive",
-        "north crescent"
+        "lot",
+        "science",
+        "drive",
+        "cedar",
+        "walk",
+        "main",
+        "entrance",
+        "north",
+        "crescent",
+        "commerce",
+        "circle",
+        "garage",
+        "resident",
+        "faculty",
+        "visitor",
+        "permit"
       ],
-      "dropped_keywords": [
-        "Evergreen Hall"
-      ]
+      "dropped_keywords": []
     }
   },
   {
@@ -303,8 +303,7 @@
     "enrichment": {
       "summary": "Blue Light Emergency Telephones are placed throughout the campus and offer direct access to security, with lighting for nighttime use.",
       "questions": [
-        "What do Blue Light Emergency Telephones provide?",
-        "How can Blue Light Emergency Telephones be used?",
+        "What do Blue Light Emergency Telephones provide a direct line to?",
         "Are Blue Light Emergency Telephones visible at night?"
       ],
       "keywords": [
@@ -313,11 +312,11 @@
         "night visibility"
       ],
       "related_words": [
-        "emergency phone",
+        "emergency",
+        "telephones",
         "security",
-        "campus safety",
-        "emergency call",
-        "illumination"
+        "campus",
+        "visibility"
       ],
       "dropped_keywords": []
     }
@@ -342,25 +341,26 @@
       }
     ],
     "enrichment": {
-      "summary": "There are seven blue light emergency telephones located across the campus, each with a unique identifier and positioned near specific landmarks. These stations are regularly inspected by campus security.",
+      "summary": "There are seven blue light emergency telephones located across the campus, each with a unique ID and specific location near landmarks like SLA, IVH, HSC, etc., and they are all checked daily by campus security.",
       "questions": [
         "Where are the emergency stations located?",
         "What landmarks are near the emergency stations?",
         "How often are the emergency stations checked?"
       ],
       "keywords": [
+        "checked daily",
         "campus security"
       ],
       "related_words": [
         "emergency",
         "telephones",
-        "security",
         "landmarks",
-        "inspections"
+        "checked",
+        "security"
       ],
       "dropped_keywords": [
-        "blue light emergency telephones",
-        "daily checks"
+        "blue light",
+        "emergency telephones"
       ]
     }
   },
@@ -380,25 +380,25 @@
       }
     ],
     "enrichment": {
-      "summary": "The Athletic & Recreation Center (ARC) is located on South Grounds and includes an indoor pool, basketball courts, cardio/weights equipment, and group fitness studios. The Sylvan Library Rooftop Garden is on the 4th floor of SLA with outdoor study areas, WiFi, and green spaces. The Fine Arts Amphitheatre is located on East Promenade, behind the LAM building, and can accommodate 250 people. Reflection Lake is in Central Quad with walking paths, benches, and serves as a site for the annual Springfest. Campus Shuttle Stops are located at the Main Entrance, North Crescent, and Commerce Circle, providing on-campus and off-campus routes from 7am to 11pm on weekdays.",
+      "summary": "Cendara University has several key points of interest including the Athletic & Recreation Center, Sylvan Library Rooftop Garden, Fine Arts Amphitheatre, Reflection Lake, and Campus Shuttle Stops.",
       "questions": [
-        "Where is the Athletic & Recreation Center located?",
-        "What features does the Athletic & Recreation Center have?",
+        "What are the features of the Athletic & Recreation Center?",
         "Where is the Sylvan Library Rooftop Garden located?",
-        "What features does the Sylvan Library Rooftop Garden have?",
-        "Where is the Fine Arts Amphitheatre located?"
+        "What are the features of the Sylvan Library Rooftop Garden?",
+        "Where is the Fine Arts Amphitheatre located?",
+        "What is the capacity of the Fine Arts Amphitheatre?"
       ],
       "keywords": [
         "Athletic & Recreation Center",
         "South Grounds",
-        "indoor pool",
+        "Indoor pool",
         "basketball courts",
         "cardio/weights",
         "group fitness studios",
         "Sylvan Library Rooftop Garden",
         "SLA",
         "4th Floor",
-        "outdoor study lounge",
+        "Outdoor study lounge",
         "WiFi",
         "green spaces",
         "Fine Arts Amphitheatre",
@@ -408,27 +408,43 @@
         "open-air",
         "Reflection Lake",
         "Central Quad",
-        "walking paths",
+        "Walking paths",
         "benches",
-        "Springfest",
+        "annual Springfest site",
         "Campus Shuttle Stop",
-        "Main Entrance",
+        "Main Entrance (South Gate)",
         "North Crescent",
         "Commerce Circle",
-        "on-campus and off-campus routes",
-        "7am\u201311pm"
+        "On-campus and off-campus routes (M-F, 7am\u201311pm)"
       ],
       "related_words": [
-        "campus facilities",
-        "student amenities",
-        "university resources",
-        "recreation center",
-        "library rooftop",
-        "amphitheater",
-        "lake",
-        "shuttle service",
-        "outdoor seating",
-        "fitness equipment"
+        "Athletic & Recreation Center",
+        "South Grounds",
+        "Indoor pool",
+        "basketball courts",
+        "cardio/weights",
+        "group fitness studios",
+        "Sylvan Library Rooftop Garden",
+        "SLA",
+        "4th Floor",
+        "Outdoor study lounge",
+        "WiFi",
+        "green spaces",
+        "Fine Arts Amphitheatre",
+        "East Promenade",
+        "behind LAM",
+        "250 seats",
+        "open-air",
+        "Reflection Lake",
+        "Central Quad",
+        "Walking paths",
+        "benches",
+        "annual Springfest site",
+        "Campus Shuttle Stop",
+        "Main Entrance (South Gate)",
+        "North Crescent",
+        "Commerce Circle",
+        "On-campus and off-campus routes (M-F, 7am\u201311pm)"
       ],
       "dropped_keywords": []
     }
@@ -452,7 +468,6 @@
       "summary": "All major buildings at Cendara University are wheelchair accessible with automatic doors and elevators, and accessible parking spaces are provided in every parking lot and garage.",
       "questions": [
         "What features make the major buildings at Cendara University wheelchair accessible?",
-        "Are there accessible parking spaces available at Cendara University?",
         "Where can accessible parking spaces be found at Cendara University?"
       ],
       "keywords": [
@@ -464,11 +479,10 @@
         "garage"
       ],
       "related_words": [
-        "disability",
+        "wheelchair",
         "accessibility",
-        "handicapped",
-        "accommodation",
-        "mobility"
+        "parking",
+        "garage"
       ],
       "dropped_keywords": []
     }
@@ -489,7 +503,7 @@
       }
     ],
     "enrichment": {
-      "summary": "Cendara University offers a 24/7 security office located in Suite 105 of the Walker Administration Building, an escort service available from 6pm to 2am, and AEDs placed in all major buildings.",
+      "summary": "Cendara University offers a 24/7 security office in Suite 105 of the Walker Administration Building, an escort service available from 6pm to 2am, and AEDs located in all major buildings.",
       "questions": [
         "Where is the 24/7 Campus Security Office located?",
         "What time is the Escort Service available?",
@@ -503,17 +517,19 @@
         "Suite 105",
         "Escort Service",
         "6pm\u20132am",
-        "call (732) 555-4488",
-        "Automated External Defibrillators (AEDs)",
-        "all major buildings",
-        "clearly marked"
+        "Call (732) 555-4488",
+        "Automated External Defibrillators",
+        "all major buildings"
       ],
       "related_words": [
-        "security office",
-        "administration building",
-        "escort service",
+        "security",
+        "building",
+        "office",
+        "escort",
+        "service",
         "defibrillator",
-        "campus safety"
+        "major",
+        "buildings"
       ],
       "dropped_keywords": []
     }
@@ -534,13 +550,13 @@
       }
     ],
     "enrichment": {
-      "summary": "This quick reference table lists notable locations for various facilities on the Cendara University campus, including academic buildings, dining, bookstore, student union, recreation, parking, emergency stations, health/wellness, and shuttle stops.",
+      "summary": "This quick reference table lists notable locations for various facilities including academic buildings, dining, bookstore, student union, recreation, parking, emergency stations, health/wellness, and shuttle stops.",
       "questions": [
         "What are the notable locations for academic buildings?",
-        "Where can students find dining options?",
-        "Which facility is the campus bookstore located in?",
+        "Where can one find the dining facility and coffee shop?",
+        "Which location is the bookstore located in?",
         "What is the name of the student union?",
-        "Where can students go for recreation activities?"
+        "Where are the recreation facilities located?"
       ],
       "keywords": [
         "Academic Buildings",
@@ -553,6 +569,7 @@
         "Dining",
         "MDH",
         "Coffee Shop",
+        "SLA",
         "Bookstore",
         "CBK",
         "Student Union",
@@ -572,16 +589,20 @@
         "Commerce Circle"
       ],
       "related_words": [
-        "campus facilities",
-        "university buildings",
-        "student services",
-        "parking lots",
-        "emergency contacts",
-        "recreation centers",
-        "bookstores",
-        "student unions",
-        "dining halls",
-        "health clinics"
+        "academic",
+        "buildings",
+        "dining",
+        "bookstore",
+        "student",
+        "union",
+        "recreation",
+        "parking",
+        "emergency",
+        "stations",
+        "health",
+        "wellness",
+        "shuttle",
+        "stops"
       ],
       "dropped_keywords": []
     }
@@ -604,31 +625,26 @@
       }
     ],
     "enrichment": {
-      "summary": "The document provides information on where to obtain a detailed illustrated map of the campus, either by visiting the Admissions Office in the Walker Administration Building or by accessing an interactive map online. It also gives the phone number to call for campus security in case of emergencies.",
+      "summary": "The guide provides information on where to obtain a detailed illustrated map of the campus, either by visiting the Admissions Office or by accessing an interactive map online.",
       "questions": [
         "Where can I get a detailed illustrated map of the campus?",
-        "What is the phone number to call for campus security in case of emergencies?"
+        "How can I access an interactive campus map?"
       ],
       "keywords": [
-        "detailed illustrated map",
         "Admissions Office",
         "Walker Administration Building",
         "Room 102",
-        "interactive campus map",
-        "www.cendara.edu/campusmap",
-        "campus security",
-        "(732) 555-4000"
+        "www.cendara.edu/campusmap"
       ],
       "related_words": [
         "campus map",
-        "security",
-        "emergency contact",
-        "admissions office",
-        "interactive map"
+        "interactive map",
+        "Admissions Office",
+        "Walker Administration Building",
+        "Room 102",
+        "online"
       ],
-      "dropped_keywords": [
-        "emergency"
-      ]
+      "dropped_keywords": []
     }
   }
 ]

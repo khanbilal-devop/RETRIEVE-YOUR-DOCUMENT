@@ -18,7 +18,7 @@
       "summary": "The Department of Management at Cendara University offers courses in Entrepreneurship, Human Resources, Operations, and Strategic Management as part of both B.B.A. and M.B.A. programs.",
       "questions": [
         "What are the main areas covered in the Department of Management at Cendara University?",
-        "Which courses are related to Entrepreneurship, Human Resources, Operations, and Strategic Management?"
+        "Are the courses in Entrepreneurship, Human Resources, Operations, and Strategic Management available in B.B.A. and M.B.A. programs?"
       ],
       "keywords": [
         "Entrepreneurship",
@@ -29,9 +29,9 @@
       "related_words": [
         "management",
         "courses",
+        "programs",
         "B.B.A.",
-        "M.B.A.",
-        "university"
+        "M.B.A."
       ],
       "dropped_keywords": []
     }
@@ -52,27 +52,33 @@
       }
     ],
     "enrichment": {
-      "summary": "The Department of Management at Cendara University provides a wide range of undergraduate and graduate courses, each with detailed descriptions, prerequisites, and credit hours.",
+      "summary": "The Department of Management provides a wide range of undergraduate and graduate courses, each with detailed descriptions, prerequisites, and credit hours.",
       "questions": [
         "What types of courses does the Department of Management offer?",
         "Are there any prerequisites for the courses listed?",
-        "How many credit hours are associated with each course?"
+        "How many credit hours are assigned to each course?"
       ],
       "keywords": [
-        "Department of Management",
+        "Department",
+        "Management",
+        "undergraduate",
+        "B.B.A.",
+        "graduate",
+        "M.B.A.",
+        "courses",
+        "descriptions",
+        "prerequisites",
+        "credit",
+        "hours"
+      ],
+      "related_words": [
         "undergraduate",
         "graduate",
         "courses",
-        "course descriptions",
+        "descriptions",
         "prerequisites",
-        "credit hours"
-      ],
-      "related_words": [
-        "university courses",
-        "management education",
-        "academic programs",
-        "degree requirements",
-        "course listings"
+        "credit",
+        "hours"
       ],
       "dropped_keywords": []
     }
@@ -93,14 +99,15 @@
       }
     ],
     "enrichment": {
-      "summary": "MGMT 101 introduces students to the core aspects of management, focusing on planning, organizing, leading, and controlling within organizations. The course also covers the evolution of management thought, ethical frameworks, and decision-making processes.",
+      "summary": "MGMT 101 introduces students to the basics of management, covering planning, organizing, leading, and controlling within organizations, with a focus on the history of management thought, ethical frameworks, and decision-making.",
       "questions": [
-        "What are the main topics covered in MGMT 101?",
-        "How does MGMT 101 address ethical frameworks?",
-        "What is the focus of MGMT 101 regarding decision-making processes?"
+        "What does MGMT 101 cover?",
+        "What are the main emphases in MGMT 101?",
+        "What are the prerequisites for MGMT 101?"
       ],
       "keywords": [
-        "fundamentals of management",
+        "Credits",
+        "3",
         "planning",
         "organizing",
         "leading",
@@ -110,11 +117,10 @@
         "decision-making processes"
       ],
       "related_words": [
-        "management theory",
-        "organizational behavior",
-        "leadership",
-        "ethics in business",
-        "strategic planning"
+        "management",
+        "thought",
+        "ethical",
+        "processes"
       ],
       "dropped_keywords": []
     }
@@ -135,14 +141,15 @@
       }
     ],
     "enrichment": {
-      "summary": "MGMT 112: Organizational Behavior is a 3-credit course that examines psychological and sociological principles affecting individuals and groups in organizations, covering topics like motivation, leadership, team dynamics, and conflict resolution.",
+      "summary": "MGMT 112: Organizational Behavior covers psychological and sociological principles related to individual and group behavior in organizations, focusing on motivation, leadership styles, team dynamics, and conflict resolution.",
       "questions": [
-        "What topics are covered in MGMT 112: Organizational Behavior?",
-        "What are the prerequisites for taking MGMT 112: Organizational Behavior?"
+        "What topics are covered in MGMT 112?",
+        "What are the prerequisites for MGMT 112?"
       ],
       "keywords": [
         "psychological",
         "sociological",
+        "principles",
         "individual",
         "group",
         "behavior",
@@ -156,12 +163,14 @@
         "resolution"
       ],
       "related_words": [
-        "management",
-        "behavioral science",
-        "organizational psychology",
-        "teamwork",
-        "leadership skills",
-        "conflict management"
+        "organizational",
+        "behavior",
+        "motivation",
+        "leadership",
+        "team",
+        "dynamics",
+        "conflict",
+        "resolution"
       ],
       "dropped_keywords": []
     }
@@ -182,13 +191,14 @@
       }
     ],
     "enrichment": {
-      "summary": "MGMT 124: Business Communications is a 2-credit course that teaches essential business writing, verbal communication, and presentation skills needed for managerial success through practical exercises and group projects.",
+      "summary": "MGMT 124: Business Communications focuses on business writing, verbal communication, and presentation skills, with practical exercises and group projects.",
       "questions": [
-        "What are the main topics covered in MGMT 124?",
-        "How are the skills taught in MGMT 124 applied in practical ways?",
-        "Are there any group projects in MGMT 124?"
+        "What are the main components of the MGMT 124 course?",
+        "Does MGMT 124 have any prerequisites?",
+        "What types of activities are included in MGMT 124?"
       ],
       "keywords": [
+        "Focuses",
         "effective business writing",
         "verbal communication",
         "presentation skills",
@@ -197,11 +207,12 @@
         "group projects"
       ],
       "related_words": [
-        "business communication",
-        "management skills",
-        "communication techniques",
-        "professional development",
-        "practical training"
+        "writing",
+        "communication",
+        "presentation",
+        "skills",
+        "exercises",
+        "projects"
       ],
       "dropped_keywords": []
     }
@@ -222,9 +233,9 @@
       }
     ],
     "enrichment": {
-      "summary": "MGMT 203: Human Resource Management covers the essential functions of HR such as recruitment, selection, training, performance appraisal, and legal considerations, with a focus on managing a diverse workforce.",
+      "summary": "MGMT 203 covers the essential functions of human resource management such as recruitment, selection, training, performance appraisal, and legal considerations, focusing on managing a diverse workforce.",
       "questions": [
-        "What are the key functions of HR covered in MGMT 203?",
+        "What are the key functions of human resource management covered in MGMT 203?",
         "Does MGMT 203 address current challenges in managing a diverse workforce?"
       ],
       "keywords": [
@@ -236,15 +247,12 @@
         "diverse workforce"
       ],
       "related_words": [
-        "HR functions",
-        "workforce diversity",
-        "employee management",
-        "legal compliance",
-        "organizational development"
+        "human resource",
+        "management",
+        "diversity",
+        "workforce"
       ],
-      "dropped_keywords": [
-        "Human Resource Management"
-      ]
+      "dropped_keywords": []
     }
   },
   {
@@ -263,12 +271,13 @@
       }
     ],
     "enrichment": {
-      "summary": "MGMT 217: Operations Management covers essential topics in production and service operations, including process analysis, quality management, inventory systems, and operations strategy. The course requires MGMT 101 and STAT 105 as prerequisites.",
+      "summary": "MGMT 217: Operations Management covers key concepts in production and service operations, process analysis, quality management, inventory systems, and operations strategy. It requires MGMT 101 and STAT 105 as prerequisites.",
       "questions": [
-        "What topics are covered in MGMT 217: Operations Management?",
-        "What are the prerequisites for MGMT 217: Operations Management?"
+        "What are the prerequisites for MGMT 217?",
+        "What topics are covered in MGMT 217?"
       ],
       "keywords": [
+        "Credits: 3",
         "production and service operations",
         "process analysis",
         "quality management",
@@ -280,13 +289,11 @@
       "related_words": [
         "operations",
         "management",
-        "production",
-        "service",
-        "process",
-        "quality",
-        "inventory",
-        "strategy",
-        "statistics"
+        "prerequisites",
+        "concepts",
+        "analysis",
+        "systems",
+        "strategy"
       ],
       "dropped_keywords": []
     }
@@ -307,13 +314,11 @@
       }
     ],
     "enrichment": {
-      "summary": "MGMT 230: Business Ethics and Corporate Social Responsibility is a 2-credit course that explores ethical dilemmas and social responsibilities in organizations through case studies focusing on sustainable business practices and ethical decision-making. Students must have completed MGMT 101 to enroll.",
+      "summary": "MGMT 230: Business Ethics and Corporate Social Responsibility focuses on ethical dilemmas and social responsibilities in organizations, using case studies on sustainable business practices and ethical decision-making. The course requires MGMT 101 as a prerequisite.",
       "questions": [
-        "What does the MGMT 230 course cover?",
-        "How are ethical dilemmas and social responsibilities addressed in the MGMT 230 course?",
-        "What kind of case studies are used in the MGMT 230 course?",
-        "What are the main focuses of the MGMT 230 course?",
-        "What prerequisite course is required for MGMT 230?"
+        "What does MGMT 230 investigate?",
+        "What types of case studies are used in MGMT 230?",
+        "What are the prerequisites for MGMT 230?"
       ],
       "keywords": [
         "ethical dilemmas",
@@ -323,11 +328,11 @@
         "MGMT 101"
       ],
       "related_words": [
-        "business ethics",
+        "ethics",
         "corporate social responsibility",
+        "case studies",
         "sustainability",
-        "decision-making",
-        "management courses"
+        "decision-making"
       ],
       "dropped_keywords": []
     }
@@ -348,13 +353,14 @@
       }
     ],
     "enrichment": {
-      "summary": "MGMT 251 covers entrepreneurship, idea generation, feasibility analysis, and launching new ventures, culminating in a capstone project where students develop a business plan.",
+      "summary": "MGMT 251 covers entrepreneurship, idea generation, feasibility analysis, and launching new ventures, with a capstone project developing a business plan. The course requires MGMT 101 and ACCT 102 as prerequisites.",
       "questions": [
         "What does MGMT 251 cover?",
-        "What is the capstone project in MGMT 251?",
+        "What is included in the capstone project of MGMT 251?",
         "What are the prerequisites for MGMT 251?"
       ],
       "keywords": [
+        "provides an overview",
         "entrepreneurship",
         "idea generation",
         "feasibility analysis",
@@ -365,15 +371,13 @@
         "ACCT 102"
       ],
       "related_words": [
-        "entrepreneur",
-        "innovation",
-        "business planning",
-        "management",
-        "accounting"
+        "entrepreneurship",
+        "feasibility",
+        "venture",
+        "business plan",
+        "prerequisites"
       ],
-      "dropped_keywords": [
-        "MGMT 251"
-      ]
+      "dropped_keywords": []
     }
   },
   {
@@ -392,9 +396,9 @@
       }
     ],
     "enrichment": {
-      "summary": "MGMT 272: Strategic Management is a 3-credit course that focuses on the formulation and implementation of strategies in business organizations, covering environmental analysis, competitive advantage, and strategic decision-making. Students must have completed MGMT 101 and MGMT 217 before enrolling.",
+      "summary": "MGMT 272 focuses on the formulation and implementation of strategies in business organizations, covering environmental analysis, competitive advantage, and strategic decision-making.",
       "questions": [
-        "What does the MGMT 272 course cover?",
+        "What does MGMT 272 cover?",
         "What are the prerequisites for MGMT 272?"
       ],
       "keywords": [
@@ -404,8 +408,7 @@
         "environmental analysis",
         "competitive advantage",
         "strategic decision-making",
-        "MGMT 101",
-        "MGMT 217"
+        "prerequisites"
       ],
       "related_words": [
         "strategy",
@@ -415,7 +418,7 @@
         "analysis",
         "advantage",
         "decision-making",
-        "management"
+        "prerequisites"
       ],
       "dropped_keywords": []
     }
@@ -436,7 +439,7 @@
       }
     ],
     "enrichment": {
-      "summary": "MGMT 280: International Business Management is a course that provides an overview of international business challenges and strategies, covering topics like global trade, cross-cultural management, international finance, and multinational structures. It requires MGMT 101 and ECON 110 as prerequisites.",
+      "summary": "MGMT 280: International Business Management covers international management challenges and strategies, including global trade, cross-cultural management, international finance, and multinational structures.",
       "questions": [
         "What topics are covered in MGMT 280?",
         "What are the prerequisites for MGMT 280?"
@@ -445,17 +448,13 @@
         "global trade",
         "cross-cultural management",
         "international finance",
-        "multinational structures",
-        "MGMT 101",
-        "ECON 110"
+        "multinational structures"
       ],
       "related_words": [
-        "international business",
+        "management",
         "trade",
         "finance",
-        "management",
-        "cross-cultural",
-        "strategies"
+        "structures"
       ],
       "dropped_keywords": [
         "international business management"
@@ -478,29 +477,31 @@
       }
     ],
     "enrichment": {
-      "summary": "MGMT 299: Management Internship provides supervised work experience in various types of organizations and requires completion of internship objectives and a final reflection report. Students must be juniors and have departmental approval to enroll.",
+      "summary": "MGMT 299 is a supervised work experience course where students gain practical experience in various organizations and must complete specific objectives and submit a reflection report.",
       "questions": [
-        "What does the MGMT 299 course entail?",
-        "How long can the credits for MGMT 299 vary?",
-        "What are the requirements for completing the MGMT 299 course?",
-        "Who must approve students before they can enroll in MGMT 299?",
-        "What is the minimum year in school required to take MGMT 299?"
+        "What is the credit range for MGMT 299?",
+        "What does the course MGMT 299 entail?",
+        "What are the prerequisites for enrolling in MGMT 299?"
       ],
       "keywords": [
         "Supervised work experience",
-        "business, non-profit, or government organization",
+        "business",
+        "non-profit",
+        "government organization",
         "internship objectives",
         "final reflection report",
         "junior standing",
         "departmental approval"
       ],
       "related_words": [
-        "internship",
-        "work experience",
-        "supervision",
-        "reflection report",
-        "organization types",
-        "prerequisites"
+        "supervised",
+        "work",
+        "experience",
+        "organizations",
+        "objectives",
+        "reflection",
+        "report",
+        "standing"
       ],
       "dropped_keywords": []
     }
@@ -521,27 +522,27 @@
       }
     ],
     "enrichment": {
-      "summary": "MGMT 501: Advanced Management Theory is a 3-credit course that provides an in-depth analysis of both traditional and modern management theories, focusing on their practical application in today's organizations.",
+      "summary": "MGMT 501 is a graduate-level course that provides an in-depth analysis of classical and contemporary management theories, focusing on their practical application in modern organizational settings.",
       "questions": [
         "What is the credit value of MGMT 501?",
         "What does MGMT 501 cover?",
         "How is the content of MGMT 501 presented?",
-        "What is the prerequisite for enrolling in MGMT 501?"
+        "What is the critical approach used in MGMT 501?",
+        "In which settings are the theories in MGMT 501 applied?"
       ],
       "keywords": [
+        "An in-depth analysis",
         "classical and contemporary management theories",
         "critical approach",
         "modern organizational settings"
       ],
       "related_words": [
         "management theories",
+        "application",
         "organizational settings",
-        "practical application",
         "graduate course"
       ],
-      "dropped_keywords": [
-        "Advanced Management Theory"
-      ]
+      "dropped_keywords": []
     }
   },
   {
@@ -567,24 +568,25 @@
         "What is required to take the MGMT 512 course?"
       ],
       "keywords": [
-        "leadership frameworks",
+        "executive level",
         "strategic visioning",
         "change management",
         "ethical leadership",
         "global contexts",
+        "prerequisites",
         "MGMT 501"
       ],
       "related_words": [
-        "management theory",
-        "leadership practices",
-        "strategic planning",
-        "change leadership",
-        "ethical business practices",
-        "global business"
+        "leadership",
+        "management",
+        "practices",
+        "strategic",
+        "visioning",
+        "change",
+        "ethics",
+        "global"
       ],
-      "dropped_keywords": [
-        "executive leadership"
-      ]
+      "dropped_keywords": []
     }
   },
   {
@@ -603,10 +605,10 @@
       }
     ],
     "enrichment": {
-      "summary": "MGMT 524: Strategic Human Resources is a 3-credit course that focuses on aligning HR strategies with organizational goals, with special emphasis on talent management, organizational development, and labor relations. The course requires MGMT 501 as a prerequisite.",
+      "summary": "MGMT 524: Strategic Human Resources focuses on aligning HR strategies with organizational goals, with special emphasis on talent management, organizational development, and labor relations. The course requires MGMT 501 as a prerequisite.",
       "questions": [
-        "What is the main focus of MGMT 524?",
-        "What specific areas does MGMT 524 emphasize?",
+        "What does MGMT 524 focus on?",
+        "What are the special emphases in MGMT 524?",
         "What is the prerequisite for MGMT 524?"
       ],
       "keywords": [
@@ -615,15 +617,17 @@
         "talent management",
         "organizational development",
         "labor relations",
-        "prerequisite",
-        "MGMT 501"
+        "prerequisites"
       ],
       "related_words": [
-        "human resources",
-        "strategic management",
-        "organizational development",
-        "talent acquisition",
-        "labor law"
+        "human resource",
+        "strategic",
+        "management",
+        "talent",
+        "development",
+        "labor",
+        "relations",
+        "prerequisite"
       ],
       "dropped_keywords": []
     }
@@ -644,24 +648,26 @@
       }
     ],
     "enrichment": {
-      "summary": "MGMT 535: Project and Operations Management is a 3-credit course that focuses on applying advanced methods in project management, process improvement, lean operations, and supply chain integration.",
+      "summary": "MGMT 535 covers advanced methods in project management, process improvement, lean operations, and supply chain integration.",
       "questions": [
-        "What are the main topics covered in MGMT 535?",
-        "What are the prerequisites for enrolling in MGMT 535?"
+        "What does MGMT 535 cover?",
+        "What are the prerequisites for MGMT 535?"
       ],
       "keywords": [
-        "Project management",
-        "Process improvement",
-        "Lean operations",
-        "Supply chain integration",
-        "MGMT 501"
+        "applies advanced methods",
+        "project management",
+        "process improvement",
+        "lean operations",
+        "supply chain integration",
+        "prerequisites"
       ],
       "related_words": [
-        "project management techniques",
-        "lean manufacturing",
-        "supply chain management",
-        "operations strategy",
-        "advanced management methods"
+        "advanced methods",
+        "project management",
+        "process improvement",
+        "lean operations",
+        "supply chain integration",
+        "prerequisites"
       ],
       "dropped_keywords": []
     }
@@ -693,14 +699,20 @@
         "financial planning",
         "risk management",
         "entrepreneurs",
-        "case studies"
+        "case studies",
+        "real-world scenarios",
+        "MGMT 501",
+        "FINC 502"
       ],
       "related_words": [
-        "venture funding",
-        "startup finance",
-        "business planning",
-        "risk assessment",
-        "real-world examples"
+        "funding",
+        "financial",
+        "planning",
+        "risk",
+        "management",
+        "entrepreneur",
+        "case",
+        "studies"
       ],
       "dropped_keywords": []
     }
@@ -721,11 +733,13 @@
       }
     ],
     "enrichment": {
-      "summary": "MGMT 558 is a graduate course where students engage in real-world consulting projects with partner organizations. They work in teams to analyze client issues, develop recommendations, and present solutions.",
+      "summary": "MGMT 558 is a graduate course where students work on real-world consulting projects with partner organizations, analyzing client issues, developing recommendations, and presenting solutions. The course requires MGMT 535 and departmental approval as prerequisites.",
       "questions": [
-        "What kind of projects do students undertake in MGMT 558?",
-        "How do students collaborate in MGMT 558?",
-        "What are the deliverables expected from students in MGMT 558?"
+        "What does MGMT 558 involve?",
+        "How many credits is MGMT 558 worth?",
+        "Who can enroll in MGMT 558?",
+        "What are the main activities students engage in during MGMT 558?",
+        "What are the prerequisites for MGMT 558?"
       ],
       "keywords": [
         "real-world consulting project",
@@ -733,14 +747,19 @@
         "teams",
         "analyze client issues",
         "develop recommendations",
-        "present solutions"
+        "present solutions",
+        "MGMT 535",
+        "departmental approval"
       ],
       "related_words": [
         "consulting",
-        "project management",
-        "client analysis",
-        "teamwork",
-        "solutions"
+        "project",
+        "organizations",
+        "teams",
+        "recommendations",
+        "solutions",
+        "prerequisites",
+        "approval"
       ],
       "dropped_keywords": []
     }
@@ -761,26 +780,23 @@
       }
     ],
     "enrichment": {
-      "summary": "MGMT 570: Global Strategy is a 3-credit course focusing on developing international competition strategies, including global market entry, competitive dynamics, and cross-border mergers and acquisitions. The course requires prior completion of MGMT 501.",
+      "summary": "MGMT 570: Global Strategy is a course that focuses on developing strategies for international competition, covering topics like global market entry, competitive dynamics, and cross-border mergers and acquisitions.",
       "questions": [
-        "What does the MGMT 570: Global Strategy course cover?",
-        "What are the prerequisites for enrolling in MGMT 570: Global Strategy?"
+        "What does the MGMT 570 course cover?",
+        "What are the prerequisites for MGMT 570?"
       ],
       "keywords": [
-        "analysis",
-        "formulation",
-        "strategies",
-        "competing internationally",
+        "involves analysis and formulation",
+        "strategies for competing internationally",
         "global market entry",
         "competitive dynamics",
         "cross-border mergers and acquisitions",
-        "MGMT 501"
+        "prerequisites"
       ],
       "related_words": [
-        "international business",
+        "international competition",
         "market entry",
         "mergers and acquisitions",
-        "competitive analysis",
         "strategic planning"
       ],
       "dropped_keywords": []
@@ -802,7 +818,7 @@
       }
     ],
     "enrichment": {
-      "summary": "MGMT 598 is a variable-credit course that covers advanced topics in management, which rotate each term. Recent topics have included sustainable business models, digital transformation, and agile organizations.",
+      "summary": "MGMT 598 is a variable-credit course that covers advanced topics in management, which rotate each term, with recent subjects focusing on sustainable business models, digital transformation, and agile organizations.",
       "questions": [
         "What are the recent topics covered in MGMT 598?",
         "How many credits can MGMT 598 be taken for?",
@@ -817,11 +833,13 @@
         "agile organizations"
       ],
       "related_words": [
-        "advanced management topics",
-        "rotating course offerings",
-        "sustainability in business",
-        "digital business transformation",
-        "agile management"
+        "topics",
+        "management",
+        "rotating",
+        "sustainable",
+        "digital",
+        "transformation",
+        "organizations"
       ],
       "dropped_keywords": []
     }
@@ -842,29 +860,34 @@
       }
     ],
     "enrichment": {
-      "summary": "MGMT 599 is a 4-credit capstone project where students integrate knowledge from the MBA program to develop and present a comprehensive business case or strategic plan for either a real or hypothetical organization.",
+      "summary": "MGMT 599 is a 4-credit capstone project where students integrate their MBA knowledge to create and present a business case or strategic plan for either a real or hypothetical organization.",
       "questions": [
-        "What is the purpose of MGMT 599?",
-        "What do students need to do in MGMT 599?",
-        "Can students work on a real or hypothetical organization in MGMT 599?",
-        "What are the prerequisites for enrolling in MGMT 599?"
+        "What is the credit value of MGMT 599?",
+        "What does the MGMT 599 course entail?",
+        "Who can enroll in MGMT 599?"
       ],
       "keywords": [
+        "Credits",
+        "4",
+        "Culminating project",
+        "synthesizing knowledge",
         "MBA program",
+        "students",
+        "develop and present",
         "comprehensive business case",
         "strategic plan",
         "real or hypothetical organization"
       ],
       "related_words": [
-        "MBA",
+        "capstone",
         "project",
-        "business plan",
-        "strategic planning",
-        "synthesis"
+        "MBA",
+        "knowledge",
+        "business case",
+        "strategic plan",
+        "organization"
       ],
-      "dropped_keywords": [
-        "capstone project"
-      ]
+      "dropped_keywords": []
     }
   },
   {
@@ -883,37 +906,23 @@
       }
     ],
     "enrichment": {
-      "summary": "The course rotation schedule varies, with some courses offered every semester and others annually or biennially. The current schedule can be found on the Cendara University portal. For prerequisites marked 'departmental approval,' students should contact the department office. Internship and practicum placements are assisted, but enrollment requires a minimum GPA and advisor recommendation.",
+      "summary": "Some courses are offered every semester, while others are available annually or biennially. The current schedule can be found on the Cendara University portal. For prerequisites marked 'departmental approval,' students should contact the department office. Internship and practicum placements are assisted, but enrollment requires a minimum GPA and advisor recommendation.",
       "questions": [
-        "What is the course rotation schedule like at Cendara University?",
-        "Where can I find the current course schedule at Cendara University?",
-        "How do I handle prerequisites marked 'departmental approval'?",
-        "What kind of assistance is provided for internships and practicums?",
-        "What are the requirements for enrolling in internships and practicums?"
+        "What is the current schedule for course offerings available on the Cendara University portal?",
+        "Where should students contact for prerequisites marked 'departmental approval'?",
+        "What is required for enrollment in internships and practicums?"
       ],
       "keywords": [
         "course rotation",
-        "semester",
-        "annually",
-        "biennially",
-        "Cendara University portal",
         "department office",
-        "management@cendara.edu",
-        "placement assistance",
         "GPA",
         "advisor recommendation"
       ],
       "related_words": [
         "schedule",
-        "courses",
-        "department",
+        "portal",
         "prerequisites",
-        "internship",
-        "practicum",
-        "placement",
-        "enrollment",
-        "requirements",
-        "advisors"
+        "placement assistance"
       ],
       "dropped_keywords": []
     }
@@ -934,10 +943,10 @@
       }
     ],
     "enrichment": {
-      "summary": "The summary suggests that students should seek advice from their academic advisor in the Department of Management for more information or course planning.",
+      "summary": "For detailed information or course planning, students should consult their academic advisor in the Department of Management.",
       "questions": [
-        "Who should students consult for further details or course planning?",
-        "What is the role of the academic advisor in the Department of Management?"
+        "Who should students consult for detailed information or course planning?",
+        "What department should students contact for course planning?"
       ],
       "keywords": [
         "academic advisor",
@@ -945,8 +954,7 @@
       ],
       "related_words": [
         "advisors",
-        "management department",
-        "course planning"
+        "management"
       ],
       "dropped_keywords": []
     }

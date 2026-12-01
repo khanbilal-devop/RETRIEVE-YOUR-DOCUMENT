@@ -15,15 +15,14 @@
       }
     ],
     "enrichment": {
-      "summary": "BIOL 101 introduces students to basic biology concepts like cell structure, genetics, evolution, and ecology, with a focus on the scientific method, laboratory research, and data analysis. The course is worth 4 credit hours and has no prerequisites.",
+      "summary": "BIOL 101 introduces fundamental biology concepts like cell structure, genetics, evolution, and ecology, focusing on the scientific method, laboratory research, and data analysis.",
       "questions": [
         "What are the main topics covered in BIOL 101?",
-        "What is the emphasis of BIOL 101?",
-        "How many credit hours is BIOL 101 worth?",
-        "Are there any prerequisites for BIOL 101?"
+        "What is the emphasis in BIOL 101?",
+        "How many credit hours is BIOL 101 worth?"
       ],
       "keywords": [
-        "fundamental concepts of biology",
+        "fundamental concepts",
         "cell structure",
         "genetics",
         "evolution",
@@ -33,12 +32,15 @@
         "data analysis"
       ],
       "related_words": [
-        "biology fundamentals",
-        "cell biology basics",
-        "introductory biology",
-        "scientific methodology",
-        "laboratory techniques",
-        "data interpretation"
+        "biology",
+        "cell",
+        "structure",
+        "genetics",
+        "evolution",
+        "ecology",
+        "scientific method",
+        "laboratory",
+        "data analysis"
       ],
       "dropped_keywords": []
     }
@@ -62,8 +64,8 @@
       "summary": "BIOL 115 covers marine ecosystems, focusing on diversity, interactions, and adaptation, with fieldwork and laboratory activities.",
       "questions": [
         "What topics are covered in BIOL 115?",
-        "Are there any prerequisites for BIOL 115?",
-        "How many credit hours is BIOL 115 worth?"
+        "What kind of fieldwork is included in BIOL 115?",
+        "What laboratory activities are part of BIOL 115?"
       ],
       "keywords": [
         "marine ecosystems",
@@ -75,7 +77,7 @@
         "laboratory identification"
       ],
       "related_words": [
-        "marine biology",
+        "marine",
         "ecosystems",
         "diversity",
         "interactions",
@@ -102,15 +104,14 @@
       }
     ],
     "enrichment": {
-      "summary": "BIOL 121 covers the structure and function of biomolecules, DNA replication, gene expression, and genetic technologies. Students also perform laboratory work involving DNA extraction and electrophoresis.",
+      "summary": "BIOL 121 covers biomolecules, DNA replication, gene expression, and genetic technologies with lab work involving DNA extraction and electrophoresis.",
       "questions": [
         "What topics are covered in BIOL 121?",
-        "What kind of laboratory work is included in BIOL 121?",
-        "What are the prerequisites for BIOL 121?",
-        "How many credit hours is BIOL 121 worth?"
+        "What laboratory work is included in BIOL 121?",
+        "What are the prerequisites for BIOL 121?"
       ],
       "keywords": [
-        "structure and function of biomolecules",
+        "structure and function",
         "DNA replication",
         "gene expression",
         "genetic technologies",
@@ -118,11 +119,11 @@
         "electrophoresis"
       ],
       "related_words": [
-        "molecular biology",
         "biomolecules",
-        "DNA",
-        "gene expression",
-        "laboratory techniques"
+        "laboratory work",
+        "replication",
+        "expression",
+        "technologies"
       ],
       "dropped_keywords": []
     }
@@ -150,30 +151,27 @@
         "How many credit hours is BIOL 201 worth?"
       ],
       "keywords": [
+        "Examination",
         "plant anatomy",
+        "physiology",
+        "evolution",
+        "plant responses",
+        "environment",
+        "photosynthesis",
+        "biodiversity",
+        "terrestrial ecosystems"
+      ],
+      "related_words": [
+        "plant",
+        "anatomy",
         "physiology",
         "evolution",
         "environment",
         "photosynthesis",
         "biodiversity",
-        "terrestrial ecosystems",
-        "BIOL 101"
-      ],
-      "related_words": [
-        "botany",
-        "plant science",
-        "ecology",
-        "biology",
-        "anatomy",
-        "physiological processes",
-        "evolutionary biology",
-        "environmental response",
-        "photosynthetic processes",
         "ecosystems"
       ],
-      "dropped_keywords": [
-        "3 credit hours"
-      ]
+      "dropped_keywords": []
     }
   },
   {
@@ -192,14 +190,14 @@
       }
     ],
     "enrichment": {
-      "summary": "BIOL 221 \u2014 Genetics covers the fundamental principles of heredity, gene function, and genetic analysis in both prokaryotes and eukaryotes, with a focus on Mendelian genetics, chromosomal theory, and modern genomics.",
+      "summary": "BIOL 221 covers fundamental principles of heredity, gene function, and genetic analysis in both prokaryotes and eukaryotes, with a focus on Mendelian genetics, chromosomal theory, and modern genomics.",
       "questions": [
-        "What are the main topics covered in BIOL 221 \u2014 Genetics?",
-        "What is the prerequisite for BIOL 221 \u2014 Genetics?",
-        "How many credit hours is BIOL 221 \u2014 Genetics worth?"
+        "What are the main topics covered in BIOL 221?",
+        "What is the prerequisite for BIOL 221?",
+        "How many credit hours is BIOL 221 worth?"
       ],
       "keywords": [
-        "fundamental principles",
+        "Fundamental principles",
         "heredity",
         "gene function",
         "genetic analysis",
@@ -215,8 +213,9 @@
         "molecular biology",
         "genomics",
         "heredity",
-        "DNA",
-        "genes"
+        "gene function",
+        "principles",
+        "analysis"
       ],
       "dropped_keywords": []
     }
@@ -240,10 +239,12 @@
       "summary": "BIOL 235 covers population, community, and ecosystem ecology, focusing on biodiversity, energy flow, nutrient cycling, and human impacts. It also involves field data collection and statistical analysis.",
       "questions": [
         "What are the main topics covered in BIOL 235?",
-        "Does BIOL 235 involve any practical components?",
-        "What are the prerequisites for taking BIOL 235?"
+        "Does BIOL 235 include field data collection and statistical analysis?",
+        "What are the prerequisites for BIOL 235?"
       ],
       "keywords": [
+        "population",
+        "community",
         "ecosystem ecology",
         "biodiversity",
         "energy flow",
@@ -254,15 +255,11 @@
       ],
       "related_words": [
         "ecology",
-        "biology",
-        "environment",
-        "data analysis",
-        "fieldwork"
+        "biological systems",
+        "fieldwork",
+        "data analysis"
       ],
-      "dropped_keywords": [
-        "population ecology",
-        "community ecology"
-      ]
+      "dropped_keywords": []
     }
   },
   {
@@ -281,10 +278,9 @@
       }
     ],
     "enrichment": {
-      "summary": "BIOL 243 teaches students about experimental design, scientific writing, and quantitative analysis in biological research. Students learn critical reading, hypothesis testing, and how to use both laboratory and field techniques.",
+      "summary": "BIOL 243 teaches students about experimental design, scientific writing, and quantitative analysis in biological research, requiring BIOL 101 and MATH 150 or concurrent enrollment, and is worth 3 credit hours.",
       "questions": [
         "What topics are covered in BIOL 243?",
-        "What skills do students develop in BIOL 243?",
         "What are the prerequisites for BIOL 243?",
         "How many credit hours is BIOL 243 worth?"
       ],
@@ -294,14 +290,16 @@
         "quantitative analysis",
         "critical reading",
         "hypothesis testing",
-        "field techniques"
+        "field techniques",
+        "BIOL 101",
+        "MATH 150"
       ],
       "related_words": [
         "biological research",
-        "research methods",
-        "lab techniques",
-        "fieldwork",
-        "data analysis"
+        "experimental methods",
+        "scientific techniques",
+        "data analysis",
+        "mathematics"
       ],
       "dropped_keywords": [
         "laboratory techniques"
@@ -324,14 +322,14 @@
       }
     ],
     "enrichment": {
-      "summary": "BIOL 311 \u2014 Cell Biology covers the structure and function of eukaryotic cells, including their membranes, organelles, and cytoskeleton. The course also explores cell communication, cycle regulation, and apoptosis, with practical experience through microscope work.",
+      "summary": "BIOL 311 \u2014 Cell Biology covers the structure and function of eukaryotic cells, including their membranes, organelles, and cytoskeleton. It also explores cell communication, cycle regulation, and apoptosis through hands-on microscope work.",
       "questions": [
-        "What topics are covered in BIOL 311 \u2014 Cell Biology?",
-        "What are the prerequisites for BIOL 311 \u2014 Cell Biology?",
-        "How many credit hours is BIOL 311 \u2014 Cell Biology worth?"
+        "What topics are covered in BIOL 311?",
+        "What are the prerequisites for BIOL 311?",
+        "How many credit hours is BIOL 311 worth?"
       ],
       "keywords": [
-        "structure and function",
+        "Structure and function",
         "eukaryotic cells",
         "membranes",
         "organelles",
@@ -339,17 +337,19 @@
         "cell communication",
         "cycle regulation",
         "apoptosis",
-        "microscope work"
+        "hands-on microscope work"
       ],
       "related_words": [
-        "cellular structure",
-        "biological membranes",
-        "cell organelles",
-        "cytoskeletal elements",
-        "cell signaling",
-        "cell division",
-        "cell death",
-        "laboratory techniques"
+        "cells",
+        "structure",
+        "function",
+        "membranes",
+        "organelles",
+        "cytoskeleton",
+        "communication",
+        "regulation",
+        "apoptosis",
+        "microscope"
       ],
       "dropped_keywords": []
     }
@@ -372,23 +372,27 @@
     "enrichment": {
       "summary": "BIOL 318 is an immersive field course focusing on marine organisms, habitats, and ecological monitoring techniques, with a week-long research trip to the Gulf of Cendara.",
       "questions": [
-        "What does the BIOL 318 course cover?",
-        "Where does the BIOL 318 course take students for a research trip?",
-        "How long is the research trip for BIOL 318?"
+        "What does the course BIOL 318 cover?",
+        "Where does the course BIOL 318 take students for a research trip?",
+        "How many credit hours is the course BIOL 318 worth?"
       ],
       "keywords": [
-        "immersive field-based course",
+        "An immersive field-based course",
         "marine organisms",
         "habitats",
         "ecological monitoring techniques",
+        "week-long research trip",
         "Gulf of Cendara"
       ],
       "related_words": [
-        "marine biology",
-        "field studies",
+        "field-based",
+        "marine",
+        "organisms",
+        "habitats",
+        "ecological",
+        "monitoring",
         "research trip",
-        "Gulf of Cendara",
-        "ecological monitoring"
+        "Gulf of Cendara"
       ],
       "dropped_keywords": []
     }
@@ -409,10 +413,9 @@
       }
     ],
     "enrichment": {
-      "summary": "BIOL 350 \u2014 Evolutionary Biology is a course that delves into the mechanisms of evolution, natural selection, population genetics, and speciation. It also incorporates case studies and evolutionary analysis across various taxonomic groups.",
+      "summary": "BIOL 350 \u2014 Evolutionary Biology explores the mechanisms of evolution, natural selection, population genetics, and speciation through case studies and evolutionary analysis across major taxa.",
       "questions": [
         "What topics are covered in BIOL 350?",
-        "What are the prerequisites for BIOL 350?",
         "How many credit hours is BIOL 350 worth?"
       ],
       "keywords": [
@@ -427,10 +430,9 @@
       "related_words": [
         "evolution",
         "genetics",
-        "biology",
-        "taxa",
         "selection",
-        "analysis"
+        "analysis",
+        "taxa"
       ],
       "dropped_keywords": []
     }
@@ -464,14 +466,16 @@
         "habitat loss",
         "ecological restoration",
         "group projects",
-        "local conservation agencies"
+        "local conservation agencies",
+        "BIOL 235"
       ],
       "related_words": [
-        "biodiversity conservation",
-        "ecosystem protection",
-        "species preservation",
-        "habitat management",
-        "restoration ecology"
+        "biodiversity",
+        "conservation",
+        "extinction",
+        "restoration",
+        "projects",
+        "agencies"
       ],
       "dropped_keywords": []
     }
@@ -492,31 +496,34 @@
       }
     ],
     "enrichment": {
-      "summary": "BIOL 410 is a senior-level research project where students conduct independent research under faculty supervision, resulting in a written thesis and public defense.",
+      "summary": "BIOL 410 is a senior-level research project where students conduct original research under faculty supervision, resulting in a written thesis and public defense.",
       "questions": [
-        "What is the nature of the final project for BIOL 410?",
-        "How long are the credit hours for BIOL 410?",
-        "What are the prerequisites for enrolling in BIOL 410?"
+        "What does BIOL 410 involve?",
+        "Who supervises the research in BIOL 410?",
+        "What are the outcomes of BIOL 410?",
+        "What are the prerequisites for BIOL 410?",
+        "How many credit hours is BIOL 410 worth?"
       ],
       "keywords": [
-        "culminating research project",
+        "Culminating research project",
         "faculty supervision",
         "original research",
         "written thesis",
         "public defense",
-        "senior standing in Biology",
-        "BIOL 243"
+        "Senior standing in Biology",
+        "BIOL 243",
+        "6"
       ],
       "related_words": [
-        "senior thesis",
-        "independent research",
-        "biological research",
-        "thesis defense",
-        "research project"
+        "research",
+        "supervision",
+        "thesis",
+        "defense",
+        "senior",
+        "prerequisites",
+        "credit hours"
       ],
-      "dropped_keywords": [
-        "6 credit hours"
-      ]
+      "dropped_keywords": []
     }
   },
   {
@@ -535,14 +542,14 @@
       }
     ],
     "enrichment": {
-      "summary": "BIOL 501 at Cendara University focuses on detailed examination of genetic processes at the molecular level, covering topics like gene regulation, epigenetics, genomics, and CRISPR technologies, with hands-on lab experience in genome editing.",
+      "summary": "BIOL 501 covers genetic mechanisms at the molecular level, including gene regulation, epigenetics, genomics, and CRISPR technologies, with lab work on genome editing.",
       "questions": [
-        "What are the main topics covered in BIOL 501?",
-        "Is there any laboratory work involved in BIOL 501?",
-        "What specific genome editing techniques are taught in the lab?"
+        "What topics are covered in BIOL 501?",
+        "Does BIOL 501 include laboratory work?",
+        "What are the prerequisites for BIOL 501?"
       ],
       "keywords": [
-        "in-depth analysis",
+        "In-depth analysis",
         "genetic mechanisms",
         "molecular level",
         "gene regulation",
@@ -552,8 +559,9 @@
         "genome editing techniques"
       ],
       "related_words": [
-        "molecular genetics",
-        "genetic regulation",
+        "genetic mechanisms",
+        "molecular level",
+        "gene regulation",
         "epigenetics",
         "genomics",
         "CRISPR",
@@ -578,11 +586,11 @@
       }
     ],
     "enrichment": {
-      "summary": "BIOL 512 at Cendara University focuses on advanced cellular architecture, signal transduction, and microscopy techniques, with an emphasis on live-cell imaging and flow cytometry.",
+      "summary": "BIOL 512 at Cendara University focuses on advanced cellular architecture, signal transduction, and microscopy techniques, with hands-on experience using live-cell imaging and flow cytometry.",
       "questions": [
-        "What topics are covered in BIOL 512?",
-        "What microscopy methods are used in BIOL 512?",
-        "How is cell dynamics studied in BIOL 512?"
+        "What are the main topics covered in BIOL 512?",
+        "What methods are used in BIOL 512 to study cell dynamics?",
+        "What are the prerequisites for taking BIOL 512?"
       ],
       "keywords": [
         "Advanced study",
@@ -593,11 +601,12 @@
         "flow cytometry"
       ],
       "related_words": [
-        "cell biology",
+        "cellular",
+        "architecture",
+        "transduction",
         "microscopy",
-        "biological research",
-        "cell dynamics",
-        "biomolecular structure"
+        "imaging",
+        "cytometry"
       ],
       "dropped_keywords": []
     }
@@ -618,11 +627,11 @@
       }
     ],
     "enrichment": {
-      "summary": "BIOL 523 at Cendara University focuses on genetic variation within populations, heritability, genetic mapping, and genome-wide association studies, with hands-on bioinformatics analysis.",
+      "summary": "BIOL 523 covers genetic variation within populations, heritability, genetic mapping, and genome-wide association studies, with hands-on bioinformatics analysis. It requires BIOL 221 or instructor consent and is worth 3 credit hours.",
       "questions": [
         "What topics are covered in BIOL 523?",
-        "How many credit hours is BIOL 523 worth?",
-        "What are the prerequisites for BIOL 523?"
+        "What are the prerequisites for BIOL 523?",
+        "How many credit hours is BIOL 523 worth?"
       ],
       "keywords": [
         "genetic variation",
@@ -632,11 +641,11 @@
         "bioinformatics tools"
       ],
       "related_words": [
-        "population genetics",
-        "genetic analysis",
-        "biostatistics",
-        "genomics",
-        "data analysis"
+        "genetics",
+        "population",
+        "association studies",
+        "bioinformatics",
+        "analysis"
       ],
       "dropped_keywords": []
     }
@@ -657,14 +666,16 @@
       }
     ],
     "enrichment": {
-      "summary": "BIOL 540 focuses on the theoretical and practical aspects of ecosystem restoration and conservation, with an emphasis on adaptive management, population viability analysis, and conservation policy.",
+      "summary": "BIOL 540 focuses on ecosystem restoration and conservation, emphasizing adaptive management, population viability analysis, and conservation policy.",
       "questions": [
         "What are the main topics covered in BIOL 540?",
-        "How does BIOL 540 emphasize adaptive management?",
-        "What kind of analysis is emphasized in BIOL 540?",
-        "What is the role of conservation policy in BIOL 540?"
+        "What are the prerequisites for taking BIOL 540?",
+        "How many credit hours is BIOL 540 worth?"
       ],
       "keywords": [
+        "Evaluation",
+        "theoretical",
+        "practical",
         "ecosystem restoration",
         "conservation",
         "adaptive management",
@@ -672,8 +683,9 @@
         "conservation policy"
       ],
       "related_words": [
-        "ecology",
+        "ecosystem",
         "restoration",
+        "conservation",
         "management",
         "policy",
         "viability"
@@ -697,33 +709,29 @@
       }
     ],
     "enrichment": {
-      "summary": "BIOL 558 is a seminar-style course that covers emerging research in marine biology, focusing on topics like climate change impacts, ocean acidification, and the use of molecular tools in marine research. It requires graduate standing and is worth 2 credit hours.",
+      "summary": "BIOL 558 is a seminar-style course that covers emerging research in marine biology, focusing on topics like climate change impacts, ocean acidification, and the use of molecular tools in marine research.",
       "questions": [
-        "What topics are covered in BIOL 558?",
-        "Is BIOL 558 a seminar-style course?",
-        "What is the prerequisite for BIOL 558?",
-        "How many credit hours is BIOL 558 worth?",
-        "Does BIOL 558 focus on any specific areas of marine biology research?"
+        "What is the focus of BIOL 558?",
+        "What are some specific topics covered in BIOL 558?",
+        "Who can take BIOL 558?",
+        "How many credit hours is BIOL 558 worth?"
       ],
       "keywords": [
-        "seminar-style",
+        "Seminar-style",
         "emerging research",
         "marine biology",
         "climate change impacts",
         "ocean acidification",
-        "molecular tools",
-        "graduate standing"
+        "molecular tools"
       ],
       "related_words": [
-        "marine science",
-        "oceanography",
-        "environmental impact",
-        "biological research",
-        "graduate education"
+        "marine biology",
+        "emerging research",
+        "climate change",
+        "ocean acidification",
+        "molecular tools"
       ],
-      "dropped_keywords": [
-        "2 credit hours"
-      ]
+      "dropped_keywords": []
     }
   },
   {
@@ -746,22 +754,25 @@
       "questions": [
         "What topics are covered in BIOL 601?",
         "Are there any specific tools or software used in BIOL 601?",
-        "Who is eligible to take BIOL 601?",
-        "How many credit hours is BIOL 601 worth?"
+        "What is the credit hour requirement for BIOL 601?"
       ],
       "keywords": [
+        "Training",
         "experimental design",
         "advanced statistics",
         "grant writing",
+        "biological research",
+        "workshops",
         "R",
         "statistical modeling"
       ],
       "related_words": [
-        "biological research",
+        "experimental design",
+        "statistics",
+        "grant writing",
         "workshops",
-        "graduate courses",
-        "data analysis",
-        "scientific research"
+        "R",
+        "statistical modeling"
       ],
       "dropped_keywords": []
     }
@@ -782,10 +793,10 @@
       }
     ],
     "enrichment": {
-      "summary": "BIOL 621 focuses on analyzing whole-genome data and protein expression profiles, with an emphasis on next-generation sequencing, bioinformatics, and mass spectrometry. The course requires prior knowledge of advanced molecular genetics or permission from the instructor.",
+      "summary": "BIOL 621 focuses on analyzing whole-genome data and protein expression profiles, with an emphasis on next-generation sequencing, bioinformatics, and mass spectrometry. The course requires BIOL 501 or instructor consent and is worth 3 credit hours.",
       "questions": [
         "What are the main topics covered in BIOL 621?",
-        "What are the prerequisites for enrolling in BIOL 621?",
+        "What are the prerequisites for BIOL 621?",
         "How many credit hours is BIOL 621 worth?"
       ],
       "keywords": [
@@ -793,14 +804,15 @@
         "protein expression profiles",
         "next-generation sequencing",
         "bioinformatics",
-        "mass spectrometry"
+        "mass spectrometry",
+        "BIOL 501"
       ],
       "related_words": [
         "genomics",
         "proteomics",
-        "molecular genetics",
         "sequencing",
-        "biotechnology"
+        "bioinformatics",
+        "mass spectrometry"
       ],
       "dropped_keywords": []
     }
@@ -821,7 +833,7 @@
       }
     ],
     "enrichment": {
-      "summary": "BIOL 698 is a weekly seminar series for graduate students that includes guest speakers, student research presentations, and discussions of current literature in genetics, conservation, and cell biology. It requires graduate standing and is worth 1 credit hour.",
+      "summary": "BIOL 698 is a weekly seminar series for graduate students that includes guest speakers, student research presentations, and discussions of current literature in genetics, conservation, and cell biology.",
       "questions": [
         "What topics are covered in the BIOL 698 seminar series?",
         "Who can enroll in the BIOL 698 seminar series?",
@@ -838,15 +850,14 @@
         "graduate standing"
       ],
       "related_words": [
-        "graduate seminar",
-        "biological research",
-        "scientific discussion",
-        "credit hour",
-        "graduate program"
+        "seminar",
+        "graduate",
+        "literature",
+        "biology",
+        "research",
+        "presentations"
       ],
-      "dropped_keywords": [
-        "1 credit hour"
-      ]
+      "dropped_keywords": []
     }
   },
   {
@@ -865,29 +876,36 @@
       }
     ],
     "enrichment": {
-      "summary": "BIOL 699 involves independent, original research supervised by faculty, leading to a written dissertation and an oral defense, with variable credit hours ranging from 1 to 12 per term.",
+      "summary": "BIOL 699 involves independent, original research supervised by faculty, leading to a dissertation and an oral defense, with variable credit hours per term.",
       "questions": [
         "What does BIOL 699 entail?",
-        "How much credit can be earned in BIOL 699 per term?",
-        "Who supervises the research in BIOL 699?"
+        "Who supervises the research in BIOL 699?",
+        "What is the outcome of BIOL 699?",
+        "How many credit hours can BIOL 699 have per term?"
       ],
       "keywords": [
-        "Independent, original research",
-        "faculty supervision",
-        "written dissertation",
-        "oral defense",
-        "1\u201312 per term",
-        "Admission to Ph.D. candidacy"
+        "Independent",
+        "original",
+        "research",
+        "faculty",
+        "supervision",
+        "written",
+        "dissertation",
+        "oral",
+        "defense",
+        "variable",
+        "credit"
       ],
       "related_words": [
-        "Ph.D. candidacy",
+        "research",
+        "supervision",
         "dissertation",
-        "oral examination",
-        "research supervision",
-        "credit hours"
+        "defense",
+        "credit",
+        "terms"
       ],
       "dropped_keywords": [
-        "variable credit hours"
+        "terms"
       ]
     }
   },
@@ -907,10 +925,10 @@
       }
     ],
     "enrichment": {
-      "summary": "The concentration in Molecular Biology at Cendara University emphasizes advanced coursework in BIOL 121 (Introduction to Molecular Biology), BIOL 311 (Cell Biology), BIOL 501 (Advanced Molecular Genetics), and BIOL 621 (Genomics and Proteomics).",
+      "summary": "The concentration in Molecular Biology at Cendara University requires advanced coursework in BIOL 121, BIOL 311, BIOL 501, and BIOL 621.",
       "questions": [
-        "Which specific courses are emphasized in the Molecular Biology concentration?",
-        "What are the key advanced courses in the Molecular Biology concentration?"
+        "What are the required advanced courses for the Molecular Biology concentration?",
+        "Which courses are emphasized for the Molecular Biology concentration?"
       ],
       "keywords": [
         "advanced coursework",
@@ -920,11 +938,13 @@
         "BIOL 621"
       ],
       "related_words": [
-        "molecular biology",
-        "cell biology",
-        "genetics",
-        "genomics",
-        "proteomics"
+        "coursework",
+        "concentration",
+        "Molecular Biology",
+        "BIOL 121",
+        "BIOL 311",
+        "BIOL 501",
+        "BIOL 621"
       ],
       "dropped_keywords": []
     }
@@ -945,10 +965,10 @@
       }
     ],
     "enrichment": {
-      "summary": "The Ecology concentration track at Cendara University focuses on the courses BIOL 235, BIOL 350, and BIOL 390.",
+      "summary": "The Ecology concentration track focuses on the courses BIOL 235, BIOL 350, and BIOL 390.",
       "questions": [
         "Which courses are part of the Ecology concentration track?",
-        "What specific courses are required for the Ecology concentration?"
+        "What are the core courses for the Ecology concentration?"
       ],
       "keywords": [
         "BIOL 235",
@@ -957,13 +977,10 @@
       ],
       "related_words": [
         "concentration",
-        "courses",
-        "biology",
-        "Cendara University"
+        "track",
+        "courses"
       ],
-      "dropped_keywords": [
-        "Ecology"
-      ]
+      "dropped_keywords": []
     }
   },
   {
@@ -982,26 +999,23 @@
       }
     ],
     "enrichment": {
-      "summary": "The central courses for the Marine Biology concentration at Cendara University are BIOL 115, BIOL 318, and BIOL 558.",
+      "summary": "Central courses for the Marine Biology concentration include BIOL 115, BIOL 318, and BIOL 558.",
       "questions": [
-        "What are the central courses for the Marine Biology concentration at Cendara University?",
-        "Which courses are required for the Marine Biology concentration at Cendara University?"
+        "What are the central courses for the Marine Biology concentration?",
+        "Which courses are required for the Marine Biology concentration?"
       ],
       "keywords": [
-        "central courses",
+        "Central courses",
         "BIOL 115",
         "BIOL 318",
         "BIOL 558"
       ],
       "related_words": [
-        "courses",
+        "Marine Biology",
         "concentration",
-        "marine biology",
-        "Cendara University"
+        "courses"
       ],
-      "dropped_keywords": [
-        "Marine Biology"
-      ]
+      "dropped_keywords": []
     }
   },
   {
@@ -1020,26 +1034,23 @@
       }
     ],
     "enrichment": {
-      "summary": "The recommended courses for the Genetics specialization track at Cendara University's Graduate program are BIOL 501 (Advanced Molecular Genetics), BIOL 523 (Population and Quantitative Genetics), and BIOL 621 (Genomics and Proteomics).",
+      "summary": "The recommended courses for the Genetics specialization track at Cendara University are BIOL 501, BIOL 523, and BIOL 621.",
       "questions": [
-        "What are the recommended courses for the Genetics specialization track at Cendara University's Graduate program?",
-        "Which courses should students take if they specialize in Genetics at Cendara University's Graduate program?"
+        "What are the recommended courses for the Genetics specialization track?",
+        "Which courses should students take if they specialize in Genetics?"
       ],
       "keywords": [
-        "recommended",
         "BIOL 501",
         "BIOL 523",
         "BIOL 621"
       ],
       "related_words": [
-        "graduate courses",
-        "molecular genetics",
-        "genomics",
-        "proteomics"
+        "specialization",
+        "courses",
+        "recommended"
       ],
       "dropped_keywords": [
-        "Genetics",
-        "specialization track"
+        "Genetics"
       ]
     }
   },
@@ -1059,26 +1070,22 @@
       }
     ],
     "enrichment": {
-      "summary": "The core courses for the Conservation Biology specialization track at Cendara University are BIOL 540 \u2014 Conservation and Restoration Ecology and BIOL 390 \u2014 Conservation Biology.",
+      "summary": "The core courses for the Conservation Biology specialization track are BIOL 540 and BIOL 390.",
       "questions": [
         "What are the core courses for the Conservation Biology specialization track?",
-        "Which courses are required for the Conservation Biology specialization track?"
+        "Which courses are essential for the Conservation Biology specialization?"
       ],
       "keywords": [
-        "core",
         "BIOL 540",
         "BIOL 390"
       ],
       "related_words": [
-        "conservation",
-        "ecology",
-        "restoration",
-        "biology courses"
-      ],
-      "dropped_keywords": [
         "Conservation Biology",
-        "specialization track"
-      ]
+        "specialization",
+        "core",
+        "courses"
+      ],
+      "dropped_keywords": []
     }
   },
   {
@@ -1097,30 +1104,26 @@
       }
     ],
     "enrichment": {
-      "summary": "The key courses for the Cell Biology specialization track at Cendara University are BIOL 512, which focuses on advanced study of cellular architecture and signal transduction, and BIOL 621, which covers analysis of whole-genome data and protein expression profiles.",
+      "summary": "Key courses for the Cell Biology specialization track are BIOL 512 and BIOL 621.",
       "questions": [
-        "What are the key courses for the Cell Biology specialization track at Cendara University?",
-        "Which courses focus on cellular architecture and signal transduction in the Cell Biology specialization track?",
-        "What course covers the analysis of whole-genome data and protein expression profiles in the Cell Biology specialization track?"
+        "What are the key courses for the Cell Biology specialization track?",
+        "Which courses are essential for the Cell Biology specialization?"
       ],
       "keywords": [
-        "key courses",
+        "Key courses",
         "BIOL 512",
         "BIOL 621"
       ],
       "related_words": [
-        "cell biology",
-        "biological research",
+        "courses",
+        "specialization",
+        "biological",
+        "research",
         "genomics",
-        "proteomics",
-        "microscopy"
+        "proteomics"
       ],
       "dropped_keywords": [
-        "Cell Biology",
-        "cellular architecture",
-        "signal transduction",
-        "whole-genome data",
-        "protein expression profiles"
+        "Cell Biology"
       ]
     }
   },
@@ -1141,8 +1144,8 @@
     "enrichment": {
       "summary": "For detailed information on program requirements and course schedules, students should visit the Department of Biology website or contact Dr. Nadia Lam.",
       "questions": [
-        "Where can I find the full program requirements and course schedules?",
-        "Who should I contact if I need more information about the program?"
+        "Where can I find detailed information on program requirements and course schedules?",
+        "Who should I contact for more information about the program?"
       ],
       "keywords": [
         "Department of Biology",
@@ -1153,7 +1156,10 @@
       "related_words": [
         "program requirements",
         "course schedules",
-        "departmental advisor"
+        "Department of Biology",
+        "website",
+        "contact",
+        "Dr. Nadia Lam"
       ],
       "dropped_keywords": []
     }

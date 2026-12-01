@@ -15,15 +15,16 @@
       }
     ],
     "enrichment": {
-      "summary": "ABS (Anti-lock Braking System) is a safety feature that prevents wheels from locking up during emergency braking, thereby enhancing vehicle control and reducing stopping distances on various road surfaces.",
+      "summary": "ABS stands for Anti-lock Braking System and is a crucial safety feature in modern vehicles that prevents wheels from locking up during emergency braking, thereby enhancing vehicle control and reducing stopping distances on various road surfaces.",
       "questions": [
-        "What is ABS and what does it do?",
-        "How does ABS enhance vehicle control during emergency braking?",
-        "On which types of road surfaces does ABS reduce stopping distances?"
+        "What does ABS stand for?",
+        "What is the main purpose of ABS?",
+        "How does ABS enhance vehicle control?",
+        "On which types of surfaces does ABS reduce stopping distances?"
       ],
       "keywords": [
-        "ABS",
         "Anti-lock Braking System",
+        "wheels from locking up",
         "emergency braking situations",
         "tractive contact",
         "road surface",
@@ -32,14 +33,12 @@
       ],
       "related_words": [
         "safety feature",
-        "emergency braking",
-        "traction",
-        "road conditions",
-        "driver control"
+        "modern vehicles",
+        "wheel lock-up",
+        "enhances",
+        "reduces"
       ],
-      "dropped_keywords": [
-        "wheels locking up"
-      ]
+      "dropped_keywords": []
     }
   },
   {
@@ -58,23 +57,25 @@
       }
     ],
     "enrichment": {
-      "summary": "ABS prevents wheel lock-up during sudden or hard braking, maintains steering control, and reduces the risk of skidding or uncontrolled vehicle movement.",
+      "summary": "ABS prevents wheel lock-up, maintains steering control, and reduces the risk of skidding during sudden or hard braking.",
       "questions": [
-        "What is the key purpose of ABS?",
-        "How does ABS help with steering control during braking?",
-        "What risk does ABS reduce?"
+        "What are the key purposes of ABS?",
+        "How does ABS help during sudden or hard braking?",
+        "What does ABS allow the driver to do while braking?",
+        "What risk does ABS reduce?",
+        "What happens if a wheel about to lock is detected?"
       ],
       "keywords": [
         "wheel lock-up",
         "steering control",
+        "maneuver the vehicle",
         "skidding"
       ],
       "related_words": [
-        "sudden braking",
+        "sudden",
         "hard braking",
-        "vehicle stability",
-        "road safety",
-        "traction"
+        "vehicle control",
+        "uncontrolled vehicle movement"
       ],
       "dropped_keywords": []
     }
@@ -95,29 +96,34 @@
       }
     ],
     "enrichment": {
-      "summary": "ABS works by using sensors to monitor wheel speed, an electronic control unit to process the data, and hydraulic valves to adjust brake pressure, preventing wheel lock-up and maintaining control during braking.",
+      "summary": "ABS uses sensors, valves, and an electronic control unit to monitor wheel speed and prevent lock-up by rapidly adjusting brake pressure.",
       "questions": [
-        "What components are used in the ABS system?",
-        "How does the ABS system prevent wheel lock-up?",
+        "What components are used in the operation of ABS?",
+        "How does ABS prevent wheel lock-up?",
         "What does the electronic control unit do in the ABS system?",
         "How often do the valves adjust brake pressure?",
-        "What is the result of the ABS system's operation?"
+        "What is the result of the rapid adjustment of brake pressure by the ABS system?"
       ],
       "keywords": [
+        "ABS",
         "sensors",
         "valves",
-        "electronic control units"
+        "electronic control unit"
       ],
       "related_words": [
         "sensors",
         "valves",
-        "electronic control",
+        "electronic control unit",
+        "wheel speed",
+        "lock-up",
         "brake pressure",
-        "wheel speed"
+        "modulator"
       ],
       "dropped_keywords": [
         "wheel speed",
-        "hydraulic brake pressure"
+        "lock-up",
+        "brake pressure",
+        "modulator"
       ]
     }
   },
@@ -137,25 +143,23 @@
       }
     ],
     "enrichment": {
-      "summary": "ABS monitors the rotational speed of each wheel continuously and activates if there is a sudden decrease in speed, indicating potential lock-up.",
+      "summary": "ABS uses sensors to monitor wheel speed continuously and activates if there's a sudden decrease indicating potential lock-up.",
       "questions": [
-        "What does ABS do when it detects a sudden decrease in wheel speed?",
-        "How does ABS know if a wheel is about to lock up?"
+        "What does ABS use to monitor wheel speed?",
+        "What happens if a sensor detects a sudden decrease in wheel speed?"
       ],
       "keywords": [
         "ABS",
         "sensors",
         "rotational speed",
-        "wheel",
-        "sudden decrease",
-        "lock-up"
+        "wheel speed",
+        "sudden decrease"
       ],
       "related_words": [
-        "wheel speed",
-        "sensor",
-        "braking system",
-        "vehicle safety",
-        "emergency braking"
+        "monitoring",
+        "lock-up",
+        "sensors",
+        "wheel speed"
       ],
       "dropped_keywords": []
     }
@@ -176,24 +180,24 @@
       }
     ],
     "enrichment": {
-      "summary": "The Electronic Control Unit (ECU) processes data from wheel speed sensors and manages brake pressure to prevent wheel lock-up.",
+      "summary": "The ECU processes data from wheel speed sensors and regulates brake pressure to prevent wheel lock-up.",
       "questions": [
         "What does the ECU do when it detects a wheel about to lock?",
         "How does the ECU control brake pressure?"
       ],
       "keywords": [
+        "ECU",
         "wheel speed sensors",
         "hydraulic brake pressure",
         "modulator"
       ],
       "related_words": [
-        "brake pressure management",
-        "wheel speed monitoring",
-        "vehicle control"
+        "ECU",
+        "wheel speed",
+        "brake pressure",
+        "modulator"
       ],
-      "dropped_keywords": [
-        "Electronic Control Unit"
-      ]
+      "dropped_keywords": []
     }
   },
   {
@@ -212,27 +216,24 @@
       }
     ],
     "enrichment": {
-      "summary": "Hydraulic valves adjust brake pressure to each wheel frequently, causing a pulsating sensation in the brake pedal.",
+      "summary": "Hydraulic valves adjust brake pressure to each wheel frequently to prevent lock-up.",
       "questions": [
-        "What does the hydraulic valve do in the context of ABS?",
-        "How often does the process of adjusting brake pressure occur?",
-        "What feeling might a driver experience when ABS is active?"
+        "What does the modulator do?",
+        "How often does the process occur?"
       ],
       "keywords": [
-        "brake pressure",
+        "increase or decrease brake pressure",
         "each wheel",
-        "process occurs"
+        "many times per second"
       ],
       "related_words": [
-        "brake pressure adjustment",
-        "ABS operation",
-        "pulsating pedal",
-        "wheel-specific braking",
-        "vehicle control"
+        "brake pressure",
+        "wheel",
+        "modulator",
+        "process"
       ],
       "dropped_keywords": [
-        "hydraulic valves",
-        "pulsating brake pedal"
+        "hydraulic valves"
       ]
     }
   },
@@ -258,21 +259,20 @@
         "How does ABS allow the driver to steer during heavy braking?"
       ],
       "keywords": [
-        "brakes repeatedly",
-        "quick succession"
+        "releasing and then reapplying",
+        "repeatedly in quick succession",
+        "wheels from locking up",
+        "continue to steer effectively"
       ],
       "related_words": [
-        "brake pressure",
-        "wheel speed sensors",
-        "electronic control unit",
-        "hydraulic valves",
-        "pulsating brake pedal"
+        "releasing",
+        "reapplying",
+        "brakes",
+        "quick succession",
+        "steering control",
+        "heavy braking"
       ],
-      "dropped_keywords": [
-        "releasing and reapplying",
-        "wheel lock-up",
-        "steering control"
-      ]
+      "dropped_keywords": []
     }
   },
   {
@@ -296,20 +296,22 @@
         "What are the advantages of ABS?",
         "How does ABS improve steering control?",
         "In what conditions does ABS reduce stopping distances?",
-        "What does ABS do to reduce tire wear?"
+        "What does ABS prevent regarding tire wear?"
       ],
       "keywords": [
         "Improved Steering Control",
         "Shorter Stopping Distance",
-        "Reduced Tire Wear",
-        "skidding"
+        "Reduced Tire Wear"
       ],
       "related_words": [
         "steering",
+        "obstacles",
         "braking",
+        "slippery",
+        "wet",
         "tires",
         "wear",
-        "slippery roads"
+        "skidding"
       ],
       "dropped_keywords": []
     }
@@ -333,21 +335,21 @@
       "summary": "ABS is most useful on wet or icy roads, gravel or loose road surfaces, and during emergency stops that require both braking and steering.",
       "questions": [
         "When is ABS most useful?",
-        "What types of road conditions benefit the most from ABS?",
-        "In what kind of emergency situations does ABS provide the most assistance?"
+        "What types of road conditions benefit from ABS?",
+        "In what kind of emergency stops does ABS help?"
       ],
       "keywords": [
         "Wet or icy roads",
         "Gravel or loose road surfaces",
-        "Emergency stops",
-        "Braking and steering maneuvers"
+        "Emergency stops"
       ],
       "related_words": [
-        "slippery roads",
-        "icy conditions",
-        "loose soil",
-        "emergency braking",
-        "steering control"
+        "emergency stops",
+        "road surfaces",
+        "wet",
+        "icy",
+        "gravel",
+        "loose"
       ],
       "dropped_keywords": []
     }
@@ -368,23 +370,28 @@
       }
     ],
     "enrichment": {
-      "summary": "ABS does not always decrease stopping distance on loose gravel or snow, and it is not a replacement for safe driving practices.",
+      "summary": "ABS does not decrease stopping distance in all conditions, particularly on loose gravel or snow, and it is not a substitute for safe driving practices.",
       "questions": [
-        "When is ABS least effective in reducing stopping distance?",
-        "What should drivers do to ensure safety when driving on loose gravel or snow?"
+        "What are some conditions where ABS does not decrease stopping distance?",
+        "Why is it important to maintain a safe following distance when using ABS?"
       ],
       "keywords": [
         "ABS",
-        "decrease stopping distance",
+        "does not decrease stopping distance",
         "loose gravel",
         "snow",
-        "safe driving"
+        "locked wheels",
+        "material in front of the tires",
+        "safe driving",
+        "safe following distance"
       ],
       "related_words": [
-        "safety",
-        "emergency braking",
-        "road conditions",
-        "tire traction",
+        "stopping distance",
+        "gravel",
+        "snow",
+        "locked wheels",
+        "material",
+        "safe driving",
         "following distance"
       ],
       "dropped_keywords": []
@@ -419,11 +426,11 @@
         "firm, continuous pressure"
       ],
       "related_words": [
+        "hard braking",
+        "pulsating",
+        "brake pedal",
         "ABS",
-        "braking",
-        "sensation",
-        "pedal",
-        "pressure"
+        "firm, continuous pressure"
       ],
       "dropped_keywords": []
     }
@@ -444,24 +451,29 @@
       }
     ],
     "enrichment": {
-      "summary": "ABS is a crucial safety feature that helps drivers maintain control during emergency braking, thereby saving lives and improving road safety.",
+      "summary": "ABS is a crucial safety technology that helps drivers maintain control during emergencies, thereby saving lives and improving road safety.",
       "questions": [
-        "What is ABS and why is it important?",
-        "How does ABS help drivers in emergency situations?"
+        "What is ABS and how does it benefit drivers?",
+        "How can drivers maximize the benefits of ABS?",
+        "In what way does ABS contribute to safer roads?"
       ],
       "keywords": [
         "Anti-lock Braking System",
         "critical automotive safety technology",
         "helping drivers maintain control",
-        "emergency situations"
+        "emergency situations",
+        "maximize its benefits"
       ],
       "related_words": [
-        "safety feature",
-        "emergency braking",
-        "road safety",
-        "driver control"
+        "safety",
+        "control",
+        "emergency",
+        "benefits",
+        "roads"
       ],
-      "dropped_keywords": []
+      "dropped_keywords": [
+        "contributing to safer roads"
+      ]
     }
   },
   {
@@ -482,7 +494,7 @@
       }
     ],
     "enrichment": {
-      "summary": "The references provide information on the National Highway Traffic Safety Administration's page about Anti-lock Braking Systems and How Stuff Works' explanation of how ABS works.",
+      "summary": "The references provide information on Anti-lock Braking Systems (ABS) from the National Highway Traffic Safety Administration and How Stuff Works.",
       "questions": [],
       "keywords": [
         "NHTSA",
@@ -491,9 +503,10 @@
         "Anti-lock Braking"
       ],
       "related_words": [
-        "ABS",
-        "safety systems",
-        "vehicle technology"
+        "Anti-lock Braking System",
+        "safety",
+        "vehicle",
+        "emergency braking"
       ],
       "dropped_keywords": []
     }

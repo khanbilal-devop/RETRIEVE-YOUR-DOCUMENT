@@ -15,30 +15,27 @@
       }
     ],
     "enrichment": {
-      "summary": "Opening the fuel knob on an Aventro vehicle involves several steps including ensuring the engine is off, locating and pulling the release lever, exiting the car, and then turning and removing the fuel knob.",
+      "summary": "Opening the fuel knob on an Aventro vehicle involves several steps to ensure safe and easy access for refueling.",
       "questions": [
-        "What are the steps to open the fuel knob on an Aventro vehicle?",
-        "Where is the fuel knob release lever typically found on an Aventro vehicle?",
-        "How do you know the fuel lid has been released after pulling the lever?",
-        "What should you do after removing the fuel knob during refueling?",
-        "How do you close the fuel lid after refueling?"
+        "What is the process for opening the fuel knob on an Aventro vehicle?",
+        "How many steps are involved in opening the fuel knob on an Aventro vehicle?"
       ],
       "keywords": [
         "fuel knob",
-        "fuel cap"
+        "fuel cap",
+        "Aventro vehicle",
+        "safe and easy access",
+        "refuel"
       ],
       "related_words": [
-        "vehicle refueling",
-        "fuel cap removal",
-        "car maintenance",
-        "fuel lid operation",
-        "Aventro car"
+        "vehicle",
+        "fuel",
+        "knob",
+        "cap",
+        "steps",
+        "refueling"
       ],
-      "dropped_keywords": [
-        "release lever",
-        "fuel lid",
-        "fuel door"
-      ]
+      "dropped_keywords": []
     }
   },
   {
@@ -57,38 +54,33 @@
       }
     ],
     "enrichment": {
-      "summary": "To open the fuel knob in an Aventro car, first park and turn off the engine, then locate and pull the release lever, exit the car, open the fuel lid, remove the fuel knob, refuel, and finally reseal the fuel knob and lid.",
+      "summary": "Steps to open the fuel knob include parking the car, locating the release lever, pulling it, exiting the car, opening the fuel lid, removing the fuel knob, refueling, and securing the fuel knob and lid afterward.",
       "questions": [
-        "What should you do before attempting to open the fuel knob?",
-        "Where can the fuel knob release lever be found?",
-        "How do you know the fuel lid has been released?",
-        "What should you do after removing the fuel knob during refueling?",
-        "How do you ensure the fuel knob is properly sealed after refueling?"
+        "What should you do first before attempting to open the fuel knob?",
+        "Where can the fuel knob release lever typically be found?",
+        "How should you pull the release lever?",
+        "What should you do after pulling the release lever?",
+        "What should you do after opening the fuel lid?"
       ],
       "keywords": [
-        "park",
-        "switch off the engine",
+        "park & switch off the engine",
         "fuel knob release lever",
-        "fuel lid",
-        "fuel knob",
-        "anti-clockwise",
-        "secure slot",
-        "click",
-        "refuel",
-        "parking brake"
+        "pull up or push",
+        "fuel pump icon",
+        "exit the car",
+        "fuel lid"
       ],
       "related_words": [
-        "vehicle",
-        "engine",
-        "lid",
-        "cap",
-        "twist",
-        "securely",
-        "click",
-        "slot",
-        "refueling"
+        "parking brake",
+        "fuel lid",
+        "fuel cap",
+        "secure slot",
+        "click"
       ],
-      "dropped_keywords": []
+      "dropped_keywords": [
+        "twist the fuel knob anti-clockwise",
+        "screw the fuel knob back on clockwise"
+      ]
     }
   },
   {
@@ -110,31 +102,26 @@
       }
     ],
     "enrichment": {
-      "summary": "This chunk provides additional tips for opening the fuel knob in Aventro cars, including ensuring the car is unlocked, not forcing the cap, and checking the owner's manual for electric or hybrid models.",
+      "summary": "This chunk provides additional tips for opening the fuel knob in Aventro cars, including ensuring the car is unlocked, not forcing the cap, and checking the owner's manual for electric and hybrid models.",
       "questions": [
-        "What should I do if the fuel lid doesn't open?",
-        "What should I do if the fuel knob is stuck?",
-        "What specific instructions should I follow for electric or hybrid models?",
-        "Where can I find more information if I have trouble opening the fuel knob?"
+        "What should you ensure before trying to open the fuel lid if it doesn't open?",
+        "What should you do if the fuel knob is stuck?",
+        "What specific instructions should be followed for electric and hybrid models?",
+        "What should you do if you still have trouble opening the fuel knob?"
       ],
       "keywords": [
-        "Fuel Lid",
-        "Unlock",
-        "Release Mechanism",
-        "Hybrid Models",
-        "Owner's Manual",
-        "Service Center"
+        "car is unlocked",
+        "release mechanism",
+        "owner's manual",
+        "electric & hybrid models"
       ],
       "related_words": [
-        "car door",
-        "fuel cap",
-        "vehicle maintenance",
-        "safety precautions",
+        "fuel lid",
+        "stuck",
+        "owner's manual",
         "service center"
       ],
-      "dropped_keywords": [
-        "Electric Models"
-      ]
+      "dropped_keywords": []
     }
   }
 ]

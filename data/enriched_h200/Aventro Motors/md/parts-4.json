@@ -15,12 +15,12 @@
       }
     ],
     "enrichment": {
-      "summary": "This section provides an industry-standard reference price list for parts and services, including ranges for various components and maintenance tasks.",
+      "summary": "This section provides an industry-standard reference for the price list of parts and services, including ranges for various components and services.",
       "questions": [
         "What is the price range for seats?",
         "How much do door locks typically cost?",
-        "What is the price range for an exhaust system?",
-        "What is the price range for a steering column?",
+        "What is the price range for the exhaust system?",
+        "What is the price range for the steering column?",
         "What is the price range for side mirrors?"
       ],
       "keywords": [
@@ -28,19 +28,13 @@
         "Industry Standard Reference"
       ],
       "related_words": [
-        "industry standards",
-        "vehicle parts",
-        "service pricing",
-        "automotive maintenance",
-        "parts cost"
+        "price list",
+        "industry standard",
+        "parts",
+        "services",
+        "price range"
       ],
-      "dropped_keywords": [
-        "Seats",
-        "Door Locks",
-        "Exhaust System",
-        "Steering Column",
-        "Side Mirrors"
-      ]
+      "dropped_keywords": []
     }
   },
   {
@@ -59,7 +53,7 @@
       }
     ],
     "enrichment": {
-      "summary": "The chunk provides industry standard price ranges for various car parts including seats, door locks, exhaust systems, steering columns, and side mirrors, along with additional notes on each part.",
+      "summary": "The chunk lists the industry standard prices for various car parts including seats, door locks, exhaust systems, steering columns, and side mirrors, along with additional notes on each.",
       "questions": [
         "What is the industry standard price range for seats?",
         "What is the industry standard price range for door locks?",
@@ -68,20 +62,22 @@
         "What is the industry standard price range for side mirrors?"
       ],
       "keywords": [
-        "industry standard price",
-        "\u20b9, in thousands",
-        "varies by material, segment",
-        "central locking cost extra",
-        "depends on vehicle & material",
-        "could be manual or power",
-        "with/without electrical adjust"
+        "Seats",
+        "Door Locks",
+        "Exhaust System",
+        "Steering Column",
+        "Side Mirrors"
       ],
       "related_words": [
-        "car parts",
-        "pricing",
-        "industry standards",
-        "vehicle components",
-        "price range"
+        "industry standard",
+        "price range",
+        "material",
+        "segment",
+        "central locking",
+        "vehicle",
+        "material",
+        "steering column",
+        "side mirrors"
       ],
       "dropped_keywords": []
     }
@@ -102,29 +98,37 @@
       }
     ],
     "enrichment": {
-      "summary": "The chunk provides details on the industry-standard pricing for various services including regular maintenance, engine overhaul, battery replacement, transmission repair, brake service, and suspension check.",
+      "summary": "The chunk lists the industry standard prices for various services along with their frequency and notes.",
       "questions": [
-        "What is the industry-standard price range for regular maintenance?",
+        "What is the industry standard price range for regular maintenance?",
         "How much does an engine overhaul typically cost?",
         "What is the price range for battery replacement in petrol/diesel vehicles?",
-        "How do the costs for battery replacement differ between standard and electric vehicles?",
-        "What is the typical price range for transmission repair?"
+        "How much does battery replacement cost in electric vehicles?",
+        "What is the price range for transmission repair?",
+        "What is the price range for brake service?",
+        "What is the price range for a suspension check?"
       ],
       "keywords": [
-        "industry standard price",
-        "Regular Maintenance",
-        "Engine Overhaul",
-        "Battery Replacement",
-        "Transmission Repair",
-        "Brake Service",
-        "Suspension Check"
+        "Industry Standard Price",
+        "\u20b9, in thousands",
+        "Per service",
+        "depends on engine size",
+        "Lower for standard",
+        "high for EV",
+        "AT costlier than MT",
+        "Pads & discs extra",
+        "Excludes actual part replacement"
       ],
       "related_words": [
-        "service pricing",
-        "vehicle maintenance",
-        "automotive repair",
-        "industry standards",
-        "vehicle parts"
+        "industry standard",
+        "price range",
+        "service center",
+        "vehicle",
+        "engine",
+        "battery",
+        "transmission",
+        "brake",
+        "suspension"
       ],
       "dropped_keywords": []
     }
@@ -145,42 +149,39 @@
       }
     ],
     "enrichment": {
-      "summary": "The notes section explains that prices are in thousands of Indian Rupees, excluding taxes and labor unless noted, and that actual prices can vary based on location, vehicle model, and part specifics. It also mentions that EV battery costs are higher due to advanced technology and that service estimates are approximate and depend on the vehicle's condition and variant.",
+      "summary": "The notes section explains that prices are in thousands of Indian Rupees, excluding taxes and labor unless noted, and that actual prices can vary based on location, vehicle model, and part type. It also mentions that EV battery costs are higher and all service estimates are approximate.",
       "questions": [
-        "What is the currency used for pricing in the notes section?",
-        "Are the prices inclusive or exclusive of taxes and labor?",
+        "What is the currency used for pricing in thousands?",
+        "Do prices include taxes and labor?",
         "What factors can cause price variations at Aventro Motors service centers?",
-        "Why are battery costs for electric vehicles higher?",
-        "Are the service estimates exact or approximate?"
+        "Why are battery costs higher for electric vehicles?",
+        "Are service estimates exact or approximate?"
       ],
       "keywords": [
-        "Prices",
-        "thousands of Indian Rupees",
+        "Prices are in thousands of Indian Rupees",
+        "exclusive of taxes and labour",
+        "may vary depending on city, model, and part variants",
+        "For Electric Vehicles (EV)",
+        "battery costs are significantly higher due to advanced technology",
+        "All service estimates are approximations and subject to vehicle condition and variant"
+      ],
+      "related_words": [
+        "prices",
+        "Indian Rupees",
         "taxes",
+        "labor",
         "city",
         "model",
         "part variants",
-        "Electric Vehicles (EV)",
+        "Electric Vehicles",
+        "battery costs",
         "advanced technology",
         "service estimates",
+        "approximations",
         "vehicle condition",
         "variant"
       ],
-      "related_words": [
-        "pricing",
-        "currency",
-        "tax",
-        "labor cost",
-        "vehicle model",
-        "electric vehicle",
-        "battery",
-        "service center",
-        "approximation",
-        "condition"
-      ],
-      "dropped_keywords": [
-        "labor"
-      ]
+      "dropped_keywords": []
     }
   },
   {
@@ -198,24 +199,22 @@
       }
     ],
     "enrichment": {
-      "summary": "For specific quotes and bookings of parts or services, customers can contact Aventro Motors via email or visit their nearest service center.",
+      "summary": "For specific quotes and bookings of parts or services, one can contact info@aventromotors.com or visit the nearest Aventro Service Center.",
       "questions": [
-        "How can customers get a quote for parts or services?",
-        "Where can customers book parts or services?"
+        "How can I get a quote for parts or services?",
+        "Where can I book parts or services?"
       ],
       "keywords": [
-        "parts/service-specific quote",
-        "contact",
         "info@aventromotors.com",
-        "nearest Aventro Service Center"
+        "Aventro Service Center"
       ],
       "related_words": [
         "quote",
         "booking",
-        "service center",
-        "contact information",
         "parts",
-        "services"
+        "services",
+        "contact",
+        "nearest"
       ],
       "dropped_keywords": []
     }

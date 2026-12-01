@@ -1,0 +1,70 @@
+Tue Dec  1 02:06:05 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 570.86.15              Driver Version: 570.86.15      CUDA Version: 12.8     |
+|-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  NVIDIA H200                    On  |   00000000:9B:00.0 Off |                    0 |
+| N/A   49C    P0             87W /  700W |       1MiB / 143771MiB |      0%      Default |
+|                                         |                        |             Disabled |
++-----------------------------------------+------------------------+----------------------+
+                                                                                         
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|  No running processes found                                                             |
++-----------------------------------------------------------------------------------------+
+115 files already done, 119 left
+Loading weights:   0%|          | 0/339 [00:00<?, ?it/s]Loading weights:  14%|█▍        | 47/339 [00:00<00:00, 465.80it/s]Loading weights:  32%|███▏      | 110/339 [00:00<00:00, 552.72it/s]Loading weights:  60%|██████    | 205/339 [00:00<00:00, 722.51it/s]Loading weights:  83%|████████▎ | 280/339 [00:00<00:00, 724.76it/s]Loading weights: 100%|██████████| 339/339 [00:00<00:00, 754.88it/s]
+saved CloudWay-24 / mumbai inbound & outbound flights.json | 26 chunks | 369s
+saved CloudWay-24 / ravelling with pets.json | 37 chunks | 531s
+saved CloudWay-24 / special assistance.json | 47 chunks | 611s
+saved CloudWay-24 / special baggage policy.json | 58 chunks | 668s
+saved CloudWay-24 / staff (pilots and cabin crew) cab policy.json | 69 chunks | 694s
+saved CloudWay-24 / staff accommodation policy.json | 79 chunks | 755s
+saved CloudWay-24 / staff expense claim procedure.json | 90 chunks | 782s
+saved CloudWay-24 / student offers.json | 97 chunks | 803s
+saved CloudWay-24 / trainee pilot programme.json | 102 chunks | 820s
+saved CloudWay-24 / upgrade your seat.json | 111 chunks | 841s
+saved CloudWay-24 / visa and passport requirements asia.json | 125 chunks | 883s
+saved CloudWay-24 / web check-in guide.json | 138 chunks | 913s
+saved Velvera Technologies / accessories.json | 151 chunks | 1140s
+saved Velvera Technologies / audio_catalog.json | 154 chunks | 1201s
+saved Velvera Technologies / audio_usage_guide.json | 181 chunks | 1383s
+saved Velvera Technologies / awards_and_recognition.json | 190 chunks | 1414s
+saved Velvera Technologies / build_your_own.json | 204 chunks | 1939s
+saved Velvera Technologies / contact_info.json | 210 chunks | 1965s
+saved Velvera Technologies / corporate_booking.json | 226 chunks | 2011s
+saved Velvera Technologies / corporate_booking_faqs.json | 231 chunks | 2057s
+saved Velvera Technologies / environmental_policy.json | 237 chunks | 2072s
+saved Velvera Technologies / phone_catalog.json | 256 chunks | 2209s
+saved Velvera Technologies / phone_usage_guide.json | 270 chunks | 2254s
+saved Velvera Technologies / productivity_tools_usage_guide.json | 273 chunks | 2265s
+saved Velvera Technologies / promotional_offers.json | 277 chunks | 2280s
+saved Velvera Technologies / purchasing.json | 292 chunks | 2319s
+saved Velvera Technologies / servicing_details.json | 295 chunks | 2328s
+saved Velvera Technologies / software_upgrade_policy.json | 304 chunks | 2350s
+saved Velvera Technologies / special_editions.json | 311 chunks | 2470s
+saved Velvera Technologies / store_locations.json | 313 chunks | 2477s
+saved Velvera Technologies / tablet_catalog.json | 317 chunks | 2494s
+saved Velvera Technologies / tablet_usage_guide.json | 333 chunks | 2546s
+saved Velvera Technologies / terms_and_conditions.json | 340 chunks | 2563s
+saved Velvera Technologies / usage_guide.json | 345 chunks | 2580s
+saved Velvera Technologies / usage_guide_chargers.json | 350 chunks | 2595s
+saved Velvera Technologies / velevra_company.json | 395 chunks | 2738s
+saved Velvera Technologies / velevra_start.json | 406 chunks | 2843s
+saved Velvera Technologies / velvera_audio.json | 417 chunks | 2885s
+saved Velvera Technologies / velvera_core.json | 429 chunks | 2935s
+saved Velvera Technologies / velvera_edge.json | 442 chunks | 2978s
+saved Velvera Technologies / velvera_nexus.json | 453 chunks | 3017s
+saved Velvera Technologies / velvera_one.json | 465 chunks | 3057s
+saved Velvera Technologies / velvera_one_pro.json | 477 chunks | 3096s
+saved Velvera Technologies / velvera_one_ultra.json | 489 chunks | 3142s
+saved Velvera Technologies / velvera_pad.json | 510 chunks | 3214s
+saved Velvera Technologies / velvera_plus.json | 520 chunks | 3245s
+saved Velvera Technologies / velvera_watch.json | 536 chunks | 3297s
+slurmstepd: error: *** JOB 12271130 ON d4052 CANCELLED AT 2026-12-01T03:06:31 DUE TO TIME LIMIT ***

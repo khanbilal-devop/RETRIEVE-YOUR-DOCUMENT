@@ -15,16 +15,23 @@
       }
     ],
     "enrichment": {
-      "summary": "Aventro Motors offers an easy way to sell your car if you are looking to upgrade your vehicle.",
-      "questions": [],
+      "summary": "Aventro Motors helps you sell your car easily if you are thinking of upgrading your vehicle.",
+      "questions": [
+        "Sell your car easily with whom?",
+        "What should you think about before selling your car?",
+        "How can you sell your car with Aventro Motors?"
+      ],
       "keywords": [
         "sell your car",
         "Aventro Motors"
       ],
       "related_words": [
-        "car sale",
-        "vehicle upgrade",
-        "sell car easily"
+        "upgrade",
+        "drive",
+        "sell",
+        "car",
+        "easily",
+        "Aventro Motors"
       ],
       "dropped_keywords": [
         "upgrade your drive"
@@ -47,24 +54,26 @@
       }
     ],
     "enrichment": {
-      "summary": "Aventro offers a hassle-free car selling process with quick, transparent, and convenient services, a best value guarantee, and pan-India coverage with 20+ service locations.",
+      "summary": "Aventro offers a hassle-free process for selling your car, ensuring quick, transparent, and convenient transactions. They also provide a best value guarantee and cover 20+ service locations nationwide for inspections and support.",
       "questions": [
-        "What kind of process does Aventro provide for selling a car?",
-        "What guarantee does Aventro offer when selling a car?",
-        "Does Aventro have service locations across India?"
+        "What kind of process does Aventro offer for selling your car?",
+        "What guarantee does Aventro provide when selling your car?",
+        "How many service locations does Aventro have for inspections and support?"
       ],
       "keywords": [
-        "hassle-free process",
-        "best value guarantee",
-        "pan-India coverage",
-        "service locations"
+        "Hassle-Free Process",
+        "Best Value Guarantee",
+        "Pan-India Coverage"
       ],
       "related_words": [
-        "car selling",
-        "transparent process",
-        "competitive price",
-        "nationwide service",
-        "inspection centers"
+        "hassle-free",
+        "process",
+        "transparent",
+        "convenient",
+        "best value",
+        "guarantee",
+        "service locations",
+        "nationwide"
       ],
       "dropped_keywords": []
     }
@@ -89,34 +98,34 @@
       }
     ],
     "enrichment": {
-      "summary": "To start selling your car, contact Aventro Motors by phone or email to book a free inspection at their nearest service center. The inspection evaluates your car based on various factors without any obligation to sell.",
+      "summary": "To start selling your car, contact Aventro Motors via phone or email to book a free inspection at their nearest service center. The inspection evaluates your car based on its condition, make, model, year, and mileage, with no obligation to sell afterward.",
       "questions": [
         "How can I book a free car inspection?",
-        "What information does Aventro use to evaluate my car during the inspection?",
-        "Is there any obligation to sell my car after the inspection?",
-        "What are the contact details to book a free car inspection?",
-        "Can I book a free car inspection online?"
+        "What information does the inspection evaluate?",
+        "Is there any obligation to sell after the evaluation?"
       ],
       "keywords": [
-        "free inspection",
+        "Contact us",
+        "schedule a free inspection",
         "nearest Aventro Service Center",
         "expert team",
+        "evaluate your car",
         "condition",
         "make",
         "model",
         "year",
         "mileage",
-        "no obligation"
+        "No obligation to sell"
       ],
       "related_words": [
         "inspection",
         "evaluation",
-        "car",
         "service center",
         "contact",
-        "phone",
-        "email",
-        "obligation"
+        "book",
+        "free",
+        "obligation",
+        "sell"
       ],
       "dropped_keywords": []
     }
@@ -137,27 +146,30 @@
       }
     ],
     "enrichment": {
-      "summary": "Aventro Motors provides a fair and instant offer based on the latest market value for your car, ensuring transparency and no hidden charges. The offer is valid for various types of vehicles including Hatchbacks, Sedans, and SUVs.",
+      "summary": "Receive a fair and instant offer based on the latest market value, with transparent pricing and no hidden charges. The offer is the best value regardless of the car type, which includes Hatchbacks, Sedans, or SUVs.",
       "questions": [
-        "What kind of offers does Aventro Motors provide?",
-        "How are the prices for the offers determined?",
-        "Are there any hidden charges in the offer process?"
+        "What kind of offers are provided?",
+        "How is the pricing made transparent?",
+        "Are there any hidden charges?",
+        "Does the offer depend on the car type?",
+        "What types of vehicles are included in the offer?"
       ],
       "keywords": [
         "fair and instant offer",
         "latest market value",
         "transparent pricing",
         "no hidden charges",
+        "best value",
         "Hatchback",
         "Sedan",
         "SUV"
       ],
       "related_words": [
         "market value",
-        "transparency",
+        "pricing",
         "charges",
-        "vehicle types",
-        "instant offer"
+        "car types",
+        "transparency"
       ],
       "dropped_keywords": []
     }
@@ -178,10 +190,10 @@
       }
     ],
     "enrichment": {
-      "summary": "After accepting the offer, minimal paperwork is required, and Aventro handles the registration certificate (RC) transfer and documentation. Payment is received instantly through the customer's preferred method, and there is an option for pick-up or drop-off at the selected Aventro Service Center.",
+      "summary": "After accepting the offer, minimal paperwork is required, and the company handles the registration certificate transfer and documentation. Payment is received instantly through the customer's preferred method, and there is an option for pick-up or drop-off at the selected Aventro Service Center.",
       "questions": [
         "What happens after accepting the offer?",
-        "Who handles the RC transfer and documentation?",
+        "Who handles the registration certificate transfer and documentation?",
         "How is payment received?",
         "Is there an option for pick-up or drop-off?",
         "Where can pick-up or drop-off be arranged?"
@@ -191,19 +203,23 @@
         "minimal paperwork",
         "handle the RC transfer",
         "documentation",
-        "instantly",
+        "receive payment instantly",
         "preferred mode",
         "pick-up or drop-off",
-        "Aventro Service Center"
+        "chosen Aventro Service Center"
       ],
       "related_words": [
-        "payment",
+        "accept",
+        "offer",
         "paperwork",
         "registration certificate",
-        "document transfer",
-        "instant payment",
-        "vehicle pickup",
-        "service center"
+        "transfer",
+        "documentation",
+        "payment",
+        "preferred mode",
+        "pick-up",
+        "drop-off",
+        "Aventro Service Center"
       ],
       "dropped_keywords": []
     }
@@ -224,11 +240,10 @@
       }
     ],
     "enrichment": {
-      "summary": "To sell your car through Aventro Motors, you need to provide a Car Registration Certificate (RC), Owner\u2019s ID Proof, Vehicle Service History if available, and any loan closure documents if applicable. The company will guide you through the rest of the process.",
+      "summary": "To sell a car through Aventro Motors, you need to provide a Car Registration Certificate (RC), Owner\u2019s ID Proof, Vehicle Service History if available, and any loan closure documents if applicable.",
       "questions": [
         "What documents are needed to sell a car through Aventro Motors?",
-        "Do I need to provide a Vehicle Service History when selling my car through Aventro Motors?",
-        "Are there any other documents required besides the Car Registration Certificate, Owner\u2019s ID Proof, and loan closure documents when selling a car through Aventro Motors?"
+        "Do I need to provide a Vehicle Service History when selling my car through Aventro Motors?"
       ],
       "keywords": [
         "Car Registration Certificate",
@@ -237,11 +252,10 @@
         "loan closure documents"
       ],
       "related_words": [
-        "car documents",
-        "vehicle registration",
-        "ID proof",
+        "documents",
+        "proof",
         "service history",
-        "loan clearance"
+        "loan closure"
       ],
       "dropped_keywords": []
     }
@@ -262,11 +276,10 @@
       }
     ],
     "enrichment": {
-      "summary": "Aventro Service Centers are located in several major Indian cities such as Mumbai, Delhi, Bengaluru, Chennai, Hyderabad, and Pune.",
+      "summary": "Aventro Service Centers are located in major Indian cities like Mumbai, Delhi, Bengaluru, Chennai, Hyderabad, and Pune.",
       "questions": [],
       "keywords": [
-        "Located across",
-        "major Indian cities",
+        "Located across major Indian cities",
         "Mumbai",
         "Delhi",
         "Bengaluru",
@@ -275,9 +288,9 @@
         "Pune"
       ],
       "related_words": [
-        "service centers",
         "locations",
-        "Indian cities"
+        "cities",
+        "service centers"
       ],
       "dropped_keywords": []
     }
@@ -300,21 +313,22 @@
     "enrichment": {
       "summary": "The FAQ answers that Aventro Motors accepts all brands, makes, models, and ages of cars for selling.",
       "questions": [
-        "Can I sell my old car with Aventro Motors?",
-        "Do I need to have an Aventro model to sell with Aventro Motors?"
+        "My car is old or not an Aventro model. Can I still sell?"
       ],
       "keywords": [
-        "car",
-        "old",
-        "Aventro model",
-        "sell"
+        "we accept",
+        "all brands",
+        "makes",
+        "models",
+        "ages of cars"
       ],
       "related_words": [
-        "vehicle",
-        "used car",
-        "car brand",
-        "car age",
-        "selling car"
+        "car",
+        "sell",
+        "accept",
+        "brands",
+        "models",
+        "ages"
       ],
       "dropped_keywords": []
     }
@@ -335,20 +349,22 @@
       }
     ],
     "enrichment": {
-      "summary": "Aventro Motors can help sell financed cars by assisting in clearing any outstanding loans.",
+      "summary": "Aventro Motors can help sell a financed car by assisting in clearing any outstanding loan.",
       "questions": [
         "Can I sell a financed car?"
       ],
       "keywords": [
-        "sell a financed car",
+        "our team",
         "outstanding loan"
       ],
       "related_words": [
-        "financed vehicle",
-        "loan clearance",
-        "selling a car with a loan"
+        "sell",
+        "financed car",
+        "outstanding loan"
       ],
-      "dropped_keywords": []
+      "dropped_keywords": [
+        "clearing"
+      ]
     }
   },
   {
@@ -377,11 +393,9 @@
         "same day"
       ],
       "related_words": [
-        "quick",
-        "fast",
-        "rapid",
-        "timely",
-        "expedited"
+        "sale process",
+        "completion time",
+        "inspection to payment"
       ],
       "dropped_keywords": []
     }
@@ -403,7 +417,10 @@
     ],
     "enrichment": {
       "summary": "Aventro Motors invites potential customers to contact them to experience their services.",
-      "questions": [],
+      "questions": [
+        "How can I experience Aventro's services?",
+        "What should I do if I'm ready to sell my car?"
+      ],
       "keywords": [
         "Contact us",
         "experience",
@@ -412,7 +429,7 @@
       "related_words": [
         "contact",
         "services",
-        "experiencing"
+        "sell"
       ],
       "dropped_keywords": []
     }
@@ -440,16 +457,14 @@
         "Sector 18",
         "Gurgaon",
         "Haryana",
-        "122018",
-        "\ud83d\udcde +91 124 1234567",
-        "\u2709\ufe0f info@aventromotors.com"
+        "+91 124 1234567",
+        "info@aventromotors.com"
       ],
       "related_words": [
-        "contact",
+        "contact information",
         "address",
-        "phone",
-        "email",
-        "customer support"
+        "phone number",
+        "email"
       ],
       "dropped_keywords": []
     }

@@ -15,17 +15,14 @@
       }
     ],
     "enrichment": {
-      "summary": "This section provides a detailed list of all Mechanical Engineering courses available for both undergraduate and graduate students, including course codes, titles, descriptions, prerequisites, and credit hours.",
+      "summary": "A detailed list of all Mechanical Engineering courses for both undergraduate and graduate levels is provided, including course codes, titles, descriptions, prerequisites, and credit hours.",
       "questions": [
-        "What information is provided for each Mechanical Engineering course?",
-        "Are the courses listed for undergraduate or graduate students, or both?",
-        "What are the components of the course listings?"
+        "What information is included for each Mechanical Engineering course?",
+        "Are the courses listed for undergraduate or graduate students?"
       ],
       "keywords": [
         "comprehensive listing",
         "Mechanical Engineering",
-        "undergraduate",
-        "graduate",
         "course code",
         "title",
         "description",
@@ -33,11 +30,11 @@
         "credit hours"
       ],
       "related_words": [
-        "engineering courses",
-        "university courses",
-        "academic curriculum",
-        "degree programs",
-        "course requirements"
+        "courses",
+        "undergraduate",
+        "graduate",
+        "prerequisites",
+        "credit hours"
       ],
       "dropped_keywords": []
     }
@@ -65,7 +62,6 @@
       ],
       "keywords": [
         "Credits",
-        "3",
         "overview",
         "field",
         "mechanical engineering",
@@ -73,17 +69,21 @@
         "fundamental principles",
         "modern applications",
         "major subdisciplines",
+        "introduction",
         "engineering ethics",
         "industry practices",
-        "prerequisites",
-        "None"
+        "prerequisites"
       ],
       "related_words": [
-        "introduction",
-        "engineering",
+        "overview",
+        "field",
+        "mechanical engineering",
+        "history",
+        "fundamental principles",
+        "modern applications",
         "subdisciplines",
         "ethics",
-        "industry"
+        "industry practices"
       ],
       "dropped_keywords": []
     }
@@ -104,25 +104,27 @@
       }
     ],
     "enrichment": {
-      "summary": "MECH 111 covers technical drawing, CAD, and blueprint reading, introducing students to CAD software for design creation, annotation, and analysis.",
+      "summary": "MECH 111 covers technical drawing, CAD, and blueprint reading, introducing students to CAD software for engineering designs.",
       "questions": [
-        "What are the main topics covered in MECH 111?",
-        "How many credits is MECH 111 worth?",
-        "What are the prerequisites for taking MECH 111?"
+        "What are the prerequisites for MECH 111?",
+        "What topics are covered in MECH 111?"
       ],
       "keywords": [
         "technical drawing",
-        "computer-aided design (CAD)",
+        "computer-aided design",
+        "CAD",
         "blueprint reading",
-        "CAD software",
-        "engineering designs"
+        "introduction to CAD software",
+        "creating",
+        "annotating",
+        "analyzing engineering designs"
       ],
       "related_words": [
         "technical drawing",
         "CAD",
-        "blueprints",
-        "design software",
-        "engineering"
+        "blueprint reading",
+        "software",
+        "engineering designs"
       ],
       "dropped_keywords": []
     }
@@ -143,13 +145,14 @@
       }
     ],
     "enrichment": {
-      "summary": "MECH 122 covers the basics of statics, focusing on force systems, equilibrium, structural analysis, centroids, and moments of inertia, and is intended to aid in engineering problem-solving. Students need to have completed MATH 120 (Calculus I) before enrolling.",
+      "summary": "MECH 122 covers the basics of statics, focusing on force systems, equilibrium, structural analysis, centroids, and moments of inertia, and prepares students for engineering problem-solving.",
       "questions": [
         "What are the main topics covered in MECH 122?",
-        "How is MECH 122 relevant to engineering problem-solving?",
+        "How is MECH 122 designed to benefit students?",
         "What are the prerequisites for taking MECH 122?"
       ],
       "keywords": [
+        "Credits: 4",
         "fundamentals of statics",
         "force systems",
         "equilibrium",
@@ -157,14 +160,13 @@
         "centroids",
         "moments of inertia",
         "engineering problem-solving",
-        "MATH 120",
-        "Calculus I"
+        "MATH 120 (Calculus I)"
       ],
       "related_words": [
         "statics",
-        "engineering",
-        "problem-solving",
-        "mathematics",
+        "forces",
+        "equilibrium",
+        "analysis",
         "calculus"
       ],
       "dropped_keywords": []
@@ -186,11 +188,10 @@
       }
     ],
     "enrichment": {
-      "summary": "MECH 123 covers the dynamics of particles and rigid bodies, including Newton's laws, kinematics, kinetics, work and energy, and impulse and momentum.",
+      "summary": "MECH 123 covers the motion of particles and rigid bodies, including Newton's laws, kinematics, kinetics, work and energy, impulse and momentum.",
       "questions": [
         "What are the main topics covered in MECH 123?",
-        "Which laws are studied in MECH 123?",
-        "What is the prerequisite for taking MECH 123?"
+        "What are the prerequisites for taking MECH 123?"
       ],
       "keywords": [
         "particles",
@@ -200,14 +201,13 @@
         "kinetics",
         "work and energy",
         "impulse and momentum",
-        "prerequisites"
+        "MECH 122"
       ],
       "related_words": [
-        "dynamics",
-        "engineering mechanics",
         "motion",
-        "forces",
-        "calculus"
+        "laws",
+        "study",
+        "prerequisites"
       ],
       "dropped_keywords": []
     }
@@ -228,12 +228,12 @@
       }
     ],
     "enrichment": {
-      "summary": "MECH 201 covers the structures, properties, testing, and applications of various materials like metals, polymers, ceramics, and composites, focusing on selection criteria for these materials in mechanical systems. Students need to have completed CHEM 105 before taking this course.",
+      "summary": "MECH 201 covers the structures, properties, testing, and applications of various materials like metals, polymers, ceramics, and composites, focusing on selection criteria for these materials in mechanical systems.",
       "questions": [
         "What are the main topics covered in MECH 201?",
         "Which materials are discussed in MECH 201?",
-        "What is the prerequisite for MECH 201?",
-        "How does MECH 201 relate to material selection in mechanical systems?"
+        "What is the focus of the discussion in MECH 201 regarding materials?",
+        "What are the prerequisites for taking MECH 201?"
       ],
       "keywords": [
         "structures",
@@ -251,12 +251,10 @@
       "related_words": [
         "materials science",
         "engineering",
-        "chemistry",
-        "mechanical properties",
-        "material testing",
-        "polymer science",
-        "ceramic engineering",
-        "composite materials"
+        "chemical",
+        "science",
+        "general chemistry",
+        "mechanical systems"
       ],
       "dropped_keywords": []
     }
@@ -283,20 +281,24 @@
         "What topics are covered in MECH 231?"
       ],
       "keywords": [
-        "first and second laws of thermodynamics",
+        "Credits: 4",
+        "introduces the first and second laws of thermodynamics",
         "basic thermodynamic properties",
         "simple systems",
         "energy transformations",
         "entropy concepts",
-        "PHYS 130",
-        "MATH 121"
+        "PHYS 130 (General Physics I)",
+        "MATH 121 (Calculus II)"
       ],
       "related_words": [
         "thermodynamics",
-        "laws of thermodynamics",
-        "calculus",
-        "physics",
-        "engineering"
+        "laws",
+        "properties",
+        "systems",
+        "energy",
+        "transformations",
+        "entropy",
+        "prerequisites"
       ],
       "dropped_keywords": []
     }
@@ -317,29 +319,33 @@
       }
     ],
     "enrichment": {
-      "summary": "MECH 241: Fluid Mechanics is a 4-credit course that covers the study of fluids both at rest and in motion, focusing on their properties, hydrostatics, conservation laws, and real-world engineering applications. Students must have completed MECH 122 and MECH 231 before enrolling.",
+      "summary": "MECH 241: Fluid Mechanics is a 4-credit course that covers the study of fluids at rest and in motion, focusing on their properties, hydrostatics, conservation laws, and real-world engineering applications. Students must have completed MECH 122 and MECH 231 before enrolling.",
       "questions": [
         "What are the prerequisites for MECH 241?",
-        "What topics are covered in MECH 241?",
-        "How many credits is MECH 241 worth?"
+        "How many credits is MECH 241 worth?",
+        "What topics are covered in MECH 241?"
       ],
       "keywords": [
+        "4",
+        "study of fluids at rest and in motion",
         "properties",
         "hydrostatics",
         "conservation laws",
-        "engineering systems",
-        "MECH 122",
-        "MECH 231"
+        "engineering systems"
       ],
       "related_words": [
-        "fluid dynamics",
-        "hydrodynamics",
-        "thermodynamics",
-        "mechanical engineering",
-        "engineering applications"
+        "fluids",
+        "rest",
+        "motion",
+        "properties",
+        "hydrostatics",
+        "laws",
+        "applications",
+        "engineering"
       ],
       "dropped_keywords": [
-        "fluid mechanics"
+        "MECH 241",
+        "Fluid Mechanics"
       ]
     }
   },
@@ -359,25 +365,26 @@
       }
     ],
     "enrichment": {
-      "summary": "MECH 252 covers both modern and traditional manufacturing processes like casting, forming, machining, welding, and additive manufacturing, with laboratory demonstrations.",
+      "summary": "MECH 252 covers modern and traditional manufacturing processes like casting, forming, machining, welding, and additive manufacturing, with laboratory demonstrations.",
       "questions": [
         "What are the main topics covered in MECH 252?",
         "Are there any laboratory components in MECH 252?"
       ],
       "keywords": [
-        "modern and traditional manufacturing processes",
-        "casting",
-        "forming",
-        "machining",
-        "welding",
+        "Credits: 3",
+        "MECH 201 (Materials Science)",
         "additive manufacturing",
         "laboratory demonstrations"
       ],
       "related_words": [
-        "manufacturing processes",
-        "engineering",
-        "materials science",
-        "laboratory"
+        "manufacturing",
+        "processes",
+        "casting",
+        "forming",
+        "machining",
+        "welding",
+        "additive",
+        "manufacturing"
       ],
       "dropped_keywords": []
     }
@@ -398,24 +405,30 @@
       }
     ],
     "enrichment": {
-      "summary": "MECH 263 teaches students how to apply Computer-Aided Manufacturing (CAM) technologies, program CNC machines, and plan manufacturing processes. It involves hands-on practice with industry-standard CAM software.",
+      "summary": "MECH 263 teaches CAM technologies, CNC machine programming, and process planning, with practical exercises using industry-standard software. Students need to have completed MECH 111 first.",
       "questions": [
         "What are the main topics covered in MECH 263?",
-        "What kind of practical exercises are included in MECH 263?",
-        "What software is used in MECH 263 for CAM?"
+        "What practical exercises are included in MECH 263?",
+        "Which software is used in the practical exercises of MECH 263?",
+        "What are the prerequisites for taking MECH 263?"
       ],
       "keywords": [
+        "Credits",
         "CAM technologies",
         "programming CNC machines",
         "process planning",
-        "industry-standard CAM software"
+        "practical exercises",
+        "industry-standard CAM software",
+        "MECH 111",
+        "Engineering Graphics & CAD"
       ],
       "related_words": [
-        "Computer-Aided Manufacturing",
+        "CAM",
         "CNC machines",
-        "manufacturing processes",
-        "engineering graphics",
-        "CAD software"
+        "process planning",
+        "industry-standard software",
+        "practical exercises",
+        "prerequisites"
       ],
       "dropped_keywords": []
     }
@@ -436,11 +449,11 @@
       }
     ],
     "enrichment": {
-      "summary": "MECH 272 is a 4-credit course that integrates mechanical, electrical, and computer systems to create intelligent machines. It focuses on microcontrollers, sensors, actuators, and system integration.",
+      "summary": "MECH 272 is a 4-credit course that integrates mechanical, electrical, and computer systems to create intelligent machines, focusing on microcontrollers, sensors, and actuators.",
       "questions": [
-        "What are the main components covered in MECH 272?",
-        "What is the focus of the MECH 272 course?",
-        "What are the prerequisites for taking MECH 272?"
+        "What are the main components focused on in MECH 272?",
+        "How many credits is MECH 272 worth?",
+        "What is the prerequisite for taking MECH 272?"
       ],
       "keywords": [
         "mechanical",
@@ -455,10 +468,13 @@
       ],
       "related_words": [
         "intelligent machines",
+        "microcontrollers",
+        "sensors",
+        "actuators",
+        "system integration",
         "electronics",
-        "engineering systems",
-        "control systems",
-        "automation"
+        "engineering mechanics",
+        "credits"
       ],
       "dropped_keywords": []
     }
@@ -481,25 +497,32 @@
     "enrichment": {
       "summary": "MECH 321 covers stress and strain analysis, various types of loading, and structural member stability, with a laboratory component.",
       "questions": [
-        "What topics are covered in MECH 321?",
-        "Does MECH 321 include a laboratory component?"
+        "What are the main topics covered in MECH 321?",
+        "Is there a laboratory component in MECH 321?"
       ],
       "keywords": [
-        "stress and strain analysis",
-        "axial loading",
+        "axial",
         "bending",
         "shear",
         "torsion",
         "deflection",
-        "stability of structural members",
-        "laboratory component"
+        "stability",
+        "structural",
+        "members",
+        "laboratory"
       ],
       "related_words": [
-        "structural analysis",
-        "engineering mechanics",
-        "materials science"
+        "stress",
+        "strain",
+        "loading",
+        "structural",
+        "members",
+        "laboratory"
       ],
-      "dropped_keywords": []
+      "dropped_keywords": [
+        "stresses",
+        "strains"
+      ]
     }
   },
   {
@@ -521,28 +544,26 @@
       "summary": "MECH 331: Thermodynamics II covers advanced thermodynamic concepts such as power and refrigeration cycles, mixtures, chemical reactions, and introduces heat transfer.",
       "questions": [
         "What are the main topics covered in MECH 331?",
-        "What are some specific areas of thermodynamics explored in MECH 331?",
-        "Are there any new concepts introduced in MECH 331 compared to MECH 231?",
-        "What is the prerequisite for taking MECH 331?",
-        "Does MECH 331 introduce any new aspects of heat transfer?"
+        "What are the prerequisites for taking MECH 331?"
       ],
       "keywords": [
-        "advanced concepts",
+        "Credits: 4",
+        "MECH 231 (Thermodynamics I)",
+        "Advanced concepts",
+        "cycles for power and refrigeration",
+        "mixtures",
+        "chemical reactions",
+        "introduction to heat transfer"
+      ],
+      "related_words": [
         "thermodynamics",
+        "power",
+        "refrigeration",
         "mixtures",
         "chemical reactions",
         "heat transfer"
       ],
-      "related_words": [
-        "thermodynamics",
-        "engineering",
-        "cycles",
-        "reactions",
-        "transfer"
-      ],
-      "dropped_keywords": [
-        "power and refrigeration cycles"
-      ]
+      "dropped_keywords": []
     }
   },
   {
@@ -561,29 +582,29 @@
       }
     ],
     "enrichment": {
-      "summary": "MECH 342: Heat Transfer covers the principles of heat conduction, convection, and radiation and applies them to engineering problems. It also involves numerical analysis of heat transfer issues.",
+      "summary": "MECH 342 covers the principles of heat conduction, convection, and radiation, along with their engineering applications, and involves numerical analysis of heat transfer problems.",
       "questions": [
         "What are the main topics covered in MECH 342?",
-        "How is heat transfer applied in engineering according to MECH 342?",
-        "Does MECH 342 involve any numerical analysis?",
+        "Does MECH 342 involve numerical analysis?",
         "What are the prerequisites for taking MECH 342?"
       ],
       "keywords": [
-        "principles of heat conduction",
+        "principles",
+        "heat conduction",
         "convection",
         "radiation",
         "engineering applications",
         "numerical analysis",
         "heat transfer problems",
-        "MECH 231 (Thermodynamics I)",
-        "MATH 222 (Differential Equations)"
+        "MECH 231",
+        "MATH 222"
       ],
       "related_words": [
+        "heat transfer",
         "thermodynamics",
-        "heat transfer methods",
-        "engineering applications",
-        "numerical methods",
-        "differential equations"
+        "mathematics",
+        "engineering",
+        "analysis"
       ],
       "dropped_keywords": []
     }
@@ -604,14 +625,16 @@
       }
     ],
     "enrichment": {
-      "summary": "MECH 353 focuses on foundational mechanical design techniques, involving the analysis and selection of key components like gears, shafts, and fasteners, and includes a team-based design project.",
+      "summary": "MECH 353 covers fundamental mechanical design methods, focusing on the analysis and selection of components like gears, shafts, and fasteners, and involves a team-based project.",
       "questions": [
         "What are the main topics covered in MECH 353?",
-        "Is there a team-based component in MECH 353?",
+        "Is there a team-based project in MECH 353?",
         "What are the prerequisites for taking MECH 353?"
       ],
       "keywords": [
-        "fundamental approaches",
+        "Credits",
+        "3",
+        "Fundamental approaches",
         "mechanical design",
         "analysis",
         "selection",
@@ -619,19 +642,16 @@
         "gears",
         "shafts",
         "fasteners",
-        "team-based design project",
-        "prerequisites",
+        "Team-based design project",
         "MECH 321",
         "Mechanics of Materials"
       ],
       "related_words": [
         "design",
-        "engineering",
         "components",
         "project",
-        "materials",
-        "analysis",
-        "selection"
+        "prerequisites",
+        "materials"
       ],
       "dropped_keywords": []
     }
@@ -659,7 +679,8 @@
         "What are the prerequisites for taking MECH 354?"
       ],
       "keywords": [
-        "advanced topics",
+        "Credits: 3",
+        "Advanced topics",
         "product design",
         "reliability",
         "optimization techniques",
@@ -667,13 +688,14 @@
         "capstone design project"
       ],
       "related_words": [
-        "product development",
-        "engineering design",
-        "manufacturing",
-        "optimization",
-        "reliability engineering"
+        "topics",
+        "design",
+        "project",
+        "prerequisites"
       ],
-      "dropped_keywords": []
+      "dropped_keywords": [
+        "MECH 354"
+      ]
     }
   },
   {
@@ -694,7 +716,7 @@
     "enrichment": {
       "summary": "MECH 371 covers the kinematics and dynamics of machines, focusing on linkages, cams, gears, and mass balancing.",
       "questions": [
-        "What topics are covered in MECH 371?",
+        "What are the main topics covered in MECH 371?",
         "What are the prerequisites for taking MECH 371?"
       ],
       "keywords": [
@@ -709,11 +731,9 @@
         "reciprocating"
       ],
       "related_words": [
-        "mechanical engineering",
-        "engineering mechanics",
-        "machine design",
-        "rotational motion",
-        "reciprocating motion"
+        "machinery",
+        "engineering",
+        "mechanics"
       ],
       "dropped_keywords": []
     }
@@ -734,18 +754,17 @@
       }
     ],
     "enrichment": {
-      "summary": "MECH 401 is a 2-credit course focusing on the proposal and conceptual design phase of a major team-based engineering project, emphasizing project planning, literature review, and ethical considerations. Students must be seniors in Mechanical Engineering to enroll.",
+      "summary": "MECH 401 is a 2-credit course focusing on the proposal and conceptual design phase of a major team-based engineering project, emphasizing project planning, literature review, and ethics. Students must be seniors in Mechanical Engineering to enroll.",
       "questions": [
-        "What is the focus of MECH 401?",
-        "How many credits is MECH 401 worth?",
-        "What are the key components emphasized in MECH 401?",
-        "Who can take MECH 401?",
-        "What is the main goal of the project in MECH 401?"
+        "What are the main components of the MECH 401 course?",
+        "What is the focus of the MECH 401 course?",
+        "Who can take the MECH 401 course?",
+        "How many credits is the MECH 401 course worth?"
       ],
       "keywords": [
         "proposal",
         "conceptual design",
-        "team-based engineering project",
+        "major team-based engineering project",
         "project planning",
         "literature review",
         "ethics",
@@ -753,13 +772,17 @@
       ],
       "related_words": [
         "engineering project",
-        "teamwork",
+        "team-based",
         "planning",
-        "ethics in engineering",
         "literature review",
-        "senior year"
+        "ethics",
+        "senior",
+        "mechanical engineering"
       ],
-      "dropped_keywords": []
+      "dropped_keywords": [
+        "MECH 401",
+        "2-credit"
+      ]
     }
   },
   {
@@ -778,13 +801,10 @@
       }
     ],
     "enrichment": {
-      "summary": "MECH 402 is a 4-credit course where students complete and present a team engineering project involving design, analysis, prototyping, and reporting. It requires completion of MECH 401 (Senior Project I) as a prerequisite.",
+      "summary": "MECH 402 involves completing and presenting a team engineering project that includes design, analysis, prototyping, and reporting. Students must have completed MECH 401 before enrolling.",
       "questions": [
-        "What does the MECH 402 course entail?",
-        "How many credits is the MECH 402 course worth?",
-        "What are the main components of the project in MECH 402?",
-        "What is the prerequisite for taking the MECH 402 course?",
-        "What is the goal of the MECH 402 course?"
+        "What does MECH 402 involve?",
+        "What are the prerequisites for MECH 402?"
       ],
       "keywords": [
         "Completion",
@@ -794,15 +814,15 @@
         "analysis",
         "prototyping",
         "reporting",
-        "MECH 401",
-        "Senior Project I"
+        "MECH 401"
       ],
       "related_words": [
         "engineering project",
-        "teamwork",
-        "design process",
-        "project management",
-        "report writing"
+        "design",
+        "analysis",
+        "prototyping",
+        "reporting",
+        "prerequisites"
       ],
       "dropped_keywords": []
     }
@@ -823,27 +843,26 @@
       }
     ],
     "enrichment": {
-      "summary": "MECH 510 is a graduate-level course focusing on advanced thermodynamic theory for complex systems, covering exergy analysis, multi-phase systems, and non-equilibrium thermodynamics.",
+      "summary": "MECH 510 is a 3-credit course that delves into thermodynamic theory for complex systems, covering exergy analysis, multi-phase systems, and non-equilibrium thermodynamics. Students need to have completed MECH 331 (Thermodynamics II) or an equivalent course.",
       "questions": [
         "What are the main topics covered in MECH 510?",
         "What is the prerequisite for taking MECH 510?"
       ],
       "keywords": [
+        "Credits: 3",
         "in-depth exploration",
         "thermodynamic theory",
         "complex systems",
         "exergy analysis",
         "multi-phase systems",
         "non-equilibrium thermodynamics",
-        "prerequisites",
-        "MECH 331"
+        "Prerequisites: MECH 331 (Thermodynamics II)"
       ],
       "related_words": [
         "thermodynamics",
-        "complex systems",
-        "exergy",
-        "phase transitions",
-        "thermodynamic equilibrium"
+        "systems",
+        "analysis",
+        "equilibrium"
       ],
       "dropped_keywords": []
     }
@@ -866,23 +885,26 @@
     "enrichment": {
       "summary": "MECH 521 covers the finite element method for solving mechanical engineering problems related to solid mechanics, heat transfer, and fluid flow.",
       "questions": [
-        "What are the main topics covered in MECH 521?",
-        "What is the prerequisite for taking MECH 521?"
+        "What are the prerequisites for MECH 521?",
+        "What topics does MECH 521 cover?"
       ],
       "keywords": [
+        "Credits: 3",
+        "finite element method",
+        "mechanical engineering problems",
+        "solid mechanics",
+        "heat transfer",
+        "fluid flow",
+        "MECH 321 (Mechanics of Materials)",
+        "MATH 350 (Numerical Methods)"
+      ],
+      "related_words": [
         "finite element method",
         "mechanical engineering",
         "solid mechanics",
         "heat transfer",
         "fluid flow",
         "prerequisites"
-      ],
-      "related_words": [
-        "finite element analysis",
-        "mechanical engineering problems",
-        "solid mechanics problems",
-        "heat transfer analysis",
-        "fluid flow analysis"
       ],
       "dropped_keywords": []
     }
@@ -903,31 +925,28 @@
       }
     ],
     "enrichment": {
-      "summary": "MECH 531 covers the principles of robotics, including manipulators, sensor integration, motion planning, and computer vision, with industrial case studies. Students need to have completed MECH 272 or obtain consent from the instructor.",
+      "summary": "MECH 531 covers robotics, manipulators, sensor integration, motion planning, and computer vision for automated mechanical systems, with industrial case studies.",
       "questions": [
         "What are the main topics covered in MECH 531?",
-        "Are there any industrial case studies in MECH 531?",
-        "What are the prerequisites for taking MECH 531?"
+        "Are there any industrial case studies in MECH 531?"
       ],
       "keywords": [
-        "principles of robotics",
+        "Principles of robotics",
         "manipulators",
         "sensor integration",
         "motion planning",
         "computer vision",
         "automated mechanical systems",
-        "industrial case studies",
-        "MECH 272",
-        "consent of instructor"
+        "Industrial case studies"
       ],
       "related_words": [
         "robotics",
-        "automation",
         "mechatronics",
-        "engineering",
-        "systems",
-        "control",
-        "design"
+        "automation",
+        "sensor",
+        "motion",
+        "planning",
+        "vision"
       ],
       "dropped_keywords": []
     }
@@ -948,25 +967,28 @@
       }
     ],
     "enrichment": {
-      "summary": "MECH 542 covers advanced fluid dynamics topics such as compressible flow, boundary layers, turbulence modeling, and computational techniques. Students must have completed MECH 241 (Fluid Mechanics) before enrolling.",
+      "summary": "MECH 542 covers advanced fluid dynamics topics such as compressible flow, boundary layers, turbulence modeling, and computational techniques, requiring prior knowledge of Fluid Mechanics.",
       "questions": [
-        "What topics are covered in MECH 542?",
-        "What are the prerequisites for MECH 542?"
+        "What are the prerequisites for MECH 542?",
+        "What topics are covered in MECH 542?"
       ],
       "keywords": [
-        "advanced fluid dynamics",
+        "Credits: 3",
+        "MECH 241 (Fluid Mechanics)",
+        "compressible flow",
+        "boundary layers",
+        "turbulence modeling",
+        "computational techniques"
+      ],
+      "related_words": [
+        "fluid dynamics",
+        "advanced",
+        "topics",
         "compressible flow",
         "boundary layers",
         "turbulence modeling",
         "computational techniques",
-        "MECH 241 (Fluid Mechanics)"
-      ],
-      "related_words": [
-        "fluid mechanics",
-        "turbulent flow",
-        "CFD",
-        "aerodynamics",
-        "hydrodynamics"
+        "prerequisites"
       ],
       "dropped_keywords": []
     }
@@ -990,24 +1012,25 @@
       "summary": "MECH 556 focuses on renewable energy systems like solar, wind, geothermal, and bioenergy, emphasizing engineering design and sustainability.",
       "questions": [
         "What are the main topics covered in MECH 556?",
-        "How does MECH 556 address sustainability?",
-        "Which renewable energy sources are analyzed in MECH 556?"
+        "What is the focus of MECH 556?",
+        "Which renewable energy systems are analyzed in MECH 556?"
       ],
       "keywords": [
-        "renewable energy systems",
-        "solar",
-        "wind",
-        "geothermal",
-        "bioenergy",
-        "engineering design",
-        "sustainability assessment"
+        "Credits: 3",
+        "Analysis of renewable energy systems",
+        "including solar, wind, geothermal, and bioenergy",
+        "Focus on engineering design",
+        "Sustainability assessment",
+        "MECH 331 (Thermodynamics II)",
+        "or consent of instructor"
       ],
       "related_words": [
         "renewable energy",
         "sustainability",
+        "engineering design",
         "thermodynamics",
-        "geothermal energy",
-        "bioenergy systems"
+        "geothermal",
+        "bioenergy"
       ],
       "dropped_keywords": []
     }
@@ -1028,28 +1051,29 @@
       }
     ],
     "enrichment": {
-      "summary": "MECH 570 focuses on dynamic modeling and control of mechanical systems using both classical and modern methods, with simulations and analyses conducted through MATLAB/Simulink.",
+      "summary": "MECH 570 focuses on dynamic modeling and control of mechanical systems using both classical and modern methods, with simulations and analyses conducted using MATLAB/Simulink.",
       "questions": [
-        "What are the main methods used in MECH 570 for controlling mechanical systems?",
-        "Which software is used for simulation and analysis in MECH 570?",
-        "What are the prerequisites for enrolling in MECH 570?"
+        "What are the prerequisites for MECH 570?",
+        "Which software is used for simulations and analyses in MECH 570?"
       ],
       "keywords": [
         "dynamic modeling",
-        "control of mechanical systems",
-        "classical and modern methods",
+        "control",
+        "mechanical systems",
+        "modern methods",
         "MATLAB/Simulink",
-        "MECH 371",
-        "EECS 305"
+        "prerequisites"
       ],
       "related_words": [
-        "mechanical systems",
-        "control systems",
+        "dynamics",
+        "machinery",
         "simulation",
         "analysis",
-        "engineering"
+        "control systems"
       ],
-      "dropped_keywords": []
+      "dropped_keywords": [
+        "classical methods"
+      ]
     }
   },
   {
@@ -1073,8 +1097,8 @@
         "What is the credit value of MECH 590?",
         "What does the course MECH 590 entail?",
         "Who can take the course MECH 590?",
-        "What kind of activities do students engage in during MECH 590?",
-        "Who presents during the MECH 590 seminars?"
+        "What are the seminar topics in MECH 590?",
+        "Who participates in the discussions and presentations during MECH 590?"
       ],
       "keywords": [
         "Credits",
@@ -1084,23 +1108,17 @@
         "mechanical engineering",
         "participation",
         "research discussions",
-        "presentations",
-        "faculty",
-        "guest speakers",
-        "Graduate standing",
-        "Mechanical Engineering"
+        "guest speakers"
       ],
       "related_words": [
         "seminars",
         "research",
-        "engineering",
-        "graduate",
         "topics",
-        "discussions",
-        "presentations",
         "faculty",
+        "guest",
         "speakers",
-        "mechanical"
+        "graduate",
+        "standing"
       ],
       "dropped_keywords": []
     }
@@ -1121,27 +1139,36 @@
       }
     ],
     "enrichment": {
-      "summary": "MECH 598 is an individual study or research course where students can explore areas of personal interest under faculty supervision, requiring prior approval from both the faculty and the department chair. The course offers 2 to 4 credits.",
+      "summary": "MECH 598 is an individual study or research course supervised by faculty, focusing on areas of personal interest, requiring approval from both the supervisor and the department chair, and is available to graduate students with instructor consent.",
       "questions": [
-        "What is the minimum number of credits for MECH 598?",
+        "What is the credit range for MECH 598?",
         "What does MECH 598 involve?",
-        "Who must approve a student's enrollment in MECH 598?",
-        "What are the prerequisites for taking MECH 598?"
+        "Who supervises MECH 598?",
+        "What are the requirements for taking MECH 598?",
+        "What is needed for approval of MECH 598?"
       ],
       "keywords": [
-        "individual study",
+        "Credits",
+        "2\u20134",
+        "Individual study",
         "research",
         "faculty supervision",
-        "special interest",
+        "area of special interest",
+        "approval",
+        "supervising faculty",
+        "department chair",
         "graduate standing",
         "instructor consent"
       ],
       "related_words": [
         "supervision",
+        "interest",
         "approval",
-        "department chair",
-        "coursework",
-        "thesis"
+        "credit",
+        "graduate",
+        "research",
+        "supervisor",
+        "chair"
       ],
       "dropped_keywords": []
     }
@@ -1183,11 +1210,11 @@
       "related_words": [
         "research",
         "thesis",
+        "faculty",
         "advisor",
         "defense",
         "credits",
         "guidance",
-        "committee",
         "proposal"
       ],
       "dropped_keywords": []
@@ -1208,17 +1235,21 @@
       }
     ],
     "enrichment": {
-      "summary": "The summary provides contact information for further course planning and inquiries.",
-      "questions": [],
+      "summary": "For more information about course planning, contact the Academic Advising Office or the Department of Mechanical Engineering via email at mecheng@cendara.edu.",
+      "questions": [
+        "How can I get more information about course planning?",
+        "Who should I contact for course planning advice?"
+      ],
       "keywords": [
         "Academic Advising Office",
         "Department of Mechanical Engineering",
         "mecheng@cendara.edu"
       ],
       "related_words": [
+        "advising",
+        "planning",
         "contact",
-        "information",
-        "course planning"
+        "email"
       ],
       "dropped_keywords": []
     }

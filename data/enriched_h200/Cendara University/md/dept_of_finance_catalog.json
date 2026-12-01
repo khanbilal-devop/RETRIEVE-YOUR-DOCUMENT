@@ -17,27 +17,30 @@
     "enrichment": {
       "summary": "This section provides a detailed list of courses for the Bachelor of Business Administration in Finance at Cendara University, including course codes, titles, descriptions, prerequisites, and credit hours.",
       "questions": [
-        "What information is included in each course entry for the B.B.A. in Finance at Cendara University?",
-        "How many courses are listed for the B.B.A. in Finance program at Cendara University?"
+        "What information is included in each course entry?",
+        "How many courses are listed for the B.B.A. in Finance program?",
+        "What are the components of each course entry?"
       ],
       "keywords": [
-        "comprehensive listing",
-        "Bachelor of Business Administration in Finance",
+        "Bachelor of Business Administration",
+        "Finance",
+        "course code",
+        "title",
+        "description",
         "prerequisites",
         "credit hours"
       ],
       "related_words": [
-        "finance courses",
-        "B.B.A. program",
-        "university courses",
-        "academic requirements",
-        "credit hour"
+        "Bachelor",
+        "Business",
+        "Administration",
+        "Finance",
+        "courses",
+        "entry",
+        "details",
+        "program"
       ],
-      "dropped_keywords": [
-        "course codes",
-        "titles",
-        "descriptions"
-      ]
+      "dropped_keywords": []
     }
   },
   {
@@ -68,23 +71,18 @@
       ],
       "keywords": [
         "foundational concepts",
-        "financial systems",
+        "structure of financial systems",
         "types of financial markets",
         "role of financial institutions",
         "basic functions of financial intermediaries",
-        "regulatory environment",
-        "prerequisites",
-        "credit hours"
+        "regulatory environment"
       ],
       "related_words": [
         "finance",
         "financial systems",
-        "markets",
-        "institutions",
-        "intermediaries",
-        "regulation",
-        "course description",
-        "credit"
+        "financial markets",
+        "financial institutions",
+        "regulatory environment"
       ],
       "dropped_keywords": []
     }
@@ -109,28 +107,30 @@
       }
     ],
     "enrichment": {
-      "summary": "ACCT 103 introduces students to fundamental financial accounting concepts such as the accounting cycle, financial statement preparation, and asset, liability, and equity analysis, with a focus on how financial information aids in business decision-making.",
+      "summary": "ACCT 103 introduces students to fundamental financial accounting concepts such as the accounting cycle, financial statement preparation, and analysis of assets, liabilities, and equity, with an emphasis on how financial information aids in business decision-making.",
       "questions": [
         "What are the main topics covered in ACCT 103?",
-        "How does ACCT 103 support business decision-making?",
-        "What is the emphasis of ACCT 103?"
+        "What is the focus of ACCT 103 in terms of business decision-making?",
+        "Are there any prerequisites for ACCT 103?"
       ],
       "keywords": [
+        "Introduction",
         "financial accounting concepts",
         "accounting cycle",
         "preparation of financial statements",
         "analysis of assets",
         "liabilities",
         "equity",
-        "business decision-making"
+        "emphasis"
       ],
       "related_words": [
+        "financial",
         "accounting",
-        "financial statements",
+        "statements",
         "assets",
         "liabilities",
         "equity",
-        "business decisions"
+        "decision-making"
       ],
       "dropped_keywords": []
     }
@@ -155,14 +155,15 @@
       }
     ],
     "enrichment": {
-      "summary": "FINA 201: Corporate Finance is a course that covers various aspects of financial management within corporations, including capital budgeting, cost of capital, working capital management, and financial planning.",
+      "summary": "FINA 201: Corporate Finance is a course that covers various aspects of financial management in corporations, including capital budgeting, cost of capital, working capital management, and financial planning.",
       "questions": [
         "What are the main topics covered in FINA 201: Corporate Finance?",
-        "Which courses are prerequisites for taking FINA 201: Corporate Finance?",
+        "What are the prerequisites for taking FINA 201: Corporate Finance?",
         "How many credit hours is FINA 201: Corporate Finance worth?"
       ],
       "keywords": [
         "financial management practices",
+        "corporations",
         "capital budgeting",
         "cost of capital",
         "working capital management",
@@ -170,14 +171,12 @@
       ],
       "related_words": [
         "corporations",
-        "finance",
-        "management",
-        "budgeting",
-        "capital"
+        "capital budgeting",
+        "cost of capital",
+        "working capital management",
+        "financial planning"
       ],
-      "dropped_keywords": [
-        "corporate finance"
-      ]
+      "dropped_keywords": []
     }
   },
   {
@@ -202,9 +201,11 @@
     "enrichment": {
       "summary": "FINA 210 covers investment vehicles, portfolio construction, securities analysis, and risk management strategies, with students conducting applied valuation of equities and fixed-income securities.",
       "questions": [
-        "What topics are covered in FINA 210?",
+        "What are the main topics covered in FINA 210?",
+        "What specific skills do students develop in FINA 210?",
         "What is the prerequisite for FINA 210?",
-        "How many credit hours is FINA 210 worth?"
+        "How many credit hours is FINA 210 worth?",
+        "What kind of securities do students analyze in FINA 210?"
       ],
       "keywords": [
         "investment vehicles",
@@ -216,11 +217,12 @@
         "fixed-income securities"
       ],
       "related_words": [
-        "finance",
-        "investment",
-        "securities",
         "valuation",
-        "risk management"
+        "securities",
+        "strategies",
+        "construction",
+        "analysis",
+        "vehicles"
       ],
       "dropped_keywords": []
     }
@@ -245,7 +247,7 @@
       }
     ],
     "enrichment": {
-      "summary": "ACCT 205 focuses on using accounting data for managerial decision-making, budgeting, cost analysis, and performance evaluation, with an emphasis on cost-volume-profit analysis.",
+      "summary": "ACCT 205 focuses on using accounting data for managerial decision making, budgeting, cost analysis, and performance evaluation, with an emphasis on cost-volume-profit analysis.",
       "questions": [
         "What are the main areas covered in ACCT 205?",
         "What is the focus of ACCT 205?",
@@ -254,7 +256,7 @@
         "How many credit hours is ACCT 205 worth?"
       ],
       "keywords": [
-        "accounting data",
+        "use of accounting data",
         "managerial decision making",
         "budgeting",
         "cost analysis",
@@ -263,9 +265,10 @@
       ],
       "related_words": [
         "accounting",
-        "finance",
-        "business",
-        "decision making",
+        "data",
+        "managerial",
+        "decision",
+        "making",
         "budgeting",
         "analysis",
         "evaluation"
@@ -293,9 +296,9 @@
       }
     ],
     "enrichment": {
-      "summary": "FINA 225 covers detailed examination of various financial instruments and markets, along with the operations of key financial institutions.",
+      "summary": "FINA 225 covers financial instruments and markets, focusing on money markets, capital markets, derivatives, and the operations of financial institutions like banks, insurance companies, and mutual funds.",
       "questions": [
-        "What does FINA 225 cover?",
+        "What are the main topics covered in FINA 225?",
         "Which financial institutions are analyzed in FINA 225?",
         "What are the prerequisites for FINA 225?",
         "How many credit hours is FINA 225 worth?"
@@ -308,28 +311,16 @@
         "capital markets",
         "derivatives",
         "functions",
-        "operations",
-        "financial institutions",
-        "banks",
-        "insurance companies",
-        "mutual funds",
-        "prerequisites",
-        "FINA 101",
-        "credit hours",
-        "3"
+        "operations"
       ],
       "related_words": [
-        "finance",
-        "financial markets",
-        "financial institutions",
-        "money market",
-        "capital market",
-        "derivatives market",
-        "banking",
+        "financial",
+        "markets",
+        "institutions",
+        "banks",
         "insurance",
-        "mutual fund",
-        "study",
-        "analysis"
+        "mutual",
+        "funds"
       ],
       "dropped_keywords": []
     }
@@ -356,12 +347,10 @@
     "enrichment": {
       "summary": "FINA 302: International Finance focuses on financial management in an international context, covering exchange rates, international markets, global risk management, and cross-border financing.",
       "questions": [
-        "What topics are covered in FINA 302: International Finance?",
-        "What are the prerequisites for taking FINA 302: International Finance?",
-        "How many credit hours is FINA 302: International Finance worth?"
+        "What are the prerequisites for FINA 302?",
+        "How many credit hours is FINA 302 worth?"
       ],
       "keywords": [
-        "financial management",
         "international contexts",
         "exchange rate dynamics",
         "international financial markets",
@@ -369,11 +358,11 @@
         "cross-border financing"
       ],
       "related_words": [
-        "finance",
-        "international business",
-        "currency exchange",
-        "market analysis",
-        "risk assessment"
+        "financial management",
+        "international",
+        "markets",
+        "risk management",
+        "financing"
       ],
       "dropped_keywords": []
     }
@@ -398,7 +387,7 @@
       }
     ],
     "enrichment": {
-      "summary": "FINA 309 focuses on developing skills to analyze corporate financial statements through ratio and trend analysis, and benchmarking to assess firm performance.",
+      "summary": "FINA 309 focuses on developing skills to analyze corporate financial statements through ratio and trend analysis, and benchmarking firm performance.",
       "questions": [
         "What are the main topics covered in FINA 309?",
         "What are the prerequisites for taking FINA 309?",
@@ -413,11 +402,12 @@
         "firm performance"
       ],
       "related_words": [
-        "financial statement analysis",
-        "accounting",
-        "corporate finance",
-        "ratios",
-        "performance metrics"
+        "financial statements",
+        "analysis",
+        "corporate",
+        "ratio",
+        "trend",
+        "performance"
       ],
       "dropped_keywords": []
     }
@@ -445,10 +435,10 @@
       "summary": "FINA 321 covers derivatives markets and instruments like options, futures, and swaps, focusing on hedging and speculation strategies, valuation models, and risk management.",
       "questions": [
         "What are the main topics covered in FINA 321?",
-        "Which derivatives are discussed in FINA 321?",
+        "Which derivatives are studied in FINA 321?",
         "What are some of the strategies explored in FINA 321?",
-        "What are the prerequisites for taking FINA 321?",
-        "How many credit hours is FINA 321 worth?"
+        "What models are used for valuation in FINA 321?",
+        "What is the purpose of risk management in FINA 321?"
       ],
       "keywords": [
         "derivatives markets",
@@ -461,11 +451,14 @@
         "risk management applications"
       ],
       "related_words": [
-        "financial derivatives",
-        "financial instruments",
-        "risk management",
-        "financial engineering",
-        "investment strategies"
+        "derivatives",
+        "options",
+        "futures",
+        "swaps",
+        "hedging",
+        "speculation",
+        "valuation",
+        "risk management"
       ],
       "dropped_keywords": []
     }
@@ -490,16 +483,17 @@
       }
     ],
     "enrichment": {
-      "summary": "FINA 340 focuses on ethical issues and professional responsibilities in finance, covering topics like conflicts of interest, fiduciary duty, regulatory compliance, and global ethical standards.",
+      "summary": "FINA 340 covers ethical issues and professional responsibilities in finance, focusing on conflicts of interest, fiduciary duty, regulatory compliance, and global ethical standards.",
       "questions": [
         "What are the main topics covered in FINA 340?",
-        "Which prerequisites are required for FINA 340?",
-        "How many credit hours is FINA 340 worth?"
+        "What are some specific ethical issues discussed in FINA 340?",
+        "What are the prerequisites for taking FINA 340?",
+        "How many credit hours is FINA 340 worth?",
+        "What are the key aspects of professional responsibility in finance according to FINA 340?"
       ],
       "keywords": [
         "ethical issues",
         "professional responsibilities",
-        "finance profession",
         "conflicts of interest",
         "fiduciary duty",
         "regulatory compliance",
@@ -508,9 +502,9 @@
       "related_words": [
         "ethics",
         "finance",
-        "professional conduct",
+        "responsibilities",
         "compliance",
-        "regulation"
+        "standards"
       ],
       "dropped_keywords": []
     }
@@ -537,12 +531,11 @@
     "enrichment": {
       "summary": "FINA 355 covers advanced techniques in managing investment portfolios, including asset allocation, performance measurement, and portfolio optimization using quantitative methods and financial technology.",
       "questions": [
-        "What are the main topics covered in FINA 355?",
-        "What are the prerequisites for taking FINA 355?",
+        "What are the prerequisites for FINA 355?",
         "How many credit hours is FINA 355 worth?"
       ],
       "keywords": [
-        "advanced techniques",
+        "Advanced techniques",
         "managing investment portfolios",
         "asset allocation",
         "performance measurement",
@@ -551,11 +544,11 @@
         "financial technology tools"
       ],
       "related_words": [
-        "investment management",
-        "portfolio analysis",
-        "financial technology",
-        "quantitative finance",
-        "risk management"
+        "investment",
+        "portfolios",
+        "optimization",
+        "quantitative",
+        "techniques"
       ],
       "dropped_keywords": []
     }
@@ -580,7 +573,7 @@
       }
     ],
     "enrichment": {
-      "summary": "STAT 215 introduces students to statistical techniques applicable to finance and business, covering probability distributions, hypothesis testing, regression analysis, and data interpretation.",
+      "summary": "STAT 215 introduces statistical techniques applicable to finance and business, covering probability distributions, hypothesis testing, regression analysis, and data interpretation.",
       "questions": [
         "What are the main topics covered in STAT 215?",
         "Are there any prerequisites for STAT 215?",
@@ -588,8 +581,6 @@
       ],
       "keywords": [
         "statistical techniques",
-        "finance",
-        "business",
         "probability distributions",
         "hypothesis testing",
         "regression analysis",
@@ -598,10 +589,10 @@
       "related_words": [
         "statistics",
         "finance",
-        "business analysis",
-        "probability",
+        "business",
+        "distributions",
         "testing",
-        "regression",
+        "analysis",
         "interpretation"
       ],
       "dropped_keywords": []
@@ -627,10 +618,11 @@
       }
     ],
     "enrichment": {
-      "summary": "FINA 370: Behavioral Finance is a course that examines how psychological factors affect financial decisions, covering topics like biases, heuristics, investor behavior, and market anomalies.",
+      "summary": "FINA 370: Behavioral Finance is a course that examines the psychological factors affecting financial decisions, covering biases, heuristics, investor behavior, and market anomalies.",
       "questions": [
         "What topics are covered in FINA 370: Behavioral Finance?",
-        "What are the prerequisites for taking FINA 370: Behavioral Finance?"
+        "What are the prerequisites for FINA 370: Behavioral Finance?",
+        "How many credit hours is FINA 370: Behavioral Finance worth?"
       ],
       "keywords": [
         "psychological influences",
@@ -641,11 +633,14 @@
         "market anomalies"
       ],
       "related_words": [
-        "psychology",
-        "behavioral economics",
-        "investment psychology",
-        "financial biases",
-        "market psychology"
+        "psychological",
+        "financial",
+        "decision-making",
+        "biases",
+        "heuristics",
+        "investor",
+        "behavior",
+        "anomalies"
       ],
       "dropped_keywords": []
     }
@@ -670,11 +665,11 @@
       }
     ],
     "enrichment": {
-      "summary": "FINA 401 teaches students how to create financial models using quantitative and computational methods, focusing on valuation, forecasting, and scenario analysis. The course uses spreadsheet modeling and basic programming as tools.",
+      "summary": "FINA 401 teaches students to create financial models using quantitative and computational methods, focusing on valuation, forecasting, and scenario analysis with tools like spreadsheets and basic programming.",
       "questions": [
         "What are the main topics covered in FINA 401?",
         "What tools are used in FINA 401 for building financial models?",
-        "Which prerequisite courses are required for FINA 401?"
+        "What are the prerequisites for taking FINA 401?"
       ],
       "keywords": [
         "quantitative and computational methods",
@@ -686,11 +681,15 @@
         "basic programming"
       ],
       "related_words": [
-        "financial modeling",
-        "quantitative analysis",
-        "computational finance",
+        "quantitative",
+        "computational",
+        "models",
+        "valuation",
+        "forecasting",
+        "scenario",
+        "analysis",
         "spreadsheets",
-        "programming in finance"
+        "programming"
       ],
       "dropped_keywords": []
     }
@@ -715,11 +714,11 @@
       }
     ],
     "enrichment": {
-      "summary": "FINA 480 is a capstone seminar that explores current topics and emerging trends in finance, such as fintech, environmental finance, and market regulation, featuring guest speakers and case studies.",
+      "summary": "FINA 480 is a capstone seminar that explores current topics and emerging trends in finance, featuring guest speakers and case studies.",
       "questions": [
-        "What are some of the topics covered in FINA 480?",
+        "What are the main topics covered in FINA 480?",
         "How many credit hours is FINA 480 worth?",
-        "Are there any specific requirements for taking FINA 480?"
+        "What are some examples of the topics covered in FINA 480?"
       ],
       "keywords": [
         "capstone seminar",
@@ -729,21 +728,17 @@
         "environmental finance",
         "market regulation",
         "guest speakers",
-        "case studies",
-        "FINA 401",
-        "instructor approval"
+        "case studies"
       ],
       "related_words": [
-        "finance seminar",
-        "finance trends",
-        "financial technology",
-        "environmental economics",
-        "market regulations",
-        "finance education",
-        "finance courses",
-        "finance topics",
-        "finance studies",
-        "finance research"
+        "finance",
+        "seminar",
+        "topics",
+        "trends",
+        "guest",
+        "speakers",
+        "case",
+        "studies"
       ],
       "dropped_keywords": []
     }
@@ -772,30 +767,29 @@
       "questions": [
         "What is the focus of the FINA 490 course?",
         "How many credit hours is the FINA 490 course worth?",
-        "What are the prerequisites for taking the FINA 490 course?"
+        "What are the prerequisites for the FINA 490 course?"
       ],
       "keywords": [
-        "supervised practical experience",
+        "Supervised practical experience",
         "finance-related role",
         "industry or government",
         "applying academic knowledge",
-        "structured reflection and reporting",
-        "junior standing",
-        "department approval"
-      ],
-      "related_words": [
-        "internship",
-        "finance role",
-        "professional practice",
-        "academic knowledge application",
         "structured reflection",
         "reporting",
-        "junior level",
-        "approval"
+        "Junior Standing",
+        "Department Approval"
       ],
-      "dropped_keywords": [
-        "4 credit hours"
-      ]
+      "related_words": [
+        "practical experience",
+        "finance roles",
+        "academic knowledge",
+        "structured reflection",
+        "reporting",
+        "internship",
+        "credit hours",
+        "prerequisites"
+      ],
+      "dropped_keywords": []
     }
   },
   {
@@ -815,22 +809,25 @@
     "enrichment": {
       "summary": "Some upper-level courses are only offered in alternate semesters, and students can get more information on course scheduling and academic advising by contacting the Department of Finance and Accounting.",
       "questions": [
-        "Which courses are only offered in alternate semesters?",
-        "Where can students find more information about course scheduling and academic advising?"
+        "What is the policy regarding the offering of some upper-level courses?",
+        "Where can students get further details on course scheduling and academic advising?"
       ],
       "keywords": [
         "upper-level courses",
         "alternate semesters",
         "course scheduling",
         "academic advising",
-        "Department of Finance and Accounting"
+        "Department of Finance and Accounting",
+        "fina.office@cendara.edu"
       ],
       "related_words": [
         "scheduling",
         "advising",
-        "finance courses",
-        "contact information",
-        "course offerings"
+        "contact",
+        "courses",
+        "semesters",
+        "finance",
+        "accounting"
       ],
       "dropped_keywords": []
     }

@@ -15,10 +15,10 @@
       }
     ],
     "enrichment": {
-      "summary": "Aventro Motors Pvt. Ltd. is located at Aventro Tower, Sector 18, Gurgaon, Haryana, and can be contacted via phone at +91 124 1234567 or email at info@aventromotors.com.",
+      "summary": "Aventro Motors Pvt. Ltd. is located at Aventro Tower, Sector 18, Gurgaon, Haryana, and can be contacted via phone or email.",
       "questions": [
-        "What are the contact details for Aventro Motors Pvt. Ltd.?",
-        "Where is Aventro Motors Pvt. Ltd. located?"
+        "Where is Aventro Motors Pvt. Ltd. located?",
+        "How can I contact Aventro Motors Pvt. Ltd.? "
       ],
       "keywords": [
         "Aventro Motors Pvt. Ltd.",
@@ -30,11 +30,10 @@
         "info@aventromotors.com"
       ],
       "related_words": [
-        "contact information",
-        "company address",
-        "phone number",
-        "email address",
-        "location"
+        "contact",
+        "phone",
+        "email",
+        "address"
       ],
       "dropped_keywords": []
     }
@@ -55,25 +54,27 @@
       }
     ],
     "enrichment": {
-      "summary": "The Aventro Pulse Hatchback combines peppy performance, efficiency, and advanced technology, making it suitable for urban driving. It has a modern appearance and can meet various daily requirements.",
+      "summary": "Aventro Pulse Hatchback combines peppy performance, efficiency, and advanced technology, making it suitable for urban driving. It has an appealing design and can meet various daily requirements.",
       "questions": [
         "What are the key attributes of the Aventro Pulse Hatchback?",
         "How does the Aventro Pulse Hatchback suit city driving?",
-        "What kind of performance and technology does the Aventro Pulse Hatchback offer?"
+        "What kind of personality does the Aventro Pulse Hatchback have?"
       ],
       "keywords": [
         "peppy performance",
         "feature-rich technology",
         "city companion",
         "striking looks",
-        "youthful personality"
+        "youthful personality",
+        "everyday needs"
       ],
       "related_words": [
         "performance",
         "technology",
-        "city car",
-        "daily needs",
-        "modern appearance"
+        "city",
+        "looks",
+        "personality",
+        "needs"
       ],
       "dropped_keywords": []
     }
@@ -94,13 +95,13 @@
       }
     ],
     "enrichment": {
-      "summary": "The Aventro Pulse Hatchback has a seating capacity of 5 people, a boot space of approximately 270 liters, and includes safety features like dual airbags, ABS with EBD, and reverse parking sensors. It offers up to an 11-inch touchscreen infotainment system on the X and ZX variants, with advanced driver assistance systems available from the X variant onwards. The car is available in petrol, diesel, electric, and hybrid fuel types.",
+      "summary": "The Aventro Pulse Hatchback has a seating capacity of 5, a boot space of approximately 270 liters, and includes safety features like dual airbags, ABS with EBD, and reverse parking sensors. It offers up to an 11-inch touchscreen infotainment system on the X and ZX variants, with advanced driver assistance systems starting from the X variant. The car is available in petrol, diesel, electric, and hybrid variants.",
       "questions": [
         "What are the key specifications of the Aventro Pulse Hatchback?",
-        "How much boot space does the Aventro Pulse Hatchback have?",
+        "How many seats does the Aventro Pulse Hatchback have?",
+        "What is the approximate boot space of the Aventro Pulse Hatchback?",
         "What safety features are included in the Aventro Pulse Hatchback?",
-        "Which variants of the Aventro Pulse Hatchback come with an 11-inch touchscreen infotainment system?",
-        "Are there different fuel types available for the Aventro Pulse Hatchback?"
+        "Which variants of the Aventro Pulse Hatchback come with an 11-inch touchscreen infotainment system?"
       ],
       "keywords": [
         "Hatchback",
@@ -110,18 +111,17 @@
         "ABS with EBD",
         "Reverse Parking Sensors",
         "11-inch touchscreen",
-        "ADAS",
-        "Petrol",
-        "Diesel",
-        "Electric",
-        "Hybrid"
+        "ADAS"
       ],
       "related_words": [
-        "car specifications",
-        "safety features",
-        "infotainment system",
-        "fuel types",
-        "variant options"
+        "Hatchback",
+        "seating",
+        "boot",
+        "sensors",
+        "touchscreen",
+        "infotainment",
+        "variants",
+        "fuel"
       ],
       "dropped_keywords": []
     }
@@ -142,48 +142,35 @@
       }
     ],
     "enrichment": {
-      "summary": "The Aventro Pulse hatchback comes in various fuel types and trims, each with different features and prices. The base model starts at 5.5 lakh and includes basic features like a 7-inch touchscreen, airbags, and manual AC, while higher trims offer advanced infotainment systems, safety features, and premium materials.",
+      "summary": "The Aventro Pulse hatchback comes in various fuel types and trims, each with different features and prices.",
       "questions": [
         "What are the key features of the Pulse Petrol Base trim?",
         "How much does the Pulse Petrol X trim cost?",
         "What additional features does the Pulse Petrol ZX trim have compared to the X trim?",
-        "What are the standard features across all Pulse variants?",
-        "What are the key features of the Pulse Electric ZX trim?"
+        "What are the key features of the Pulse Diesel Base trim?",
+        "What is the price of the Pulse Electric ZX trim?"
       ],
       "keywords": [
         "Pulse Petrol",
-        "Pulse Diesel",
-        "Pulse Electric",
-        "Pulse Hybrid",
-        "7\" Touchscreen",
+        "Petrol",
+        "X",
+        "6.0",
         "11\" Infotainment",
         "ADAS L1",
         "Reverse Camera",
-        "Auto AC",
-        "360\u00b0 Camera",
-        "Leather Seats",
-        "Alloys"
+        "ZX"
       ],
       "related_words": [
-        "hatchback",
-        "trim levels",
-        "fuel types",
+        "trim",
+        "fuel",
+        "price",
+        "features",
         "infotainment",
-        "safety features",
-        "electric vehicles",
-        "hybrid cars",
-        "price list"
+        "camera",
+        "ac",
+        "airbags"
       ],
-      "dropped_keywords": [
-        "Pulse Petrol X",
-        "Pulse Petrol ZX",
-        "Pulse Diesel X",
-        "Pulse Diesel ZX",
-        "Pulse Electric X",
-        "Pulse Electric ZX",
-        "Pulse Hybrid X",
-        "Pulse Hybrid ZX"
-      ]
+      "dropped_keywords": []
     }
   },
   {
@@ -202,13 +189,13 @@
       }
     ],
     "enrichment": {
-      "summary": "The Aventro Pulse Hatchback comes with standard features across all variants including dual airbags, ABS with EBD, front power windows, remote central locking, manual or automatic air conditioning depending on the trim, and a 7-inch touchscreen infotainment system available in the base variant.",
+      "summary": "The Aventro Pulse Hatchback comes with standard features across all variants including dual airbags, ABS with EBD, front power windows, remote central locking, manual or automatic air conditioning depending on the trim, and a 7-inch touchscreen infotainment system on the base model.",
       "questions": [
         "What are the standard safety features across all variants of the Aventro Pulse Hatchback?",
-        "What additional features are included in the X variant of the Aventro Pulse Hatchback?",
-        "What is the standard infotainment system size in the base variant of the Aventro Pulse Hatchback?",
-        "Which features are available in the base variant of the Aventro Pulse Hatchback?",
-        "What kind of air conditioning system is available in the X variant of the Aventro Pulse Hatchback?"
+        "What is included in the base model's infotainment system?",
+        "Does the Aventro Pulse Hatchback have manual or automatic air conditioning?",
+        "What additional features are available in the X variant?",
+        "What are the standard features in the base model of the Aventro Pulse Hatchback?"
       ],
       "keywords": [
         "Dual Airbags",
@@ -219,11 +206,13 @@
         "7\" Touchscreen Infotainment"
       ],
       "related_words": [
-        "safety features",
-        "standard equipment",
-        "infotainment system",
-        "air conditioning",
-        "touchscreen display"
+        "airbags",
+        "ABS",
+        "power windows",
+        "central locking",
+        "AC",
+        "touchscreen",
+        "infotainment"
       ],
       "dropped_keywords": []
     }
@@ -246,27 +235,23 @@
     "enrichment": {
       "summary": "The X variant of the Aventro Pulse Hatchback comes with an 11-inch infotainment system, ADAS Level 1, a rear view camera, and a height adjustable driver seat.",
       "questions": [
-        "What additional features does the X variant of the Aventro Pulse Hatchback have?",
+        "What additional features does the X variant have compared to the base variant?",
         "Which safety features are included in the X variant of the Aventro Pulse Hatchback?",
         "What kind of infotainment system is available in the X variant of the Aventro Pulse Hatchback?",
         "Does the X variant of the Aventro Pulse Hatchback include a rear view camera?",
-        "Is the driver's seat adjustable in the X variant of the Aventro Pulse Hatchback?"
+        "Is the driver seat adjustable in the X variant of the Aventro Pulse Hatchback?"
       ],
       "keywords": [
         "11-inch Infotainment System",
         "ADAS Level 1",
-        "Lane Departure Warning",
-        "Collision Alert",
-        "Auto Emergency Braking",
         "Rear View Camera",
         "Height Adjustable Driver Seat"
       ],
       "related_words": [
         "infotainment",
         "safety features",
-        "driver assistance",
-        "rear camera",
-        "adjustable seats"
+        "rear view camera",
+        "driver seat adjustment"
       ],
       "dropped_keywords": []
     }
@@ -289,11 +274,11 @@
     "enrichment": {
       "summary": "The ZX variant of the Aventro Pulse Hatchback comes with advanced features including a 11-inch Harman Premium Audio infotainment system, ADAS Level 2, 360-degree surround view camera, leather upholstery, alloy wheels, and wireless smartphone connectivity.",
       "questions": [
-        "What are the key features of the ZX variant of the Aventro Pulse Hatchback?",
-        "Which infotainment system is included in the ZX variant of the Aventro Pulse Hatchback?",
-        "What level of ADAS is available in the ZX variant of the Aventro Pulse Hatchback?",
-        "What additional safety features are provided in the ZX variant of the Aventro Pulse Hatchback?",
-        "What type of audio system is included in the ZX variant of the Aventro Pulse Hatchback?"
+        "What are the key features of the ZX variant?",
+        "Which infotainment system does the ZX variant have?",
+        "What level of ADAS does the ZX variant include?",
+        "What additional safety features does the ZX variant offer compared to the X variant?",
+        "What kind of audio system is included in the ZX variant?"
       ],
       "keywords": [
         "11-inch Infotainment System",
@@ -306,10 +291,12 @@
       ],
       "related_words": [
         "infotainment",
-        "safety features",
-        "advanced driver assistance",
-        "leather seats",
-        "smartphone connectivity"
+        "audio",
+        "ADAS",
+        "surround view",
+        "leather",
+        "alloy",
+        "smartphone"
       ],
       "dropped_keywords": []
     }
@@ -332,7 +319,7 @@
     "enrichment": {
       "summary": "The Aventro Pulse Hatchback is available in five color options: Crimson Red, Pearl White, Deep Blue, Graphite Grey, and Silver Mist.",
       "questions": [
-        "What are the color options available for the Aventro Pulse Hatchback?"
+        "What are the color options for the Aventro Pulse Hatchback?"
       ],
       "keywords": [
         "Crimson Red",
@@ -342,11 +329,9 @@
         "Silver Mist"
       ],
       "related_words": [
-        "colors",
-        "paint",
-        "vehicle colors",
-        "color choices",
-        "car paint"
+        "color",
+        "options",
+        "hatchback"
       ],
       "dropped_keywords": []
     }
@@ -367,11 +352,11 @@
       }
     ],
     "enrichment": {
-      "summary": "The Aventro Pulse Hatchback offers eco-friendly options including petrol, diesel, electric, and hybrid fuel types. It also includes advanced driver assistance systems on higher trims and premium features like segment-leading infotainment and comfort in the ZX variant.",
+      "summary": "The Aventro Pulse Hatchback offers eco-friendly options including petrol, diesel, electric, and hybrid variants. It includes safety technology like ADAS Level 1 or 2 on higher trims and premium features such as segment-leading infotainment and comfort in the ZX variant.",
       "questions": [
-        "What are the available fuel types for the Aventro Pulse Hatchback?",
-        "Which trims come with ADAS Level 1 or Level 2?",
-        "What are the premium features available in the ZX variant of the Aventro Pulse Hatchback?"
+        "What are the eco-friendly options available for the Aventro Pulse Hatchback?",
+        "Which safety technologies are included in the higher trims of the Aventro Pulse Hatchback?",
+        "What are the premium features in the ZX variant of the Aventro Pulse Hatchback?"
       ],
       "keywords": [
         "Eco-Friendly options",
@@ -380,25 +365,17 @@
         "Electric",
         "Hybrid",
         "Safety tech",
-        "ADAS Level 1",
-        "Premium features",
-        "infotainment",
-        "comfort"
+        "ADAS Level 1/2"
       ],
       "related_words": [
-        "fuel types",
-        "driver assistance systems",
-        "trim levels",
-        "advanced technology",
-        "electric vehicles",
-        "hybrid cars",
-        "safety features",
-        "infotainment systems",
-        "luxury features",
-        "vehicle variants"
+        "eco-friendly",
+        "variants",
+        "safety",
+        "infotainment",
+        "comfort",
+        "ZX"
       ],
       "dropped_keywords": [
-        "ADAS Level 2",
         "ZX variant"
       ]
     }
@@ -423,22 +400,29 @@
       }
     ],
     "enrichment": {
-      "summary": "The chunk provides contact information for potential customers interested in test driving or enquiring about the Aventro Pulse Hatchback, including email, phone number, and service centers across various cities.",
+      "summary": "Contact information and locations for test drives or inquiries are provided, including email, phone number, and service centers across several cities.",
       "questions": [
-        "What are the ways to contact Aventro Motors for a test drive or inquiry?",
+        "What are the contact details for test drive or inquiry?",
         "Where can I visit the nearest Aventro Service Center?"
       ],
       "keywords": [
         "info@aventromotors.com",
         "+91 124 1234567",
-        "nearest Aventro Service Center"
+        "Aventro Service Center",
+        "Mumbai",
+        "Delhi",
+        "Bengaluru",
+        "Chennai",
+        "Hyderabad",
+        "Pune",
+        "Kolkata"
       ],
       "related_words": [
         "contact",
         "service center",
+        "locations",
         "test drive",
-        "inquiry",
-        "customer support"
+        "inquiry"
       ],
       "dropped_keywords": []
     }
@@ -458,19 +442,18 @@
       }
     ],
     "enrichment": {
-      "summary": "The Aventro Pulse Hatchback is described as a vehicle that provides a fast and efficient city driving experience.",
+      "summary": "The Aventro Pulse Hatchback is described as accelerating city drives.",
       "questions": [
-        "What is the main selling point of the Aventro Pulse Hatchback according to the text?"
+        "What is the tagline for the Aventro Pulse Hatchback?"
       ],
       "keywords": [
-        "City Drive",
+        "Your City Drive",
         "Accelerated"
       ],
       "related_words": [
-        "city car",
-        "fast driving",
-        "efficient vehicle",
-        "Aventro Motors",
+        "tagline",
+        "city drive",
+        "acceleration",
         "hatchback"
       ],
       "dropped_keywords": [

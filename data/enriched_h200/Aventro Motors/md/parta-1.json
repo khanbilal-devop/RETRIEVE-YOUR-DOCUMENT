@@ -15,21 +15,20 @@
       }
     ],
     "enrichment": {
-      "summary": "The Engine Assembly is the core mechanical component that converts fuel into mechanical power for propulsion and is applicable to all Petrol, Diesel, and Hybrid variants. Its industry standard price ranges from \u20b91,20,000 to \u20b92,50,000, depending on engine capacity and technology, and comes with a 2-year or 50,000 km warranty (whichever occurs first). For Electric and Hybrid models, the Engine Assembly is replaced by a Battery Pack/Motor assembly.",
+      "summary": "The Engine Assembly is the core mechanical component that converts fuel into mechanical power for propulsion and is applicable to all Petrol, Diesel, and Hybrid variants. Its industry standard price ranges from \u20b91,20,000 to \u20b92,50,000, depending on engine capacity and technology, and comes with a 2-year or 50,000 km warranty (whichever is earlier). For Electric and Hybrid models, the Engine Assembly is replaced by a Battery Pack/Motor assembly.",
       "questions": [
-        "What is the Engine Assembly in Aventro Motors Pvt. Ltd.? ",
-        "Which types of models use the Engine Assembly? ",
-        "What is the price range for the Engine Assembly? ",
-        "How long is the warranty for the Engine Assembly? ",
-        "What replaces the Engine Assembly in Electric and Hybrid models? "
+        "What is the Engine Assembly?",
+        "Which types of models use the Engine Assembly?",
+        "What is the industry standard price range for the Engine Assembly?",
+        "How long is the warranty for the Engine Assembly?",
+        "What replaces the Engine Assembly in Electric and Hybrid models?"
       ],
       "keywords": [
-        "core mechanical component",
-        "converts fuel into mechanical power",
-        "propulsion",
+        "Engine Assembly",
+        "fuel into mechanical power",
         "Petrol",
         "Diesel",
-        "Hybrid variants",
+        "Hybrid",
         "\u20b91,20,000",
         "\u20b92,50,000",
         "2 years",
@@ -37,16 +36,18 @@
         "Battery Pack/Motor assembly"
       ],
       "related_words": [
+        "engine",
+        "assembly",
         "fuel conversion",
         "mechanical power",
-        "petrol engines",
-        "diesel engines",
-        "hybrid engines",
-        "engine capacity",
-        "technology",
-        "warranty period",
-        "electric vehicles",
-        "battery pack"
+        "petrol",
+        "diesel",
+        "hybrid",
+        "price range",
+        "warranty",
+        "electric",
+        "battery pack",
+        "motor assembly"
       ],
       "dropped_keywords": []
     }
@@ -67,27 +68,27 @@
       }
     ],
     "enrichment": {
-      "summary": "The Battery Pack is a high-capacity rechargeable battery used in Electric and Hybrid models, with prices ranging from \u20b92,00,000 to \u20b94,50,000 for Electric models and \u20b960,000 to \u20b91,50,000 for Hybrid models, depending on the kWh rating and other factors.",
+      "summary": "The Battery Pack is a high-capacity rechargeable battery used in Electric and Hybrid models, with prices ranging from \u20b92,00,000 to \u20b94,50,000 for Electric models and \u20b960,000 to \u20b91,50,000 for Hybrid models, and comes with an 8-year warranty.",
       "questions": [
         "What is the Battery Pack used for?",
-        "Which types of models use the Battery Pack?",
-        "What is the warranty period for the Battery Pack?",
-        "How much do Electric and Hybrid Battery Packs cost?",
-        "What factors affect the price of the Battery Pack?"
+        "Which models use the Battery Pack?",
+        "What is the price range for Electric Battery Packs?",
+        "What is the price range for Hybrid Battery Packs?",
+        "How long is the warranty for the Battery Pack?"
       ],
       "keywords": [
         "High-capacity rechargeable battery",
-        "Electric and Hybrid models",
+        "Electric & Hybrid variants",
         "\u20b92,00,000 \u2013 \u20b94,50,000",
         "\u20b960,000 \u2013 \u20b91,50,000",
         "8 years or 1,60,000 km"
       ],
       "related_words": [
+        "battery pack",
         "electric vehicles",
-        "hybrid cars",
-        "rechargeable batteries",
-        "warranty periods",
-        "industry standard prices"
+        "hybrid vehicles",
+        "warranty period",
+        "price range"
       ],
       "dropped_keywords": []
     }
@@ -108,35 +109,31 @@
       }
     ],
     "enrichment": {
-      "summary": "The transmission transmits power from the engine or motor to the wheels and manages speed and torque. It is available in various types for different models, with prices ranging from \u20b965,000 to \u20b92,00,000 and a warranty period of 2 years or 40,000 km.",
+      "summary": "The transmission transmits power from the engine or motor to the wheels and manages speed and torque. It is available for all variants with specific technology for automatic, manual, or e-drive models, and has different price ranges based on the type of transmission.",
       "questions": [
         "What does the transmission do?",
-        "What are the different types of transmissions mentioned?",
-        "What is the price range for manual and automatic transmissions?",
-        "How long is the warranty for the transmission?",
-        "Which models can have a transmission installed?"
+        "Which types of models can have a transmission?",
+        "What are the industry standard prices for manual and automatic transmissions?",
+        "How long is the warranty for the transmission?"
       ],
       "keywords": [
-        "engine/motor power",
+        "engine/motor",
         "wheels",
         "speed and torque",
         "Manual",
-        "\u20b965,000",
-        "\u20b91,20,000",
-        "Automatic",
-        "\u20b91,10,000",
-        "\u20b92,00,000",
-        "2 years",
-        "40,000 km"
+        "\u20b965,000 \u2013 \u20b91,20,000",
+        "Automatic (AT/CVT/DCT)",
+        "\u20b91,10,000 \u2013 \u20b92,00,000",
+        "2 years or 40,000 km"
       ],
       "related_words": [
-        "power transmission",
-        "gearbox",
-        "vehicle transmission",
-        "manual transmission",
-        "automatic transmission",
-        "torque management",
-        "speed control"
+        "transmit",
+        "power",
+        "automatic",
+        "manual",
+        "torque",
+        "price range",
+        "warranty"
       ],
       "dropped_keywords": [
         "transmission"
@@ -159,28 +156,30 @@
       }
     ],
     "enrichment": {
-      "summary": "Brake pads are crucial for stopping vehicles and come in front and rear sets with specific price ranges and a one-year warranty.",
+      "summary": "Brake pads are essential for stopping vehicles, consisting of front and rear sets, with prices ranging from \u20b93,000 to \u20b96,000 for the front set and \u20b92,500 to \u20b95,000 for the rear set. They come with a one-year warranty or 20,000 km, whichever comes first.",
       "questions": [
         "What are brake pads used for?",
-        "How long is the warranty for brake pads?",
-        "What is the price range for the front set of brake pads?",
-        "What is the price range for the rear set of brake pads?"
+        "How much do brake pads cost?",
+        "What is the warranty period for brake pads?"
       ],
       "keywords": [
-        "front set",
-        "rear set",
+        "Key component",
+        "vehicle stopping",
+        "front and rear sets",
         "\u20b93,000 \u2013 \u20b96,000",
         "\u20b92,500 \u2013 \u20b95,000",
-        "1 year or 20,000 km"
+        "1 year",
+        "20,000 km"
       ],
       "related_words": [
-        "vehicle stopping",
-        "regenerative braking",
-        "warranty period"
+        "brake pads",
+        "stopping",
+        "front set",
+        "rear set",
+        "price range",
+        "warranty"
       ],
-      "dropped_keywords": [
-        "Brake pads"
-      ]
+      "dropped_keywords": []
     }
   },
   {
@@ -199,16 +198,14 @@
       }
     ],
     "enrichment": {
-      "summary": "The suspension system consists of springs, dampers, and linkages designed for improved ride comfort and handling. It is applicable to all Aventro Motors models and variants, with an industry standard price range of \u20b918,000 to \u20b945,000 per axle, including shock absorbers and bushings. The warranty period is 1 year or 25,000 km.",
+      "summary": "The suspension system consists of springs, dampers, and linkages designed for ride comfort and handling, applicable to all models and variants, with an industry standard price range of \u20b918,000 to \u20b945,000 per axle, including shock absorbers and bushings, and comes with a 1-year or 25,000 km warranty.",
       "questions": [
         "What components make up the suspension system?",
         "How much does the suspension system cost?",
-        "What is the warranty period for the suspension system?",
-        "Is the suspension system applicable to all Aventro Motors models?",
-        "What does the industry standard price include?"
+        "What is the warranty period for the suspension system?"
       ],
       "keywords": [
-        "springs",
+        "System of springs",
         "dampers",
         "linkages",
         "ride comfort",
@@ -222,11 +219,16 @@
         "25,000 km"
       ],
       "related_words": [
-        "vehicle suspension",
-        "ride quality",
-        "mechanical parts",
-        "automotive components",
-        "warranty coverage"
+        "springs",
+        "dampers",
+        "linkages",
+        "ride comfort",
+        "handling",
+        "price",
+        "warranty",
+        "axle",
+        "shock absorbers",
+        "bushings"
       ],
       "dropped_keywords": []
     }
@@ -247,29 +249,29 @@
       }
     ],
     "enrichment": {
-      "summary": "The prices provided are estimates and do not include labor, taxes, or regional variations. Customers should contact their nearest Aventro Service Center or email the company for authorized fitting and specific part matching.",
+      "summary": "The prices provided are estimates excluding labor, taxes, and may differ based on the region and specific model. Customers should contact the nearest Aventro Service Center or email the company for authorized fitting and exact part matching.",
       "questions": [
-        "What additional costs are not included in the listed prices?",
-        "Where can customers go for authorized fitting and exact part matching?",
-        "How can customers reach out to Aventro Motors for more information?"
+        "What should customers do for authorized fitting and exact part matching?",
+        "Where can customers find the nearest Aventro Service Center?"
       ],
       "keywords": [
+        "Prices are indicative",
+        "ex-showroom",
+        "may vary by region/model",
+        "contact nearest Aventro Service Center",
+        "email info@aventromotors.com"
+      ],
+      "related_words": [
         "prices",
         "indicative",
-        "ex-showroom",
+        "showroom",
         "labor",
         "taxes",
         "region",
         "model",
-        "Aventro Service Center",
+        "Service Center",
+        "email",
         "info@aventromotors.com"
-      ],
-      "related_words": [
-        "estimates",
-        "fitment",
-        "parts",
-        "service centers",
-        "contact information"
       ],
       "dropped_keywords": []
     }

@@ -15,22 +15,24 @@
       }
     ],
     "enrichment": {
-      "summary": "This section provides essential advice for pregnant women traveling by car, emphasizing the importance of safety and comfort for both the mother and the baby.",
-      "questions": [],
+      "summary": "This section provides essential advice for pregnant women traveling by car, emphasizing safety and comfort for both the mother and the baby.",
+      "questions": [
+        "What is important when traveling by car during pregnancy?",
+        "Why is it important to prioritize safety and comfort for both mother and baby?",
+        "What does this section provide?",
+        "What is the purpose of the guide mentioned in the text?"
+      ],
       "keywords": [
-        "car",
+        "Traveling by car",
         "pregnancy",
-        "safety",
-        "comfort",
-        "mother",
-        "baby"
+        "essential advice"
       ],
       "related_words": [
-        "pregnant women",
-        "traveling",
-        "car safety",
-        "maternal health",
-        "fetal well-being"
+        "car",
+        "pregnant",
+        "advice",
+        "safety",
+        "comfort"
       ],
       "dropped_keywords": []
     }
@@ -53,30 +55,30 @@
     "enrichment": {
       "summary": "The chunk provides instructions on how to properly wear a three-point seat belt, including the correct positioning of the lap and shoulder belts.",
       "questions": [
-        "How should the lap belt be positioned when wearing a three-point seat belt?",
-        "What is the correct placement of the shoulder belt when using a three-point seat belt?",
-        "Why should the seat belt never be placed behind the back or under the arm?",
-        "What are the key components of a three-point seat belt?",
-        "What are the potential dangers of improperly wearing a seat belt?"
+        "How should the lap belt be positioned?",
+        "What should the shoulder belt be placed between?",
+        "Where should the belt never be placed?",
+        "Why should the belt not be placed behind the back or under the arm?"
       ],
       "keywords": [
-        "three-point seat belt",
-        "lap belt",
-        "shoulder belt",
+        "Three-Point Seat Belt",
+        "lap and shoulder belts",
         "under the belly",
         "low on the hips",
         "across the upper thighs",
         "between the breasts",
         "to the side of your belly",
-        "behind back",
-        "under arm"
+        "behind back or under arm"
       ],
       "related_words": [
         "seat belt",
-        "car safety",
-        "pregnancy safety",
-        "proper positioning",
-        "safety measures"
+        "positioning",
+        "belly",
+        "hips",
+        "thighs",
+        "breasts",
+        "arm",
+        "dangerous"
       ],
       "dropped_keywords": []
     }
@@ -97,29 +99,27 @@
       }
     ],
     "enrichment": {
-      "summary": "The chunk provides advice on maintaining proper posture, adjusting the seat distance from the steering wheel and airbag, and tilting the steering wheel upwards to ensure maximum comfort and safety during pregnancy while driving.",
+      "summary": "The chunk provides advice on sitting posture and positioning the steering wheel to ensure maximum comfort and safety while driving during pregnancy.",
       "questions": [
-        "How should a pregnant woman sit in the car to maintain good posture?",
-        "What is the recommended distance from the steering wheel and airbag when sitting in a car during pregnancy?",
-        "How should the steering wheel be positioned to enhance safety and comfort during pregnancy?"
+        "How should a pregnant woman sit in the car?",
+        "What is the recommended position for the steering wheel when driving during pregnancy?"
       ],
       "keywords": [
-        "sit upright",
-        "good posture",
+        "Sit Upright",
+        "Maintain a good posture",
         "back straight",
         "shoulders relaxed",
-        "distance from steering wheel",
-        "dashboard",
-        "airbag",
-        "tilt steering wheel upwards"
+        "Distance from Steering Wheel/Airbag",
+        "Adjust the seat",
+        "as far from the dashboard/steering wheel as possible",
+        "Tilt Steering Wheel Upwards"
       ],
       "related_words": [
         "posture",
-        "safety",
-        "comfort",
-        "pregnancy",
         "steering wheel",
-        "airbag"
+        "dashboard",
+        "relaxed",
+        "distance"
       ],
       "dropped_keywords": []
     }
@@ -140,13 +140,13 @@
       }
     ],
     "enrichment": {
-      "summary": "Pregnant women should take breaks every 60-90 minutes during long car journeys to stretch and walk, which helps improve circulation and reduce the risk of blood clots. They should also hydrate and snack to avoid dehydration and low blood sugar.",
+      "summary": "Pregnant women should take breaks every 60-90 minutes during long journeys to stretch and walk, which helps improve circulation and reduce the risk of blood clots. They should also hydrate and snack to avoid dehydration and low blood sugar.",
       "questions": [
-        "How often should pregnant women take breaks during long car journeys?",
+        "How often should pregnant women take breaks during long journeys?",
         "What should pregnant women do during these breaks?",
         "Why is it important for pregnant women to stretch and walk during breaks?",
-        "What are the benefits of drinking plenty of water and eating light snacks during long car journeys?",
-        "What health risks can be reduced by following these break guidelines?"
+        "What should pregnant women drink and eat during breaks?",
+        "What are the benefits of drinking water and eating light snacks during breaks?"
       ],
       "keywords": [
         "Every 60-90 Minutes",
@@ -156,13 +156,11 @@
         "reduces risk of blood clots",
         "Hydrate and Snack",
         "Drink plenty of water",
-        "eat light snacks",
-        "avoid dehydration",
-        "low blood sugar"
+        "eat light snacks"
       ],
       "related_words": [
         "pregnant women",
-        "long car journeys",
+        "long journeys",
         "circulation",
         "blood clots",
         "hydration",
@@ -189,28 +187,22 @@
       }
     ],
     "enrichment": {
-      "summary": "To manage nausea and discomfort during car travel, pregnant women should travel during cooler hours like early morning or evening, ensure fresh air by cracking a window or using air conditioning, and bring remedies like ginger candies or anti-nausea wristbands as recommended by their doctor.",
+      "summary": "To manage nausea and discomfort during car travel, pregnant women should travel during cooler hours, open windows or use air conditioning, and bring remedies like ginger candies or anti-nausea wristbands.",
       "questions": [
-        "When is the best time to travel to avoid heat and traffic?",
+        "When should pregnant women travel to avoid heat and traffic?",
         "How can pregnant women improve ventilation during car travel?",
         "What remedies can pregnant women bring to manage motion sickness?"
       ],
       "keywords": [
-        "travel during cooler hours",
-        "early morning",
-        "evening",
-        "fresh air",
-        "crack a window",
-        "air conditioning",
-        "ginger candies",
+        "Travel During Cooler Hours",
+        "Crack a window",
         "anti-nausea wristbands"
       ],
       "related_words": [
-        "pregnancy",
-        "car travel",
         "motion sickness",
-        "nausea",
-        "ventilation"
+        "ventilation",
+        "remedies",
+        "ginger candies"
       ],
       "dropped_keywords": []
     }
@@ -233,26 +225,27 @@
     "enrichment": {
       "summary": "Pregnant women should not drive if they experience heavy contractions, severe pain, or other signs of labor, and should strictly follow their doctor's advice if they have medical complications like preterm labor risk or high blood pressure.",
       "questions": [
-        "When should pregnant women avoid driving?",
-        "What medical conditions require pregnant women to avoid driving?",
-        "What should pregnant women do if their doctor advises them to avoid travel?"
+        "When should pregnant women not drive?",
+        "What medical complications should pregnant women avoid driving with?"
       ],
       "keywords": [
         "heavy contractions",
         "severe pain",
         "labor signs",
-        "medical complications"
-      ],
-      "related_words": [
-        "labor pains",
-        "pregnancy complications",
-        "doctor's advice",
-        "preterm labor",
+        "medical complications",
+        "preterm labor risk",
         "high blood pressure"
       ],
-      "dropped_keywords": [
-        "doctor's guidance"
-      ]
+      "related_words": [
+        "contractions",
+        "pain",
+        "labor",
+        "doctor",
+        "travel",
+        "preterm",
+        "high blood pressure"
+      ],
+      "dropped_keywords": []
     }
   },
   {
@@ -271,27 +264,31 @@
       }
     ],
     "enrichment": {
-      "summary": "This chunk advises pregnant women to keep their phone charged and within reach, save emergency contact and hospital numbers, and carry a copy of their pregnancy-related medical records for long trips.",
+      "summary": "The chunk advises pregnant women to keep their phone charged and within reach, save emergency contact and hospital numbers, and carry a copy of their pregnancy-related medical records for long trips.",
       "questions": [
-        "What should be done to ensure a pregnant woman's phone is ready in case of an emergency?",
-        "What emergency information should be saved on a pregnant woman's phone?",
-        "Why is it important to carry a copy of pregnancy-related medical records during long trips?"
+        "What should be done to ensure the phone is accessible during a car trip?",
+        "What emergency information should be saved on the phone?",
+        "What documents should be carried for long car trips?"
       ],
       "keywords": [
-        "Phone Charged",
+        "within reach",
         "emergency contact",
         "hospital numbers",
-        "medical records",
+        "carry a copy",
+        "pregnancy-related medical records",
         "long trips"
       ],
       "related_words": [
-        "emergency preparedness",
-        "pregnancy safety",
-        "travel tips",
-        "car safety",
-        "medical documentation"
+        "phone",
+        "charged",
+        "emergency",
+        "numbers",
+        "medical",
+        "records"
       ],
-      "dropped_keywords": []
+      "dropped_keywords": [
+        "Keep your phone charged"
+      ]
     }
   },
   {
@@ -310,24 +307,22 @@
       }
     ],
     "enrichment": {
-      "summary": "Pregnant women should not deactivate their airbags and should maintain a safe distance from them to ensure maximum protection.",
+      "summary": "Airbags should remain active for safety, and pregnant women should maintain maximum distance from them while still being able to drive safely.",
       "questions": [
-        "Why should pregnant women not deactivate their airbags?",
-        "How should pregnant women position themselves relative to the airbag?"
+        "What should pregnant women do regarding airbags while driving?",
+        "How can pregnant women ensure they are safe from airbags while driving?"
       ],
       "keywords": [
         "Do Not Deactivate",
-        "Airbags",
-        "keep them on",
+        "Keep them on",
         "Proper Positioning",
-        "distance",
-        "drive safely"
+        "Keep as much distance"
       ],
       "related_words": [
+        "airbags",
         "safety",
-        "pregnancy",
-        "car accidents",
-        "traveling"
+        "distance",
+        "drive"
       ],
       "dropped_keywords": []
     }
@@ -357,16 +352,13 @@
         "Heavy Traffic",
         "Long Night Drives",
         "Weather Hazards",
-        "Heavy Rain",
-        "Storms",
-        "Fog"
+        "Postpone travel"
       ],
       "related_words": [
-        "safe driving",
-        "pregnancy safety",
-        "car travel during pregnancy",
-        "weather conditions",
-        "traffic conditions"
+        "heavy traffic",
+        "long night drives",
+        "weather hazards",
+        "postpone travel"
       ],
       "dropped_keywords": []
     }
@@ -387,13 +379,13 @@
       }
     ],
     "enrichment": {
-      "summary": "If a pregnant woman experiences a car accident or notices vaginal bleeding, contractions, loss of fluid, or abnormal pain after travel, she should seek immediate medical attention.",
+      "summary": "If you are in a car accident or experience certain symptoms like vaginal bleeding, contractions, loss of fluid, or abnormal pain after traveling, you should seek immediate medical attention.",
       "questions": [
-        "What should a pregnant woman do if she has been in a car accident?",
-        "What symptoms should prompt a pregnant woman to seek medical attention after travel?",
-        "Is it necessary to seek medical attention even if the car accident was minor?",
-        "What types of symptoms should a pregnant woman watch for after a trip?",
-        "Why is it important to get immediate medical attention if certain symptoms appear after travel?"
+        "What should you do if you have a car accident?",
+        "What symptoms should prompt you to seek medical attention after travel?",
+        "Do you need to seek medical attention even if the car accident was minor?",
+        "What specific symptoms should you watch for after a trip?",
+        "Is it necessary to seek medical help for vaginal bleeding after travel?"
       ],
       "keywords": [
         "car accident",
@@ -403,11 +395,10 @@
         "abnormal pain"
       ],
       "related_words": [
-        "pregnancy complications",
-        "emergency medical care",
-        "post-travel health check",
-        "safety during pregnancy",
-        "car safety for pregnant women"
+        "medical attention",
+        "pregnancy",
+        "travel",
+        "safety"
       ],
       "dropped_keywords": []
     }
@@ -427,23 +418,20 @@
       }
     ],
     "enrichment": {
-      "summary": "The summary emphasizes the importance of prioritizing safety and comfort for both the pregnant woman and her baby during travel, and suggests consulting a physician if there are any doubts about traveling.",
+      "summary": "The summary states that safety and comfort are prioritized for pregnant women while traveling by car, and advises consulting a physician if unsure about traveling.",
       "questions": [
-        "What should you do if you have doubts about traveling while pregnant?",
-        "Why is it important to prioritize safety and comfort for both the pregnant woman and her baby during travel?"
+        "What should pregnant women do if they are unsure about traveling by car?",
+        "What is the priority according to the summary?"
       ],
       "keywords": [
-        "Stay Safe",
-        "Your comfort and your baby\u2019s safety",
-        "consult your physician",
-        "traveling"
+        "Your comfort",
+        "your baby\u2019s safety",
+        "consult your physician"
       ],
       "related_words": [
-        "pregnancy",
-        "safety",
+        "traveling",
         "physician",
-        "travel",
-        "doubts"
+        "unsure"
       ],
       "dropped_keywords": []
     }
@@ -463,21 +451,18 @@
       }
     ],
     "enrichment": {
-      "summary": "This chunk provides information on contacting Aventro Motors Service Center for assistance with car safety features or custom seatbelt accessories.",
+      "summary": "For any issues with car safety features or to arrange custom seatbelt accessories, one should contact their local Aventro Motors Service Center.",
       "questions": [],
       "keywords": [
-        "Aventro Motors Service Center",
-        "custom seatbelt accessories"
+        "contact",
+        "local Aventro Motors Service Center"
       ],
       "related_words": [
-        "service center",
-        "safety features",
-        "seatbelts",
-        "customization"
+        "car safety",
+        "seatbelt accessories",
+        "service center"
       ],
-      "dropped_keywords": [
-        "car safety features"
-      ]
+      "dropped_keywords": []
     }
   }
 ]

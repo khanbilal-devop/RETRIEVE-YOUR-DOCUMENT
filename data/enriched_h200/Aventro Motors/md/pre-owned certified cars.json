@@ -15,16 +15,16 @@
       }
     ],
     "enrichment": {
-      "summary": "Aventro Certified Pre-Owned cars are inspected using 380+ check points to ensure safety, reliability, and comfort.",
+      "summary": "Choosing a pre-owned car from Aventro Motors involves a thorough 380+ point inspection to ensure safety, reliability, and comfort.",
       "questions": [
-        "How many check points are used in the inspection of Aventro Certified Pre-Owned cars?",
-        "What is the goal of the 380+ Check Points Inspection?",
-        "Who performs the 380+ Check Points Inspection on Aventro Certified Pre-Owned cars?"
+        "What kind of inspection do Aventro Certified Pre-Owned vehicles undergo?",
+        "How many check points are there in the inspection process?",
+        "What are the main goals of the inspection process?"
       ],
       "keywords": [
+        "pre-owned",
         "380+ Check Points Inspection",
         "trained experts",
-        "peace of mind",
         "safety",
         "reliability",
         "comfort"
@@ -32,9 +32,10 @@
       "related_words": [
         "inspection",
         "check points",
-        "certified pre-owned cars",
-        "Aventro Motors",
-        "experts"
+        "experts",
+        "safety",
+        "reliability",
+        "comfort"
       ],
       "dropped_keywords": []
     }
@@ -55,20 +56,25 @@
       }
     ],
     "enrichment": {
-      "summary": "All Aventro Certified Pre-Owned Cars undergo a thorough inspection and reconditioning process at advanced service centers, covering all aspects of the vehicle.",
+      "summary": "All Aventro Certified Pre-Owned Cars are inspected and reconditioned at state-of-the-art service centers, covering every detail.",
       "questions": [
+        "Where are the inspections and reconditioning processes conducted?",
         "What kind of process do Aventro Certified Pre-Owned Cars go through?",
-        "Where are the inspections for Aventro Certified Pre-Owned Cars conducted?"
+        "Does the inspection cover all details?"
       ],
       "keywords": [
-        "rigorous inspection",
-        "reconditioning process",
-        "state-of-the-art service centers"
+        "state-of-the-art",
+        "service centers",
+        "inspection",
+        "reconditioning",
+        "every detail"
       ],
       "related_words": [
         "inspection",
         "reconditioning",
-        "service centers"
+        "service centers",
+        "detail",
+        "state-of-the-art"
       ],
       "dropped_keywords": []
     }
@@ -89,19 +95,30 @@
       }
     ],
     "enrichment": {
-      "summary": "The chunk describes various checks performed on the engine and transmission of Aventro Certified Pre-Owned cars, including assessments of engine components, performance, and related systems.",
+      "summary": "The chunk describes various checks performed on the engine and transmission of Aventro Certified Pre-Owned Cars.",
       "questions": [
-        "What are the key components checked during the engine assessment?",
-        "How is the engine's performance evaluated?",
-        "What systems are examined for the engine and transmission?",
-        "Are there specific parts of the transmission that are checked?",
-        "What conditions are assessed for the fuel injection and fuel pump?"
+        "What are the checks performed on the engine and transmission?",
+        "How many checks are there for the engine and transmission?"
       ],
       "keywords": [
         "Complete engine assessment",
-        "compression and performance check",
+        "Compression and performance check",
+        "Oil filter and air filter health",
+        "Starter motor",
+        "Alternator",
+        "Radiator",
+        "Coolant system",
+        "Transmission system"
+      ],
+      "related_words": [
+        "engine",
+        "transmission",
+        "checks",
+        "assessment",
+        "compression",
+        "performance",
         "oil filter",
-        "air filter health",
+        "air filter",
         "starter motor",
         "alternator",
         "radiator",
@@ -111,18 +128,7 @@
         "fuel injector",
         "fuel pump condition"
       ],
-      "related_words": [
-        "engine inspection",
-        "transmission check",
-        "vehicle maintenance",
-        "automotive repair",
-        "car performance"
-      ],
-      "dropped_keywords": [
-        "engine mounts",
-        "engine leaks",
-        "engine coils"
-      ]
+      "dropped_keywords": []
     }
   },
   {
@@ -141,11 +147,13 @@
       }
     ],
     "enrichment": {
-      "summary": "This chunk describes various electrical system checks for Aventro Certified Pre-Owned Cars, including battery health, starter and alternator performance, dashboard and external lighting, horn functionality, and internal cabin lighting and switches.",
+      "summary": "This chunk describes various checks related to the battery and electrical systems of Aventro Certified Pre-Owned Cars, including battery health, starter and alternator performance, dashboard and external lighting, horn functionality, and internal cabin lighting.",
       "questions": [
-        "What are the key components checked in the battery and electrical systems of Aventro Certified Pre-Owned Cars?",
-        "How are the dashboard lights and alerts tested during the inspection process?",
-        "Which external lights are checked in the battery and electrical systems of Aventro Certified Pre-Owned Cars?"
+        "What are the checks for the battery and its terminals?",
+        "How is the starter and alternator output checked?",
+        "What dashboard lights and alerts are inspected?",
+        "Which external lights are included in the checks?",
+        "What internal cabin lights and switches are verified?"
       ],
       "keywords": [
         "Battery health",
@@ -155,21 +163,16 @@
         "Tail lamps",
         "Fog lamps",
         "Indicators",
-        "Horn",
-        "Internal cabin lights",
-        "Switches",
-        "Wiring"
+        "Horn"
       ],
       "related_words": [
         "battery",
         "starter",
         "alternator",
+        "dashboard",
         "lights",
         "horns",
-        "wiring",
-        "cabin",
-        "external",
-        "internal"
+        "cabin"
       ],
       "dropped_keywords": []
     }
@@ -190,11 +193,11 @@
       }
     ],
     "enrichment": {
-      "summary": "The chunk describes several suspension and brake components checked during the inspection process, including shock absorbers, mounts, bushings, brake pads, shoes, discs, drums, brake fluid, brake response, pedal feedback, and handbrake operation.",
+      "summary": "The chunk describes several suspension and brake components checked during the inspection process, including shock absorbers, brake pads, brake fluid, and handbrake operation.",
       "questions": [
-        "What are some of the suspension and brake components checked during the inspection?",
-        "How is brake response evaluated during the inspection?",
-        "What is checked regarding the handbrake/ parking brake operation?"
+        "What are some components checked for the suspension and brakes?",
+        "How is brake response and pedal feedback evaluated?",
+        "What is included in the handbrake/parking brake operation check?"
       ],
       "keywords": [
         "Shock absorbers",
@@ -212,11 +215,12 @@
       ],
       "related_words": [
         "inspection",
+        "brake",
+        "shock absorbers",
         "brake pads",
-        "disc brakes",
-        "handbrake",
         "brake fluid",
-        "brake performance"
+        "handbrake",
+        "parking brake"
       ],
       "dropped_keywords": []
     }
@@ -237,11 +241,13 @@
       }
     ],
     "enrichment": {
-      "summary": "The chunk describes various exterior and interior body checks, including paint integrity, body parts, scratches/dents, functional components like mirrors and locks, and glass surfaces.",
+      "summary": "The chunk describes various exterior and interior body checks, including paint integrity, bumper conditions, scratches and dents, side mirrors, door locks, wipers, alloy wheels, tyre tread, spare tyre, jack, windshield, and window glasses.",
       "questions": [
-        "What are the key aspects checked during the exterior and interior body inspection?",
-        "How are scratches and dents evaluated during the inspection?",
-        "Which functional components are tested during the exterior and interior body inspection?"
+        "What are the checks for the paint and body surface integrity?",
+        "What are the checks for the bumpers, bonnet, roof, and door panels?",
+        "How are scratches and dents graded?",
+        "What are the checks for side mirrors, door locks, and wipers?",
+        "What are the checks for alloy wheels, tyre tread, spare tyre, and jack?"
       ],
       "keywords": [
         "Paint and body surface integrity",
@@ -262,12 +268,22 @@
         "Water ingress"
       ],
       "related_words": [
-        "inspection",
-        "bodywork",
-        "damage",
-        "functionality",
-        "glass",
-        "tyres"
+        "integrity",
+        "bumper",
+        "bonnet",
+        "roof",
+        "door",
+        "grade",
+        "mirrors",
+        "locks",
+        "wipers",
+        "alloy",
+        "tyre",
+        "spare",
+        "jack",
+        "windshield",
+        "glasses",
+        "ingress"
       ],
       "dropped_keywords": []
     }
@@ -288,13 +304,12 @@
       }
     ],
     "enrichment": {
-      "summary": "The chunk describes various checks related to the HVAC and comfort systems, including the AC compressor, cooling, and heater function, air vents, blower speed, climate sensor, seat adjustment and heating, and cabin filter and dust checks.",
+      "summary": "The chunk describes various checks related to the HVAC and comfort systems, including the AC compressor, cooling, and heater function, air vents, blower speed, climate sensor, seat adjustment and heating, as well as cabin filter and dust checks.",
       "questions": [
         "What are the checks performed on the HVAC and comfort systems?",
-        "How are the AC compressor, cooling, and heater function checked?",
-        "What aspects of the air vents, blower speed, and climate sensor are verified?",
+        "How are the air vents, blower speed, and climate sensor checked?",
         "Are there checks for seat adjustment and heating?",
-        "What is included in the cabin filter and dust checks?"
+        "What kind of checks are done on the cabin filter and dust?"
       ],
       "keywords": [
         "AC compressor",
@@ -311,11 +326,15 @@
       "related_words": [
         "HVAC",
         "comfort systems",
-        "air conditioning",
+        "checks",
+        "function",
+        "vents",
+        "speed",
+        "sensor",
+        "adjustment",
         "heating",
-        "ventilation",
         "filter",
-        "sensor"
+        "dust"
       ],
       "dropped_keywords": []
     }
@@ -336,32 +355,31 @@
       }
     ],
     "enrichment": {
-      "summary": "The chunk describes several aspects of the infotainment and connectivity system, including the dashboard display, audio/video features, Bluetooth, AUX/USB ports, navigation, speakers, and microphone functionality.",
+      "summary": "The chunk describes several checks related to the infotainment and connectivity systems of a pre-owned car.",
       "questions": [
-        "What are the key components checked in the infotainment and connectivity system?",
-        "Does the infotainment system have Bluetooth capabilities?",
-        "Are AUX and USB ports included in the connectivity checks?",
-        "Is the navigation system part of the infotainment system checks?",
-        "What is checked regarding the speakers and microphone?"
+        "What are the checks for the infotainment and connectivity systems?",
+        "Which audio and video features are checked?",
+        "What connectivity options are verified during the inspection?"
       ],
       "keywords": [
         "Dashboard display",
         "infotainment system",
-        "Audio/ video",
         "Bluetooth",
-        "AUX/ USB",
-        "navigation",
+        "Navigation",
         "speakers",
         "mic check"
       ],
       "related_words": [
         "infotainment",
         "connectivity",
-        "audio system",
-        "navigation system",
+        "navigation",
+        "speakers",
         "microphone"
       ],
-      "dropped_keywords": []
+      "dropped_keywords": [
+        "Audio/video",
+        "AUX/USB"
+      ]
     }
   },
   {
@@ -380,11 +398,10 @@
       }
     ],
     "enrichment": {
-      "summary": "This chunk describes various safety and control systems that are checked during the inspection of Aventro Certified Pre-Owned Cars, including airbags, seatbelts, pre-tensioners, ABS, EBD modules, sensors, alarm system, immobilizer, hazard signals, steering column, and wheel alignment.",
+      "summary": "The chunk describes various safety and control systems that are checked during the inspection process, including airbags, seatbelts, pre-tensioners, ABS, EBD modules, sensors, alarm system, immobilizer, hazard signals, steering column, and wheel alignment.",
       "questions": [
-        "What safety features are inspected during the Aventro 380+ Checkpoints?",
-        "Which components of the steering system are checked during the inspection?",
-        "What does the inspection cover regarding the vehicle's alarm and immobilizer systems?"
+        "What are some safety and control systems checked during the inspection?",
+        "Which components related to safety and control are included in the inspection?"
       ],
       "keywords": [
         "Airbags",
@@ -393,18 +410,18 @@
         "ABS",
         "EBD modules",
         "sensors",
-        "alarm system",
+        "Alarm system",
         "immobilizer",
         "hazard signals",
         "steering column",
         "wheel alignment"
       ],
       "related_words": [
-        "safety systems",
-        "vehicle inspection",
-        "car safety",
-        "pre-owned cars",
-        "inspection checklist"
+        "inspection",
+        "safety",
+        "control systems",
+        "components",
+        "checklist"
       ],
       "dropped_keywords": []
     }
@@ -425,13 +442,13 @@
       }
     ],
     "enrichment": {
-      "summary": "This chunk describes the various parameters tested during the road test of Aventro Certified Pre-Owned Cars, including engine response, acceleration, noise, and vibration; gear shift, steering feedback, and road stability; suspension and brake performance at high speeds; and any unusual noises or warning signs.",
+      "summary": "The chunk describes several parameters tested during the road test of Aventro Certified Pre-Owned Cars, including engine response, acceleration, noise, and vibration; gear shift, steering feedback, and road stability; suspension and brake performance at speed; and unusual noises and warning signs.",
       "questions": [
-        "What are the key parameters tested during the road test of Aventro Certified Pre-Owned Cars?",
+        "What are the road test parameters checked for Aventro Certified Pre-Owned Cars?",
         "How is the engine's performance evaluated during the road test?",
-        "What aspects of the car's handling are checked during the road test?",
-        "Are there any specific issues that would trigger warning signs during the road test?",
-        "What does the road test check for in terms of the car's braking system?"
+        "What aspects of the car's handling are assessed during the road test?",
+        "What are some specific issues that would be noted during the road test?",
+        "Are there any unusual sounds or warning signs that would be checked during the road test?"
       ],
       "keywords": [
         "Engine response",
@@ -443,15 +460,17 @@
         "Road stability",
         "Suspension",
         "Brake performance",
+        "Speed",
         "Unusual noises",
         "Warning signs"
       ],
       "related_words": [
         "road test",
-        "performance evaluation",
-        "car handling",
-        "braking system",
-        "warning signs"
+        "performance",
+        "handling",
+        "sound",
+        "warning",
+        "inspection"
       ],
       "dropped_keywords": []
     }
@@ -472,30 +491,30 @@
       }
     ],
     "enrichment": {
-      "summary": "The chunk describes additional checks performed on Aventro Certified Pre-Owned cars, including exhaust system and emission checks, chassis and underbody inspections, fluid leak checks, OBD diagnostics for emissions compliance, and the condition of custom accessories.",
+      "summary": "The Aventro 380+ Checkpoints include exhaust system and emission checks, chassis and underbody inspections for fluid leaks, OBD diagnostics to ensure emissions compliance, and checks on custom accessories.",
       "questions": [
-        "What are some of the additional checks performed on Aventro Certified Pre-Owned cars?",
-        "Does Aventro perform exhaust system and emission checks on their certified pre-owned cars?",
-        "Are chassis and underbody inspections part of the Aventro 380+ Checkpoints?",
-        "Do Aventro Certified Pre-Owned cars undergo OBD diagnostics for emissions compliance?",
-        "Is the condition of custom accessories checked during the Aventro 380+ Checkpoints?"
+        "What are included in the Aventro 380+ Checkpoints?",
+        "Are there checks for the exhaust system and emissions during the Aventro 380+ Checkpoints?",
+        "Does the Aventro 380+ Checkpoints include a chassis and underbody inspection for fluid leaks?",
+        "Is OBD diagnostics part of the Aventro 380+ Checkpoints to check emissions compliance?",
+        "Are custom accessories checked during the Aventro 380+ Checkpoints?"
       ],
       "keywords": [
-        "exhaust system",
+        "Exhaust system",
         "emission checks",
         "chassis",
         "underbody inspection",
         "fluid leaks",
         "OBD diagnostics",
         "emissions compliance",
-        "custom accessory condition"
+        "Custom accessory condition"
       ],
       "related_words": [
-        "vehicle inspection",
-        "emission testing",
-        "car maintenance",
-        "pre-owned car checks",
-        "automotive diagnostics"
+        "inspection",
+        "emissions",
+        "diagnostics",
+        "accessories",
+        "checkpoints"
       ],
       "dropped_keywords": []
     }
@@ -516,13 +535,13 @@
       }
     ],
     "enrichment": {
-      "summary": "Aventro Certified Pre-Owned Cars come with a comprehensive multi-point inspection report, a warranty option ranging from 6 to 12 months, a minimum 72-point refurbishment, guaranteed genuine parts, verified service history, hassle-free transfer and documentation, roadside assistance, finance and insurance assistance, and exclusive deals on custom accessories.",
+      "summary": "Aventro Certified Pre-Owned Cars come with a comprehensive multi-point inspection report, warranty options, refurbishment, genuine parts, verified service history, hassle-free transfer, roadside assistance, finance and insurance help, and custom accessory deals.",
       "questions": [
         "What comes with Aventro Certified Pre-Owned Cars?",
-        "How long is the warranty for Aventro Certified Pre-Owned Cars?",
-        "What is included in the 72-point refurbishment?",
+        "Do Aventro Certified Pre-Owned Cars have a warranty?",
+        "What is the minimum standard for refurbishment of Aventro Certified Pre-Owned Cars?",
         "Are the parts used in Aventro Certified Pre-Owned Cars genuine?",
-        "Is there any assistance provided during the transfer and documentation process?"
+        "Is there a service history verification for Aventro Certified Pre-Owned Cars?"
       ],
       "keywords": [
         "Comprehensive Multi-Point Inspection Report",
@@ -532,20 +551,19 @@
         "Verified Service History",
         "Hassle-Free Transfer and Documentation",
         "Roadside Assistance Options",
-        "Finance & Insurance Assistance",
-        "Exclusive deals on Custom Accessories"
+        "Finance & Insurance Assistance"
       ],
       "related_words": [
-        "inspection report",
+        "inspection",
         "warranty",
         "refurbishment",
         "genuine parts",
         "service history",
         "transfer",
-        "documentation",
         "roadside assistance",
-        "finance assistance",
-        "custom accessories"
+        "finance",
+        "insurance",
+        "accessories"
       ],
       "dropped_keywords": []
     }
@@ -566,10 +584,10 @@
       }
     ],
     "enrichment": {
-      "summary": "Aventro Motors offers a variety of pre-owned models including hatchbacks, sedans, SUVs, electrics, and hybrids, all with nationwide service support in over 20 major cities.",
+      "summary": "Aventro offers various types of pre-owned cars like hatchbacks, sedans, SUVs, electrics, and hybrids, and provides nationwide service support in over 20 major cities.",
       "questions": [
-        "What types of pre-owned vehicles does Aventro Motors offer?",
-        "How many major cities have nationwide service support for Aventro's pre-owned cars?"
+        "What types of pre-owned cars are available from Aventro?",
+        "How many major cities offer service support for Aventro's pre-owned cars?"
       ],
       "keywords": [
         "pre-owned",
@@ -578,15 +596,16 @@
         "SUV",
         "electric",
         "hybrid",
-        "nationwide service support",
+        "nationwide",
         "major cities"
       ],
       "related_words": [
-        "pre-owned cars",
-        "vehicle types",
-        "service centers",
-        "locations",
-        "support"
+        "pre-owned",
+        "cars",
+        "nationwide",
+        "service",
+        "support",
+        "major cities"
       ],
       "dropped_keywords": []
     }
@@ -607,25 +626,21 @@
       }
     ],
     "enrichment": {
-      "summary": "Customers can visit the Aventro Motors website or any nearby dealership to see the current selection of certified pre-owned cars and view ongoing offers.",
+      "summary": "Visitors can check the current inventory of certified pre-owned cars and ongoing offers either online or at a nearby Aventro dealership.",
       "questions": [
-        "Where can customers find the current certified pre-owned inventory?",
-        "Are there any ongoing offers available for certified pre-owned cars?"
+        "Where can visitors check the current inventory of certified pre-owned cars and ongoing offers?"
       ],
       "keywords": [
         "website",
-        "current certified pre-owned inventory",
-        "ongoing offers"
+        "nearest Aventro dealership"
       ],
       "related_words": [
-        "car inventory",
+        "inventory",
         "offers",
-        "dealership",
-        "online store"
+        "online",
+        "dealership"
       ],
-      "dropped_keywords": [
-        "nearest dealership"
-      ]
+      "dropped_keywords": []
     }
   },
   {
@@ -647,10 +662,11 @@
       }
     ],
     "enrichment": {
-      "summary": "Aventro Motors Pvt. Ltd. provides contact information and a tagline for their certified pre-owned cars.",
+      "summary": "Aventro Motors Pvt. Ltd.'s contact information and their tagline are provided.",
       "questions": [
-        "What are the contact details for Aventro Motors Pvt. Ltd.? ",
-        "Where is Aventro Motors Pvt. Ltd. located? "
+        "What is the contact number for Aventro Motors Pvt. Ltd.? +91 124 1234567",
+        "What is the email address for Aventro Motors Pvt. Ltd.? info@aventromotors.com",
+        "Where is Aventro Motors Pvt. Ltd. located? Aventro Tower, Sector 18, Gurugram, Haryana 122018, India"
       ],
       "keywords": [
         "Aventro Motors Pvt. Ltd.",
@@ -661,14 +677,23 @@
         "+91 124 1234567",
         "info@aventromotors.com",
         "Aventro Certified Pre-Owned Cars",
-        "Inspected, Assured, Trusted"
+        "Inspected",
+        "Assured",
+        "Trusted"
       ],
       "related_words": [
         "contact",
-        "location",
-        "phone number",
+        "information",
+        "tagline",
+        "tower",
+        "sector",
+        "gurugram",
+        "haryana",
+        "phone",
         "email",
-        "tagline"
+        "certified",
+        "pre-owned",
+        "cars"
       ],
       "dropped_keywords": []
     }

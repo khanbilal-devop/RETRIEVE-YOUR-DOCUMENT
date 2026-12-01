@@ -15,14 +15,14 @@
       }
     ],
     "enrichment": {
-      "summary": "Corporate discounts are available to employees of approved corporate entities or partners who have a valid company ID, and bulk purchase schemes for corporate fleet requirements are eligible based on agreements or MOUs.",
+      "summary": "Corporate discounts are available to employees of approved corporate entities/partners who have a valid company ID, and bulk purchase schemes for corporate fleet requirements are eligible based on the agreement or MOU.",
       "questions": [
         "Who is eligible for corporate discounts?",
         "What is required for bulk purchase schemes for corporate fleet requirements?"
       ],
       "keywords": [
         "employees",
-        "approved corporate entities",
+        "approved corporate entities/partners",
         "valid company ID",
         "bulk purchase schemes",
         "corporate fleet requirements",
@@ -30,10 +30,9 @@
         "MOU"
       ],
       "related_words": [
+        "discounts",
         "company ID",
-        "corporate entities",
-        "bulk purchase",
-        "fleet requirements",
+        "corporate fleet",
         "agreement",
         "MOU"
       ],
@@ -59,15 +58,13 @@
       "summary": "Aventro Motors offers corporate discounts ranging from 2% to 5% on ex-showroom prices, with an additional 5% to 8% discount for purchasing five or more vehicles at once. Customers also receive free maintenance, complimentary accessories, and priority delivery.",
       "questions": [
         "What are the discount rates for general corporate discounts?",
-        "How much discount is offered for purchasing five or more vehicles at once?",
+        "What is the discount rate for fleet purchases of 5+ vehicles?",
         "What additional benefits do customers receive with corporate discounts?",
-        "Are there any specific conditions for the additional benefits like free maintenance and priority delivery?",
-        "Can corporate discounts be combined with other offers?"
+        "How many vehicles need to be purchased to qualify for the fleet purchase discount?",
+        "What is included in the complimentary accessories kit?"
       ],
       "keywords": [
-        "Corporate Discount",
         "ex-showroom price",
-        "2% - 5%",
         "5% - 8%",
         "Free 1st year maintenance package",
         "Complimentary accessories kit",
@@ -75,13 +72,14 @@
       ],
       "related_words": [
         "discounts",
-        "corporate",
         "vehicles",
         "maintenance",
         "accessories",
-        "delivery"
+        "priority delivery"
       ],
-      "dropped_keywords": []
+      "dropped_keywords": [
+        "Corporate Discounts"
+      ]
     }
   },
   {
@@ -100,11 +98,11 @@
       }
     ],
     "enrichment": {
-      "summary": "Corporate discounts require valid corporate ID proof, a company-issued purchase order, and employee ID proof for individual schemes.",
+      "summary": "Corporate discounts require a valid Corporate ID Proof, a company-issued Purchase Order, and an Employee ID Proof for individual schemes.",
       "questions": [
         "What documents are required for corporate discounts?",
-        "Do I need an employee ID proof for individual employee schemes?",
-        "Is a company-issued purchase order necessary for corporate discounts?"
+        "Do I need a Purchase Order for corporate discounts?",
+        "Is an Employee ID Proof necessary for individual employee schemes?"
       ],
       "keywords": [
         "Valid Corporate ID Proof",
@@ -114,11 +112,11 @@
         "Employee ID Proof"
       ],
       "related_words": [
-        "corporate ID",
-        "HR letter",
-        "purchase order",
-        "employee ID",
-        "proof"
+        "Corporate ID",
+        "Purchase Order",
+        "Employee ID",
+        "HR",
+        "Procurement Head"
       ],
       "dropped_keywords": []
     }
@@ -139,34 +137,29 @@
       }
     ],
     "enrichment": {
-      "summary": "Corporate discounts at Aventro Motors Pvt. Ltd. cannot be combined with certain offers and are subject to regional variations and the company's discretion. Additionally, GST and other statutory levies must be paid on the discounted price.",
+      "summary": "Corporate discounts cannot be combined with seasonal offers, promotional rebates, or exchange bonuses. The discount amount and benefits are determined by Aventro Motors Pvt. Ltd. and may differ by region and dealership. GST and other statutory levies must be paid on the discounted price.",
       "questions": [
         "What cannot corporate discounts be combined with?",
-        "Who has discretion over the discount amount and benefits?",
-        "Are the discount amounts and benefits the same across all regions and dealerships?",
-        "What additional charges must be paid on the discounted price?",
-        "Can corporate discounts be used with exchange bonuses?"
+        "Who determines the discount amount and benefits?",
+        "What additional charges must be paid on the discounted price?"
       ],
       "keywords": [
-        "corporate discounts",
+        "Corporate discounts",
         "seasonal offers",
         "promotional rebates",
         "exchange bonuses",
-        "discretion",
+        "discretion of Aventro Motors Pvt. Ltd.",
         "region",
         "dealership",
-        "GST",
-        "statutory levies"
+        "GST"
       ],
       "related_words": [
         "discounts",
-        "seasonal offers",
+        "seasonal",
         "rebates",
         "bonuses",
-        "statutes",
-        "taxes",
-        "regional differences",
-        "dealer policies"
+        "statutory levies",
+        "price"
       ],
       "dropped_keywords": []
     }
@@ -187,29 +180,28 @@
       }
     ],
     "enrichment": {
-      "summary": "Government discounts are available to various government organizations, PSUs, public sector banks, municipal corporations, and accredited government officials for both official and personal purchases, though personal purchases are subject to organizational rules.",
+      "summary": "Government discounts are available to various government organizations, PSUs, banks, and municipal corporations, and can be used for both official and personal purchases, though subject to organizational rules.",
       "questions": [
         "Which types of organizations are eligible for government discounts?",
-        "Can government discounts be used for personal purchases?"
+        "Can government discounts be used for personal purchases?",
+        "What is the condition for using government discounts for personal purchases?"
       ],
       "keywords": [
         "Central/State Government organizations",
         "PSUs",
         "Public Sector Banks",
         "Municipal Corporations",
-        "accredited government officials",
-        "personal purchases"
+        "accredited government officials"
       ],
       "related_words": [
         "government organizations",
-        "public sector units",
+        "PSUs",
         "public sector banks",
-        "municipal bodies",
-        "government officials"
+        "municipal corporations",
+        "official purchases",
+        "personal purchases"
       ],
-      "dropped_keywords": [
-        "official purchases"
-      ]
+      "dropped_keywords": []
     }
   },
   {
@@ -228,13 +220,13 @@
       }
     ],
     "enrichment": {
-      "summary": "Government discounts include 3% to 7% off for direct government orders, 2% to 5% off for public sector employees, and an additional \u20b910,000 to \u20b920,000 benefit for defence, police, and paramilitary personnel.",
+      "summary": "Government discounts include 3% to 7% off for direct government orders, 2% to 5% off for public sector employees, and additional \u20b910,000 to \u20b920,000 benefits for defence, police, and paramilitary personnel.",
       "questions": [
         "What is the discount range for direct government orders?",
-        "How much discount do public sector employees receive?",
-        "What additional benefit do defence, police, and paramilitary personnel get?",
+        "What is the discount range for public sector employees?",
+        "What additional benefit do defence, police, and paramilitary personnel receive?",
         "What documents are required for public sector employees to avail the discount?",
-        "What is the range of the additional benefit for defence, police, and paramilitary personnel?"
+        "What documents are required for defence, police, and paramilitary personnel to avail the additional benefit?"
       ],
       "keywords": [
         "Direct Government Order",
@@ -245,12 +237,12 @@
         "\u20b910,000 - \u20b920,000 benefit"
       ],
       "related_words": [
-        "government discounts",
-        "public sector",
-        "defense personnel",
-        "police personnel",
-        "paramilitary personnel",
-        "official ID"
+        "discount",
+        "government",
+        "employees",
+        "benefit",
+        "official ID",
+        "purchase order"
       ],
       "dropped_keywords": []
     }
@@ -271,12 +263,12 @@
       }
     ],
     "enrichment": {
-      "summary": "Aventro Motors provides priority processing for orders and registrations, fast-track delivery support, and a complimentary basic kit to government employees and organizations.",
+      "summary": "Government discounts include priority processing for orders and registrations, fast-track delivery support, and complimentary basic kits.",
       "questions": [
-        "What additional perks do government employees and organizations receive?",
-        "How does Aventro Motors assist government organizations with their vehicle purchases?",
-        "What kind of support does Aventro Motors offer for government orders?",
-        "What is included in the complimentary basic kit provided by Aventro Motors?"
+        "What additional perks are included with government discounts?",
+        "How is the order and registration process handled under government discounts?",
+        "What kind of delivery support is provided with government discounts?",
+        "What is the nature of the complimentary kit given with government discounts?"
       ],
       "keywords": [
         "Priority processing",
@@ -284,11 +276,10 @@
         "Complimentary basic kit"
       ],
       "related_words": [
-        "priority",
-        "delivery",
-        "kit",
         "government discounts",
-        "complimentary"
+        "order processing",
+        "delivery support",
+        "complimentary kit"
       ],
       "dropped_keywords": []
     }
@@ -309,25 +300,25 @@
       }
     ],
     "enrichment": {
-      "summary": "For government purchases, Aventro Motors requires an official purchase order or sanction letter, a valid government photo ID/service card, and a departmental recommendation letter if necessary.",
+      "summary": "For government purchases, an official purchase order or sanction letter is required, while personal purchases need a valid government photo ID or service card. In some cases, a departmental recommendation letter is also necessary.",
       "questions": [
-        "What documents are required for institutional purchases?",
+        "What documents are required for institutional government purchases?",
         "What documents are needed for personal government purchases?",
-        "Is a departmental recommendation letter always required for government purchases?"
+        "Is a departmental recommendation letter sometimes required?"
       ],
       "keywords": [
         "Official Purchase Order",
         "Sanction Letter",
-        "Government photo ID",
+        "Valid Government photo ID",
         "Service Card",
         "Departmental recommendation letter"
       ],
       "related_words": [
         "purchase order",
         "sanction letter",
-        "government ID",
+        "government photo ID",
         "service card",
-        "recommendation letter"
+        "departmental recommendation"
       ],
       "dropped_keywords": []
     }
@@ -348,32 +339,29 @@
       }
     ],
     "enrichment": {
-      "summary": "The terms and conditions state that government discounts are subject to the availability of specific models and variants, and are not valid for resale within a year of delivery, especially for institutional sales. They also cannot be combined with certain private exchange or finance offers, and the final decision lies with Aventro Motors Pvt. Ltd.",
+      "summary": "The discounts are subject to the availability of specific models and are governed by the current policy. They are not valid for resale within a year, especially for institutional sales, and cannot be combined with certain private exchange or finance offers. The final decision on discounts lies with Aventro Motors Pvt. Ltd.",
       "questions": [
-        "What are the conditions for government discounts?",
-        "Can government discounts be used for resale?",
-        "Are there any restrictions when combining government discounts with other offers?",
-        "Who has the final say regarding government discounts?",
-        "What happens if the desired model is not available?"
+        "What are the conditions for the validity of the discounts?",
+        "Can the discounts be used for resale?",
+        "Are there any restrictions when combining discounts with private exchange or finance offers?",
+        "Who has the final say in granting discounts?"
       ],
       "keywords": [
-        "availability",
-        "models/variants",
-        "resale",
-        "delivery",
+        "availability of models/variants",
+        "prevailing policy",
+        "resale prior to 1 year from delivery",
         "institutional sales",
-        "private exchange",
-        "finance offers",
-        "final discretion",
-        "Aventro Motors Pvt. Ltd."
+        "private exchange/finance offers",
+        "final discretion"
       ],
       "related_words": [
         "discounts",
+        "models",
         "policy",
-        "terms and conditions",
-        "validity",
-        "combination",
-        "discretion"
+        "resale",
+        "institutions",
+        "exchange",
+        "financing"
       ],
       "dropped_keywords": []
     }
@@ -401,23 +389,22 @@
     "enrichment": {
       "summary": "Contact information for Aventro Motors corporate sales team is provided, along with a note that all discounts are subject to periodic revision.",
       "questions": [
-        "How can I get updated discount information?",
-        "What should I do if I want to know the current discounts?",
-        "Who should I contact for updated discount details?"
+        "What is the email address for contacting Aventro Motors corporate sales team?",
+        "What is the phone number for contacting Aventro Motors corporate sales team?",
+        "What should customers do to get the latest offers and discounts?"
       ],
       "keywords": [
-        "contact",
         "Aventro Motors",
-        "corporate sales team",
-        "discounts",
-        "periodic revision"
+        "info@aventromotors.com",
+        "+91 124 1234567",
+        "prevailing offers"
       ],
       "related_words": [
-        "updates",
+        "contact",
         "sales team",
-        "discount information",
+        "discounts",
         "revisions",
-        "current offers"
+        "nearest dealer"
       ],
       "dropped_keywords": []
     }

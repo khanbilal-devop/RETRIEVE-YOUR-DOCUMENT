@@ -18,8 +18,7 @@
       "summary": "The B.N.S. program at Cendara University prepares students for nursing licensure and equips them with both academic knowledge and practical experience in hospitals.",
       "questions": [
         "What is the goal of the B.N.S. program at Cendara University?",
-        "How does the B.N.S. program at Cendara University prepare students for their careers?",
-        "What kind of experience do students gain through the B.N.S. program at Cendara University?"
+        "How does the B.N.S. program at Cendara University prepare students for their careers?"
       ],
       "keywords": [
         "Bachelor of Nursing Science",
@@ -30,11 +29,11 @@
         "partner hospitals"
       ],
       "related_words": [
-        "nursing education",
-        "clinical training",
-        "healthcare preparation",
-        "academic requirements",
-        "practical experience"
+        "nursing",
+        "licensure",
+        "clinical",
+        "curriculum",
+        "hospitals"
       ],
       "dropped_keywords": []
     }
@@ -55,26 +54,30 @@
       }
     ],
     "enrichment": {
-      "summary": "The catalog provides detailed descriptions of undergraduate nursing courses, including course titles, codes, descriptions, prerequisites, and credit hours.",
+      "summary": "A comprehensive catalog of undergraduate courses offered by the Department of Nursing is provided, detailing each course's title, code, description, prerequisites, and credit hours.",
       "questions": [
-        "What information is included in the catalog for each nursing course?",
-        "How many credit hours are assigned to each course listed in the catalog?"
+        "What does the catalog include for each course?",
+        "How many components are listed for each course in the catalog?"
       ],
       "keywords": [
-        "catalog",
+        "comprehensive catalog",
         "undergraduate courses",
+        "Department of Nursing",
         "course title",
         "code",
-        "description",
+        "detailed description",
         "prerequisites",
         "credit hours"
       ],
       "related_words": [
-        "nursing courses",
-        "course details",
-        "academic requirements",
-        "credit units",
-        "nursing education"
+        "catalog",
+        "courses",
+        "Department",
+        "title",
+        "code",
+        "description",
+        "prerequisites",
+        "credit"
       ],
       "dropped_keywords": []
     }
@@ -95,12 +98,10 @@
       }
     ],
     "enrichment": {
-      "summary": "NURS 101 introduces the foundational principles, history, and ethical standards of nursing, focusing on patient-centered care, communication, and professional behavior.",
+      "summary": "NURS 101 introduces the core principles, history, and ethical standards of the nursing profession, focusing on patient-centered care, communication skills, and professional conduct.",
       "questions": [
         "What does NURS 101 cover?",
-        "What are the main topics in NURS 101?",
-        "How many credit hours is NURS 101 worth?",
-        "Are there any prerequisites for NURS 101?"
+        "What are the main emphases in NURS 101?"
       ],
       "keywords": [
         "core principles",
@@ -111,11 +112,12 @@
         "professional conduct"
       ],
       "related_words": [
-        "nursing fundamentals",
-        "nursing ethics",
-        "patient care",
-        "communication in healthcare",
-        "professional development"
+        "nursing profession",
+        "principles",
+        "standards",
+        "patient-centered",
+        "communication",
+        "conduct"
       ],
       "dropped_keywords": []
     }
@@ -136,26 +138,27 @@
       }
     ],
     "enrichment": {
-      "summary": "NURS 111: Human Anatomy & Physiology I focuses on the structural and functional aspects of the human body, particularly emphasizing the musculoskeletal, nervous, and cardiovascular systems.",
+      "summary": "NURS 111: Human Anatomy & Physiology I focuses on the structural and functional organization of the human body, particularly emphasizing the musculoskeletal, nervous, and cardiovascular systems.",
       "questions": [
-        "What are the main topics covered in NURS 111?",
-        "Which systems are emphasized in NURS 111?",
-        "How many credit hours is NURS 111 worth?"
+        "What does NURS 111 cover?",
+        "Which body systems are emphasized in NURS 111?"
       ],
       "keywords": [
-        "structural and functional organization",
-        "human body",
+        "Focuses",
+        "structural",
+        "functional",
+        "organization",
+        "human",
+        "body",
         "musculoskeletal",
         "nervous",
-        "cardiovascular systems"
+        "cardiovascular"
       ],
       "related_words": [
         "anatomy",
         "physiology",
         "systems",
-        "muscles",
-        "nerves",
-        "heart"
+        "emphasize"
       ],
       "dropped_keywords": []
     }
@@ -185,26 +188,25 @@
       ],
       "keywords": [
         "Continues NURS 111",
-        "respiratory",
         "digestive",
         "urinary",
         "reproductive systems",
-        "laboratory sessions",
+        "includes laboratory sessions",
         "case studies",
-        "prerequisites",
-        "NURS 111"
+        "prerequisites"
       ],
       "related_words": [
-        "anatomy",
-        "physiology",
-        "nursing education",
-        "medical systems",
-        "laboratory work",
-        "clinical practice",
-        "healthcare training"
+        "respiratory",
+        "digestive",
+        "urinary",
+        "reproductive",
+        "laboratory",
+        "case studies",
+        "prerequisite",
+        "credit hours"
       ],
       "dropped_keywords": [
-        "4 credit hours"
+        "focuses on the respiratory"
       ]
     }
   },
@@ -224,7 +226,7 @@
       }
     ],
     "enrichment": {
-      "summary": "NURS 120: Health Assessment provides students with both theoretical and practical knowledge of physical assessment techniques, including the use of diagnostic equipment and patient interviewing. It requires NURS 111 as a prerequisite, which can be taken simultaneously.",
+      "summary": "NURS 120: Health Assessment provides theoretical and practical training in physical assessment techniques, using diagnostic equipment and patient interviews.",
       "questions": [
         "What does NURS 120 cover?",
         "What are the prerequisites for NURS 120?",
@@ -233,19 +235,15 @@
       "keywords": [
         "physical assessment techniques",
         "diagnostic equipment",
-        "patient interviewing",
-        "NURS 111"
+        "patient interviewing"
       ],
       "related_words": [
-        "nursing assessment",
-        "clinical skills",
-        "patient care",
-        "diagnostics",
-        "interviewing techniques"
+        "assessment",
+        "techniques",
+        "equipment",
+        "interviewing"
       ],
-      "dropped_keywords": [
-        "3 credit hours"
-      ]
+      "dropped_keywords": []
     }
   },
   {
@@ -264,28 +262,26 @@
       }
     ],
     "enrichment": {
-      "summary": "NURS 130: Introduction to Clinical Practice offers supervised clinical experiences focusing on basic nursing skills like hygiene, infection control, and patient mobility in both laboratory and hospital settings.",
+      "summary": "NURS 130: Introduction to Clinical Practice offers supervised clinical experiences focusing on basic nursing skills like hygiene, infection control, and patient mobility.",
       "questions": [
-        "What does NURS 130 cover?",
-        "Where do students gain clinical experience in NURS 130?",
-        "What are some of the basic nursing skills taught in NURS 130?",
-        "What are the prerequisites for NURS 130?",
-        "How many credit hours is NURS 130 worth?"
+        "What does NURS 130 focus on?",
+        "Where are the clinical experiences for NURS 130 conducted?",
+        "What are some of the basic nursing skills covered in NURS 130?"
       ],
       "keywords": [
         "supervised clinical experiences",
         "laboratory",
-        "hospital setting",
+        "hospital",
         "hygiene",
         "infection control",
         "patient mobility"
       ],
       "related_words": [
-        "clinical skills",
-        "nursing practice",
-        "laboratory training",
-        "hospital rotation",
-        "basic nursing"
+        "clinical practice",
+        "nursing skills",
+        "hygiene",
+        "infection control",
+        "patient mobility"
       ],
       "dropped_keywords": []
     }
@@ -306,28 +302,32 @@
       }
     ],
     "enrichment": {
-      "summary": "NURS 210: Microbiology for Nurses covers key microbiology concepts essential for nursing practice, such as pathogens, infection control, and the immune response.",
+      "summary": "NURS 210: Microbiology for Nurses covers key microbiology concepts for nursing, focusing on pathogens, infection control, and the immune response.",
       "questions": [
         "What topics are covered in NURS 210: Microbiology for Nurses?",
-        "What are the prerequisites for taking NURS 210: Microbiology for Nurses?",
+        "What are the prerequisites for NURS 210: Microbiology for Nurses?",
         "How many credit hours is NURS 210: Microbiology for Nurses worth?"
       ],
       "keywords": [
-        "major concepts",
-        "microbiology",
-        "nursing",
-        "pathogens",
-        "infection control",
-        "immune response"
+        "Microbiology",
+        "Pathogens",
+        "Infection",
+        "Control",
+        "Immune",
+        "Response"
       ],
       "related_words": [
         "microbiology",
         "nursing",
         "pathogens",
         "infection",
-        "immune system"
+        "control",
+        "immune",
+        "response"
       ],
-      "dropped_keywords": []
+      "dropped_keywords": [
+        "Nurses"
+      ]
     }
   },
   {
@@ -346,26 +346,24 @@
       }
     ],
     "enrichment": {
-      "summary": "NURS 212: Pharmacology I covers fundamental pharmacological principles, drug classifications, and medication administration safety for entry-level nurses and requires NURS 112 as a prerequisite, offering 3 credit hours.",
+      "summary": "NURS 212: Pharmacology I covers fundamental pharmacological principles, drug classifications, and medication administration safety for entry-level nurses.",
       "questions": [
         "What topics are covered in NURS 212?",
-        "Who is the target audience for NURS 212?",
-        "What is the prerequisite for NURS 212?",
-        "How many credit hours is NURS 212 worth?"
+        "Who are the intended students for NURS 212?",
+        "What are the prerequisites for NURS 212?"
       ],
       "keywords": [
         "fundamental pharmacological principles",
         "drug classifications",
         "medication administration safety",
-        "entry-level nurses",
-        "NURS 112"
+        "entry-level nurses"
       ],
       "related_words": [
         "pharmacology",
-        "nursing education",
-        "medication safety",
-        "drug classification",
-        "principles of pharmacology"
+        "principles",
+        "classifications",
+        "administration",
+        "nurses"
       ],
       "dropped_keywords": []
     }
@@ -386,29 +384,35 @@
       }
     ],
     "enrichment": {
-      "summary": "NURS 220: Medical-Surgical Nursing I introduces the care of adults with common medical and surgical health problems, integrating knowledge from various body systems with a focus on assessment and intervention.",
+      "summary": "NURS 220: Medical-Surgical Nursing I introduces the care of adults with common medical and surgical health problems, integrating knowledge across body systems with a focus on assessment and intervention.",
       "questions": [
-        "What does NURS 220 cover?",
-        "How does NURS 220 integrate knowledge from different body systems?",
-        "What are the main focuses of NURS 220?",
+        "What does NURS 220 introduce?",
+        "How does NURS 220 integrate knowledge across body systems?",
         "What are the prerequisites for NURS 220?",
-        "How many credit hours is NURS 220 worth?"
+        "What is the credit hour count for NURS 220?"
       ],
       "keywords": [
-        "care of adults",
         "common medical and surgical health problems",
         "integrates knowledge",
         "body systems",
-        "assessment and intervention"
+        "assessment",
+        "intervention",
+        "prerequisites",
+        "credit hours"
       ],
       "related_words": [
-        "adult care",
-        "medical health",
-        "surgical health",
-        "body systems integration",
-        "nursing assessment"
+        "medical",
+        "surgical",
+        "health problems",
+        "body systems",
+        "assessment",
+        "intervention",
+        "prerequisites",
+        "credit hours"
       ],
-      "dropped_keywords": []
+      "dropped_keywords": [
+        "Medical-Surgical Nursing I"
+      ]
     }
   },
   {
@@ -427,30 +431,36 @@
       }
     ],
     "enrichment": {
-      "summary": "NURS 221: Medical-Surgical Nursing II focuses on complex health conditions and advanced intervention techniques, incorporating simulation and clinical rotations, and requires NURS 220 as a prerequisite.",
+      "summary": "NURS 221: Medical-Surgical Nursing II builds on NURS 220 by focusing on complex health conditions and advanced intervention techniques, incorporating simulation and clinical rotations.",
       "questions": [
-        "What does NURS 221 cover?",
-        "How does NURS 221 build on NURS 220?",
-        "What types of experiences are included in NURS 221?",
-        "What is the prerequisite for NURS 221?",
-        "How many credit hours is NURS 221 worth?"
+        "What does NURS 221 build upon?",
+        "What topics are covered in NURS 221?",
+        "What types of training are included in NURS 221?"
       ],
       "keywords": [
-        "complex health conditions",
-        "advanced intervention techniques",
+        "builds",
+        "complex",
+        "health",
+        "conditions",
+        "advanced",
+        "intervention",
+        "techniques",
         "simulation",
-        "clinical rotations",
-        "prerequisite",
-        "NURS 220",
-        "credit hours",
-        "4"
+        "clinical",
+        "rotations"
       ],
       "related_words": [
-        "advanced nursing",
-        "healthcare simulation",
-        "clinical practice",
-        "medical-surgical care",
-        "nursing techniques"
+        "NURS",
+        "220",
+        "complex",
+        "health",
+        "conditions",
+        "advanced",
+        "intervention",
+        "techniques",
+        "simulation",
+        "clinical",
+        "rotations"
       ],
       "dropped_keywords": []
     }
@@ -471,24 +481,24 @@
       }
     ],
     "enrichment": {
-      "summary": "NURS 231 focuses on the principles and processes of nursing research and helps students develop skills in evaluating evidence and using research findings in clinical practice.",
+      "summary": "NURS 231 focuses on nursing research principles and processes, teaching students how to evaluate evidence and apply research findings to clinical decision-making.",
       "questions": [
         "What does NURS 231 cover?",
-        "How does NURS 231 help students apply research findings?",
-        "What are the prerequisites for NURS 231?"
+        "What are the prerequisites for NURS 231?",
+        "How many credit hours is NURS 231 worth?"
       ],
       "keywords": [
-        "principles and processes",
+        "principles",
+        "processes",
         "nursing research",
         "appraising evidence",
         "clinical decisions"
       ],
       "related_words": [
-        "nursing science",
-        "evidence-based practice",
-        "research methods",
-        "clinical skills",
-        "healthcare"
+        "research",
+        "evidence",
+        "clinical",
+        "decision-making"
       ],
       "dropped_keywords": []
     }
@@ -512,24 +522,29 @@
       "summary": "NURS 310: Pediatric Nursing covers the care of children and adolescents, focusing on developmental stages, health promotion, and family-centered care.",
       "questions": [
         "What topics are covered in NURS 310: Pediatric Nursing?",
-        "Who are the target patients for the care provided in NURS 310: Pediatric Nursing?",
-        "How does NURS 310: Pediatric Nursing incorporate family-centered care?"
+        "Who are the target patients for NURS 310: Pediatric Nursing?",
+        "What is the prerequisite for NURS 310: Pediatric Nursing?",
+        "How many credit hours is NURS 310: Pediatric Nursing worth?"
       ],
       "keywords": [
-        "nursing care",
-        "children and adolescents",
+        "children",
+        "adolescents",
         "developmental stages",
         "health promotion",
         "family-centered care"
       ],
       "related_words": [
-        "pediatric",
-        "nursing education",
-        "child health",
-        "adolescent care",
-        "developmental psychology"
+        "nursing care",
+        "children",
+        "adolescents",
+        "developmental stages",
+        "health promotion",
+        "family-centered care"
       ],
-      "dropped_keywords": []
+      "dropped_keywords": [
+        "NURS 310",
+        "Pediatric Nursing"
+      ]
     }
   },
   {
@@ -548,16 +563,15 @@
       }
     ],
     "enrichment": {
-      "summary": "NURS 312: Maternity & Women\u2019s Health Nursing examines the nursing roles in prenatal, perinatal, and postpartum care, covering topics such as family planning, newborn assessment, and reproductive health issues.",
+      "summary": "NURS 312: Maternity & Women\u2019s Health Nursing examines nursing roles in prenatal, perinatal, and postpartum care, covering family planning, newborn assessment, and reproductive health issues.",
       "questions": [
         "What does NURS 312 cover?",
         "Which nursing roles are examined in NURS 312?",
-        "What are some key topics covered in NURS 312?",
         "What are the prerequisites for NURS 312?",
         "How many credit hours is NURS 312 worth?"
       ],
       "keywords": [
-        "nursing roles",
+        "Examines nursing roles",
         "prenatal",
         "perinatal",
         "postpartum care",
@@ -566,11 +580,14 @@
         "reproductive health issues"
       ],
       "related_words": [
-        "maternity care",
-        "women's health",
-        "pregnancy",
-        "childbirth",
-        "newborn care"
+        "nursing roles",
+        "prenatal",
+        "perinatal",
+        "postpartum",
+        "family planning",
+        "newborn",
+        "assessment",
+        "reproductive health"
       ],
       "dropped_keywords": []
     }
@@ -591,24 +608,27 @@
       }
     ],
     "enrichment": {
-      "summary": "NURS 319: Pathophysiology is a course that examines altered physiological processes in various body systems and how these processes relate to diseases encountered in nursing practice.",
+      "summary": "NURS 319: Pathophysiology is a course that examines altered physiological processes in major body systems and their relation to disease processes in nursing practice.",
       "questions": [
-        "What does the NURS 319 course cover?",
-        "Which body systems are studied in the NURS 319 course?",
-        "How does the NURS 319 course relate to nursing practice?"
+        "What does the course NURS 319: Pathophysiology cover?",
+        "Which prerequisite course is required for NURS 319: Pathophysiology?",
+        "How many credit hours is the NURS 319: Pathophysiology course worth?"
       ],
       "keywords": [
+        "Detailed study",
         "altered physiological processes",
         "major body systems",
         "disease processes",
-        "nursing practice"
+        "nursing practice",
+        "NURS 112"
       ],
       "related_words": [
-        "physiological changes",
-        "diseases",
+        "pathophysiology",
+        "physiological processes",
         "body systems",
-        "clinical practice",
-        "pathology"
+        "disease processes",
+        "nursing practice",
+        "prerequisite"
       ],
       "dropped_keywords": []
     }
@@ -629,25 +649,27 @@
       }
     ],
     "enrichment": {
-      "summary": "NURS 330: Mental Health Nursing focuses on therapeutic communication, psychiatric disorders, and evidence-based interventions in mental health settings and requires NURS 221 as a prerequisite, offering 3 credit hours.",
+      "summary": "NURS 330: Mental Health Nursing focuses on therapeutic communication, psychiatric disorders, and evidence-based interventions in mental health settings.",
       "questions": [
         "What topics are covered in NURS 330?",
-        "What is the prerequisite for NURS 330?",
+        "What are the prerequisites for NURS 330?",
         "How many credit hours is NURS 330 worth?"
       ],
       "keywords": [
         "therapeutic communication",
         "psychiatric disorders",
         "evidence-based interventions",
-        "mental health settings",
-        "NURS 221"
+        "mental health settings"
       ],
       "related_words": [
-        "mental health",
-        "psychiatry",
-        "nursing practice",
-        "communication skills",
-        "disorders"
+        "therapeutic",
+        "communication",
+        "psychiatric",
+        "disorders",
+        "interventions",
+        "mental",
+        "health",
+        "settings"
       ],
       "dropped_keywords": []
     }
@@ -672,7 +694,7 @@
       "questions": [
         "What does NURS 340 prepare students to do?",
         "In which settings does NURS 340 focus on health interventions?",
-        "What are the prerequisites for taking NURS 340?"
+        "What are the prerequisites for NURS 340?"
       ],
       "keywords": [
         "health promotion",
@@ -682,11 +704,13 @@
         "community settings"
       ],
       "related_words": [
-        "community health",
-        "public health nursing",
-        "preventive care",
-        "health assessment",
-        "intervention planning"
+        "health",
+        "promotion",
+        "disease",
+        "prevention",
+        "assessments",
+        "interventions",
+        "community"
       ],
       "dropped_keywords": []
     }
@@ -721,13 +745,13 @@
         "resource management"
       ],
       "related_words": [
-        "healthcare leadership",
-        "nursing management",
-        "teamwork in healthcare",
-        "quality assurance",
-        "resource allocation"
+        "healthcare",
+        "senior standing",
+        "credit hours"
       ],
-      "dropped_keywords": []
+      "dropped_keywords": [
+        "NURS 410"
+      ]
     }
   },
   {
@@ -746,11 +770,12 @@
       }
     ],
     "enrichment": {
-      "summary": "NURS 420: Advanced Clinical Practicum offers an intensive clinical experience in various specialties like critical care, emergency, and surgical nursing, where students work with preceptors in partner hospitals.",
+      "summary": "NURS 420: Advanced Clinical Practicum offers intensive clinical experience in various specialties like critical care, emergency, and surgical nursing, with students working under preceptors in partner hospitals.",
       "questions": [
-        "What are the main areas of specialty covered in NURS 420?",
-        "How many credit hours is NURS 420 worth?",
-        "What are the prerequisites for enrolling in NURS 420?"
+        "What does NURS 420 provide?",
+        "Which specialties are included in NURS 420?",
+        "Where do students work during NURS 420?",
+        "Who do students work with during NURS 420?"
       ],
       "keywords": [
         "intensive clinical immersion",
@@ -762,11 +787,11 @@
         "partner hospitals"
       ],
       "related_words": [
-        "clinical experience",
-        "nursing specialties",
-        "preceptorship",
-        "hospital placement",
-        "credit hours"
+        "clinical",
+        "immersion",
+        "specialties",
+        "preceptors",
+        "hospitals"
       ],
       "dropped_keywords": []
     }
@@ -787,7 +812,7 @@
       }
     ],
     "enrichment": {
-      "summary": "NURS 431 focuses on ethical dilemmas in nursing practice, legal responsibilities, and the impact of health policy on patient care and professional standards.",
+      "summary": "NURS 431 focuses on ethical dilemmas in nursing, legal responsibilities, and the influence of health policy on patient care and professional standards.",
       "questions": [
         "What topics are covered in NURS 431?",
         "What are the prerequisites for NURS 431?",
@@ -801,11 +826,12 @@
         "professional standards"
       ],
       "related_words": [
-        "nursing ethics",
-        "health policy",
-        "legal issues",
-        "patient rights",
-        "professional conduct"
+        "ethics",
+        "policy",
+        "nursing",
+        "responsibilities",
+        "standards",
+        "dilemmas"
       ],
       "dropped_keywords": []
     }
@@ -826,25 +852,24 @@
       }
     ],
     "enrichment": {
-      "summary": "NURS 440: Capstone Seminar integrates knowledge from previous coursework and clinical experiences, preparing students for the NCLEX-RN and transitioning into professional practice.",
+      "summary": "NURS 440: Capstone Seminar integrates previous coursework and clinical experiences, preparing students for the NCLEX-RN and professional practice.",
       "questions": [
-        "What does NURS 440: Capstone Seminar integrate?",
-        "What are the prerequisites for NURS 440: Capstone Seminar?",
-        "How many credit hours is NURS 440: Capstone Seminar worth?"
+        "What does NURS 440 integrate?",
+        "What exams do students prepare for in NURS 440?",
+        "What is the purpose of NURS 440?"
       ],
       "keywords": [
-        "integrates learning",
-        "all previous coursework and clinical experiences",
-        "national licensure exam (NCLEX-RN)",
-        "transition to professional practice",
-        "NURS 420"
+        "integrates",
+        "previous coursework",
+        "clinical experiences",
+        "national licensure exam",
+        "NCLEX-RN",
+        "transition to professional practice"
       ],
       "related_words": [
-        "licensure exam",
-        "professional practice",
-        "clinical experiences",
-        "coursework integration",
-        "NCLEX"
+        "capstone seminar",
+        "NCLEX-RN",
+        "professional practice"
       ],
       "dropped_keywords": []
     }
@@ -865,11 +890,11 @@
       }
     ],
     "enrichment": {
-      "summary": "NURS 350: Gerontological Nursing focuses on the specific healthcare needs of older adults, including chronic disease management, cognitive decline, and elder care advocacy, and requires NURS 221 as a prerequisite.",
+      "summary": "NURS 350: Gerontological Nursing focuses on the specific healthcare needs of older adults, including chronic disease management, cognitive decline, and elder care advocacy.",
       "questions": [
-        "What does the NURS 350 course cover?",
-        "Which prerequisite is required for NURS 350?",
-        "How many credit hours is the NURS 350 course worth?"
+        "What does NURS 350 cover?",
+        "Which prerequisite course is required for NURS 350?",
+        "How many credit hours is NURS 350 worth?"
       ],
       "keywords": [
         "unique healthcare needs",
@@ -879,11 +904,12 @@
         "elder care advocacy"
       ],
       "related_words": [
-        "elderly care",
-        "aging population",
-        "long-term care",
-        "dementia",
-        "healthcare for seniors"
+        "older adults",
+        "healthcare needs",
+        "challenges",
+        "chronic diseases",
+        "cognitive decline",
+        "elder care"
       ],
       "dropped_keywords": []
     }
@@ -914,16 +940,20 @@
         "digital health records",
         "data management",
         "informatics",
-        "evidence-based nursing practice"
+        "evidence-based nursing practice",
+        "NURS 231",
+        "2"
       ],
       "related_words": [
-        "nursing technology",
-        "health information systems",
-        "clinical informatics",
-        "patient data management",
-        "evidence-based practice"
+        "informatics",
+        "digital health",
+        "data management",
+        "nursing practice",
+        "evidence-based"
       ],
-      "dropped_keywords": []
+      "dropped_keywords": [
+        "NURS 355"
+      ]
     }
   },
   {
@@ -944,30 +974,29 @@
     "enrichment": {
       "summary": "NURS 360: Disaster & Emergency Nursing prepares students to handle nursing care during disasters, crises, and mass casualties, focusing on triage, crisis intervention, and readiness planning.",
       "questions": [
-        "What does the NURS 360 course cover?",
-        "What are the main focuses of the NURS 360 course?",
-        "Which prerequisite course is required for NURS 360?",
-        "How many credit hours is the NURS 360 course worth?"
+        "What does NURS 360 prepare students to manage?",
+        "What are the main focuses of NURS 360?",
+        "What are the prerequisites for NURS 360?",
+        "How many credit hours is NURS 360 worth?"
       ],
       "keywords": [
-        "mass casualty situations",
-        "triage",
-        "crisis intervention",
-        "readiness planning"
+        "Disaster",
+        "Crisis",
+        "Mass casualty",
+        "Triage",
+        "Crisis intervention",
+        "Readiness planning",
+        "NURS 221"
       ],
       "related_words": [
-        "emergency preparedness",
-        "disaster management",
-        "nursing in crisis",
-        "mass casualty",
-        "triage training"
+        "disaster",
+        "emergency",
+        "nursing care",
+        "triage",
+        "intervention",
+        "planning"
       ],
-      "dropped_keywords": [
-        "Disaster & Emergency Nursing",
-        "managing nursing care",
-        "disasters",
-        "crises"
-      ]
+      "dropped_keywords": []
     }
   },
   {
@@ -988,7 +1017,7 @@
       "summary": "For more details on course sequencing, graduation requirements, and departmental policies, students should consult the B.N.S. Student Handbook or contact the Department of Nursing.",
       "questions": [
         "Where can students find information on course sequencing, graduation requirements, and departmental policies?",
-        "How can students get in touch with the Department of Nursing?"
+        "How can students contact the Department of Nursing?"
       ],
       "keywords": [
         "B.N.S. Student Handbook",
@@ -996,9 +1025,10 @@
         "nursing@cendara.edu"
       ],
       "related_words": [
-        "student handbook",
-        "contact information",
-        "department policies"
+        "handbook",
+        "contact",
+        "requirements",
+        "policies"
       ],
       "dropped_keywords": []
     }

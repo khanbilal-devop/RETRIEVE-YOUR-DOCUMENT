@@ -16,7 +16,13 @@
     ],
     "enrichment": {
       "summary": "A list of Aventro Motors Authorized Service Centers across India is provided, including their locations, working hours, and contact numbers.",
-      "questions": [],
+      "questions": [
+        "What information is included for each Aventro Motors Authorized Service Center?",
+        "How many Aventro Motors Authorized Service Centers are listed?",
+        "What is the working hour range for all Aventro Motors Authorized Service Centers?",
+        "What is the email address for contacting Aventro Motors?",
+        "Where can I find the list of Aventro Motors Authorized Service Centers?"
+      ],
       "keywords": [
         "Aventro Motors",
         "Authorized Service Centers",
@@ -29,8 +35,8 @@
         "service centers",
         "locations",
         "hours",
-        "contact information",
-        "Aventro Motors Pvt. Ltd."
+        "contact",
+        "India"
       ],
       "dropped_keywords": []
     }
@@ -51,11 +57,11 @@
       }
     ],
     "enrichment": {
-      "summary": "The Aventro Service Center in Mumbai is located in Andheri East, Maharashtra. It can be contacted at +91 22 40020021 and operates from Monday to Saturday, between 9:00 AM and 7:00 PM.",
+      "summary": "The Aventro Service Center in Mumbai is located in Andheri East, Maharashtra, and can be contacted at +91 22 40020021. It operates from Monday to Saturday, between 9:00 AM and 7:00 PM.",
       "questions": [
         "What is the location of the Aventro Service Center in Mumbai?",
         "How can one contact the Aventro Service Center in Mumbai?",
-        "What are the operating hours of the Aventro Service Center in Mumbai?"
+        "What are the working hours of the Aventro Service Center in Mumbai?"
       ],
       "keywords": [
         "Andheri East",
@@ -66,11 +72,11 @@
         "9:00 AM \u2013 7:00 PM"
       ],
       "related_words": [
-        "Aventro",
-        "service center",
-        "contact number",
+        "location",
+        "contact",
         "working hours",
-        "Mumbai location"
+        "Aventro Service Center",
+        "Mumbai"
       ],
       "dropped_keywords": []
     }
@@ -91,11 +97,11 @@
       }
     ],
     "enrichment": {
-      "summary": "The Aventro Service Center in Delhi is located in Okhla Industrial Area, Phase II, and has contact details and operating hours similar to other centers.",
+      "summary": "Aventro Service Center in Delhi is located in Okhla Industrial Area, Phase II, and has contact number +91 11 41070233. It operates from Monday to Saturday, 9:00 AM to 7:00 PM.",
       "questions": [
-        "What is the location of the Aventro Service Center in Delhi?",
-        "What are the contact details for the Aventro Service Center in Delhi?",
-        "When are the Aventro Service Center in Delhi open?"
+        "What is the location of Aventro Service Center in Delhi?",
+        "What are the working hours of Aventro Service Center in Delhi?",
+        "How can one contact Aventro Service Center in Delhi?"
       ],
       "keywords": [
         "Okhla Industrial Area",
@@ -106,11 +112,11 @@
         "9:00 AM \u2013 7:00 PM"
       ],
       "related_words": [
-        "Delhi",
         "service center",
+        "location",
         "contact number",
         "working hours",
-        "Aventro Motors"
+        "Delhi"
       ],
       "dropped_keywords": []
     }
@@ -131,29 +137,28 @@
       }
     ],
     "enrichment": {
-      "summary": "The Aventro Service Center in Bengaluru is located in Electronic City and can be contacted at +91 80 33080112. It operates from Monday to Saturday, between 9:00 AM and 7:00 PM.",
+      "summary": "The Aventro Service Center in Bengaluru is located in Electronic City and has a contact number of +91 80 33080112. It operates from Monday to Saturday, between 9:00 AM and 7:00 PM.",
       "questions": [
         "What is the location of the Aventro Service Center in Bengaluru?",
-        "How can one contact the Aventro Service Center in Bengaluru?",
-        "What are the operating hours of the Aventro Service Center in Bengaluru?"
+        "What are the working hours of the Aventro Service Center in Bengaluru?",
+        "How can one contact the Aventro Service Center in Bengaluru?"
       ],
       "keywords": [
-        "Bengaluru",
         "Electronic City",
+        "Bengaluru",
+        "Karnataka",
         "+91 80 33080112",
         "Mon-Sat",
         "9:00 AM \u2013 7:00 PM"
       ],
       "related_words": [
         "service center",
+        "location",
         "contact number",
         "working hours",
-        "Bengaluru location",
-        "Aventro Motors"
+        "Bengaluru"
       ],
-      "dropped_keywords": [
-        "Aventro Service Center"
-      ]
+      "dropped_keywords": []
     }
   },
   {
@@ -172,11 +177,11 @@
       }
     ],
     "enrichment": {
-      "summary": "The Aventro Service Center in Chennai is located in Guindy Industrial Estate and can be contacted at +91 44 50071298. It operates from Monday to Saturday, between 9:00 AM and 7:00 PM.",
+      "summary": "Aventro Service Center in Chennai is located in Guindy Industrial Estate and has contact number +91 44 50071298. It operates from Monday to Saturday, 9:00 AM to 7:00 PM.",
       "questions": [
-        "What is the location of the Aventro Service Center in Chennai?",
-        "How can one contact the Aventro Service Center in Chennai?",
-        "What are the operating hours of the Aventro Service Center in Chennai?"
+        "What is the location of Aventro Service Center in Chennai?",
+        "What are the working hours of Aventro Service Center in Chennai?",
+        "What is the contact number for Aventro Service Center in Chennai?"
       ],
       "keywords": [
         "Guindy Industrial Estate",
@@ -187,11 +192,11 @@
         "9:00 AM \u2013 7:00 PM"
       ],
       "related_words": [
-        "Aventro Service Center",
-        "Chennai",
+        "service center",
+        "location",
         "contact number",
         "working hours",
-        "service center location"
+        "Chennai"
       ],
       "dropped_keywords": []
     }
@@ -212,25 +217,27 @@
       }
     ],
     "enrichment": {
-      "summary": "The Aventro Service Center in Hyderabad is located in Banjara Hills and has contact details and operating hours similar to other centers.",
+      "summary": "Aventro Service Center in Hyderabad is located in Banjara Hills and has contact number +91 40 39882296, operating from Monday to Saturday between 9:00 AM and 7:00 PM.",
       "questions": [
-        "What is the location of the Aventro Service Center in Hyderabad?",
-        "What are the contact details for the Aventro Service Center in Hyderabad?",
-        "When are the Aventro Service Center in Hyderabad open?"
+        "What is the location of Aventro Service Center in Hyderabad?",
+        "What are the working hours of Aventro Service Center in Hyderabad?",
+        "How can one contact Aventro Service Center in Hyderabad?"
       ],
       "keywords": [
         "Banjara Hills",
         "Hyderabad",
         "Telangana",
         "+91 40 39882296",
-        "Mon-Sat: 9:00 AM \u2013 7:00 PM"
+        "Mon-Sat",
+        "9:00 AM",
+        "7:00 PM"
       ],
       "related_words": [
         "service center",
-        "contact information",
+        "contact number",
         "working hours",
-        "Aventro Motors",
-        "Hyderabad"
+        "Hyderabad",
+        "Banjara Hills"
       ],
       "dropped_keywords": []
     }
@@ -251,7 +258,7 @@
       }
     ],
     "enrichment": {
-      "summary": "The Aventro Service Center in Pune is located in Wakad, Maharashtra. It operates from Monday to Saturday, with working hours from 9:00 AM to 7:00 PM, and can be contacted at +91 20 61233014.",
+      "summary": "Aventro Service Center in Pune is located in Wakad, Maharashtra. It operates from Monday to Saturday, with working hours from 9:00 AM to 7:00 PM, and can be contacted via phone at +91 20 61233014.",
       "questions": [
         "What is the location of the Aventro Service Center in Pune?",
         "What are the working hours of the Aventro Service Center in Pune?",
@@ -267,10 +274,10 @@
       ],
       "related_words": [
         "service center",
-        "Aventro Motors",
-        "contact number",
+        "location",
+        "contact",
         "working hours",
-        "location"
+        "Pune"
       ],
       "dropped_keywords": []
     }
@@ -291,29 +298,29 @@
       }
     ],
     "enrichment": {
-      "summary": "The Aventro Service Center in Kolkata is located in Salt Lake, Sector V, and has contact details and operating hours similar to other service centers.",
+      "summary": "The Aventro Service Center in Kolkata is located in Salt Lake, Sector V, and has a contact number of +91 33 29881244. It operates from Monday to Saturday, with working hours from 9:00 AM to 7:00 PM.",
       "questions": [
         "What is the location of the Aventro Service Center in Kolkata?",
-        "What are the working hours for the Aventro Service Center in Kolkata?",
-        "How can I contact the Aventro Service Center in Kolkata?"
+        "What are the working hours of the Aventro Service Center in Kolkata?",
+        "How can one contact the Aventro Service Center in Kolkata?"
       ],
       "keywords": [
-        "Kolkata",
         "Salt Lake",
         "Sector V",
+        "Kolkata",
+        "West Bengal",
         "+91 33 29881244",
-        "Mon-Sat: 9:00 AM \u2013 7:00 PM"
+        "Mon-Sat",
+        "9:00 AM \u2013 7:00 PM"
       ],
       "related_words": [
+        "contact",
         "service center",
         "location",
-        "contact number",
-        "working hours",
+        "hours",
         "Kolkata"
       ],
-      "dropped_keywords": [
-        "Aventro Service Center"
-      ]
+      "dropped_keywords": []
     }
   },
   {
@@ -332,11 +339,11 @@
       }
     ],
     "enrichment": {
-      "summary": "The Aventro Service Center in Ahmedabad is located in Vastrapur and can be contacted at +91 79 55670090. It operates from Monday to Saturday, between 9:00 AM and 7:00 PM.",
+      "summary": "Aventro Service Center in Ahmedabad is located in Vastrapur and has contact number +91 79 55670090. It operates from Monday to Saturday, 9:00 AM to 7:00 PM.",
       "questions": [
-        "What is the location of the Aventro Service Center in Ahmedabad?",
-        "How can one contact the Aventro Service Center in Ahmedabad?",
-        "What are the working hours of the Aventro Service Center in Ahmedabad?"
+        "What is the location of Aventro Service Center in Ahmedabad?",
+        "What are the working hours of Aventro Service Center in Ahmedabad?",
+        "How can one contact Aventro Service Center in Ahmedabad?"
       ],
       "keywords": [
         "Vastrapur",
@@ -350,8 +357,8 @@
         "service center",
         "contact number",
         "working hours",
-        "Ahmedabad location",
-        "Aventro Motors"
+        "Ahmedabad",
+        "Gujarat"
       ],
       "dropped_keywords": []
     }
@@ -372,15 +379,15 @@
       }
     ],
     "enrichment": {
-      "summary": "The Aventro Service Center in Jaipur is located in Mansarovar, Rajasthan. It operates from Monday to Saturday, with working hours from 9:00 AM to 7:00 PM.",
+      "summary": "Aventro Service Center in Jaipur is located in Mansarovar, Rajasthan. It operates from Monday to Saturday, with working hours from 9:00 AM to 7:00 PM.",
       "questions": [
-        "What is the location of the Aventro Service Center in Jaipur?",
-        "What are the working hours for the Aventro Service Center in Jaipur?",
-        "How can I contact the Aventro Service Center in Jaipur?"
+        "What is the location of Aventro Service Center in Jaipur?",
+        "What are the working hours for Aventro Service Center in Jaipur?",
+        "How can one contact Aventro Service Center in Jaipur?"
       ],
       "keywords": [
-        "Jaipur",
         "Mansarovar",
+        "Jaipur",
         "Rajasthan",
         "+91 141 2225078",
         "Mon-Sat",
@@ -389,13 +396,10 @@
       "related_words": [
         "service center",
         "location",
-        "contact number",
-        "working hours",
-        "Rajasthan"
+        "contact",
+        "working hours"
       ],
-      "dropped_keywords": [
-        "Aventro Service Center"
-      ]
+      "dropped_keywords": []
     }
   },
   {
@@ -414,14 +418,13 @@
       }
     ],
     "enrichment": {
-      "summary": "Aventro Service Center in Chandigarh is located in Industrial Area Phase II and can be contacted at +91 172 1503791. The center operates from Monday to Saturday, between 9:00 AM and 7:00 PM.",
+      "summary": "Aventro Service Center in Chandigarh is located in Industrial Area Phase II and has contact number +91 172 1503791. It operates from Monday to Saturday, 9:00 AM to 7:00 PM.",
       "questions": [
-        "What is the location of the Aventro Service Center in Chandigarh?",
-        "How can one contact the Aventro Service Center in Chandigarh?",
-        "What are the operating hours of the Aventro Service Center in Chandigarh?"
+        "What is the location of Aventro Service Center in Chandigarh?",
+        "What are the working hours of Aventro Service Center in Chandigarh?",
+        "How can one contact Aventro Service Center in Chandigarh?"
       ],
       "keywords": [
-        "Chandigarh",
         "Industrial Area Phase II",
         "+91 172 1503791",
         "Mon-Sat",
@@ -431,12 +434,9 @@
         "service center",
         "contact number",
         "working hours",
-        "Chandigarh location",
-        "Aventro Motors"
+        "Chandigarh"
       ],
-      "dropped_keywords": [
-        "Aventro Service Center"
-      ]
+      "dropped_keywords": []
     }
   },
   {
@@ -455,11 +455,11 @@
       }
     ],
     "enrichment": {
-      "summary": "Aventro Service Center in Lucknow is located in Gomti Nagar and operates from Monday to Saturday from 9:00 AM to 7:00 PM. The contact number is +91 522 3661801.",
+      "summary": "Aventro Service Center in Lucknow is located in Gomti Nagar and has contact number +91 522 3661801, operating from Monday to Saturday between 9:00 AM and 7:00 PM.",
       "questions": [
-        "What is the location of the Aventro Service Center in Lucknow?",
-        "What are the working hours of the Aventro Service Center in Lucknow?",
-        "How can I contact the Aventro Service Center in Lucknow?"
+        "What is the location of Aventro Service Center in Lucknow?",
+        "What are the working hours of Aventro Service Center in Lucknow?",
+        "How can one contact Aventro Service Center in Lucknow?"
       ],
       "keywords": [
         "Gomti Nagar",
@@ -495,11 +495,11 @@
       }
     ],
     "enrichment": {
-      "summary": "The Aventro Service Center in Kochi is located in Kakkanad, Kerala. It operates from Monday to Saturday, with working hours from 9:00 AM to 7:00 PM. The contact number for this center is +91 484 2801750.",
+      "summary": "Aventro Service Center in Kochi is located in Kakkanad and has contact number +91 484 2801750, operating from Monday to Saturday between 9:00 AM and 7:00 PM.",
       "questions": [
-        "What is the location of the Aventro Service Center in Kochi?",
-        "What are the working hours of the Aventro Service Center in Kochi?",
-        "How can one contact the Aventro Service Center in Kochi?"
+        "What is the location of Aventro Service Center in Kochi?",
+        "What are the working hours of Aventro Service Center in Kochi?",
+        "How can one contact Aventro Service Center in Kochi?"
       ],
       "keywords": [
         "Kakkanad",
@@ -511,10 +511,10 @@
       ],
       "related_words": [
         "service center",
-        "Aventro Motors",
         "contact number",
         "working hours",
-        "Kerala"
+        "Kochi",
+        "Kakkanad"
       ],
       "dropped_keywords": []
     }
@@ -535,11 +535,11 @@
       }
     ],
     "enrichment": {
-      "summary": "Aventro Service Center in Bhubaneshwar is located in Jayadev Vihar, Odisha, and operates from Monday to Saturday from 9:00 AM to 7:00 PM.",
+      "summary": "Aventro Service Center in Bhubaneshwar is located in Jayadev Vihar, Odisha, and can be contacted at +91 674 2488922. It operates from Monday to Saturday, between 9:00 AM and 7:00 PM.",
       "questions": [
-        "What is the location of the Aventro Service Center in Bhubaneshwar?",
-        "What are the working hours of the Aventro Service Center in Bhubaneshwar?",
-        "How can I contact the Aventro Service Center in Bhubaneshwar?"
+        "What is the location of Aventro Service Center in Bhubaneshwar?",
+        "How can one contact Aventro Service Center in Bhubaneshwar?",
+        "What are the working hours of Aventro Service Center in Bhubaneshwar?"
       ],
       "keywords": [
         "Jayadev Vihar",
@@ -550,11 +550,11 @@
         "9:00 AM \u2013 7:00 PM"
       ],
       "related_words": [
-        "service center",
         "location",
-        "contact number",
+        "contact",
         "working hours",
-        "Bhubaneshwar"
+        "Bhubaneshwar",
+        "Odisha"
       ],
       "dropped_keywords": []
     }
@@ -575,11 +575,11 @@
       }
     ],
     "enrichment": {
-      "summary": "The Aventro Service Center in Indore is located in Vijay Nagar and has contact details and operating hours.",
+      "summary": "Aventro Service Center in Indore is located in Vijay Nagar and has contact number +91 731 2707085, operating from Monday to Saturday between 9:00 AM and 7:00 PM.",
       "questions": [
-        "What is the location of the Aventro Service Center in Indore?",
-        "What are the contact details for the Aventro Service Center in Indore?",
-        "When is the Aventro Service Center in Indore open?"
+        "What is the location of Aventro Service Center in Indore?",
+        "What are the working hours of Aventro Service Center in Indore?",
+        "How can one contact Aventro Service Center in Indore?"
       ],
       "keywords": [
         "Vijay Nagar",
@@ -591,10 +591,10 @@
       ],
       "related_words": [
         "service center",
-        "contact information",
-        "operating hours",
-        "Aventro Motors",
-        "india"
+        "contact number",
+        "working hours",
+        "Indore",
+        "Vijay Nagar"
       ],
       "dropped_keywords": []
     }
@@ -615,11 +615,11 @@
       }
     ],
     "enrichment": {
-      "summary": "The Aventro Service Center in Gurugram is located in Sector 50 and operates from Monday to Saturday, with working hours from 9:00 AM to 7:00 PM. The contact number for this center is +91 124 6520946.",
+      "summary": "Aventro Service Center in Gurugram is located in Sector 50 and has contact number +91 124 6520946, operating from Monday to Saturday between 9:00 AM and 7:00 PM.",
       "questions": [
-        "What is the location of the Aventro Service Center in Gurugram?",
-        "What are the working hours for the Aventro Service Center in Gurugram?",
-        "How can one contact the Aventro Service Center in Gurugram?"
+        "What is the location of Aventro Service Center in Gurugram?",
+        "What are the working hours of Aventro Service Center in Gurugram?",
+        "How can one contact Aventro Service Center in Gurugram?"
       ],
       "keywords": [
         "Sector 50",
@@ -627,14 +627,15 @@
         "Haryana",
         "+91 124 6520946",
         "Mon-Sat",
-        "9:00 AM \u2013 7:00 PM"
+        "9:00 AM",
+        "7:00 PM"
       ],
       "related_words": [
-        "Aventro",
         "service center",
-        "location",
         "contact number",
-        "working hours"
+        "working hours",
+        "Gurugram",
+        "Haryana"
       ],
       "dropped_keywords": []
     }
@@ -655,11 +656,11 @@
       }
     ],
     "enrichment": {
-      "summary": "Aventro Service Center in Noida is located in Sector 62 and operates from Monday to Saturday from 9:00 AM to 7:00 PM. The contact number for this center is +91 120 6901482.",
+      "summary": "Aventro Service Center in Noida is located in Sector 62 and has contact number +91 120 6901482, operating from Monday to Saturday between 9:00 AM and 7:00 PM.",
       "questions": [
-        "What is the location of the Aventro Service Center in Noida?",
-        "What are the working hours of the Aventro Service Center in Noida?",
-        "How can one contact the Aventro Service Center in Noida?"
+        "What is the location of Aventro Service Center in Noida?",
+        "What are the working hours of Aventro Service Center in Noida?",
+        "How can one contact Aventro Service Center in Noida?"
       ],
       "keywords": [
         "Sector 62",
@@ -667,13 +668,14 @@
         "Uttar Pradesh",
         "+91 120 6901482",
         "Mon-Sat",
-        "9:00 AM \u2013 7:00 PM"
+        "9:00 AM",
+        "7:00 PM"
       ],
       "related_words": [
         "service center",
         "contact number",
         "working hours",
-        "Aventro Motors",
+        "Noida",
         "Uttar Pradesh"
       ],
       "dropped_keywords": []
@@ -695,7 +697,7 @@
       }
     ],
     "enrichment": {
-      "summary": "The Aventro Service Center in Surat is located in Adajan, Gujarat. It operates from Monday to Saturday, with working hours from 9:00 AM to 7:00 PM. The contact number for this center is +91 261 2901881.",
+      "summary": "The Aventro Service Center in Surat is located in Adajan, Gujarat. It operates from Monday to Saturday, with working hours from 9:00 AM to 7:00 PM, and can be contacted at +91 261 2901881.",
       "questions": [
         "What is the location of the Aventro Service Center in Surat?",
         "What are the working hours of the Aventro Service Center in Surat?",
@@ -710,11 +712,11 @@
         "9:00 AM \u2013 7:00 PM"
       ],
       "related_words": [
+        "Surat",
+        "Gujarat",
         "service center",
         "contact number",
-        "working hours",
-        "Aventro Motors",
-        "Gujarat"
+        "working hours"
       ],
       "dropped_keywords": []
     }
@@ -735,11 +737,11 @@
       }
     ],
     "enrichment": {
-      "summary": "The Aventro Service Center in Patna is located in Patliputra Colony and has contact details and operating hours.",
+      "summary": "Aventro Service Center in Patna is located in Patliputra Colony and has contact number +91 612 2269870, operating from Monday to Saturday between 9:00 AM and 7:00 PM.",
       "questions": [
-        "What is the location of the Aventro Service Center in Patna?",
-        "What are the contact details for the Aventro Service Center in Patna?",
-        "When is the Aventro Service Center in Patna open?"
+        "What is the location of Aventro Service Center in Patna?",
+        "What are the working hours of Aventro Service Center in Patna?",
+        "How can one contact Aventro Service Center in Patna?"
       ],
       "keywords": [
         "Patliputra Colony",
@@ -750,11 +752,14 @@
         "9:00 AM \u2013 7:00 PM"
       ],
       "related_words": [
+        "Patliputra Colony",
         "Patna",
-        "service center",
-        "contact number",
+        "contact",
         "working hours",
-        "Aventro Motors"
+        "Monday",
+        "Saturday",
+        "9:00 AM",
+        "7:00 PM"
       ],
       "dropped_keywords": []
     }
@@ -775,30 +780,32 @@
       }
     ],
     "enrichment": {
-      "summary": "The Aventro Service Center in Nagpur is located in Sadar, Maharashtra. It operates from Monday to Saturday, with working hours from 9:00 AM to 7:00 PM. The contact number for this center is +91 712 2927713.",
+      "summary": "The Aventro Service Center in Nagpur is located in Sadar, Maharashtra, and can be contacted at +91 712 2927713. It operates from Monday to Saturday, between 9:00 AM and 7:00 PM.",
       "questions": [
         "What is the location of the Aventro Service Center in Nagpur?",
-        "What are the working hours of the Aventro Service Center in Nagpur?",
-        "How can one contact the Aventro Service Center in Nagpur?"
+        "How can one contact the Aventro Service Center in Nagpur?",
+        "What are the working hours of the Aventro Service Center in Nagpur?"
       ],
       "keywords": [
-        "Nagpur",
         "Sadar",
+        "Nagpur",
         "Maharashtra",
         "+91 712 2927713",
         "Mon-Sat",
-        "9:00 AM \u2013 7:00 PM"
+        "9:00 AM",
+        "7:00 PM"
       ],
       "related_words": [
+        "contact",
         "service center",
         "location",
-        "contact number",
         "working hours",
-        "Nagpur city"
+        "Monday",
+        "Saturday",
+        "phone number",
+        "business hours"
       ],
-      "dropped_keywords": [
-        "Aventro Service Center"
-      ]
+      "dropped_keywords": []
     }
   },
   {
@@ -820,10 +827,10 @@
       }
     ],
     "enrichment": {
-      "summary": "The Aventro Service Center in Visakhapatnam is located in Dwaraka Nagar and can be contacted at +91 891 2713945. It operates from Monday to Saturday, between 9:00 AM and 7:00 PM.",
+      "summary": "Aventro Service Center in Visakhapatnam is located in Dwaraka Nagar and can be contacted at +91 891 2713945. It operates from Monday to Saturday, 9:00 AM to 7:00 PM.",
       "questions": [
         "What is the location of the Aventro Service Center in Visakhapatnam?",
-        "How can I contact the Aventro Service Center in Visakhapatnam?",
+        "How can one contact the Aventro Service Center in Visakhapatnam?",
         "What are the working hours of the Aventro Service Center in Visakhapatnam?"
       ],
       "keywords": [
@@ -835,11 +842,11 @@
         "9:00 AM \u2013 7:00 PM"
       ],
       "related_words": [
-        "service center",
-        "contact number",
-        "working hours",
-        "appointment booking",
-        "Aventro Motors"
+        "contact",
+        "appointment",
+        "nearest",
+        "email",
+        "info@aventromotors.com"
       ],
       "dropped_keywords": []
     }

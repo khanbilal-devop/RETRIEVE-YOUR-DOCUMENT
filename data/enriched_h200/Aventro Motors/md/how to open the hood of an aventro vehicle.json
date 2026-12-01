@@ -15,28 +15,25 @@
       }
     ],
     "enrichment": {
-      "summary": "Opening the hood of an Aventro car involves several steps including ensuring the car is parked safely, locating the hood release lever, pulling the lever, moving to the front of the car, finding the secondary latch, lifting the hood, and securing it properly.",
+      "summary": "Opening the hood of an Aventro car is a straightforward process that allows access to the engine compartment for inspections and maintenance.",
       "questions": [
-        "What are the steps to open the hood of an Aventro car?",
-        "Where is the hood release lever located?",
-        "What should you do after pulling the hood release lever?",
-        "How do you find and release the secondary latch?",
-        "What is the final step to secure the hood?"
+        "What is the purpose of opening the hood of an Aventro car?",
+        "How many steps are involved in opening the hood of an Aventro car?"
       ],
-      "keywords": [],
-      "related_words": [
-        "car hood",
+      "keywords": [
+        "Aventro",
+        "hood",
         "engine compartment",
-        "vehicle maintenance",
-        "parking brake",
-        "dashboard"
+        "checks",
+        "maintenance"
       ],
-      "dropped_keywords": [
-        "hood release lever",
-        "secondary latch",
-        "prop rod",
-        "hydraulic struts"
-      ]
+      "related_words": [
+        "car",
+        "engine",
+        "inspection",
+        "service"
+      ],
+      "dropped_keywords": []
     }
   },
   {
@@ -55,34 +52,43 @@
       }
     ],
     "enrichment": {
-      "summary": "This chunk describes the first six steps to open the hood of an Aventro vehicle, including parking safely, locating and pulling the hood release lever, finding and releasing the secondary latch, and securing the hood.",
+      "summary": "Steps to open the hood of an Aventro vehicle include parking safely, locating the hood release lever, pulling it, moving to the front of the car, finding the secondary latch, lifting the hood, and securing it.",
       "questions": [
         "What are the steps to open the hood of an Aventro vehicle?",
-        "Where is the hood release lever located?",
-        "How do you find and release the secondary latch?",
-        "What should you do after lifting the hood?",
-        "How do you secure the hood if it has a prop rod?"
+        "Where is the hood release lever typically located?",
+        "How do you know if the hood has been released?",
+        "What should you do after the hood is lifted?",
+        "How do you secure the hood if it has hydraulic struts?"
       ],
       "keywords": [
-        "parked",
         "level surface",
         "engine",
         "parking brake",
         "hood release lever",
         "dashboard",
+        "driver\u2019s seat",
         "footwell",
         "hood icon",
+        "pull the lever firmly",
+        "slight click",
+        "front of the vehicle",
         "secondary latch",
-        "prop rod"
+        "center front edge",
+        "prop rod",
+        "hydraulic struts"
       ],
       "related_words": [
         "car",
-        "vehicle",
-        "engine compartment",
-        "maintenance",
-        "open hood"
+        "hood",
+        "release lever",
+        "dashboard",
+        "latch",
+        "prop rod",
+        "hydraulic struts"
       ],
-      "dropped_keywords": []
+      "dropped_keywords": [
+        "parked the car safely"
+      ]
     }
   },
   {
@@ -101,29 +107,28 @@
       }
     ],
     "enrichment": {
-      "summary": "To close the hood, remove the prop rod (if applicable), lower the hood gently to about 30 cm above the latch, and ensure it is securely latched by pressing on the front edge without slamming.",
+      "summary": "Instructions for closing the hood of an Aventro vehicle include removing the prop rod, lowering the hood gently, and ensuring it is securely latched.",
       "questions": [
-        "How do you close the hood of an Aventro vehicle?",
-        "What should you do after lowering the hood when closing it?",
-        "How can you check if the hood is securely latched?",
-        "What should you avoid doing when closing the hood?"
+        "What are the steps to close the hood of an Aventro vehicle?",
+        "How should the hood be lowered when closing it?",
+        "What should be done after lowering the hood but before shutting it completely?"
       ],
       "keywords": [
-        "Prop Rod",
-        "Lower the Hood",
-        "Latch",
-        "Do not slam"
+        "Remove the Prop Rod",
+        "place it back into its holder",
+        "Lower the Hood Gently",
+        "about 30 cm (1 foot) above the latch",
+        "allow it to drop shut",
+        "Check it is Securely Latched",
+        "pressing gently on the front edge"
       ],
       "related_words": [
-        "hood closure",
-        "engine compartment",
-        "vehicle maintenance",
-        "car service",
-        "prop rod removal"
+        "prop rod",
+        "hood",
+        "latch",
+        "securely"
       ],
-      "dropped_keywords": [
-        "Press gently"
-      ]
+      "dropped_keywords": []
     }
   },
   {
@@ -142,23 +147,26 @@
       }
     ],
     "enrichment": {
-      "summary": "This chunk provides safety tips for opening and closing the hood of an Aventro vehicle, emphasizing not to open it while the car is moving, allowing engine components to cool, and ensuring the hood is closed before driving.",
+      "summary": "The chunk provides safety tips for opening and closing the hood of an Aventro vehicle, emphasizing not to open it while the car is moving, waiting for engine components to cool down before handling them, and making sure the hood is closed properly before driving.",
       "questions": [
-        "When should the hood not be opened?",
-        "What should be done before touching engine components?",
-        "What is the recommended action before driving after opening the hood?"
+        "What should you never do when opening the hood of an Aventro vehicle?",
+        "When can you safely touch the engine components after the car has been running?",
+        "What is the last step you should take before driving after opening the hood?"
       ],
       "keywords": [
-        "Never open the hood while the car is moving",
-        "Allow engine components to cool before touching",
-        "Always ensure the hood is closed securely before driving"
+        "Never open the hood",
+        "car is moving",
+        "Allow engine components to cool",
+        "touch",
+        "Always ensure the hood is closed",
+        "securely before driving"
       ],
       "related_words": [
         "safety",
         "engine components",
         "cooling",
-        "securely closed",
-        "driving"
+        "hood",
+        "closed securely"
       ],
       "dropped_keywords": []
     }
@@ -179,23 +187,19 @@
       }
     ],
     "enrichment": {
-      "summary": "If there are difficulties opening the hood or if it does not open as expected, the user should consult the Aventro Owner\u2019s Manual or seek assistance at a local Aventro Service Center.",
+      "summary": "If there are difficulties opening the hood, refer to the Aventro Owner\u2019s Manual or visit a service center.",
       "questions": [
-        "What should I do if I have trouble opening the hood of my Aventro vehicle?",
-        "Where can I find information to resolve issues with opening the hood of my Aventro car?"
+        "What should I do if the hood does not open as expected?",
+        "Where can I find information to resolve hood opening issues?"
       ],
       "keywords": [
-        "difficulties",
-        "hood does not open",
         "Aventro Owner\u2019s Manual",
         "nearest Aventro Service Center"
       ],
       "related_words": [
-        "troubleshooting",
         "manual",
         "service center",
-        "vehicle maintenance",
-        "car repair"
+        "hood opening issues"
       ],
       "dropped_keywords": []
     }

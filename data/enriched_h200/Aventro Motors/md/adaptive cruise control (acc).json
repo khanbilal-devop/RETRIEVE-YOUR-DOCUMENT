@@ -15,27 +15,27 @@
       }
     ],
     "enrichment": {
-      "summary": "Adaptive Cruise Control (ACC) is an advanced driver assistance system that automatically adjusts a vehicle's speed to maintain a safe distance from vehicles ahead, enhancing safety, comfort, and convenience, particularly in highway and stop-and-go traffic.",
+      "summary": "Adaptive Cruise Control (ACC) is an advanced driver assistance system that automatically adjusts a vehicle's speed to maintain a safe distance from vehicles ahead, enhancing safety, comfort, and convenience especially in traffic.",
       "questions": [
         "What is Adaptive Cruise Control (ACC)?",
         "How does ACC differ from traditional cruise control?",
-        "In what scenarios is ACC especially useful?"
+        "In what scenarios is ACC particularly useful?"
       ],
       "keywords": [
-        "Adaptive Cruise Control (ACC)",
-        "advanced driver assistance system (ADAS)",
-        "automatically adjust a vehicle\u2019s cruising speed",
-        "safe following distance",
-        "greater safety, comfort, and convenience"
+        "Adaptive Cruise Control",
+        "automatically adjust",
+        "safe following distance"
       ],
       "related_words": [
         "cruise control",
         "driver assistance",
-        "safety features",
-        "convenience",
-        "traffic scenarios"
+        "traffic scenarios",
+        "safety features"
       ],
-      "dropped_keywords": []
+      "dropped_keywords": [
+        "Advanced Driver Assistance Systems",
+        "vehicle ahead"
+      ]
     }
   },
   {
@@ -54,25 +54,25 @@
       }
     ],
     "enrichment": {
-      "summary": "Traditional Cruise Control maintains a constant speed set by the driver, while Adaptive Cruise Control uses sensors to detect vehicles ahead and adjusts the speed accordingly.",
+      "summary": "Traditional Cruise Control maintains a set vehicle speed, while Adaptive Cruise Control uses sensors to detect vehicles ahead and adjusts the speed accordingly.",
       "questions": [
-        "What does traditional cruise control do?",
-        "How does adaptive cruise control work compared to traditional cruise control?"
+        "What does Traditional Cruise Control do?",
+        "How does Adaptive Cruise Control work?"
       ],
       "keywords": [
-        "Traditional Cruise Control",
-        "Adaptive Cruise Control",
-        "sensors",
-        "detect vehicles ahead"
+        "Maintains a set vehicle speed",
+        "Uses sensors",
+        "increase, decrease, or maintain speed"
       ],
       "related_words": [
         "cruise control",
-        "vehicle speed",
-        "driver assistance",
+        "sensors",
+        "vehicles",
+        "speed",
         "traffic conditions"
       ],
       "dropped_keywords": [
-        "adjust speed"
+        "detects vehicles ahead"
       ]
     }
   },
@@ -92,33 +92,34 @@
       }
     ],
     "enrichment": {
-      "summary": "Adaptive Cruise Control automatically regulates the car's speed, monitors the distance to the vehicle in front, and adjusts speed accordingly. It also includes automatic braking and acceleration features, and in advanced systems, can stop and restart the car in heavy traffic.",
+      "summary": "Adaptive Cruise Control automatically adjusts the vehicle's speed to maintain a safe distance from the vehicle in front and can brake and accelerate as needed.",
       "questions": [
         "What does Adaptive Cruise Control do when it detects a slower-moving vehicle?",
         "How does Adaptive Cruise Control maintain a safe following distance?",
-        "What happens when a slower vehicle is detected by Adaptive Cruise Control?",
-        "Can Adaptive Cruise Control stop and restart the car in heavy traffic?",
-        "What are the key functions of Adaptive Cruise Control?"
+        "What happens when Adaptive Cruise Control detects a slower vehicle and how does it respond?",
+        "Can Adaptive Cruise Control bring the car to a complete stop in heavy traffic?",
+        "What does Adaptive Cruise Control do when the lane ahead is clear?"
       ],
       "keywords": [
-        "Automatic Speed Regulation",
-        "Distance Monitoring & Maintenance",
-        "Automatic Braking and Acceleration",
+        "set speed",
+        "slower-moving vehicle",
+        "safe, pre-set gap",
+        "decelerates",
+        "speeds back up",
         "Stop & Go Functionality"
       ],
       "related_words": [
-        "cruise control",
-        "vehicle speed",
-        "following distance",
-        "traffic conditions",
-        "sensors",
-        "ECU",
-        "throttle",
-        "brakes",
-        "lane clearing",
-        "heavy traffic"
+        "Adaptive Cruise Control",
+        "set speed",
+        "slower-moving vehicle",
+        "safe, pre-set gap",
+        "decelerates",
+        "speeds back up",
+        "Stop & Go Functionality"
       ],
-      "dropped_keywords": []
+      "dropped_keywords": [
+        "Adaptive Cruise Control"
+      ]
     }
   },
   {
@@ -137,29 +138,32 @@
       }
     ],
     "enrichment": {
-      "summary": "Radar sensors are typically mounted in the grille or front bumper to detect vehicles ahead and measure their speed and distance, while lidar sensors or cameras are used in some systems for enhanced object detection and lane tracking. An ECU processes this sensor data and controls the throttle and brakes accordingly.",
+      "summary": "Radar sensors are typically mounted in the grille or front bumper to detect vehicles ahead and measure their speed and distance, while lidar sensors or cameras are used in some systems for enhanced object detection and lane tracking. An ECU processes this data and controls the throttle and brakes.",
       "questions": [
         "What are radar sensors used for in adaptive cruise control?",
         "Where are radar sensors typically mounted?",
-        "What do lidar sensors or cameras enhance in adaptive cruise control?",
-        "What is the role of the ECU in adaptive cruise control?",
-        "How does the ECU use sensor data?"
+        "What are lidar sensors or cameras used for in some systems?",
+        "What does the ECU do in adaptive cruise control?",
+        "How does the ECU control the vehicle?"
       ],
       "keywords": [
         "Radar Sensors",
-        "grille or front bumper",
-        "lidar sensors or cameras",
-        "enhanced object detection",
-        "lane tracking",
+        "grille",
+        "front bumper",
+        "lidar sensors",
+        "cameras",
         "ECU",
-        "throttle and brakes"
+        "throttle",
+        "brakes"
       ],
       "related_words": [
-        "sensor technology",
-        "vehicle detection",
-        "driver assistance",
-        "automated driving",
-        "car safety"
+        "grille",
+        "front bumper",
+        "lidar",
+        "cameras",
+        "ECU",
+        "throttle",
+        "brakes"
       ],
       "dropped_keywords": []
     }
@@ -183,36 +187,41 @@
       "summary": "Adaptive Cruise Control (ACC) works by allowing the driver to set a desired speed and following distance, which the system then uses radar, lidar, or cameras to monitor and adjust the vehicle's speed accordingly.",
       "questions": [
         "How does the driver activate Adaptive Cruise Control?",
-        "What methods does ACC use to monitor the road ahead?",
+        "What does the system use to monitor the road ahead?",
         "What happens if a slower vehicle is detected within the pre-set following distance?",
-        "How does ACC respond if the vehicle ahead speeds up or stops?",
+        "What actions does ACC take if the vehicle ahead speeds up or stops?",
         "What happens when the lane ahead is clear again?"
       ],
       "keywords": [
         "driver activates",
         "desired speed",
         "following distance",
+        "steering wheel controls",
         "radar",
         "lidar",
         "cameras",
         "slower vehicle",
         "pre-set following distance",
+        "automatically reduces vehicle speed",
+        "controlling throttle and brakes",
+        "vehicle ahead speeds up",
         "accelerates",
-        "decelerates",
-        "stop & go",
-        "lane ahead"
+        "set speed limit",
+        "vehicle ahead slows down",
+        "brakes",
+        "bring the car to a halt",
+        "lane ahead is clear",
+        "accelerates back to the set speed"
       ],
       "related_words": [
-        "speed adjustment",
-        "vehicle detection",
-        "automatic braking",
-        "throttle control",
-        "brake control",
-        "traffic monitoring",
-        "sensor technology",
-        "driver assistance",
-        "road scanning",
-        "safe distance"
+        "activation",
+        "monitoring",
+        "detection",
+        "control",
+        "resuming",
+        "speed",
+        "distance",
+        "vehicles"
       ],
       "dropped_keywords": []
     }
@@ -233,32 +242,25 @@
       }
     ],
     "enrichment": {
-      "summary": "When the driver sets the Adaptive Cruise Control to 100 km/h and a 2-second following distance, and another car merges ahead at 80 km/h, the system reduces the speed to maintain a safe gap. Once the lane is clear, the car returns to 100 km/h.",
+      "summary": "When the driver sets ACC to 100 km/h and a car merges ahead at 80 km/h, ACC reduces the speed to maintain a safe gap, then returns to 100 km/h when the lane is clear.",
       "questions": [
-        "What happens when a slower vehicle merges ahead while Adaptive Cruise Control is active?",
-        "How does Adaptive Cruise Control handle lane changes and varying traffic speeds?",
-        "What action does Adaptive Cruise Control take when the lane ahead becomes clear?",
-        "Can Adaptive Cruise Control maintain a specific following distance?",
-        "Does Adaptive Cruise Control return the vehicle to the original speed once the lane is clear?"
+        "What happens when a car merges ahead while ACC is set to 100 km/h and the following distance is 2 seconds?",
+        "How does ACC respond when the lane ahead is clear after a slower vehicle has been detected?"
       ],
       "keywords": [
         "100 km/h",
         "2 seconds",
-        "car merges ahead",
-        "80 km/h",
-        "safe gap"
+        "ACC detects",
+        "smoothly reduces",
+        "returns your car"
       ],
       "related_words": [
-        "speed adjustment",
+        "adaptive cruise control",
         "following distance",
-        "traffic conditions",
-        "lane clearance",
-        "vehicle detection"
+        "speed reduction",
+        "lane clearance"
       ],
-      "dropped_keywords": [
-        "smoothly reduces speed",
-        "returns to 100 km/h"
-      ]
+      "dropped_keywords": []
     }
   },
   {
@@ -277,7 +279,7 @@
       }
     ],
     "enrichment": {
-      "summary": "Adaptive Cruise Control improves safety by reducing the risk of rear-end collisions, provides convenience by decreasing driver fatigue during long trips and in traffic, and enhances efficiency by optimizing speed and braking to potentially improve fuel economy.",
+      "summary": "Adaptive Cruise Control improves safety by reducing the risk of rear-end collisions, provides convenience by decreasing driver fatigue during long trips and in traffic, and enhances efficiency by optimizing speed and braking to save fuel.",
       "questions": [
         "How does Adaptive Cruise Control reduce the risk of rear-end collisions?",
         "What kind of convenience does Adaptive Cruise Control offer to drivers?",
@@ -285,22 +287,26 @@
       ],
       "keywords": [
         "Safety",
-        "reduces risk of rear-end collisions",
+        "reduces risk",
+        "rear-end collisions",
         "Convenience",
         "less driver fatigue",
-        "Efficiency"
+        "long trips",
+        "traffic jams",
+        "Efficiency",
+        "optimized speed",
+        "braking",
+        "fuel economy"
       ],
       "related_words": [
         "rear-end collisions",
         "driver fatigue",
         "fuel economy",
-        "advanced driver assistance systems",
-        "vehicle safety"
+        "speed",
+        "braking",
+        "optimization"
       ],
-      "dropped_keywords": [
-        "optimizes speed and braking",
-        "improves fuel economy"
-      ]
+      "dropped_keywords": []
     }
   },
   {
@@ -319,10 +325,10 @@
       }
     ],
     "enrichment": {
-      "summary": "Adaptive Cruise Control may be impacted by weather conditions, dirt, or obstructions, and drivers must stay vigilant and prepared to take control.",
+      "summary": "Adaptive Cruise Control may be affected by weather conditions, dirt, or obstructions, and drivers must remain alert and ready to take control at all times.",
       "questions": [
-        "What factors can affect the performance of Adaptive Cruise Control?",
-        "What is the role of the driver while using Adaptive Cruise Control?"
+        "What factors can affect Adaptive Cruise Control?",
+        "What must drivers do while using Adaptive Cruise Control?"
       ],
       "keywords": [
         "Sensor Limitations",
@@ -335,10 +341,11 @@
       ],
       "related_words": [
         "weather",
-        "obstacles",
-        "driver attention",
-        "vehicle control",
-        "safety"
+        "conditions",
+        "dirt",
+        "obstructions",
+        "alertness",
+        "control"
       ],
       "dropped_keywords": []
     }
@@ -359,21 +366,18 @@
       }
     ],
     "enrichment": {
-      "summary": "Adaptive Cruise Control (ACC) is a feature of Advanced Driver Assistance Systems (ADAS) that automatically adjusts a vehicle's speed to maintain a safe distance from vehicles ahead.",
+      "summary": "ACC and ADAS are terms used to describe advanced driver assistance systems that include adaptive cruise control.",
       "questions": [
-        "What does ACC stand for?",
-        "What are ADAS systems?"
+        "What are ACC and ADAS?",
+        "How do ACC and ADAS differ from traditional cruise control?"
       ],
       "keywords": [
         "ACC",
-        "Adaptive Cruise Control",
-        "ADAS",
-        "Advanced Driver Assistance Systems"
+        "ADAS"
       ],
       "related_words": [
-        "cruise control",
-        "driver assistance",
-        "vehicle safety"
+        "advanced driver assistance systems",
+        "adaptive cruise control"
       ],
       "dropped_keywords": []
     }
@@ -394,13 +398,13 @@
       }
     ],
     "enrichment": {
-      "summary": "Both traditional cruise control and adaptive cruise control maintain a set speed, but adaptive cruise control also senses vehicles ahead, adjusts the following gap, and can apply automatic braking. Advanced adaptive cruise control can resume motion after stopping.",
+      "summary": "Both traditional cruise control and adaptive cruise control maintain a set speed, but only adaptive cruise control senses vehicles ahead, adjusts the following gap, and performs automatic braking. Advanced adaptive cruise control can also resume motion after stopping.",
       "questions": [
-        "What are the key differences between traditional cruise control and adaptive cruise control?",
-        "Does adaptive cruise control have the ability to resume motion after stopping?",
-        "Can adaptive cruise control sense vehicles ahead?",
-        "Does adaptive cruise control adjust the following gap?",
-        "Does adaptive cruise control have automatic braking capabilities?"
+        "What feature do both traditional cruise control and adaptive cruise control share?",
+        "Does traditional cruise control sense vehicles ahead?",
+        "Can adaptive cruise control adjust the following gap?",
+        "Does adaptive cruise control perform automatic braking?",
+        "Can advanced adaptive cruise control resume motion after stopping?"
       ],
       "keywords": [
         "Maintains Set Speed",
@@ -412,9 +416,9 @@
       "related_words": [
         "cruise control",
         "adaptive cruise control",
-        "vehicle sensing",
-        "following distance",
-        "automatic braking"
+        "following gap",
+        "automatic braking",
+        "resumes after stopping"
       ],
       "dropped_keywords": []
     }
@@ -436,19 +440,19 @@
     ],
     "enrichment": {
       "summary": "The references include information from NHTSA on Adaptive Cruise Control, SAE International's guide on ADAS features, and vehicle owner's manuals.",
-      "questions": [],
+      "questions": [
+        "What are the sources of information for Adaptive Cruise Control?",
+        "Where can one find detailed information about Adaptive Cruise Control?"
+      ],
       "keywords": [
         "NHTSA",
-        "Adaptive Cruise Control",
         "SAE International",
-        "ADAS Features Guide",
         "Vehicle Owner\u2019s Manuals"
       ],
       "related_words": [
-        "NHTSA",
-        "SAE International",
-        "ADAS",
-        "vehicle manuals"
+        "information",
+        "guide",
+        "manuals"
       ],
       "dropped_keywords": []
     }

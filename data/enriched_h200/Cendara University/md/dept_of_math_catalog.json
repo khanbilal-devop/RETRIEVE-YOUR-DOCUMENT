@@ -19,21 +19,20 @@
       }
     ],
     "enrichment": {
-      "summary": "Cendara University's B.Sc. in Mathematics program offers three pathways: Pure Mathematics, Applied Mathematics, and Data Science.",
+      "summary": "The B.Sc. in Mathematics at Cendara University offers three pathways: Pure Mathematics, Applied Mathematics, and Data Science.",
       "questions": [
-        "What are the available pathways for the B.Sc. in Mathematics program at Cendara University?",
-        "How many pathways are there for the B.Sc. in Mathematics program at Cendara University?"
+        "What are the pathways available for the B.Sc. in Mathematics at Cendara University?",
+        "How many pathways are there for the B.Sc. in Mathematics at Cendara University?"
       ],
       "keywords": [
-        "Pathways",
         "Pure Mathematics",
         "Applied Mathematics",
         "Data Science"
       ],
       "related_words": [
-        "Mathematics pathways",
-        "B.Sc. program options",
-        "Cendara University undergraduate programs"
+        "pathways",
+        "B.Sc. in Mathematics",
+        "Cendara University"
       ],
       "dropped_keywords": []
     }
@@ -56,8 +55,8 @@
     "enrichment": {
       "summary": "MAT 101: Calculus I is a 4-credit course that introduces students to differential and integral calculus of one variable, emphasizing limits, derivatives, their applications, and the Fundamental Theorem of Calculus. The course focuses on problem-solving and foundational concepts.",
       "questions": [
-        "What topics are covered in MAT 101: Calculus I?",
-        "What is the main focus of MAT 101: Calculus I?",
+        "What are the main topics covered in MAT 101: Calculus I?",
+        "What is the emphasis of MAT 101: Calculus I?",
         "What are the prerequisites for MAT 101: Calculus I?"
       ],
       "keywords": [
@@ -68,19 +67,16 @@
         "applications of derivatives",
         "Fundamental Theorem of Calculus",
         "problem-solving",
-        "conceptual foundations",
-        "secondary school mathematics",
-        "pre-calculus"
+        "conceptual foundations"
       ],
       "related_words": [
         "calculus",
         "limits",
         "derivatives",
-        "integration",
-        "mathematics",
-        "problem solving",
-        "foundational concepts",
-        "pre-calculus"
+        "applications",
+        "fundamental theorem",
+        "problem-solving",
+        "foundational concepts"
       ],
       "dropped_keywords": []
     }
@@ -101,26 +97,27 @@
       }
     ],
     "enrichment": {
-      "summary": "MAT 102: Calculus II is a 4-credit course that builds upon Calculus I, covering integration techniques, applications of integrals, sequences, series, and introduces differential equations.",
+      "summary": "MAT 102: Calculus II is a 4-credit course that builds on Calculus I, covering integration techniques, applications of integrals, sequences, series, and introduces differential equations.",
       "questions": [
-        "What topics are covered in MAT 102: Calculus II?",
+        "What are the main topics covered in MAT 102: Calculus II?",
         "What is the prerequisite for MAT 102: Calculus II?"
       ],
       "keywords": [
-        "Continuation",
-        "Calculus I",
+        "Continuation of Calculus I",
         "integration techniques",
         "applications of the integral",
         "sequences",
         "series",
-        "differential equations"
+        "introduction to differential equations",
+        "MAT 101: Calculus I"
       ],
       "related_words": [
-        "calculus",
+        "Calculus",
         "integration",
         "sequences",
         "series",
-        "differential equations"
+        "differential equations",
+        "prerequisites"
       ],
       "dropped_keywords": []
     }
@@ -141,13 +138,13 @@
       }
     ],
     "enrichment": {
-      "summary": "MAT 110: Introduction to Data Science covers foundational topics in data science including data wrangling, introductory statistics, data visualization, and basic data analysis using modern software tools.",
+      "summary": "MAT 110 is a 3-credit course that introduces students to the foundational aspects of data science, including data wrangling, basic statistics, data visualization, and the use of modern software tools.",
       "questions": [
-        "What topics are covered in MAT 110: Introduction to Data Science?",
-        "Are there any prerequisites for taking MAT 110: Introduction to Data Science?"
+        "What are the main topics covered in MAT 110?",
+        "How many credits is MAT 110 worth?",
+        "Are there any prerequisites for taking MAT 110?"
       ],
       "keywords": [
-        "data science",
         "data wrangling",
         "introductory statistics",
         "data visualization",
@@ -155,9 +152,9 @@
         "modern software tools"
       ],
       "related_words": [
-        "data science fundamentals",
-        "beginner data science",
-        "data analysis basics"
+        "data science",
+        "statistics",
+        "software tools"
       ],
       "dropped_keywords": []
     }
@@ -178,10 +175,10 @@
       }
     ],
     "enrichment": {
-      "summary": "MAT 120: Linear Algebra I covers systems of linear equations, matrix operations, determinants, vector spaces, eigenvalues, and eigenvectors, with applications in science and engineering. Students need to have completed MAT 101: Calculus I to enroll.",
+      "summary": "MAT 120: Linear Algebra I covers systems of linear equations, matrix operations, determinants, vector spaces, eigenvalues, and eigenvectors, with applications in science and engineering, and requires MAT 101: Calculus I as a prerequisite.",
       "questions": [
         "What topics are covered in MAT 120: Linear Algebra I?",
-        "What are the prerequisites for enrolling in MAT 120: Linear Algebra I?"
+        "What are the prerequisites for MAT 120: Linear Algebra I?"
       ],
       "keywords": [
         "Systems of linear equations",
@@ -195,11 +192,13 @@
       ],
       "related_words": [
         "linear equations",
-        "matrices",
-        "determinants",
-        "vectors",
-        "engineering",
-        "calculus"
+        "matrix",
+        "determinant",
+        "vector",
+        "eigenvalue",
+        "eigenvector",
+        "science",
+        "engineering"
       ],
       "dropped_keywords": []
     }
@@ -220,128 +219,26 @@
       }
     ],
     "enrichment": {
-      "summary": "MAT 130: Discrete Mathematics is a 3-credit course that covers logic, set theory, combinatorics, graph theory, functions, relations, and mathematical induction, with a focus on applications in computer science and mathematics.",
+      "summary": "MAT 130: Discrete Mathematics covers logic, set theory, combinatorics, graph theory, functions, relations, and mathematical induction, with a focus on applications in computer science and mathematics.",
       "questions": [
         "What topics are covered in MAT 130: Discrete Mathematics?",
-        "How is MAT 130: Discrete Mathematics applied in computer science and mathematics?"
+        "What is the emphasis of MAT 130: Discrete Mathematics?",
+        "Are there any prerequisites for MAT 130: Discrete Mathematics?"
       ],
       "keywords": [
-        "D",
-        "i",
-        "s",
-        "c",
-        "r",
-        "e",
-        "t",
-        "e",
-        " ",
-        "M",
-        "a",
-        "t",
-        "h",
-        "e",
-        "m",
-        "a",
-        "t",
-        "i",
-        "c",
-        "s",
-        ",",
-        " ",
-        "l",
-        "o",
-        "g",
-        "i",
-        "c",
-        ",",
-        " ",
-        "s",
-        "e",
-        "t",
-        " ",
-        "t",
-        "h",
-        "e",
-        "o",
-        "r",
-        "y",
-        ",",
-        " ",
-        "c",
-        "o",
-        "m",
-        "b",
-        "i",
-        "n",
-        "a",
-        "t",
-        "o",
-        "r",
-        "i",
-        "c",
-        "s",
-        ",",
-        " ",
-        "g",
-        "r",
-        "a",
-        "p",
-        "h",
-        " ",
-        "t",
-        "h",
-        "e",
-        "o",
-        "r",
-        "y",
-        ",",
-        " ",
-        "f",
-        "u",
-        "n",
-        "c",
-        "t",
-        "i",
-        "o",
-        "n",
-        "s",
-        ",",
-        " ",
-        "r",
-        "e",
-        "l",
-        "a",
-        "t",
-        "i",
-        "o",
-        "n",
-        "s",
-        ",",
-        " ",
-        "m",
-        "a",
-        "t",
-        "h",
-        "e",
-        "m",
-        "a",
-        "t",
-        "i",
-        "c",
-        "a",
-        "l",
-        " ",
-        "i",
-        "n",
-        "d",
-        "u",
-        "c",
-        "t",
-        "i",
-        "o",
-        "n"
+        "Logic",
+        "set theory",
+        "combinatorics",
+        "graph theory",
+        "functions",
+        "relations",
+        "mathematical induction",
+        "applications"
       ],
-      "related_words": "computer science, mathematics, applications, logic, set theory",
+      "related_words": [
+        "computer science",
+        "mathematics"
+      ],
       "dropped_keywords": []
     }
   },
@@ -361,10 +258,10 @@
       }
     ],
     "enrichment": {
-      "summary": "MAT 211: Calculus III covers the calculus of functions of several variables, which includes partial derivatives, multiple integration, and vector calculus, along with their applications.",
+      "summary": "MAT 211: Calculus III covers the calculus of functions of several variables, including partial derivatives, multiple integration, vector calculus, and their applications, and requires MAT 102: Calculus II as a prerequisite.",
       "questions": [
         "What topics are covered in MAT 211: Calculus III?",
-        "What are the prerequisites for MAT 211: Calculus III?"
+        "What is the prerequisite for MAT 211: Calculus III?"
       ],
       "keywords": [
         "Calculus of functions of several variables",
@@ -375,11 +272,14 @@
         "MAT 102: Calculus II"
       ],
       "related_words": [
-        "multivariable calculus",
-        "partial differentiation",
+        "calculus",
+        "functions",
+        "variables",
+        "derivatives",
         "integration",
-        "vector analysis",
-        "calculus II"
+        "vector",
+        "applications",
+        "prerequisites"
       ],
       "dropped_keywords": []
     }
@@ -400,149 +300,34 @@
       }
     ],
     "enrichment": {
-      "summary": "MAT 220: Linear Algebra II covers advanced topics in linear algebra such as inner product spaces, diagonalization, and Jordan forms, with applications to differential equations and data science. Students must have completed Linear Algebra I before enrolling.",
+      "summary": "MAT 220: Linear Algebra II covers advanced topics in linear algebra such as inner product spaces, diagonalization, Jordan forms, and their applications to differential equations and data science. Students need to have completed Linear Algebra I before enrolling.",
       "questions": [
-        "What are the main topics covered in MAT 220: Linear Algebra II?",
-        "What are the prerequisites for enrolling in MAT 220: Linear Algebra II?",
-        "What are some of the applications of the topics covered in MAT 220: Linear Algebra II?"
+        "What topics are covered in Linear Algebra II?",
+        "What are the prerequisites for taking Linear Algebra II?",
+        "How does Linear Algebra II apply to differential equations and data science?"
       ],
       "keywords": [
-        "A",
-        "d",
-        "v",
-        "a",
-        "n",
-        "c",
-        "e",
-        "d",
-        " ",
-        "t",
-        "o",
-        "p",
-        "i",
-        "c",
-        "s",
-        ",",
-        " ",
-        "i",
-        "n",
-        "n",
-        "e",
-        "r",
-        " ",
-        "p",
-        "r",
-        "o",
-        "d",
-        "u",
-        "c",
-        "t",
-        " ",
-        "s",
-        "p",
-        "a",
-        "c",
-        "e",
-        "s",
-        ",",
-        " ",
-        "d",
-        "i",
-        "a",
-        "g",
-        "o",
-        "n",
-        "a",
-        "l",
-        "i",
-        "z",
-        "a",
-        "t",
-        "i",
-        "o",
-        "n",
-        ",",
-        " ",
-        "J",
-        "o",
-        "r",
-        "d",
-        "a",
-        "n",
-        " ",
-        "f",
-        "o",
-        "r",
-        "m",
-        "s",
-        ",",
-        " ",
-        "d",
-        "i",
-        "f",
-        "f",
-        "e",
-        "r",
-        "e",
-        "n",
-        "t",
-        "i",
-        "a",
-        "l",
-        " ",
-        "e",
-        "q",
-        "u",
-        "a",
-        "t",
-        "i",
-        "o",
-        "n",
-        "s",
-        ",",
-        " ",
-        "d",
-        "a",
-        "t",
-        "a",
-        " ",
-        "s",
-        "c",
-        "i",
-        "e",
-        "n",
-        "c",
-        "e",
-        ",",
-        " ",
-        "M",
-        "A",
-        "T",
-        " ",
-        "1",
-        "2",
-        "0",
-        ":",
-        " ",
-        "L",
-        "i",
-        "n",
-        "e",
-        "a",
-        "r",
-        " ",
-        "A",
-        "l",
-        "g",
-        "e",
-        "b",
-        "r",
-        "a",
-        " ",
-        "I"
+        "Advanced topics",
+        "inner product spaces",
+        "diagonalization",
+        "Jordan forms",
+        "differential equations",
+        "data science",
+        "MAT 120"
       ],
-      "related_words": "linear algebra, advanced mathematics, differential equations, data analysis",
-      "dropped_keywords": []
+      "related_words": [
+        "linear algebra",
+        "advanced",
+        "inner product",
+        "diagonalization",
+        "Jordan",
+        "differential equations",
+        "data science",
+        "prerequisites"
+      ],
+      "dropped_keywords": [
+        "Linear Algebra II"
+      ]
     }
   },
   {
@@ -561,27 +346,25 @@
       }
     ],
     "enrichment": {
-      "summary": "MAT 225: Introduction to Mathematical Proof is a 3-credit course that teaches students the principles of rigorous mathematical reasoning and various proof methods such as direct, contrapositive, contradiction, and induction. It is essential for transitioning to more advanced mathematics courses.",
+      "summary": "MAT 225 is a course that teaches students about rigorous mathematical reasoning and various proof methods, preparing them for advanced mathematics.",
       "questions": [
         "What are the main proof methods covered in MAT 225?",
-        "Why is MAT 225 important for students transitioning to higher mathematics?",
-        "How many credits is the MAT 225 course worth?",
-        "What is the prerequisite for enrolling in MAT 225?",
-        "What topics are included in the description of MAT 225?"
+        "Why is MAT 225 important for transitioning to higher mathematics?",
+        "What is the prerequisite for taking MAT 225?"
       ],
       "keywords": [
         "principles of rigorous mathematical reasoning",
         "proof methods",
-        "direct, contrapositive, contradiction, and induction",
-        "transition to higher mathematics",
+        "direct",
+        "contrapositive",
+        "induction",
         "MAT 130: Discrete Mathematics"
       ],
       "related_words": [
-        "proof techniques",
-        "mathematical logic",
-        "discrete math",
-        "higher-level math courses",
-        "mathematical induction"
+        "proof methods",
+        "discrete mathematics",
+        "mathematical reasoning",
+        "induction"
       ],
       "dropped_keywords": []
     }
@@ -622,7 +405,8 @@
         "statistics",
         "calculus",
         "random variables",
-        "distributions"
+        "functions",
+        "inference"
       ],
       "dropped_keywords": []
     }
@@ -646,28 +430,23 @@
       "summary": "MAT 250: Differential Equations is a 3-credit course that covers first and second order differential equations, systems of equations, qualitative analysis, and their applications in various scientific fields.",
       "questions": [
         "What topics are covered in MAT 250: Differential Equations?",
-        "What are the prerequisites for enrolling in MAT 250: Differential Equations?"
+        "What are the prerequisites for MAT 250: Differential Equations?"
       ],
       "keywords": [
-        "Differential Equations",
-        "First and second order differential equations",
-        "Systems of equations",
-        "Qualitative analysis",
-        "Social sciences"
+        "first and second order differential equations",
+        "systems of equations",
+        "qualitative analysis",
+        "physical",
+        "biological",
+        "social sciences",
+        "MAT 102: Calculus II"
       ],
       "related_words": [
         "differential equations",
-        "calculus",
         "applications",
-        "qualitative analysis",
-        "physical sciences",
-        "biological sciences",
-        "social sciences"
+        "prerequisites"
       ],
-      "dropped_keywords": [
-        "Physical sciences",
-        "Biological sciences"
-      ]
+      "dropped_keywords": []
     }
   },
   {
@@ -686,195 +465,35 @@
       }
     ],
     "enrichment": {
-      "summary": "MAT 305: Abstract Algebra I covers the basics of group theory, including cyclic and permutation groups, subgroups, quotient groups, and homomorphisms, with applications in symmetry and cryptography. Students must have completed MAT 225: Introduction to Mathematical Proof.",
+      "summary": "MAT 305: Abstract Algebra I covers the basics of group theory, such as cyclic and permutation groups, and includes applications in symmetry and cryptography. Students need to have completed MAT 225: Introduction to Mathematical Proof before taking this course.",
       "questions": [
         "What topics are covered in MAT 305: Abstract Algebra I?",
         "What are the prerequisites for MAT 305: Abstract Algebra I?",
-        "What are some applications of the concepts taught in MAT 305: Abstract Algebra I?"
+        "What are some applications of the material covered in MAT 305: Abstract Algebra I?"
       ],
       "keywords": [
-        "A",
-        "b",
-        "s",
-        "t",
-        "r",
-        "a",
-        "c",
-        "t",
-        " ",
-        "A",
-        "l",
-        "g",
-        "e",
-        "b",
-        "r",
-        "a",
-        " ",
-        "I",
-        ",",
-        " ",
-        "g",
-        "r",
-        "o",
-        "u",
-        "p",
-        " ",
-        "t",
-        "h",
-        "e",
-        "o",
-        "r",
-        "y",
-        ",",
-        " ",
-        "c",
-        "y",
-        "c",
-        "l",
-        "i",
-        "c",
-        " ",
-        "g",
-        "r",
-        "o",
-        "u",
-        "p",
-        "s",
-        ",",
-        " ",
-        "p",
-        "e",
-        "r",
-        "m",
-        "u",
-        "t",
-        "a",
-        "t",
-        "i",
-        "o",
-        "n",
-        " ",
-        "g",
-        "r",
-        "o",
-        "u",
-        "p",
-        "s",
-        ",",
-        " ",
-        "s",
-        "u",
-        "b",
-        "g",
-        "r",
-        "o",
-        "u",
-        "p",
-        "s",
-        ",",
-        " ",
-        "q",
-        "u",
-        "o",
-        "t",
-        "i",
-        "e",
-        "n",
-        "t",
-        " ",
-        "g",
-        "r",
-        "o",
-        "u",
-        "p",
-        "s",
-        ",",
-        " ",
-        "h",
-        "o",
-        "m",
-        "o",
-        "m",
-        "o",
-        "r",
-        "p",
-        "h",
-        "i",
-        "s",
-        "m",
-        "s",
-        ",",
-        " ",
-        "s",
-        "y",
-        "m",
-        "m",
-        "e",
-        "t",
-        "r",
-        "y",
-        ",",
-        " ",
-        "c",
-        "r",
-        "y",
-        "p",
-        "t",
-        "o",
-        "g",
-        "r",
-        "a",
-        "p",
-        "h",
-        "y",
-        ",",
-        " ",
-        "M",
-        "A",
-        "T",
-        " ",
-        "2",
-        "2",
-        "5",
-        ",",
-        " ",
-        "I",
-        "n",
-        "t",
-        "r",
-        "o",
-        "d",
-        "u",
-        "c",
-        "t",
-        "i",
-        "o",
-        "n",
-        " ",
-        "t",
-        "o",
-        " ",
-        "M",
-        "a",
-        "t",
-        "h",
-        "e",
-        "m",
-        "a",
-        "t",
-        "i",
-        "c",
-        "a",
-        "l",
-        " ",
-        "P",
-        "r",
-        "o",
-        "o",
-        "f"
+        "group theory",
+        "cyclic groups",
+        "permutation groups",
+        "subgroups",
+        "quotient groups",
+        "homomorphisms",
+        "symmetry",
+        "cryptography"
       ],
-      "related_words": "group theory, algebra, proofs, symmetry, cryptography",
-      "dropped_keywords": []
+      "related_words": [
+        "group theory",
+        "cyclic groups",
+        "permutation groups",
+        "subgroups",
+        "quotient groups",
+        "homomorphisms",
+        "symmetry",
+        "cryptography"
+      ],
+      "dropped_keywords": [
+        "Abstract Algebra I"
+      ]
     }
   },
   {
@@ -893,14 +512,13 @@
       }
     ],
     "enrichment": {
-      "summary": "MAT 310: Real Analysis I is a 3-credit course that rigorously develops concepts like real numbers, sequences, series, limits, continuity, and differentiability, emphasizing precise definitions and logical reasoning. Students must have completed Calculus II and Introduction to Mathematical Proof before enrolling.",
+      "summary": "MAT 310: Real Analysis I covers the rigorous development of real numbers, sequences, series, limits, continuity, and differentiability, emphasizing precise definitions and logical reasoning. Students need to have completed Calculus II and Introduction to Mathematical Proof before taking this course.",
       "questions": [
         "What topics are covered in MAT 310: Real Analysis I?",
-        "What are the prerequisites for MAT 310: Real Analysis I?",
-        "How does MAT 310 focus on precise definitions and logic?"
+        "What are the prerequisites for MAT 310: Real Analysis I?"
       ],
       "keywords": [
-        "rigorous development",
+        "Rigorous development",
         "real numbers",
         "sequences",
         "series",
@@ -908,16 +526,20 @@
         "continuity",
         "differentiability",
         "precise definitions",
-        "logic",
-        "MAT 102: Calculus II",
-        "MAT 225: Introduction to Mathematical Proof"
+        "logic"
       ],
       "related_words": [
-        "calculus",
-        "proof",
-        "mathematical analysis",
-        "real number theory",
-        "limits and continuity"
+        "rigorous",
+        "development",
+        "real",
+        "numbers",
+        "sequences",
+        "series",
+        "limits",
+        "continuity",
+        "differentiability",
+        "definitions",
+        "logic"
       ],
       "dropped_keywords": []
     }
@@ -938,10 +560,10 @@
       }
     ],
     "enrichment": {
-      "summary": "MAT 325: Combinatorics covers counting principles, permutations, combinations, inclusion-exclusion, recurrence relations, generating functions, and basic graph theory. It requires MAT 130: Discrete Mathematics as a prerequisite.",
+      "summary": "MAT 325: Combinatorics covers counting principles, permutations, combinations, inclusion-exclusion, recurrence relations, generating functions, and basic graph theory, with a prerequisite of MAT 130: Discrete Mathematics.",
       "questions": [
-        "What topics are covered in MAT 325: Combinatorics?",
-        "What is the prerequisite for MAT 325: Combinatorics?"
+        "What topics are covered in MAT 325?",
+        "What is the prerequisite for MAT 325?"
       ],
       "keywords": [
         "Counting principles",
@@ -951,14 +573,19 @@
         "recurrence relations",
         "generating functions",
         "basic graph theory",
-        "MAT 130: Discrete Mathematics"
+        "MAT 130"
       ],
       "related_words": [
         "counting",
-        "discrete math",
+        "permutations",
+        "combinations",
+        "inclusion",
+        "exclusion",
+        "recurrence",
+        "relations",
+        "functions",
         "graph theory",
-        "permutations and combinations",
-        "recurrence"
+        "discrete mathematics"
       ],
       "dropped_keywords": []
     }
@@ -979,10 +606,10 @@
       }
     ],
     "enrichment": {
-      "summary": "MAT 340: Probability and Statistics II covers advanced topics in probability distributions, limit theorems, statistical estimation, confidence intervals, hypothesis testing, and regression analysis. It requires completion of MAT 240: Probability and Statistics I as a prerequisite.",
+      "summary": "MAT 340: Probability and Statistics II covers advanced topics in probability distributions, limit theorems, statistical estimation, confidence intervals, hypothesis testing, and regression analysis.",
       "questions": [
         "What topics are covered in MAT 340: Probability and Statistics II?",
-        "What is the prerequisite for enrolling in MAT 340: Probability and Statistics II?"
+        "What are the prerequisites for MAT 340: Probability and Statistics II?"
       ],
       "keywords": [
         "Advanced probability distributions",
@@ -991,14 +618,18 @@
         "confidence intervals",
         "hypothesis testing",
         "regression analysis",
-        "MAT 240: Probability and Statistics I"
+        "MAT 240",
+        "Probability and Statistics I"
       ],
       "related_words": [
-        "probability theory",
-        "statistical inference",
-        "data analysis",
-        "mathematical statistics",
-        "stochastic processes"
+        "probability",
+        "distributions",
+        "limit",
+        "theorems",
+        "estimation",
+        "intervals",
+        "testing",
+        "analysis"
       ],
       "dropped_keywords": []
     }
@@ -1019,160 +650,33 @@
       }
     ],
     "enrichment": {
-      "summary": "MAT 360: Mathematical Modeling is a 3-credit course where students construct and analyze both deterministic and stochastic models for problems in natural and social sciences, using techniques like dimensional analysis and simulation. Students must have completed Calculus III and Differential Equations before enrolling.",
+      "summary": "MAT 360: Mathematical Modeling is a course that involves constructing and analyzing both deterministic and stochastic models for issues in natural and social sciences, with techniques like dimensional analysis and simulation.",
       "questions": [
         "What are the prerequisites for MAT 360: Mathematical Modeling?",
-        "What types of models do students learn to construct and analyze in MAT 360: Mathematical Modeling?",
-        "How are deterministic and stochastic models used in MAT 360: Mathematical Modeling?"
+        "What does the course MAT 360: Mathematical Modeling cover?"
       ],
       "keywords": [
-        "M",
-        "A",
-        "T",
-        " ",
-        "3",
-        "0",
-        ",",
-        " ",
-        "M",
-        "a",
-        "t",
-        "h",
-        "e",
-        "m",
-        "a",
-        "t",
-        "i",
-        "c",
-        "a",
-        "l",
-        " ",
-        "M",
-        "o",
-        "d",
-        "e",
-        "l",
-        "i",
-        "n",
-        "g",
-        ",",
-        " ",
-        "d",
-        "e",
-        "t",
-        "e",
-        "r",
-        "m",
-        "i",
-        "n",
-        "i",
-        "s",
-        "t",
-        "i",
-        "c",
-        " ",
-        "m",
-        "o",
-        "d",
-        "e",
-        "l",
-        "s",
-        ",",
-        " ",
-        "s",
-        "t",
-        "o",
-        "c",
-        "h",
-        "a",
-        "s",
-        "t",
-        "i",
-        "c",
-        " ",
-        "m",
-        "o",
-        "d",
-        "e",
-        "l",
-        "s",
-        ",",
-        " ",
-        "d",
-        "i",
-        "m",
-        "e",
-        "n",
-        "s",
-        "i",
-        "o",
-        "n",
-        "a",
-        "l",
-        " ",
-        "a",
-        "n",
-        "a",
-        "l",
-        "y",
-        "s",
-        "i",
-        "s",
-        ",",
-        " ",
-        "s",
-        "i",
-        "m",
-        "u",
-        "l",
-        "a",
-        "t",
-        "i",
-        "o",
-        "n",
-        ",",
-        " ",
-        "C",
-        "a",
-        "l",
-        "c",
-        "u",
-        "l",
-        "u",
-        "s",
-        " ",
-        "I",
-        "I",
-        "I",
-        ",",
-        " ",
-        "D",
-        "i",
-        "f",
-        "f",
-        "e",
-        "r",
-        "e",
-        "n",
-        "t",
-        "i",
-        "a",
-        "l",
-        " ",
-        "E",
-        "q",
-        "u",
-        "a",
-        "t",
-        "i",
-        "o",
-        "n",
-        "s"
+        "Construction",
+        "analysis",
+        "deterministic",
+        "stochastic",
+        "models",
+        "natural",
+        "social sciences",
+        "dimensional analysis",
+        "simulation"
       ],
-      "related_words": "models, analysis, natural sciences, social sciences, mathematical techniques",
-      "dropped_keywords": [
-        "6"
-      ]
+      "related_words": [
+        "models",
+        "analysis",
+        "deterministic",
+        "stochastic",
+        "dimensional analysis",
+        "simulation",
+        "natural sciences",
+        "social sciences"
+      ],
+      "dropped_keywords": []
     }
   },
   {
@@ -1191,10 +695,10 @@
       }
     ],
     "enrichment": {
-      "summary": "MAT 370: Numerical Analysis covers numerical methods for solving equations, interpolation, numerical integration and differentiation, and their applications in computational mathematics. Students need to have completed Calculus III and Linear Algebra II as prerequisites.",
+      "summary": "MAT 370: Numerical Analysis covers numerical methods for solving equations, interpolation, numerical integration and differentiation, and their applications in computational mathematics. Students need to have completed Calculus III and Linear Algebra II before taking this course.",
       "questions": [
         "What topics are covered in MAT 370: Numerical Analysis?",
-        "What are the prerequisites for enrolling in MAT 370: Numerical Analysis?"
+        "What are the prerequisites for MAT 370: Numerical Analysis?"
       ],
       "keywords": [
         "Numerical methods",
@@ -1202,6 +706,7 @@
         "interpolation",
         "numerical integration",
         "differentiation",
+        "applications",
         "computational mathematics",
         "MAT 211: Calculus III",
         "MAT 220: Linear Algebra II"
@@ -1212,9 +717,9 @@
         "interpolation",
         "integration",
         "differentiation",
-        "mathematical computation",
-        "linear algebra",
-        "calculus"
+        "computational mathematics",
+        "Calculus III",
+        "Linear Algebra II"
       ],
       "dropped_keywords": []
     }
@@ -1235,33 +740,28 @@
       }
     ],
     "enrichment": {
-      "summary": "MAT 398 is a 1-credit course where students present and discuss current topics and research in mathematics, focusing on improving communication and critical thinking skills. Students must be at the junior level in the Mathematics program to enroll.",
+      "summary": "MAT 398 is a 1-credit course where students present and discuss current topics and research in mathematics, focusing on improving communication and critical thinking skills.",
       "questions": [
         "What is the credit value of MAT 398?",
-        "What topics do students present and discuss in MAT 398?",
-        "What are the main goals of the MAT 398 course?",
-        "Who can take MAT 398?",
-        "What skills are emphasized in MAT 398?"
+        "What does the course MAT 398 involve?",
+        "What are the prerequisites for enrolling in MAT 398?"
       ],
       "keywords": [
-        "credits",
-        "1",
-        "student presentations",
+        "Credits: 1",
+        "Student presentations",
         "current topics",
         "research in mathematics",
         "communication skills",
-        "critical thinking",
-        "junior standing",
-        "Mathematics"
+        "critical thinking"
       ],
       "related_words": [
         "presentations",
         "discussions",
-        "mathematics topics",
+        "topics",
+        "research",
+        "mathematics",
         "communication",
-        "critical thinking",
-        "junior level",
-        "mathematics program"
+        "thinking"
       ],
       "dropped_keywords": []
     }
@@ -1282,27 +782,26 @@
       }
     ],
     "enrichment": {
-      "summary": "MAT 410: Abstract Algebra II is a 3-credit course that delves into the study of rings and fields, covering polynomial rings, field extensions, Galois theory, and their applications in coding theory. Students must have completed Abstract Algebra I before enrolling.",
+      "summary": "MAT 410: Abstract Algebra II is a course that delves into the study of rings and fields, covering polynomial rings, field extensions, Galois theory, and their applications in coding theory. It requires MAT 305: Abstract Algebra I as a prerequisite.",
       "questions": [
         "What topics are covered in MAT 410: Abstract Algebra II?",
-        "What are the prerequisites for MAT 410: Abstract Algebra II?",
-        "How many credits is MAT 410: Abstract Algebra II worth?",
-        "What are the applications of the topics studied in MAT 410: Abstract Algebra II?"
+        "What is the prerequisite for MAT 410: Abstract Algebra II?"
       ],
       "keywords": [
-        "rings and fields",
+        "rings",
+        "fields",
         "polynomial rings",
         "field extensions",
         "Galois theory",
-        "coding theory"
+        "coding theory",
+        "MAT 305"
       ],
       "related_words": [
         "algebra",
-        "mathematics",
-        "fields",
-        "rings",
         "theory",
-        "coding"
+        "applications",
+        "coding",
+        "extensions"
       ],
       "dropped_keywords": [
         "Abstract Algebra II"
@@ -1325,24 +824,25 @@
       }
     ],
     "enrichment": {
-      "summary": "MAT 420: Real Analysis II covers metric spaces, sequences and series of functions, uniform convergence, and introduces measure theory. It requires MAT 310: Real Analysis I as a prerequisite.",
+      "summary": "MAT 420: Real Analysis II covers metric spaces, sequences and series of functions, uniform convergence, and introduces measure theory.",
       "questions": [
         "What topics are covered in MAT 420: Real Analysis II?",
-        "What is the prerequisite for MAT 420: Real Analysis II?"
+        "What are the prerequisites for MAT 420: Real Analysis II?"
       ],
       "keywords": [
         "Metric spaces",
         "sequences and series of functions",
         "uniform convergence",
-        "measure theory",
+        "introduction to measure theory",
         "MAT 310: Real Analysis I"
       ],
       "related_words": [
-        "real analysis",
-        "convergence",
+        "metric spaces",
+        "sequences",
         "functions",
-        "spaces",
-        "theory"
+        "convergence",
+        "measure theory",
+        "Real Analysis I"
       ],
       "dropped_keywords": []
     }
@@ -1363,10 +863,10 @@
       }
     ],
     "enrichment": {
-      "summary": "MAT 431: Topology covers fundamental concepts in general topology such as open and closed sets, continuity, compactness, connectedness, and fundamental groups. It requires prerequisites in Real Analysis I and Introduction to Mathematical Proof.",
+      "summary": "MAT 431: Topology covers basic concepts of general topology, such as open and closed sets, continuity, compactness, connectedness, and fundamental groups. It requires prerequisites of MAT 310: Real Analysis I and MAT 225: Introduction to Mathematical Proof.",
       "questions": [
-        "What are the main topics covered in MAT 431: Topology?",
-        "What are the prerequisites for enrolling in MAT 431: Topology?"
+        "What are the prerequisites for MAT 431: Topology?",
+        "What topics are covered in MAT 431: Topology?"
       ],
       "keywords": [
         "Basic concepts",
@@ -1381,11 +881,13 @@
       ],
       "related_words": [
         "topology",
-        "set theory",
+        "open",
+        "closed",
+        "sets",
         "continuity",
-        "proof methods",
-        "real analysis",
-        "mathematical proof"
+        "compactness",
+        "connectedness",
+        "fundamental groups"
       ],
       "dropped_keywords": []
     }
@@ -1406,10 +908,10 @@
       }
     ],
     "enrichment": {
-      "summary": "MAT 445: Stochastic Processes covers topics such as Markov chains, Poisson processes, Brownian motion, and martingales, with applications in finance and queueing theory.",
+      "summary": "MAT 445: Stochastic Processes covers Markov chains, Poisson processes, Brownian motion, and martingales, with applications in finance and queueing theory.",
       "questions": [
         "What topics are covered in MAT 445: Stochastic Processes?",
-        "What are the prerequisites for enrolling in MAT 445: Stochastic Processes?"
+        "What are the prerequisites for MAT 445: Stochastic Processes?"
       ],
       "keywords": [
         "Markov chains",
@@ -1417,14 +919,17 @@
         "Brownian motion",
         "martingales",
         "finance",
-        "queueing theory"
+        "queueing theory",
+        "MAT 340",
+        "Probability and Statistics II"
       ],
       "related_words": [
         "stochastic",
+        "processes",
         "probability",
         "statistics",
-        "processes",
-        "applied mathematics"
+        "finance",
+        "queueing"
       ],
       "dropped_keywords": []
     }
@@ -1447,28 +952,31 @@
     "enrichment": {
       "summary": "MAT 450: Data Mining and Statistical Learning covers algorithms and theories related to data mining, including supervised and unsupervised learning, clustering, classification, and validation methods.",
       "questions": [
-        "What topics are covered in MAT 450: Data Mining and Statistical Learning?",
-        "What are the prerequisites for enrolling in MAT 450: Data Mining and Statistical Learning?"
+        "What topics are covered in MAT 450?",
+        "What are the prerequisites for MAT 450?"
       ],
       "keywords": [
-        "algorithms",
+        "Algorithms",
         "theory",
         "data mining",
-        "supervised learning",
-        "unsupervised learning",
+        "supervised and unsupervised learning",
         "clustering",
         "classification",
         "validation methods",
-        "MAT 340: Probability and Statistics II",
-        "MAT 110: Introduction to Data Science"
+        "MAT 340",
+        "Probability and Statistics II",
+        "MAT 110",
+        "Introduction to Data Science"
       ],
       "related_words": [
-        "data analysis",
-        "machine learning",
-        "statistics",
-        "data science",
-        "learning algorithms",
-        "statistical methods"
+        "data mining",
+        "learning",
+        "clustering",
+        "classification",
+        "validation",
+        "methods",
+        "prerequisites",
+        "statistics"
       ],
       "dropped_keywords": []
     }
@@ -1492,10 +1000,8 @@
       "summary": "MAT 480 is a 2-credit seminar where students work on real-world modeling projects with faculty guidance, developing proposals and presenting solutions.",
       "questions": [
         "What does the MAT 480 course involve?",
-        "How many credits is the MAT 480 course worth?",
-        "Who can take the MAT 480 course?",
-        "What kind of projects do students work on in MAT 480?",
-        "What are the requirements for taking MAT 480?"
+        "How many credits is the MAT 480 course?",
+        "Who can take the MAT 480 course?"
       ],
       "keywords": [
         "Collaborative research experience",
@@ -1503,16 +1009,18 @@
         "faculty mentorship",
         "proposal development",
         "solution presentation",
-        "senior standing in Mathematics",
+        "Senior standing in Mathematics",
         "instructor approval"
       ],
       "related_words": [
+        "collaborative",
+        "research",
         "modeling",
         "projects",
+        "faculty",
         "mentorship",
-        "presentation",
-        "research",
-        "mathematics"
+        "proposal",
+        "presentation"
       ],
       "dropped_keywords": []
     }
@@ -1537,22 +1045,21 @@
       }
     ],
     "enrichment": {
-      "summary": "The M.Sc. in Mathematics at Cendara University offers three specializations: Algebra, Combinatorics, and Mathematical Modeling.",
+      "summary": "The M.Sc. in Mathematics at Cendara University offers specializations in Algebra, Combinatorics, and Mathematical Modeling.",
       "questions": [
-        "What are the specializations available for the M.Sc. in Mathematics program at Cendara University?",
-        "How many specializations are there for the M.Sc. in Mathematics program at Cendara University?"
+        "What are the specializations available for the M.Sc. in Mathematics at Cendara University?",
+        "How many specializations are there for the M.Sc. in Mathematics at Cendara University?"
       ],
       "keywords": [
-        "specializations",
         "Algebra",
         "Combinatorics",
         "Mathematical Modeling"
       ],
       "related_words": [
-        "specialization",
-        "mathematics",
-        "degree",
-        "program"
+        "specializations",
+        "M.Sc.",
+        "Mathematics",
+        "Cendara University"
       ],
       "dropped_keywords": []
     }
@@ -1573,33 +1080,27 @@
       }
     ],
     "enrichment": {
-      "summary": "MAT 501: Graduate Algebra is a 4-credit course that covers group theory, ring theory, and module theory, focusing on structural theorems and modern algebraic techniques. Students need to have completed MAT 410: Abstract Algebra II or an equivalent course as a prerequisite.",
+      "summary": "MAT 501: Graduate Algebra is a 4-credit course that covers group theory, ring theory, and module theory, focusing on structural theorems and modern algebraic techniques. Students need to have completed MAT 410: Abstract Algebra II or an equivalent course.",
       "questions": [
         "What are the main topics covered in MAT 501: Graduate Algebra?",
-        "What is the credit value of MAT 501: Graduate Algebra?",
-        "What is the emphasis of the course in MAT 501: Graduate Algebra?",
-        "What are the prerequisites for enrolling in MAT 501: Graduate Algebra?"
+        "What is the prerequisite for enrolling in MAT 501: Graduate Algebra?"
       ],
       "keywords": [
-        "credits",
-        "4",
-        "comprehensive study",
+        "Credits: 4",
+        "Comprehensive study",
         "group theory",
         "ring theory",
         "module theory",
         "structural theorems",
         "modern algebraic techniques",
-        "prerequisites",
-        "MAT 410: Abstract Algebra II"
+        "prerequisites"
       ],
       "related_words": [
         "algebra",
-        "abstract algebra",
-        "theoretical mathematics",
-        "structural theorems",
-        "ring theory",
-        "module theory",
-        "group theory"
+        "theory",
+        "techniques",
+        "abstract",
+        "equivalent"
       ],
       "dropped_keywords": []
     }
@@ -1620,10 +1121,10 @@
       }
     ],
     "enrichment": {
-      "summary": "MAT 510: Graduate Analysis covers Lebesgue integration, convergence theorems, function spaces, and Hilbert spaces, with applications to mathematical modeling. Students need to have completed MAT 420: Real Analysis II or an equivalent course as a prerequisite.",
+      "summary": "MAT 510: Graduate Analysis covers Lebesgue integration, convergence theorems, function spaces, and Hilbert spaces, with applications to mathematical modeling. Students need to have completed MAT 420: Real Analysis II or an equivalent course.",
       "questions": [
         "What topics are covered in MAT 510: Graduate Analysis?",
-        "What is the prerequisite for enrolling in MAT 510: Graduate Analysis?"
+        "What are the prerequisites for MAT 510: Graduate Analysis?"
       ],
       "keywords": [
         "Lebesgue integration",
@@ -1637,7 +1138,7 @@
         "integration",
         "convergence",
         "spaces",
-        "analysis",
+        "Hilbert",
         "modeling"
       ],
       "dropped_keywords": []
@@ -1659,14 +1160,13 @@
       }
     ],
     "enrichment": {
-      "summary": "MAT 525: Algebraic Combinatorics covers topics such as enumeration, graph theory, designs, and coding theory, with a focus on their connections to algebraic structures. Students need to have completed MAT 325: Combinatorics and MAT 305: Abstract Algebra I to enroll in this course.",
+      "summary": "MAT 525: Algebraic Combinatorics covers topics like enumeration, graph theory, designs, and coding theory, linking them to algebraic structures. Students need to have completed MAT 325: Combinatorics and MAT 305: Abstract Algebra I to enroll.",
       "questions": [
         "What topics are covered in MAT 525: Algebraic Combinatorics?",
-        "How do algebraic structures relate to the topics covered in MAT 525: Algebraic Combinatorics?",
-        "What are the prerequisites for enrolling in MAT 525: Algebraic Combinatorics?"
+        "What are the prerequisites for MAT 525: Algebraic Combinatorics?"
       ],
       "keywords": [
-        "enumeration",
+        "Topics in enumeration",
         "graph theory",
         "designs",
         "coding theory",
@@ -1675,11 +1175,13 @@
         "MAT 305: Abstract Algebra I"
       ],
       "related_words": [
-        "combinatorics",
-        "algebra",
+        "enumeration",
         "graph theory",
-        "coding",
-        "structures"
+        "designs",
+        "coding theory",
+        "algebraic structures",
+        "combinatorics",
+        "abstract algebra"
       ],
       "dropped_keywords": []
     }
@@ -1700,26 +1202,24 @@
       }
     ],
     "enrichment": {
-      "summary": "MAT 540: Advanced Probability and Stochastic Processes covers measure-theoretic foundations of probability, advanced stochastic processes, and martingales, with applications in finance and biology.",
+      "summary": "MAT 540 covers measure-theoretic foundations of probability, advanced stochastic processes, martingales, and their applications in finance and biology.",
       "questions": [
-        "What topics are covered in MAT 540?",
         "What are the prerequisites for MAT 540?",
-        "What are some applications of the material covered in MAT 540?"
+        "What topics are covered in MAT 540?"
       ],
       "keywords": [
-        "measure-theoretic foundations",
-        "probability",
-        "stochastic processes",
+        "Measure-theoretic foundations",
+        "advanced stochastic processes",
         "martingales",
         "finance",
         "biology"
       ],
       "related_words": [
-        "probability theory",
-        "stochastic analysis",
-        "financial mathematics",
-        "biostatistics",
-        "advanced statistics"
+        "stochastic",
+        "processes",
+        "probability",
+        "finance",
+        "biology"
       ],
       "dropped_keywords": []
     }
@@ -1740,25 +1240,28 @@
       }
     ],
     "enrichment": {
-      "summary": "MAT 561 is a 3-credit course that focuses on developing and analyzing mathematical models for complex real-world systems, incorporating simulation techniques and linking them to both industrial and academic research. Students need to have completed MAT 360: Mathematical Modeling or obtain instructor approval.",
+      "summary": "MAT 561 is a 3-credit course that focuses on developing and analyzing mathematical models for complex real-world systems, using simulation techniques and connecting to both industrial and academic research. Students need to have completed MAT 360: Mathematical Modeling or obtain instructor approval.",
       "questions": [
         "What is the focus of MAT 561?",
         "What are the prerequisites for MAT 561?",
-        "How does MAT 561 connect to industrial and academic research?"
+        "How many credits is MAT 561 worth?"
       ],
       "keywords": [
         "Development and analysis",
         "Mathematical models",
         "Complex real-world systems",
         "Simulation techniques",
-        "Industrial and academic research"
+        "Industrial and academic research",
+        "MAT 360: Mathematical Modeling",
+        "Instructor approval"
       ],
       "related_words": [
-        "mathematical modeling",
+        "models",
+        "real-world",
         "simulation",
         "research",
-        "real-world systems",
-        "academic"
+        "instructor",
+        "approval"
       ],
       "dropped_keywords": []
     }
@@ -1779,30 +1282,30 @@
       }
     ],
     "enrichment": {
-      "summary": "MAT 599 is a 6-credit course requiring original research under faculty supervision, leading to a written thesis and oral defense. Students must have completed 24 graduate credits and receive a faculty advisor's recommendation.",
+      "summary": "MAT 599 is a 6-credit course requiring original research under faculty supervision, leading to a written thesis and oral defense. Students must have completed 24 graduate credits and have their advisor's recommendation.",
       "questions": [
         "What is the credit value of MAT 599?",
         "What does the course require students to do?",
         "What are the prerequisites for enrolling in MAT 599?"
       ],
       "keywords": [
-        "original research project",
+        "6",
+        "Original research project",
         "faculty supervision",
         "written thesis",
         "oral defense",
         "24 graduate credits",
-        "faculty advisor"
+        "recommendation of faculty advisor"
       ],
       "related_words": [
-        "research project",
+        "research",
         "thesis",
-        "oral examination",
-        "graduate credits",
-        "academic advisor"
+        "defense",
+        "credits",
+        "supervision",
+        "advisor"
       ],
-      "dropped_keywords": [
-        "6 credits"
-      ]
+      "dropped_keywords": []
     }
   },
   {
@@ -1821,31 +1324,32 @@
       }
     ],
     "enrichment": {
-      "summary": "The chunk provides information about course availability, prerequisite flexibility, and contact details for course selection and pathway inquiries.",
+      "summary": "The chunk provides information about course availability, prerequisite flexibility, and contact details for course selection and program pathways at Cendara University's Department of Mathematics and Statistics.",
       "questions": [
-        "What should students do if they want to know which courses are being offered in a specific semester?",
-        "Can prerequisites for courses be waived, and under what conditions?",
+        "What should students do if they want to know which courses are offered in a specific semester?",
+        "Under what conditions can prerequisites for a course be waived?",
         "Who should students contact for assistance with course selection and program pathways?"
       ],
       "keywords": [
-        "courses",
-        "offered",
-        "current timetable",
-        "prerequisites",
-        "waived",
+        "Not all courses are offered every semester",
+        "check current timetable",
+        "prerequisites may be waived",
         "instructor approval",
-        "course selection",
-        "program pathways",
-        "contact",
-        "Department of Mathematics and Statistics",
-        "Cendara University"
+        "contact the Department of Mathematics and Statistics",
+        "Cendara University",
+        "mathstat@cendara.edu"
       ],
       "related_words": [
+        "courses",
+        "semester",
         "timetable",
-        "registration",
-        "academic advising",
-        "degree requirements",
-        "course offerings"
+        "prerequisites",
+        "waived",
+        "instructor",
+        "contact",
+        "Department of Mathematics and Statistics",
+        "Cendara University",
+        "email"
       ],
       "dropped_keywords": []
     }

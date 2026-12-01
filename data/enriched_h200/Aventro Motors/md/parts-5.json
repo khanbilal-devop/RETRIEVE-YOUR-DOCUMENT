@@ -15,10 +15,11 @@
       }
     ],
     "enrichment": {
-      "summary": "Aventro Motors Pvt. Ltd.'s address is Aventro Tower, Sector 18, Gurgaon, Haryana - 122018, India, and their contact details include a phone number and email.",
+      "summary": "Aventro Motors Pvt. Ltd.'s address is Aventro Tower, Sector 18, Gurgaon, Haryana - 122018, India, and their contact details are +91 124 1234567 and email info@aventromotors.com.",
       "questions": [
         "What is the address of Aventro Motors Pvt. Ltd.? ",
-        "How can one contact Aventro Motors Pvt. Ltd.? "
+        "What is the phone number of Aventro Motors Pvt. Ltd.? ",
+        "What is the email of Aventro Motors Pvt. Ltd.? "
       ],
       "keywords": [
         "Aventro Tower",
@@ -31,10 +32,8 @@
       ],
       "related_words": [
         "address",
-        "contact information",
-        "phone number",
-        "email",
-        "location"
+        "contact",
+        "email"
       ],
       "dropped_keywords": []
     }
@@ -55,27 +54,33 @@
       }
     ],
     "enrichment": {
-      "summary": "This parts list provides details on various components of a vehicle, including their unit prices and notes on specific features like model variations and additional costs.",
+      "summary": "The parts list includes various components like engine assembly, battery pack, transmission, brake pads, suspension system, and more, each with their unit price and notes on availability and cost.",
       "questions": [
-        "What is the price of an Engine Assembly?",
-        "How much does a Battery Pack cost?",
-        "What is the price of a Transmission?",
-        "What are the costs of Brake Pads?",
-        "What is the price of a Suspension System?"
+        "What is the unit price of the engine assembly?",
+        "How much does a battery pack cost?",
+        "What is the price of a transmission?",
+        "What are the costs of brake pads?",
+        "What is the price of a suspension system?"
       ],
       "keywords": [
         "Engine Assembly",
         "Battery Pack",
         "Transmission",
         "Brake Pads",
-        "Suspension System"
+        "Suspension System",
+        "Unit Price",
+        "INR",
+        "Complete kit"
       ],
       "related_words": [
-        "vehicle parts",
-        "automotive components",
-        "car parts",
-        "engine parts",
-        "battery types"
+        "parts",
+        "price",
+        "assembly",
+        "battery",
+        "transmission",
+        "brake",
+        "suspension",
+        "unit"
       ],
       "dropped_keywords": []
     }
@@ -96,35 +101,66 @@
       }
     ],
     "enrichment": {
-      "summary": "This chunk lists various services offered by Aventro Motors Pvt. Ltd., including AC service, electrical system diagnostics, tyre replacement, body and paint work, infotainment repair, wheel alignment, fast charging for electric vehicles, hybrid system check, and car wash and detailing.",
+      "summary": "This section lists various services offered by Aventro Motors Pvt. Ltd., including AC service, electrical system diagnostics, tyre replacement, body and paint work, infotainment repair, wheel alignment, fast charging for electric vehicles, hybrid system check, and car wash and detailing.",
       "questions": [
-        "What is the price of AC service at Aventro Motors Pvt. Ltd.? It costs 2,200 INR.",
-        "What does the AC service include? It includes refrigerant refill and filter clean.",
-        "How much does tyre replacement cost at Aventro Motors Pvt. Ltd.? It costs 4,800 INR for a set of four tubeless tyres, including fitting and balancing.",
-        "What range of prices can be expected for body and paint work at Aventro Motors Pvt. Ltd.? The price ranges from 5,000 to 20,000 INR depending on the extent of the work needed.",
-        "What does the infotainment repair service entail? It involves software and basic hardware repairs, with major repairs being an extra cost."
+        "What is the price of AC service?",
+        "What does the AC service include?",
+        "How much does tyre replacement cost?",
+        "What does tyre replacement include?",
+        "What is the range of prices for body and paint work?"
       ],
       "keywords": [
         "AC Service",
+        "Price (INR)",
+        "Includes refrigerant refill",
+        "filter clean",
         "Electrical System Diagnostics",
+        "Price (INR)",
+        "Computerized scan",
+        "manual inspection",
         "Tyre Replacement",
+        "Price (INR)",
+        "Set of 4",
+        "tubeless",
+        "includes fitting & balancing",
         "Body & Paint Work",
+        "Price (INR)",
+        "Minor scratch to full panel repaint",
         "Infotainment Repair",
+        "Price (INR)",
+        "Software & basic hardware",
         "Wheel Alignment",
-        "Fast Charging",
+        "Price (INR)",
+        "4-wheel standard",
+        "Fast Charging (Electric Vehicles)",
+        "Price (INR)",
+        "600 / session",
+        "up to 80% charge",
         "Hybrid System Check",
-        "Car Wash & Detailing"
+        "Price (INR)",
+        "High voltage system health check",
+        "Car Wash & Detailing",
+        "Price (INR)",
+        "Shampoo wash",
+        "interior cleaning",
+        "polish"
       ],
       "related_words": [
         "service",
         "price",
-        "diagnostics",
+        "refrigerant refill",
+        "filter clean",
+        "tyre",
         "replacement",
-        "repaint",
-        "repair",
-        "alignment",
-        "charging",
-        "check",
+        "fitting & balancing",
+        "body",
+        "paint work",
+        "infotainment repair",
+        "wheel alignment",
+        "fast charging",
+        "electric vehicles",
+        "hybrid system check",
+        "car wash",
         "detailing"
       ],
       "dropped_keywords": []
@@ -146,32 +182,42 @@
       }
     ],
     "enrichment": {
-      "summary": "The notes section provides information on the variability of prices, taxes, and the need to contact a service center for precise details.",
+      "summary": "The notes section provides information on price variability and additional costs for services and parts.",
       "questions": [
-        "What factors can affect the prices of parts and services?",
+        "What factors can affect the prices of services and parts?",
         "Are there any additional costs besides the listed prices?",
-        "How can I get the exact prices and make an appointment?",
-        "Can the price of parts change over time?",
-        "What happens if major repairs are needed?"
+        "How can customers get exact prices and make appointments?",
+        "What types of repairs may incur extra charges?",
+        "Can part prices change, and if so, why?"
       ],
       "keywords": [
-        "prices",
+        "Prices",
+        "vary",
         "model",
         "region",
         "service center",
-        "taxes",
+        "Taxes",
+        "extra",
+        "Parts",
+        "pricing",
+        "fluctuate",
         "market rates",
-        "major repairs",
-        "appointments"
+        "model compatibility",
+        "Major repairs",
+        "additional diagnostics",
+        "exact prices",
+        "appointments",
+        "nearest Aventro Service Center"
       ],
       "related_words": [
-        "pricing",
+        "prices",
         "variations",
         "costs",
         "service centers",
+        "taxes",
+        "market rates",
         "repairs",
-        "diagnostics",
-        "appointments"
+        "diagnostics"
       ],
       "dropped_keywords": []
     }

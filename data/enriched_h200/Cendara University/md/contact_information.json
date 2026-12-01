@@ -15,22 +15,22 @@
       }
     ],
     "enrichment": {
-      "summary": "This text welcomes visitors to Cendara University and informs them where they can find contact information for various departments and services.",
+      "summary": "This text welcomes visitors to Cendara University and invites them to use the provided contact information for any inquiries or to reach a campus department.",
       "questions": [
         "What should visitors do if they have questions or need support?",
-        "Where can visitors find contact information for campus departments?"
+        "What kind of assistance can visitors seek at Cendara University?",
+        "How can visitors contact a campus department?"
       ],
       "keywords": [
-        "Welcome",
         "Cendara University",
         "contact information",
         "questions",
         "support"
       ],
       "related_words": [
-        "contact details",
-        "department information",
-        "visitor assistance"
+        "inquiries",
+        "campus",
+        "department"
       ],
       "dropped_keywords": []
     }
@@ -51,34 +51,28 @@
       }
     ],
     "enrichment": {
-      "summary": "Cendara University's main campus address is located at 410 University Crescent, Silverbridge, MA 02489, United States. The main switchboard number is (781) 555-1000, and general email inquiries can be directed to info@cendara.edu. The university's website is available at www.cendara.edu.",
+      "summary": "Cendara University's main campus address is 410 University Crescent, Silverbridge, MA 02489, United States. The main switchboard number is (781) 555-1000, and general email inquiries can be directed to info@cendara.edu. The university's website is www.cendara.edu.",
       "questions": [
         "What is the main campus address of Cendara University?",
         "What is the main switchboard number for Cendara University?",
-        "How can I send an email inquiry to Cendara University?",
-        "What is the website URL for Cendara University?"
+        "What is the email address for general inquiries at Cendara University?",
+        "What is the website of Cendara University?"
       ],
       "keywords": [
-        "main campus address",
         "Cendara University",
         "410 University Crescent",
         "Silverbridge, MA 02489",
         "United States",
-        "main switchboard",
         "(781) 555-1000",
-        "general email inquiries",
         "info@cendara.edu",
-        "website",
         "www.cendara.edu"
       ],
       "related_words": [
         "campus",
         "address",
-        "contact",
-        "email",
         "switchboard",
-        "website",
-        "URL"
+        "email",
+        "website"
       ],
       "dropped_keywords": []
     }
@@ -99,32 +93,47 @@
       }
     ],
     "enrichment": {
-      "summary": "The chunk provides detailed contact information for various key departments at Cendara University, including their phone numbers, emails, office locations, and office hours.",
+      "summary": "The chunk lists contact details for various key departments at Cendara University, including their phone numbers, emails, office locations, and office hours.",
       "questions": [
         "What are the contact details for the Office of Admissions?",
-        "Where is the Registrar's Office located and what are its office hours?",
-        "How can students contact the Student Financial Services department?",
-        "What are the office hours for the IT Help Desk?",
-        "Which department should students contact for career services?"
+        "Where is the Registrar's Office located?",
+        "What are the office hours for Student Financial Services?",
+        "Which email should I use to contact the IT Help Desk?",
+        "What are the office hours for the Office of Student Affairs?"
       ],
       "keywords": [
         "Office of Admissions",
+        "(781) 555-1010",
+        "admissions@cendara.edu",
+        "Walters Hall, Room 120",
+        "Mon\u2013Fri, 8:30am\u20135:00pm",
         "Registrar\u2019s Office",
+        "(781) 555-1020",
+        "Hayden Building, 1st Floor",
+        "Mon\u2013Fri, 9:00am\u20134:30pm",
         "Student Financial Services",
+        "(781) 555-1030",
+        "sfs@cendara.edu",
+        "Sterling Center, Room 210",
+        "Mon\u2013Fri, 8:00am\u20134:00pm",
         "IT Help Desk",
+        "(781) 555-1070",
+        "helpdesk@cendara.edu",
+        "Tech Commons, Lower Level",
+        "Mon\u2013Fri, 8:00am\u20136:00pm",
         "Office of Student Affairs",
-        "Career Services",
-        "Disability Services",
-        "Library Reference Desk",
-        "Campus Security"
+        "(781) 555-1040",
+        "student.affairs@cendara.edu",
+        "Beckett Hall, Suite 200",
+        "Mon\u2013Fri, 9:00am\u20135:00pm"
       ],
       "related_words": [
-        "contact information",
-        "phone number",
-        "email address",
-        "office location",
-        "office hours",
-        "department"
+        "contact",
+        "phone",
+        "email",
+        "location",
+        "hours",
+        "office"
       ],
       "dropped_keywords": []
     }
@@ -145,27 +154,43 @@
       }
     ],
     "enrichment": {
-      "summary": "Cendara University provides contact information for several schools including College of Liberal Arts, School of Engineering, School of Business and Economics, School of Natural Sciences, and School of Education, each with their own phone number and email address.",
+      "summary": "Cendara University provides contact information for five schools: College of Liberal Arts, School of Engineering, School of Business and Economics, School of Natural Sciences, and School of Education, including phone numbers and email addresses.",
       "questions": [
         "What are the contact details for the College of Liberal Arts?",
-        "How can someone reach out to the School of Engineering?",
-        "What is the email address for the School of Business and Economics?",
-        "Which phone number should someone use to contact the School of Natural Sciences?",
-        "What is the contact information for the School of Education?"
+        "What are the contact details for the School of Engineering?",
+        "What are the contact details for the School of Business and Economics?",
+        "What are the contact details for the School of Natural Sciences?",
+        "What are the contact details for the School of Education?"
       ],
       "keywords": [
         "College of Liberal Arts",
+        "(781) 555-1210",
+        "cola@cendara.edu",
         "School of Engineering",
+        "(781) 555-1310",
+        "engineering@cendara.edu",
         "School of Business and Economics",
+        "(781) 555-1410",
+        "business@cendara.edu",
         "School of Natural Sciences",
-        "School of Education"
+        "(781) 555-1510",
+        "sciences@cendara.edu",
+        "School of Education",
+        "(781) 555-1610",
+        "education@cendara.edu"
       ],
       "related_words": [
-        "contact details",
-        "phone number",
-        "email address",
-        "Cendara University",
-        "school"
+        "contact",
+        "details",
+        "phone",
+        "email",
+        "School",
+        "Engineering",
+        "Business",
+        "Economics",
+        "Natural",
+        "Sciences",
+        "Education"
       ],
       "dropped_keywords": []
     }
@@ -191,29 +216,29 @@
         "What are the phone numbers for the Counseling Center, Health Services, International Student Office, and Alumni Relations?",
         "How can I contact the Counseling Center at Cendara University?",
         "What is the email address for the Health Services at Cendara University?",
-        "Which department should I contact if I am an international student at Cendara University?",
+        "Who should I contact if I am an international student at Cendara University?",
         "What is the phone number for Alumni Relations at Cendara University?"
       ],
       "keywords": [
         "Counseling Center",
-        "Health Services",
-        "International Student Office",
-        "Alumni Relations",
         "(781) 555-1050",
         "counseling@cendara.edu",
+        "Health Services",
         "(781) 555-1060",
         "healthcenter@cendara.edu",
+        "International Student Office",
         "(781) 555-1090",
         "iso@cendara.edu",
+        "Alumni Relations",
         "(781) 555-1130",
         "alumni@cendara.edu"
       ],
       "related_words": [
-        "contact information",
-        "phone number",
+        "contact",
+        "information",
+        "phone",
         "email",
-        "student services",
-        "support services"
+        "services"
       ],
       "dropped_keywords": []
     }
@@ -239,12 +264,11 @@
         "What are the social media platforms used by Cendara University?",
         "Where can I find Cendara University on Facebook?",
         "How can I follow Cendara University on Twitter?",
-        "Which Instagram handle should I use to connect with Cendara University?",
+        "Which Instagram handle should I use to follow Cendara University?",
         "What is the LinkedIn profile for Cendara University?"
       ],
       "keywords": [
         "Facebook",
-        "Twitter",
         "@CendaraUniv",
         "Instagram",
         "@cendarauniversity",
@@ -255,8 +279,7 @@
         "social media",
         "platforms",
         "handle",
-        "profile",
-        "connect"
+        "profile"
       ],
       "dropped_keywords": []
     }
@@ -276,20 +299,19 @@
       }
     ],
     "enrichment": {
-      "summary": "For additional help, visitors can either visit the Contact Us page on the university's website or call the main switchboard within regular business hours.",
+      "summary": "For additional help, visitors can either visit the Contact Us page on the university's website or call the main switchboard within working hours.",
       "questions": [
-        "What are the options for getting further assistance?",
-        "How can someone contact the university for more help?"
+        "Where can visitors go for further assistance?",
+        "What is the phone number for the main switchboard?"
       ],
       "keywords": [
         "Contact Us page",
-        "main switchboard",
-        "business hours"
+        "main switchboard"
       ],
       "related_words": [
-        "university contact",
-        "help desk",
-        "support"
+        "additional help",
+        "university's website",
+        "working hours"
       ],
       "dropped_keywords": []
     }

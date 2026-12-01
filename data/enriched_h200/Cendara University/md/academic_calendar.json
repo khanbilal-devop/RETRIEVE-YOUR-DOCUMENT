@@ -15,29 +15,26 @@
       }
     ],
     "enrichment": {
-      "summary": "The document introduces the official Cendara University Academic Calendar for the 2024\u20132025 academic year, providing details on semester dates, registration periods, holidays, and important academic deadlines for both undergraduate and graduate students.",
+      "summary": "The document introduces the official Cendara University Academic Calendar for the 2024\u20132025 academic year, providing details on semester dates, registration periods, holidays, and important academic deadlines for students.",
       "questions": [
         "What does the document introduce?",
-        "When is the academic calendar for the 2024\u20132025 academic year?",
-        "Who are the details provided for in the calendar?",
-        "What types of information are included in the calendar?"
+        "When is the academic calendar for?",
+        "What types of information are provided in the calendar?"
       ],
       "keywords": [
         "official Cendara University Academic Calendar",
         "2024\u20132025 academic year",
-        "semester dates",
+        "detailed semester dates",
         "registration periods",
         "holidays",
-        "important academic deadlines",
-        "undergraduate and graduate students"
+        "important academic deadlines"
       ],
       "related_words": [
         "academic calendar",
-        "university",
-        "semesters",
-        "registration",
-        "deadlines",
-        "students"
+        "semester dates",
+        "registration periods",
+        "holidays",
+        "deadlines"
       ],
       "dropped_keywords": []
     }
@@ -58,15 +55,16 @@
       }
     ],
     "enrichment": {
-      "summary": "The Fall Semester of 2024 at Cendara University includes various events such as online course registration, residence hall opening, new student orientation, first day of classes, and important deadlines like last day to add/drop courses and census date.",
+      "summary": "The Fall Semester at Cendara University starts with online course registration and ends with final examinations and grades due.",
       "questions": [
-        "What are the dates for online course registration in Fall 2024?",
-        "When do the residence halls open for the Fall 2024 semester?",
-        "When does the New Student Orientation begin in Fall 2024?",
-        "On which date does the first day of classes start in Fall 2024?",
-        "What is the deadline for adding or dropping courses in Fall 2024?"
+        "What are the key events in the Fall Semester of 2024?",
+        "When does the first day of classes begin in the Fall Semester 2024?",
+        "What is the last day to add or drop courses in the Fall Semester 2024?",
+        "When are final exams held in the Fall Semester 2024?",
+        "On which date are final grades due in the Fall Semester 2024?"
       ],
       "keywords": [
+        "Fall Semester",
         "Online Course Registration",
         "Residence Halls Open",
         "New Student Orientation Begins",
@@ -84,19 +82,21 @@
         "Final Grades Due"
       ],
       "related_words": [
+        "Fall Semester",
         "registration",
         "orientation",
         "classes",
-        "deadlines",
-        "courses",
+        "add/drop",
+        "census",
+        "midterms",
+        "withdraw",
+        "Thanksgiving",
         "exams",
-        "graduation",
-        "holidays",
-        "breaks"
+        "grades",
+        "semester end",
+        "finals"
       ],
-      "dropped_keywords": [
-        "Fall Semester 2024"
-      ]
+      "dropped_keywords": []
     }
   },
   {
@@ -115,28 +115,22 @@
       }
     ],
     "enrichment": {
-      "summary": "The Winter Break period runs from December 14, 2024, to January 5, 2025, during which university offices are closed from December 21, 2024, to January 1, 2025.",
+      "summary": "The Winter Break period runs from December 14, 2024 to January 5, 2025, during which university offices are closed from December 21, 2024 to January 1, 2025.",
       "questions": [
         "What is the date range for the Winter Break?",
         "When are the university offices closed during the Winter Break?"
       ],
       "keywords": [
         "Winter Break",
-        "December 14, 2024",
-        "January 5, 2025",
         "University Offices Closed"
       ],
       "related_words": [
-        "break",
-        "university closure",
-        "holidays",
-        "office hours",
-        "academic calendar"
+        "university",
+        "offices",
+        "closed",
+        "break"
       ],
-      "dropped_keywords": [
-        "December 21, 2024",
-        "January 1, 2025"
-      ]
+      "dropped_keywords": []
     }
   },
   {
@@ -158,10 +152,10 @@
       "summary": "The Spring Semester 2025 at Cendara University begins with the residence halls reopening on January 6, 2025, followed by new student orientation and the first day of classes.",
       "questions": [
         "When do the residence halls reopen for the Spring Semester 2025?",
-        "What is the date of the first day of classes in the Spring Semester 2025?",
-        "On which date can students apply for Spring 2025 graduation?",
-        "When are final examinations held during the Spring Semester 2025?",
-        "What is the last day of classes in the Spring Semester 2025?"
+        "What event occurs on January 7, 2025?",
+        "On what date does the first day of classes begin in Spring Semester 2025?",
+        "What is the last day to add or drop courses during Spring Semester 2025?",
+        "When is the deadline to apply for Spring 2025 graduation?"
       ],
       "keywords": [
         "Residence Halls Reopen",
@@ -171,27 +165,17 @@
         "Last Day to Apply for Spring 2025 Graduation",
         "Census Date",
         "President's Day",
-        "Spring Break",
-        "Midterm Grades Due",
-        "Summer & Fall 2025 Registration Opens",
-        "Last Day to Withdraw from a Course",
-        "Undergraduate Research Symposium",
-        "Final Examinations",
-        "Spring Semester Ends",
-        "Residence Halls Close",
-        "Final Grades Due"
+        "Spring Break"
       ],
       "related_words": [
         "Spring Semester",
-        "classes",
+        "residence halls",
         "orientation",
+        "classes",
         "graduation",
-        "exams",
-        "registration",
-        "withdrawal",
         "census",
-        "breaks",
-        "deadlines"
+        "break",
+        "university"
       ],
       "dropped_keywords": []
     }
@@ -216,12 +200,13 @@
       }
     ],
     "enrichment": {
-      "summary": "Session I of the Summer Sessions 2025 at Cendara University begins on May 27, 2025, and ends on June 27, 2025, with the last day to add/drop courses being May 29, 2025, and Juneteenth being observed on June 19, 2025.",
+      "summary": "Session I of Summer 2025 begins on May 27, 2025, and ends on June 27, 2025, with the last day to add/drop courses being May 29, 2025, and Juneteenth being observed on June 19, 2025.",
       "questions": [
-        "When does Session I of the Summer Sessions 2025 begin?",
-        "What is the last day to add/drop courses during Session I of the Summer Sessions 2025?",
-        "On which date is Juneteenth observed during the Summer Sessions 2025?",
-        "When does Session I of the Summer Sessions 2025 end?"
+        "What are the dates for Session I of Summer 2025?",
+        "When does Session I of Summer 2025 begin?",
+        "When is the last day to add/drop courses for Session I of Summer 2025?",
+        "What holiday is observed during Session I of Summer 2025?",
+        "When does Session I of Summer 2025 end?"
       ],
       "keywords": [
         "Session I",
@@ -231,11 +216,11 @@
         "June 27, 2025"
       ],
       "related_words": [
-        "Summer Sessions",
-        "Cendara University",
-        "add/drop courses",
-        "Juneteenth",
-        "end of session"
+        "Summer",
+        "2025",
+        "add/drop",
+        "courses",
+        "Juneteenth"
       ],
       "dropped_keywords": []
     }
@@ -260,26 +245,28 @@
       }
     ],
     "enrichment": {
-      "summary": "Session II of the Summer Sessions 2025 at Cendara University begins on July 1, 2025, and ends on July 30, 2025, with the last day to add/drop courses being July 3, 2025, and Independence Day being observed on July 4, 2025.",
+      "summary": "Session II of the summer sessions at Cendara University begins on July 1, 2025, and ends on July 30, 2025, with a closed day for Independence Day on July 4, 2025.",
       "questions": [
-        "When does Session II of the Summer Sessions 2025 begin?",
-        "What is the last day to add/drop courses during Session II of the Summer Sessions 2025?",
-        "Which holiday is observed on July 4, 2025, during Session II of the Summer Sessions 2025?",
-        "When does Session II of the Summer Sessions 2025 end?"
+        "When does Session II begin?",
+        "What is the last day to add/drop courses during Session II?",
+        "Which holiday is observed during Session II and when?",
+        "When does Session II end?"
       ],
       "keywords": [
-        "Session II",
         "July 1, 2025",
+        "Session II Begins",
         "July 3, 2025",
+        "Last Day to Add/Drop Courses",
         "July 4, 2025",
-        "July 30, 2025"
+        "Independence Day",
+        "July 30, 2025",
+        "Session II Ends"
       ],
       "related_words": [
-        "summer session",
-        "course drop",
-        "independence day",
-        "session end date",
-        "university holiday"
+        "summer sessions",
+        "add/drop courses",
+        "Independence Day",
+        "closed"
       ],
       "dropped_keywords": []
     }
@@ -314,7 +301,8 @@
         "Thanksgiving",
         "November 28\u201329, 2024",
         "Winter Break",
-        "December 21, 2024 \u2013 January 1, 2025",
+        "December 21, 2024",
+        "January 1, 2025",
         "Martin Luther King Jr. Day",
         "January 20, 2025",
         "President\u2019s Day",
@@ -326,10 +314,14 @@
       ],
       "related_words": [
         "holidays",
-        "university closure",
-        "academic calendar",
-        "official holidays",
-        "closed days"
+        "university",
+        "closed",
+        "dates",
+        "breaks",
+        "Martin Luther King Jr. Day",
+        "President\u2019s Day",
+        "Juneteenth",
+        "Independence Day"
       ],
       "dropped_keywords": []
     }
@@ -350,27 +342,28 @@
       }
     ],
     "enrichment": {
-      "summary": "The transcript request deadline for the fall term is December 18, 2024, and graduation application deadlines are September 27, 2024, for fall 2024, and January 17, 2025, for spring 2025. The incomplete grade submission deadline for the fall term is January 13, 2025, and course withdrawal deadlines are November 21, 2024, for fall 2024, and April 17, 2025, for spring 2025. Degree conferral dates are December 20, 2024, for fall 2024, and May 17, 2025, for spring 2025.",
+      "summary": "Cendara University has specified several key academic deadlines including transcript request, graduation application, incomplete grade submission, course withdrawal, and degree conferral dates.",
       "questions": [
-        "What is the transcript request deadline for the fall term?",
+        "What is the transcript request deadline for the fall semester?",
         "When are the graduation application deadlines?",
-        "What is the incomplete grade submission deadline for the fall term?",
+        "What is the incomplete grade submission deadline for the fall semester?",
         "When are the course withdrawal deadlines?",
         "What are the degree conferral dates?"
       ],
       "keywords": [
-        "transcript request deadline",
-        "graduation application deadlines",
-        "incomplete grade submission deadline",
-        "course withdrawal deadlines",
-        "degree conferral dates"
+        "Transcript Request Deadline",
+        "Graduation Application Deadlines",
+        "Incomplete Grade Submission Deadline",
+        "Course Withdrawal Deadlines",
+        "Degree Conferral Dates"
       ],
       "related_words": [
-        "academic deadlines",
-        "registration deadlines",
-        "graduation requirements",
-        "course withdrawal",
-        "degree completion"
+        "transcript",
+        "graduation",
+        "incomplete",
+        "withdrawal",
+        "conferral",
+        "deadline"
       ],
       "dropped_keywords": []
     }
@@ -395,26 +388,24 @@
       }
     ],
     "enrichment": {
-      "summary": "The Office of the Registrar can be contacted via email, phone, or office location for questions about the academic calendar and specific deadlines.",
+      "summary": "Contact information for the Office of the Registrar at Cendara University includes email, phone number, and office location.",
       "questions": [
-        "How can I contact the Office of the Registrar?",
-        "What are the contact details for the Office of the Registrar?"
+        "What is the contact information for the Office of the Registrar?",
+        "How can I reach the Office of the Registrar if I have questions about the academic calendar or specific deadlines?"
       ],
       "keywords": [
-        "contact",
         "Office of the Registrar",
-        "email",
-        "phone",
+        "registrar@cendara.edu",
+        "(406) 555-1200",
         "Wyatt Hall",
         "Room 103"
       ],
       "related_words": [
-        "Registrar",
-        "academic calendar",
-        "deadlines",
-        "email address",
-        "phone number",
-        "office location"
+        "contact",
+        "email",
+        "phone",
+        "location",
+        "Registrar"
       ],
       "dropped_keywords": []
     }
@@ -434,10 +425,10 @@
       }
     ],
     "enrichment": {
-      "summary": "The academic calendar is subject to change, and the most current details can be found on the Cendara University website or by contacting the Office of the Registrar.",
+      "summary": "The academic calendar is subject to change, and the most current information can be found on the Cendara University website or through the Office of the Registrar.",
       "questions": [
         "Where can I find the most up-to-date information about the academic calendar?",
-        "Who should I contact if I have questions about specific deadlines?"
+        "Who should I contact for questions regarding the academic calendar?"
       ],
       "keywords": [
         "subject to change",
@@ -446,11 +437,10 @@
         "Office of the Registrar"
       ],
       "related_words": [
-        "updates",
-        "registration office",
-        "academic information",
-        "website updates",
-        "contact details"
+        "academic calendar",
+        "up-to-date",
+        "website",
+        "Registrar"
       ],
       "dropped_keywords": []
     }

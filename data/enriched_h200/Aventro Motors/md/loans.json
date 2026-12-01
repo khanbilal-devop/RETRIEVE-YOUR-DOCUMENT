@@ -15,24 +15,24 @@
       }
     ],
     "enrichment": {
-      "summary": "Aventro Motors offers easy and hassle-free auto loan solutions in partnership with leading banks, allowing customers to choose a loan plan that suits their needs and budget.",
+      "summary": "Aventro Motors offers easy and hassle-free auto loan solutions in partnership with leading banks. Customers can choose a loan option that suits their needs and budget.",
       "questions": [
-        "What kind of loan solutions does Aventro Motors offer?",
-        "Can customers choose a loan plan based on their needs and budget?"
+        "What kind of loans does Aventro Motors offer?",
+        "How can customers choose a loan plan?",
+        "Are the loan options tailored to individual needs and budgets?"
       ],
       "keywords": [
         "auto loan solutions",
         "leading banks",
         "loan options",
-        "needs",
-        "budget"
+        "needs and budget"
       ],
       "related_words": [
-        "car loans",
-        "financing options",
-        "bank partnerships",
-        "affordable loans",
-        "personalized plans"
+        "loans",
+        "banks",
+        "options",
+        "needs",
+        "budget"
       ],
       "dropped_keywords": []
     }
@@ -55,58 +55,59 @@
     "enrichment": {
       "summary": "The document lists details of various banks offering loans for Aventro Motors vehicles, including interest rates, loan tenures, maximum loan amounts, processing fees, and special benefits.",
       "questions": [
-        "What are the interest rates offered by Matrix Bank for loans on Aventro Motors vehicles?",
-        "What is the maximum loan amount that Matrix Bank provides for Aventro Motors vehicles?",
-        "What are the special benefits offered by Astra Finance for loans on Aventro Motors vehicles?",
-        "What is the maximum loan amount that SecureFirst Bank provides for Aventro Motors vehicles?",
-        "What are the special benefits offered by Union Credit for loans on Aventro Motors vehicles?"
+        "What are the interest rates offered by Matrix Bank?",
+        "What is the maximum loan amount provided by SecureFirst Bank?",
+        "What special benefit does Astra Finance offer?",
+        "What is the loan tenure offered by Union Credit?",
+        "What is the processing fee for Modern India Bank?"
       ],
       "keywords": [
         "Matrix Bank",
         "7.99% - 9.5%",
-        "up to 7 years",
+        "Up to 7 years",
         "90% of car value",
         "\u20b92,500 or 0.5%",
-        "instant approval",
+        "Instant approval",
         "minimal docs",
         "Astra Finance",
         "8.25% - 10.1%",
-        "up to 5 years",
+        "Up to 5 years",
         "85% of car value",
         "\u20b93,000 or 0.75%",
-        "pre-closure at zero charges",
+        "Pre-closure at zero charges",
         "SecureFirst Bank",
         "9.10% - 11.2%",
-        "up to 6 years",
+        "Up to 6 years",
         "100% of car value",
         "\u20b91,500 or 0.4%",
-        "flexible EMI",
+        "Flexible EMI",
         "festive discounts",
         "Union Credit",
         "8.65% - 10.75%",
-        "up to 7 years",
+        "Up to 7 years",
         "95% of car value",
         "\u20b92,000 or 0.5%",
-        "special EV rates",
+        "Special EV rates",
         "quick funding",
         "Modern India Bank",
         "10.00% - 12.0%",
-        "up to 5 years",
+        "Up to 5 years",
         "80% of car value",
         "\u20b92,500 or 0.6%",
-        "online approval in 30 minutes"
+        "Online approval in 30 minutes"
       ],
       "related_words": [
-        "loan options",
-        "auto loan",
-        "bank offers",
         "interest rates",
-        "loan tenure",
-        "maximum loan amount",
-        "processing fee",
+        "loan tenures",
+        "maximum loan amounts",
+        "processing fees",
         "special benefits",
         "car value",
-        "finance"
+        "instant approval",
+        "zero charges",
+        "flexible EMI",
+        "EV rates",
+        "online approval"
       ],
       "dropped_keywords": []
     }
@@ -127,13 +128,13 @@
       }
     ],
     "enrichment": {
-      "summary": "The process involves selecting a car, applying for a loan, choosing a loan partner, getting quick approval, having the loan disbursed, and finally taking delivery of the car.",
+      "summary": "The process involves selecting a car, applying for a loan, choosing a loan partner, getting quick approval, having the loan disbursed, and driving away with the car.",
       "questions": [
-        "What steps are involved in the car loan process?",
-        "How long does it take to get approval for a car loan?",
+        "What steps are involved in the easy car loan process?",
+        "How long does the approval process take?",
         "Who helps in choosing the best loan partner?",
         "How is the loan amount disbursed?",
-        "What is the final step after getting approved for a car loan?"
+        "What is the final step after getting approved?"
       ],
       "keywords": [
         "Select Your Car",
@@ -144,12 +145,12 @@
         "Drive Away"
       ],
       "related_words": [
-        "car loan process",
-        "loan application",
+        "car loan",
         "finance advisor",
-        "approval time",
-        "loan disbursement",
-        "vehicle delivery"
+        "loan application",
+        "approval",
+        "disbursement",
+        "delivery"
       ],
       "dropped_keywords": []
     }
@@ -189,14 +190,17 @@
         "Salary Slip",
         "IT Returns",
         "Bank Statements",
+        "last 6 months",
         "Passport-size photographs"
       ],
       "related_words": [
-        "loan application",
-        "proof documents",
-        "financial documents",
-        "credit application",
-        "car financing"
+        "proof",
+        "documents",
+        "identity",
+        "address",
+        "income",
+        "statements",
+        "photographs"
       ],
       "dropped_keywords": []
     }
@@ -217,29 +221,24 @@
       }
     ],
     "enrichment": {
-      "summary": "The sample EMI calculator shows a car price of \u20b910,00,000 with a loan amount of \u20b98,50,000, an interest rate of 9% per annum, and a loan tenure of 5 years.",
+      "summary": "The sample EMI calculator shows a car price of \u20b910,00,000, a loan amount of \u20b98,50,000, an interest rate of 9% per annum, and a loan tenure of 5 years.",
       "questions": [
         "What is the car price mentioned in the sample EMI calculator?",
         "How much is the loan amount in the sample EMI calculator?",
-        "What is the interest rate for the loan in the sample EMI calculator?",
+        "What is the interest rate for the sample EMI calculator?",
         "For how many years is the loan tenure in the sample EMI calculator?"
       ],
       "keywords": [
-        "Car Price",
         "\u20b910,00,000",
-        "Loan Amount",
         "\u20b98,50,000",
-        "Interest Rate",
         "9% p.a.",
-        "Loan Tenure",
         "5 years"
       ],
       "related_words": [
         "car price",
         "loan amount",
         "interest rate",
-        "loan tenure",
-        "EMI calculator"
+        "loan tenure"
       ],
       "dropped_keywords": []
     }
@@ -264,29 +263,24 @@
       }
     ],
     "enrichment": {
-      "summary": "The monthly EMI for a loan amount of \u20b98,50,000 at an interest rate of 9% p.a. over 5 years is \u20b917,637. However, the actual EMI may differ based on various factors.",
+      "summary": "The monthly EMI for a loan amount of \u20b98,50,000 at an interest rate of 9% p.a. over 5 years is \u20b917,637.",
       "questions": [
-        "What is the monthly EMI for a loan of \u20b98,50,000 at 9% interest rate for 5 years?",
-        "How much may the actual EMI vary from the calculated amount?"
+        "What is the monthly EMI for a loan of \u20b98,50,000 at 9% p.a. for 5 years?",
+        "How much may the actual EMI vary?"
       ],
       "keywords": [
         "Monthly EMI",
         "\u20b917,637"
       ],
       "related_words": [
+        "monthly",
         "EMI",
-        "loan amount",
+        "loan",
         "interest rate",
-        "monthly payment",
-        "bank policies"
+        "p.a.",
+        "years"
       ],
-      "dropped_keywords": [
-        "loan amount",
-        "\u20b98,50,000",
-        "interest rate",
-        "9%",
-        "5 years"
-      ]
+      "dropped_keywords": []
     }
   },
   {
@@ -305,22 +299,23 @@
       }
     ],
     "enrichment": {
-      "summary": "Aventro Motors provides contact information for their Finance Desk, allowing customers to seek assistance with the car loan process.",
+      "summary": "Customers can contact the Finance Desk at any Aventro Motors showroom or via email for assistance with the loan process.",
       "questions": [
-        "How can I get help with the car loan process?",
-        "What is the contact information for Aventro Motors' Finance Desk?"
+        "How can customers get help with the loan process?",
+        "What is the contact information for the Finance Desk?"
       ],
       "keywords": [
         "Finance Desk",
-        "Aventro Motors",
-        "email us at info@aventromotors.com"
+        "Aventro Motors showroom",
+        "email us",
+        "info@aventromotors.com"
       ],
       "related_words": [
         "contact",
         "showroom",
-        "guidance",
-        "best deal",
-        "loan process"
+        "email",
+        "help",
+        "process"
       ],
       "dropped_keywords": []
     }
@@ -340,29 +335,25 @@
       }
     ],
     "enrichment": {
-      "summary": "The terms and conditions for the loan options apply, and interest rates and offers can change periodically based on the bank's discretion and the borrower's eligibility.",
+      "summary": "The interest rates and loan offers provided by the partner banks can change periodically and depend on the bank's discretion and the borrower's eligibility.",
       "questions": [
-        "Can interest rates and offers change?",
-        "Who decides the interest rates and offers?",
-        "Do the terms and conditions apply to all loan options?"
+        "What can change regarding the interest rates and loan offers?",
+        "Who decides the interest rates and loan offers?",
+        "How does eligibility affect the interest rates and loan offers?"
       ],
       "keywords": [
-        "interest rates",
-        "offers",
+        "Terms & Conditions",
         "periodic change",
         "bank discretion",
         "eligibility"
       ],
       "related_words": [
-        "loan terms",
-        "bank policies",
-        "eligibility criteria",
-        "interest rate changes",
-        "loan offers"
+        "interest rates",
+        "loan offers",
+        "discretion",
+        "eligibility"
       ],
-      "dropped_keywords": [
-        "terms and conditions"
-      ]
+      "dropped_keywords": []
     }
   }
 ]

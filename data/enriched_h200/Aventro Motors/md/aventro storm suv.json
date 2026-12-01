@@ -15,11 +15,10 @@
       }
     ],
     "enrichment": {
-      "summary": "The Aventro Storm is a premium SUV tailored for modern adventurers and families, offering robust performance, advanced safety features, elegant design, and cutting-edge technology suitable for both city and off-road driving.",
+      "summary": "The Aventro Storm is a premium SUV designed for modern adventurers and families, offering robust performance, advanced safety, elegant design, and cutting-edge technology for both city and off-road driving.",
       "questions": [
         "What is the Aventro Storm designed for?",
-        "What are the key features of the Aventro Storm?",
-        "How does the Aventro Storm perform in different driving conditions?"
+        "What features does the Aventro Storm offer?"
       ],
       "keywords": [
         "Aventro Storm",
@@ -33,10 +32,11 @@
       ],
       "related_words": [
         "SUV",
-        "adventure",
-        "family car",
+        "adventurers",
+        "families",
         "performance",
-        "safety features",
+        "safety",
+        "design",
         "technology"
       ],
       "dropped_keywords": []
@@ -58,13 +58,12 @@
       }
     ],
     "enrichment": {
-      "summary": "The Aventro Storm SUV is an SUV designed for five passengers and offers engines in petrol, diesel, electric, and hybrid variants, with transmission options of automatic and manual depending on the variant.",
+      "summary": "The Aventro Storm SUV is an SUV with a seating capacity of 5 and is available with petrol, diesel, electric, and hybrid engine types. The transmission options are automatic and manual depending on the variant.",
       "questions": [
         "What is the body type of the Aventro Storm SUV?",
-        "How many passengers can the Aventro Storm SUV accommodate?",
-        "What types of engines are available for the Aventro Storm SUV?",
-        "What transmission options are available for the Aventro Storm SUV?",
-        "Does the Aventro Storm SUV offer both automatic and manual transmissions?"
+        "How many people can sit in the Aventro Storm SUV?",
+        "What are the available engine types for the Aventro Storm SUV?",
+        "What are the transmission options for the Aventro Storm SUV?"
       ],
       "keywords": [
         "SUV",
@@ -77,11 +76,11 @@
         "Manual"
       ],
       "related_words": [
-        "vehicle type",
-        "passenger capacity",
-        "engine options",
-        "transmission choices",
-        "variant types"
+        "SUV",
+        "seating capacity",
+        "engine types",
+        "transmission",
+        "variant"
       ],
       "dropped_keywords": []
     }
@@ -106,7 +105,7 @@
       }
     ],
     "enrichment": {
-      "summary": "The Aventro Storm SUV offers various engine types including petrol, diesel, hybrid, and electric. It has a range of features like up to 11-inch touchscreen infotainment, leather seats in the ZX variant, and advanced driver assistance systems.",
+      "summary": "The Aventro Storm SUV offers various engine types including petrol, diesel, hybrid, and electric. It has a range of features like up to 11-inch touchscreen infotainment, leather seats, and advanced driver assistance systems.",
       "questions": [
         "What are the available engine types for the Aventro Storm SUV?",
         "What is the maximum power output for the Aventro Storm SUV?",
@@ -123,37 +122,32 @@
         "Comfort",
         "Connectivity",
         "Wheels",
-        "Others",
+        "Others"
+      ],
+      "related_words": [
+        "Petrol",
+        "Diesel",
+        "Hybrid",
+        "Electric",
+        "11-inch",
+        "Touchscreen",
         "6 Airbags",
         "ABS",
         "ESP",
         "HSA",
         "ADAS",
-        "Up to 11-inch Touchscreen",
         "Leather Seats",
         "Rear AC",
         "Auto Climate",
         "Android Auto",
         "Apple CarPlay",
         "Navigation",
-        "17\u201d\u201318\u201d Alloy Wheels",
+        "17",
+        "18",
+        "Alloy Wheels",
         "Panoramic Sunroof",
         "Keyless Entry",
         "Push Button Start"
-      ],
-      "related_words": [
-        "engine types",
-        "power output",
-        "drive modes",
-        "safety features",
-        "infotainment system",
-        "leather seats",
-        "climate control",
-        "navigation",
-        "alloy wheels",
-        "sunroof",
-        "keyless entry",
-        "push button start"
       ],
       "dropped_keywords": []
     }
@@ -174,30 +168,45 @@
       }
     ],
     "enrichment": {
-      "summary": "The Aventro Storm SUV offers various variants with different features and prices. The Base variant includes standard safety and fabric seats, while the X and ZX variants offer additional features like infotainment systems, panoramic sunroofs, and advanced driver assistance systems.",
+      "summary": "The Aventro Storm SUV comes in various variants with different features and prices. The Base variant has standard safety and fabric seats, while the X and ZX variants offer additional features like infotainment systems, panoramic sunroofs, and advanced driver assistance systems.",
       "questions": [
         "What are the key features of the Base variant of the Aventro Storm SUV?",
         "What are the key features of the X variant of the Aventro Storm SUV?",
         "What are the key features of the ZX variant of the Aventro Storm SUV?",
-        "What is the price range for the Aventro Storm SUV variants?",
-        "Which variant comes with leather seats?"
+        "What is the price of the Base variant of the Aventro Storm SUV with a petrol engine?",
+        "What is the price of the ZX variant of the Aventro Storm SUV with a diesel engine?"
       ],
       "keywords": [
         "Base",
+        "Petrol",
+        "7-inch Infotainment",
+        "Standard Safety",
+        "Fabric Seats",
         "X",
+        "11-inch Infotainment",
+        "Panoramic Sunroof",
+        "ADAS Level 1",
         "ZX",
-        "Engine Type",
-        "Key Features",
+        "360\u00ba Camera",
+        "11-inch Harman Infotainment",
+        "ADAS Level 2",
+        "Leather Seats",
         "Ex-Showroom Price",
         "\u20b9 Lakh"
       ],
       "related_words": [
-        "price",
-        "features",
         "variant",
+        "engine",
+        "features",
+        "price",
         "infotainment",
-        "safety",
-        "seats"
+        "sunroof",
+        "adass",
+        "leather",
+        "petrol",
+        "diesel",
+        "electric",
+        "hybrid"
       ],
       "dropped_keywords": []
     }
@@ -221,10 +230,10 @@
       "summary": "The X variant of the Aventro Storm SUV comes with an 11-inch touchscreen infotainment system, ADAS Level 1 features including lane keep assist, forward collision warning, and auto emergency braking, and a panoramic sunroof.",
       "questions": [
         "What are the key features of the X variant?",
-        "Which infotainment system is included in the X variant?",
-        "What level of ADAS is available in the X variant?",
-        "What safety features are included in the X variant?",
-        "Does the X variant have a panoramic sunroof?"
+        "Which infotainment system does the X variant have?",
+        "What level of ADAS is included in the X variant?",
+        "What safety features are part of ADAS Level 1 in the X variant?",
+        "Does the X variant include a panoramic sunroof?"
       ],
       "keywords": [
         "11-inch Touchscreen Infotainment System",
@@ -236,10 +245,10 @@
       ],
       "related_words": [
         "infotainment",
-        "safety features",
-        "advanced driver assistance systems",
-        "touchscreen",
-        "sunroof"
+        "safety",
+        "features",
+        "variant",
+        "adass"
       ],
       "dropped_keywords": []
     }
@@ -260,11 +269,11 @@
       }
     ],
     "enrichment": {
-      "summary": "The ZX variant of the Aventro Storm SUV comes with an 11-inch Harman infotainment system, a 360-degree surround view camera, ADAS Level 2 features, leather seats, and a powered driver seat.",
+      "summary": "The ZX variant of the Aventro Storm SUV comes with an 11-inch Harman infotainment system, a 360-degree camera, ADAS Level 2 features, leather seats, and a powered driver seat.",
       "questions": [
         "What are the key features of the ZX variant?",
         "Which infotainment system does the ZX variant have?",
-        "What is the ADAS level for the ZX variant?",
+        "What is the ADAS level of the ZX variant?",
         "What additional features come with the ZX variant compared to the X variant?",
         "What type of seats are included in the ZX variant?"
       ],
@@ -272,15 +281,15 @@
         "11-inch Touchscreen Infotainment System",
         "360\u00ba Surround View Camera",
         "ADAS Level 2",
-        "Leather Seats",
+        "Leather Seats & Premium Interior",
         "Powered Driver Seat"
       ],
       "related_words": [
         "infotainment",
         "camera",
-        "safety",
-        "leather",
-        "driver seat"
+        "driver assistance",
+        "leather seats",
+        "surround view"
       ],
       "dropped_keywords": []
     }
@@ -301,26 +310,25 @@
       }
     ],
     "enrichment": {
-      "summary": "The Aventro Storm SUV comes standard with 6 airbags, ABS, and ESP. It also includes rear parking sensors and cameras, ISOFIX child seat mounts, and a tyre pressure monitoring system in the X and ZX variants.",
+      "summary": "The Aventro Storm SUV comes standard with 6 airbags, ABS, and ESP. It also includes rear parking sensors and cameras, as well as ISOFIX child seat mounts. The X and ZX variants come with a tyre pressure monitoring system.",
       "questions": [
         "What are the standard safety features of the Aventro Storm SUV?",
-        "Does the Aventro Storm SUV have rear parking sensors and cameras?",
-        "Are ISOFIX child seat mounts included in all variants of the Aventro Storm SUV?"
+        "Which variants of the Aventro Storm SUV include a tyre pressure monitoring system?"
       ],
       "keywords": [
         "6 Airbags",
         "ABS",
-        "Electronic Stability Program (ESP)",
+        "Electronic Stability Program",
         "Rear Parking Sensors & Camera",
         "ISOFIX Child Seat Mounts",
         "Tyre Pressure Monitoring System"
       ],
       "related_words": [
         "safety features",
-        "parking sensors",
-        "child seat mounts",
-        "tyre pressure monitoring",
-        "standard equipment"
+        "standard equipment",
+        "child safety",
+        "parking assistance",
+        "tyre monitoring"
       ],
       "dropped_keywords": []
     }
@@ -343,8 +351,7 @@
     "enrichment": {
       "summary": "The Aventro Storm SUV is available in five colors: Arctic White, Midnight Black, Lava Red, Forest Green, and Royal Blue.",
       "questions": [
-        "What are the color options available for the Aventro Storm SUV?",
-        "Which colors can I choose from for the Aventro Storm SUV?"
+        "What are the colors available for the Aventro Storm SUV?"
       ],
       "keywords": [
         "Arctic White",
@@ -355,7 +362,6 @@
       ],
       "related_words": [
         "colors",
-        "options",
         "available",
         "Aventro Storm SUV"
       ],
@@ -378,26 +384,25 @@
       }
     ],
     "enrichment": {
-      "summary": "The chunk provides contact information and an invitation to book a test drive at Aventro dealerships or service centers.",
+      "summary": "Instructions are provided on how to book a test drive for the Aventro Storm SUV, including contact details.",
       "questions": [
-        "How can someone book a test drive?",
-        "What is the phone number to call for bookings and more information?",
-        "What email address should someone use for inquiries?",
-        "Where can a potential customer go to book a test drive?",
-        "Is there a specific section in the document for contacting the company?"
+        "How can I book a test drive for the Aventro Storm SUV?",
+        "What are the contact details for booking a test drive?",
+        "Where can I go to book a test drive for the Aventro Storm SUV?"
       ],
       "keywords": [
-        "test drive",
+        "Book a test drive",
         "nearest Aventro dealership",
         "service center",
-        "bookings",
-        "more information"
+        "+91 124 1234567",
+        "info@aventromotors.com"
       ],
       "related_words": [
-        "contact",
-        "inquiries",
+        "test drive",
+        "bookings",
+        "contact details",
         "dealership",
-        "service",
+        "service center",
         "phone number",
         "email"
       ],
@@ -419,15 +424,15 @@
       }
     ],
     "enrichment": {
-      "summary": "The chunk provides a link back to the overview of all models on the Aventro Motors Pvt. Ltd. website.",
-      "questions": [],
+      "summary": "The chunk provides a link back to the overview of all models.",
+      "questions": [
+        "What is the link for?"
+      ],
       "keywords": [
-        "Back",
-        "All Models Overview"
+        "Back to All Models Overview"
       ],
       "related_words": [
-        "link",
-        "navigation",
+        "overview",
         "models"
       ],
       "dropped_keywords": []
