@@ -133,10 +133,12 @@ The reading score of a model is the average of its four field scores over the 50
    which model is which. The key is in `reading_key.json`.
 2. The reader goes chunk by chunk and scores all four outputs of a chunk together, so the same standard
    is used for all four models.
-3. The scores and reasons go into `reading_scores.json`, by letter.
-4. Only when every chunk is scored is the key opened and the scores worked out per model.
-5. `score_rules.py` then works out the rule scores. Run it only after the reading is finished:
+3. The scores and reasons go into `reading_scores.json`, by letter. Its format is at the top of `final_score.py`.
+4. `score_rules.py` works out the rule scores. Run it only after the reading is finished:
    its output names the models, so running it earlier would spoil the blind reading.
+5. `final_score.py` opens the key, works out the reading score of each model, joins it with the rule
+   score at 70/30, and writes `final_scores.json`. It refuses to open the key until all 50 chunks are
+   scored, so the reading stays blind. A model whose run had thinking on is marked invalid.
 
 The reader is Claude, an AI model. To check that its scores can be trusted, a person can score 10 chunks
 too, and we compare. If we disagree a lot, the rubric needs to be tightened.
