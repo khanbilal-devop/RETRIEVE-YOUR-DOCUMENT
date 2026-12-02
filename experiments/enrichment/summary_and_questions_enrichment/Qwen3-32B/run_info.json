@@ -1,0 +1,13 @@
+{
+  "model": "Qwen3-32B",
+  "vllm": "0.11.2",
+  "chunks": 50,
+  "documents": 45,
+  "load_seconds": 1601.2,
+  "generate_seconds": 13.3,
+  "seconds_per_chunk": 0.266,
+  "prompt_tokens": 98116,
+  "new_tokens": 5069,
+  "bad_replies": 0,
+  "think_tags": 0
+}
