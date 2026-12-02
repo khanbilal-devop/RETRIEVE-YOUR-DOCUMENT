@@ -120,12 +120,16 @@ Average questions per chunk stayed about 3.2 to 3.3.
   2. keywords, with the chunk and its path only (no document, so no words leak in from other places);
   3. related words, with the chunk and its path only.
   Each prompt has fewer rules, replies are short (so no cut-off JSON), and one task can be redone without the others.
-- **vLLM next**, to compare against this plain-Transformers baseline (vLLM is for speed only, not quality; the version is chosen below).
+- **vLLM next**, for speed (vLLM is for speed only, not quality; the version is chosen below).
   It helps because: (a) it runs many prompts at once, and a single prompt
   leaves the GPU mostly waiting on memory reads; (b) prefix caching reuses the saved notes (KV cache) of the shared rules and document.
   For this, the prompt order must be: rules, whole document, then the path and chunk, because only an identical start can be reused.
 - **Improve the process by comparing models** (decided): same sample of chunks, same prompts, several models, scored with our own quality test.
   See "Choosing the models" below.
+- **Speed comparison dropped** (Dec 2026): we will not run the same prompt in plain Transformers against vLLM. vLLM is the engine for the
+  model comparison. The plain-Transformers numbers from runs 1 and 2 (5.15 s per chunk on average, for a different and longer prompt) stay
+  in these notes as a record only. The plain-Transformers environment (`~/enrich-env`) is kept only as a fallback, in case a model does not
+  run in vLLM.
 - Review the other four companies the same way as Aventro.
 - Possible improvement: let the keyword check also accept words from the section path.
 - A100 comparison was planned but not done (see problem 7). Baseline to beat: H200, plain Transformers, 5.15 s per chunk on average.
