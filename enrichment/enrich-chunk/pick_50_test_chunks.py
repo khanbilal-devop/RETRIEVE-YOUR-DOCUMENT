@@ -1,7 +1,16 @@
 """Pick the 50 test chunks for the model comparison. The pick is repeatable.
 
-Run it from the project folder:  python3 enrichment/src/build_sample.py
-It reads data/chunks and writes enrichment/sample/sample_50.json.
+What it is for: we compare several models on the same 50 chunks, so every model
+gets exactly the same input. This script chooses those 50 and saves their ids.
+The enrichment scripts read the saved file, not this script.
+
+Run it from the project folder:  python3 enrichment/enrich-chunk/pick_50_test_chunks.py
+It reads data/chunks (and data/dataset, to find the longest document)
+and writes enrichment/sample/sample_50.json.
+
+Run it again only if the chunks change (for example after re-chunking), or if you
+want a different sample (change SEED or QUOTAS first). With the same settings
+and the same chunks it always gives the same 50.
 
 The recipe:
 - 10 chunks per company.
