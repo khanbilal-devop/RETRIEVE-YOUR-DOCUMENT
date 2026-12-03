@@ -1,0 +1,16 @@
+{
+  "model": "Qwen2.5-32B-Instruct",
+  "vllm": "0.11.2",
+  "chunks": 50,
+  "documents": 45,
+  "load_seconds": 326.7,
+  "generate_seconds": 4.9,
+  "seconds_per_chunk": 0.097,
+  "keywords_kept": 312,
+  "keywords_dropped": 2,
+  "chunks_without_keywords": 0,
+  "prompt_tokens": 21722,
+  "new_tokens": 2721,
+  "bad_replies": 0,
+  "think_tags": 0
+}

@@ -1,0 +1,16 @@
+{
+  "model": "Mistral-Small-3.2-24B-Instruct-2506",
+  "vllm": "0.11.2",
+  "chunks": 50,
+  "documents": 45,
+  "load_seconds": 178.5,
+  "generate_seconds": 9.0,
+  "seconds_per_chunk": 0.181,
+  "keywords_kept": 318,
+  "keywords_dropped": 3,
+  "chunks_without_keywords": 0,
+  "prompt_tokens": 21792,
+  "new_tokens": 3394,
+  "bad_replies": 0,
+  "think_tags": 0
+}
