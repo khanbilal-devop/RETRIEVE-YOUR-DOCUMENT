@@ -1,0 +1,2246 @@
+[
+  {
+    "model": "Qwen2.5-7B-Instruct",
+    "rule": "R2",
+    "chunk": "0e13739019e628ad0e86472b02d950a359011a472e20788bd64a582deaf6875f_3",
+    "what": "already in the chunk: petrol"
+  },
+  {
+    "model": "Qwen2.5-7B-Instruct",
+    "rule": "R2",
+    "chunk": "0e13739019e628ad0e86472b02d950a359011a472e20788bd64a582deaf6875f_3",
+    "what": "already in the chunk: diesel"
+  },
+  {
+    "model": "Qwen2.5-7B-Instruct",
+    "rule": "R2",
+    "chunk": "0e13739019e628ad0e86472b02d950a359011a472e20788bd64a582deaf6875f_3",
+    "what": "already in the chunk: electric"
+  },
+  {
+    "model": "Qwen2.5-7B-Instruct",
+    "rule": "R2",
+    "chunk": "0e13739019e628ad0e86472b02d950a359011a472e20788bd64a582deaf6875f_3",
+    "what": "already in the chunk: hybrid"
+  },
+  {
+    "model": "Qwen2.5-7B-Instruct",
+    "rule": "R6",
+    "chunk": "0e13739019e628ad0e86472b02d950a359011a472e20788bd64a582deaf6875f_3",
+    "what": "no related words"
+  },
+  {
+    "model": "Qwen2.5-7B-Instruct",
+    "rule": "K3",
+    "chunk": "11ed190ca3fd2d8bf37ab0ce5f97f254a41f72a76263397f2db0f79cdef78d21_7",
+    "what": "9:00 AM \u2013 7:00 PM"
+  },
+  {
+    "model": "Qwen2.5-7B-Instruct",
+    "rule": "R2",
+    "chunk": "11ed190ca3fd2d8bf37ab0ce5f97f254a41f72a76263397f2db0f79cdef78d21_7",
+    "what": "already in the chunk: pune"
+  },
+  {
+    "model": "Qwen2.5-7B-Instruct",
+    "rule": "R2",
+    "chunk": "11ed190ca3fd2d8bf37ab0ce5f97f254a41f72a76263397f2db0f79cdef78d21_7",
+    "what": "already in the chunk: maharashtra"
+  },
+  {
+    "model": "Qwen2.5-7B-Instruct",
+    "rule": "R2",
+    "chunk": "11ed190ca3fd2d8bf37ab0ce5f97f254a41f72a76263397f2db0f79cdef78d21_7",
+    "what": "already in the chunk: wakad"
+  },
+  {
+    "model": "Qwen2.5-7B-Instruct",
+    "rule": "S2",
+    "chunk": "d9cc12be28e8420d84006005c1bef7ffb4323df2451dea14695ad1618815957e_4",
+    "what": "47 words"
+  },
+  {
+    "model": "Qwen2.5-7B-Instruct",
+    "rule": "K2",
+    "chunk": "d9cc12be28e8420d84006005c1bef7ffb4323df2451dea14695ad1618815957e_4",
+    "what": "not in the chunk: Level 1 ADAS"
+  },
+  {
+    "model": "Qwen2.5-7B-Instruct",
+    "rule": "K2",
+    "chunk": "d9cc12be28e8420d84006005c1bef7ffb4323df2451dea14695ad1618815957e_4",
+    "what": "not in the chunk: Level 2 ADAS"
+  },
+  {
+    "model": "Qwen2.5-7B-Instruct",
+    "rule": "R3",
+    "chunk": "d9cc12be28e8420d84006005c1bef7ffb4323df2451dea14695ad1618815957e_4",
+    "what": "advanced driver assistance systems"
+  },
+  {
+    "model": "Qwen2.5-7B-Instruct",
+    "rule": "Q5",
+    "chunk": "ef45e38ea3806cd8eb7f9caf6f559d9fbf182d8e93c266b5ba6b9ea6bce6f751_2",
+    "what": "0.20 of content words in the chunk: What is the correct procedure for starting an Aventro vehicle?"
+  },
+  {
+    "model": "Qwen2.5-7B-Instruct",
+    "rule": "R2",
+    "chunk": "ef45e38ea3806cd8eb7f9caf6f559d9fbf182d8e93c266b5ba6b9ea6bce6f751_2",
+    "what": "already in the chunk: ignition"
+  },
+  {
+    "model": "Qwen2.5-7B-Instruct",
+    "rule": "R2",
+    "chunk": "ef45e38ea3806cd8eb7f9caf6f559d9fbf182d8e93c266b5ba6b9ea6bce6f751_2",
+    "what": "already in the chunk: brake"
+  },
+  {
+    "model": "Qwen2.5-7B-Instruct",
+    "rule": "R2",
+    "chunk": "ef45e38ea3806cd8eb7f9caf6f559d9fbf182d8e93c266b5ba6b9ea6bce6f751_2",
+    "what": "already in the chunk: clutch"
+  },
+  {
+    "model": "Qwen2.5-7B-Instruct",
+    "rule": "R6",
+    "chunk": "ef45e38ea3806cd8eb7f9caf6f559d9fbf182d8e93c266b5ba6b9ea6bce6f751_2",
+    "what": "no related words"
+  },
+  {
+    "model": "Qwen2.5-7B-Instruct",
+    "rule": "K3",
+    "chunk": "9fa73d7153b137b58566d57f8cd7658a2b665f428990c7dcfc8673dfaf109421_1",
+    "what": "Lane Keeping Assist System (LKAS)"
+  },
+  {
+    "model": "Qwen2.5-7B-Instruct",
+    "rule": "K3",
+    "chunk": "9fa73d7153b137b58566d57f8cd7658a2b665f428990c7dcfc8673dfaf109421_1",
+    "what": "advanced driver assistance system (ADAS)"
+  },
+  {
+    "model": "Qwen2.5-7B-Instruct",
+    "rule": "R2",
+    "chunk": "9fa73d7153b137b58566d57f8cd7658a2b665f428990c7dcfc8673dfaf109421_1",
+    "what": "already in the chunk: driver assistance"
+  },
+  {
+    "model": "Qwen2.5-7B-Instruct",
+    "rule": "R2",
+    "chunk": "9fa73d7153b137b58566d57f8cd7658a2b665f428990c7dcfc8673dfaf109421_1",
+    "what": "already in the chunk: semi-autonomous feature"
+  },
+  {
+    "model": "Qwen2.5-7B-Instruct",
+    "rule": "R2",
+    "chunk": "9fa73d7153b137b58566d57f8cd7658a2b665f428990c7dcfc8673dfaf109421_1",
+    "what": "already in the chunk: road safety"
+  },
+  {
+    "model": "Qwen2.5-7B-Instruct",
+    "rule": "R6",
+    "chunk": "9fa73d7153b137b58566d57f8cd7658a2b665f428990c7dcfc8673dfaf109421_1",
+    "what": "no related words"
+  },
+  {
+    "model": "Qwen2.5-7B-Instruct",
+    "rule": "R2",
+    "chunk": "8542fca7088bda1fb6ba33fcfdeb1e7894476bc8a3a2009847d4615811817402_10",
+    "what": "already in the chunk: service center"
+  },
+  {
+    "model": "Qwen2.5-7B-Instruct",
+    "rule": "K2",
+    "chunk": "edad991ac7d6a9e169473fc543006e6935e11d89e000b4182e3d6ba81d3fd27c_1",
+    "what": "not in the chunk: Aventro Certified Pre-Owned vehicles"
+  },
+  {
+    "model": "Qwen2.5-7B-Instruct",
+    "rule": "R2",
+    "chunk": "edad991ac7d6a9e169473fc543006e6935e11d89e000b4182e3d6ba81d3fd27c_1",
+    "what": "already in the chunk: inspection"
+  },
+  {
+    "model": "Qwen2.5-7B-Instruct",
+    "rule": "Q5",
+    "chunk": "e4e6815a7e6ab3b8a09d6268b67a0fa8e508ac398c190e476a197e98036d677a_10",
+    "what": "0.33 of content words in the chunk: What is the timeline for selling a car with Aventro?"
+  },
+  {
+    "model": "Qwen2.5-7B-Instruct",
+    "rule": "R2",
+    "chunk": "e4e6815a7e6ab3b8a09d6268b67a0fa8e508ac398c190e476a197e98036d677a_10",
+    "what": "already in the chunk: inspection"
+  },
+  {
+    "model": "Qwen2.5-7B-Instruct",
+    "rule": "R2",
+    "chunk": "e4e6815a7e6ab3b8a09d6268b67a0fa8e508ac398c190e476a197e98036d677a_10",
+    "what": "already in the chunk: payment"
+  },
+  {
+    "model": "Qwen2.5-7B-Instruct",
+    "rule": "R2",
+    "chunk": "e4e6815a7e6ab3b8a09d6268b67a0fa8e508ac398c190e476a197e98036d677a_10",
+    "what": "already in the chunk: same day"
+  },
+  {
+    "model": "Qwen2.5-7B-Instruct",
+    "rule": "K4",
+    "chunk": "e4e6815a7e6ab3b8a09d6268b67a0fa8e508ac398c190e476a197e98036d677a_12",
+    "what": "no keywords"
+  },
+  {
+    "model": "Qwen2.5-7B-Instruct",
+    "rule": "R6",
+    "chunk": "e4e6815a7e6ab3b8a09d6268b67a0fa8e508ac398c190e476a197e98036d677a_12",
+    "what": "no related words"
+  },
+  {
+    "model": "Qwen2.5-7B-Instruct",
+    "rule": "Q5",
+    "chunk": "8f66a76f73d43cdbab34502dfd7e32fbe7ce8c66ddd32a8144e581ce218463e8_4",
+    "what": "0.00 of content words in the chunk: How does ABS know when to activate?"
+  },
+  {
+    "model": "Qwen2.5-7B-Instruct",
+    "rule": "R2",
+    "chunk": "8f66a76f73d43cdbab34502dfd7e32fbe7ce8c66ddd32a8144e581ce218463e8_4",
+    "what": "already in the chunk: sudden decrease"
+  },
+  {
+    "model": "Qwen2.5-7B-Instruct",
+    "rule": "R2",
+    "chunk": "8f66a76f73d43cdbab34502dfd7e32fbe7ce8c66ddd32a8144e581ce218463e8_4",
+    "what": "already in the chunk: potential lock-up"
+  },
+  {
+    "model": "Qwen2.5-7B-Instruct",
+    "rule": "R6",
+    "chunk": "8f66a76f73d43cdbab34502dfd7e32fbe7ce8c66ddd32a8144e581ce218463e8_4",
+    "what": "no related words"
+  },
+  {
+    "model": "Qwen2.5-7B-Instruct",
+    "rule": "R2",
+    "chunk": "d65a45c8be18833b9e127e5c1264e24ab69ceb4a1e36510e8858503dd294049a_10",
+    "what": "already in the chunk: tournaments"
+  },
+  {
+    "model": "Qwen2.5-7B-Instruct",
+    "rule": "R2",
+    "chunk": "d65a45c8be18833b9e127e5c1264e24ab69ceb4a1e36510e8858503dd294049a_10",
+    "what": "already in the chunk: games"
+  },
+  {
+    "model": "Qwen2.5-7B-Instruct",
+    "rule": "R2",
+    "chunk": "d65a45c8be18833b9e127e5c1264e24ab69ceb4a1e36510e8858503dd294049a_10",
+    "what": "already in the chunk: workshops"
+  },
+  {
+    "model": "Qwen2.5-7B-Instruct",
+    "rule": "R2",
+    "chunk": "d65a45c8be18833b9e127e5c1264e24ab69ceb4a1e36510e8858503dd294049a_10",
+    "what": "already in the chunk: strategic games"
+  },
+  {
+    "model": "Qwen2.5-7B-Instruct",
+    "rule": "R2",
+    "chunk": "d65a45c8be18833b9e127e5c1264e24ab69ceb4a1e36510e8858503dd294049a_10",
+    "what": "already in the chunk: chess invitational"
+  },
+  {
+    "model": "Qwen2.5-7B-Instruct",
+    "rule": "R6",
+    "chunk": "d65a45c8be18833b9e127e5c1264e24ab69ceb4a1e36510e8858503dd294049a_10",
+    "what": "no related words"
+  },
+  {
+    "model": "Qwen2.5-7B-Instruct",
+    "rule": "R2",
+    "chunk": "ca6f9c2cd6277f2dbd2573d96958c3821b9115ef6dbc1b4c98b8f1f74762ecb5_6",
+    "what": "already in the chunk: museum"
+  },
+  {
+    "model": "Qwen2.5-7B-Instruct",
+    "rule": "R2",
+    "chunk": "ca6f9c2cd6277f2dbd2573d96958c3821b9115ef6dbc1b4c98b8f1f74762ecb5_6",
+    "what": "already in the chunk: preservation"
+  },
+  {
+    "model": "Qwen2.5-7B-Instruct",
+    "rule": "R2",
+    "chunk": "ca6f9c2cd6277f2dbd2573d96958c3821b9115ef6dbc1b4c98b8f1f74762ecb5_6",
+    "what": "already in the chunk: community"
+  },
+  {
+    "model": "Qwen2.5-7B-Instruct",
+    "rule": "R2",
+    "chunk": "ca6f9c2cd6277f2dbd2573d96958c3821b9115ef6dbc1b4c98b8f1f74762ecb5_6",
+    "what": "already in the chunk: initiatives"
+  },
+  {
+    "model": "Qwen2.5-7B-Instruct",
+    "rule": "R2",
+    "chunk": "ca6f9c2cd6277f2dbd2573d96958c3821b9115ef6dbc1b4c98b8f1f74762ecb5_6",
+    "what": "already in the chunk: portfolios"
+  },
+  {
+    "model": "Qwen2.5-7B-Instruct",
+    "rule": "R6",
+    "chunk": "ca6f9c2cd6277f2dbd2573d96958c3821b9115ef6dbc1b4c98b8f1f74762ecb5_6",
+    "what": "no related words"
+  },
+  {
+    "model": "Qwen2.5-7B-Instruct",
+    "rule": "K3",
+    "chunk": "6bd8ec7183ee0407dee579078b609dfea17f3ef31420c3235cfc8de2a0a0d4ab_13",
+    "what": "classical and contemporary management theories"
+  },
+  {
+    "model": "Qwen2.5-7B-Instruct",
+    "rule": "R2",
+    "chunk": "6bd8ec7183ee0407dee579078b609dfea17f3ef31420c3235cfc8de2a0a0d4ab_13",
+    "what": "already in the chunk: organizational settings"
+  },
+  {
+    "model": "Qwen2.5-7B-Instruct",
+    "rule": "R2",
+    "chunk": "6bd8ec7183ee0407dee579078b609dfea17f3ef31420c3235cfc8de2a0a0d4ab_13",
+    "what": "already in the chunk: graduate standing"
+  },
+  {
+    "model": "Qwen2.5-7B-Instruct",
+    "rule": "R2",
+    "chunk": "1486514f61b78711502f4e26ce76544b1b148cd392c2f4e48bf4f0b59089b9f5_12",
+    "what": "already in the chunk: bending"
+  },
+  {
+    "model": "Qwen2.5-7B-Instruct",
+    "rule": "R2",
+    "chunk": "1486514f61b78711502f4e26ce76544b1b148cd392c2f4e48bf4f0b59089b9f5_12",
+    "what": "already in the chunk: torsion"
+  },
+  {
+    "model": "Qwen2.5-7B-Instruct",
+    "rule": "Q5",
+    "chunk": "4ec0fe502915ba1e096bd242c2e8cdc5c0d76216cd0e846d7547fea39ee27f7b_14",
+    "what": "0.33 of content words in the chunk: What topics are included in NURS 312?"
+  },
+  {
+    "model": "Qwen2.5-7B-Instruct",
+    "rule": "K2",
+    "chunk": "4ec0fe502915ba1e096bd242c2e8cdc5c0d76216cd0e846d7547fea39ee27f7b_14",
+    "what": "not in the chunk: prenatal care"
+  },
+  {
+    "model": "Qwen2.5-7B-Instruct",
+    "rule": "K2",
+    "chunk": "4ec0fe502915ba1e096bd242c2e8cdc5c0d76216cd0e846d7547fea39ee27f7b_14",
+    "what": "not in the chunk: perinatal care"
+  },
+  {
+    "model": "Qwen2.5-7B-Instruct",
+    "rule": "K2",
+    "chunk": "4ec0fe502915ba1e096bd242c2e8cdc5c0d76216cd0e846d7547fea39ee27f7b_14",
+    "what": "not in the chunk: 3 credit hours"
+  },
+  {
+    "model": "Qwen2.5-7B-Instruct",
+    "rule": "R2",
+    "chunk": "4ec0fe502915ba1e096bd242c2e8cdc5c0d76216cd0e846d7547fea39ee27f7b_14",
+    "what": "already in the chunk: postpartum care"
+  },
+  {
+    "model": "Qwen2.5-7B-Instruct",
+    "rule": "R2",
+    "chunk": "4ec0fe502915ba1e096bd242c2e8cdc5c0d76216cd0e846d7547fea39ee27f7b_14",
+    "what": "already in the chunk: family planning"
+  },
+  {
+    "model": "Qwen2.5-7B-Instruct",
+    "rule": "R2",
+    "chunk": "4ec0fe502915ba1e096bd242c2e8cdc5c0d76216cd0e846d7547fea39ee27f7b_14",
+    "what": "already in the chunk: newborn assessment"
+  },
+  {
+    "model": "Qwen2.5-7B-Instruct",
+    "rule": "R2",
+    "chunk": "4ec0fe502915ba1e096bd242c2e8cdc5c0d76216cd0e846d7547fea39ee27f7b_14",
+    "what": "already in the chunk: reproductive health issues"
+  },
+  {
+    "model": "Qwen2.5-7B-Instruct",
+    "rule": "S4",
+    "chunk": "87589336d689ec7f66c52dd4c6de516c1f18333a24f4fd0ef4858d8b64b2e3e4_27",
+    "what": "summary 27 words, chunk 20"
+  },
+  {
+    "model": "Qwen2.5-7B-Instruct",
+    "rule": "R2",
+    "chunk": "87589336d689ec7f66c52dd4c6de516c1f18333a24f4fd0ef4858d8b64b2e3e4_27",
+    "what": "already in the chunk: exposures"
+  },
+  {
+    "model": "Qwen2.5-7B-Instruct",
+    "rule": "R2",
+    "chunk": "87589336d689ec7f66c52dd4c6de516c1f18333a24f4fd0ef4858d8b64b2e3e4_27",
+    "what": "already in the chunk: risk"
+  },
+  {
+    "model": "Qwen2.5-7B-Instruct",
+    "rule": "R2",
+    "chunk": "87589336d689ec7f66c52dd4c6de516c1f18333a24f4fd0ef4858d8b64b2e3e4_27",
+    "what": "already in the chunk: population"
+  },
+  {
+    "model": "Qwen2.5-7B-Instruct",
+    "rule": "R2",
+    "chunk": "f2d418a2aad4a401e8cf0d7612357b017b2ae7924640550d958ad94d9cb39b54_1",
+    "what": "already in the chunk: standards"
+  },
+  {
+    "model": "Qwen2.5-7B-Instruct",
+    "rule": "R2",
+    "chunk": "f2d418a2aad4a401e8cf0d7612357b017b2ae7924640550d958ad94d9cb39b54_1",
+    "what": "already in the chunk: integrity"
+  },
+  {
+    "model": "Qwen2.5-7B-Instruct",
+    "rule": "R2",
+    "chunk": "f2d418a2aad4a401e8cf0d7612357b017b2ae7924640550d958ad94d9cb39b54_1",
+    "what": "already in the chunk: registration"
+  },
+  {
+    "model": "Qwen2.5-7B-Instruct",
+    "rule": "R2",
+    "chunk": "f2d418a2aad4a401e8cf0d7612357b017b2ae7924640550d958ad94d9cb39b54_1",
+    "what": "already in the chunk: wellness"
+  },
+  {
+    "model": "Qwen2.5-7B-Instruct",
+    "rule": "R2",
+    "chunk": "f2d418a2aad4a401e8cf0d7612357b017b2ae7924640550d958ad94d9cb39b54_1",
+    "what": "already in the chunk: career"
+  },
+  {
+    "model": "Qwen2.5-7B-Instruct",
+    "rule": "R2",
+    "chunk": "f2d418a2aad4a401e8cf0d7612357b017b2ae7924640550d958ad94d9cb39b54_1",
+    "what": "already in the chunk: technology"
+  },
+  {
+    "model": "Qwen2.5-7B-Instruct",
+    "rule": "R6",
+    "chunk": "f2d418a2aad4a401e8cf0d7612357b017b2ae7924640550d958ad94d9cb39b54_1",
+    "what": "no related words"
+  },
+  {
+    "model": "Qwen2.5-7B-Instruct",
+    "rule": "R2",
+    "chunk": "45810bc27e962ec8bcfee472e390219914485ecfe9f05393dfb3f4e381421be6_15",
+    "what": "already in the chunk: education"
+  },
+  {
+    "model": "Qwen2.5-7B-Instruct",
+    "rule": "R2",
+    "chunk": "45810bc27e962ec8bcfee472e390219914485ecfe9f05393dfb3f4e381421be6_15",
+    "what": "already in the chunk: network"
+  },
+  {
+    "model": "Qwen2.5-7B-Instruct",
+    "rule": "Q5",
+    "chunk": "7b74f1eece94d2fc2c86a450d157efbd1e5f1942b2dc7cebd203009a0ab7b7e7_6",
+    "what": "0.40 of content words in the chunk: Do I need to label my baggage when flying with CloudWay 24?"
+  },
+  {
+    "model": "Qwen2.5-7B-Instruct",
+    "rule": "R2",
+    "chunk": "7b74f1eece94d2fc2c86a450d157efbd1e5f1942b2dc7cebd203009a0ab7b7e7_6",
+    "what": "already in the chunk: luggage"
+  },
+  {
+    "model": "Qwen2.5-7B-Instruct",
+    "rule": "R2",
+    "chunk": "7b74f1eece94d2fc2c86a450d157efbd1e5f1942b2dc7cebd203009a0ab7b7e7_6",
+    "what": "already in the chunk: prohibited items"
+  },
+  {
+    "model": "Qwen2.5-7B-Instruct",
+    "rule": "R2",
+    "chunk": "53aa56685bea75717eba64411b14109fc0ba125f4199c56b5ec3fb33949755a9_2",
+    "what": "already in the chunk: capacity"
+  },
+  {
+    "model": "Qwen2.5-7B-Instruct",
+    "rule": "R2",
+    "chunk": "2f64fb8146b7476f815ca0a9f824994747988e0f034fc2593bcc61094badc456_2",
+    "what": "already in the chunk: global family"
+  },
+  {
+    "model": "Qwen2.5-7B-Instruct",
+    "rule": "R2",
+    "chunk": "2f64fb8146b7476f815ca0a9f824994747988e0f034fc2593bcc61094badc456_2",
+    "what": "already in the chunk: seamless travel"
+  },
+  {
+    "model": "Qwen2.5-7B-Instruct",
+    "rule": "R2",
+    "chunk": "2f64fb8146b7476f815ca0a9f824994747988e0f034fc2593bcc61094badc456_2",
+    "what": "already in the chunk: Dreamliners"
+  },
+  {
+    "model": "Qwen2.5-7B-Instruct",
+    "rule": "Q4",
+    "chunk": "10a00869d2a52838645b3bc69df4f9108e13e44b74c0d9f137db131c8e8cf37c_7",
+    "what": "What discounts do CloudWay 24 employees get on additional tickets? | Can CloudWay 24 employees upgrade to higher cabin classes? | Do CloudWay 24 employees earn loyalty points on discounted tickets? | How much discount do CloudWay 24 employees get on additional tickets? | What cabin classes can CloudWay 24 employees upgrade to?"
+  },
+  {
+    "model": "Qwen2.5-7B-Instruct",
+    "rule": "K3",
+    "chunk": "10a00869d2a52838645b3bc69df4f9108e13e44b74c0d9f137db131c8e8cf37c_7",
+    "what": "SkyPoints 24 loyalty program points"
+  },
+  {
+    "model": "Qwen2.5-7B-Instruct",
+    "rule": "R2",
+    "chunk": "10a00869d2a52838645b3bc69df4f9108e13e44b74c0d9f137db131c8e8cf37c_7",
+    "what": "already in the chunk: discounts"
+  },
+  {
+    "model": "Qwen2.5-7B-Instruct",
+    "rule": "R2",
+    "chunk": "10a00869d2a52838645b3bc69df4f9108e13e44b74c0d9f137db131c8e8cf37c_7",
+    "what": "already in the chunk: upgrades"
+  },
+  {
+    "model": "Qwen2.5-7B-Instruct",
+    "rule": "R2",
+    "chunk": "10a00869d2a52838645b3bc69df4f9108e13e44b74c0d9f137db131c8e8cf37c_7",
+    "what": "already in the chunk: loyalty"
+  },
+  {
+    "model": "Qwen2.5-7B-Instruct",
+    "rule": "R2",
+    "chunk": "10a00869d2a52838645b3bc69df4f9108e13e44b74c0d9f137db131c8e8cf37c_7",
+    "what": "already in the chunk: points"
+  },
+  {
+    "model": "Qwen2.5-7B-Instruct",
+    "rule": "R6",
+    "chunk": "10a00869d2a52838645b3bc69df4f9108e13e44b74c0d9f137db131c8e8cf37c_7",
+    "what": "no related words"
+  },
+  {
+    "model": "Qwen2.5-7B-Instruct",
+    "rule": "Q5",
+    "chunk": "5236c3d8324a9f4709f355f7d2b9f1823d89f2b08920fac01ef7c65b4186e496_2",
+    "what": "0.33 of content words in the chunk: What are the login options for CloudWay24?"
+  },
+  {
+    "model": "Qwen2.5-7B-Instruct",
+    "rule": "Q5",
+    "chunk": "5236c3d8324a9f4709f355f7d2b9f1823d89f2b08920fac01ef7c65b4186e496_12",
+    "what": "0.25 of content words in the chunk: Where can I find help with CloudWay24 issues?"
+  },
+  {
+    "model": "Qwen2.5-7B-Instruct",
+    "rule": "R2",
+    "chunk": "4e075e97da33944282c5be5f7b9cf92fac37e5076d3bd1d15247296e328cb795_19",
+    "what": "already in the chunk: PEK"
+  },
+  {
+    "model": "Qwen2.5-7B-Instruct",
+    "rule": "R2",
+    "chunk": "4e075e97da33944282c5be5f7b9cf92fac37e5076d3bd1d15247296e328cb795_19",
+    "what": "already in the chunk: PVG"
+  },
+  {
+    "model": "Qwen2.5-7B-Instruct",
+    "rule": "R2",
+    "chunk": "4e075e97da33944282c5be5f7b9cf92fac37e5076d3bd1d15247296e328cb795_19",
+    "what": "already in the chunk: CAN"
+  },
+  {
+    "model": "Qwen2.5-7B-Instruct",
+    "rule": "R2",
+    "chunk": "4e075e97da33944282c5be5f7b9cf92fac37e5076d3bd1d15247296e328cb795_19",
+    "what": "already in the chunk: SZX"
+  },
+  {
+    "model": "Qwen2.5-7B-Instruct",
+    "rule": "R2",
+    "chunk": "4e075e97da33944282c5be5f7b9cf92fac37e5076d3bd1d15247296e328cb795_19",
+    "what": "already in the chunk: CTU"
+  },
+  {
+    "model": "Qwen2.5-7B-Instruct",
+    "rule": "R2",
+    "chunk": "4e075e97da33944282c5be5f7b9cf92fac37e5076d3bd1d15247296e328cb795_19",
+    "what": "already in the chunk: SYD"
+  },
+  {
+    "model": "Qwen2.5-7B-Instruct",
+    "rule": "R2",
+    "chunk": "4e075e97da33944282c5be5f7b9cf92fac37e5076d3bd1d15247296e328cb795_19",
+    "what": "already in the chunk: MEL"
+  },
+  {
+    "model": "Qwen2.5-7B-Instruct",
+    "rule": "R2",
+    "chunk": "4e075e97da33944282c5be5f7b9cf92fac37e5076d3bd1d15247296e328cb795_19",
+    "what": "already in the chunk: BNE"
+  },
+  {
+    "model": "Qwen2.5-7B-Instruct",
+    "rule": "R2",
+    "chunk": "4e075e97da33944282c5be5f7b9cf92fac37e5076d3bd1d15247296e328cb795_19",
+    "what": "already in the chunk: PER"
+  },
+  {
+    "model": "Qwen2.5-7B-Instruct",
+    "rule": "R2",
+    "chunk": "4e075e97da33944282c5be5f7b9cf92fac37e5076d3bd1d15247296e328cb795_19",
+    "what": "already in the chunk: ADL"
+  },
+  {
+    "model": "Qwen2.5-7B-Instruct",
+    "rule": "R2",
+    "chunk": "4e075e97da33944282c5be5f7b9cf92fac37e5076d3bd1d15247296e328cb795_19",
+    "what": "already in the chunk: Airbus A350"
+  },
+  {
+    "model": "Qwen2.5-7B-Instruct",
+    "rule": "R2",
+    "chunk": "4e075e97da33944282c5be5f7b9cf92fac37e5076d3bd1d15247296e328cb795_19",
+    "what": "already in the chunk: Airbus A380"
+  },
+  {
+    "model": "Qwen2.5-7B-Instruct",
+    "rule": "R2",
+    "chunk": "4e075e97da33944282c5be5f7b9cf92fac37e5076d3bd1d15247296e328cb795_19",
+    "what": "already in the chunk: Boeing 787 Dreamliner"
+  },
+  {
+    "model": "Qwen2.5-7B-Instruct",
+    "rule": "R6",
+    "chunk": "4e075e97da33944282c5be5f7b9cf92fac37e5076d3bd1d15247296e328cb795_19",
+    "what": "no related words"
+  },
+  {
+    "model": "Qwen2.5-7B-Instruct",
+    "rule": "Q5",
+    "chunk": "a2b6b1fcdc606e7b49efaef21acc868e2518c5fbf6512bc9a727de91dde905d9_1",
+    "what": "0.43 of content words in the chunk: How many special items are included in CloudLux and CloudElite classes?"
+  },
+  {
+    "model": "Qwen2.5-7B-Instruct",
+    "rule": "K2",
+    "chunk": "a2b6b1fcdc606e7b49efaef21acc868e2518c5fbf6512bc9a727de91dde905d9_1",
+    "what": "not in the chunk: hunting rifles"
+  },
+  {
+    "model": "Qwen2.5-7B-Instruct",
+    "rule": "R2",
+    "chunk": "a2b6b1fcdc606e7b49efaef21acc868e2518c5fbf6512bc9a727de91dde905d9_1",
+    "what": "already in the chunk: entitlements"
+  },
+  {
+    "model": "Qwen2.5-7B-Instruct",
+    "rule": "R2",
+    "chunk": "a2b6b1fcdc606e7b49efaef21acc868e2518c5fbf6512bc9a727de91dde905d9_1",
+    "what": "already in the chunk: guidelines"
+  },
+  {
+    "model": "Qwen2.5-7B-Instruct",
+    "rule": "R2",
+    "chunk": "a2b6b1fcdc606e7b49efaef21acc868e2518c5fbf6512bc9a727de91dde905d9_1",
+    "what": "already in the chunk: sports equipment"
+  },
+  {
+    "model": "Qwen2.5-7B-Instruct",
+    "rule": "R2",
+    "chunk": "a2b6b1fcdc606e7b49efaef21acc868e2518c5fbf6512bc9a727de91dde905d9_1",
+    "what": "already in the chunk: musical instruments"
+  },
+  {
+    "model": "Qwen2.5-7B-Instruct",
+    "rule": "R2",
+    "chunk": "a2b6b1fcdc606e7b49efaef21acc868e2518c5fbf6512bc9a727de91dde905d9_1",
+    "what": "already in the chunk: ammunition"
+  },
+  {
+    "model": "Qwen2.5-7B-Instruct",
+    "rule": "Q5",
+    "chunk": "5ee99fae54c7375ba7c68a4c19a948dcbd6b4e1b523511815ada638e8dc8aed6_4",
+    "what": "0.43 of content words in the chunk: Under what conditions can CloudWay 24 crew members share rooms?"
+  },
+  {
+    "model": "Qwen2.5-7B-Instruct",
+    "rule": "K2",
+    "chunk": "5ee99fae54c7375ba7c68a4c19a948dcbd6b4e1b523511815ada638e8dc8aed6_4",
+    "what": "not in the chunk: secure accommodation"
+  },
+  {
+    "model": "Qwen2.5-7B-Instruct",
+    "rule": "R2",
+    "chunk": "5ee99fae54c7375ba7c68a4c19a948dcbd6b4e1b523511815ada638e8dc8aed6_4",
+    "what": "already in the chunk: voluntary"
+  },
+  {
+    "model": "Qwen2.5-7B-Instruct",
+    "rule": "R2",
+    "chunk": "5ee99fae54c7375ba7c68a4c19a948dcbd6b4e1b523511815ada638e8dc8aed6_4",
+    "what": "already in the chunk: standard"
+  },
+  {
+    "model": "Qwen2.5-7B-Instruct",
+    "rule": "Q5",
+    "chunk": "11f9f83a6252fd1fbc484f1624693cac18db9fd51602c9844ac2fb40c8a24c95_13",
+    "what": "0.33 of content words in the chunk: What does CloudWay 24 promote its service as?"
+  },
+  {
+    "model": "Qwen2.5-7B-Instruct",
+    "rule": "R2",
+    "chunk": "11f9f83a6252fd1fbc484f1624693cac18db9fd51602c9844ac2fb40c8a24c95_13",
+    "what": "already in the chunk: seamless"
+  },
+  {
+    "model": "Qwen2.5-7B-Instruct",
+    "rule": "R2",
+    "chunk": "11f9f83a6252fd1fbc484f1624693cac18db9fd51602c9844ac2fb40c8a24c95_13",
+    "what": "already in the chunk: global"
+  },
+  {
+    "model": "Qwen2.5-7B-Instruct",
+    "rule": "Q5",
+    "chunk": "87e91083023e08d3e9204bb31fceb292f3fef71709c5f577c1806c86badd86e3_1",
+    "what": "0.00 of content words in the chunk: Which product won the Red Dot Product Design Award?"
+  },
+  {
+    "model": "Qwen2.5-7B-Instruct",
+    "rule": "R2",
+    "chunk": "87e91083023e08d3e9204bb31fceb292f3fef71709c5f577c1806c86badd86e3_1",
+    "what": "already in the chunk: ethical"
+  },
+  {
+    "model": "Qwen2.5-7B-Instruct",
+    "rule": "R2",
+    "chunk": "87e91083023e08d3e9204bb31fceb292f3fef71709c5f577c1806c86badd86e3_1",
+    "what": "already in the chunk: leadership"
+  },
+  {
+    "model": "Qwen2.5-7B-Instruct",
+    "rule": "R2",
+    "chunk": "c79fbad6d0ae64a338a0f4f1978f15d849acd764a679cd52082f728956910d98_2",
+    "what": "already in the chunk: charging"
+  },
+  {
+    "model": "Qwen2.5-7B-Instruct",
+    "rule": "R2",
+    "chunk": "c79fbad6d0ae64a338a0f4f1978f15d849acd764a679cd52082f728956910d98_2",
+    "what": "already in the chunk: accessories"
+  },
+  {
+    "model": "Qwen2.5-7B-Instruct",
+    "rule": "Q5",
+    "chunk": "9cc4ae7ebd2507efeaaf98cb2745b5465f1e2940c0a6d0da8829b70a48e199ce_2",
+    "what": "0.40 of content words in the chunk: Does the Velvera One series have long-term support?"
+  },
+  {
+    "model": "Qwen2.5-7B-Instruct",
+    "rule": "R2",
+    "chunk": "9cc4ae7ebd2507efeaaf98cb2745b5465f1e2940c0a6d0da8829b70a48e199ce_14",
+    "what": "already in the chunk: storage"
+  },
+  {
+    "model": "Qwen2.5-7B-Instruct",
+    "rule": "R2",
+    "chunk": "9cc4ae7ebd2507efeaaf98cb2745b5465f1e2940c0a6d0da8829b70a48e199ce_14",
+    "what": "already in the chunk: ram"
+  },
+  {
+    "model": "Qwen2.5-7B-Instruct",
+    "rule": "R2",
+    "chunk": "9cc4ae7ebd2507efeaaf98cb2745b5465f1e2940c0a6d0da8829b70a48e199ce_14",
+    "what": "already in the chunk: FHD+"
+  },
+  {
+    "model": "Qwen2.5-7B-Instruct",
+    "rule": "R2",
+    "chunk": "9cc4ae7ebd2507efeaaf98cb2745b5465f1e2940c0a6d0da8829b70a48e199ce_14",
+    "what": "already in the chunk: Snapdragon"
+  },
+  {
+    "model": "Qwen2.5-7B-Instruct",
+    "rule": "R2",
+    "chunk": "9cc4ae7ebd2507efeaaf98cb2745b5465f1e2940c0a6d0da8829b70a48e199ce_14",
+    "what": "already in the chunk: Helio G85"
+  },
+  {
+    "model": "Qwen2.5-7B-Instruct",
+    "rule": "R2",
+    "chunk": "9cc4ae7ebd2507efeaaf98cb2745b5465f1e2940c0a6d0da8829b70a48e199ce_14",
+    "what": "already in the chunk: price"
+  },
+  {
+    "model": "Qwen2.5-7B-Instruct",
+    "rule": "R2",
+    "chunk": "5ee8554d9b5fb33ace9a91202f0d9cb964584ba6942d8dde2ea83e671afe89dd_7",
+    "what": "already in the chunk: wireless charging"
+  },
+  {
+    "model": "Qwen2.5-7B-Instruct",
+    "rule": "R2",
+    "chunk": "5ee8554d9b5fb33ace9a91202f0d9cb964584ba6942d8dde2ea83e671afe89dd_7",
+    "what": "already in the chunk: gradual shading"
+  },
+  {
+    "model": "Qwen2.5-7B-Instruct",
+    "rule": "R2",
+    "chunk": "5ee8554d9b5fb33ace9a91202f0d9cb964584ba6942d8dde2ea83e671afe89dd_7",
+    "what": "already in the chunk: artistic shading"
+  },
+  {
+    "model": "Qwen2.5-7B-Instruct",
+    "rule": "S3",
+    "chunk": "e2d069cc7af9ba049c76d7a2a41f3e10e90eb25e6bc9dbcf3ca0d708fb39fbd5_38",
+    "what": "The chunk outlines operational risk mitigation strategies including quality control, supplier audits, comprehensive testing, security-by-design, incident response, insurance, talent retention, and succession planning."
+  },
+  {
+    "model": "Qwen2.5-7B-Instruct",
+    "rule": "R2",
+    "chunk": "e2d069cc7af9ba049c76d7a2a41f3e10e90eb25e6bc9dbcf3ca0d708fb39fbd5_38",
+    "what": "already in the chunk: testing"
+  },
+  {
+    "model": "Qwen2.5-7B-Instruct",
+    "rule": "R2",
+    "chunk": "e2d069cc7af9ba049c76d7a2a41f3e10e90eb25e6bc9dbcf3ca0d708fb39fbd5_38",
+    "what": "already in the chunk: audits"
+  },
+  {
+    "model": "Qwen2.5-7B-Instruct",
+    "rule": "R2",
+    "chunk": "e2d069cc7af9ba049c76d7a2a41f3e10e90eb25e6bc9dbcf3ca0d708fb39fbd5_38",
+    "what": "already in the chunk: breaches"
+  },
+  {
+    "model": "Qwen2.5-7B-Instruct",
+    "rule": "R2",
+    "chunk": "e2d069cc7af9ba049c76d7a2a41f3e10e90eb25e6bc9dbcf3ca0d708fb39fbd5_38",
+    "what": "already in the chunk: response"
+  },
+  {
+    "model": "Qwen2.5-7B-Instruct",
+    "rule": "R2",
+    "chunk": "e2d069cc7af9ba049c76d7a2a41f3e10e90eb25e6bc9dbcf3ca0d708fb39fbd5_38",
+    "what": "already in the chunk: insurance"
+  },
+  {
+    "model": "Qwen2.5-7B-Instruct",
+    "rule": "R2",
+    "chunk": "e2d069cc7af9ba049c76d7a2a41f3e10e90eb25e6bc9dbcf3ca0d708fb39fbd5_38",
+    "what": "already in the chunk: transfer"
+  },
+  {
+    "model": "Qwen2.5-7B-Instruct",
+    "rule": "R2",
+    "chunk": "e2d069cc7af9ba049c76d7a2a41f3e10e90eb25e6bc9dbcf3ca0d708fb39fbd5_38",
+    "what": "already in the chunk: compensation"
+  },
+  {
+    "model": "Qwen2.5-7B-Instruct",
+    "rule": "R6",
+    "chunk": "e2d069cc7af9ba049c76d7a2a41f3e10e90eb25e6bc9dbcf3ca0d708fb39fbd5_38",
+    "what": "no related words"
+  },
+  {
+    "model": "Qwen2.5-7B-Instruct",
+    "rule": "K2",
+    "chunk": "1e7c6791664f0318ad47416aa6462ce45bed2ac79ccff0f5ec7f6718f93a3df5_5",
+    "what": "not in the chunk: 16MP front"
+  },
+  {
+    "model": "Qwen2.5-7B-Instruct",
+    "rule": "K2",
+    "chunk": "1e7c6791664f0318ad47416aa6462ce45bed2ac79ccff0f5ec7f6718f93a3df5_5",
+    "what": "not in the chunk: 6000mAh battery"
+  },
+  {
+    "model": "Qwen2.5-7B-Instruct",
+    "rule": "K2",
+    "chunk": "1e7c6791664f0318ad47416aa6462ce45bed2ac79ccff0f5ec7f6718f93a3df5_5",
+    "what": "not in the chunk: 128GB / 256GB storage"
+  },
+  {
+    "model": "Qwen2.5-7B-Instruct",
+    "rule": "K2",
+    "chunk": "1e7c6791664f0318ad47416aa6462ce45bed2ac79ccff0f5ec7f6718f93a3df5_5",
+    "what": "not in the chunk: 6GB RAM"
+  },
+  {
+    "model": "Qwen2.5-7B-Instruct",
+    "rule": "Q4",
+    "chunk": "cbfffad16c485de442323ff8f8792caf8072fae4aca3a9982cf98ec4b759eab7_3",
+    "what": "What are the specifications of the Velvera Edge series? | What is the display type of the Velvera Edge series? | What are the camera specifications of the Velvera Edge series? | What are the charging options available for the Velvera Edge series? | What are the biometric features of the Velvera Edge series?"
+  },
+  {
+    "model": "Qwen2.5-7B-Instruct",
+    "rule": "R2",
+    "chunk": "cbfffad16c485de442323ff8f8792caf8072fae4aca3a9982cf98ec4b759eab7_3",
+    "what": "already in the chunk: Android 14"
+  },
+  {
+    "model": "Qwen2.5-7B-Instruct",
+    "rule": "R2",
+    "chunk": "cbfffad16c485de442323ff8f8792caf8072fae4aca3a9982cf98ec4b759eab7_3",
+    "what": "already in the chunk: stereo speakers"
+  },
+  {
+    "model": "Qwen2.5-7B-Instruct",
+    "rule": "R2",
+    "chunk": "cbfffad16c485de442323ff8f8792caf8072fae4aca3a9982cf98ec4b759eab7_3",
+    "what": "already in the chunk: NFC"
+  },
+  {
+    "model": "Qwen2.5-7B-Instruct",
+    "rule": "R2",
+    "chunk": "cbfffad16c485de442323ff8f8792caf8072fae4aca3a9982cf98ec4b759eab7_6",
+    "what": "already in the chunk: fast charging"
+  },
+  {
+    "model": "Qwen2.5-7B-Instruct",
+    "rule": "R2",
+    "chunk": "cbfffad16c485de442323ff8f8792caf8072fae4aca3a9982cf98ec4b759eab7_6",
+    "what": "already in the chunk: wireless charging"
+  },
+  {
+    "model": "Qwen2.5-7B-Instruct",
+    "rule": "R2",
+    "chunk": "cbfffad16c485de442323ff8f8792caf8072fae4aca3a9982cf98ec4b759eab7_6",
+    "what": "already in the chunk: Hi-Res audio"
+  },
+  {
+    "model": "Qwen2.5-7B-Instruct",
+    "rule": "R2",
+    "chunk": "a23b8d4525cd5ad6bb36b162e0af3dd1909f625e729aa13c6d64b75ea02d03ee_8",
+    "what": "already in the chunk: diving"
+  },
+  {
+    "model": "Qwen2.5-7B-Instruct",
+    "rule": "S4",
+    "chunk": "ca79d2199ad9fb3459bfe2cb470fdb1b8ea585c6501cdb176535610ec8a43cfc_10",
+    "what": "summary 34 words, chunk 32"
+  },
+  {
+    "model": "Qwen2.5-7B-Instruct",
+    "rule": "Q5",
+    "chunk": "00555dbc3183e44d5eb8e32b2cf715e166ac22261a884024970cc87a3b4591c6_8",
+    "what": "0.43 of content words in the chunk: What are the options for getting help with my cheque book request at ZX Bank?"
+  },
+  {
+    "model": "Qwen2.5-7B-Instruct",
+    "rule": "S5",
+    "chunk": "c6cc1fe5d3c4115e583ee0dfd143df860df84989d69552b2d761df2740c6c8f7_1",
+    "what": "numbers not in the chunk: ['15']"
+  },
+  {
+    "model": "Qwen2.5-7B-Instruct",
+    "rule": "R2",
+    "chunk": "c6cc1fe5d3c4115e583ee0dfd143df860df84989d69552b2d761df2740c6c8f7_1",
+    "what": "already in the chunk: details"
+  },
+  {
+    "model": "Qwen2.5-7B-Instruct",
+    "rule": "R2",
+    "chunk": "c6cc1fe5d3c4115e583ee0dfd143df860df84989d69552b2d761df2740c6c8f7_1",
+    "what": "already in the chunk: locations"
+  },
+  {
+    "model": "Qwen2.5-7B-Instruct",
+    "rule": "R2",
+    "chunk": "c6cc1fe5d3c4115e583ee0dfd143df860df84989d69552b2d761df2740c6c8f7_1",
+    "what": "already in the chunk: network"
+  },
+  {
+    "model": "Qwen2.5-7B-Instruct",
+    "rule": "R6",
+    "chunk": "c6cc1fe5d3c4115e583ee0dfd143df860df84989d69552b2d761df2740c6c8f7_1",
+    "what": "no related words"
+  },
+  {
+    "model": "Qwen2.5-7B-Instruct",
+    "rule": "R6",
+    "chunk": "849f73bd5ba235823084a6edf4749c290d020d6028fcd15f4717907004cdbdfc_5",
+    "what": "no related words"
+  },
+  {
+    "model": "Qwen2.5-7B-Instruct",
+    "rule": "R2",
+    "chunk": "96c21abcfe965fb16f34f96a2e0c9ed10952cac783218e5b03ad39a3a0ed372a_5",
+    "what": "already in the chunk: behala"
+  },
+  {
+    "model": "Qwen2.5-7B-Instruct",
+    "rule": "R2",
+    "chunk": "96c21abcfe965fb16f34f96a2e0c9ed10952cac783218e5b03ad39a3a0ed372a_5",
+    "what": "already in the chunk: howrah"
+  },
+  {
+    "model": "Qwen2.5-7B-Instruct",
+    "rule": "R2",
+    "chunk": "96c21abcfe965fb16f34f96a2e0c9ed10952cac783218e5b03ad39a3a0ed372a_5",
+    "what": "already in the chunk: barisha"
+  },
+  {
+    "model": "Qwen2.5-7B-Instruct",
+    "rule": "R6",
+    "chunk": "96c21abcfe965fb16f34f96a2e0c9ed10952cac783218e5b03ad39a3a0ed372a_5",
+    "what": "no related words"
+  },
+  {
+    "model": "Qwen2.5-7B-Instruct",
+    "rule": "K2",
+    "chunk": "db095abcb044747f55bfd7585d4ba1a1b06f8c1317fc00f546c78d136106c04e_5",
+    "what": "not in the chunk: submit form"
+  },
+  {
+    "model": "Qwen2.5-7B-Instruct",
+    "rule": "K2",
+    "chunk": "db095abcb044747f55bfd7585d4ba1a1b06f8c1317fc00f546c78d136106c04e_5",
+    "what": "not in the chunk: initiate conversion"
+  },
+  {
+    "model": "Qwen2.5-7B-Instruct",
+    "rule": "R2",
+    "chunk": "db095abcb044747f55bfd7585d4ba1a1b06f8c1317fc00f546c78d136106c04e_5",
+    "what": "already in the chunk: submit"
+  },
+  {
+    "model": "Qwen2.5-7B-Instruct",
+    "rule": "R2",
+    "chunk": "db095abcb044747f55bfd7585d4ba1a1b06f8c1317fc00f546c78d136106c04e_5",
+    "what": "already in the chunk: hand over"
+  },
+  {
+    "model": "Qwen2.5-7B-Instruct",
+    "rule": "R2",
+    "chunk": "db095abcb044747f55bfd7585d4ba1a1b06f8c1317fc00f546c78d136106c04e_5",
+    "what": "already in the chunk: verify"
+  },
+  {
+    "model": "Qwen2.5-7B-Instruct",
+    "rule": "R2",
+    "chunk": "db095abcb044747f55bfd7585d4ba1a1b06f8c1317fc00f546c78d136106c04e_5",
+    "what": "already in the chunk: initiate"
+  },
+  {
+    "model": "Qwen2.5-7B-Instruct",
+    "rule": "R6",
+    "chunk": "db095abcb044747f55bfd7585d4ba1a1b06f8c1317fc00f546c78d136106c04e_5",
+    "what": "no related words"
+  },
+  {
+    "model": "Qwen2.5-7B-Instruct",
+    "rule": "R2",
+    "chunk": "db095abcb044747f55bfd7585d4ba1a1b06f8c1317fc00f546c78d136106c04e_9",
+    "what": "already in the chunk: contact"
+  },
+  {
+    "model": "Qwen2.5-7B-Instruct",
+    "rule": "R2",
+    "chunk": "db095abcb044747f55bfd7585d4ba1a1b06f8c1317fc00f546c78d136106c04e_9",
+    "what": "already in the chunk: branch"
+  },
+  {
+    "model": "Qwen2.5-7B-Instruct",
+    "rule": "R2",
+    "chunk": "db095abcb044747f55bfd7585d4ba1a1b06f8c1317fc00f546c78d136106c04e_9",
+    "what": "already in the chunk: app"
+  },
+  {
+    "model": "Qwen2.5-7B-Instruct",
+    "rule": "R2",
+    "chunk": "db095abcb044747f55bfd7585d4ba1a1b06f8c1317fc00f546c78d136106c04e_9",
+    "what": "already in the chunk: AI"
+  },
+  {
+    "model": "Qwen2.5-7B-Instruct",
+    "rule": "R2",
+    "chunk": "db095abcb044747f55bfd7585d4ba1a1b06f8c1317fc00f546c78d136106c04e_9",
+    "what": "already in the chunk: chatbot"
+  },
+  {
+    "model": "Qwen2.5-7B-Instruct",
+    "rule": "R2",
+    "chunk": "db095abcb044747f55bfd7585d4ba1a1b06f8c1317fc00f546c78d136106c04e_9",
+    "what": "already in the chunk: assistance"
+  },
+  {
+    "model": "Qwen2.5-7B-Instruct",
+    "rule": "R6",
+    "chunk": "db095abcb044747f55bfd7585d4ba1a1b06f8c1317fc00f546c78d136106c04e_9",
+    "what": "no related words"
+  },
+  {
+    "model": "Qwen2.5-7B-Instruct",
+    "rule": "R2",
+    "chunk": "86b9d76e81c84b588fcf81d71370c3ddc80944538521da2e1b38239205b3171c_13",
+    "what": "already in the chunk: points"
+  },
+  {
+    "model": "Qwen2.5-7B-Instruct",
+    "rule": "R2",
+    "chunk": "86b9d76e81c84b588fcf81d71370c3ddc80944538521da2e1b38239205b3171c_13",
+    "what": "already in the chunk: vouchers"
+  },
+  {
+    "model": "Qwen2.5-7B-Instruct",
+    "rule": "R2",
+    "chunk": "86b9d76e81c84b588fcf81d71370c3ddc80944538521da2e1b38239205b3171c_13",
+    "what": "already in the chunk: cashback"
+  },
+  {
+    "model": "Qwen2.5-7B-Instruct",
+    "rule": "R2",
+    "chunk": "86b9d76e81c84b588fcf81d71370c3ddc80944538521da2e1b38239205b3171c_13",
+    "what": "already in the chunk: gift cards"
+  },
+  {
+    "model": "Qwen2.5-7B-Instruct",
+    "rule": "Q5",
+    "chunk": "d3955a50a3bf2d9a880261ff70eecd7fae5873aced2849b3acf0c358f340b4ed_1",
+    "what": "0.25 of content words in the chunk: What is the minimum monthly income required for a salaried individual to get a car loan from ZX Bank?"
+  },
+  {
+    "model": "Qwen2.5-7B-Instruct",
+    "rule": "Q5",
+    "chunk": "d3955a50a3bf2d9a880261ff70eecd7fae5873aced2849b3acf0c358f340b4ed_1",
+    "what": "0.40 of content words in the chunk: What documents are required for a car loan application with ZX Bank?"
+  },
+  {
+    "model": "Qwen2.5-32B-Instruct",
+    "rule": "Q4",
+    "chunk": "0e13739019e628ad0e86472b02d950a359011a472e20788bd64a582deaf6875f_3",
+    "what": "What are the prices for the petrol variants of the Aventro Aero Hatchback? | What are the prices for the diesel variants of the Aventro Aero Hatchback? | What are the prices for the electric variants of the Aventro Aero Hatchback? | What are the prices for the hybrid variants of the Aventro Aero Hatchback?"
+  },
+  {
+    "model": "Qwen2.5-32B-Instruct",
+    "rule": "R2",
+    "chunk": "0e13739019e628ad0e86472b02d950a359011a472e20788bd64a582deaf6875f_3",
+    "what": "already in the chunk: pricing"
+  },
+  {
+    "model": "Qwen2.5-32B-Instruct",
+    "rule": "R2",
+    "chunk": "11ed190ca3fd2d8bf37ab0ce5f97f254a41f72a76263397f2db0f79cdef78d21_7",
+    "what": "already in the chunk: hours"
+  },
+  {
+    "model": "Qwen2.5-32B-Instruct",
+    "rule": "Q5",
+    "chunk": "ef45e38ea3806cd8eb7f9caf6f559d9fbf182d8e93c266b5ba6b9ea6bce6f751_2",
+    "what": "0.40 of content words in the chunk: What should I do if the key or start button isn't working on my Aventro vehicle?"
+  },
+  {
+    "model": "Qwen2.5-32B-Instruct",
+    "rule": "Q5",
+    "chunk": "8542fca7088bda1fb6ba33fcfdeb1e7894476bc8a3a2009847d4615811817402_10",
+    "what": "0.40 of content words in the chunk: Where is the main office of Aventro Motors Pvt. Ltd. located?"
+  },
+  {
+    "model": "Qwen2.5-32B-Instruct",
+    "rule": "R6",
+    "chunk": "e4e6815a7e6ab3b8a09d6268b67a0fa8e508ac398c190e476a197e98036d677a_12",
+    "what": "no related words"
+  },
+  {
+    "model": "Qwen2.5-32B-Instruct",
+    "rule": "Q5",
+    "chunk": "8f66a76f73d43cdbab34502dfd7e32fbe7ce8c66ddd32a8144e581ce218463e8_4",
+    "what": "0.33 of content words in the chunk: What triggers the activation of the ABS system?"
+  },
+  {
+    "model": "Qwen2.5-32B-Instruct",
+    "rule": "K3",
+    "chunk": "8f66a76f73d43cdbab34502dfd7e32fbe7ce8c66ddd32a8144e581ce218463e8_4",
+    "what": "sudden decrease in wheel speed"
+  },
+  {
+    "model": "Qwen2.5-32B-Instruct",
+    "rule": "R2",
+    "chunk": "391c386ca363f117acc2b90ec1d67b17cc8d221d2f19e51c0e957dc865f4d85d_10",
+    "what": "already in the chunk: classrooms"
+  },
+  {
+    "model": "Qwen2.5-32B-Instruct",
+    "rule": "R2",
+    "chunk": "391c386ca363f117acc2b90ec1d67b17cc8d221d2f19e51c0e957dc865f4d85d_10",
+    "what": "already in the chunk: labs"
+  },
+  {
+    "model": "Qwen2.5-32B-Instruct",
+    "rule": "K3",
+    "chunk": "d65a45c8be18833b9e127e5c1264e24ab69ceb4a1e36510e8858503dd294049a_10",
+    "what": "Fall 2023 Inter-University Chess Invitational"
+  },
+  {
+    "model": "Qwen2.5-32B-Instruct",
+    "rule": "R2",
+    "chunk": "d65a45c8be18833b9e127e5c1264e24ab69ceb4a1e36510e8858503dd294049a_10",
+    "what": "already in the chunk: tournaments"
+  },
+  {
+    "model": "Qwen2.5-32B-Instruct",
+    "rule": "R2",
+    "chunk": "d65a45c8be18833b9e127e5c1264e24ab69ceb4a1e36510e8858503dd294049a_10",
+    "what": "already in the chunk: games nights"
+  },
+  {
+    "model": "Qwen2.5-32B-Instruct",
+    "rule": "R2",
+    "chunk": "d65a45c8be18833b9e127e5c1264e24ab69ceb4a1e36510e8858503dd294049a_10",
+    "what": "already in the chunk: workshops"
+  },
+  {
+    "model": "Qwen2.5-32B-Instruct",
+    "rule": "Q5",
+    "chunk": "6bd8ec7183ee0407dee579078b609dfea17f3ef31420c3235cfc8de2a0a0d4ab_13",
+    "what": "0.25 of content words in the chunk: What does MGMT 501 at Cendara University cover?"
+  },
+  {
+    "model": "Qwen2.5-32B-Instruct",
+    "rule": "Q5",
+    "chunk": "6bd8ec7183ee0407dee579078b609dfea17f3ef31420c3235cfc8de2a0a0d4ab_13",
+    "what": "0.40 of content words in the chunk: How many credits is MGMT 501 at Cendara University?"
+  },
+  {
+    "model": "Qwen2.5-32B-Instruct",
+    "rule": "K3",
+    "chunk": "6bd8ec7183ee0407dee579078b609dfea17f3ef31420c3235cfc8de2a0a0d4ab_13",
+    "what": "classical and contemporary management theories"
+  },
+  {
+    "model": "Qwen2.5-32B-Instruct",
+    "rule": "K3",
+    "chunk": "4ec0fe502915ba1e096bd242c2e8cdc5c0d76216cd0e846d7547fea39ee27f7b_14",
+    "what": "Maternity & Women\u2019s Health Nursing"
+  },
+  {
+    "model": "Qwen2.5-32B-Instruct",
+    "rule": "S4",
+    "chunk": "87589336d689ec7f66c52dd4c6de516c1f18333a24f4fd0ef4858d8b64b2e3e4_27",
+    "what": "summary 21 words, chunk 20"
+  },
+  {
+    "model": "Qwen2.5-32B-Instruct",
+    "rule": "Q5",
+    "chunk": "2f64fb8146b7476f815ca0a9f824994747988e0f034fc2593bcc61094badc456_2",
+    "what": "0.33 of content words in the chunk: What does CloudWay 24 value in its mission?"
+  },
+  {
+    "model": "Qwen2.5-32B-Instruct",
+    "rule": "Q5",
+    "chunk": "2f64fb8146b7476f815ca0a9f824994747988e0f034fc2593bcc61094badc456_2",
+    "what": "0.33 of content words in the chunk: What is the aspiration of CloudWay 24 in its operations?"
+  },
+  {
+    "model": "Qwen2.5-32B-Instruct",
+    "rule": "K2",
+    "chunk": "2f64fb8146b7476f815ca0a9f824994747988e0f034fc2593bcc61094badc456_2",
+    "what": "not in the chunk: aspirations"
+  },
+  {
+    "model": "Qwen2.5-32B-Instruct",
+    "rule": "S4",
+    "chunk": "5236c3d8324a9f4709f355f7d2b9f1823d89f2b08920fac01ef7c65b4186e496_2",
+    "what": "summary 25 words, chunk 23"
+  },
+  {
+    "model": "Qwen2.5-32B-Instruct",
+    "rule": "Q5",
+    "chunk": "5236c3d8324a9f4709f355f7d2b9f1823d89f2b08920fac01ef7c65b4186e496_2",
+    "what": "0.33 of content words in the chunk: What are the login options for CloudWay 24?"
+  },
+  {
+    "model": "Qwen2.5-32B-Instruct",
+    "rule": "R2",
+    "chunk": "5236c3d8324a9f4709f355f7d2b9f1823d89f2b08920fac01ef7c65b4186e496_12",
+    "what": "already in the chunk: assistance"
+  },
+  {
+    "model": "Qwen2.5-32B-Instruct",
+    "rule": "S4",
+    "chunk": "5ee99fae54c7375ba7c68a4c19a948dcbd6b4e1b523511815ada638e8dc8aed6_4",
+    "what": "summary 24 words, chunk 23"
+  },
+  {
+    "model": "Qwen2.5-32B-Instruct",
+    "rule": "Q5",
+    "chunk": "5ee99fae54c7375ba7c68a4c19a948dcbd6b4e1b523511815ada638e8dc8aed6_4",
+    "what": "0.33 of content words in the chunk: How does CloudWay 24 ensure privacy and security for crew accommodations?"
+  },
+  {
+    "model": "Qwen2.5-32B-Instruct",
+    "rule": "R2",
+    "chunk": "c79fbad6d0ae64a338a0f4f1978f15d849acd764a679cd52082f728956910d98_2",
+    "what": "already in the chunk: screen"
+  },
+  {
+    "model": "Qwen2.5-32B-Instruct",
+    "rule": "K3",
+    "chunk": "5ee8554d9b5fb33ace9a91202f0d9cb964584ba6942d8dde2ea83e671afe89dd_7",
+    "what": "Snap Pencil to tablet edge"
+  },
+  {
+    "model": "Qwen2.5-32B-Instruct",
+    "rule": "R2",
+    "chunk": "e2d069cc7af9ba049c76d7a2a41f3e10e90eb25e6bc9dbcf3ca0d708fb39fbd5_38",
+    "what": "already in the chunk: succession planning"
+  },
+  {
+    "model": "Qwen2.5-32B-Instruct",
+    "rule": "Q4",
+    "chunk": "1e7c6791664f0318ad47416aa6462ce45bed2ac79ccff0f5ec7f6718f93a3df5_5",
+    "what": "What are the color options for the Velvera Core Max 128GB/256GB? | What processor does the Velvera Core Max 128GB/256GB use? | What are the display specifications of the Velvera Core Max 128GB/256GB? | How much storage and RAM does the Velvera Core Max 128GB/256GB have? | What are the camera specifications of the Velvera Core Max 128GB/256GB?"
+  },
+  {
+    "model": "Qwen2.5-32B-Instruct",
+    "rule": "K3",
+    "chunk": "1e7c6791664f0318ad47416aa6462ce45bed2ac79ccff0f5ec7f6718f93a3df5_5",
+    "what": "128GB / 256GB UFS 2.2"
+  },
+  {
+    "model": "Qwen2.5-32B-Instruct",
+    "rule": "Q5",
+    "chunk": "a23b8d4525cd5ad6bb36b162e0af3dd1909f625e729aa13c6d64b75ea02d03ee_8",
+    "what": "0.40 of content words in the chunk: What materials are used for the Velvera Watch cases?"
+  },
+  {
+    "model": "Qwen2.5-32B-Instruct",
+    "rule": "S4",
+    "chunk": "ca79d2199ad9fb3459bfe2cb470fdb1b8ea585c6501cdb176535610ec8a43cfc_10",
+    "what": "summary 34 words, chunk 32"
+  },
+  {
+    "model": "Qwen2.5-32B-Instruct",
+    "rule": "R2",
+    "chunk": "c6cc1fe5d3c4115e583ee0dfd143df860df84989d69552b2d761df2740c6c8f7_1",
+    "what": "already in the chunk: digital banking"
+  },
+  {
+    "model": "Qwen2.5-32B-Instruct",
+    "rule": "R2",
+    "chunk": "db095abcb044747f55bfd7585d4ba1a1b06f8c1317fc00f546c78d136106c04e_9",
+    "what": "already in the chunk: bank policy"
+  },
+  {
+    "model": "Qwen2.5-32B-Instruct",
+    "rule": "Q5",
+    "chunk": "d3955a50a3bf2d9a880261ff70eecd7fae5873aced2849b3acf0c358f340b4ed_1",
+    "what": "0.33 of content words in the chunk: Does ZX Bank offer car loans for both new and used vehicles?"
+  },
+  {
+    "model": "Qwen2.5-32B-Instruct",
+    "rule": "K2",
+    "chunk": "d3955a50a3bf2d9a880261ff70eecd7fae5873aced2849b3acf0c358f340b4ed_1",
+    "what": "not in the chunk: new vehicle"
+  },
+  {
+    "model": "Qwen3-32B",
+    "rule": "S5",
+    "chunk": "0e13739019e628ad0e86472b02d950a359011a472e20788bd64a582deaf6875f_3",
+    "what": "numbers not in the chunk: ['4.9']"
+  },
+  {
+    "model": "Qwen3-32B",
+    "rule": "K2",
+    "chunk": "0e13739019e628ad0e86472b02d950a359011a472e20788bd64a582deaf6875f_3",
+    "what": "not in the chunk: Aero Hatchback"
+  },
+  {
+    "model": "Qwen3-32B",
+    "rule": "K2",
+    "chunk": "0e13739019e628ad0e86472b02d950a359011a472e20788bd64a582deaf6875f_3",
+    "what": "not in the chunk: Petrol Base"
+  },
+  {
+    "model": "Qwen3-32B",
+    "rule": "K2",
+    "chunk": "0e13739019e628ad0e86472b02d950a359011a472e20788bd64a582deaf6875f_3",
+    "what": "not in the chunk: Diesel ZX"
+  },
+  {
+    "model": "Qwen3-32B",
+    "rule": "K2",
+    "chunk": "0e13739019e628ad0e86472b02d950a359011a472e20788bd64a582deaf6875f_3",
+    "what": "not in the chunk: Electric X"
+  },
+  {
+    "model": "Qwen3-32B",
+    "rule": "K2",
+    "chunk": "0e13739019e628ad0e86472b02d950a359011a472e20788bd64a582deaf6875f_3",
+    "what": "not in the chunk: Hybrid Base"
+  },
+  {
+    "model": "Qwen3-32B",
+    "rule": "K2",
+    "chunk": "0e13739019e628ad0e86472b02d950a359011a472e20788bd64a582deaf6875f_3",
+    "what": "not in the chunk: Price Lakh"
+  },
+  {
+    "model": "Qwen3-32B",
+    "rule": "K2",
+    "chunk": "d9cc12be28e8420d84006005c1bef7ffb4323df2451dea14695ad1618815957e_4",
+    "what": "not in the chunk: ADAS Level 1"
+  },
+  {
+    "model": "Qwen3-32B",
+    "rule": "K2",
+    "chunk": "d9cc12be28e8420d84006005c1bef7ffb4323df2451dea14695ad1618815957e_4",
+    "what": "not in the chunk: ADAS Level 2"
+  },
+  {
+    "model": "Qwen3-32B",
+    "rule": "R2",
+    "chunk": "d9cc12be28e8420d84006005c1bef7ffb4323df2451dea14695ad1618815957e_4",
+    "what": "already in the chunk: sensors"
+  },
+  {
+    "model": "Qwen3-32B",
+    "rule": "R2",
+    "chunk": "d9cc12be28e8420d84006005c1bef7ffb4323df2451dea14695ad1618815957e_4",
+    "what": "already in the chunk: climate control"
+  },
+  {
+    "model": "Qwen3-32B",
+    "rule": "Q5",
+    "chunk": "ef45e38ea3806cd8eb7f9caf6f559d9fbf182d8e93c266b5ba6b9ea6bce6f751_2",
+    "what": "0.40 of content words in the chunk: What to do if the Aventro key or start button doesn't work?"
+  },
+  {
+    "model": "Qwen3-32B",
+    "rule": "K2",
+    "chunk": "ef45e38ea3806cd8eb7f9caf6f559d9fbf182d8e93c266b5ba6b9ea6bce6f751_2",
+    "what": "not in the chunk: Key Start Button"
+  },
+  {
+    "model": "Qwen3-32B",
+    "rule": "K2",
+    "chunk": "ef45e38ea3806cd8eb7f9caf6f559d9fbf182d8e93c266b5ba6b9ea6bce6f751_2",
+    "what": "not in the chunk: brake clutch"
+  },
+  {
+    "model": "Qwen3-32B",
+    "rule": "R2",
+    "chunk": "8542fca7088bda1fb6ba33fcfdeb1e7894476bc8a3a2009847d4615811817402_10",
+    "what": "already in the chunk: service center"
+  },
+  {
+    "model": "Qwen3-32B",
+    "rule": "R2",
+    "chunk": "edad991ac7d6a9e169473fc543006e6935e11d89e000b4182e3d6ba81d3fd27c_1",
+    "what": "already in the chunk: certified pre-owned"
+  },
+  {
+    "model": "Qwen3-32B",
+    "rule": "R6",
+    "chunk": "e4e6815a7e6ab3b8a09d6268b67a0fa8e508ac398c190e476a197e98036d677a_12",
+    "what": "no related words"
+  },
+  {
+    "model": "Qwen3-32B",
+    "rule": "K2",
+    "chunk": "8f66a76f73d43cdbab34502dfd7e32fbe7ce8c66ddd32a8144e581ce218463e8_4",
+    "what": "not in the chunk: wheel speed decrease"
+  },
+  {
+    "model": "Qwen3-32B",
+    "rule": "K2",
+    "chunk": "8f66a76f73d43cdbab34502dfd7e32fbe7ce8c66ddd32a8144e581ce218463e8_4",
+    "what": "not in the chunk: ABS system activated"
+  },
+  {
+    "model": "Qwen3-32B",
+    "rule": "R2",
+    "chunk": "391c386ca363f117acc2b90ec1d67b17cc8d221d2f19e51c0e957dc865f4d85d_10",
+    "what": "already in the chunk: classrooms"
+  },
+  {
+    "model": "Qwen3-32B",
+    "rule": "R2",
+    "chunk": "391c386ca363f117acc2b90ec1d67b17cc8d221d2f19e51c0e957dc865f4d85d_10",
+    "what": "already in the chunk: Wi-Fi"
+  },
+  {
+    "model": "Qwen3-32B",
+    "rule": "R2",
+    "chunk": "391c386ca363f117acc2b90ec1d67b17cc8d221d2f19e51c0e957dc865f4d85d_10",
+    "what": "already in the chunk: smart boards"
+  },
+  {
+    "model": "Qwen3-32B",
+    "rule": "K3",
+    "chunk": "d65a45c8be18833b9e127e5c1264e24ab69ceb4a1e36510e8858503dd294049a_10",
+    "what": "Fall 2023 Inter-University Chess Invitational"
+  },
+  {
+    "model": "Qwen3-32B",
+    "rule": "R2",
+    "chunk": "d65a45c8be18833b9e127e5c1264e24ab69ceb4a1e36510e8858503dd294049a_10",
+    "what": "already in the chunk: strategic games"
+  },
+  {
+    "model": "Qwen3-32B",
+    "rule": "R2",
+    "chunk": "d65a45c8be18833b9e127e5c1264e24ab69ceb4a1e36510e8858503dd294049a_10",
+    "what": "already in the chunk: tournaments"
+  },
+  {
+    "model": "Qwen3-32B",
+    "rule": "R2",
+    "chunk": "d65a45c8be18833b9e127e5c1264e24ab69ceb4a1e36510e8858503dd294049a_10",
+    "what": "already in the chunk: workshops"
+  },
+  {
+    "model": "Qwen3-32B",
+    "rule": "R2",
+    "chunk": "d65a45c8be18833b9e127e5c1264e24ab69ceb4a1e36510e8858503dd294049a_10",
+    "what": "already in the chunk: faculty advisor"
+  },
+  {
+    "model": "Qwen3-32B",
+    "rule": "R2",
+    "chunk": "ca6f9c2cd6277f2dbd2573d96958c3821b9115ef6dbc1b4c98b8f1f74762ecb5_6",
+    "what": "already in the chunk: community history"
+  },
+  {
+    "model": "Qwen3-32B",
+    "rule": "Q5",
+    "chunk": "1486514f61b78711502f4e26ce76544b1b148cd392c2f4e48bf4f0b59089b9f5_12",
+    "what": "0.40 of content words in the chunk: How many credits is the MECH 321 course worth?"
+  },
+  {
+    "model": "Qwen3-32B",
+    "rule": "K2",
+    "chunk": "4ec0fe502915ba1e096bd242c2e8cdc5c0d76216cd0e846d7547fea39ee27f7b_14",
+    "what": "not in the chunk: prenatal care"
+  },
+  {
+    "model": "Qwen3-32B",
+    "rule": "K2",
+    "chunk": "4ec0fe502915ba1e096bd242c2e8cdc5c0d76216cd0e846d7547fea39ee27f7b_14",
+    "what": "not in the chunk: perinatal care"
+  },
+  {
+    "model": "Qwen3-32B",
+    "rule": "K3",
+    "chunk": "4ec0fe502915ba1e096bd242c2e8cdc5c0d76216cd0e846d7547fea39ee27f7b_14",
+    "what": "Maternity & Women\u2019s Health Nursing"
+  },
+  {
+    "model": "Qwen3-32B",
+    "rule": "R2",
+    "chunk": "4ec0fe502915ba1e096bd242c2e8cdc5c0d76216cd0e846d7547fea39ee27f7b_14",
+    "what": "already in the chunk: reproductive health"
+  },
+  {
+    "model": "Qwen3-32B",
+    "rule": "Q5",
+    "chunk": "f2d418a2aad4a401e8cf0d7612357b017b2ae7924640550d958ad94d9cb39b54_1",
+    "what": "0.29 of content words in the chunk: Which section of the handbook provides contact information for university offices?"
+  },
+  {
+    "model": "Qwen3-32B",
+    "rule": "R6",
+    "chunk": "f2d418a2aad4a401e8cf0d7612357b017b2ae7924640550d958ad94d9cb39b54_1",
+    "what": "no related words"
+  },
+  {
+    "model": "Qwen3-32B",
+    "rule": "R2",
+    "chunk": "45810bc27e962ec8bcfee472e390219914485ecfe9f05393dfb3f4e381421be6_15",
+    "what": "already in the chunk: alumni network"
+  },
+  {
+    "model": "Qwen3-32B",
+    "rule": "K2",
+    "chunk": "7b74f1eece94d2fc2c86a450d157efbd1e5f1942b2dc7cebd203009a0ab7b7e7_6",
+    "what": "not in the chunk: baggage labeled"
+  },
+  {
+    "model": "Qwen3-32B",
+    "rule": "K2",
+    "chunk": "7b74f1eece94d2fc2c86a450d157efbd1e5f1942b2dc7cebd203009a0ab7b7e7_6",
+    "what": "not in the chunk: name contact info"
+  },
+  {
+    "model": "Qwen3-32B",
+    "rule": "K2",
+    "chunk": "7b74f1eece94d2fc2c86a450d157efbd1e5f1942b2dc7cebd203009a0ab7b7e7_6",
+    "what": "not in the chunk: seat under"
+  },
+  {
+    "model": "Qwen3-32B",
+    "rule": "K2",
+    "chunk": "7b74f1eece94d2fc2c86a450d157efbd1e5f1942b2dc7cebd203009a0ab7b7e7_6",
+    "what": "not in the chunk: dangerous items"
+  },
+  {
+    "model": "Qwen3-32B",
+    "rule": "R2",
+    "chunk": "7b74f1eece94d2fc2c86a450d157efbd1e5f1942b2dc7cebd203009a0ab7b7e7_6",
+    "what": "already in the chunk: luggage"
+  },
+  {
+    "model": "Qwen3-32B",
+    "rule": "Q5",
+    "chunk": "2f64fb8146b7476f815ca0a9f824994747988e0f034fc2593bcc61094badc456_2",
+    "what": "0.40 of content words in the chunk: How does CloudWay 24 describe its approach to excellence in operations?"
+  },
+  {
+    "model": "Qwen3-32B",
+    "rule": "Q3",
+    "chunk": "2f64fb8146b7476f815ca0a9f824994747988e0f034fc2593bcc61094badc456_2",
+    "what": "What kind of work environment does CloudWay 24 offer according to the text?"
+  },
+  {
+    "model": "Qwen3-32B",
+    "rule": "Q5",
+    "chunk": "2f64fb8146b7476f815ca0a9f824994747988e0f034fc2593bcc61094badc456_2",
+    "what": "0.14 of content words in the chunk: What kind of work environment does CloudWay 24 offer according to the text?"
+  },
+  {
+    "model": "Qwen3-32B",
+    "rule": "S4",
+    "chunk": "5236c3d8324a9f4709f355f7d2b9f1823d89f2b08920fac01ef7c65b4186e496_2",
+    "what": "summary 27 words, chunk 23"
+  },
+  {
+    "model": "Qwen3-32B",
+    "rule": "Q5",
+    "chunk": "5236c3d8324a9f4709f355f7d2b9f1823d89f2b08920fac01ef7c65b4186e496_12",
+    "what": "0.33 of content words in the chunk: Where can I get help from CloudWay 24 if I need it?"
+  },
+  {
+    "model": "Qwen3-32B",
+    "rule": "R2",
+    "chunk": "5236c3d8324a9f4709f355f7d2b9f1823d89f2b08920fac01ef7c65b4186e496_12",
+    "what": "already in the chunk: assistance"
+  },
+  {
+    "model": "Qwen3-32B",
+    "rule": "K2",
+    "chunk": "4e075e97da33944282c5be5f7b9cf92fac37e5076d3bd1d15247296e328cb795_19",
+    "what": "not in the chunk: Mumbai to China flights"
+  },
+  {
+    "model": "Qwen3-32B",
+    "rule": "K2",
+    "chunk": "4e075e97da33944282c5be5f7b9cf92fac37e5076d3bd1d15247296e328cb795_19",
+    "what": "not in the chunk: Mumbai to Australia flights"
+  },
+  {
+    "model": "Qwen3-32B",
+    "rule": "K2",
+    "chunk": "4e075e97da33944282c5be5f7b9cf92fac37e5076d3bd1d15247296e328cb795_19",
+    "what": "not in the chunk: flight numbers"
+  },
+  {
+    "model": "Qwen3-32B",
+    "rule": "K2",
+    "chunk": "4e075e97da33944282c5be5f7b9cf92fac37e5076d3bd1d15247296e328cb795_19",
+    "what": "not in the chunk: departure times"
+  },
+  {
+    "model": "Qwen3-32B",
+    "rule": "K2",
+    "chunk": "4e075e97da33944282c5be5f7b9cf92fac37e5076d3bd1d15247296e328cb795_19",
+    "what": "not in the chunk: arrival times"
+  },
+  {
+    "model": "Qwen3-32B",
+    "rule": "Q5",
+    "chunk": "c79fbad6d0ae64a338a0f4f1978f15d849acd764a679cd52082f728956910d98_2",
+    "what": "0.25 of content words in the chunk: What processors can be selected for Velvera devices?"
+  },
+  {
+    "model": "Qwen3-32B",
+    "rule": "R2",
+    "chunk": "9cc4ae7ebd2507efeaaf98cb2745b5465f1e2940c0a6d0da8829b70a48e199ce_14",
+    "what": "already in the chunk: RAM"
+  },
+  {
+    "model": "Qwen3-32B",
+    "rule": "R2",
+    "chunk": "9cc4ae7ebd2507efeaaf98cb2745b5465f1e2940c0a6d0da8829b70a48e199ce_14",
+    "what": "already in the chunk: storage"
+  },
+  {
+    "model": "Qwen3-32B",
+    "rule": "R2",
+    "chunk": "9cc4ae7ebd2507efeaaf98cb2745b5465f1e2940c0a6d0da8829b70a48e199ce_14",
+    "what": "already in the chunk: processor"
+  },
+  {
+    "model": "Qwen3-32B",
+    "rule": "K2",
+    "chunk": "5ee8554d9b5fb33ace9a91202f0d9cb964584ba6942d8dde2ea83e671afe89dd_7",
+    "what": "not in the chunk: magnetic charging"
+  },
+  {
+    "model": "Qwen3-32B",
+    "rule": "R2",
+    "chunk": "5ee8554d9b5fb33ace9a91202f0d9cb964584ba6942d8dde2ea83e671afe89dd_7",
+    "what": "already in the chunk: stylus"
+  },
+  {
+    "model": "Qwen3-32B",
+    "rule": "R2",
+    "chunk": "5ee8554d9b5fb33ace9a91202f0d9cb964584ba6942d8dde2ea83e671afe89dd_7",
+    "what": "already in the chunk: sketching"
+  },
+  {
+    "model": "Qwen3-32B",
+    "rule": "K2",
+    "chunk": "1e7c6791664f0318ad47416aa6462ce45bed2ac79ccff0f5ec7f6718f93a3df5_5",
+    "what": "not in the chunk: Velvera Core Max 256GB"
+  },
+  {
+    "model": "Qwen3-32B",
+    "rule": "K2",
+    "chunk": "1e7c6791664f0318ad47416aa6462ce45bed2ac79ccff0f5ec7f6718f93a3df5_5",
+    "what": "not in the chunk: 6.7-inch FHD+ display"
+  },
+  {
+    "model": "Qwen3-32B",
+    "rule": "K2",
+    "chunk": "1e7c6791664f0318ad47416aa6462ce45bed2ac79ccff0f5ec7f6718f93a3df5_5",
+    "what": "not in the chunk: 6000mAh battery"
+  },
+  {
+    "model": "Qwen3-32B",
+    "rule": "K2",
+    "chunk": "1e7c6791664f0318ad47416aa6462ce45bed2ac79ccff0f5ec7f6718f93a3df5_5",
+    "what": "not in the chunk: 64MP main camera"
+  },
+  {
+    "model": "Qwen3-32B",
+    "rule": "K2",
+    "chunk": "1e7c6791664f0318ad47416aa6462ce45bed2ac79ccff0f5ec7f6718f93a3df5_5",
+    "what": "not in the chunk: 16MP front camera"
+  },
+  {
+    "model": "Qwen3-32B",
+    "rule": "K2",
+    "chunk": "1e7c6791664f0318ad47416aa6462ce45bed2ac79ccff0f5ec7f6718f93a3df5_5",
+    "what": "not in the chunk: UFS 2.2 storage"
+  },
+  {
+    "model": "Qwen3-32B",
+    "rule": "R2",
+    "chunk": "1e7c6791664f0318ad47416aa6462ce45bed2ac79ccff0f5ec7f6718f93a3df5_5",
+    "what": "already in the chunk: Snapdragon 695"
+  },
+  {
+    "model": "Qwen3-32B",
+    "rule": "R2",
+    "chunk": "1e7c6791664f0318ad47416aa6462ce45bed2ac79ccff0f5ec7f6718f93a3df5_5",
+    "what": "already in the chunk: fast charging"
+  },
+  {
+    "model": "Qwen3-32B",
+    "rule": "K2",
+    "chunk": "cbfffad16c485de442323ff8f8792caf8072fae4aca3a9982cf98ec4b759eab7_6",
+    "what": "not in the chunk: Processor V5+ AI-Tuned SoC"
+  },
+  {
+    "model": "Qwen3-32B",
+    "rule": "K2",
+    "chunk": "cbfffad16c485de442323ff8f8792caf8072fae4aca3a9982cf98ec4b759eab7_6",
+    "what": "not in the chunk: GPU Mali V535 AI-Enhanced"
+  },
+  {
+    "model": "Qwen3-32B",
+    "rule": "Q5",
+    "chunk": "a23b8d4525cd5ad6bb36b162e0af3dd1909f625e729aa13c6d64b75ea02d03ee_8",
+    "what": "0.40 of content words in the chunk: What materials are used for the case of Velvera Watches?"
+  },
+  {
+    "model": "Qwen3-32B",
+    "rule": "R2",
+    "chunk": "00555dbc3183e44d5eb8e32b2cf715e166ac22261a884024970cc87a3b4591c6_8",
+    "what": "already in the chunk: bank branch"
+  },
+  {
+    "model": "Qwen3-32B",
+    "rule": "R2",
+    "chunk": "c6cc1fe5d3c4115e583ee0dfd143df860df84989d69552b2d761df2740c6c8f7_1",
+    "what": "already in the chunk: banking services"
+  },
+  {
+    "model": "Qwen3-32B",
+    "rule": "S5",
+    "chunk": "849f73bd5ba235823084a6edf4749c290d020d6028fcd15f4717907004cdbdfc_5",
+    "what": "numbers not in the chunk: ['10']"
+  },
+  {
+    "model": "Qwen3-32B",
+    "rule": "R6",
+    "chunk": "849f73bd5ba235823084a6edf4749c290d020d6028fcd15f4717907004cdbdfc_5",
+    "what": "no related words"
+  },
+  {
+    "model": "Qwen3-32B",
+    "rule": "R6",
+    "chunk": "96c21abcfe965fb16f34f96a2e0c9ed10952cac783218e5b03ad39a3a0ed372a_5",
+    "what": "no related words"
+  },
+  {
+    "model": "Qwen3-32B",
+    "rule": "K2",
+    "chunk": "db095abcb044747f55bfd7585d4ba1a1b06f8c1317fc00f546c78d136106c04e_5",
+    "what": "not in the chunk: verify documents"
+  },
+  {
+    "model": "Qwen3-32B",
+    "rule": "K3",
+    "chunk": "db095abcb044747f55bfd7585d4ba1a1b06f8c1317fc00f546c78d136106c04e_5",
+    "what": "Submit the Form and Documents"
+  },
+  {
+    "model": "Qwen3-32B",
+    "rule": "R2",
+    "chunk": "db095abcb044747f55bfd7585d4ba1a1b06f8c1317fc00f546c78d136106c04e_5",
+    "what": "already in the chunk: submit"
+  },
+  {
+    "model": "Qwen3-32B",
+    "rule": "R2",
+    "chunk": "db095abcb044747f55bfd7585d4ba1a1b06f8c1317fc00f546c78d136106c04e_5",
+    "what": "already in the chunk: process"
+  },
+  {
+    "model": "Qwen3-32B",
+    "rule": "R2",
+    "chunk": "db095abcb044747f55bfd7585d4ba1a1b06f8c1317fc00f546c78d136106c04e_5",
+    "what": "already in the chunk: convert"
+  },
+  {
+    "model": "Qwen3-32B",
+    "rule": "K2",
+    "chunk": "db095abcb044747f55bfd7585d4ba1a1b06f8c1317fc00f546c78d136106c04e_9",
+    "what": "not in the chunk: Convert Salary Account"
+  },
+  {
+    "model": "Qwen3-32B",
+    "rule": "K2",
+    "chunk": "db095abcb044747f55bfd7585d4ba1a1b06f8c1317fc00f546c78d136106c04e_9",
+    "what": "not in the chunk: ZX Bank Branches"
+  },
+  {
+    "model": "Qwen3-32B",
+    "rule": "K2",
+    "chunk": "db095abcb044747f55bfd7585d4ba1a1b06f8c1317fc00f546c78d136106c04e_9",
+    "what": "not in the chunk: Zia AI Chatbot"
+  },
+  {
+    "model": "Qwen3-32B",
+    "rule": "K2",
+    "chunk": "db095abcb044747f55bfd7585d4ba1a1b06f8c1317fc00f546c78d136106c04e_9",
+    "what": "not in the chunk: automatic conversion"
+  },
+  {
+    "model": "Qwen3-32B",
+    "rule": "R2",
+    "chunk": "db095abcb044747f55bfd7585d4ba1a1b06f8c1317fc00f546c78d136106c04e_9",
+    "what": "already in the chunk: chatbot"
+  },
+  {
+    "model": "Qwen3-32B",
+    "rule": "R2",
+    "chunk": "86b9d76e81c84b588fcf81d71370c3ddc80944538521da2e1b38239205b3171c_13",
+    "what": "already in the chunk: gift cards"
+  },
+  {
+    "model": "Qwen3-32B",
+    "rule": "R2",
+    "chunk": "86b9d76e81c84b588fcf81d71370c3ddc80944538521da2e1b38239205b3171c_13",
+    "what": "already in the chunk: vouchers"
+  },
+  {
+    "model": "Qwen3-32B",
+    "rule": "Q5",
+    "chunk": "d3955a50a3bf2d9a880261ff70eecd7fae5873aced2849b3acf0c358f340b4ed_1",
+    "what": "0.33 of content words in the chunk: What does ZX Bank offer for car loans?"
+  },
+  {
+    "model": "Qwen3-32B",
+    "rule": "K2",
+    "chunk": "d3955a50a3bf2d9a880261ff70eecd7fae5873aced2849b3acf0c358f340b4ed_1",
+    "what": "not in the chunk: new vehicle"
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "rule": "Q5",
+    "chunk": "0e13739019e628ad0e86472b02d950a359011a472e20788bd64a582deaf6875f_3",
+    "what": "0.40 of content words in the chunk: What are the different trims available for the Aventro Aero?"
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "rule": "Q5",
+    "chunk": "9fa73d7153b137b58566d57f8cd7658a2b665f428990c7dcfc8673dfaf109421_1",
+    "what": "0.33 of content words in the chunk: What is the primary function of LKAS?"
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "rule": "R6",
+    "chunk": "e4e6815a7e6ab3b8a09d6268b67a0fa8e508ac398c190e476a197e98036d677a_12",
+    "what": "no related words"
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "rule": "Q5",
+    "chunk": "8f66a76f73d43cdbab34502dfd7e32fbe7ce8c66ddd32a8144e581ce218463e8_4",
+    "what": "0.33 of content words in the chunk: What triggers the ABS system to activate?"
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "rule": "Q5",
+    "chunk": "391c386ca363f117acc2b90ec1d67b17cc8d221d2f19e51c0e957dc865f4d85d_10",
+    "what": "0.43 of content words in the chunk: How many labs does Cendara University have and what safety compliances do they meet?"
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "rule": "Q5",
+    "chunk": "391c386ca363f117acc2b90ec1d67b17cc8d221d2f19e51c0e957dc865f4d85d_10",
+    "what": "0.40 of content words in the chunk: How many parking spaces are available at Cendara University and what facilities are provided for electric vehicles?"
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "rule": "R2",
+    "chunk": "d65a45c8be18833b9e127e5c1264e24ab69ceb4a1e36510e8858503dd294049a_10",
+    "what": "already in the chunk: chess tournaments"
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "rule": "K2",
+    "chunk": "6bd8ec7183ee0407dee579078b609dfea17f3ef31420c3235cfc8de2a0a0d4ab_13",
+    "what": "not in the chunk: classical management theories"
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "rule": "R2",
+    "chunk": "6bd8ec7183ee0407dee579078b609dfea17f3ef31420c3235cfc8de2a0a0d4ab_13",
+    "what": "already in the chunk: modern"
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "rule": "R2",
+    "chunk": "6bd8ec7183ee0407dee579078b609dfea17f3ef31420c3235cfc8de2a0a0d4ab_13",
+    "what": "already in the chunk: contemporary"
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "rule": "R2",
+    "chunk": "6bd8ec7183ee0407dee579078b609dfea17f3ef31420c3235cfc8de2a0a0d4ab_13",
+    "what": "already in the chunk: advanced"
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "rule": "K3",
+    "chunk": "4ec0fe502915ba1e096bd242c2e8cdc5c0d76216cd0e846d7547fea39ee27f7b_14",
+    "what": "Maternity & Women\u2019s Health Nursing"
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "rule": "R2",
+    "chunk": "4ec0fe502915ba1e096bd242c2e8cdc5c0d76216cd0e846d7547fea39ee27f7b_14",
+    "what": "already in the chunk: reproductive health"
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "rule": "S4",
+    "chunk": "87589336d689ec7f66c52dd4c6de516c1f18333a24f4fd0ef4858d8b64b2e3e4_27",
+    "what": "summary 21 words, chunk 20"
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "rule": "R2",
+    "chunk": "45810bc27e962ec8bcfee472e390219914485ecfe9f05393dfb3f4e381421be6_15",
+    "what": "already in the chunk: alumni network"
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "rule": "R2",
+    "chunk": "45810bc27e962ec8bcfee472e390219914485ecfe9f05393dfb3f4e381421be6_15",
+    "what": "already in the chunk: future generations"
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "rule": "R2",
+    "chunk": "45810bc27e962ec8bcfee472e390219914485ecfe9f05393dfb3f4e381421be6_15",
+    "what": "already in the chunk: diverse student body"
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "rule": "Q5",
+    "chunk": "2f64fb8146b7476f815ca0a9f824994747988e0f034fc2593bcc61094badc456_2",
+    "what": "0.33 of content words in the chunk: What can employees expect in terms of career growth at CloudWay 24?"
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "rule": "R2",
+    "chunk": "10a00869d2a52838645b3bc69df4f9108e13e44b74c0d9f137db131c8e8cf37c_7",
+    "what": "already in the chunk: staff rates"
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "rule": "S4",
+    "chunk": "5236c3d8324a9f4709f355f7d2b9f1823d89f2b08920fac01ef7c65b4186e496_2",
+    "what": "summary 28 words, chunk 23"
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "rule": "R2",
+    "chunk": "5236c3d8324a9f4709f355f7d2b9f1823d89f2b08920fac01ef7c65b4186e496_12",
+    "what": "already in the chunk: assistance"
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "rule": "R2",
+    "chunk": "4e075e97da33944282c5be5f7b9cf92fac37e5076d3bd1d15247296e328cb795_19",
+    "what": "already in the chunk: Boeing 787"
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "rule": "R2",
+    "chunk": "4e075e97da33944282c5be5f7b9cf92fac37e5076d3bd1d15247296e328cb795_19",
+    "what": "already in the chunk: Airbus A350"
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "rule": "R2",
+    "chunk": "4e075e97da33944282c5be5f7b9cf92fac37e5076d3bd1d15247296e328cb795_19",
+    "what": "already in the chunk: Airbus A380"
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "rule": "R2",
+    "chunk": "a2b6b1fcdc606e7b49efaef21acc868e2518c5fbf6512bc9a727de91dde905d9_1",
+    "what": "already in the chunk: travel classes"
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "rule": "R2",
+    "chunk": "a2b6b1fcdc606e7b49efaef21acc868e2518c5fbf6512bc9a727de91dde905d9_1",
+    "what": "already in the chunk: ammunition"
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "rule": "S4",
+    "chunk": "5ee99fae54c7375ba7c68a4c19a948dcbd6b4e1b523511815ada638e8dc8aed6_4",
+    "what": "summary 28 words, chunk 23"
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "rule": "Q5",
+    "chunk": "5ee99fae54c7375ba7c68a4c19a948dcbd6b4e1b523511815ada638e8dc8aed6_4",
+    "what": "0.43 of content words in the chunk: Can CloudWay 24 crew members share rooms, and if so, under what conditions?"
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "rule": "K2",
+    "chunk": "5ee99fae54c7375ba7c68a4c19a948dcbd6b4e1b523511815ada638e8dc8aed6_4",
+    "what": "not in the chunk: Secure accommodation"
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "rule": "Q5",
+    "chunk": "11f9f83a6252fd1fbc484f1624693cac18db9fd51602c9844ac2fb40c8a24c95_13",
+    "what": "0.33 of content words in the chunk: What does CloudWay 24 promise with its service?"
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "rule": "Q5",
+    "chunk": "c79fbad6d0ae64a338a0f4f1978f15d849acd764a679cd52082f728956910d98_2",
+    "what": "0.25 of content words in the chunk: What processors can be chosen for Velvera devices?"
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "rule": "R2",
+    "chunk": "c79fbad6d0ae64a338a0f4f1978f15d849acd764a679cd52082f728956910d98_2",
+    "what": "already in the chunk: screen"
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "rule": "Q5",
+    "chunk": "9cc4ae7ebd2507efeaaf98cb2745b5465f1e2940c0a6d0da8829b70a48e199ce_2",
+    "what": "0.40 of content words in the chunk: What kind of support does the Velvera One series offer?"
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "rule": "R2",
+    "chunk": "5ee8554d9b5fb33ace9a91202f0d9cb964584ba6942d8dde2ea83e671afe89dd_7",
+    "what": "already in the chunk: sketching"
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "rule": "R2",
+    "chunk": "5ee8554d9b5fb33ace9a91202f0d9cb964584ba6942d8dde2ea83e671afe89dd_7",
+    "what": "already in the chunk: shading"
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "rule": "R2",
+    "chunk": "5ee8554d9b5fb33ace9a91202f0d9cb964584ba6942d8dde2ea83e671afe89dd_7",
+    "what": "already in the chunk: precision lines"
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "rule": "R2",
+    "chunk": "5ee8554d9b5fb33ace9a91202f0d9cb964584ba6942d8dde2ea83e671afe89dd_7",
+    "what": "already in the chunk: customizable"
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "rule": "R2",
+    "chunk": "5ee8554d9b5fb33ace9a91202f0d9cb964584ba6942d8dde2ea83e671afe89dd_7",
+    "what": "already in the chunk: gradual shading"
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "rule": "R2",
+    "chunk": "5ee8554d9b5fb33ace9a91202f0d9cb964584ba6942d8dde2ea83e671afe89dd_7",
+    "what": "already in the chunk: artistic shading"
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "rule": "R2",
+    "chunk": "5ee8554d9b5fb33ace9a91202f0d9cb964584ba6942d8dde2ea83e671afe89dd_7",
+    "what": "already in the chunk: edge effects"
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "rule": "R2",
+    "chunk": "5ee8554d9b5fb33ace9a91202f0d9cb964584ba6942d8dde2ea83e671afe89dd_7",
+    "what": "already in the chunk: wireless charging"
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "rule": "R6",
+    "chunk": "5ee8554d9b5fb33ace9a91202f0d9cb964584ba6942d8dde2ea83e671afe89dd_7",
+    "what": "no related words"
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "rule": "K3",
+    "chunk": "1e7c6791664f0318ad47416aa6462ce45bed2ac79ccff0f5ec7f6718f93a3df5_5",
+    "what": "Velvera Core Max 128GB / 256GB"
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "rule": "R3",
+    "chunk": "1e7c6791664f0318ad47416aa6462ce45bed2ac79ccff0f5ec7f6718f93a3df5_5",
+    "what": "Qualcomm Snapdragon 695 5G processor"
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "rule": "R2",
+    "chunk": "cbfffad16c485de442323ff8f8792caf8072fae4aca3a9982cf98ec4b759eab7_3",
+    "what": "already in the chunk: rear cameras"
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "rule": "R2",
+    "chunk": "cbfffad16c485de442323ff8f8792caf8072fae4aca3a9982cf98ec4b759eab7_3",
+    "what": "already in the chunk: weight"
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "rule": "R2",
+    "chunk": "cbfffad16c485de442323ff8f8792caf8072fae4aca3a9982cf98ec4b759eab7_3",
+    "what": "already in the chunk: vibration motor"
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "rule": "R2",
+    "chunk": "cbfffad16c485de442323ff8f8792caf8072fae4aca3a9982cf98ec4b759eab7_6",
+    "what": "already in the chunk: wireless charging"
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "rule": "Q5",
+    "chunk": "a23b8d4525cd5ad6bb36b162e0af3dd1909f625e729aa13c6d64b75ea02d03ee_8",
+    "what": "0.40 of content words in the chunk: What materials are used in Velvera Watch cases?"
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "rule": "Q5",
+    "chunk": "a23b8d4525cd5ad6bb36b162e0af3dd1909f625e729aa13c6d64b75ea02d03ee_8",
+    "what": "0.33 of content words in the chunk: How much do different Velvera Watch models weigh?"
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "rule": "S4",
+    "chunk": "ca79d2199ad9fb3459bfe2cb470fdb1b8ea585c6501cdb176535610ec8a43cfc_10",
+    "what": "summary 35 words, chunk 32"
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "rule": "R2",
+    "chunk": "00555dbc3183e44d5eb8e32b2cf715e166ac22261a884024970cc87a3b4591c6_8",
+    "what": "already in the chunk: assistance"
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "rule": "S5",
+    "chunk": "c6cc1fe5d3c4115e583ee0dfd143df860df84989d69552b2d761df2740c6c8f7_1",
+    "what": "numbers not in the chunk: ['15']"
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "rule": "S4",
+    "chunk": "db095abcb044747f55bfd7585d4ba1a1b06f8c1317fc00f546c78d136106c04e_5",
+    "what": "summary 24 words, chunk 24"
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "rule": "R2",
+    "chunk": "db095abcb044747f55bfd7585d4ba1a1b06f8c1317fc00f546c78d136106c04e_5",
+    "what": "already in the chunk: submit"
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "rule": "R2",
+    "chunk": "db095abcb044747f55bfd7585d4ba1a1b06f8c1317fc00f546c78d136106c04e_5",
+    "what": "already in the chunk: process"
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "rule": "R2",
+    "chunk": "db095abcb044747f55bfd7585d4ba1a1b06f8c1317fc00f546c78d136106c04e_9",
+    "what": "already in the chunk: assistance"
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "rule": "R2",
+    "chunk": "db095abcb044747f55bfd7585d4ba1a1b06f8c1317fc00f546c78d136106c04e_9",
+    "what": "already in the chunk: help"
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "rule": "R2",
+    "chunk": "db095abcb044747f55bfd7585d4ba1a1b06f8c1317fc00f546c78d136106c04e_9",
+    "what": "already in the chunk: automatically convert"
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "rule": "K2",
+    "chunk": "d3955a50a3bf2d9a880261ff70eecd7fae5873aced2849b3acf0c358f340b4ed_1",
+    "what": "not in the chunk: new vehicle"
+  }
+]

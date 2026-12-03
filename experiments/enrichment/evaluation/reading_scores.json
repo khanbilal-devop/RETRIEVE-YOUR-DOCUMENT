@@ -1,0 +1,3350 @@
+{
+  "0e13739019e628ad0e86472b02d950a359011a472e20788bd64a582deaf6875f_3": {
+    "A": {
+      "Sa": 0,
+      "Sb": 2,
+      "Sc": 2,
+      "Qa": 2,
+      "Qb": 2,
+      "Qc": 2,
+      "Ka": 0,
+      "Kb": 0,
+      "Ra": 2,
+      "Rb": 2,
+      "reasons": {
+        "Sa": "invented price 4.9, chunk starts at 6.5",
+        "Ka": "generic words only",
+        "Kb": "fits any Aventro chunk"
+      }
+    },
+    "B": {
+      "Sa": 2,
+      "Sb": 1,
+      "Sc": 2,
+      "Qa": 2,
+      "Qb": 2,
+      "Qc": 1,
+      "Ka": 1,
+      "Kb": 1,
+      "Ra": 2,
+      "Rb": 2,
+      "reasons": {
+        "Sb": "says \"various\", no counts",
+        "Qc": "Q1 and Q5 overlap",
+        "Ka": "mix with generic Base/X",
+        "Kb": "includes doc title"
+      }
+    },
+    "C": {
+      "Sa": 2,
+      "Sb": 1,
+      "Sc": 2,
+      "Qa": 2,
+      "Qb": 2,
+      "Qc": 1,
+      "Ka": 1,
+      "Kb": 2,
+      "Ra": 1,
+      "Rb": 1,
+      "reasons": {
+        "Sb": "no price range given",
+        "Qc": "Q5 repeats Q1",
+        "Ka": "trim names weak",
+        "Ra": "empty though EV, cost are obvious",
+        "Rb": "empty"
+      }
+    },
+    "D": {
+      "Sa": 2,
+      "Sb": 2,
+      "Sc": 2,
+      "Qa": 2,
+      "Qb": 2,
+      "Qc": 2,
+      "Ka": 1,
+      "Kb": 1,
+      "Ra": 1,
+      "Rb": 1,
+      "reasons": {
+        "Ka": "trim names weak",
+        "Kb": "includes doc title",
+        "Ra": "model/version/edition are weak",
+        "Rb": "odd words"
+      }
+    }
+  },
+  "11ed190ca3fd2d8bf37ab0ce5f97f254a41f72a76263397f2db0f79cdef78d21_7": {
+    "A": {
+      "Sa": 1,
+      "Sb": 2,
+      "Sc": 2,
+      "Qa": 2,
+      "Qb": 2,
+      "Qc": 2,
+      "Ka": 2,
+      "Kb": 1,
+      "Ra": 1,
+      "Rb": 1,
+      "reasons": {
+        "Sa": "says weekdays, chunk says Mon-Sat",
+        "Kb": "Service Center Locations is doc-level",
+        "Ra": "empty though address, phone obvious",
+        "Rb": "empty"
+      }
+    },
+    "B": {
+      "Sa": 2,
+      "Sb": 2,
+      "Sc": 2,
+      "Qa": 2,
+      "Qb": 2,
+      "Qc": 2,
+      "Ka": 1,
+      "Kb": 2,
+      "Ra": 1,
+      "Rb": 1,
+      "reasons": {
+        "Ka": "Contact and Working Hours are labels",
+        "Ra": "repair shop, dealership drift to topic",
+        "Rb": "drifts"
+      }
+    },
+    "C": {
+      "Sa": 2,
+      "Sb": 1,
+      "Sc": 2,
+      "Qa": 2,
+      "Qb": 2,
+      "Qc": 2,
+      "Ka": 2,
+      "Kb": 2,
+      "Ra": 0,
+      "Rb": 0,
+      "reasons": {
+        "Sb": "no hours or number in it",
+        "Ra": "india is not a synonym",
+        "Rb": "one odd word"
+      }
+    },
+    "D": {
+      "Sa": 2,
+      "Sb": 2,
+      "Sc": 2,
+      "Qa": 2,
+      "Qb": 2,
+      "Qc": 2,
+      "Ka": 1,
+      "Kb": 2,
+      "Ra": 2,
+      "Rb": 2,
+      "reasons": {
+        "Ka": "Contact and Working Hours are labels"
+      }
+    }
+  },
+  "d9cc12be28e8420d84006005c1bef7ffb4323df2451dea14695ad1618815957e_4": {
+    "A": {
+      "Sa": 2,
+      "Sb": 2,
+      "Sc": 2,
+      "Qa": 2,
+      "Qb": 2,
+      "Qc": 2,
+      "Ka": 2,
+      "Kb": 2,
+      "Ra": 2,
+      "Rb": 2,
+      "reasons": {}
+    },
+    "B": {
+      "Sa": 2,
+      "Sb": 2,
+      "Sc": 2,
+      "Qa": 2,
+      "Qb": 2,
+      "Qc": 2,
+      "Ka": 2,
+      "Kb": 2,
+      "Ra": 2,
+      "Rb": 2,
+      "reasons": {}
+    },
+    "C": {
+      "Sa": 2,
+      "Sb": 1,
+      "Sc": 2,
+      "Qa": 2,
+      "Qb": 2,
+      "Qc": 2,
+      "Ka": 2,
+      "Kb": 2,
+      "Ra": 2,
+      "Rb": 2,
+      "reasons": {
+        "Sb": "short, leaves out ADAS and camera detail"
+      }
+    },
+    "D": {
+      "Sa": 2,
+      "Sb": 2,
+      "Sc": 2,
+      "Qa": 2,
+      "Qb": 2,
+      "Qc": 2,
+      "Ka": 1,
+      "Kb": 2,
+      "Ra": 2,
+      "Rb": 2,
+      "reasons": {
+        "Ka": "Level 1 is weak alone"
+      }
+    }
+  },
+  "ef45e38ea3806cd8eb7f9caf6f559d9fbf182d8e93c266b5ba6b9ea6bce6f751_2": {
+    "A": {
+      "Sa": 2,
+      "Sb": 2,
+      "Sc": 2,
+      "Qa": 2,
+      "Qb": 2,
+      "Qc": 2,
+      "Ka": 1,
+      "Kb": 2,
+      "Ra": 2,
+      "Rb": 2,
+      "reasons": {
+        "Ka": "labels like Gear Position are weak"
+      }
+    },
+    "B": {
+      "Sa": 2,
+      "Sb": 2,
+      "Sc": 2,
+      "Qa": 2,
+      "Qb": 2,
+      "Qc": 2,
+      "Ka": 1,
+      "Kb": 2,
+      "Ra": 2,
+      "Rb": 2,
+      "reasons": {
+        "Ka": "labels like Gear Position are weak"
+      }
+    },
+    "C": {
+      "Sa": 2,
+      "Sb": 2,
+      "Sc": 2,
+      "Qa": 2,
+      "Qb": 2,
+      "Qc": 2,
+      "Ka": 1,
+      "Kb": 2,
+      "Ra": 2,
+      "Rb": 2,
+      "reasons": {
+        "Ka": "labels weak"
+      }
+    },
+    "D": {
+      "Sa": 2,
+      "Sb": 1,
+      "Sc": 1,
+      "Qa": 1,
+      "Qb": 1,
+      "Qc": 1,
+      "Ka": 1,
+      "Kb": 1,
+      "Ra": 1,
+      "Rb": 1,
+      "reasons": {
+        "Sa": "ok",
+        "Sb": "no mention of engine not starting",
+        "Sc": "no subject",
+        "Qa": "Q5 not answered",
+        "Qb": "Q4 vague",
+        "Qc": "generic overlap",
+        "Ka": "only 3 labels",
+        "Kb": "misses push-button start",
+        "Ra": "empty though ignition, transmission obvious",
+        "Rb": "empty"
+      }
+    }
+  },
+  "9fa73d7153b137b58566d57f8cd7658a2b665f428990c7dcfc8673dfaf109421_1": {
+    "A": {
+      "Sa": 2,
+      "Sb": 2,
+      "Sc": 2,
+      "Qa": 2,
+      "Qb": 2,
+      "Qc": 2,
+      "Ka": 2,
+      "Kb": 2,
+      "Ra": 2,
+      "Rb": 2,
+      "reasons": {}
+    },
+    "B": {
+      "Sa": 2,
+      "Sb": 2,
+      "Sc": 2,
+      "Qa": 2,
+      "Qb": 2,
+      "Qc": 1,
+      "Ka": 2,
+      "Kb": 2,
+      "Ra": 1,
+      "Rb": 2,
+      "reasons": {
+        "Qc": "Q1 and Q4 overlap",
+        "Ra": "vehicle stability is off"
+      }
+    },
+    "C": {
+      "Sa": 2,
+      "Sb": 1,
+      "Sc": 2,
+      "Qa": 2,
+      "Qb": 2,
+      "Qc": 2,
+      "Ka": 1,
+      "Kb": 2,
+      "Ra": 2,
+      "Rb": 2,
+      "reasons": {
+        "Sb": "thin",
+        "Ka": "modern vehicles is weak"
+      }
+    },
+    "D": {
+      "Sa": 1,
+      "Sb": 2,
+      "Sc": 2,
+      "Qa": 1,
+      "Qb": 1,
+      "Qc": 1,
+      "Ka": 2,
+      "Kb": 2,
+      "Ra": 1,
+      "Rb": 1,
+      "reasons": {
+        "Sa": "adds gentle steering inputs, not in chunk",
+        "Qa": "Q3 only partly answered",
+        "Qb": "Q5 awkward",
+        "Qc": "generic",
+        "Ra": "empty though lane departure warning obvious",
+        "Rb": "empty"
+      }
+    }
+  },
+  "8542fca7088bda1fb6ba33fcfdeb1e7894476bc8a3a2009847d4615811817402_10": {
+    "A": {
+      "Sa": 2,
+      "Sb": 2,
+      "Sc": 2,
+      "Qa": 2,
+      "Qb": 2,
+      "Qc": 1,
+      "Ka": 2,
+      "Kb": 2,
+      "Ra": 1,
+      "Rb": 1,
+      "reasons": {
+        "Qc": "Q1 overlaps Q3 and Q4",
+        "Ra": "repair shop and technical assistance drift",
+        "Rb": "drift"
+      }
+    },
+    "B": {
+      "Sa": 1,
+      "Sb": 1,
+      "Sc": 2,
+      "Qa": 2,
+      "Qb": 2,
+      "Qc": 2,
+      "Ka": 2,
+      "Kb": 2,
+      "Ra": 2,
+      "Rb": 2,
+      "reasons": {
+        "Sa": "says service center, it is the head office address",
+        "Sb": "misses email and phone"
+      }
+    },
+    "C": {
+      "Sa": 1,
+      "Sb": 1,
+      "Sc": 2,
+      "Qa": 2,
+      "Qb": 2,
+      "Qc": 1,
+      "Ka": 1,
+      "Kb": 2,
+      "Ra": 2,
+      "Rb": 2,
+      "reasons": {
+        "Sa": "says service center location, it is head office",
+        "Sb": "vague",
+        "Qc": "Q3 and Q5 repeat",
+        "Ka": "Contact and Service Center are generic"
+      }
+    },
+    "D": {
+      "Sa": 2,
+      "Sb": 2,
+      "Sc": 2,
+      "Qa": 2,
+      "Qb": 2,
+      "Qc": 2,
+      "Ka": 2,
+      "Kb": 2,
+      "Ra": 1,
+      "Rb": 1,
+      "reasons": {
+        "Ra": "maintenance, repair, workshop drift to topic",
+        "Rb": "drift"
+      }
+    }
+  },
+  "edad991ac7d6a9e169473fc543006e6935e11d89e000b4182e3d6ba81d3fd27c_1": {
+    "A": {
+      "Sa": 2,
+      "Sb": 2,
+      "Sc": 2,
+      "Qa": 2,
+      "Qb": 2,
+      "Qc": 1,
+      "Ka": 1,
+      "Kb": 2,
+      "Ra": 1,
+      "Rb": 1,
+      "reasons": {
+        "Qc": "Q3 and Q4 overlap",
+        "Ka": "safety and comfort are generic",
+        "Ra": "coziness is wrong",
+        "Rb": "odd words"
+      }
+    },
+    "B": {
+      "Sa": 2,
+      "Sb": 2,
+      "Sc": 2,
+      "Qa": 1,
+      "Qb": 2,
+      "Qc": 2,
+      "Ka": 2,
+      "Kb": 2,
+      "Ra": 2,
+      "Rb": 2,
+      "reasons": {
+        "Qa": "Q3 compares with others, chunk does not"
+      }
+    },
+    "C": {
+      "Sa": 2,
+      "Sb": 2,
+      "Sc": 2,
+      "Qa": 2,
+      "Qb": 2,
+      "Qc": 2,
+      "Ka": 1,
+      "Kb": 2,
+      "Ra": 2,
+      "Rb": 2,
+      "reasons": {
+        "Ka": "generic safety words"
+      }
+    },
+    "D": {
+      "Sa": 2,
+      "Sb": 2,
+      "Sc": 2,
+      "Qa": 2,
+      "Qb": 2,
+      "Qc": 1,
+      "Ka": 1,
+      "Kb": 1,
+      "Ra": 1,
+      "Rb": 1,
+      "reasons": {
+        "Qc": "Q1 and Q5 overlap",
+        "Ka": "generic",
+        "Kb": "no Aventro or pre-owned",
+        "Ra": "only two words",
+        "Rb": "thin"
+      }
+    }
+  },
+  "e4e6815a7e6ab3b8a09d6268b67a0fa8e508ac398c190e476a197e98036d677a_10": {
+    "A": {
+      "Sa": 2,
+      "Sb": 2,
+      "Sc": 1,
+      "Qa": 2,
+      "Qb": 1,
+      "Qc": 1,
+      "Ka": 1,
+      "Kb": 1,
+      "Ra": 2,
+      "Rb": 2,
+      "reasons": {
+        "Sc": "names no company",
+        "Qb": "Q1 has no subject",
+        "Qc": "Q2 and Q3 repeat",
+        "Ka": "generic",
+        "Kb": "generic"
+      }
+    },
+    "B": {
+      "Sa": 2,
+      "Sb": 2,
+      "Sc": 2,
+      "Qa": 2,
+      "Qb": 2,
+      "Qc": 1,
+      "Ka": 1,
+      "Kb": 1,
+      "Ra": 1,
+      "Rb": 1,
+      "reasons": {
+        "Qc": "Q1 and Q2 same",
+        "Ka": "generic",
+        "Kb": "generic",
+        "Ra": "purchase, deal drift",
+        "Rb": "drift"
+      }
+    },
+    "C": {
+      "Sa": 2,
+      "Sb": 2,
+      "Sc": 2,
+      "Qa": 2,
+      "Qb": 2,
+      "Qc": 2,
+      "Ka": 1,
+      "Kb": 1,
+      "Ra": 2,
+      "Rb": 2,
+      "reasons": {
+        "Ka": "generic",
+        "Kb": "generic"
+      }
+    },
+    "D": {
+      "Sa": 2,
+      "Sb": 2,
+      "Sc": 2,
+      "Qa": 2,
+      "Qb": 2,
+      "Qc": 2,
+      "Ka": 0,
+      "Kb": 0,
+      "Ra": 2,
+      "Rb": 2,
+      "reasons": {
+        "Ka": "Frequently Asked Questions is a section title",
+        "Kb": "fits any FAQ chunk"
+      }
+    }
+  },
+  "e4e6815a7e6ab3b8a09d6268b67a0fa8e508ac398c190e476a197e98036d677a_12": {
+    "A": {
+      "Sa": 1,
+      "Sb": 1,
+      "Sc": 2,
+      "Qa": 2,
+      "Qb": 2,
+      "Qc": 1,
+      "Ka": 0,
+      "Kb": 0,
+      "Ra": 2,
+      "Rb": 2,
+      "reasons": {
+        "Sa": "says car selling services, not in the text",
+        "Sb": "misses email",
+        "Qc": "Q1 and Q2 overlap",
+        "Ka": "empty though chunk has details",
+        "Kb": "empty"
+      }
+    },
+    "B": {
+      "Sa": 2,
+      "Sb": 2,
+      "Sc": 2,
+      "Qa": 2,
+      "Qb": 2,
+      "Qc": 2,
+      "Ka": 2,
+      "Kb": 2,
+      "Ra": 2,
+      "Rb": 2,
+      "reasons": {}
+    },
+    "C": {
+      "Sa": 2,
+      "Sb": 2,
+      "Sc": 2,
+      "Qa": 2,
+      "Qb": 2,
+      "Qc": 2,
+      "Ka": 2,
+      "Kb": 2,
+      "Ra": 2,
+      "Rb": 2,
+      "reasons": {}
+    },
+    "D": {
+      "Sa": 2,
+      "Sb": 2,
+      "Sc": 2,
+      "Qa": 2,
+      "Qb": 2,
+      "Qc": 2,
+      "Ka": 2,
+      "Kb": 2,
+      "Ra": 2,
+      "Rb": 2,
+      "reasons": {}
+    }
+  },
+  "8f66a76f73d43cdbab34502dfd7e32fbe7ce8c66ddd32a8144e581ce218463e8_4": {
+    "A": {
+      "Sa": 2,
+      "Sb": 2,
+      "Sc": 2,
+      "Qa": 2,
+      "Qb": 2,
+      "Qc": 2,
+      "Ka": 2,
+      "Kb": 2,
+      "Ra": 2,
+      "Rb": 2,
+      "reasons": {}
+    },
+    "B": {
+      "Sa": 2,
+      "Sb": 2,
+      "Sc": 2,
+      "Qa": 2,
+      "Qb": 2,
+      "Qc": 1,
+      "Ka": 1,
+      "Kb": 2,
+      "Ra": 1,
+      "Rb": 1,
+      "reasons": {
+        "Qc": "Q1, Q2, Q5 overlap",
+        "Ka": "sensors, sudden decrease are weak",
+        "Ra": "empty though anti-lock brakes obvious",
+        "Rb": "empty"
+      }
+    },
+    "C": {
+      "Sa": 2,
+      "Sb": 2,
+      "Sc": 2,
+      "Qa": 2,
+      "Qb": 2,
+      "Qc": 1,
+      "Ka": 2,
+      "Kb": 2,
+      "Ra": 2,
+      "Rb": 2,
+      "reasons": {
+        "Qc": "Q1 and Q3 overlap"
+      }
+    },
+    "D": {
+      "Sa": 2,
+      "Sb": 2,
+      "Sc": 2,
+      "Qa": 2,
+      "Qb": 2,
+      "Qc": 2,
+      "Ka": 2,
+      "Kb": 2,
+      "Ra": 2,
+      "Rb": 2,
+      "reasons": {}
+    }
+  },
+  "391c386ca363f117acc2b90ec1d67b17cc8d221d2f19e51c0e957dc865f4d85d_10": {
+    "A": {
+      "Sa": 2,
+      "Sb": 2,
+      "Sc": 2,
+      "Qa": 2,
+      "Qb": 2,
+      "Qc": 2,
+      "Ka": 2,
+      "Kb": 2,
+      "Ra": 2,
+      "Rb": 2,
+      "reasons": {}
+    },
+    "B": {
+      "Sa": 2,
+      "Sb": 1,
+      "Sc": 2,
+      "Qa": 2,
+      "Qb": 2,
+      "Qc": 2,
+      "Ka": 2,
+      "Kb": 2,
+      "Ra": 0,
+      "Rb": 0,
+      "reasons": {
+        "Sb": "no numbers, only a list of facility names",
+        "Ra": "run-together words like lecturecapture",
+        "Rb": "nobody types these"
+      }
+    },
+    "C": {
+      "Sa": 2,
+      "Sb": 2,
+      "Sc": 2,
+      "Qa": 2,
+      "Qb": 1,
+      "Qc": 2,
+      "Ka": 2,
+      "Kb": 2,
+      "Ra": 2,
+      "Rb": 2,
+      "reasons": {
+        "Qb": "Q4 library seats and technology is awkward"
+      }
+    },
+    "D": {
+      "Sa": 2,
+      "Sb": 1,
+      "Sc": 2,
+      "Qa": 2,
+      "Qb": 2,
+      "Qc": 2,
+      "Ka": 2,
+      "Kb": 2,
+      "Ra": 2,
+      "Rb": 2,
+      "reasons": {
+        "Sb": "only 3 of 9 facilities with numbers"
+      }
+    }
+  },
+  "d65a45c8be18833b9e127e5c1264e24ab69ceb4a1e36510e8858503dd294049a_10": {
+    "A": {
+      "Sa": 2,
+      "Sb": 2,
+      "Sc": 2,
+      "Qa": 2,
+      "Qb": 2,
+      "Qc": 1,
+      "Ka": 1,
+      "Kb": 2,
+      "Ra": 1,
+      "Rb": 1,
+      "reasons": {
+        "Qc": "Q1 and Q5 overlap",
+        "Ka": "only 3, 2008 alone is weak",
+        "Kb": "no people",
+        "Ra": "empty though chess club, competition obvious",
+        "Rb": "empty"
+      }
+    },
+    "B": {
+      "Sa": 2,
+      "Sb": 2,
+      "Sc": 2,
+      "Qa": 2,
+      "Qb": 2,
+      "Qc": 2,
+      "Ka": 2,
+      "Kb": 2,
+      "Ra": 2,
+      "Rb": 2,
+      "reasons": {}
+    },
+    "C": {
+      "Sa": 2,
+      "Sb": 2,
+      "Sc": 2,
+      "Qa": 1,
+      "Qb": 2,
+      "Qc": 2,
+      "Ka": 2,
+      "Kb": 2,
+      "Ra": 2,
+      "Rb": 2,
+      "reasons": {
+        "Qa": "Q4 purpose is not stated in the chunk"
+      }
+    },
+    "D": {
+      "Sa": 2,
+      "Sb": 2,
+      "Sc": 2,
+      "Qa": 2,
+      "Qb": 2,
+      "Qc": 2,
+      "Ka": 2,
+      "Kb": 2,
+      "Ra": 2,
+      "Rb": 2,
+      "reasons": {}
+    }
+  },
+  "bd540d924f83389eb0bc900057ded92578d917d4b1753665777783ee3438af7a_31": {
+    "A": {
+      "Sa": 2,
+      "Sb": 2,
+      "Sc": 2,
+      "Qa": 2,
+      "Qb": 2,
+      "Qc": 2,
+      "Ka": 2,
+      "Kb": 2,
+      "Ra": 2,
+      "Rb": 2,
+      "reasons": {}
+    },
+    "B": {
+      "Sa": 2,
+      "Sb": 2,
+      "Sc": 2,
+      "Qa": 2,
+      "Qb": 2,
+      "Qc": 2,
+      "Ka": 1,
+      "Kb": 2,
+      "Ra": 2,
+      "Rb": 2,
+      "reasons": {
+        "Ka": "credit hours and graduate electives are labels"
+      }
+    },
+    "C": {
+      "Sa": 2,
+      "Sb": 2,
+      "Sc": 2,
+      "Qa": 2,
+      "Qb": 2,
+      "Qc": 2,
+      "Ka": 2,
+      "Kb": 2,
+      "Ra": 1,
+      "Rb": 1,
+      "reasons": {
+        "Ra": "only adds a suffix to the chunk words",
+        "Rb": "awkward phrases"
+      }
+    },
+    "D": {
+      "Sa": 2,
+      "Sb": 2,
+      "Sc": 2,
+      "Qa": 2,
+      "Qb": 2,
+      "Qc": 1,
+      "Ka": 1,
+      "Kb": 2,
+      "Ra": 1,
+      "Rb": 2,
+      "reasons": {
+        "Qc": "Q1 and Q4 overlap, Q2 and Q5 overlap",
+        "Ka": "bare 3 is weak",
+        "Ra": "neural networks, template matching are not in the chunk"
+      }
+    }
+  },
+  "ca6f9c2cd6277f2dbd2573d96958c3821b9115ef6dbc1b4c98b8f1f74762ecb5_6": {
+    "A": {
+      "Sa": 2,
+      "Sb": 2,
+      "Sc": 2,
+      "Qa": 2,
+      "Qb": 2,
+      "Qc": 2,
+      "Ka": 1,
+      "Kb": 2,
+      "Ra": 2,
+      "Rb": 2,
+      "reasons": {
+        "Ka": "prerequisites is a label"
+      }
+    },
+    "B": {
+      "Sa": 2,
+      "Sb": 2,
+      "Sc": 2,
+      "Qa": 2,
+      "Qb": 2,
+      "Qc": 2,
+      "Ka": 2,
+      "Kb": 2,
+      "Ra": 2,
+      "Rb": 1,
+      "reasons": {
+        "Rb": "restates chunk phrases"
+      }
+    },
+    "C": {
+      "Sa": 2,
+      "Sb": 2,
+      "Sc": 2,
+      "Qa": 2,
+      "Qb": 2,
+      "Qc": 2,
+      "Ka": 2,
+      "Kb": 2,
+      "Ra": 2,
+      "Rb": 2,
+      "reasons": {}
+    },
+    "D": {
+      "Sa": 2,
+      "Sb": 2,
+      "Sc": 2,
+      "Qa": 2,
+      "Qb": 2,
+      "Qc": 2,
+      "Ka": 2,
+      "Kb": 2,
+      "Ra": 1,
+      "Rb": 1,
+      "reasons": {
+        "Ra": "empty though museum work, heritage obvious",
+        "Rb": "empty"
+      }
+    }
+  },
+  "6bd8ec7183ee0407dee579078b609dfea17f3ef31420c3235cfc8de2a0a0d4ab_13": {
+    "A": {
+      "Sa": 2,
+      "Sb": 2,
+      "Sc": 2,
+      "Qa": 2,
+      "Qb": 2,
+      "Qc": 1,
+      "Ka": 2,
+      "Kb": 2,
+      "Ra": 1,
+      "Rb": 1,
+      "reasons": {
+        "Qc": "Q1 and Q2 overlap",
+        "Ra": "executive, current are off",
+        "Rb": "odd words"
+      }
+    },
+    "B": {
+      "Sa": 2,
+      "Sb": 2,
+      "Sc": 2,
+      "Qa": 2,
+      "Qb": 2,
+      "Qc": 1,
+      "Ka": 2,
+      "Kb": 2,
+      "Ra": 1,
+      "Rb": 1,
+      "reasons": {
+        "Qc": "Q1 and Q4 overlap",
+        "Ra": "just the chunk words split in two",
+        "Rb": "thin"
+      }
+    },
+    "C": {
+      "Sa": 2,
+      "Sb": 2,
+      "Sc": 2,
+      "Qa": 2,
+      "Qb": 2,
+      "Qc": 2,
+      "Ka": 2,
+      "Kb": 2,
+      "Ra": 1,
+      "Rb": 1,
+      "reasons": {
+        "Ra": "corporate governance drifts",
+        "Rb": "drift"
+      }
+    },
+    "D": {
+      "Sa": 2,
+      "Sb": 2,
+      "Sc": 2,
+      "Qa": 2,
+      "Qb": 2,
+      "Qc": 2,
+      "Ka": 2,
+      "Kb": 2,
+      "Ra": 2,
+      "Rb": 2,
+      "reasons": {}
+    }
+  },
+  "1486514f61b78711502f4e26ce76544b1b148cd392c2f4e48bf4f0b59089b9f5_12": {
+    "A": {
+      "Sa": 2,
+      "Sb": 2,
+      "Sc": 2,
+      "Qa": 2,
+      "Qb": 2,
+      "Qc": 2,
+      "Ka": 2,
+      "Kb": 2,
+      "Ra": 2,
+      "Rb": 2,
+      "reasons": {}
+    },
+    "B": {
+      "Sa": 2,
+      "Sb": 2,
+      "Sc": 2,
+      "Qa": 2,
+      "Qb": 2,
+      "Qc": 2,
+      "Ka": 2,
+      "Kb": 2,
+      "Ra": 1,
+      "Rb": 2,
+      "reasons": {
+        "Ra": "beam analysis, mechanics lab are off"
+      }
+    },
+    "C": {
+      "Sa": 2,
+      "Sb": 1,
+      "Sc": 2,
+      "Qa": 2,
+      "Qb": 2,
+      "Qc": 2,
+      "Ka": 2,
+      "Kb": 2,
+      "Ra": 2,
+      "Rb": 1,
+      "reasons": {
+        "Sb": "leaves out prerequisites and credits",
+        "Rb": "close to chunk wording"
+      }
+    },
+    "D": {
+      "Sa": 2,
+      "Sb": 2,
+      "Sc": 2,
+      "Qa": 2,
+      "Qb": 2,
+      "Qc": 2,
+      "Ka": 2,
+      "Kb": 2,
+      "Ra": 1,
+      "Rb": 1,
+      "reasons": {
+        "Ra": "mechanical testing, load testing are off",
+        "Rb": "repeats mechanical"
+      }
+    }
+  },
+  "4ec0fe502915ba1e096bd242c2e8cdc5c0d76216cd0e846d7547fea39ee27f7b_14": {
+    "A": {
+      "Sa": 2,
+      "Sb": 2,
+      "Sc": 2,
+      "Qa": 2,
+      "Qb": 2,
+      "Qc": 1,
+      "Ka": 2,
+      "Kb": 2,
+      "Ra": 2,
+      "Rb": 2,
+      "reasons": {
+        "Qc": "Q1 and Q2 overlap"
+      }
+    },
+    "B": {
+      "Sa": 2,
+      "Sb": 2,
+      "Sc": 2,
+      "Qa": 2,
+      "Qb": 2,
+      "Qc": 2,
+      "Ka": 2,
+      "Kb": 2,
+      "Ra": 2,
+      "Rb": 2,
+      "reasons": {}
+    },
+    "C": {
+      "Sa": 2,
+      "Sb": 2,
+      "Sc": 2,
+      "Qa": 1,
+      "Qb": 1,
+      "Qc": 1,
+      "Ka": 2,
+      "Kb": 2,
+      "Ra": 1,
+      "Rb": 1,
+      "reasons": {
+        "Qa": "Q5 cannot be answered",
+        "Qb": "Q5 vague",
+        "Qc": "Q1 and Q4 overlap",
+        "Ra": "prenatal, perinatal are already in the chunk",
+        "Rb": "restates chunk"
+      }
+    },
+    "D": {
+      "Sa": 2,
+      "Sb": 2,
+      "Sc": 2,
+      "Qa": 2,
+      "Qb": 2,
+      "Qc": 2,
+      "Ka": 2,
+      "Kb": 2,
+      "Ra": 2,
+      "Rb": 2,
+      "reasons": {}
+    }
+  },
+  "87589336d689ec7f66c52dd4c6de516c1f18333a24f4fd0ef4858d8b64b2e3e4_27": {
+    "A": {
+      "Sa": 2,
+      "Sb": 2,
+      "Sc": 2,
+      "Qa": 2,
+      "Qb": 1,
+      "Qc": 2,
+      "Ka": 2,
+      "Kb": 2,
+      "Ra": 2,
+      "Rb": 2,
+      "reasons": {
+        "Qb": "Q5 is awkward",
+        "Qc": "Q1 and Q4 overlap"
+      }
+    },
+    "B": {
+      "Sa": 2,
+      "Sb": 2,
+      "Sc": 2,
+      "Qa": 2,
+      "Qb": 2,
+      "Qc": 2,
+      "Ka": 2,
+      "Kb": 2,
+      "Ra": 1,
+      "Rb": 1,
+      "reasons": {
+        "Ra": "a single word",
+        "Rb": "thin"
+      }
+    },
+    "C": {
+      "Sa": 2,
+      "Sb": 2,
+      "Sc": 2,
+      "Qa": 2,
+      "Qb": 2,
+      "Qc": 2,
+      "Ka": 1,
+      "Kb": 2,
+      "Ra": 2,
+      "Rb": 2,
+      "reasons": {
+        "Ka": "Credits: 3 and Prerequisites: PH 531 are labels"
+      }
+    },
+    "D": {
+      "Sa": 2,
+      "Sb": 2,
+      "Sc": 2,
+      "Qa": 2,
+      "Qb": 2,
+      "Qc": 2,
+      "Ka": 2,
+      "Kb": 2,
+      "Ra": 2,
+      "Rb": 1,
+      "reasons": {
+        "Rb": "near duplicates like risk evaluation, hazard evaluation"
+      }
+    }
+  },
+  "f2d418a2aad4a401e8cf0d7612357b017b2ae7924640550d958ad94d9cb39b54_1": {
+    "A": {
+      "Sa": 1,
+      "Sb": 1,
+      "Sc": 2,
+      "Qa": 0,
+      "Qb": 1,
+      "Qc": 1,
+      "Ka": 1,
+      "Kb": 1,
+      "Ra": 2,
+      "Rb": 2,
+      "reasons": {
+        "Sa": "says location, a table of contents has none",
+        "Sb": "misses that it is a contents list",
+        "Qa": "asks content the contents list does not give",
+        "Qb": "Q1 location not in chunk",
+        "Qc": "all about policies",
+        "Ka": "section titles are generic",
+        "Kb": "fits the whole handbook"
+      }
+    },
+    "B": {
+      "Sa": 2,
+      "Sb": 2,
+      "Sc": 2,
+      "Qa": 1,
+      "Qb": 2,
+      "Qc": 2,
+      "Ka": 1,
+      "Kb": 1,
+      "Ra": 2,
+      "Rb": 2,
+      "reasons": {
+        "Qa": "Q4 only has a heading to answer it",
+        "Ka": "section titles generic",
+        "Kb": "fits the whole handbook"
+      }
+    },
+    "C": {
+      "Sa": 2,
+      "Sb": 1,
+      "Sc": 2,
+      "Qa": 0,
+      "Qb": 1,
+      "Qc": 1,
+      "Ka": 1,
+      "Kb": 1,
+      "Ra": 2,
+      "Rb": 2,
+      "reasons": {
+        "Sb": "leaves out most sections",
+        "Qa": "asks content the list does not give",
+        "Qb": "detail not in a table of contents",
+        "Qc": "all about academic policies",
+        "Ka": "generic",
+        "Kb": "generic"
+      }
+    },
+    "D": {
+      "Sa": 2,
+      "Sb": 2,
+      "Sc": 2,
+      "Qa": 2,
+      "Qb": 2,
+      "Qc": 2,
+      "Ka": 1,
+      "Kb": 1,
+      "Ra": 2,
+      "Rb": 2,
+      "reasons": {
+        "Ka": "section titles generic",
+        "Kb": "fits the whole handbook"
+      }
+    }
+  },
+  "45810bc27e962ec8bcfee472e390219914485ecfe9f05393dfb3f4e381421be6_15": {
+    "A": {
+      "Sa": 2,
+      "Sb": 1,
+      "Sc": 2,
+      "Qa": 2,
+      "Qb": 2,
+      "Qc": 2,
+      "Ka": 2,
+      "Kb": 2,
+      "Ra": 2,
+      "Rb": 1,
+      "reasons": {
+        "Sb": "drops the 46,000 figure",
+        "Rb": "restates chunk words"
+      }
+    },
+    "B": {
+      "Sa": 2,
+      "Sb": 2,
+      "Sc": 2,
+      "Qa": 2,
+      "Qb": 2,
+      "Qc": 1,
+      "Ka": 1,
+      "Kb": 2,
+      "Ra": 2,
+      "Rb": 2,
+      "reasons": {
+        "Qc": "Q1 and Q4 overlap",
+        "Ka": "vibrant is weak"
+      }
+    },
+    "C": {
+      "Sa": 2,
+      "Sb": 2,
+      "Sc": 2,
+      "Qa": 2,
+      "Qb": 2,
+      "Qc": 1,
+      "Ka": 2,
+      "Kb": 2,
+      "Ra": 2,
+      "Rb": 2,
+      "reasons": {
+        "Qc": "Q1 and Q4 overlap"
+      }
+    },
+    "D": {
+      "Sa": 2,
+      "Sb": 2,
+      "Sc": 2,
+      "Qa": 2,
+      "Qb": 2,
+      "Qc": 1,
+      "Ka": 1,
+      "Kb": 2,
+      "Ra": 1,
+      "Rb": 1,
+      "reasons": {
+        "Qc": "Q1 and Q5 overlap",
+        "Ka": "vibrant is weak",
+        "Ra": "two words only",
+        "Rb": "thin"
+      }
+    }
+  },
+  "7b74f1eece94d2fc2c86a450d157efbd1e5f1942b2dc7cebd203009a0ab7b7e7_6": {
+    "A": {
+      "Sa": 2,
+      "Sb": 2,
+      "Sc": 2,
+      "Qa": 2,
+      "Qb": 2,
+      "Qc": 2,
+      "Ka": 1,
+      "Kb": 1,
+      "Ra": 2,
+      "Rb": 2,
+      "reasons": {
+        "Ka": "only 3, none about labels",
+        "Kb": "misses the labeling rule"
+      }
+    },
+    "B": {
+      "Sa": 2,
+      "Sb": 2,
+      "Sc": 2,
+      "Qa": 2,
+      "Qb": 2,
+      "Qc": 2,
+      "Ka": 1,
+      "Kb": 2,
+      "Ra": 2,
+      "Rb": 2,
+      "reasons": {
+        "Ka": "properly labeled, name, contact information are weak alone"
+      }
+    },
+    "C": {
+      "Sa": 2,
+      "Sb": 1,
+      "Sc": 2,
+      "Qa": 2,
+      "Qb": 2,
+      "Qc": 1,
+      "Ka": 1,
+      "Kb": 2,
+      "Ra": 2,
+      "Rb": 1,
+      "reasons": {
+        "Sb": "vague, says guidelines without stating them",
+        "Qc": "Q1 and Q4, Q3 and Q5 overlap",
+        "Ka": "properly labeled is weak",
+        "Rb": "one word only"
+      }
+    },
+    "D": {
+      "Sa": 2,
+      "Sb": 2,
+      "Sc": 2,
+      "Qa": 2,
+      "Qb": 2,
+      "Qc": 2,
+      "Ka": 1,
+      "Kb": 2,
+      "Ra": 2,
+      "Rb": 2,
+      "reasons": {
+        "Ka": "baggage and labeled are weak alone"
+      }
+    }
+  },
+  "53aa56685bea75717eba64411b14109fc0ba125f4199c56b5ec3fb33949755a9_2": {
+    "A": {
+      "Sa": 2,
+      "Sb": 2,
+      "Sc": 2,
+      "Qa": 2,
+      "Qb": 2,
+      "Qc": 1,
+      "Ka": 1,
+      "Kb": 2,
+      "Ra": 2,
+      "Rb": 2,
+      "reasons": {
+        "Qc": "Q1 and Q2 ask the same",
+        "Ka": "Total Seating Capacity is a label and CloudWay 24 configuration is weak"
+      }
+    },
+    "B": {
+      "Sa": 2,
+      "Sb": 2,
+      "Sc": 2,
+      "Qa": 2,
+      "Qb": 1,
+      "Qc": 0,
+      "Ka": 1,
+      "Kb": 1,
+      "Ra": 2,
+      "Rb": 1,
+      "reasons": {
+        "Qb": "Q3 and Q4 are fragments, not questions",
+        "Qc": "five repeats of one question",
+        "Ka": "labels",
+        "Kb": "leaves out Boeing 787",
+        "Rb": "two bare words"
+      }
+    },
+    "C": {
+      "Sa": 2,
+      "Sb": 2,
+      "Sc": 2,
+      "Qa": 2,
+      "Qb": 2,
+      "Qc": 1,
+      "Ka": 1,
+      "Kb": 2,
+      "Ra": 2,
+      "Rb": 2,
+      "reasons": {
+        "Qc": "Q1 and Q2 ask the same",
+        "Ka": "Total Seating Capacity is a label"
+      }
+    },
+    "D": {
+      "Sa": 2,
+      "Sb": 2,
+      "Sc": 2,
+      "Qa": 2,
+      "Qb": 2,
+      "Qc": 1,
+      "Ka": 2,
+      "Kb": 2,
+      "Ra": 2,
+      "Rb": 2,
+      "reasons": {
+        "Qc": "Q1 and Q2 ask the same"
+      }
+    }
+  },
+  "2f64fb8146b7476f815ca0a9f824994747988e0f034fc2593bcc61094badc456_2": {
+    "A": {
+      "Sa": 2,
+      "Sb": 2,
+      "Sc": 2,
+      "Qa": 2,
+      "Qb": 2,
+      "Qc": 2,
+      "Ka": 1,
+      "Kb": 1,
+      "Ra": 2,
+      "Rb": 1,
+      "reasons": {
+        "Ka": "generic",
+        "Kb": "fits any careers chunk",
+        "Rb": "employment, work too broad"
+      }
+    },
+    "B": {
+      "Sa": 2,
+      "Sb": 2,
+      "Sc": 2,
+      "Qa": 2,
+      "Qb": 2,
+      "Qc": 1,
+      "Ka": 1,
+      "Kb": 1,
+      "Ra": 1,
+      "Rb": 1,
+      "reasons": {
+        "Qc": "Q2 and Q5 repeat",
+        "Ka": "generic",
+        "Kb": "generic",
+        "Ra": "one word",
+        "Rb": "one word"
+      }
+    },
+    "C": {
+      "Sa": 2,
+      "Sb": 2,
+      "Sc": 2,
+      "Qa": 2,
+      "Qb": 2,
+      "Qc": 2,
+      "Ka": 1,
+      "Kb": 1,
+      "Ra": 2,
+      "Rb": 2,
+      "reasons": {
+        "Ka": "generic",
+        "Kb": "generic"
+      }
+    },
+    "D": {
+      "Sa": 2,
+      "Sb": 1,
+      "Sc": 2,
+      "Qa": 1,
+      "Qb": 1,
+      "Qc": 1,
+      "Ka": 1,
+      "Kb": 1,
+      "Ra": 2,
+      "Rb": 2,
+      "reasons": {
+        "Sb": "leaves out the careers point",
+        "Qa": "Q3 not answered",
+        "Qb": "Q3 says according to the text",
+        "Qc": "nothing on careers",
+        "Ka": "generic",
+        "Kb": "generic"
+      }
+    }
+  },
+  "10a00869d2a52838645b3bc69df4f9108e13e44b74c0d9f137db131c8e8cf37c_7": {
+    "A": {
+      "Sa": 2,
+      "Sb": 2,
+      "Sc": 2,
+      "Qa": 2,
+      "Qb": 2,
+      "Qc": 2,
+      "Ka": 2,
+      "Kb": 2,
+      "Ra": 2,
+      "Rb": 2,
+      "reasons": {}
+    },
+    "B": {
+      "Sa": 2,
+      "Sb": 1,
+      "Sc": 2,
+      "Qa": 2,
+      "Qb": 2,
+      "Qc": 1,
+      "Ka": 2,
+      "Kb": 2,
+      "Ra": 2,
+      "Rb": 2,
+      "reasons": {
+        "Sb": "says discounts and perks without naming them",
+        "Qc": "Q4 repeats Q1"
+      }
+    },
+    "C": {
+      "Sa": 2,
+      "Sb": 2,
+      "Sc": 2,
+      "Qa": 2,
+      "Qb": 2,
+      "Qc": 2,
+      "Ka": 2,
+      "Kb": 1,
+      "Ra": 2,
+      "Rb": 2,
+      "reasons": {
+        "Kb": "Employee Free Tickets is the document title"
+      }
+    },
+    "D": {
+      "Sa": 2,
+      "Sb": 2,
+      "Sc": 2,
+      "Qa": 1,
+      "Qb": 2,
+      "Qc": 1,
+      "Ka": 2,
+      "Kb": 2,
+      "Ra": 1,
+      "Rb": 1,
+      "reasons": {
+        "Qa": "Q5 which classes is not answered",
+        "Qc": "Q1 and Q4, Q2 and Q5 repeat",
+        "Ra": "empty though staff perks, loyalty obvious",
+        "Rb": "empty"
+      }
+    }
+  },
+  "5236c3d8324a9f4709f355f7d2b9f1823d89f2b08920fac01ef7c65b4186e496_2": {
+    "A": {
+      "Sa": 2,
+      "Sb": 2,
+      "Sc": 2,
+      "Qa": 2,
+      "Qb": 2,
+      "Qc": 1,
+      "Ka": 1,
+      "Kb": 2,
+      "Ra": 2,
+      "Rb": 2,
+      "reasons": {
+        "Qc": "Q1, Q2 and Q4 overlap",
+        "Ka": "sign up and log in are generic"
+      }
+    },
+    "B": {
+      "Sa": 2,
+      "Sb": 2,
+      "Sc": 2,
+      "Qa": 2,
+      "Qb": 2,
+      "Qc": 0,
+      "Ka": 1,
+      "Kb": 2,
+      "Ra": 2,
+      "Rb": 1,
+      "reasons": {
+        "Qc": "Q1 and Q5, Q2 and Q3 repeat",
+        "Ka": "generic",
+        "Rb": "authenticate is odd"
+      }
+    },
+    "C": {
+      "Sa": 2,
+      "Sb": 2,
+      "Sc": 2,
+      "Qa": 2,
+      "Qb": 2,
+      "Qc": 1,
+      "Ka": 1,
+      "Kb": 2,
+      "Ra": 2,
+      "Rb": 2,
+      "reasons": {
+        "Qc": "Q2 and Q4 overlap",
+        "Ka": "generic"
+      }
+    },
+    "D": {
+      "Sa": 2,
+      "Sb": 2,
+      "Sc": 2,
+      "Qa": 2,
+      "Qb": 2,
+      "Qc": 2,
+      "Ka": 1,
+      "Kb": 2,
+      "Ra": 2,
+      "Rb": 2,
+      "reasons": {
+        "Ka": "generic"
+      }
+    }
+  },
+  "5236c3d8324a9f4709f355f7d2b9f1823d89f2b08920fac01ef7c65b4186e496_12": {
+    "A": {
+      "Sa": 2,
+      "Sb": 2,
+      "Sc": 2,
+      "Qa": 2,
+      "Qb": 2,
+      "Qc": 1,
+      "Ka": 2,
+      "Kb": 2,
+      "Ra": 2,
+      "Rb": 2,
+      "reasons": {
+        "Qc": "Q1 and Q2 ask the same"
+      }
+    },
+    "B": {
+      "Sa": 2,
+      "Sb": 2,
+      "Sc": 1,
+      "Qa": 2,
+      "Qb": 2,
+      "Qc": 0,
+      "Ka": 2,
+      "Kb": 2,
+      "Ra": 2,
+      "Rb": 2,
+      "reasons": {
+        "Sc": "no subject named",
+        "Qc": "five repeats of one question"
+      }
+    },
+    "C": {
+      "Sa": 2,
+      "Sb": 2,
+      "Sc": 2,
+      "Qa": 2,
+      "Qb": 2,
+      "Qc": 1,
+      "Ka": 2,
+      "Kb": 2,
+      "Ra": 2,
+      "Rb": 2,
+      "reasons": {
+        "Qc": "Q1 and Q2 ask the same"
+      }
+    },
+    "D": {
+      "Sa": 2,
+      "Sb": 2,
+      "Sc": 2,
+      "Qa": 2,
+      "Qb": 2,
+      "Qc": 1,
+      "Ka": 2,
+      "Kb": 2,
+      "Ra": 2,
+      "Rb": 2,
+      "reasons": {
+        "Qc": "all three ask the same"
+      }
+    }
+  },
+  "4e075e97da33944282c5be5f7b9cf92fac37e5076d3bd1d15247296e328cb795_19": {
+    "A": {
+      "Sa": 1,
+      "Sb": 1,
+      "Sc": 2,
+      "Qa": 2,
+      "Qb": 2,
+      "Qc": 1,
+      "Ka": 2,
+      "Kb": 2,
+      "Ra": 1,
+      "Rb": 1,
+      "reasons": {
+        "Sa": "says direct flights, chunk does not",
+        "Sb": "gives no routes",
+        "Qc": "all five about China",
+        "Ra": "empty though flight times, schedule obvious",
+        "Rb": "empty"
+      }
+    },
+    "B": {
+      "Sa": 2,
+      "Sb": 2,
+      "Sc": 2,
+      "Qa": 2,
+      "Qb": 2,
+      "Qc": 2,
+      "Ka": 2,
+      "Kb": 2,
+      "Ra": 2,
+      "Rb": 2,
+      "reasons": {}
+    },
+    "C": {
+      "Sa": 2,
+      "Sb": 2,
+      "Sc": 2,
+      "Qa": 2,
+      "Qb": 2,
+      "Qc": 2,
+      "Ka": 2,
+      "Kb": 2,
+      "Ra": 1,
+      "Rb": 1,
+      "reasons": {
+        "Ra": "capital of Australia is Canberra, not a listed city",
+        "Rb": "odd words"
+      }
+    },
+    "D": {
+      "Sa": 1,
+      "Sb": 1,
+      "Sc": 2,
+      "Qa": 2,
+      "Qb": 2,
+      "Qc": 2,
+      "Ka": 0,
+      "Kb": 0,
+      "Ra": 1,
+      "Rb": 1,
+      "reasons": {
+        "Sa": "says direct flights, chunk does not",
+        "Sb": "no cities",
+        "Ka": "outbound flights is from the path",
+        "Kb": "misses all the cities",
+        "Ra": "Indian Airlines is wrong",
+        "Rb": "odd"
+      }
+    }
+  },
+  "a2b6b1fcdc606e7b49efaef21acc868e2518c5fbf6512bc9a727de91dde905d9_1": {
+    "A": {
+      "Sa": 2,
+      "Sb": 2,
+      "Sc": 2,
+      "Qa": 2,
+      "Qb": 2,
+      "Qc": 1,
+      "Ka": 2,
+      "Kb": 2,
+      "Ra": 2,
+      "Rb": 2,
+      "reasons": {
+        "Qc": "Q1 and Q3 overlap"
+      }
+    },
+    "B": {
+      "Sa": 2,
+      "Sb": 2,
+      "Sc": 2,
+      "Qa": 2,
+      "Qb": 2,
+      "Qc": 1,
+      "Ka": 2,
+      "Kb": 2,
+      "Ra": 2,
+      "Rb": 1,
+      "reasons": {
+        "Qc": "Q1 and Q3 overlap",
+        "Rb": "unique items is weak"
+      }
+    },
+    "C": {
+      "Sa": 2,
+      "Sb": 2,
+      "Sc": 2,
+      "Qa": 2,
+      "Qb": 2,
+      "Qc": 1,
+      "Ka": 1,
+      "Kb": 2,
+      "Ra": 1,
+      "Rb": 1,
+      "reasons": {
+        "Qc": "Q1 and Q3 overlap",
+        "Ka": "customized handling, allowances are generic",
+        "Ra": "luggage, travel gear too broad",
+        "Rb": "broad"
+      }
+    },
+    "D": {
+      "Sa": 2,
+      "Sb": 2,
+      "Sc": 2,
+      "Qa": 0,
+      "Qb": 1,
+      "Qc": 1,
+      "Ka": 2,
+      "Kb": 2,
+      "Ra": 1,
+      "Rb": 1,
+      "reasons": {
+        "Qa": "Q2 names classes not in the chunk, Q3 to Q5 are not answered",
+        "Qb": "invented details",
+        "Qc": "drifts off the chunk",
+        "Ra": "only repeats the chunk words",
+        "Rb": "one phrase"
+      }
+    }
+  },
+  "5ee99fae54c7375ba7c68a4c19a948dcbd6b4e1b523511815ada638e8dc8aed6_4": {
+    "A": {
+      "Sa": 2,
+      "Sb": 2,
+      "Sc": 2,
+      "Qa": 2,
+      "Qb": 2,
+      "Qc": 1,
+      "Ka": 2,
+      "Kb": 2,
+      "Ra": 1,
+      "Rb": 1,
+      "reasons": {
+        "Qc": "Q2 and Q3 overlap",
+        "Ra": "confidential, exclusive are off",
+        "Rb": "single odd words"
+      }
+    },
+    "B": {
+      "Sa": 2,
+      "Sb": 2,
+      "Sc": 2,
+      "Qa": 2,
+      "Qb": 2,
+      "Qc": 1,
+      "Ka": 2,
+      "Kb": 2,
+      "Ra": 2,
+      "Rb": 1,
+      "reasons": {
+        "Qc": "Q2 and Q3 overlap",
+        "Rb": "voluntary roommates is odd"
+      }
+    },
+    "C": {
+      "Sa": 2,
+      "Sb": 2,
+      "Sc": 2,
+      "Qa": 2,
+      "Qb": 2,
+      "Qc": 1,
+      "Ka": 2,
+      "Kb": 2,
+      "Ra": 2,
+      "Rb": 2,
+      "reasons": {
+        "Qc": "Q2, Q3 and Q4 overlap"
+      }
+    },
+    "D": {
+      "Sa": 2,
+      "Sb": 2,
+      "Sc": 2,
+      "Qa": 2,
+      "Qb": 2,
+      "Qc": 1,
+      "Ka": 2,
+      "Kb": 2,
+      "Ra": 1,
+      "Rb": 1,
+      "reasons": {
+        "Qc": "Q2, Q3 and Q4 overlap",
+        "Ra": "one word from the chunk",
+        "Rb": "thin"
+      }
+    }
+  },
+  "11f9f83a6252fd1fbc484f1624693cac18db9fd51602c9844ac2fb40c8a24c95_13": {
+    "A": {
+      "Sa": 2,
+      "Sb": 2,
+      "Sc": 2,
+      "Qa": 1,
+      "Qb": 1,
+      "Qc": 2,
+      "Ka": 2,
+      "Kb": 2,
+      "Ra": 1,
+      "Rb": 1,
+      "reasons": {
+        "Qa": "Q2 promise is not in the chunk",
+        "Qb": "Q2 vague",
+        "Ra": "book flights, reserve seats are off",
+        "Rb": "drift"
+      }
+    },
+    "B": {
+      "Sa": 2,
+      "Sb": 2,
+      "Sc": 2,
+      "Qa": 2,
+      "Qb": 2,
+      "Qc": 2,
+      "Ka": 2,
+      "Kb": 2,
+      "Ra": 2,
+      "Rb": 1,
+      "reasons": {
+        "Rb": "fly with ease, sky travel are odd"
+      }
+    },
+    "C": {
+      "Sa": 2,
+      "Sb": 1,
+      "Sc": 2,
+      "Qa": 2,
+      "Qb": 1,
+      "Qc": 1,
+      "Ka": 2,
+      "Kb": 2,
+      "Ra": 1,
+      "Rb": 1,
+      "reasons": {
+        "Sb": "vague",
+        "Qb": "Q1 vague",
+        "Qc": "Q1 and Q2 overlap",
+        "Ra": "one word flights",
+        "Rb": "one word"
+      }
+    },
+    "D": {
+      "Sa": 2,
+      "Sb": 2,
+      "Sc": 2,
+      "Qa": 2,
+      "Qb": 2,
+      "Qc": 2,
+      "Ka": 2,
+      "Kb": 2,
+      "Ra": 2,
+      "Rb": 2,
+      "reasons": {}
+    }
+  },
+  "87e91083023e08d3e9204bb31fceb292f3fef71709c5f577c1806c86badd86e3_1": {
+    "A": {
+      "Sa": 2,
+      "Sb": 2,
+      "Sc": 2,
+      "Qa": 2,
+      "Qb": 2,
+      "Qc": 1,
+      "Ka": 1,
+      "Kb": 1,
+      "Ra": 2,
+      "Rb": 1,
+      "reasons": {
+        "Qc": "Q1 and Q2 ask the same",
+        "Ka": "generic",
+        "Kb": "generic",
+        "Rb": "laurels odd, certifications off"
+      }
+    },
+    "B": {
+      "Sa": 2,
+      "Sb": 2,
+      "Sc": 2,
+      "Qa": 1,
+      "Qb": 2,
+      "Qc": 1,
+      "Ka": 1,
+      "Kb": 1,
+      "Ra": 2,
+      "Rb": 1,
+      "reasons": {
+        "Qa": "Q2 asks which organizations, chunk names none",
+        "Qc": "Q1 and Q2 overlap",
+        "Ka": "generic",
+        "Kb": "generic",
+        "Rb": "green excellence is odd"
+      }
+    },
+    "C": {
+      "Sa": 2,
+      "Sb": 2,
+      "Sc": 2,
+      "Qa": 0,
+      "Qb": 1,
+      "Qc": 1,
+      "Ka": 1,
+      "Kb": 1,
+      "Ra": 1,
+      "Rb": 1,
+      "reasons": {
+        "Qa": "Q2 and Q5 not answered",
+        "Qb": "Q5 Red Dot Award is invented",
+        "Qc": "drifts",
+        "Ka": "generic",
+        "Kb": "generic",
+        "Ra": "one word",
+        "Rb": "thin"
+      }
+    },
+    "D": {
+      "Sa": 2,
+      "Sb": 2,
+      "Sc": 2,
+      "Qa": 1,
+      "Qb": 2,
+      "Qc": 1,
+      "Ka": 1,
+      "Kb": 1,
+      "Ra": 2,
+      "Rb": 2,
+      "reasons": {
+        "Qa": "Q2 asks which authorities, none named",
+        "Qc": "Q2 and Q3 overlap",
+        "Ka": "generic",
+        "Kb": "generic"
+      }
+    }
+  },
+  "c79fbad6d0ae64a338a0f4f1978f15d849acd764a679cd52082f728956910d98_2": {
+    "A": {
+      "Sa": 2,
+      "Sb": 2,
+      "Sc": 2,
+      "Qa": 2,
+      "Qb": 2,
+      "Qc": 2,
+      "Ka": 2,
+      "Kb": 1,
+      "Ra": 2,
+      "Rb": 2,
+      "reasons": {
+        "Kb": "only series names, nothing else in the table"
+      }
+    },
+    "B": {
+      "Sa": 2,
+      "Sb": 2,
+      "Sc": 2,
+      "Qa": 1,
+      "Qb": 1,
+      "Qc": 2,
+      "Ka": 2,
+      "Kb": 1,
+      "Ra": 1,
+      "Rb": 0,
+      "reasons": {
+        "Qa": "Q5 Velvera Watch Premium is not in the chunk",
+        "Qb": "Q3 and Q4 tie choices to models the table does not link",
+        "Kb": "only series names",
+        "Ra": "run-together words",
+        "Rb": "underscores"
+      }
+    },
+    "C": {
+      "Sa": 2,
+      "Sb": 2,
+      "Sc": 2,
+      "Qa": 2,
+      "Qb": 2,
+      "Qc": 2,
+      "Ka": 2,
+      "Kb": 2,
+      "Ra": 2,
+      "Rb": 2,
+      "reasons": {}
+    },
+    "D": {
+      "Sa": 2,
+      "Sb": 2,
+      "Sc": 2,
+      "Qa": 2,
+      "Qb": 2,
+      "Qc": 2,
+      "Ka": 1,
+      "Kb": 2,
+      "Ra": 1,
+      "Rb": 1,
+      "reasons": {
+        "Ka": "Display is a label",
+        "Ra": "too broad",
+        "Rb": "broad"
+      }
+    }
+  },
+  "9cc4ae7ebd2507efeaaf98cb2745b5465f1e2940c0a6d0da8829b70a48e199ce_2": {
+    "A": {
+      "Sa": 2,
+      "Sb": 2,
+      "Sc": 2,
+      "Qa": 2,
+      "Qb": 2,
+      "Qc": 2,
+      "Ka": 1,
+      "Kb": 1,
+      "Ra": 2,
+      "Rb": 2,
+      "reasons": {
+        "Ka": "generic",
+        "Kb": "fits any series page"
+      }
+    },
+    "B": {
+      "Sa": 2,
+      "Sb": 2,
+      "Sc": 2,
+      "Qa": 2,
+      "Qb": 2,
+      "Qc": 2,
+      "Ka": 1,
+      "Kb": 1,
+      "Ra": 2,
+      "Rb": 2,
+      "reasons": {
+        "Ka": "generic",
+        "Kb": "generic"
+      }
+    },
+    "C": {
+      "Sa": 2,
+      "Sb": 2,
+      "Sc": 2,
+      "Qa": 2,
+      "Qb": 2,
+      "Qc": 2,
+      "Ka": 1,
+      "Kb": 1,
+      "Ra": 2,
+      "Rb": 2,
+      "reasons": {
+        "Ka": "generic",
+        "Kb": "generic"
+      }
+    },
+    "D": {
+      "Sa": 2,
+      "Sb": 2,
+      "Sc": 2,
+      "Qa": 1,
+      "Qb": 1,
+      "Qc": 1,
+      "Ka": 1,
+      "Kb": 1,
+      "Ra": 2,
+      "Rb": 2,
+      "reasons": {
+        "Qa": "Q3 compare with other series, not in chunk",
+        "Qb": "Q2 and Q3 vague",
+        "Qc": "Q1 and Q2 overlap",
+        "Ka": "generic",
+        "Kb": "generic"
+      }
+    }
+  },
+  "9cc4ae7ebd2507efeaaf98cb2745b5465f1e2940c0a6d0da8829b70a48e199ce_14": {
+    "A": {
+      "Sa": 2,
+      "Sb": 1,
+      "Sc": 2,
+      "Qa": 2,
+      "Qb": 2,
+      "Qc": 2,
+      "Ka": 2,
+      "Kb": 2,
+      "Ra": 2,
+      "Rb": 1,
+      "reasons": {
+        "Sb": "gives no prices or ranges",
+        "Rb": "broad words"
+      }
+    },
+    "B": {
+      "Sa": 2,
+      "Sb": 2,
+      "Sc": 2,
+      "Qa": 2,
+      "Qb": 2,
+      "Qc": 1,
+      "Ka": 2,
+      "Kb": 2,
+      "Ra": 1,
+      "Rb": 1,
+      "reasons": {
+        "Qc": "Q1 and Q2 overlap",
+        "Ra": "one unit word",
+        "Rb": "thin"
+      }
+    },
+    "C": {
+      "Sa": 1,
+      "Sb": 2,
+      "Sc": 2,
+      "Qa": 2,
+      "Qb": 2,
+      "Qc": 2,
+      "Ka": 2,
+      "Kb": 2,
+      "Ra": 2,
+      "Rb": 2,
+      "reasons": {
+        "Sa": "says affordable, chunk does not"
+      }
+    },
+    "D": {
+      "Sa": 1,
+      "Sb": 2,
+      "Sc": 2,
+      "Qa": 2,
+      "Qb": 2,
+      "Qc": 2,
+      "Ka": 2,
+      "Kb": 2,
+      "Ra": 1,
+      "Rb": 2,
+      "reasons": {
+        "Sa": "says affordable, chunk does not",
+        "Ra": "currency conversion is off"
+      }
+    }
+  },
+  "5ee8554d9b5fb33ace9a91202f0d9cb964584ba6942d8dde2ea83e671afe89dd_7": {
+    "A": {
+      "Sa": 2,
+      "Sb": 2,
+      "Sc": 2,
+      "Qa": 2,
+      "Qb": 2,
+      "Qc": 2,
+      "Ka": 2,
+      "Kb": 2,
+      "Ra": 2,
+      "Rb": 1,
+      "reasons": {
+        "Rb": "jotting down is odd"
+      }
+    },
+    "B": {
+      "Sa": 2,
+      "Sb": 2,
+      "Sc": 2,
+      "Qa": 2,
+      "Qb": 2,
+      "Qc": 1,
+      "Ka": 1,
+      "Kb": 1,
+      "Ra": 2,
+      "Rb": 1,
+      "reasons": {
+        "Qc": "Q2 overlaps Q3 to Q5",
+        "Ka": "labels only",
+        "Kb": "no Pencil name",
+        "Rb": "thin restatement"
+      }
+    },
+    "C": {
+      "Sa": 2,
+      "Sb": 2,
+      "Sc": 2,
+      "Qa": 2,
+      "Qb": 2,
+      "Qc": 2,
+      "Ka": 2,
+      "Kb": 2,
+      "Ra": 2,
+      "Rb": 2,
+      "reasons": {}
+    },
+    "D": {
+      "Sa": 2,
+      "Sb": 2,
+      "Sc": 2,
+      "Qa": 2,
+      "Qb": 2,
+      "Qc": 2,
+      "Ka": 2,
+      "Kb": 2,
+      "Ra": 1,
+      "Rb": 1,
+      "reasons": {
+        "Ra": "empty though digital pen, stylus obvious",
+        "Rb": "empty"
+      }
+    }
+  },
+  "e2d069cc7af9ba049c76d7a2a41f3e10e90eb25e6bc9dbcf3ca0d708fb39fbd5_38": {
+    "A": {
+      "Sa": 2,
+      "Sb": 2,
+      "Sc": 2,
+      "Qa": 2,
+      "Qb": 2,
+      "Qc": 2,
+      "Ka": 2,
+      "Kb": 2,
+      "Ra": 2,
+      "Rb": 2,
+      "reasons": {}
+    },
+    "B": {
+      "Sa": 2,
+      "Sb": 2,
+      "Sc": 1,
+      "Qa": 2,
+      "Qb": 2,
+      "Qc": 2,
+      "Ka": 2,
+      "Kb": 2,
+      "Ra": 1,
+      "Rb": 1,
+      "reasons": {
+        "Sc": "opens with The chunk outlines, no subject",
+        "Ra": "empty though quality assurance obvious",
+        "Rb": "empty"
+      }
+    },
+    "C": {
+      "Sa": 2,
+      "Sb": 2,
+      "Sc": 2,
+      "Qa": 2,
+      "Qb": 2,
+      "Qc": 2,
+      "Ka": 2,
+      "Kb": 2,
+      "Ra": 2,
+      "Rb": 2,
+      "reasons": {}
+    },
+    "D": {
+      "Sa": 1,
+      "Sb": 1,
+      "Sc": 2,
+      "Qa": 2,
+      "Qb": 2,
+      "Qc": 2,
+      "Ka": 2,
+      "Kb": 2,
+      "Ra": 2,
+      "Rb": 2,
+      "reasons": {
+        "Sa": "adds product reliability and continuity, not in chunk",
+        "Sb": "misses details"
+      }
+    }
+  },
+  "1e7c6791664f0318ad47416aa6462ce45bed2ac79ccff0f5ec7f6718f93a3df5_5": {
+    "A": {
+      "Sa": 2,
+      "Sb": 2,
+      "Sc": 2,
+      "Qa": 2,
+      "Qb": 2,
+      "Qc": 2,
+      "Ka": 2,
+      "Kb": 2,
+      "Ra": 2,
+      "Rb": 1,
+      "reasons": {
+        "Rb": "restates chunk terms"
+      }
+    },
+    "B": {
+      "Sa": 2,
+      "Sb": 2,
+      "Sc": 2,
+      "Qa": 2,
+      "Qb": 2,
+      "Qc": 2,
+      "Ka": 2,
+      "Kb": 1,
+      "Ra": 2,
+      "Rb": 2,
+      "reasons": {
+        "Kb": "no model name"
+      }
+    },
+    "C": {
+      "Sa": 2,
+      "Sb": 2,
+      "Sc": 2,
+      "Qa": 2,
+      "Qb": 2,
+      "Qc": 2,
+      "Ka": 2,
+      "Kb": 1,
+      "Ra": 2,
+      "Rb": 1,
+      "reasons": {
+        "Kb": "only two keywords",
+        "Rb": "restates chunk terms"
+      }
+    },
+    "D": {
+      "Sa": 2,
+      "Sb": 2,
+      "Sc": 2,
+      "Qa": 2,
+      "Qb": 2,
+      "Qc": 2,
+      "Ka": 2,
+      "Kb": 2,
+      "Ra": 2,
+      "Rb": 2,
+      "reasons": {}
+    }
+  },
+  "cbfffad16c485de442323ff8f8792caf8072fae4aca3a9982cf98ec4b759eab7_3": {
+    "A": {
+      "Sa": 2,
+      "Sb": 2,
+      "Sc": 2,
+      "Qa": 2,
+      "Qb": 1,
+      "Qc": 2,
+      "Ka": 2,
+      "Kb": 2,
+      "Ra": 2,
+      "Rb": 1,
+      "reasons": {
+        "Qb": "Q1 too general",
+        "Rb": "OLED display repeats the chunk"
+      }
+    },
+    "B": {
+      "Sa": 2,
+      "Sb": 2,
+      "Sc": 2,
+      "Qa": 2,
+      "Qb": 2,
+      "Qc": 2,
+      "Ka": 2,
+      "Kb": 2,
+      "Ra": 2,
+      "Rb": 1,
+      "reasons": {
+        "Rb": "restates chunk terms"
+      }
+    },
+    "C": {
+      "Sa": 2,
+      "Sb": 2,
+      "Sc": 2,
+      "Qa": 2,
+      "Qb": 2,
+      "Qc": 2,
+      "Ka": 2,
+      "Kb": 2,
+      "Ra": 0,
+      "Rb": 1,
+      "reasons": {
+        "Ra": "Snapdragon and Adreno are wrong for this phone",
+        "Rb": "wrong brands"
+      }
+    },
+    "D": {
+      "Sa": 2,
+      "Sb": 2,
+      "Sc": 2,
+      "Qa": 2,
+      "Qb": 2,
+      "Qc": 2,
+      "Ka": 2,
+      "Kb": 2,
+      "Ra": 2,
+      "Rb": 2,
+      "reasons": {}
+    }
+  },
+  "cbfffad16c485de442323ff8f8792caf8072fae4aca3a9982cf98ec4b759eab7_6": {
+    "A": {
+      "Sa": 2,
+      "Sb": 1,
+      "Sc": 2,
+      "Qa": 2,
+      "Qb": 2,
+      "Qc": 2,
+      "Ka": 2,
+      "Kb": 2,
+      "Ra": 2,
+      "Rb": 2,
+      "reasons": {
+        "Sb": "no specifics"
+      }
+    },
+    "B": {
+      "Sa": 2,
+      "Sb": 2,
+      "Sc": 2,
+      "Qa": 2,
+      "Qb": 2,
+      "Qc": 1,
+      "Ka": 2,
+      "Kb": 2,
+      "Ra": 2,
+      "Rb": 2,
+      "reasons": {
+        "Qc": "Q1 overlaps the rest"
+      }
+    },
+    "C": {
+      "Sa": 2,
+      "Sb": 1,
+      "Sc": 2,
+      "Qa": 2,
+      "Qb": 2,
+      "Qc": 2,
+      "Ka": 1,
+      "Kb": 2,
+      "Ra": 2,
+      "Rb": 1,
+      "reasons": {
+        "Sb": "no specifics",
+        "Ka": "Enhanced stereo is weak",
+        "Rb": "thin"
+      }
+    },
+    "D": {
+      "Sa": 2,
+      "Sb": 2,
+      "Sc": 2,
+      "Qa": 2,
+      "Qb": 2,
+      "Qc": 2,
+      "Ka": 2,
+      "Kb": 2,
+      "Ra": 2,
+      "Rb": 2,
+      "reasons": {}
+    }
+  },
+  "a23b8d4525cd5ad6bb36b162e0af3dd1909f625e729aa13c6d64b75ea02d03ee_8": {
+    "A": {
+      "Sa": 2,
+      "Sb": 2,
+      "Sc": 2,
+      "Qa": 2,
+      "Qb": 2,
+      "Qc": 2,
+      "Ka": 2,
+      "Kb": 2,
+      "Ra": 1,
+      "Rb": 1,
+      "reasons": {
+        "Ra": "stainless steel is wrong",
+        "Rb": "sporty, rubber drift"
+      }
+    },
+    "B": {
+      "Sa": 2,
+      "Sb": 2,
+      "Sc": 2,
+      "Qa": 2,
+      "Qb": 2,
+      "Qc": 2,
+      "Ka": 2,
+      "Kb": 2,
+      "Ra": 2,
+      "Rb": 1,
+      "reasons": {
+        "Rb": "titan and weight in grams are weak"
+      }
+    },
+    "C": {
+      "Sa": 2,
+      "Sb": 1,
+      "Sc": 2,
+      "Qa": 2,
+      "Qb": 2,
+      "Qc": 2,
+      "Ka": 2,
+      "Kb": 2,
+      "Ra": 1,
+      "Rb": 1,
+      "reasons": {
+        "Sb": "vague",
+        "Ra": "swim is off",
+        "Rb": "near duplicates"
+      }
+    },
+    "D": {
+      "Sa": 2,
+      "Sb": 2,
+      "Sc": 2,
+      "Qa": 2,
+      "Qb": 2,
+      "Qc": 2,
+      "Ka": 1,
+      "Kb": 2,
+      "Ra": 2,
+      "Rb": 2,
+      "reasons": {
+        "Ka": "Case Material, Strap Options are labels"
+      }
+    }
+  },
+  "ca79d2199ad9fb3459bfe2cb470fdb1b8ea585c6501cdb176535610ec8a43cfc_10": {
+    "A": {
+      "Sa": 2,
+      "Sb": 2,
+      "Sc": 2,
+      "Qa": 1,
+      "Qb": 2,
+      "Qc": 1,
+      "Ka": 2,
+      "Kb": 1,
+      "Ra": 1,
+      "Rb": 2,
+      "reasons": {
+        "Qa": "Q4 how to transfer is not answered",
+        "Qc": "Q1 overlaps the rest",
+        "Kb": "no Zia or app name",
+        "Ra": "digital wallet, voice assistant are off"
+      }
+    },
+    "B": {
+      "Sa": 2,
+      "Sb": 2,
+      "Sc": 2,
+      "Qa": 2,
+      "Qb": 2,
+      "Qc": 2,
+      "Ka": 2,
+      "Kb": 1,
+      "Ra": 2,
+      "Rb": 2,
+      "reasons": {
+        "Kb": "no Zia or app name"
+      }
+    },
+    "C": {
+      "Sa": 2,
+      "Sb": 2,
+      "Sc": 2,
+      "Qa": 2,
+      "Qb": 2,
+      "Qc": 2,
+      "Ka": 2,
+      "Kb": 2,
+      "Ra": 1,
+      "Rb": 2,
+      "reasons": {
+        "Ra": "financial advisor, digital wallet are off"
+      }
+    },
+    "D": {
+      "Sa": 2,
+      "Sb": 2,
+      "Sc": 2,
+      "Qa": 1,
+      "Qb": 2,
+      "Qc": 2,
+      "Ka": 2,
+      "Kb": 1,
+      "Ra": 2,
+      "Rb": 2,
+      "reasons": {
+        "Qa": "Q3 how to log in is not answered",
+        "Kb": "no Zia or app name"
+      }
+    }
+  },
+  "00555dbc3183e44d5eb8e32b2cf715e166ac22261a884024970cc87a3b4591c6_8": {
+    "A": {
+      "Sa": 2,
+      "Sb": 2,
+      "Sc": 2,
+      "Qa": 2,
+      "Qb": 2,
+      "Qc": 2,
+      "Ka": 1,
+      "Kb": 1,
+      "Ra": 2,
+      "Rb": 1,
+      "reasons": {
+        "Ka": "URL and branch only, thin",
+        "Kb": "thin",
+        "Rb": "nearest location is awkward"
+      }
+    },
+    "B": {
+      "Sa": 2,
+      "Sb": 1,
+      "Sc": 2,
+      "Qa": 1,
+      "Qb": 1,
+      "Qc": 2,
+      "Ka": 1,
+      "Kb": 1,
+      "Ra": 1,
+      "Rb": 1,
+      "reasons": {
+        "Sb": "says contact information, gives none",
+        "Qa": "Q2 helpline number is not in the chunk",
+        "Qb": "Q2 invented",
+        "Qc": "Q1 and Q4 overlap",
+        "Ka": "thin",
+        "Kb": "thin",
+        "Ra": "restates chunk",
+        "Rb": "restates chunk"
+      }
+    },
+    "C": {
+      "Sa": 2,
+      "Sb": 2,
+      "Sc": 2,
+      "Qa": 2,
+      "Qb": 2,
+      "Qc": 1,
+      "Ka": 1,
+      "Kb": 1,
+      "Ra": 2,
+      "Rb": 2,
+      "reasons": {
+        "Qc": "Q1 and Q2 ask the same",
+        "Ka": "thin",
+        "Kb": "generic"
+      }
+    },
+    "D": {
+      "Sa": 2,
+      "Sb": 2,
+      "Sc": 2,
+      "Qa": 2,
+      "Qb": 2,
+      "Qc": 1,
+      "Ka": 1,
+      "Kb": 2,
+      "Ra": 2,
+      "Rb": 2,
+      "reasons": {
+        "Qc": "Q1 and Q2 ask the same",
+        "Ka": "Customer Care and Cheque Book are from the path"
+      }
+    }
+  },
+  "e77dbc5c7c16dcc67f0b0175c443363029b74b14317c23c86910f3f4fdf2da17_9": {
+    "A": {
+      "Sa": 2,
+      "Sb": 2,
+      "Sc": 2,
+      "Qa": 2,
+      "Qb": 2,
+      "Qc": 1,
+      "Ka": 2,
+      "Kb": 2,
+      "Ra": 1,
+      "Rb": 1,
+      "reasons": {
+        "Qc": "Q1 and Q2 ask the same",
+        "Ra": "empty though cash machine obvious",
+        "Rb": "empty"
+      }
+    },
+    "B": {
+      "Sa": 2,
+      "Sb": 2,
+      "Sc": 2,
+      "Qa": 2,
+      "Qb": 2,
+      "Qc": 1,
+      "Ka": 2,
+      "Kb": 2,
+      "Ra": 2,
+      "Rb": 2,
+      "reasons": {
+        "Qc": "Q1 and Q2 ask the same"
+      }
+    },
+    "C": {
+      "Sa": 2,
+      "Sb": 2,
+      "Sc": 2,
+      "Qa": 2,
+      "Qb": 2,
+      "Qc": 1,
+      "Ka": 2,
+      "Kb": 2,
+      "Ra": 2,
+      "Rb": 2,
+      "reasons": {
+        "Qc": "Q1 and Q2 ask the same"
+      }
+    },
+    "D": {
+      "Sa": 2,
+      "Sb": 2,
+      "Sc": 2,
+      "Qa": 2,
+      "Qb": 2,
+      "Qc": 1,
+      "Ka": 2,
+      "Kb": 2,
+      "Ra": 2,
+      "Rb": 1,
+      "reasons": {
+        "Qc": "three questions, one answer",
+        "Rb": "street address, location are bland"
+      }
+    }
+  },
+  "c6cc1fe5d3c4115e583ee0dfd143df860df84989d69552b2d761df2740c6c8f7_1": {
+    "A": {
+      "Sa": 0,
+      "Sb": 1,
+      "Sc": 2,
+      "Qa": 0,
+      "Qb": 1,
+      "Qc": 1,
+      "Ka": 1,
+      "Kb": 1,
+      "Ra": 1,
+      "Rb": 2,
+      "reasons": {
+        "Sa": "15 locations and services are invented",
+        "Sb": "adds invented services",
+        "Qa": "Q1, Q2, Q4 not answered",
+        "Qb": "Q4 cardless QR invented",
+        "Qc": "drifts",
+        "Ka": "generic",
+        "Kb": "generic",
+        "Ra": "bank branches is off"
+      }
+    },
+    "B": {
+      "Sa": 2,
+      "Sb": 2,
+      "Sc": 2,
+      "Qa": 1,
+      "Qb": 2,
+      "Qc": 1,
+      "Ka": 1,
+      "Kb": 1,
+      "Ra": 1,
+      "Rb": 2,
+      "reasons": {
+        "Qa": "Q1 services not named",
+        "Qc": "Q1 and Q2 overlap",
+        "Ka": "generic",
+        "Kb": "generic",
+        "Ra": "branchless banking is off"
+      }
+    },
+    "C": {
+      "Sa": 0,
+      "Sb": 2,
+      "Sc": 2,
+      "Qa": 0,
+      "Qb": 2,
+      "Qc": 1,
+      "Ka": 1,
+      "Kb": 1,
+      "Ra": 1,
+      "Rb": 1,
+      "reasons": {
+        "Sa": "15 locations is invented",
+        "Qa": "Q1 and Q3 not answered",
+        "Qc": "Q1 and Q2 overlap",
+        "Ka": "generic",
+        "Kb": "generic",
+        "Ra": "empty though cash machine obvious",
+        "Rb": "empty"
+      }
+    },
+    "D": {
+      "Sa": 2,
+      "Sb": 2,
+      "Sc": 2,
+      "Qa": 1,
+      "Qb": 2,
+      "Qc": 2,
+      "Ka": 1,
+      "Kb": 1,
+      "Ra": 2,
+      "Rb": 2,
+      "reasons": {
+        "Qa": "Q2 services not answered",
+        "Ka": "generic",
+        "Kb": "generic"
+      }
+    }
+  },
+  "849f73bd5ba235823084a6edf4749c290d020d6028fcd15f4717907004cdbdfc_5": {
+    "A": {
+      "Sa": 2,
+      "Sb": 2,
+      "Sc": 2,
+      "Qa": 2,
+      "Qb": 2,
+      "Qc": 2,
+      "Ka": 1,
+      "Kb": 2,
+      "Ra": 1,
+      "Rb": 1,
+      "reasons": {
+        "Ka": "labels",
+        "Kb": "only 3 of 10 codes",
+        "Ra": "empty though phone, branch obvious",
+        "Rb": "empty"
+      }
+    },
+    "B": {
+      "Sa": 2,
+      "Sb": 1,
+      "Sc": 2,
+      "Qa": 1,
+      "Qb": 2,
+      "Qc": 2,
+      "Ka": 0,
+      "Kb": 0,
+      "Ra": 1,
+      "Rb": 1,
+      "reasons": {
+        "Sb": "says multiple, no count",
+        "Qa": "Q5 services not in chunk",
+        "Ka": "labels only",
+        "Kb": "fits any branch table",
+        "Ra": "empty",
+        "Rb": "empty"
+      }
+    },
+    "C": {
+      "Sa": 2,
+      "Sb": 2,
+      "Sc": 2,
+      "Qa": 2,
+      "Qb": 2,
+      "Qc": 2,
+      "Ka": 2,
+      "Kb": 2,
+      "Ra": 0,
+      "Rb": 0,
+      "reasons": {
+        "Ra": "Chinese characters in an English list",
+        "Rb": "nobody types these"
+      }
+    },
+    "D": {
+      "Sa": 2,
+      "Sb": 2,
+      "Sc": 2,
+      "Qa": 2,
+      "Qb": 2,
+      "Qc": 2,
+      "Ka": 2,
+      "Kb": 2,
+      "Ra": 2,
+      "Rb": 1,
+      "reasons": {
+        "Rb": "generic words"
+      }
+    }
+  },
+  "96c21abcfe965fb16f34f96a2e0c9ed10952cac783218e5b03ad39a3a0ed372a_5": {
+    "A": {
+      "Sa": 2,
+      "Sb": 1,
+      "Sc": 2,
+      "Qa": 2,
+      "Qb": 2,
+      "Qc": 1,
+      "Ka": 1,
+      "Kb": 2,
+      "Ra": 1,
+      "Rb": 1,
+      "reasons": {
+        "Sb": "no names or count",
+        "Qc": "Q1 and Q5 overlap",
+        "Ka": "labels",
+        "Ra": "empty though phone numbers obvious",
+        "Rb": "empty"
+      }
+    },
+    "B": {
+      "Sa": 2,
+      "Sb": 2,
+      "Sc": 2,
+      "Qa": 2,
+      "Qb": 2,
+      "Qc": 2,
+      "Ka": 1,
+      "Kb": 1,
+      "Ra": 2,
+      "Rb": 1,
+      "reasons": {
+        "Ka": "generic",
+        "Kb": "generic",
+        "Rb": "restates chunk"
+      }
+    },
+    "C": {
+      "Sa": 2,
+      "Sb": 1,
+      "Sc": 2,
+      "Qa": 2,
+      "Qb": 2,
+      "Qc": 2,
+      "Ka": 1,
+      "Kb": 1,
+      "Ra": 1,
+      "Rb": 1,
+      "reasons": {
+        "Sb": "no names",
+        "Ka": "labels",
+        "Kb": "generic",
+        "Ra": "empty",
+        "Rb": "empty"
+      }
+    },
+    "D": {
+      "Sa": 2,
+      "Sb": 2,
+      "Sc": 2,
+      "Qa": 2,
+      "Qb": 2,
+      "Qc": 2,
+      "Ka": 2,
+      "Kb": 2,
+      "Ra": 2,
+      "Rb": 2,
+      "reasons": {}
+    }
+  },
+  "db095abcb044747f55bfd7585d4ba1a1b06f8c1317fc00f546c78d136106c04e_5": {
+    "A": {
+      "Sa": 2,
+      "Sb": 2,
+      "Sc": 1,
+      "Qa": 2,
+      "Qb": 2,
+      "Qc": 2,
+      "Ka": 1,
+      "Kb": 1,
+      "Ra": 2,
+      "Rb": 1,
+      "reasons": {
+        "Sc": "does not name ZX Bank or the account",
+        "Ka": "weak",
+        "Kb": "weak",
+        "Rb": "formalize is odd"
+      }
+    },
+    "B": {
+      "Sa": 2,
+      "Sb": 2,
+      "Sc": 1,
+      "Qa": 1,
+      "Qb": 2,
+      "Qc": 1,
+      "Ka": 1,
+      "Kb": 1,
+      "Ra": 1,
+      "Rb": 1,
+      "reasons": {
+        "Sc": "no bank named",
+        "Qa": "Q2 verification not described",
+        "Qc": "Q1 and Q3 overlap",
+        "Ka": "weak",
+        "Kb": "weak",
+        "Ra": "empty though hand over obvious",
+        "Rb": "empty"
+      }
+    },
+    "C": {
+      "Sa": 2,
+      "Sb": 2,
+      "Sc": 2,
+      "Qa": 2,
+      "Qb": 2,
+      "Qc": 1,
+      "Ka": 1,
+      "Kb": 1,
+      "Ra": 1,
+      "Rb": 1,
+      "reasons": {
+        "Qc": "Q1 and Q2 overlap",
+        "Ka": "generic",
+        "Kb": "generic",
+        "Ra": "deposit account, check are off",
+        "Rb": "odd words"
+      }
+    },
+    "D": {
+      "Sa": 2,
+      "Sb": 2,
+      "Sc": 2,
+      "Qa": 2,
+      "Qb": 2,
+      "Qc": 2,
+      "Ka": 1,
+      "Kb": 1,
+      "Ra": 2,
+      "Rb": 2,
+      "reasons": {
+        "Ka": "weak",
+        "Kb": "weak"
+      }
+    }
+  },
+  "db095abcb044747f55bfd7585d4ba1a1b06f8c1317fc00f546c78d136106c04e_9": {
+    "A": {
+      "Sa": 2,
+      "Sb": 2,
+      "Sc": 2,
+      "Qa": 2,
+      "Qb": 2,
+      "Qc": 1,
+      "Ka": 2,
+      "Kb": 1,
+      "Ra": 2,
+      "Rb": 2,
+      "reasons": {
+        "Qc": "Q1 and Q2 overlap",
+        "Kb": "misses Zia"
+      }
+    },
+    "B": {
+      "Sa": 2,
+      "Sb": 1,
+      "Sc": 2,
+      "Qa": 2,
+      "Qb": 2,
+      "Qc": 1,
+      "Ka": 2,
+      "Kb": 2,
+      "Ra": 1,
+      "Rb": 1,
+      "reasons": {
+        "Sb": "leaves out the automatic conversion",
+        "Qc": "Q1 and Q2 overlap",
+        "Ra": "empty though customer support obvious",
+        "Rb": "empty"
+      }
+    },
+    "C": {
+      "Sa": 2,
+      "Sb": 2,
+      "Sc": 2,
+      "Qa": 2,
+      "Qb": 2,
+      "Qc": 2,
+      "Ka": 2,
+      "Kb": 2,
+      "Ra": 1,
+      "Rb": 1,
+      "reasons": {
+        "Ra": "transform, change are off",
+        "Rb": "odd words"
+      }
+    },
+    "D": {
+      "Sa": 2,
+      "Sb": 2,
+      "Sc": 2,
+      "Qa": 2,
+      "Qb": 2,
+      "Qc": 2,
+      "Ka": 2,
+      "Kb": 2,
+      "Ra": 2,
+      "Rb": 2,
+      "reasons": {}
+    }
+  },
+  "86b9d76e81c84b588fcf81d71370c3ddc80944538521da2e1b38239205b3171c_13": {
+    "A": {
+      "Sa": 2,
+      "Sb": 2,
+      "Sc": 2,
+      "Qa": 2,
+      "Qb": 2,
+      "Qc": 1,
+      "Ka": 2,
+      "Kb": 2,
+      "Ra": 2,
+      "Rb": 2,
+      "reasons": {
+        "Qc": "Q2 and Q3 overlap"
+      }
+    },
+    "B": {
+      "Sa": 2,
+      "Sb": 2,
+      "Sc": 2,
+      "Qa": 2,
+      "Qb": 2,
+      "Qc": 2,
+      "Ka": 2,
+      "Kb": 2,
+      "Ra": 1,
+      "Rb": 1,
+      "reasons": {
+        "Ra": "empty though points balance, redeem obvious",
+        "Rb": "empty"
+      }
+    },
+    "C": {
+      "Sa": 2,
+      "Sb": 2,
+      "Sc": 2,
+      "Qa": 2,
+      "Qb": 2,
+      "Qc": 1,
+      "Ka": 2,
+      "Kb": 2,
+      "Ra": 2,
+      "Rb": 1,
+      "reasons": {
+        "Qc": "Q2 and Q3 overlap",
+        "Rb": "near duplicates"
+      }
+    },
+    "D": {
+      "Sa": 2,
+      "Sb": 2,
+      "Sc": 2,
+      "Qa": 2,
+      "Qb": 2,
+      "Qc": 2,
+      "Ka": 2,
+      "Kb": 2,
+      "Ra": 2,
+      "Rb": 1,
+      "reasons": {
+        "Rb": "bonuses, exchange are loose"
+      }
+    }
+  },
+  "d3955a50a3bf2d9a880261ff70eecd7fae5873aced2849b3acf0c358f340b4ed_1": {
+    "A": {
+      "Sa": 2,
+      "Sb": 2,
+      "Sc": 2,
+      "Qa": 2,
+      "Qb": 2,
+      "Qc": 1,
+      "Ka": 1,
+      "Kb": 1,
+      "Ra": 2,
+      "Rb": 1,
+      "reasons": {
+        "Qc": "Q1 and Q3 overlap",
+        "Ka": "dream ride is weak",
+        "Kb": "generic",
+        "Rb": "near duplicates"
+      }
+    },
+    "B": {
+      "Sa": 2,
+      "Sb": 2,
+      "Sc": 2,
+      "Qa": 1,
+      "Qb": 2,
+      "Qc": 2,
+      "Ka": 2,
+      "Kb": 2,
+      "Ra": 2,
+      "Rb": 2,
+      "reasons": {
+        "Qa": "Q4 gives no hassle-free details"
+      }
+    },
+    "C": {
+      "Sa": 2,
+      "Sb": 2,
+      "Sc": 2,
+      "Qa": 2,
+      "Qb": 2,
+      "Qc": 2,
+      "Ka": 1,
+      "Kb": 1,
+      "Ra": 1,
+      "Rb": 1,
+      "reasons": {
+        "Ka": "dream ride is weak",
+        "Kb": "generic",
+        "Ra": "interest is off",
+        "Rb": "broad words"
+      }
+    },
+    "D": {
+      "Sa": 2,
+      "Sb": 2,
+      "Sc": 2,
+      "Qa": 0,
+      "Qb": 1,
+      "Qc": 1,
+      "Ka": 1,
+      "Kb": 1,
+      "Ra": 2,
+      "Rb": 1,
+      "reasons": {
+        "Qa": "Q3 to Q5 not in the chunk",
+        "Qb": "invented details",
+        "Qc": "drifts",
+        "Ka": "easy, affordable are weak",
+        "Kb": "generic",
+        "Rb": "finance too broad"
+      }
+    }
+  }
+}

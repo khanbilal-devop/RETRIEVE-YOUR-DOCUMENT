@@ -1,0 +1,474 @@
+{
+  "Qwen2.5-7B-Instruct": {
+    "rules": {
+      "K1": {
+        "passed": 50,
+        "checked": 50,
+        "rate": 100.0
+      },
+      "K2": {
+        "passed": 271,
+        "checked": 285,
+        "rate": 95.1
+      },
+      "K3": {
+        "passed": 266,
+        "checked": 271,
+        "rate": 98.2
+      },
+      "K4": {
+        "passed": 42,
+        "checked": 43,
+        "rate": 97.7
+      },
+      "Q1": {
+        "passed": 50,
+        "checked": 50,
+        "rate": 100.0
+      },
+      "Q2": {
+        "passed": 226,
+        "checked": 226,
+        "rate": 100.0
+      },
+      "Q3": {
+        "passed": 226,
+        "checked": 226,
+        "rate": 100.0
+      },
+      "Q4": {
+        "passed": 48,
+        "checked": 50,
+        "rate": 96.0
+      },
+      "Q5": {
+        "passed": 211,
+        "checked": 226,
+        "rate": 93.4
+      },
+      "R1": {
+        "passed": 50,
+        "checked": 50,
+        "rate": 100.0
+      },
+      "R2": {
+        "passed": 99,
+        "checked": 227,
+        "rate": 43.6
+      },
+      "R3": {
+        "passed": 98,
+        "checked": 99,
+        "rate": 99.0
+      },
+      "R4": {
+        "passed": 99,
+        "checked": 99,
+        "rate": 100.0
+      },
+      "R5": {
+        "passed": 99,
+        "checked": 99,
+        "rate": 100.0
+      },
+      "R6": {
+        "passed": 27,
+        "checked": 43,
+        "rate": 62.8
+      },
+      "S1": {
+        "passed": 50,
+        "checked": 50,
+        "rate": 100.0
+      },
+      "S2": {
+        "passed": 49,
+        "checked": 50,
+        "rate": 98.0
+      },
+      "S3": {
+        "passed": 49,
+        "checked": 50,
+        "rate": 98.0
+      },
+      "S4": {
+        "passed": 41,
+        "checked": 43,
+        "rate": 95.3
+      },
+      "S5": {
+        "passed": 49,
+        "checked": 50,
+        "rate": 98.0
+      }
+    },
+    "fields": {
+      "summary": 97.9,
+      "questions": 97.9,
+      "keywords": 97.8,
+      "related_words": 84.2
+    },
+    "rules_score": 94.5,
+    "complete": true,
+    "think_tags": {
+      "summary_questions": 0,
+      "keywords": 0,
+      "related_words": 0
+    },
+    "thinking_off": true
+  },
+  "Qwen2.5-32B-Instruct": {
+    "rules": {
+      "K1": {
+        "passed": 50,
+        "checked": 50,
+        "rate": 100.0
+      },
+      "K2": {
+        "passed": 312,
+        "checked": 314,
+        "rate": 99.4
+      },
+      "K3": {
+        "passed": 306,
+        "checked": 312,
+        "rate": 98.1
+      },
+      "K4": {
+        "passed": 43,
+        "checked": 43,
+        "rate": 100.0
+      },
+      "Q1": {
+        "passed": 50,
+        "checked": 50,
+        "rate": 100.0
+      },
+      "Q2": {
+        "passed": 181,
+        "checked": 181,
+        "rate": 100.0
+      },
+      "Q3": {
+        "passed": 181,
+        "checked": 181,
+        "rate": 100.0
+      },
+      "Q4": {
+        "passed": 47,
+        "checked": 49,
+        "rate": 95.9
+      },
+      "Q5": {
+        "passed": 170,
+        "checked": 181,
+        "rate": 93.9
+      },
+      "R1": {
+        "passed": 50,
+        "checked": 50,
+        "rate": 100.0
+      },
+      "R2": {
+        "passed": 292,
+        "checked": 304,
+        "rate": 96.1
+      },
+      "R3": {
+        "passed": 292,
+        "checked": 292,
+        "rate": 100.0
+      },
+      "R4": {
+        "passed": 292,
+        "checked": 292,
+        "rate": 100.0
+      },
+      "R5": {
+        "passed": 292,
+        "checked": 292,
+        "rate": 100.0
+      },
+      "R6": {
+        "passed": 42,
+        "checked": 43,
+        "rate": 97.7
+      },
+      "S1": {
+        "passed": 50,
+        "checked": 50,
+        "rate": 100.0
+      },
+      "S2": {
+        "passed": 50,
+        "checked": 50,
+        "rate": 100.0
+      },
+      "S3": {
+        "passed": 50,
+        "checked": 50,
+        "rate": 100.0
+      },
+      "S4": {
+        "passed": 39,
+        "checked": 43,
+        "rate": 90.7
+      },
+      "S5": {
+        "passed": 50,
+        "checked": 50,
+        "rate": 100.0
+      }
+    },
+    "fields": {
+      "summary": 98.1,
+      "questions": 98.0,
+      "keywords": 99.4,
+      "related_words": 99.0
+    },
+    "rules_score": 98.6,
+    "complete": true,
+    "think_tags": {
+      "summary_questions": 0,
+      "keywords": 0,
+      "related_words": 0
+    },
+    "thinking_off": true
+  },
+  "Qwen3-32B": {
+    "rules": {
+      "K1": {
+        "passed": 50,
+        "checked": 50,
+        "rate": 100.0
+      },
+      "K2": {
+        "passed": 297,
+        "checked": 335,
+        "rate": 88.7
+      },
+      "K3": {
+        "passed": 294,
+        "checked": 297,
+        "rate": 99.0
+      },
+      "K4": {
+        "passed": 43,
+        "checked": 43,
+        "rate": 100.0
+      },
+      "Q1": {
+        "passed": 50,
+        "checked": 50,
+        "rate": 100.0
+      },
+      "Q2": {
+        "passed": 178,
+        "checked": 178,
+        "rate": 100.0
+      },
+      "Q3": {
+        "passed": 177,
+        "checked": 178,
+        "rate": 99.4
+      },
+      "Q4": {
+        "passed": 49,
+        "checked": 49,
+        "rate": 100.0
+      },
+      "Q5": {
+        "passed": 169,
+        "checked": 178,
+        "rate": 94.9
+      },
+      "R1": {
+        "passed": 50,
+        "checked": 50,
+        "rate": 100.0
+      },
+      "R2": {
+        "passed": 311,
+        "checked": 342,
+        "rate": 90.9
+      },
+      "R3": {
+        "passed": 311,
+        "checked": 311,
+        "rate": 100.0
+      },
+      "R4": {
+        "passed": 311,
+        "checked": 311,
+        "rate": 100.0
+      },
+      "R5": {
+        "passed": 311,
+        "checked": 311,
+        "rate": 100.0
+      },
+      "R6": {
+        "passed": 39,
+        "checked": 43,
+        "rate": 90.7
+      },
+      "S1": {
+        "passed": 50,
+        "checked": 50,
+        "rate": 100.0
+      },
+      "S2": {
+        "passed": 50,
+        "checked": 50,
+        "rate": 100.0
+      },
+      "S3": {
+        "passed": 50,
+        "checked": 50,
+        "rate": 100.0
+      },
+      "S4": {
+        "passed": 42,
+        "checked": 43,
+        "rate": 97.7
+      },
+      "S5": {
+        "passed": 48,
+        "checked": 50,
+        "rate": 96.0
+      }
+    },
+    "fields": {
+      "summary": 98.7,
+      "questions": 98.9,
+      "keywords": 96.9,
+      "related_words": 96.9
+    },
+    "rules_score": 97.9,
+    "complete": true,
+    "think_tags": {
+      "summary_questions": 0,
+      "keywords": 0,
+      "related_words": 0
+    },
+    "thinking_off": true
+  },
+  "Mistral-Small-3.2-24B-Instruct-2506": {
+    "rules": {
+      "K1": {
+        "passed": 50,
+        "checked": 50,
+        "rate": 100.0
+      },
+      "K2": {
+        "passed": 318,
+        "checked": 321,
+        "rate": 99.1
+      },
+      "K3": {
+        "passed": 316,
+        "checked": 318,
+        "rate": 99.4
+      },
+      "K4": {
+        "passed": 43,
+        "checked": 43,
+        "rate": 100.0
+      },
+      "Q1": {
+        "passed": 50,
+        "checked": 50,
+        "rate": 100.0
+      },
+      "Q2": {
+        "passed": 182,
+        "checked": 182,
+        "rate": 100.0
+      },
+      "Q3": {
+        "passed": 182,
+        "checked": 182,
+        "rate": 100.0
+      },
+      "Q4": {
+        "passed": 50,
+        "checked": 50,
+        "rate": 100.0
+      },
+      "Q5": {
+        "passed": 170,
+        "checked": 182,
+        "rate": 93.4
+      },
+      "R1": {
+        "passed": 50,
+        "checked": 50,
+        "rate": 100.0
+      },
+      "R2": {
+        "passed": 347,
+        "checked": 381,
+        "rate": 91.1
+      },
+      "R3": {
+        "passed": 346,
+        "checked": 347,
+        "rate": 99.7
+      },
+      "R4": {
+        "passed": 347,
+        "checked": 347,
+        "rate": 100.0
+      },
+      "R5": {
+        "passed": 347,
+        "checked": 347,
+        "rate": 100.0
+      },
+      "R6": {
+        "passed": 41,
+        "checked": 43,
+        "rate": 95.3
+      },
+      "S1": {
+        "passed": 50,
+        "checked": 50,
+        "rate": 100.0
+      },
+      "S2": {
+        "passed": 50,
+        "checked": 50,
+        "rate": 100.0
+      },
+      "S3": {
+        "passed": 50,
+        "checked": 50,
+        "rate": 100.0
+      },
+      "S4": {
+        "passed": 38,
+        "checked": 43,
+        "rate": 88.4
+      },
+      "S5": {
+        "passed": 49,
+        "checked": 50,
+        "rate": 98.0
+      }
+    },
+    "fields": {
+      "summary": 97.3,
+      "questions": 98.7,
+      "keywords": 99.6,
+      "related_words": 97.7
+    },
+    "rules_score": 98.3,
+    "complete": true,
+    "think_tags": {
+      "summary_questions": 0,
+      "keywords": 0,
+      "related_words": 0
+    },
+    "thinking_off": true
+  }
+}
