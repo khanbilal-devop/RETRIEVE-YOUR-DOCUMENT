@@ -3,7 +3,7 @@
 Each chunk shows the four models' outputs as A, B, C and D. The letters are shuffled for every
 chunk, so a letter is not the same model from one chunk to the next. The rubric is in README.md.
 
-Fields in this pack: Summary, Questions.
+Fields in this pack: Summary, Questions, Keywords, Related words.
 
 ## Chunk 1 of 50
 
@@ -59,11 +59,17 @@ Fields in this pack: Summary, Questions.
 
 **Keywords**
 
-(no results yet)
+- A: Car Models · Aventro Motors
+- B: Aventro Car Models · Aero (Hatchback) · Petrol · Diesel · Electric · Hybrid · Base · X
+- C: Aero · Petrol · Diesel · Electric · Hybrid · Base · X · ZX
+- D: Aventro Car Models · Aero · Petrol · Diesel · Electric · Hybrid · Base · X
 
 **Related words**
 
-(no results yet)
+- A: fuel types · engine options · trim levels · price list · vehicle variants · car configurations · pricing details · model specs
+- B: EV · electric car · hybrid car · diesel car · petrol car · gasoline car · trim levels · price tags
+- C: (empty list)
+- D: model · version · edition · cost · variant type · trim level
 
 ---
 
@@ -105,11 +111,17 @@ Fields in this pack: Summary, Questions.
 
 **Keywords**
 
-(no results yet)
+- A: Wakad · Pune · Maharashtra · Aventro Service Center · Service Center Locations
+- B: Aventro Service Center · Pune · Wakad · Maharashtra · Contact · Working Hours
+- C: Wakad · Pune · Maharashtra · +91 20 61233014 · Mon-Sat · 9:00 AM – 7:00 PM
+- D: Wakad · Pune · Maharashtra · Aventro Service Center · Contact · Working Hours
 
 **Related words**
 
-(no results yet)
+- A: (empty list)
+- B: repair shop · customer support · assistance · help · maintenance · dealership · showroom · fix
+- C: india
+- D: address · phone · open
 
 ---
 
@@ -165,11 +177,17 @@ Fields in this pack: Summary, Questions.
 
 **Keywords**
 
-(no results yet)
+- A: Dual airbags · ABS with EBD · Rear parking sensors · ESC · 11-inch touchscreen · Android Auto · Apple CarPlay · Harman Audio System
+- B: Dual airbags · ABS with EBD · Rear parking sensors · ESC · 11-inch touchscreen entertainment · Android Auto/Apple CarPlay · ADAS · Harman Audio System
+- C: Dual airbags · ABS with EBD · Rear parking sensors · ESC · 11-inch touchscreen · Android Auto · Apple CarPlay · Harman Audio System
+- D: Dual airbags · ABS with EBD · Rear parking sensors · ESC · 11-inch touchscreen entertainment · Android Auto · Apple CarPlay · Level 1
 
 **Related words**
 
-(no results yet)
+- A: advanced driver assistance systems · leather upholstery · smartphone integration · full LED lighting · surround view camera
+- B: driver assistance · infotainment · automatic air conditioning · remote keyless entry · premium audio · alloy rims · daytime running lights · advanced driver-assistance systems
+- C: keyless access · touchscreen display · driver assistance · alloy rims · smartphone integration · climate system
+- D: anti-lock brakes · stability control · touchscreen display · smartphone integration · driver assistance · premium sound system · remote entry · climate control system
 
 ---
 
@@ -213,11 +231,17 @@ Fields in this pack: Summary, Questions.
 
 **Keywords**
 
-(no results yet)
+- A: Gear Position · Park · Neutral · Steering Lock · Key/Start Button · push-button start
+- B: Gear Position · Park · Neutral · Steering Lock · Key/Start Button · push-button start
+- C: Gear Position · Park · Neutral · Steering Lock · push-button start · ignition off
+- D: Gear Position · Steering Lock · Key/Start Button
 
 **Related words**
 
-(no results yet)
+- A: transmission mode · steering wheel lock · ignition switch · brake pedal · clutch pedal · automatic transmission · manual transmission
+- B: automatic transmission · manual transmission · ignition switch · brake pedal · clutch pedal · unlock steering
+- C: ignition switch · parking mode · neutral gear · steering wheel lock · push-to-start · starter button · park position · clutch pedal
+- D: (empty list)
 
 ---
 
@@ -263,11 +287,17 @@ Fields in this pack: Summary, Questions.
 
 **Keywords**
 
-(no results yet)
+- A: Lane Keeping Assist System · LKAS · advanced driver assistance system · ADAS · road safety · marked lane boundaries · semi-autonomous feature · unintentional lane departure
+- B: Lane Keeping Assist System · LKAS · advanced driver assistance system · ADAS · road safety · marked lane boundaries · semi-autonomous feature · unintentional lane departure
+- C: Lane Keeping Assist System · LKAS · advanced driver assistance system · ADAS · road safety · lane boundaries · modern vehicles · unintentional lane departure
+- D: Lane Keeping Assist System (LKAS) · advanced driver assistance system (ADAS) · road safety · marked lane boundaries · semi-autonomous feature · prevent unintentional lane departure
 
 **Related words**
 
-(no results yet)
+- A: lane departure warning · vehicle guidance system · road safety feature · driver aid · semi-autonomous driving · lane centering assist
+- B: steering assist · lane centering · autonomous driving aid · vehicle stability · accident prevention · driver support · road safety feature · automatic steering
+- C: lane departure prevention · driver aid system · lane guidance system · vehicle safety tech · autonomous driving aid · lane stay assist · road safety feature · driver support system
+- D: (empty list)
 
 ---
 
@@ -317,11 +347,17 @@ Fields in this pack: Summary, Questions.
 
 **Keywords**
 
-(no results yet)
+- A: Aventro Motors Pvt. Ltd. · Aventro Tower · Sector 18 · Gurgaon · Haryana · 122018 · India · Contact
+- B: Aventro Motors Pvt. Ltd. · Aventro Tower · Sector 18 · Gurgaon · Haryana · India · info@aventromotors.com · Service Center
+- C: Aventro Motors Pvt. Ltd. · Aventro Tower · Gurgaon · Haryana · Contact · Service Center
+- D: Aventro Motors Pvt. Ltd. · Aventro Tower · Sector 18 · Gurgaon · Haryana · India · Service Center
 
 **Related words**
 
-(no results yet)
+- A: customer support · service center locator · repair shop · technical assistance
+- B: reach out · get in touch · customer support · contact details · service location · service facility · service point
+- C: customer support · support center
+- D: customer support · maintenance · repair · assistance · help · dealership · outlet · workshop
 
 ---
 
@@ -364,11 +400,17 @@ Fields in this pack: Summary, Questions.
 
 **Keywords**
 
-(no results yet)
+- A: Aventro Motors · pre-owned car · Aventro Certified Pre-Owned · 380+ Check Points Inspection · safety · reliability · comfort
+- B: Aventro Motors · pre-owned car · Aventro Certified Pre-Owned · 380+ Check Points Inspection
+- C: pre-owned car · Aventro Motors · Certified Pre-Owned · 380+ Check Points Inspection · peace of mind · safety · reliability · comfort
+- D: 380+ Check Points Inspection · peace of mind · safety · reliability · comfort
 
 **Related words**
 
-(no results yet)
+- A: used · second-hand · reassurance · thorough · detailed · verification · dependability · coziness
+- B: used cars · reconditioned cars · thorough inspection · safety checks · dependable vehicle · certified used cars · reliable ride · comprehensive inspection
+- C: used cars · vehicle inspection · trusted used vehicles · reliable second-hand cars · thorough check · pre-owned inspection · certified used cars
+- D: safety checks · reliability test
 
 ---
 
@@ -406,11 +448,17 @@ Fields in this pack: Summary, Questions.
 
 **Keywords**
 
-(no results yet)
+- A: sale process · inspection · payment · same day
+- B: sale process · inspection · payment
+- C: sale process · inspection · payment
+- D: sale process · same day · Frequently Asked Questions
 
 **Related words**
 
-(no results yet)
+- A: quick · fast
+- B: selling · transaction · completion · purchase · deal · finalization · transfer · settlement
+- C: sale duration · transaction time · turnaround time · processing time
+- D: timeframe · duration · how fast · sale duration · processing time · how quick · transaction time · sale timeline
 
 ---
 
@@ -453,11 +501,17 @@ Fields in this pack: Summary, Questions.
 
 **Keywords**
 
-(no results yet)
+- A: (empty list)
+- B: Aventro Motors Pvt. Ltd. · Gurgaon · Haryana · info@aventromotors.com
+- C: Aventro Motors Pvt. Ltd. · Aventro Tower · Sector 18 · Gurgaon · Haryana · India · +91 124 1234567 · info@aventromotors.com
+- D: Aventro Motors Pvt. Ltd. · Aventro Tower · Gurgaon · Haryana · India · +91 124 1234567 · info@aventromotors.com
 
 **Related words**
 
-(no results yet)
+- A: (empty list)
+- B: (empty list)
+- C: (empty list)
+- D: (empty list)
 
 ---
 
@@ -500,11 +554,17 @@ Fields in this pack: Summary, Questions.
 
 **Keywords**
 
-(no results yet)
+- A: ABS · sensors · wheel speed · rotational speed · sudden decrease · potential lock-up
+- B: ABS · sensors · wheel speed · sudden decrease
+- C: ABS · wheel speed sensors · rotational speed · sudden decrease in wheel speed
+- D: ABS · wheel speed sensors · rotational speed · potential lock-up
 
 **Related words**
 
-(no results yet)
+- A: anti-lock brakes · wheel rotation · sudden deceleration · brake lock-up · speed monitoring · automatic braking · wheel rotation sensors · brake activation
+- B: (empty list)
+- C: rotational velocity · wheel spin · speed detectors · lockup prevention
+- D: brake sensors · wheel sensors · rotational speed detectors · anti-lock sensors
 
 ---
 
@@ -560,11 +620,17 @@ Fields in this pack: Summary, Questions.
 
 **Keywords**
 
-(no results yet)
+- A: Lecture Halls · General Classrooms · Labs · Library Study Seats · Student Housing · Dining Capacity · Parking Spaces · Bike Racks
+- B: Lecture Halls · General Classrooms · Labs · Library Study Seats · Student Housing · Dining Capacity · Parking Spaces · Bike Racks
+- C: Lecture Halls · General Classrooms · Labs · Library Study Seats · Student Housing · Dining Capacity · Parking Spaces · Bike Racks
+- D: Lecture Halls · General Classrooms · Labs · Library Study Seats · Student Housing · Dining Capacity · Parking Spaces · Bike Racks
 
 **Related words**
 
-(no results yet)
+- A: auditoriums · seminar rooms · science labs · study areas · dorms · canteen · electric vehicle chargers · bike parking
+- B: smartboard · lecturecapture · projectiontechnology · fumehoods · bsl2 · bsl1 · evchargingstations · foodallergymonitoring
+- C: lecture rooms · study spaces · dorms · cafeteria · parking lots · bike stands
+- D: lecture rooms · EV charging stations · bike storage · seating capacity · study areas
 
 ---
 
@@ -612,11 +678,17 @@ Fields in this pack: Summary, Questions.
 
 **Keywords**
 
-(no results yet)
+- A: Chess and Strategy Club · Inter-University Chess Invitational · 2008
+- B: Chess and Strategy Club · Rafael Khoury · Dr. Emilie Nevins · 2008 · chess tournaments · strategic games nights · workshops · Inter-University Chess Invitational
+- C: Chess and Strategy Club · Rafael Khoury · Dr. Emilie Nevins · 2008 · chess tournaments · strategic games nights · Fall 2023 Inter-University Chess Invitational
+- D: Chess and Strategy Club · Rafael Khoury · Dr. Emilie Nevins · 2008 · chess tournaments · strategic games nights · workshops · Fall 2023 Inter-University Chess Invitational
 
 **Related words**
 
-(no results yet)
+- A: (empty list)
+- B: board games · tactical games · competitions · chess competitions · strategy games · chess events · chess meet
+- C: chess club · university events · student organization · board games
+- D: chess club · strategy games · faculty mentor · inter-university competition
 
 ---
 
@@ -661,11 +733,17 @@ Fields in this pack: Summary, Questions.
 
 **Keywords**
 
-(no results yet)
+- A: image processing · object detection · pattern recognition · hardware acceleration · computer vision tasks · CS510
+- B: image processing · object detection · pattern recognition · hardware acceleration · computer vision · CS570 · graduate electives · credit hours
+- C: image processing · object detection · pattern recognition · hardware acceleration · computer vision tasks
+- D: image processing · object detection · pattern recognition · hardware acceleration · computer vision tasks · CS510 · 3
 
 **Related words**
 
-(no results yet)
+- A: image analysis · object recognition · visual pattern matching · computer vision hardware · advanced image processing · vision system acceleration
+- B: image analysis · object recognition · pattern detection · visual processing · GPU acceleration · CV techniques · machine vision · image understanding
+- C: image processing techniques · object detection methods · pattern recognition approaches · hardware acceleration strategies
+- D: image analysis · object recognition · template matching · GPU acceleration · visual recognition · feature detection · neural networks
 
 ---
 
@@ -711,11 +789,17 @@ Fields in this pack: Summary, Questions.
 
 **Keywords**
 
-(no results yet)
+- A: Public History · museum curation · historic preservation · community history projects · professional portfolios · HIST 320 · prerequisites · local public history initiatives
+- B: public history · museum curation · historic preservation · community history projects · HIST 115
+- C: Public History · Theory and Practice · museum curation · historic preservation · community history projects · HIST 115
+- D: public history · museum curation · historic preservation · community history projects · local public history initiatives · professional portfolios
 
 **Related words**
 
-(no results yet)
+- A: museum work · heritage conservation · public history projects · historical preservation · museum management · cultural heritage · portfolio development
+- B: museum management · historical preservation · community projects · public history projects · professional development · local history initiatives
+- C: museum exhibits · conservation · local heritage · archival work · historical sites · cultural preservation · community archives · professional development
+- D: (empty list)
 
 ---
 
@@ -761,11 +845,17 @@ Fields in this pack: Summary, Questions.
 
 **Keywords**
 
-(no results yet)
+- A: Advanced Management Theory · contemporary management theories · modern organizational settings · Graduate standing
+- B: Advanced Management Theory · classical and contemporary management theories · modern organizational settings · graduate standing
+- C: MGMT 501 · Advanced Management Theory · management theories · graduate standing · organizational settings
+- D: Advanced Management Theory · classical and contemporary management theories · modern organizational settings
 
 **Related words**
 
-(no results yet)
+- A: executive · leadership · current · higher education · postgraduate
+- B: classical theories · contemporary theories
+- C: management principles · organizational theories · business administration · corporate governance · leadership concepts · executive theory · business strategies · managerial approaches
+- D: management principles · organizational theory · modern business practices · theoretical frameworks · critical evaluation
 
 ---
 
@@ -810,11 +900,17 @@ Fields in this pack: Summary, Questions.
 
 **Keywords**
 
-(no results yet)
+- A: Mechanics of Materials · stress and strain analysis · axial loading · bending · shear · torsion · deflection · stability
+- B: Mechanics of Materials · stress and strain · axial loading · bending · shear · torsion · deflection · stability
+- C: stress and strain analysis · axial loading · bending · shear · torsion · deflection · stability · structural members
+- D: stress and strain analysis · axial loading · bending · shear · torsion · deflection · stability · MECH 123
 
 **Related words**
 
-(no results yet)
+- A: tension · compression · twisting · distortion · deformation · buckling · structural integrity · load-bearing
+- B: mechanical properties · structural analysis · material deformation · load analysis · engineering materials · stress analysis · beam analysis · mechanics lab
+- C: stress analysis · shear force · deflection analysis · structural integrity
+- D: structural analysis · material strength · mechanical testing · stress-strain · mechanical properties · load testing · mechanical behavior
 
 ---
 
@@ -860,11 +956,17 @@ Fields in this pack: Summary, Questions.
 
 **Keywords**
 
-(no results yet)
+- A: Maternity & Women’s Health Nursing · prenatal · perinatal · postpartum care · family planning · newborn assessment · reproductive health issues · NURS 221
+- B: Maternity & Women’s Health Nursing · postpartum care · family planning · newborn assessment · reproductive health · NURS 312
+- C: postpartum care · family planning · newborn assessment · reproductive health issues · NURS 221
+- D: NURS 312 · Maternity & Women’s Health Nursing · prenatal · perinatal · postpartum care · family planning · newborn assessment · reproductive health issues
 
 **Related words**
 
-(no results yet)
+- A: antenatal · pregnancy · childbirth · postnatal · contraception · infant · women's health
+- B: pregnancy care · labor care · postnatal care · newborn evaluation · family planning services · women's healthcare · maternal care
+- C: prenatal care · perinatal care
+- D: pregnancy care · childbirth nursing · post-delivery care · family planning services · newborn evaluation · reproductive health nursing
 
 ---
 
@@ -909,11 +1011,17 @@ Fields in this pack: Summary, Questions.
 
 **Keywords**
 
-(no results yet)
+- A: Environmental Risk Assessment · environmental exposures · risk characterizations · regulatory responses · population level
+- B: Environmental Risk Assessment · Risk Characterizations · Regulatory Responses
+- C: Environmental Risk Assessment · PH 625 · Credits: 3 · Prerequisites: PH 531 · environmental exposures · risk characterizations · regulatory responses · population level
+- D: Environmental Risk Assessment · PH 625 · environmental exposures · risk characterizations · regulatory responses · population level
 
 **Related words**
 
-(no results yet)
+- A: environmental hazards · population health · regulatory actions · exposure assessment · risk evaluation · public health policies
+- B: regulation
+- C: environmental hazards · risk evaluation · population health · regulatory measures · exposure assessment
+- D: environmental health · risk evaluation · public health risks · exposure assessment · regulatory health measures · population health risks · hazard evaluation · environmental impact analysis
 
 ---
 
@@ -984,11 +1092,17 @@ Fields in this pack: Summary, Questions.
 
 **Keywords**
 
-(no results yet)
+- A: Academic Policies · Campus Life · Student Resources · Code of Conduct · Safety & Security · Diversity & Inclusion · Important Contacts
+- B: Campus Overview · Academic Policies · Campus Life · Student Resources · Code of Conduct · Safety & Security · Diversity & Inclusion · Important Contacts
+- C: Welcome Message · Campus Overview · Academic Policies · Campus Life · Student Resources · Code of Conduct · Safety & Security · Diversity & Inclusion
+- D: Welcome Message · Campus Overview · Academic Policies · Campus Life · Student Resources · Code of Conduct · Safety & Security · Diversity & Inclusion
 
 **Related words**
 
-(no results yet)
+- A: (empty list)
+- B: student guide · university policies · student activities · campus facilities · student support · behavioral guidelines · emergency contacts
+- C: student handbook contents · university guide · academic rules · campus activities · student support · conduct guidelines · campus safety · inclusivity
+- D: (empty list)
 
 ---
 
@@ -1032,11 +1146,17 @@ Fields in this pack: Summary, Questions.
 
 **Keywords**
 
-(no results yet)
+- A: Cendara University · alumni network · student body · founding spirit · inspiring minds · transforming lives · education
+- B: Cendara University · alumni network · 46,000 · vibrant · diverse student body · founding spirit · inspiring minds · transforming lives
+- C: Cendara University · alumni network · student body · founding spirit · inspiring minds · transforming lives · education
+- D: Cendara University · alumni network · 46,000 · vibrant · diverse student body · inspiring minds · transforming lives
 
 **Related words**
 
-(no results yet)
+- A: inspire · transform · educate · adapt · student community · evolve · empower
+- B: continuously evolves · educational institution · former students · dynamic student population · original mission · motivating learners · changing lives
+- C: graduates · educational transformation · inspiring education · life-changing education · student population
+- D: inspire · transform
 
 ---
 
@@ -1080,11 +1200,17 @@ Fields in this pack: Summary, Questions.
 
 **Keywords**
 
-(no results yet)
+- A: carry-on luggage · overhead bin · prohibited items
+- B: properly labeled · name · contact information · carry-on luggage · overhead bin · Dangerous · prohibited items
+- C: properly labeled · carry-on luggage · overhead bin · prohibited items
+- D: baggage · labeled · name · contact information · carry-on luggage · overhead bin · Dangerous · prohibited items
 
 **Related words**
 
-(no results yet)
+- A: dangerous goods · forbidden items · personal effects · checked bags · carry-on bags · contact details · overhead compartment
+- B: tagged · identified · hand luggage · forbidden items
+- C: overhead compartment
+- D: suitcases · hand luggage · restricted items · banned items · personal details · overhead compartment · luggage tags · forbidden items
 
 ---
 
@@ -1123,11 +1249,17 @@ Fields in this pack: Summary, Questions.
 
 **Keywords**
 
-(no results yet)
+- A: Total Seating Capacity · 290 seats · CloudWay 24 configuration · Boeing 787 Dreamliner
+- B: Total Seating Capacity · 290 seats
+- C: Boeing 787 Dreamliner · Total Seating Capacity · 290 seats · CloudWay 24 configuration
+- D: Boeing 787 Dreamliner · CloudWay 24 · Total Seating Capacity · 290 seats
 
 **Related words**
 
-(no results yet)
+- A: passenger capacity · seats available · typical seating · aircraft capacity · total passengers
+- B: passengers · occupancy
+- C: passenger capacity · seating arrangement · aircraft capacity · interior layout · plane seating · jet capacity · airliner seating · cabin capacity
+- D: passenger capacity · seating arrangement · typical layout
 
 ---
 
@@ -1169,11 +1301,17 @@ Fields in this pack: Summary, Questions.
 
 **Keywords**
 
-(no results yet)
+- A: CloudWay 24 · global family · seamless travel experiences · career · Dreamliners
+- B: CloudWay 24 · global family · seamless travel experiences · aspire to excellence · career can soar
+- C: CloudWay 24 · global family · seamless travel experiences · career · Dreamliners
+- D: global family · seamless travel · excellence · Dreamliners · careers · CloudWay 24
 
 **Related words**
 
-(no results yet)
+- A: employment · work · aviation · professional growth · international flights · job opportunities · career advancement · travel industry
+- B: aspirations
+- C: employment · job opportunities · company culture · career growth · travel industry · aviation
+- D: travel industry · aviation company · airline family · career growth · global travel · flight experiences · work culture · professional development
 
 ---
 
@@ -1219,11 +1357,17 @@ Fields in this pack: Summary, Questions.
 
 **Keywords**
 
-(no results yet)
+- A: 4 free round trips · 50% discount · unlimited additional tickets · Economy Class · SkyPoints 24 loyalty program
+- B: free round trips · 50% discount · Economy Class · higher cabin classes · SkyPoints 24 · loyalty program points · discounted tickets · special staff rates
+- C: CloudWay 24 · Employee Free Tickets · 50% discount · unlimited additional tickets · higher cabin classes · special staff rates · SkyPoints 24
+- D: 50% discount · unlimited additional tickets · higher cabin classes · special staff rates · SkyPoints 24 loyalty program points
 
 **Related words**
 
-(no results yet)
+- A: reduced price · complimentary flights · business class · first class · frequent flyer points · air miles · extra flights
+- B: additional travel deals · staff travel perks · employee flight benefits · reduced fare tickets · airline upgrades · loyalty points · discounted airfare · travel rewards
+- C: employee perks · travel benefits · flight deals · staff discounts · bonus miles · loyalty rewards · class upgrades · airline tickets
+- D: (empty list)
 
 ---
 
@@ -1267,11 +1411,17 @@ Fields in this pack: Summary, Questions.
 
 **Keywords**
 
-(no results yet)
+- A: CloudWay24.com · CloudWay 24 app · Sign up · log in · email address · mobile number
+- B: CloudWay24.com · CloudWay 24 app · sign up · log in · email address · mobile number
+- C: CloudWay24.com · CloudWay 24 app · Sign up · Log in · email address · mobile number
+- D: CloudWay24.com · CloudWay 24 app · Sign up · log in · email address · mobile number
 
 **Related words**
 
-(no results yet)
+- A: register · create account · sign in · login · webpage · mobile app
+- B: register · login · account · authenticate
+- C: register · create account · access account · mobile app · login · sign in · email login · phone number
+- D: register · sign in · create account · access account · phone number
 
 ---
 
@@ -1311,11 +1461,17 @@ Fields in this pack: Summary, Questions.
 
 **Keywords**
 
-(no results yet)
+- A: CloudWay24.com · in-app support
+- B: CloudWay24.com · in-app support
+- C: CloudWay24.com · in-app support
+- D: CloudWay24.com · in-app support
 
 **Related words**
 
-(no results yet)
+- A: help · customer service · support team · technical help · get help · reach out · support center
+- B: website · in-app chat
+- C: help · customer service · support team
+- D: help · customer service · technical support · website · online help · in-app chat · support team
 
 ---
 
@@ -1372,11 +1528,17 @@ Fields in this pack: Summary, Questions.
 
 **Keywords**
 
-(no results yet)
+- A: Beijing · Shanghai · Guangzhou · Shenzhen · Chengdu · Sydney · Melbourne · Brisbane
+- B: Beijing (PEK) · Shanghai (PVG) · Guangzhou (CAN) · Shenzhen (SZX) · Chengdu (CTU) · Sydney (SYD) · Melbourne (MEL) · Brisbane (BNE)
+- C: Beijing · Shanghai · Guangzhou · Shenzhen · Chengdu · Sydney · Melbourne · Brisbane
+- D: flight schedule · outbound flights · Boeing 787 Dreamliner
 
 **Related words**
 
-(no results yet)
+- A: (empty list)
+- B: flight itinerary · departure schedule · airline routes · flight details · flight timings · aircraft models · flight duration · flight destinations
+- C: capital of China · capital of Australia · flying time · journey duration
+- D: flight times · air travel schedule · Mumbai departures · Asia flights · Indian Airlines · aircraft models · journey duration · overnight flights
 
 ---
 
@@ -1419,11 +1581,17 @@ Fields in this pack: Summary, Questions.
 
 **Keywords**
 
-(no results yet)
+- A: CloudWay 24 · special baggage · sports equipment · musical instruments · hunting/sport rifles · ammunition
+- B: CloudWay 24 · special baggage · sports equipment · musical instruments · hunting/sport rifles · ammunition
+- C: CloudWay 24 · special baggage · customized handling · allowances · travel classes · sports equipment · musical instruments · hunting/sport rifles
+- D: special baggage · sports equipment · musical instruments · ammunition
 
 **Related words**
 
-(no results yet)
+- A: custom handling · baggage allowances · sports gear · musical gear · firearms · class-specific rules
+- B: special luggage · custom luggage · unique items · sports gear · musical gear · firearms · ammunition rounds
+- C: luggage · travel gear · sporting gear · musical gear · hunting gear · travel items · special items · travel equipment
+- D: hunting rifles
 
 ---
 
@@ -1469,11 +1637,17 @@ Fields in this pack: Summary, Questions.
 
 **Keywords**
 
-(no results yet)
+- A: Single occupancy · crew members · private accommodation · Twin sharing · voluntary consent · short layovers
+- B: Single occupancy · Secure & private accommodation · Twin sharing · voluntary consent · short layovers
+- C: Single occupancy · Secure & private accommodation · Twin sharing · voluntary consent · short layovers
+- D: single occupancy · twin sharing · voluntary consent
 
 **Related words**
 
-(no results yet)
+- A: individual · solo · exclusive · confidential · double · optional · brief · short-term
+- B: individual rooms · private rooms · voluntary roommates · temporary stays
+- C: private lodging · solo occupancy · dorm sharing · short stay · voluntary sharing · crew housing · secure lodging · individual room
+- D: layover
 
 ---
 
@@ -1505,11 +1679,17 @@ Fields in this pack: Summary, Questions.
 
 **Keywords**
 
-(no results yet)
+- A: CloudWay 24 · Seamless Skies · Global Reach
+- B: (empty list)
+- C: CloudWay 24 · Seamless Skies · Global Reach
+- D: CloudWay 24 · Seamless Skies · Global Reach
 
 **Related words**
 
-(no results yet)
+- A: online check-in · air travel · international flights · effortless journey · worldwide coverage · smooth travel · book flights · reserve seats
+- B: travel efficiently · airline · global travel · aviation · fly with ease · international flights · smart flying · sky travel
+- C: flights
+- D: smooth travel · worldwide flights · effortless journey
 
 ---
 
@@ -1549,11 +1729,17 @@ Fields in this pack: Summary, Questions.
 
 **Keywords**
 
-(no results yet)
+- A: ethical innovation · privacy leadership · sustainable excellence · accolades · recognitions
+- B: ethical innovation · privacy leadership · sustainable excellence · accolades · recognitions
+- C: ethical innovation · privacy leadership · sustainable excellence · industry authorities · global institutions · accolades · recognitions
+- D: ethical innovation · privacy leadership · sustainable excellence · accolades · recognitions
 
 **Related words**
 
-(no results yet)
+- A: honors · prizes · acknowledgments · distinctions · laurels · commendations · rewards · certifications
+- B: ethical practices · data privacy · green excellence · industry honors · sustainability achievements · privacy standards · corporate ethics · environmental leadership
+- C: sustainability
+- D: ethical practices · data protection · green initiatives · industry honors · global awards · sustainability efforts · privacy protection · innovative practices
 
 ---
 
@@ -1612,11 +1798,17 @@ Fields in this pack: Summary, Questions.
 
 **Keywords**
 
-(no results yet)
+- A: Velvera One · Velvera One Pro · Velvera One Ultra · Velvera Edge · Velvera Edge Pro · Velvera Nexus · Velvera Core · Velvera Start
+- B: Velvera One · Velvera One Pro · Velvera One Ultra · Velvera Edge · Velvera Edge Pro · Velvera Nexus · Velvera Core · Velvera Start
+- C: Velvera One · Velvera Edge · 6.5" AMOLED 120Hz · Octa-core V5 Chip · 128GB · 16GB · 50MP+12MP Dual AI · Titanium Gray
+- D: Velvera One · Display · Snapdragon 695 · 128GB · 6GB · Quad Camera · Titanium Gray · 6000mAh
 
 **Related words**
 
-(no results yet)
+- A: model · CPU · memory · storage capacity · resolution · color options · power · OS
+- B: models · processors · storage_options · display_sizes · cameras · warranties
+- C: model · chipset · memory · internal storage · dual camera · color options · battery capacity
+- D: device specs · custom phone · mobile options · tech features · smartphone build · configurable tech · mobile customization · phone specs
 
 ---
 
@@ -1658,11 +1850,17 @@ Fields in this pack: Summary, Questions.
 
 **Keywords**
 
-(no results yet)
+- A: Velvera One · performance · craftsmanship · advanced materials · efficiency · supported
+- B: Velvera One · performance · craftsmanship · advanced materials · efficiency
+- C: Velvera One · pinnacle of performance · advanced materials · tuned for efficiency · supported for years
+- D: Velvera One · pinnacle of performance · craftsmanship · advanced materials · efficiency · supported for years
 
 **Related words**
 
-(no results yet)
+- A: top-tier · premium · high-end · cutting-edge · top-of-the-line · sleek design · advanced tech · durable build
+- B: peak · high-end · premium · top-tier · durable · long-lasting · high-quality · optimized
+- C: top-tier · premium · high-performance · masterpiece · long-term support · cutting-edge
+- D: premium · top-tier · high-performance · durability · longevity
 
 ---
 
@@ -1714,11 +1912,17 @@ Fields in this pack: Summary, Questions.
 
 **Keywords**
 
-(no results yet)
+- A: Velvera Core M 64GB · Velvera Core M 128GB · Velvera Core Max 128GB · Velvera Core Max 256GB · Velvera Core Plus 256GB · Helio G85 · Snapdragon 695 · Snapdragon 720G
+- B: Velvera Core M 64GB · Velvera Core M 128GB · Velvera Core Max 128GB · Velvera Core Max 256GB · Velvera Core Plus 256GB · 64GB / 4GB · 128GB / 4GB · 128GB / 6GB
+- C: Velvera Core M 64GB · Velvera Core M 128GB · Velvera Core Max 128GB · Velvera Core Max 256GB · Velvera Core Plus 256GB · Helio G85 · Snapdragon 695 · Snapdragon 720G
+- D: Velvera Core M 64GB · Velvera Core M 128GB · Velvera Core Max 128GB · Velvera Core Max 256GB · Velvera Core Plus 256GB · Helio G85 · Snapdragon 695 · Snapdragon 720G
 
 **Related words**
 
-(no results yet)
+- A: mobile · smartphone · device · battery life · screen size
+- B: mAh
+- C: internal memory · power capacity · screen size · chipset · cost in dollars · cost in rupees · storage space · random access memory
+- D: memory · internal storage · screen size · display resolution · chipset · cost · retail price · currency conversion
 
 ---
 
@@ -1770,11 +1974,17 @@ Fields in this pack: Summary, Questions.
 
 **Keywords**
 
-(no results yet)
+- A: Stylus Functions · Velvera Pencil · Pair & Charge · Snap Pencil to tablet edge · Notes & Drawing · Quick Annotate · Pressure Sensitivity · Tilt Support
+- B: Pair & Charge · Notes & Drawing · Quick Annotate · Pressure Sensitivity · Tilt Support
+- C: Pair & Charge · Snap Pencil · Notes & Drawing · Quick Annotate · Pressure Sensitivity · 4096 levels · Tilt Support
+- D: Pair & Charge · Velvera Pencil · Notes & Drawing · Quick Annotate · Pressure Sensitivity · Tilt Support
 
 **Related words**
 
-(no results yet)
+- A: magnetic docking · wireless power · jotting down · sketching out · custom shortcut · pressure levels · tilt sensitivity
+- B: magnetic charging · customizable settings
+- C: digital pen · note-taking · tablet pen · charging dock · magnetic charging · annotation
+- D: (empty list)
 
 ---
 
@@ -1818,11 +2028,17 @@ Fields in this pack: Summary, Questions.
 
 **Keywords**
 
-(no results yet)
+- A: quality control protocols · supplier audits · manufacturing defects · security-by-design architecture · data security breaches · incident response procedures · talent retention programs · succession planning
+- B: quality control protocols · supplier audits · data security breaches · incident response procedures · insurance coverage · talent retention programs · succession planning
+- C: quality control protocols · supplier audits · manufacturing defects · security-by-design architecture · data security breaches · talent retention programs · succession planning · knowledge transfer protocols
+- D: Quality control protocols · supplier audits · manufacturing defects · Security-by-design architecture · data security breaches · incident response procedures · Talent retention programs · succession planning
 
 **Related words**
 
-(no results yet)
+- A: quality assurance · supplier inspections · defect reduction · security architecture · data breach prevention · incident management · employee retention
+- B: (empty list)
+- C: supplier evaluations · defect prevention · cybersecurity measures · employee retention strategies · risk management plans · compensation packages · data breach prevention · knowledge sharing
+- D: quality assurance · vendor checks · production flaws · data protection · cybersecurity · employee retention · management continuity · wage structures
 
 ---
 
@@ -1884,11 +2100,17 @@ Fields in this pack: Summary, Questions.
 
 **Keywords**
 
-(no results yet)
+- A: Velvera Core Max 128GB / 256GB · Stellar Black · Forest Green · Sunset Gold · Qualcomm Snapdragon 695 5G · Adreno 619 · 6.7-inch FHD+ · 120Hz refresh rate
+- B: Stellar Black · Forest Green · Sunset Gold · Qualcomm Snapdragon 695 5G · 6.7-inch FHD+ · 64MP main · 8MP ultra-wide · 25W fast charging
+- C: Velvera Core Max 128GB · Qualcomm Snapdragon 695 5G
+- D: Stellar Black · Forest Green · Sunset Gold · Qualcomm Snapdragon 695 5G · Adreno 619 · 6.7-inch FHD+ · 120Hz refresh rate · 128GB / 256GB UFS 2.2
 
 **Related words**
 
-(no results yet)
+- A: pitch black · pine green · golden hue · Qualcomm Snapdragon 695 5G processor · Adreno 619 graphics · full HD+ · liquid crystal display · microSD card
+- B: colors · chip · screen · storage capacity · fast charging port · rear lens · selfie cam · dimensions size
+- C: Adreno GPU · FHD display · IPS screen · UFS storage · microSD card · 64MP camera
+- D: color choices · chipset · graphics card · screen size · expandable storage · memory · power capacity · rear cameras
 
 ---
 
@@ -1953,11 +2175,17 @@ Fields in this pack: Summary, Questions.
 
 **Keywords**
 
-(no results yet)
+- A: 6.1-inch OLED · 120Hz refresh rate · Octa-core Velvera V5 Chip · Mali V530 Advanced · VelveraOS 14 · 50MP f/1.8 Wide · 16MP f/2.0 · 4400mAh Li-Ion
+- B: 6.1-inch OLED · 120Hz refresh rate · Velvera V5 Chip · Mali V530 Advanced · VelveraOS 14 · 50MP f/1.8 Wide · 12MP f/2.2 Ultra-wide · 4400mAh Li-Ion
+- C: 6.1-inch OLED · 2400x1080 pixels · 120Hz refresh rate · HDR10+ · Octa-core Velvera V5 Chip · Mali V530 Advanced · VelveraOS 14 · 50MP f/1.8 Wide
+- D: Velvera Edge · 6.1-inch OLED · Velvera V5 Chip · VelveraOS 14 · 50MP f/1.8 Wide · 4400mAh Li-Ion · 33W Fast Charging · IP68 water/dust resistant
 
 **Related words**
 
-(no results yet)
+- A: OLED display · HDR · 5G support · waterproof · USB-C port
+- B: AMOLED · full HD · high refresh rate · HDR 10 plus · eight-core · Velvera V5 processor · graphics processing unit · Velvera operating system
+- C: AMOLED · high refresh rate · HDR · Qualcomm Snapdragon · Adreno · Android-based · wide-angle · ultra-wide-angle
+- D: screen · processor chip · camera setup · battery life · charging speed · waterproof · fingerprint sensor · 5G network
 
 ---
 
@@ -2012,11 +2240,17 @@ Fields in this pack: Summary, Questions.
 
 **Keywords**
 
-(no results yet)
+- A: 12GB LPDDR5X · 8MP f/2.4 Telephoto · 4600mAh Li-Ion · 45W Fast Charging · VelveraOS 14 Pro · Hi-Res audio support
+- B: V5+ AI-Tuned SoC · Mali V535 AI-Enhanced · 12GB LPDDR5X · 8MP f/2.4 Telephoto · 4600mAh Li-Ion · 45W Fast Charging · VelveraOS 14 Pro · Hi-Res audio
+- C: V5+ AI-Tuned SoC · Mali V535 AI-Enhanced · 12GB LPDDR5X · 8MP f/2.4 Telephoto · 4600mAh Li-Ion · 45W Fast Charging · VelveraOS 14 Pro · Enhanced stereo
+- D: V5+ AI-Tuned SoC · Mali V535 AI-Enhanced · 12GB LPDDR5X · 8MP f/2.4 Telephoto · 4600mAh Li-Ion · 45W Fast Charging · VelveraOS 14 Pro · Hi-Res audio support
 
 **Related words**
 
-(no results yet)
+- A: chipset · graphics card · memory · telephoto lens · battery capacity · quick charge · operating system · sound quality
+- B: system on chip · graphics processing unit · random access memory · telephoto lens · optical image stabilization · lithium-ion · cable charging
+- C: AI processor · enhanced RAM
+- D: AI-optimized · graphics card · memory · telephoto lens · battery capacity · rapid charging · operating system · high-resolution audio
 
 ---
 
@@ -2072,11 +2306,17 @@ Fields in this pack: Summary, Questions.
 
 **Keywords**
 
-(no results yet)
+- A: Aluminum · Titanium · 5 ATM · 10 ATM · Fluoroelastomer · Leather · Milanese Loop · Ocean Band
+- B: Aluminum · Titanium · 5 ATM · 10 ATM · Fluoroelastomer · Leather · Milanese Loop · Ocean Band
+- C: Aluminum · Titanium · Water Resistance · 5 ATM · 10 ATM · Fluoroelastomer · Leather · Milanese Loop
+- D: Case Material · Aluminum · Titanium · Water Resistance · 5 ATM · 10 ATM · Strap Options · Fluoroelastomer
 
 **Related words**
 
-(no results yet)
+- A: metal · splash-proof · waterproof · rubber · stainless steel · diving watch · lightweight · sporty
+- B: alloy · titan · waterproof · diving watch · band options · strap types · weight in grams · model variants
+- C: dive · dive-resistant · waterproof · swim · swimming
+- D: waterproof · durable · strap material · titanium watch · aluminum case · diving watch · band options · case construction
 
 ---
 
@@ -2129,11 +2369,17 @@ Fields in this pack: Summary, Questions.
 
 **Keywords**
 
-(no results yet)
+- A: Android · iOS · Balance check · fund transfer · Bill payments · loan tracking · Biometric login · QR scan pay
+- B: Android · iOS · Balance check · fund transfer · Bill payments · loan tracking · Biometric login · QR scan pay
+- C: ZX Bank Asia · Android · iOS · Balance check · fund transfer · Bill payments · loan tracking · Biometric login
+- D: Android · iOS · Balance check · fund transfer · Bill payments · loan tracking · Biometric login · QR scan pay
 
 **Related words**
 
-(no results yet)
+- A: smartphone · mobile banking · digital wallet · touch ID · face ID · voice assistant
+- B: mobile banking · financial management · smartphone app · biometric authentication · QR code payment · loan monitoring · AI assistant · digital banking
+- C: mobile banking · fingerprint login · face ID login · scan to pay · virtual assistant · automated assistant · financial advisor · digital wallet
+- D: mobile banking · smartphone app · money transfer · bill pay · fingerprint login · quick pay · virtual assistant · AI chatbot
 
 ---
 
@@ -2172,11 +2418,17 @@ Fields in this pack: Summary, Questions.
 
 **Keywords**
 
-(no results yet)
+- A: www.zxbank.asia · ZX Bank branch
+- B: www.zxbank.asia · ZX Bank branch
+- C: ZX Bank · ZX Bank branch · www.zxbank.asia
+- D: ZX Bank · Customer Care · Cheque Book
 
 **Related words**
 
-(no results yet)
+- A: help · support · nearest location · local branch
+- B: branches · nearest branch · visit website
+- C: help · support · customer service · financial institution
+- D: help · support · customer service · bank website · local branch
 
 ---
 
@@ -2214,11 +2466,17 @@ Fields in this pack: Summary, Questions.
 
 **Keywords**
 
-(no results yet)
+- A: ZX Bank · Ratnapura Town ATM · Main Street · Ratnapura
+- B: ZX Bank · Ratnapura Town ATM · 11 Main Street · Ratnapura
+- C: ZX Bank · Ratnapura Town ATM · 11 Main Street · Ratnapura
+- D: ZX Bank · Ratnapura Town ATM · Main Street · Ratnapura
 
 **Related words**
 
-(no results yet)
+- A: (empty list)
+- B: cash machine · automated teller machine · withdrawal point · bank branch
+- C: cash machine · bank machine · ATM location
+- D: street address · location
 
 ---
 
@@ -2258,11 +2516,17 @@ Fields in this pack: Summary, Questions.
 
 **Keywords**
 
-(no results yet)
+- A: ZX Bank · digital banking services · Bhutan · ATM locations · ATMs
+- B: ZX Bank · ATMs · Bhutan
+- C: ZX Bank · ATM locations · Bhutan
+- D: ZX Bank · ATMs · Bhutan · digital banking · ATM locations
 
 **Related words**
 
-(no results yet)
+- A: cash machines · automated teller machines · bank branches · withdrawal points · financial services · bank terminals · cash points · automatic teller machines
+- B: ATM machines · cashpoints · banking kiosks · withdrawal machines · branchless banking
+- C: (empty list)
+- D: cash machines · automated teller machines · digital banking access · Bhutan locations · financial services · banking facilities · electronic banking
 
 ---
 
@@ -2317,11 +2581,17 @@ Fields in this pack: Summary, Questions.
 
 **Keywords**
 
-(no results yet)
+- A: ZX Bank Ltd. · Delhi · West Delhi Branches · IFSC Code · Branch Address · ZXIN0000131 · ZXIN0000132 · ZXIN0000133
+- B: Branch Address · IFSC Code · Contact Number
+- C: Rajouri Garden · Janakpuri · Punjabi Bagh West · Paschim Vihar · Kirti Nagar · Uttam Nagar · Tilak Nagar · Dwarka Sector 6
+- D: ZX Bank Ltd. · West Delhi Branches · Rajouri Garden Main Market · Janakpuri District Centre · Punjabi Bagh West · Paschim Vihar · Kirti Nagar · Uttam Nagar
 
 **Related words**
 
-(no results yet)
+- A: (empty list)
+- B: (empty list)
+- C: bank locations · branch contacts · branch details · bank offices · branch info · bank网点 · 分行地址 · 分行详情
+- D: locations · outlets · contact details · phone numbers · bank offices · financial centers · customer service points · banking hubs
 
 ---
 
@@ -2368,11 +2638,17 @@ Fields in this pack: Summary, Questions.
 
 **Keywords**
 
-(no results yet)
+- A: Sarat Bose Road · Behala · Howrah Maidan · Howrah · James Long Sarani · Barisha · IFSC Code · Contact Number
+- B: ZX Bank · Kolkata · Behala · Howrah · Barisha · IFSC Code
+- C: ZX Bank · Kolkata · West Kolkata · Branch Address · IFSC Code · Contact Number · Sarat Bose Road · Howrah Maidan
+- D: Sarat Bose Road · Behala · Howrah Maidan · James Long Sarani · Barisha · ZXIN0002301 · ZXIN0002302 · ZXIN0002303
 
 **Related words**
 
-(no results yet)
+- A: (empty list)
+- B: Behala branch · Howrah branch · Barisha branch · IFSC codes · phone numbers · ZX Bank locations · Kolkata branches · Andul Road branch
+- C: (empty list)
+- D: bank locations · branch contacts · bank details · branch info
 
 ---
 
@@ -2412,11 +2688,17 @@ Fields in this pack: Summary, Questions.
 
 **Keywords**
 
-(no results yet)
+- A: Submit the Form and Documents · branch staff · conversion process
+- B: documents · branch staff · verify
+- C: form · documents · branch staff · conversion process
+- D: Submit the Form · documents · branch staff · conversion process
 
 **Related words**
 
-(no results yet)
+- A: turn in · hand in · application · paperwork · formalize
+- B: (empty list)
+- C: deposit account · switch account · hand in · provide · turn in · check
+- D: submit paperwork · turn in · start conversion · verify documents · branch employees
 
 ---
 
@@ -2462,11 +2744,17 @@ Fields in this pack: Summary, Questions.
 
 **Keywords**
 
-(no results yet)
+- A: ZX Bank Contact · ZX Bank Asia app · savings account · salary credits
+- B: Customer Care · ZX Bank Contact · Visit your Branch · AI Chatbot · Zia · ZX Bank Asia app
+- C: Customer Care · ZX Bank Contact · Branch · Zia · AI Chatbot · ZX Bank Asia app · salary credits · savings account
+- D: Customer Care · ZX Bank Contact · Visit your Branch · Find locations · Zia · AI Chatbot · ZX Bank Asia app · savings account
 
 **Related words**
 
-(no results yet)
+- A: customer support · bank branch · salary conversion · savings account switch · ZX Bank help · AI assistant · account change
+- B: (empty list)
+- C: customer service · support · transform · switch · change
+- D: customer service · branch locations · AI assistant · mobile app · automatic conversion
 
 ---
 
@@ -2508,11 +2796,17 @@ Fields in this pack: Summary, Questions.
 
 **Keywords**
 
-(no results yet)
+- A: Rewards tab · reward points · vouchers · cashback · gift cards
+- B: Rewards tab · reward points · vouchers · cashback · gift cards
+- C: Rewards tab · reward points · vouchers · cashback · gift cards
+- D: Rewards tab · reward points · vouchers · cashback · gift cards
 
 **Related words**
 
-(no results yet)
+- A: points balance · redeem points · instant redemption · reward vouchers · cashback offers · gift certificates
+- B: (empty list)
+- C: points balance · cashback rewards · loyalty points · redeem points · reward balance · points redemption
+- D: loyalty points · exchange · discounts · instantly convert · bonuses · immediate redemption · e-gift cards · cash rewards
 
 ---
 
@@ -2557,10 +2851,16 @@ Fields in this pack: Summary, Questions.
 
 **Keywords**
 
-(no results yet)
+- A: ZX Bank Car Loan · dream ride · affordable Car Loan · used vehicle · flexible car loan solutions · competitive rates · fast approval
+- B: ZX Bank · Car Loan · used vehicle · competitive rates · fast approval · hassle-free documentation
+- C: ZX Bank · Car Loan · dream ride · used vehicle · flexible car loan · competitive rates · fast approval
+- D: ZX Bank · Car Loan · easy · affordable · flexible · competitive rates · fast approval · hassle-free documentation
 
 **Related words**
 
-(no results yet)
+- A: auto loan · vehicle financing · car financing · loan for car · car purchase loan · automobile loan · car funding · vehicle loan
+- B: auto loan · vehicle loan · car financing · loan options · quick approval · easy application · affordable payments · simple process
+- C: automobile · vehicle financing · auto credit · borrowing · lending · interest · quick approval · paperwork
+- D: finance · loan options · affordable rates · quick approval · paperwork
 
 ---
