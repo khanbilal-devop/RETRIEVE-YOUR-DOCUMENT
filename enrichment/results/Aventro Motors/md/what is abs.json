@@ -1,0 +1,536 @@
+[
+  {
+    "id": "8f66a76f73d43cdbab34502dfd7e32fbe7ce8c66ddd32a8144e581ce218463e8_1",
+    "text": "ABS stands for Anti-lock Braking System. It is a vital safety feature in modern vehicles, designed to prevent the wheels from locking up during emergency braking situations. By maintaining tractive contact with the road surface, ABS enhances vehicle control and reduces stopping distances on both wet and dry surfaces.",
+    "path": "What is ABS (Anti-lock Braking System) and How Does It Work? > Introduction",
+    "doc_key": [
+      "what is abs"
+    ],
+    "company": "Aventro Motors",
+    "format": "md",
+    "locations": [
+      {
+        "line": 5,
+        "heading": "Introduction"
+      }
+    ],
+    "enrichment": {
+      "summary": "ABS, or Anti-lock Braking System, prevents wheel lock-up during emergency braking, enhancing vehicle control and reducing stopping distances on wet and dry surfaces.",
+      "questions": [
+        "What does ABS stand for in vehicles?",
+        "How does ABS improve vehicle safety during emergency braking?",
+        "Does ABS work on both wet and dry surfaces?",
+        "What is the main purpose of the Anti-lock Braking System in cars?"
+      ],
+      "keywords": [
+        "ABS",
+        "Anti-lock Braking System",
+        "vital safety feature",
+        "wheels from locking up",
+        "emergency braking",
+        "tractive contact",
+        "vehicle control",
+        "stopping distances"
+      ],
+      "related_words": [
+        "anti-lock brake system",
+        "traction control",
+        "emergency stopping",
+        "vehicle safety",
+        "brake control",
+        "road grip"
+      ],
+      "dropped_keywords": [],
+      "dropped_related_words": []
+    },
+    "missing": []
+  },
+  {
+    "id": "8f66a76f73d43cdbab34502dfd7e32fbe7ce8c66ddd32a8144e581ce218463e8_2",
+    "text": "- Prevents wheel lock-up during sudden or hard braking.\n- Maintains steering control, allowing the driver to maneuver the vehicle while braking.\n- Reduces the risk of skidding or uncontrolled vehicle movement.",
+    "path": "What is ABS (Anti-lock Braking System) and How Does It Work? > Key Purpose of ABS",
+    "doc_key": [
+      "what is abs"
+    ],
+    "company": "Aventro Motors",
+    "format": "md",
+    "locations": [
+      {
+        "line": 11,
+        "heading": "Key Purpose of ABS"
+      }
+    ],
+    "enrichment": {
+      "summary": "ABS prevents wheel lock-up during hard braking, maintains steering control, and reduces skidding risk, enhancing vehicle safety.",
+      "questions": [
+        "What does ABS do during hard braking?",
+        "How does ABS help maintain steering control?",
+        "Does ABS reduce the risk of skidding?",
+        "What are the key purposes of ABS in a vehicle?"
+      ],
+      "keywords": [
+        "wheel lock-up",
+        "steering control",
+        "risk of skidding"
+      ],
+      "related_words": [
+        "avoid wheel lock",
+        "steering ability",
+        "skid prevention",
+        "stopping stability"
+      ],
+      "dropped_keywords": [],
+      "dropped_related_words": []
+    },
+    "missing": []
+  },
+  {
+    "id": "8f66a76f73d43cdbab34502dfd7e32fbe7ce8c66ddd32a8144e581ce218463e8_3",
+    "text": "ABS operates using a combination of sensors, valves, and electronic control units. Here is a simplified step-by-step process:",
+    "path": "What is ABS (Anti-lock Braking System) and How Does It Work? > How Does ABS Work?",
+    "doc_key": [
+      "what is abs"
+    ],
+    "company": "Aventro Motors",
+    "format": "md",
+    "locations": [
+      {
+        "line": 19,
+        "heading": "How Does ABS Work?"
+      }
+    ],
+    "enrichment": {
+      "summary": "ABS uses sensors, valves, and electronic control units to prevent wheel lock-up during braking. It monitors wheel speed, controls brake pressure, and prevents skidding.",
+      "questions": [
+        "What components does ABS use to function?",
+        "How does ABS prevent wheel lock-up during braking?",
+        "What is the step-by-step process of how ABS works?",
+        "How does ABS maintain vehicle control during braking?"
+      ],
+      "keywords": [
+        "ABS",
+        "sensors",
+        "valves",
+        "electronic control units"
+      ],
+      "related_words": [
+        "ECUs",
+        "control modules",
+        "operation",
+        "functioning",
+        "mechanism"
+      ],
+      "dropped_keywords": [],
+      "dropped_related_words": [
+        "sensors",
+        "valves",
+        "process"
+      ]
+    },
+    "missing": []
+  },
+  {
+    "id": "8f66a76f73d43cdbab34502dfd7e32fbe7ce8c66ddd32a8144e581ce218463e8_4",
+    "text": "- ABS uses sensors located at each wheel to monitor the rotational speed of the wheels continuously.\n- If any sensor detects a sudden decrease in wheel speed (indicating potential lock-up), the ABS system is activated.",
+    "path": "What is ABS (Anti-lock Braking System) and How Does It Work? > How Does ABS Work? > Wheel Speed Sensors",
+    "doc_key": [
+      "what is abs"
+    ],
+    "company": "Aventro Motors",
+    "format": "md",
+    "locations": [
+      {
+        "line": 22,
+        "heading": "Wheel Speed Sensors"
+      }
+    ],
+    "enrichment": {
+      "summary": "ABS uses sensors at each wheel to monitor rotational speed continuously. If a sudden decrease in speed is detected, indicating potential lock-up, the ABS system activates.",
+      "questions": [
+        "How do wheel speed sensors in ABS work?",
+        "What triggers the activation of the ABS system?",
+        "What does a wheel speed sensor detect in an ABS system?"
+      ],
+      "keywords": [
+        "ABS",
+        "wheel speed sensors",
+        "rotational speed",
+        "sudden decrease in wheel speed"
+      ],
+      "related_words": [
+        "rotational velocity",
+        "wheel spin",
+        "speed detectors",
+        "lockup prevention"
+      ],
+      "dropped_keywords": [],
+      "dropped_related_words": []
+    },
+    "missing": []
+  },
+  {
+    "id": "8f66a76f73d43cdbab34502dfd7e32fbe7ce8c66ddd32a8144e581ce218463e8_5",
+    "text": "- The ECU receives data from the wheel speed sensors.\n- When it detects a wheel about to lock, it controls the hydraulic brake pressure through a modulator.",
+    "path": "What is ABS (Anti-lock Braking System) and How Does It Work? > How Does ABS Work? > Electronic Control Unit (ECU)",
+    "doc_key": [
+      "what is abs"
+    ],
+    "company": "Aventro Motors",
+    "format": "md",
+    "locations": [
+      {
+        "line": 26,
+        "heading": "Electronic Control Unit (ECU)"
+      }
+    ],
+    "enrichment": {
+      "summary": "The ECU in ABS receives data from wheel speed sensors and controls hydraulic brake pressure to prevent wheel lock-up.",
+      "questions": [
+        "What does the ECU in an ABS system do with the data from wheel speed sensors?",
+        "How does the ECU in an ABS system control brake pressure?",
+        "What triggers the ECU to control hydraulic brake pressure in an ABS system?"
+      ],
+      "keywords": [
+        "ECU",
+        "wheel speed sensors",
+        "hydraulic brake pressure",
+        "modulator"
+      ],
+      "related_words": [
+        "control module",
+        "wheel sensors",
+        "brake pressure regulator",
+        "anti-lock system"
+      ],
+      "dropped_keywords": [
+        "wheel lock"
+      ],
+      "dropped_related_words": []
+    },
+    "missing": []
+  },
+  {
+    "id": "8f66a76f73d43cdbab34502dfd7e32fbe7ce8c66ddd32a8144e581ce218463e8_6",
+    "text": "- These valves rapidly increase or decrease brake pressure to each wheel as needed.\n- This process occurs many times per second (often felt as a \"pulsating\" brake pedal).",
+    "path": "What is ABS (Anti-lock Braking System) and How Does It Work? > How Does ABS Work? > Hydraulic Valves/Modulator",
+    "doc_key": [
+      "what is abs"
+    ],
+    "company": "Aventro Motors",
+    "format": "md",
+    "locations": [
+      {
+        "line": 30,
+        "heading": "Hydraulic Valves/Modulator"
+      }
+    ],
+    "enrichment": {
+      "summary": "Hydraulic valves in ABS rapidly adjust brake pressure to each wheel, creating a pulsating brake pedal sensation.",
+      "questions": [
+        "What causes the pulsating sensation in the brake pedal during ABS operation?",
+        "How do hydraulic valves in ABS adjust brake pressure?",
+        "How often do hydraulic valves in ABS adjust brake pressure?"
+      ],
+      "keywords": [
+        "Hydraulic Valves",
+        "ABS",
+        "Anti-lock Braking System",
+        "brake pressure"
+      ],
+      "related_words": [
+        "pressure regulators",
+        "brake force",
+        "pulsing sensation",
+        "rapid pressure changes"
+      ],
+      "dropped_keywords": [
+        "pulsating brake pedal"
+      ],
+      "dropped_related_words": []
+    },
+    "missing": []
+  },
+  {
+    "id": "8f66a76f73d43cdbab34502dfd7e32fbe7ce8c66ddd32a8144e581ce218463e8_7",
+    "text": "- By releasing and then reapplying the brakes repeatedly in quick succession, ABS prevents the wheels from locking up.\n- The driver can continue to steer effectively even during heavy braking.",
+    "path": "What is ABS (Anti-lock Braking System) and How Does It Work? > How Does ABS Work? > Brake Release and Reapplication",
+    "doc_key": [
+      "what is abs"
+    ],
+    "company": "Aventro Motors",
+    "format": "md",
+    "locations": [
+      {
+        "line": 34,
+        "heading": "Brake Release and Reapplication"
+      }
+    ],
+    "enrichment": {
+      "summary": "ABS prevents wheels from locking by repeatedly releasing and reapplying brakes, allowing effective steering during heavy braking.",
+      "questions": [
+        "How does ABS prevent wheels from locking up?",
+        "Can you still steer effectively while ABS is working?",
+        "What happens to the brakes when ABS is activated?"
+      ],
+      "keywords": [
+        "ABS",
+        "Anti-lock Braking System",
+        "wheels from locking up",
+        "Brake Release",
+        "reapplying the brakes"
+      ],
+      "related_words": [
+        "brake activation",
+        "wheel lockup",
+        "steering control",
+        "rapid brake cycling"
+      ],
+      "dropped_keywords": [],
+      "dropped_related_words": []
+    },
+    "missing": []
+  },
+  {
+    "id": "8f66a76f73d43cdbab34502dfd7e32fbe7ce8c66ddd32a8144e581ce218463e8_8",
+    "text": "- Improved Steering Control: Allows the driver to steer around obstacles while braking hard.\n- Shorter Stopping Distance: Especially on slippery or wet roads, ABS can reduce stopping distances.\n- Reduced Tire Wear: Prevents flat-spotting of tires due to skidding.",
+    "path": "What is ABS (Anti-lock Braking System) and How Does It Work? > Advantages of ABS",
+    "doc_key": [
+      "what is abs"
+    ],
+    "company": "Aventro Motors",
+    "format": "md",
+    "locations": [
+      {
+        "line": 41,
+        "heading": "Advantages of ABS"
+      }
+    ],
+    "enrichment": {
+      "summary": "ABS improves steering control during hard braking, reduces stopping distances on slippery roads, and prevents tire wear from skidding.",
+      "questions": [
+        "How does ABS improve steering control while braking?",
+        "Does ABS reduce stopping distances on wet roads?",
+        "How does ABS prevent tire wear?"
+      ],
+      "keywords": [
+        "Improved Steering Control",
+        "Shorter Stopping Distance",
+        "Reduced Tire Wear",
+        "ABS",
+        "Anti-lock Braking System"
+      ],
+      "related_words": [
+        "enhanced steering",
+        "better handling",
+        "quicker stops",
+        "safer braking",
+        "less tire damage",
+        "wet road safety",
+        "slippery road performance",
+        "avoid collisions"
+      ],
+      "dropped_keywords": [],
+      "dropped_related_words": []
+    },
+    "missing": []
+  },
+  {
+    "id": "8f66a76f73d43cdbab34502dfd7e32fbe7ce8c66ddd32a8144e581ce218463e8_9",
+    "text": "- Wet or icy roads\n- Gravel or loose road surfaces\n- Emergency stops requiring both braking and steering maneuvers",
+    "path": "What is ABS (Anti-lock Braking System) and How Does It Work? > When is ABS Most Useful?",
+    "doc_key": [
+      "what is abs"
+    ],
+    "company": "Aventro Motors",
+    "format": "md",
+    "locations": [
+      {
+        "line": 49,
+        "heading": "When is ABS Most Useful?"
+      }
+    ],
+    "enrichment": {
+      "summary": "ABS is most useful on wet or icy roads, gravel, and during emergency stops that require steering.",
+      "questions": [
+        "When is the Anti-lock Braking System most effective?",
+        "Does ABS work well on gravel roads?",
+        "Is ABS helpful during emergency stops on icy roads?",
+        "Can ABS help with steering control during sudden braking?"
+      ],
+      "keywords": [
+        "wet or icy roads",
+        "gravel or loose road surfaces",
+        "emergency stops"
+      ],
+      "related_words": [
+        "slippery roads",
+        "poor road conditions",
+        "sudden stops",
+        "emergency braking"
+      ],
+      "dropped_keywords": [],
+      "dropped_related_words": []
+    },
+    "missing": []
+  },
+  {
+    "id": "8f66a76f73d43cdbab34502dfd7e32fbe7ce8c66ddd32a8144e581ce218463e8_10",
+    "text": "- ABS does not decrease stopping distance in all conditions, especially on loose gravel or snow where locked wheels can help build up material in front of the tires.\n- ABS is not a substitute for safe driving or maintaining a safe following distance.",
+    "path": "What is ABS (Anti-lock Braking System) and How Does It Work? > Common Misconceptions",
+    "doc_key": [
+      "what is abs"
+    ],
+    "company": "Aventro Motors",
+    "format": "md",
+    "locations": [
+      {
+        "line": 57,
+        "heading": "Common Misconceptions"
+      }
+    ],
+    "enrichment": {
+      "summary": "ABS does not always reduce stopping distance, especially on loose surfaces like gravel or snow. It is not a replacement for safe driving practices.",
+      "questions": [
+        "Does ABS reduce stopping distance on loose gravel or snow?",
+        "Is ABS a substitute for safe driving practices?",
+        "What are the limitations of ABS in terms of stopping distance?",
+        "Can ABS compensate for not maintaining a safe following distance?"
+      ],
+      "keywords": [
+        "ABS",
+        "Anti-lock Braking System",
+        "loose gravel",
+        "safe driving",
+        "safe following distance"
+      ],
+      "related_words": [
+        "anti-lock brakes",
+        "traction control",
+        "safety feature",
+        "emergency braking"
+      ],
+      "dropped_keywords": [],
+      "dropped_related_words": []
+    },
+    "missing": []
+  },
+  {
+    "id": "8f66a76f73d43cdbab34502dfd7e32fbe7ce8c66ddd32a8144e581ce218463e8_11",
+    "text": "- During hard braking, you may feel a pulsating sensation in the brake pedal.\n- This is normal and indicates that the ABS is actively working.\n- Do not pump the brakes; instead, apply firm, continuous pressure.",
+    "path": "What is ABS (Anti-lock Braking System) and How Does It Work? > How ABS Feels in Action",
+    "doc_key": [
+      "what is abs"
+    ],
+    "company": "Aventro Motors",
+    "format": "md",
+    "locations": [
+      {
+        "line": 64,
+        "heading": "How ABS Feels in Action"
+      }
+    ],
+    "enrichment": {
+      "summary": "During hard braking, ABS causes a pulsating brake pedal sensation, indicating it is working. Drivers should apply firm, continuous pressure, not pump the brakes.",
+      "questions": [
+        "What does a pulsating brake pedal mean when braking hard?",
+        "How should I use the brakes when the ABS is active?",
+        "Is it normal to feel a pulsating brake pedal with ABS?",
+        "Should I pump the brakes when ABS is engaged?"
+      ],
+      "keywords": [
+        "ABS",
+        "Anti-lock Braking System",
+        "hard braking",
+        "pulsating sensation",
+        "brake pedal"
+      ],
+      "related_words": [
+        "pulsing",
+        "vibrating",
+        "steady pressure",
+        "anti-lock brakes"
+      ],
+      "dropped_keywords": [],
+      "dropped_related_words": []
+    },
+    "missing": []
+  },
+  {
+    "id": "8f66a76f73d43cdbab34502dfd7e32fbe7ce8c66ddd32a8144e581ce218463e8_12",
+    "text": "Anti-lock Braking System (ABS) is a critical automotive safety technology that saves lives by helping drivers maintain control of their vehicles in emergency situations. By understanding how ABS works, drivers can maximize its benefits and contribute to safer roads.",
+    "path": "What is ABS (Anti-lock Braking System) and How Does It Work? > Conclusion",
+    "doc_key": [
+      "what is abs"
+    ],
+    "company": "Aventro Motors",
+    "format": "md",
+    "locations": [
+      {
+        "line": 72,
+        "heading": "Conclusion"
+      }
+    ],
+    "enrichment": {
+      "summary": "Anti-lock Braking System (ABS) is a crucial safety technology that helps drivers maintain control during emergencies, saving lives and enhancing road safety.",
+      "questions": [
+        "How does the Anti-lock Braking System (ABS) help drivers in emergency situations?",
+        "What are the benefits of understanding how ABS works for drivers?",
+        "Why is ABS considered a critical safety technology in vehicles?"
+      ],
+      "keywords": [
+        "Anti-lock Braking System",
+        "ABS",
+        "automotive safety",
+        "emergency situations"
+      ],
+      "related_words": [
+        "anti-lock brakes",
+        "brake system",
+        "safety feature",
+        "emergency stopping",
+        "vehicle control",
+        "road safety"
+      ],
+      "dropped_keywords": [],
+      "dropped_related_words": []
+    },
+    "missing": []
+  },
+  {
+    "id": "8f66a76f73d43cdbab34502dfd7e32fbe7ce8c66ddd32a8144e581ce218463e8_13",
+    "text": "References:\n- NHTSA - Anti-lock Braking Systems (https://www.nhtsa.gov/technology-innovation/anti-lock-braking-systems-abs)\n- How Stuff Works - How ABS Works (https://auto.howstuffworks.com/auto-parts/brakes/brake-types/anti-lock-brake.htm)",
+    "path": "What is ABS (Anti-lock Braking System) and How Does It Work?",
+    "doc_key": [
+      "what is abs"
+    ],
+    "company": "Aventro Motors",
+    "format": "md",
+    "locations": [
+      {
+        "line": 76
+      },
+      {
+        "line": 77
+      }
+    ],
+    "enrichment": {
+      "summary": "References for information on Anti-lock Braking Systems (ABS) include the NHTSA and How Stuff Works.",
+      "questions": [
+        "Where can I find more information about Anti-lock Braking Systems (ABS)?",
+        "What are some reliable sources to learn about how ABS works?"
+      ],
+      "keywords": [
+        "ABS",
+        "Anti-lock Braking System"
+      ],
+      "related_words": [
+        "anti-lock brakes",
+        "ABS system",
+        "anti-skid braking"
+      ],
+      "dropped_keywords": [],
+      "dropped_related_words": []
+    },
+    "missing": []
+  }
+]
