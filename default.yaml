@@ -16,3 +16,9 @@ paths:
   # Where layer 3 (chunking) writes one JSON file of chunks per document.
   # If this key is renamed, also change CHUNKS_DIR in config/src/constants.py.
   chunks_dir: data/chunks
+  # Where the embedding model files are kept (downloaded once, not in git).
+  # If this key is renamed, also change MODELS_DIR in config/src/constants.py.
+  models_dir: embedding/models
+  # Where layer 4 (enrichment) wrote the enriched chunks. The embedding layer reads them.
+  # If this key is renamed, also change ENRICHED_CHUNKS_DIR in config/src/constants.py.
+  enriched_chunks_dir: data/enriched_chunks
