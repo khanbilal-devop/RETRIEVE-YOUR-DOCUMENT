@@ -1,0 +1,53 @@
+node: d4052
+model: /scratch/khan.mohammedah/models/Qwen3-32B
+Sun Dec  6 13:57:37 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 570.86.15              Driver Version: 570.86.15      CUDA Version: 12.8     |
+|-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  NVIDIA H200                    On  |   00000000:3B:00.0 Off |                    0 |
+| N/A   38C    P0             81W /  700W |       1MiB / 143771MiB |      0%      Default |
+|                                         |                        |             Disabled |
++-----------------------------------------+------------------------+----------------------+
+                                                                                         
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|  No running processes found                                                             |
++-----------------------------------------------------------------------------------------+
+model: Qwen3-32B | questions: 1071 | collection: chunks_with_path
+vLLM 0.11.2
+INFO 12-06 13:58:19 [arg_utils.py:592] HF_HUB_OFFLINE is True, replace model_id [/scratch/khan.mohammedah/models/Qwen3-32B] to model_path [/scratch/khan.mohammedah/models/Qwen3-32B]
+INFO 12-06 13:58:19 [arg_utils.py:592] HF_HUB_OFFLINE is True, replace model_id [/scratch/khan.mohammedah/models/Qwen3-32B] to model_path [/scratch/khan.mohammedah/models/Qwen3-32B]
+INFO 12-06 13:58:19 [utils.py:253] non-default args: {'dtype': 'bfloat16', 'max_model_len': 32768, 'disable_log_stats': True, 'model': '/scratch/khan.mohammedah/models/Qwen3-32B'}
+INFO 12-06 13:58:19 [model.py:631] Resolved architecture: Qwen3ForCausalLM
+INFO 12-06 13:58:19 [model.py:1745] Using max model len 32768
+INFO 12-06 13:58:21 [scheduler.py:216] Chunked prefill is enabled with max_num_batched_tokens=16384.
+[1;36m(EngineCore_DP0 pid=3171903)[0;0m INFO 12-06 13:58:22 [core.py:93] Initializing a V1 LLM engine (v0.11.2) with config: model='/scratch/khan.mohammedah/models/Qwen3-32B', speculative_config=None, tokenizer='/scratch/khan.mohammedah/models/Qwen3-32B', skip_tokenizer_init=False, tokenizer_mode=auto, revision=None, tokenizer_revision=None, trust_remote_code=False, dtype=torch.bfloat16, max_seq_len=32768, download_dir=None, load_format=auto, tensor_parallel_size=1, pipeline_parallel_size=1, data_parallel_size=1, disable_custom_all_reduce=False, quantization=None, enforce_eager=False, kv_cache_dtype=auto, device_config=cuda, structured_outputs_config=StructuredOutputsConfig(backend='auto', disable_fallback=False, disable_any_whitespace=False, disable_additional_properties=False, reasoning_parser='', reasoning_parser_plugin='', enable_in_reasoning=False), observability_config=ObservabilityConfig(show_hidden_metrics_for_version=None, otlp_traces_endpoint=None, collect_detailed_traces=None), seed=0, served_model_name=/scratch/khan.mohammedah/models/Qwen3-32B, enable_prefix_caching=True, enable_chunked_prefill=True, pooler_config=None, compilation_config={'level': None, 'mode': <CompilationMode.VLLM_COMPILE: 3>, 'debug_dump_path': None, 'cache_dir': '', 'compile_cache_save_format': 'binary', 'backend': 'inductor', 'custom_ops': ['none'], 'splitting_ops': ['vllm::unified_attention', 'vllm::unified_attention_with_output', 'vllm::unified_mla_attention', 'vllm::unified_mla_attention_with_output', 'vllm::mamba_mixer2', 'vllm::mamba_mixer', 'vllm::short_conv', 'vllm::linear_attention', 'vllm::plamo2_mamba_mixer', 'vllm::gdn_attention_core', 'vllm::kda_attention', 'vllm::sparse_attn_indexer'], 'compile_mm_encoder': False, 'use_inductor': None, 'compile_sizes': [], 'inductor_compile_config': {'enable_auto_functionalized_v2': False, 'combo_kernels': True, 'benchmark_combo_kernel': True}, 'inductor_passes': {}, 'cudagraph_mode': <CUDAGraphMode.FULL_AND_PIECEWISE: (2, 1)>, 'cudagraph_num_of_warmups': 1, 'cudagraph_capture_sizes': [1, 2, 4, 8, 16, 24, 32, 40, 48, 56, 64, 72, 80, 88, 96, 104, 112, 120, 128, 136, 144, 152, 160, 168, 176, 184, 192, 200, 208, 216, 224, 232, 240, 248, 256, 272, 288, 304, 320, 336, 352, 368, 384, 400, 416, 432, 448, 464, 480, 496, 512], 'cudagraph_copy_inputs': False, 'cudagraph_specialize_lora': True, 'use_inductor_graph_partition': False, 'pass_config': {}, 'max_cudagraph_capture_size': 512, 'local_cache_dir': None}
+[1;36m(EngineCore_DP0 pid=3171903)[0;0m INFO 12-06 13:58:29 [parallel_state.py:1208] world_size=1 rank=0 local_rank=0 distributed_init_method=tcp://10.99.104.52:55119 backend=nccl
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[1;36m(EngineCore_DP0 pid=3171903)[0;0m INFO 12-06 13:58:29 [parallel_state.py:1394] rank 0 in world size 1 is assigned as DP rank 0, PP rank 0, TP rank 0, EP rank 0
+[1;36m(EngineCore_DP0 pid=3171903)[0;0m INFO 12-06 13:58:30 [gpu_model_runner.py:3259] Starting to load model /scratch/khan.mohammedah/models/Qwen3-32B...
+[1;36m(EngineCore_DP0 pid=3171903)[0;0m INFO 12-06 13:58:32 [cuda.py:418] Valid backends: ['FLASH_ATTN', 'FLASHINFER', 'TRITON_ATTN', 'FLEX_ATTENTION']
+[1;36m(EngineCore_DP0 pid=3171903)[0;0m INFO 12-06 13:58:32 [cuda.py:427] Using FLASH_ATTN backend.
+[1;36m(EngineCore_DP0 pid=3171903)[0;0m Loading safetensors checkpoint shards:   0% Completed | 0/17 [00:00<?, ?it/s]
+[1;36m(EngineCore_DP0 pid=3171903)[0;0m Loading safetensors checkpoint shards:   6% Completed | 1/17 [09:30<2:32:02, 570.14s/it]
+[1;36m(EngineCore_DP0 pid=3171903)[0;0m Loading safetensors checkpoint shards:  12% Completed | 2/17 [16:20<1:59:02, 476.15s/it]
+[1;36m(EngineCore_DP0 pid=3171903)[0;0m Loading safetensors checkpoint shards:  18% Completed | 3/17 [23:30<1:46:11, 455.09s/it]
+[1;36m(EngineCore_DP0 pid=3171903)[0;0m Loading safetensors checkpoint shards:  24% Completed | 4/17 [29:06<1:28:24, 408.05s/it]
+[1;36m(EngineCore_DP0 pid=3171903)[0;0m Loading safetensors checkpoint shards:  29% Completed | 5/17 [35:45<1:20:55, 404.65s/it]
+[1;36m(EngineCore_DP0 pid=3171903)[0;0m Loading safetensors checkpoint shards:  35% Completed | 6/17 [42:36<1:14:37, 407.07s/it]
+[1;36m(EngineCore_DP0 pid=3171903)[0;0m Loading safetensors checkpoint shards:  41% Completed | 7/17 [48:40<1:05:27, 392.75s/it]
+[1;36m(EngineCore_DP0 pid=3171903)[0;0m Loading safetensors checkpoint shards:  47% Completed | 8/17 [53:31<54:04, 360.49s/it]
+[1;36m(EngineCore_DP0 pid=3171903)[0;0m   Loading safetensors checkpoint shards:  53% Completed | 9/17 [58:22<45:10, 338.84s/it]
+slurmstepd: error: *** JOB 12451780 ON d4052 CANCELLED AT 2026-12-06T14:57:36 DUE TO TIME LIMIT ***

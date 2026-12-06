@@ -1,0 +1,81 @@
+node: d4053
+model: /scratch/khan.mohammedah/models/Mistral-Small-3.2-24B-Instruct-2506
+Sun Dec  6 14:09:57 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 570.86.15              Driver Version: 570.86.15      CUDA Version: 12.8     |
+|-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  NVIDIA H200                    On  |   00000000:3B:00.0 Off |                    0 |
+| N/A   35C    P0             80W /  700W |       1MiB / 143771MiB |      0%      Default |
+|                                         |                        |             Disabled |
++-----------------------------------------+------------------------+----------------------+
+                                                                                         
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|  No running processes found                                                             |
++-----------------------------------------------------------------------------------------+
+model: Mistral-Small-3.2-24B-Instruct-2506 | questions: 1071 | collection: chunks_with_path
+vLLM 0.11.2
+INFO 12-06 14:10:46 [arg_utils.py:592] HF_HUB_OFFLINE is True, replace model_id [/scratch/khan.mohammedah/models/Mistral-Small-3.2-24B-Instruct-2506] to model_path [/scratch/khan.mohammedah/models/Mistral-Small-3.2-24B-Instruct-2506]
+INFO 12-06 14:10:46 [arg_utils.py:592] HF_HUB_OFFLINE is True, replace model_id [/scratch/khan.mohammedah/models/Mistral-Small-3.2-24B-Instruct-2506] to model_path [/scratch/khan.mohammedah/models/Mistral-Small-3.2-24B-Instruct-2506]
+INFO 12-06 14:10:46 [utils.py:253] non-default args: {'tokenizer_mode': 'mistral', 'load_format': 'mistral', 'config_format': 'mistral', 'dtype': 'bfloat16', 'max_model_len': 32768, 'disable_log_stats': True, 'model': '/scratch/khan.mohammedah/models/Mistral-Small-3.2-24B-Instruct-2506'}
+INFO 12-06 14:10:47 [model.py:631] Resolved architecture: PixtralForConditionalGeneration
+ERROR 12-06 14:10:47 [config.py:307] Error retrieving safetensors: Repo id must be in the form 'repo_name' or 'namespace/repo_name': '/scratch/khan.mohammedah/models/Mistral-Small-3.2-24B-Instruct-2506'. Use `repo_type` argument if needed., retrying 1 of 2
+ERROR 12-06 14:10:49 [config.py:305] Error retrieving safetensors: Repo id must be in the form 'repo_name' or 'namespace/repo_name': '/scratch/khan.mohammedah/models/Mistral-Small-3.2-24B-Instruct-2506'. Use `repo_type` argument if needed.
+INFO 12-06 14:10:49 [model.py:1968] Downcasting torch.float32 to torch.bfloat16.
+INFO 12-06 14:10:49 [model.py:1745] Using max model len 32768
+INFO 12-06 14:10:51 [scheduler.py:216] Chunked prefill is enabled with max_num_batched_tokens=16384.
+[2026-12-06 14:10:52] INFO tekken.py:222: Non special vocabulary size is 130072 with 1000 special tokens.
+[2026-12-06 14:10:52] INFO tekken.py:670: Cutting non special vocabulary to first 130072 tokens.
+[2026-12-06 14:10:59] INFO tekken.py:222: Non special vocabulary size is 130072 with 1000 special tokens.
+[2026-12-06 14:10:59] INFO tekken.py:670: Cutting non special vocabulary to first 130072 tokens.
+WARNING 12-06 14:11:00 [system_utils.py:103] We must use the `spawn` multiprocessing start method. Overriding VLLM_WORKER_MULTIPROC_METHOD to 'spawn'. See https://docs.vllm.ai/en/latest/usage/troubleshooting.html#python-multiprocessing for more information. Reasons: CUDA is initialized
+[1;36m(EngineCore_DP0 pid=1666059)[0;0m INFO 12-06 14:11:31 [core.py:93] Initializing a V1 LLM engine (v0.11.2) with config: model='/scratch/khan.mohammedah/models/Mistral-Small-3.2-24B-Instruct-2506', speculative_config=None, tokenizer='/scratch/khan.mohammedah/models/Mistral-Small-3.2-24B-Instruct-2506', skip_tokenizer_init=False, tokenizer_mode=mistral, revision=None, tokenizer_revision=None, trust_remote_code=False, dtype=torch.bfloat16, max_seq_len=32768, download_dir=None, load_format=mistral, tensor_parallel_size=1, pipeline_parallel_size=1, data_parallel_size=1, disable_custom_all_reduce=False, quantization=None, enforce_eager=False, kv_cache_dtype=auto, device_config=cuda, structured_outputs_config=StructuredOutputsConfig(backend='auto', disable_fallback=False, disable_any_whitespace=False, disable_additional_properties=False, reasoning_parser='', reasoning_parser_plugin='', enable_in_reasoning=False), observability_config=ObservabilityConfig(show_hidden_metrics_for_version=None, otlp_traces_endpoint=None, collect_detailed_traces=None), seed=0, served_model_name=/scratch/khan.mohammedah/models/Mistral-Small-3.2-24B-Instruct-2506, enable_prefix_caching=True, enable_chunked_prefill=True, pooler_config=None, compilation_config={'level': None, 'mode': <CompilationMode.VLLM_COMPILE: 3>, 'debug_dump_path': None, 'cache_dir': '', 'compile_cache_save_format': 'binary', 'backend': 'inductor', 'custom_ops': ['none'], 'splitting_ops': ['vllm::unified_attention', 'vllm::unified_attention_with_output', 'vllm::unified_mla_attention', 'vllm::unified_mla_attention_with_output', 'vllm::mamba_mixer2', 'vllm::mamba_mixer', 'vllm::short_conv', 'vllm::linear_attention', 'vllm::plamo2_mamba_mixer', 'vllm::gdn_attention_core', 'vllm::kda_attention', 'vllm::sparse_attn_indexer'], 'compile_mm_encoder': False, 'use_inductor': None, 'compile_sizes': [], 'inductor_compile_config': {'enable_auto_functionalized_v2': False, 'combo_kernels': True, 'benchmark_combo_kernel': True}, 'inductor_passes': {}, 'cudagraph_mode': <CUDAGraphMode.FULL_AND_PIECEWISE: (2, 1)>, 'cudagraph_num_of_warmups': 1, 'cudagraph_capture_sizes': [1, 2, 4, 8, 16, 24, 32, 40, 48, 56, 64, 72, 80, 88, 96, 104, 112, 120, 128, 136, 144, 152, 160, 168, 176, 184, 192, 200, 208, 216, 224, 232, 240, 248, 256, 272, 288, 304, 320, 336, 352, 368, 384, 400, 416, 432, 448, 464, 480, 496, 512], 'cudagraph_copy_inputs': False, 'cudagraph_specialize_lora': True, 'use_inductor_graph_partition': False, 'pass_config': {}, 'max_cudagraph_capture_size': 512, 'local_cache_dir': None}
+[1;36m(EngineCore_DP0 pid=1666059)[0;0m [2026-12-06 14:11:36] INFO tekken.py:222: Non special vocabulary size is 130072 with 1000 special tokens.
+[1;36m(EngineCore_DP0 pid=1666059)[0;0m [2026-12-06 14:11:36] INFO tekken.py:670: Cutting non special vocabulary to first 130072 tokens.
+[1;36m(EngineCore_DP0 pid=1666059)[0;0m INFO 12-06 14:11:37 [parallel_state.py:1208] world_size=1 rank=0 local_rank=0 distributed_init_method=tcp://10.99.104.53:35207 backend=nccl
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[1;36m(EngineCore_DP0 pid=1666059)[0;0m INFO 12-06 14:11:37 [parallel_state.py:1394] rank 0 in world size 1 is assigned as DP rank 0, PP rank 0, TP rank 0, EP rank 0
+[1;36m(EngineCore_DP0 pid=1666059)[0;0m INFO 12-06 14:11:38 [gpu_model_runner.py:3259] Starting to load model /scratch/khan.mohammedah/models/Mistral-Small-3.2-24B-Instruct-2506...
+[1;36m(EngineCore_DP0 pid=1666059)[0;0m INFO 12-06 14:11:39 [cuda.py:418] Valid backends: ['FLASH_ATTN', 'FLASHINFER', 'TRITON_ATTN', 'FLEX_ATTENTION']
+[1;36m(EngineCore_DP0 pid=1666059)[0;0m INFO 12-06 14:11:39 [cuda.py:427] Using FLASH_ATTN backend.
+[1;36m(EngineCore_DP0 pid=1666059)[0;0m Loading safetensors checkpoint shards:   0% Completed | 0/1 [00:00<?, ?it/s]
+[1;36m(EngineCore_DP0 pid=1666059)[0;0m Loading safetensors checkpoint shards: 100% Completed | 1/1 [02:00<00:00, 120.89s/it]
+[1;36m(EngineCore_DP0 pid=1666059)[0;0m Loading safetensors checkpoint shards: 100% Completed | 1/1 [02:00<00:00, 120.89s/it]
+[1;36m(EngineCore_DP0 pid=1666059)[0;0m 
+[1;36m(EngineCore_DP0 pid=1666059)[0;0m INFO 12-06 14:13:42 [default_loader.py:314] Loading weights took 121.92 seconds
+[1;36m(EngineCore_DP0 pid=1666059)[0;0m INFO 12-06 14:13:42 [gpu_model_runner.py:3338] Model loading took 44.7569 GiB memory and 123.229070 seconds
+[1;36m(EngineCore_DP0 pid=1666059)[0;0m INFO 12-06 14:13:42 [gpu_model_runner.py:4088] Encoder cache will be initialized with a budget of 16384 tokens, and profiled with 5 image items of the maximum feature size.
+[1;36m(EngineCore_DP0 pid=1666059)[0;0m WARNING 12-06 14:13:43 [processing.py:1102] PixtralProcessorAdapter did not return `BatchFeature`. Make sure to match the behaviour of `ProcessorMixin` when implementing custom processors.
+[1;36m(EngineCore_DP0 pid=1666059)[0;0m INFO 12-06 14:14:21 [backends.py:631] Using cache directory: /scratch/khan.mohammedah/vllm-cache/torch_compile_cache/90b4511b58/rank_0_0/backbone for vLLM's torch.compile
+[1;36m(EngineCore_DP0 pid=1666059)[0;0m INFO 12-06 14:14:21 [backends.py:647] Dynamo bytecode transform time: 26.67 s
+[1;36m(EngineCore_DP0 pid=1666059)[0;0m INFO 12-06 14:14:26 [backends.py:210] Directly load the compiled graph(s) for dynamic shape from the cache, took 4.014 s
+[1;36m(EngineCore_DP0 pid=1666059)[0;0m INFO 12-06 14:14:27 [monitor.py:34] torch.compile takes 30.68 s in total
+[1;36m(EngineCore_DP0 pid=1666059)[0;0m INFO 12-06 14:14:28 [gpu_worker.py:359] Available KV cache memory: 74.98 GiB
+[1;36m(EngineCore_DP0 pid=1666059)[0;0m INFO 12-06 14:14:28 [kv_cache_utils.py:1229] GPU KV cache size: 491,360 tokens
+[1;36m(EngineCore_DP0 pid=1666059)[0;0m INFO 12-06 14:14:28 [kv_cache_utils.py:1234] Maximum concurrency for 32,768 tokens per request: 15.00x
+[1;36m(EngineCore_DP0 pid=1666059)[0;0m Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):   0%|          | 0/51 [00:00<?, ?it/s]Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):   4%|▍         | 2/51 [00:00<00:03, 14.81it/s]Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):   8%|▊         | 4/51 [00:00<00:02, 16.72it/s]Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):  12%|█▏        | 6/51 [00:00<00:02, 16.89it/s]Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):  16%|█▌        | 8/51 [00:00<00:02, 17.50it/s]Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):  20%|█▉        | 10/51 [00:00<00:02, 18.04it/s]Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):  24%|██▎       | 12/51 [00:00<00:02, 18.62it/s]Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):  27%|██▋       | 14/51 [00:00<00:01, 18.77it/s]Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):  31%|███▏      | 16/51 [00:00<00:01, 18.84it/s]Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):  35%|███▌      | 18/51 [00:00<00:01, 19.15it/s]Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):  39%|███▉      | 20/51 [00:01<00:01, 19.27it/s]Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):  43%|████▎     | 22/51 [00:01<00:01, 19.34it/s]Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):  49%|████▉     | 25/51 [00:01<00:01, 20.10it/s]Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):  55%|█████▍    | 28/51 [00:01<00:01, 20.33it/s]Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):  61%|██████    | 31/51 [00:01<00:00, 20.40it/s]Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):  67%|██████▋   | 34/51 [00:01<00:00, 20.37it/s]Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):  73%|███████▎  | 37/51 [00:01<00:00, 20.73it/s]Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):  78%|███████▊  | 40/51 [00:02<00:00, 20.80it/s]Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):  84%|████████▍ | 43/51 [00:02<00:00, 21.07it/s]Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):  90%|█████████ | 46/51 [00:02<00:00, 21.28it/s]Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):  96%|█████████▌| 49/51 [00:02<00:00, 22.12it/s]Capturing CUDA graphs (mixed prefill-decode, PIECEWISE): 100%|██████████| 51/51 [00:02<00:00, 20.18it/s]
+[1;36m(EngineCore_DP0 pid=1666059)[0;0m Capturing CUDA graphs (decode, FULL):   0%|          | 0/51 [00:00<?, ?it/s]Capturing CUDA graphs (decode, FULL):   4%|▍         | 2/51 [00:00<00:02, 18.00it/s]Capturing CUDA graphs (decode, FULL):  10%|▉         | 5/51 [00:00<00:02, 19.39it/s]Capturing CUDA graphs (decode, FULL):  16%|█▌        | 8/51 [00:00<00:02, 20.35it/s]Capturing CUDA graphs (decode, FULL):  22%|██▏       | 11/51 [00:00<00:01, 21.36it/s]Capturing CUDA graphs (decode, FULL):  27%|██▋       | 14/51 [00:00<00:01, 22.45it/s]Capturing CUDA graphs (decode, FULL):  33%|███▎      | 17/51 [00:00<00:01, 23.54it/s]Capturing CUDA graphs (decode, FULL):  39%|███▉      | 20/51 [00:00<00:01, 24.30it/s]Capturing CUDA graphs (decode, FULL):  45%|████▌     | 23/51 [00:00<00:01, 25.31it/s]Capturing CUDA graphs (decode, FULL):  51%|█████     | 26/51 [00:01<00:00, 26.41it/s]Capturing CUDA graphs (decode, FULL):  59%|█████▉    | 30/51 [00:01<00:00, 27.79it/s]Capturing CUDA graphs (decode, FULL):  67%|██████▋   | 34/51 [00:01<00:00, 28.75it/s]Capturing CUDA graphs (decode, FULL):  75%|███████▍  | 38/51 [00:01<00:00, 29.58it/s]Capturing CUDA graphs (decode, FULL):  82%|████████▏ | 42/51 [00:01<00:00, 30.46it/s]Capturing CUDA graphs (decode, FULL):  90%|█████████ | 46/51 [00:01<00:00, 31.58it/s]Capturing CUDA graphs (decode, FULL):  98%|█████████▊| 50/51 [00:01<00:00, 32.55it/s]Capturing CUDA graphs (decode, FULL): 100%|██████████| 51/51 [00:01<00:00, 27.34it/s]
+[1;36m(EngineCore_DP0 pid=1666059)[0;0m INFO 12-06 14:14:34 [gpu_model_runner.py:4244] Graph capturing finished in 5 secs, took 1.18 GiB
+[1;36m(EngineCore_DP0 pid=1666059)[0;0m INFO 12-06 14:14:34 [core.py:250] init engine (profile, create kv cache, warmup model) took 51.41 seconds
+[1;36m(EngineCore_DP0 pid=1666059)[0;0m [2026-12-06 14:14:34] INFO tekken.py:222: Non special vocabulary size is 130072 with 1000 special tokens.
+[1;36m(EngineCore_DP0 pid=1666059)[0;0m [2026-12-06 14:14:34] INFO tekken.py:670: Cutting non special vocabulary to first 130072 tokens.
+INFO 12-06 14:14:35 [llm.py:352] Supported tasks: ['generate']
+model loaded in 230s
+INFO 12-06 14:14:35 [chat_utils.py:557] Detected the chat template content format to be 'string'. You can set `--chat-template-content-format` to override this.
+/home/khan.mohammedah/vllm-env/lib/python3.12/site-packages/mistral_common/tokens/tokenizers/tekken.py:579: FutureWarning: `get_control_token` is deprecated. Use `get_special_token` instead.
+  warnings.warn("`get_control_token` is deprecated. Use `get_special_token` instead.", FutureWarning)
+[rank0]:[W1206 14:15:52.108327561 ProcessGroupNCCL.cpp:1524] Warning: WARNING: destroy_process_group() was not called before program exit, which can leak resources. For more info, please see https://pytorch.org/docs/stable/distributed.html#shutdown (function operator())
+saved 1071 answers to /home/khan.mohammedah/answering/results/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_answers.json
+generating: 77s | answers cut off at the limit: 3 | 'could not find' answers: 74 | think tags: 0

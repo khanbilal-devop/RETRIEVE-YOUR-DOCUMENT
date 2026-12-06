@@ -1,0 +1,67 @@
+node: d4053
+model: /home/khan.mohammedah/models/Qwen2.5-7B-Instruct
+Sun Dec  6 14:27:47 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 570.86.15              Driver Version: 570.86.15      CUDA Version: 12.8     |
+|-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  NVIDIA H200                    On  |   00000000:BB:00.0 Off |                    0 |
+| N/A   33C    P0             79W /  700W |       1MiB / 143771MiB |      0%      Default |
+|                                         |                        |             Disabled |
++-----------------------------------------+------------------------+----------------------+
+                                                                                         
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|  No running processes found                                                             |
++-----------------------------------------------------------------------------------------+
+model: Qwen2.5-7B-Instruct | questions: 1071 | collection: chunks_with_path
+vLLM 0.11.2
+INFO 12-06 14:29:57 [arg_utils.py:592] HF_HUB_OFFLINE is True, replace model_id [/home/khan.mohammedah/models/Qwen2.5-7B-Instruct] to model_path [/home/khan.mohammedah/models/Qwen2.5-7B-Instruct]
+INFO 12-06 14:29:57 [arg_utils.py:592] HF_HUB_OFFLINE is True, replace model_id [/home/khan.mohammedah/models/Qwen2.5-7B-Instruct] to model_path [/home/khan.mohammedah/models/Qwen2.5-7B-Instruct]
+INFO 12-06 14:29:57 [utils.py:253] non-default args: {'dtype': 'bfloat16', 'max_model_len': 32768, 'disable_log_stats': True, 'model': '/home/khan.mohammedah/models/Qwen2.5-7B-Instruct'}
+INFO 12-06 14:29:57 [model.py:631] Resolved architecture: Qwen2ForCausalLM
+INFO 12-06 14:29:57 [model.py:1745] Using max model len 32768
+INFO 12-06 14:30:04 [scheduler.py:216] Chunked prefill is enabled with max_num_batched_tokens=16384.
+[1;36m(EngineCore_DP0 pid=1824828)[0;0m INFO 12-06 14:30:05 [core.py:93] Initializing a V1 LLM engine (v0.11.2) with config: model='/home/khan.mohammedah/models/Qwen2.5-7B-Instruct', speculative_config=None, tokenizer='/home/khan.mohammedah/models/Qwen2.5-7B-Instruct', skip_tokenizer_init=False, tokenizer_mode=auto, revision=None, tokenizer_revision=None, trust_remote_code=False, dtype=torch.bfloat16, max_seq_len=32768, download_dir=None, load_format=auto, tensor_parallel_size=1, pipeline_parallel_size=1, data_parallel_size=1, disable_custom_all_reduce=False, quantization=None, enforce_eager=False, kv_cache_dtype=auto, device_config=cuda, structured_outputs_config=StructuredOutputsConfig(backend='auto', disable_fallback=False, disable_any_whitespace=False, disable_additional_properties=False, reasoning_parser='', reasoning_parser_plugin='', enable_in_reasoning=False), observability_config=ObservabilityConfig(show_hidden_metrics_for_version=None, otlp_traces_endpoint=None, collect_detailed_traces=None), seed=0, served_model_name=/home/khan.mohammedah/models/Qwen2.5-7B-Instruct, enable_prefix_caching=True, enable_chunked_prefill=True, pooler_config=None, compilation_config={'level': None, 'mode': <CompilationMode.VLLM_COMPILE: 3>, 'debug_dump_path': None, 'cache_dir': '', 'compile_cache_save_format': 'binary', 'backend': 'inductor', 'custom_ops': ['none'], 'splitting_ops': ['vllm::unified_attention', 'vllm::unified_attention_with_output', 'vllm::unified_mla_attention', 'vllm::unified_mla_attention_with_output', 'vllm::mamba_mixer2', 'vllm::mamba_mixer', 'vllm::short_conv', 'vllm::linear_attention', 'vllm::plamo2_mamba_mixer', 'vllm::gdn_attention_core', 'vllm::kda_attention', 'vllm::sparse_attn_indexer'], 'compile_mm_encoder': False, 'use_inductor': None, 'compile_sizes': [], 'inductor_compile_config': {'enable_auto_functionalized_v2': False, 'combo_kernels': True, 'benchmark_combo_kernel': True}, 'inductor_passes': {}, 'cudagraph_mode': <CUDAGraphMode.FULL_AND_PIECEWISE: (2, 1)>, 'cudagraph_num_of_warmups': 1, 'cudagraph_capture_sizes': [1, 2, 4, 8, 16, 24, 32, 40, 48, 56, 64, 72, 80, 88, 96, 104, 112, 120, 128, 136, 144, 152, 160, 168, 176, 184, 192, 200, 208, 216, 224, 232, 240, 248, 256, 272, 288, 304, 320, 336, 352, 368, 384, 400, 416, 432, 448, 464, 480, 496, 512], 'cudagraph_copy_inputs': False, 'cudagraph_specialize_lora': True, 'use_inductor_graph_partition': False, 'pass_config': {}, 'max_cudagraph_capture_size': 512, 'local_cache_dir': None}
+[1;36m(EngineCore_DP0 pid=1824828)[0;0m INFO 12-06 14:30:30 [parallel_state.py:1208] world_size=1 rank=0 local_rank=0 distributed_init_method=tcp://10.99.104.53:54345 backend=nccl
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[1;36m(EngineCore_DP0 pid=1824828)[0;0m INFO 12-06 14:30:30 [parallel_state.py:1394] rank 0 in world size 1 is assigned as DP rank 0, PP rank 0, TP rank 0, EP rank 0
+[1;36m(EngineCore_DP0 pid=1824828)[0;0m INFO 12-06 14:30:32 [gpu_model_runner.py:3259] Starting to load model /home/khan.mohammedah/models/Qwen2.5-7B-Instruct...
+[1;36m(EngineCore_DP0 pid=1824828)[0;0m INFO 12-06 14:30:39 [cuda.py:418] Valid backends: ['FLASH_ATTN', 'FLASHINFER', 'TRITON_ATTN', 'FLEX_ATTENTION']
+[1;36m(EngineCore_DP0 pid=1824828)[0;0m INFO 12-06 14:30:39 [cuda.py:427] Using FLASH_ATTN backend.
+[1;36m(EngineCore_DP0 pid=1824828)[0;0m Loading safetensors checkpoint shards:   0% Completed | 0/4 [00:00<?, ?it/s]
+[1;36m(EngineCore_DP0 pid=1824828)[0;0m Loading safetensors checkpoint shards:  25% Completed | 1/4 [05:46<17:19, 346.36s/it]
+[1;36m(EngineCore_DP0 pid=1824828)[0;0m Loading safetensors checkpoint shards:  50% Completed | 2/4 [11:52<11:56, 358.24s/it]
+[1;36m(EngineCore_DP0 pid=1824828)[0;0m Loading safetensors checkpoint shards:  75% Completed | 3/4 [17:24<05:46, 346.10s/it]
+[1;36m(EngineCore_DP0 pid=1824828)[0;0m Loading safetensors checkpoint shards: 100% Completed | 4/4 [21:56<00:00, 316.66s/it]
+[1;36m(EngineCore_DP0 pid=1824828)[0;0m Loading safetensors checkpoint shards: 100% Completed | 4/4 [21:56<00:00, 329.03s/it]
+[1;36m(EngineCore_DP0 pid=1824828)[0;0m 
+[1;36m(EngineCore_DP0 pid=1824828)[0;0m INFO 12-06 14:52:35 [default_loader.py:314] Loading weights took 1316.20 seconds
+[1;36m(EngineCore_DP0 pid=1824828)[0;0m INFO 12-06 14:52:36 [gpu_model_runner.py:3338] Model loading took 14.2488 GiB memory and 1323.346480 seconds
+[1;36m(EngineCore_DP0 pid=1824828)[0;0m INFO 12-06 14:53:16 [backends.py:631] Using cache directory: /scratch/khan.mohammedah/vllm-cache/torch_compile_cache/ceba6ea93c/rank_0_0/backbone for vLLM's torch.compile
+[1;36m(EngineCore_DP0 pid=1824828)[0;0m INFO 12-06 14:53:16 [backends.py:647] Dynamo bytecode transform time: 39.68 s
+[1;36m(EngineCore_DP0 pid=1824828)[0;0m INFO 12-06 14:53:19 [backends.py:210] Directly load the compiled graph(s) for dynamic shape from the cache, took 2.637 s
+[1;36m(EngineCore_DP0 pid=1824828)[0;0m INFO 12-06 14:53:20 [monitor.py:34] torch.compile takes 42.31 s in total
+[1;36m(EngineCore_DP0 pid=1824828)[0;0m INFO 12-06 14:53:23 [gpu_worker.py:359] Available KV cache memory: 105.78 GiB
+[1;36m(EngineCore_DP0 pid=1824828)[0;0m INFO 12-06 14:53:23 [kv_cache_utils.py:1229] GPU KV cache size: 1,980,688 tokens
+[1;36m(EngineCore_DP0 pid=1824828)[0;0m INFO 12-06 14:53:23 [kv_cache_utils.py:1234] Maximum concurrency for 32,768 tokens per request: 60.45x
+[1;36m(EngineCore_DP0 pid=1824828)[0;0m Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):   0%|          | 0/51 [00:00<?, ?it/s]Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):   6%|▌         | 3/51 [00:00<00:04, 10.36it/s]Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):  14%|█▎        | 7/51 [00:00<00:02, 19.13it/s]Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):  22%|██▏       | 11/51 [00:00<00:01, 24.51it/s]Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):  29%|██▉       | 15/51 [00:00<00:01, 27.79it/s]Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):  37%|███▋      | 19/51 [00:00<00:01, 30.26it/s]Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):  45%|████▌     | 23/51 [00:00<00:00, 32.15it/s]Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):  53%|█████▎    | 27/51 [00:00<00:00, 32.62it/s]Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):  61%|██████    | 31/51 [00:01<00:00, 32.87it/s]Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):  69%|██████▊   | 35/51 [00:01<00:00, 33.39it/s]Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):  76%|███████▋  | 39/51 [00:01<00:00, 32.72it/s]Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):  84%|████████▍ | 43/51 [00:01<00:00, 32.55it/s]Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):  92%|█████████▏| 47/51 [00:01<00:00, 33.54it/s]Capturing CUDA graphs (mixed prefill-decode, PIECEWISE): 100%|██████████| 51/51 [00:01<00:00, 34.03it/s]Capturing CUDA graphs (mixed prefill-decode, PIECEWISE): 100%|██████████| 51/51 [00:01<00:00, 30.20it/s]
+[1;36m(EngineCore_DP0 pid=1824828)[0;0m Capturing CUDA graphs (decode, FULL):   0%|          | 0/51 [00:00<?, ?it/s]Capturing CUDA graphs (decode, FULL):   2%|▏         | 1/51 [00:01<00:51,  1.03s/it]Capturing CUDA graphs (decode, FULL):  12%|█▏        | 6/51 [00:01<00:06,  6.87it/s]Capturing CUDA graphs (decode, FULL):  22%|██▏       | 11/51 [00:01<00:03, 13.18it/s]Capturing CUDA graphs (decode, FULL):  33%|███▎      | 17/51 [00:01<00:01, 20.98it/s]Capturing CUDA graphs (decode, FULL):  45%|████▌     | 23/51 [00:01<00:00, 28.59it/s]Capturing CUDA graphs (decode, FULL):  59%|█████▉    | 30/51 [00:01<00:00, 36.67it/s]Capturing CUDA graphs (decode, FULL):  71%|███████   | 36/51 [00:01<00:00, 42.11it/s]Capturing CUDA graphs (decode, FULL):  82%|████████▏ | 42/51 [00:01<00:00, 46.38it/s]Capturing CUDA graphs (decode, FULL):  96%|█████████▌| 49/51 [00:01<00:00, 50.80it/s]Capturing CUDA graphs (decode, FULL): 100%|██████████| 51/51 [00:01<00:00, 26.72it/s]
+[1;36m(EngineCore_DP0 pid=1824828)[0;0m INFO 12-06 14:53:28 [gpu_model_runner.py:4244] Graph capturing finished in 4 secs, took 0.93 GiB
+[1;36m(EngineCore_DP0 pid=1824828)[0;0m INFO 12-06 14:53:28 [core.py:250] init engine (profile, create kv cache, warmup model) took 51.74 seconds
+INFO 12-06 14:53:29 [llm.py:352] Supported tasks: ['generate']
+model loaded in 1413s
+INFO 12-06 14:53:29 [chat_utils.py:557] Detected the chat template content format to be 'string'. You can set `--chat-template-content-format` to override this.
+saved 1071 answers to /home/khan.mohammedah/answering/results/Qwen2.5-7B-Instruct/chunks_with_path_answers.json
+generating: 24s | answers cut off at the limit: 0 | 'could not find' answers: 126 | think tags: 0
