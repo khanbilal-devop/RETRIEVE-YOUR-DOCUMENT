@@ -22,6 +22,19 @@ fi
 MODEL_NAME=$(basename "$MODEL_PATH")   # for example Qwen3-32B
 export MODEL_PATH MODEL_NAME
 
+# The job asks for an H200 above. Check that this is one, and that PyTorch can really use it.
+# Some GPUs show up in nvidia-smi but are broken. Stopping now costs seconds, not the whole run.
+echo "node: $(hostname)"
+GPU_NAME=$(nvidia-smi --query-gpu=name --format=csv,noheader 2>/dev/null | head -n 1)
+case "$GPU_NAME" in
+  *H200*) ;;
+  *) echo "the GPU is not an H200 (found: '$GPU_NAME'). Stopping."; exit 1 ;;
+esac
+if ! ~/vllm-env/bin/python -c "import torch, sys; sys.exit(0 if torch.cuda.is_available() else 1)"; then
+  echo "PyTorch cannot use the GPU on $(hostname). Stopping."
+  exit 1
+fi
+
 # vLLM and Triton write cache files. Keep them out of the 75 GB home folder.
 mkdir -p /scratch/$USER/vllm-cache /scratch/$USER/triton-cache
 export VLLM_CACHE_ROOT=/scratch/$USER/vllm-cache
