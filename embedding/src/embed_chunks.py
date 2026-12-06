@@ -4,6 +4,7 @@ One script does the work for all three text versions ("variants"):
   plain      the chunk text only
   with_path  the heading path, then the chunk text
   enriched   the path, the text, then the summary, questions, keywords and related words
+  summary_questions   the summary, then the questions (no chunk text, no path)
 
 The small run_embedding.py in each sub-folder calls embed_variant() with its own variant.
 """
@@ -57,6 +58,14 @@ def make_text(chunk, variant):
             lines.append("Keywords: " + ", ".join(e["keywords"]))
         if e["related_words"]:
             lines.append("Related words: " + ", ".join(e["related_words"]))
+        return "\n".join(lines)
+
+    if variant == "summary_questions":
+        e = chunk["enrichment"]
+        lines = [e["summary"]]
+        # Add the questions only when the model gave some (41 chunks have none).
+        if e["questions"]:
+            lines.extend(e["questions"])     # one question per line
         return "\n".join(lines)
 
     raise ValueError("unknown variant: " + variant)
