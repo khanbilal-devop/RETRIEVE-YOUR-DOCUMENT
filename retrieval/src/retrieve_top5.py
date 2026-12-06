@@ -16,7 +16,7 @@ import chromadb
 
 from embedding.src.embed_chunks import load_model
 
-COLLECTION = "plain_chunks"      # which collection to search
+COLLECTION = "chunks_with_path"  # which collection to search
 TOP_K = 5                        # how many chunks to keep for each question
 CHROMA_HOST = "localhost"
 CHROMA_PORT = 8000
