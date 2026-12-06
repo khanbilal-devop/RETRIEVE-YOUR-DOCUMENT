@@ -7,3 +7,7 @@ pytest-cov>=7.0
 torch>=2.5
 sentence-transformers>=3.0
 chromadb>=1.0
+
+# For the keyword index in Qdrant (layer 5)
+qdrant-client>=1.15
+fastembed>=0.7
