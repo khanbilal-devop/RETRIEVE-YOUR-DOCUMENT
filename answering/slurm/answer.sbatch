@@ -35,6 +35,20 @@ if ! ~/vllm-env/bin/python -c "import torch, sys; sys.exit(0 if torch.cuda.is_av
   exit 1
 fi
 
+# Wait for the real input file. A placeholder (a tiny file) stands in until it is uploaded.
+# Check every 30 seconds, and give up after 90 minutes. The real file is over 1 MB.
+INPUT_PATH=${INPUT_FILE:-$HOME/answering/input/plain_chunks_top5.json}
+waited=0
+while [ ! -f "$INPUT_PATH" ] || [ "$(stat -c %s "$INPUT_PATH")" -lt 1000000 ]; do
+  if [ "$waited" -ge 5400 ]; then
+    echo "the real input file never arrived: $INPUT_PATH. Stopping."
+    exit 1
+  fi
+  sleep 30
+  waited=$((waited + 30))
+done
+echo "input file ready after ${waited}s: $INPUT_PATH"
+
 # vLLM and Triton write cache files. Keep them out of the 75 GB home folder.
 mkdir -p /scratch/$USER/vllm-cache /scratch/$USER/triton-cache
 export VLLM_CACHE_ROOT=/scratch/$USER/vllm-cache
