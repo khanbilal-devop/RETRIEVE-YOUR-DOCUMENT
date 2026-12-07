@@ -16,12 +16,16 @@ import chromadb
 
 from embedding.src.embed_chunks import load_model
 
-COLLECTION = "chunks_with_path"  # which collection to search
+COLLECTION = "plain_chunks"      # which collection to search
+NAME = COLLECTION + "_filtered"  # name of this run (the old unfiltered file stays as it is)
 TOP_K = 5                        # how many chunks to keep for each question
 CHROMA_HOST = "localhost"
 CHROMA_PORT = 8000
 QUESTIONS_FILE = Path("data/dataset/datasets/Dataset categories - queries_01122025.csv")
-OUT_FILE = Path("data/retrieval") / (COLLECTION + "_top5.json")
+OUT_FILE = Path("data/retrieval/company_filter") / (NAME + "_top5.json")
+
+# The question file and the chunks spell one company differently.
+CHUNK_COMPANY = {"Cloudway 24": "CloudWay-24"}
 
 
 def read_questions():
@@ -52,30 +56,36 @@ def main():
     model = load_model()
     vectors = model.encode([q["question"] for q in questions], batch_size=32, normalize_embeddings=True)
 
-    # Ask Chroma for the closest chunks. The result holds one list per question.
+    # Ask Chroma for the closest chunks, one question at a time, so each question gets its own
+    # company filter. Chroma only compares the question with chunks of that company.
     client = chromadb.HttpClient(host=CHROMA_HOST, port=CHROMA_PORT)
     collection = client.get_collection(COLLECTION, embedding_function=None)
-    result = collection.query(query_embeddings=vectors.tolist(), n_results=TOP_K,
-                              include=["documents", "metadatas", "distances"])
+    results = []
+    for i, item in enumerate(questions):
+        company = CHUNK_COMPANY.get(item["company"], item["company"])   # the name as the chunks have it
+        results.append(collection.query(query_embeddings=[vectors[i].tolist()], n_results=TOP_K,
+                                        where={"company": company},      # only this company's chunks
+                                        include=["documents", "metadatas", "distances"]))
 
     for i, item in enumerate(questions):
+        result = results[i]          # holds only this question, so its lists are at [0]
         item["retrieved"] = []
         for rank in range(TOP_K):
-            meta = result["metadatas"][i][rank]
+            meta = result["metadatas"][0][rank]
             item["retrieved"].append({
                 "rank": rank + 1,
-                "chunk_id": result["ids"][i][rank],
-                "distance": round(result["distances"][i][rank], 4),
+                "chunk_id": result["ids"][0][rank],
+                "distance": round(result["distances"][0][rank], 4),
                 "company": meta["company"],
                 "doc_key": meta["doc_key"],
                 "path": meta["path"],
                 "first_line": meta["first_line"],
                 "last_line": meta["last_line"],
-                "text": result["documents"][i][rank],
+                "text": result["documents"][0][rank],
             })
 
     OUT_FILE.parent.mkdir(parents=True, exist_ok=True)
-    OUT_FILE.write_text(json.dumps({"collection": COLLECTION, "top_k": TOP_K, "questions": questions},
+    OUT_FILE.write_text(json.dumps({"collection": NAME, "top_k": TOP_K, "questions": questions},
                                    indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
     print("saved", len(questions), "questions to", OUT_FILE)
 
