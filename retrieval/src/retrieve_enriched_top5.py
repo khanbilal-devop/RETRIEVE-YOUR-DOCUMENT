@@ -15,7 +15,7 @@ import json
 from pathlib import Path
 
 from qdrant_client import QdrantClient
-from qdrant_client.models import SparseVector
+from qdrant_client.models import FieldCondition, Filter, MatchValue, SparseVector
 
 from embedding.src.embed_chunks import load_model
 from embedding.src.load_qdrant import COLLECTION, QDRANT_URL, load_bm25_model
@@ -28,10 +28,14 @@ INDEXES = ["text", "summary_questions", "keywords"]
 OUT_FILE = Path("data/retrieval/no_company_filter") / (COLLECTION + "_top5.json")
 
 
-def search(client, index, query):
-    """Ask one index for its top chunks. Returns a list of Qdrant points, best first."""
+def search(client, index, query, company=None):
+    """Ask one index for its top chunks. Returns a list of Qdrant points, best first.
+    If a company is given, only the chunks of that company are compared with the question."""
+    only_company = None
+    if company is not None:
+        only_company = Filter(must=[FieldCondition(key="company", match=MatchValue(value=company))])
     result = client.query_points(collection_name=COLLECTION, query=query, using=index,
-                                 limit=LIST_SIZE, with_payload=True)
+                                 query_filter=only_company, limit=LIST_SIZE, with_payload=True)
     return result.points
 
 

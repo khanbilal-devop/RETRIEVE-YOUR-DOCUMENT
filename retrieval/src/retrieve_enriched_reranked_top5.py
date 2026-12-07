@@ -1,6 +1,6 @@
 """Rerank the top 50 chunks of every question and keep the best 5.
 
-Reads data/retrieval/no_company_filter/enriched_chunks_top50.json (made by retrieve_enriched_top50.py).
+Reads data/retrieval/company_filter/enriched_chunks_filtered_top50.json (made by retrieve_enriched_top50.py).
 The reranker reads the question together with one chunk and gives a relevance score.
 No Qdrant and no embedding model are needed here, only the reranker.
 
@@ -21,10 +21,10 @@ from config.src.config import load_config, path_setting
 from config.src.constants import MODELS_DIR
 
 RERANKER_NAME = "BAAI/bge-reranker-v2-m3"
-IN_FILE = Path("data/retrieval/no_company_filter/enriched_chunks_top50.json")
-NAME = "enriched_chunks_reranked"
-OUT_FILE = Path("data/retrieval/no_company_filter") / (NAME + "_top5.json")
-PARTIAL_FILE = Path("data/retrieval/no_company_filter") / (NAME + "_top5.partial.json")
+IN_FILE = Path("data/retrieval/company_filter/enriched_chunks_filtered_top50.json")
+NAME = "enriched_chunks_filtered_reranked"
+OUT_FILE = Path("data/retrieval/company_filter") / (NAME + "_top5.json")
+PARTIAL_FILE = Path("data/retrieval/company_filter") / (NAME + "_top5.partial.json")
 TOP_K = 5            # how many chunks to keep for each question
 BATCH_SIZE = 16      # how many pairs the reranker reads at the same time
 MAX_LENGTH = 2048    # longest question + chunk the reranker reads (tokens)
