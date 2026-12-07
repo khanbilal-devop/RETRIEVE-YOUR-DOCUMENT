@@ -19,7 +19,7 @@ from retrieval.src.retrieve_enriched_top5 import merge_with_rrf, search
 from retrieval.src.retrieve_top5 import read_questions
 
 TOP_K = 50           # how many chunks to keep for each question
-OUT_FILE = Path("data/retrieval") / (COLLECTION + "_top50.json")
+OUT_FILE = Path("data/retrieval/no_company_filter") / (COLLECTION + "_top50.json")
 
 
 def main():

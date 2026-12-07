@@ -25,7 +25,7 @@ TOP_K = 5            # how many chunks to keep for each question
 LIST_SIZE = 100      # how many chunks each search keeps before the merge
 RRF_K = 60           # the usual RRF constant
 INDEXES = ["text", "summary_questions", "keywords"]
-OUT_FILE = Path("data/retrieval") / (COLLECTION + "_top5.json")
+OUT_FILE = Path("data/retrieval/no_company_filter") / (COLLECTION + "_top5.json")
 
 
 def search(client, index, query):
