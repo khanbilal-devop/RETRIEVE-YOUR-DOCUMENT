@@ -17,31 +17,37 @@ from pathlib import Path
 import numpy as np
 
 from config.src.config import load_config, path_setting
-from config.src.constants import CHUNKS_DIR, ENRICHED_CHUNKS_DIR, MODELS_DIR
+from config.src.constants import ENRICHED_CHUNKS_DIR, MODELS_DIR
 
 MODEL_NAME = "BAAI/bge-m3"
 BATCH_SIZE = 16   # how many chunks the model reads at the same time
 
 
 def read_chunks(limit, source=None):
-    """Read all chunks, in the same order every time.
+    """Read all chunks of one source, in the same order every time.
 
-    With no source: the Markdown chunks from data/enriched_chunks. The enriched files hold the
-    original chunk fields plus the "enrichment" block, so all variants can be built from them.
-    With a source (docx, pdf/pymupdf or pdf/docling): that source's chunks from data/chunks.
-    They have no enrichment, which is fine for plain and with_path.
+    The chunks come from data/enriched_chunks. The enriched files hold the original chunk fields
+    plus the "enrichment" block, so every variant can be built from them. (They hold the same
+    chunks, in the same order, as data/chunks.)
+    source = md, docx, pdf/pymupdf or pdf/docling (None = md).
     limit = how many chunks to keep (None = all).
     """
-    if source is None:
-        folder, pattern = path_setting(load_config(), ENRICHED_CHUNKS_DIR), "*/md/*.json"
-    else:
-        folder, pattern = path_setting(load_config(), CHUNKS_DIR), f"*/{source}/*.json"
+    folder = path_setting(load_config(), ENRICHED_CHUNKS_DIR)
+    pattern = f"*/{source or 'md'}/*.json"
     chunks = []
     for file in sorted(folder.glob(pattern)):                # sorted = same order every run
         chunks.extend(json.loads(file.read_text(encoding="utf-8")))
     if limit:
         chunks = chunks[:limit]
     return chunks
+
+
+def where_key(chunk):
+    """What a location counts in: "line" for Markdown, "page" for PDF, "position" for DOCX."""
+    for key in ("line", "page", "position"):
+        if key in chunk["locations"][0]:
+            return key
+    raise ValueError("a location with no line, page or position: " + chunk["id"])
 
 
 def make_text(chunk, variant):

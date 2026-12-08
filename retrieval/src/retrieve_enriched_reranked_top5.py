@@ -1,17 +1,20 @@
 """Rerank the top 50 chunks of every question and keep the best 5.
 
-Reads data/retrieval/company_filter/enriched_chunks_filtered_top50.json (made by retrieve_enriched_top50.py).
+Reads data/retrieval/company_filter/<collection>_filtered_top50.json (made by retrieve_enriched_top50.py)
+and writes <collection>_filtered_reranked_top5.json next to it.
 The reranker reads the question together with one chunk and gives a relevance score.
 No Qdrant and no embedding model are needed here, only the reranker.
 
 It saves its work every 50 questions. If you stop it, run it again and it continues.
 
 Run from the project root:
-    .venv/bin/python -m retrieval.src.retrieve_enriched_reranked_top5
+    .venv/bin/python -m retrieval.src.retrieve_enriched_reranked_top5                          (enriched_chunks)
+    .venv/bin/python -m retrieval.src.retrieve_enriched_reranked_top5 enriched_chunks_docling  (another collection)
 """
 
 import json
 import os
+import sys
 from pathlib import Path
 
 import torch
@@ -21,15 +24,22 @@ from config.src.config import load_config, path_setting
 from config.src.constants import MODELS_DIR
 
 RERANKER_NAME = "BAAI/bge-reranker-v2-m3"
-IN_FILE = Path("data/retrieval/company_filter/enriched_chunks_filtered_top50.json")
-NAME = "enriched_chunks_filtered_reranked"
-OUT_FILE = Path("data/retrieval/company_filter") / (NAME + "_top5.json")
-PARTIAL_FILE = Path("data/retrieval/company_filter") / (NAME + "_top5.partial.json")
+COLLECTION = "enriched_chunks"   # the Markdown collection, unless another is named on the command line
+FOLDER = Path("data/retrieval/company_filter")
 TOP_K = 5            # how many chunks to keep for each question
 BATCH_SIZE = 16      # how many pairs the reranker reads at the same time
 MAX_LENGTH = 2048    # longest question + chunk the reranker reads (tokens)
 PAD_TO = 64          # pad every batch to a multiple of this, so the GPU sees only a few shapes
 SAVE_EVERY = 50      # save the work so far after this many questions
+
+
+def file_names(collection):
+    """The files of one run: the top 50 it reads, its name, the top 5 it writes, and the partial file."""
+    name = collection + "_filtered_reranked"
+    in_file = FOLDER / (collection + "_filtered_top50.json")
+    out_file = FOLDER / (name + "_top5.json")
+    partial_file = FOLDER / (name + "_top5.partial.json")
+    return in_file, name, out_file, partial_file
 
 
 def load_reranker():
@@ -69,14 +79,16 @@ def score_pairs(tokenizer, model, device, question, texts):
     return scores
 
 
-def main():
-    data = json.loads(IN_FILE.read_text(encoding="utf-8"))
+def main(collection=COLLECTION):
+    in_file, name, out_file, partial_file = file_names(collection)
+    data = json.loads(in_file.read_text(encoding="utf-8"))
     questions = data["questions"]
+    print("reading", in_file)
 
     # Continue from an earlier run if there is a partial file.
     done = {}
-    if PARTIAL_FILE.exists():
-        done = json.loads(PARTIAL_FILE.read_text(encoding="utf-8"))
+    if partial_file.exists():
+        done = json.loads(partial_file.read_text(encoding="utf-8"))
         print("continuing:", len(done), "questions already done")
 
     tokenizer, model, device = load_reranker()
@@ -102,17 +114,17 @@ def main():
         done[item["id"]] = best
 
         if (count + 1) % SAVE_EVERY == 0:
-            PARTIAL_FILE.write_text(json.dumps(done, ensure_ascii=False), encoding="utf-8")
+            partial_file.write_text(json.dumps(done, ensure_ascii=False), encoding="utf-8")
 
     # Write the final file in the original question order.
     for item in questions:
         item["retrieved"] = done[item["id"]]
-    OUT_FILE.write_text(json.dumps({"collection": NAME, "top_k": TOP_K, "questions": questions},
+    out_file.write_text(json.dumps({"collection": name, "top_k": TOP_K, "questions": questions},
                                    indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
-    if PARTIAL_FILE.exists():
-        PARTIAL_FILE.unlink()
-    print("saved", len(questions), "questions to", OUT_FILE)
+    if partial_file.exists():
+        partial_file.unlink()
+    print("saved", len(questions), "questions to", out_file)
 
 
 if __name__ == "__main__":
-    main()
+    main(sys.argv[1] if len(sys.argv) > 1 else COLLECTION)

@@ -28,13 +28,14 @@ INDEXES = ["text", "summary_questions", "keywords"]
 OUT_FILE = Path("data/retrieval/no_company_filter") / (COLLECTION + "_top5.json")
 
 
-def search(client, index, query, company=None):
+def search(client, index, query, company=None, collection=COLLECTION):
     """Ask one index for its top chunks. Returns a list of Qdrant points, best first.
-    If a company is given, only the chunks of that company are compared with the question."""
+    If a company is given, only the chunks of that company are compared with the question.
+    collection = which Qdrant collection to search (the Markdown one unless another is given)."""
     only_company = None
     if company is not None:
         only_company = Filter(must=[FieldCondition(key="company", match=MatchValue(value=company))])
-    result = client.query_points(collection_name=COLLECTION, query=query, using=index,
+    result = client.query_points(collection_name=collection, query=query, using=index,
                                  query_filter=only_company, limit=LIST_SIZE, with_payload=True)
     return result.points
 

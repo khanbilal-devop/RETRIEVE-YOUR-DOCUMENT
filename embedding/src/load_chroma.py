@@ -16,19 +16,11 @@ from pathlib import Path
 import chromadb
 import numpy as np
 
-from embedding.src.embed_chunks import read_chunks
+from embedding.src.embed_chunks import read_chunks, where_key
 
 CHROMA_HOST = "localhost"
 CHROMA_PORT = 8000
 BATCH_SIZE = 500   # how many records are sent to the server at a time
-
-
-def where_key(chunk):
-    """What a location counts in: "line" for Markdown, "page" for PDF, "position" for DOCX."""
-    for key in ("line", "page", "position"):
-        if key in chunk["locations"][0]:
-            return key
-    raise ValueError("a location with no line, page or position: " + chunk["id"])
 
 
 def make_metadata(chunk):

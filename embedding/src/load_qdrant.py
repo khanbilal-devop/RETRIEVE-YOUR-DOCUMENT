@@ -1,10 +1,13 @@
-"""Load the enriched chunks into one collection of the running Qdrant server.
+"""Load the enriched chunks of one source into one collection of the running Qdrant server.
 
 One record per chunk. Each record has:
-  vector "text"               the plain chunk vector (embedding/plain_chunk)
-  vector "summary_questions"  the summary + questions vector (embedding/enriched_chunk/summary_questions)
+  vector "text"               the plain chunk vector (embedding/plain_chunk for Markdown)
+  vector "summary_questions"  the summary + questions vector (embedding/enriched_chunk/summary_questions for Markdown)
   sparse vector "keywords"    word counts of the keywords and related words (BM25)
   payload                     the original chunk text and its simple fields
+
+The Markdown chunks go to the collection "enriched_chunks". The other sources get their own
+collection (see embedding/formats/run_enriched.py).
 
 Start the server first:  docker start qdrant
 """
@@ -21,10 +24,10 @@ from qdrant_client.models import (
 
 from config.src.config import load_config, path_setting
 from config.src.constants import MODELS_DIR
-from embedding.src.embed_chunks import read_chunks
+from embedding.src.embed_chunks import read_chunks, where_key
 
 QDRANT_URL = "http://localhost:6333"
-COLLECTION = "enriched_chunks"
+COLLECTION = "enriched_chunks"   # the Markdown collection (the other sources add _docx, _pymupdf, _docling)
 BATCH_SIZE = 200   # how many records are sent at a time
 
 
@@ -42,18 +45,22 @@ def make_keyword_text(chunk):
 
 def make_payload(chunk):
     """What we store next to the vectors. 'text' is the original chunk text the model will read."""
-    lines = [location["line"] for location in chunk["locations"]]
-    return {
+    key = where_key(chunk)                                   # line (Markdown), page (PDF) or position (DOCX)
+    places = [location[key] for location in chunk["locations"]]
+    payload = {
         "chunk_id": chunk["id"],
         "text": chunk["text"],
         "company": chunk["company"],
         "path": chunk["path"],
         "doc_key": chunk["doc_key"],
         "format": chunk["format"],
-        "first_line": min(lines),
-        "last_line": max(lines),
+        "first_" + key: min(places),                         # first_line, first_page or first_position
+        "last_" + key: max(places),
         "locations": chunk["locations"],
     }
+    if chunk.get("parser"):
+        payload["parser"] = chunk["parser"]                  # pymupdf or docling, for a PDF
+    return payload
 
 
 def load_bm25_model():
@@ -63,8 +70,9 @@ def load_bm25_model():
     return SparseTextEmbedding("Qdrant/bm25", cache_dir=str(cache))
 
 
-def load_enriched(text_folder, summary_folder):
-    """Create the collection (fresh) and fill it."""
+def load_enriched(text_folder, summary_folder, collection=COLLECTION, source=None):
+    """Create the collection (fresh) and fill it.
+    source = which chunks the vectors belong to (None = the Markdown ones, see read_chunks)."""
     text_folder = Path(text_folder)
     summary_folder = Path(summary_folder)
 
@@ -77,7 +85,7 @@ def load_enriched(text_folder, summary_folder):
     summary_vectors = np.load(summary_folder / "vectors.npy")
 
     chunks = {}
-    for chunk in read_chunks(None):
+    for chunk in read_chunks(None, source):
         chunks[chunk["id"]] = chunk
     missing = [i for i in ids if i not in chunks]
     if missing:
@@ -93,13 +101,13 @@ def load_enriched(text_folder, summary_folder):
     client = QdrantClient(url=QDRANT_URL)
 
     # Start clean, so a second run does not double the data.
-    if client.collection_exists(COLLECTION):
-        client.delete_collection(COLLECTION)
-        print("deleted the old collection:", COLLECTION)
+    if client.collection_exists(collection):
+        client.delete_collection(collection)
+        print("deleted the old collection:", collection)
 
     # Two normal vectors (cosine) and one keyword vector. IDF = rare words count more (BM25).
     client.create_collection(
-        collection_name=COLLECTION,
+        collection_name=collection,
         vectors_config={
             "text": VectorParams(size=text_vectors.shape[1], distance=Distance.COSINE),
             "summary_questions": VectorParams(size=summary_vectors.shape[1], distance=Distance.COSINE),
@@ -122,24 +130,24 @@ def load_enriched(text_folder, summary_folder):
                 },
                 payload=make_payload(chunks[ids[n]]),
             ))
-        client.upsert(collection_name=COLLECTION, points=points)
+        client.upsert(collection_name=collection, points=points)
         print("added", end, "of", len(ids))
 
     # Check 1: the server holds as many records as we sent.
-    count = client.count(collection_name=COLLECTION).count
+    count = client.count(collection_name=collection).count
     print("records in the collection:", count)
     if count != len(ids):
         raise SystemExit("The count does not match. Something went wrong.")
 
     # Check 2: ask with the first text vector. The closest record must be the first chunk itself.
-    answer = client.query_points(collection_name=COLLECTION, query=text_vectors[0].tolist(),
+    answer = client.query_points(collection_name=collection, query=text_vectors[0].tolist(),
                                  using="text", limit=1, with_payload=True)
     first = answer.points[0].payload["chunk_id"]
     print("self-check (text vector):", "ok" if first == ids[0] else "FAILED")
 
     # Check 3: a keyword question. Show what the keyword index finds.
     question = list(bm25.query_embed("AI chatbot Zia"))[0]
-    answer = client.query_points(collection_name=COLLECTION,
+    answer = client.query_points(collection_name=collection,
                                  query=SparseVector(indices=question.indices.tolist(), values=question.values.tolist()),
                                  using="keywords", limit=3, with_payload=True)
     print("keyword check, 'AI chatbot Zia':")
