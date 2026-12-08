@@ -17,21 +17,27 @@ from pathlib import Path
 import numpy as np
 
 from config.src.config import load_config, path_setting
-from config.src.constants import ENRICHED_CHUNKS_DIR, MODELS_DIR
+from config.src.constants import CHUNKS_DIR, ENRICHED_CHUNKS_DIR, MODELS_DIR
 
 MODEL_NAME = "BAAI/bge-m3"
 BATCH_SIZE = 16   # how many chunks the model reads at the same time
 
 
-def read_chunks(limit):
-    """Read all chunks from data/enriched_chunks, in the same order every time.
+def read_chunks(limit, source=None):
+    """Read all chunks, in the same order every time.
 
-    The enriched files hold the original chunk fields plus the "enrichment" block, so all
-    three variants can be built from them. limit = how many chunks to keep (None = all).
+    With no source: the Markdown chunks from data/enriched_chunks. The enriched files hold the
+    original chunk fields plus the "enrichment" block, so all variants can be built from them.
+    With a source (docx, pdf/pymupdf or pdf/docling): that source's chunks from data/chunks.
+    They have no enrichment, which is fine for plain and with_path.
+    limit = how many chunks to keep (None = all).
     """
-    folder = path_setting(load_config(), ENRICHED_CHUNKS_DIR)
+    if source is None:
+        folder, pattern = path_setting(load_config(), ENRICHED_CHUNKS_DIR), "*/md/*.json"
+    else:
+        folder, pattern = path_setting(load_config(), CHUNKS_DIR), f"*/{source}/*.json"
     chunks = []
-    for file in sorted(folder.glob("*/md/*.json")):          # sorted = same order every run
+    for file in sorted(folder.glob(pattern)):                # sorted = same order every run
         chunks.extend(json.loads(file.read_text(encoding="utf-8")))
     if limit:
         chunks = chunks[:limit]
@@ -85,15 +91,18 @@ def load_model():
     return SentenceTransformer(MODEL_NAME, device=device)
 
 
-def embed_variant(variant, output_folder, limit=None):
-    """Embed all chunks for one variant and save the result in output_folder."""
+def embed_variant(variant, output_folder, limit=None, source=None, model=None):
+    """Embed all chunks for one variant and save the result in output_folder.
+    source = which chunks (None = the Markdown ones, see read_chunks). model = an already loaded
+    model, so several runs in a row load it only once."""
     start = time.time()
-    chunks = read_chunks(limit)
+    chunks = read_chunks(limit, source)
     ids = [chunk["id"] for chunk in chunks]
     texts = [make_text(chunk, variant) for chunk in chunks]
-    print("variant:", variant, "| chunks:", len(texts))
+    print("variant:", variant, "| source:", source or "md", "| chunks:", len(texts))
 
-    model = load_model()
+    if model is None:
+        model = load_model()
 
     # Count the tokens of every text. If one is longer than the model can read, stop.
     token_lists = model.tokenizer(texts)["input_ids"]
@@ -112,6 +121,7 @@ def embed_variant(variant, output_folder, limit=None):
     (output_folder / "ids.json").write_text(json.dumps(ids, indent=2) + "\n", encoding="utf-8")
     info = {
         "variant": variant,
+        "source": source or "md",
         "model": MODEL_NAME,
         "chunks": len(ids),
         "vector_size": int(vectors.shape[1]),

@@ -23,22 +23,35 @@ CHROMA_PORT = 8000
 BATCH_SIZE = 500   # how many records are sent to the server at a time
 
 
+def where_key(chunk):
+    """What a location counts in: "line" for Markdown, "page" for PDF, "position" for DOCX."""
+    for key in ("line", "page", "position"):
+        if key in chunk["locations"][0]:
+            return key
+    raise ValueError("a location with no line, page or position: " + chunk["id"])
+
+
 def make_metadata(chunk):
     """The simple fields of a chunk. Chroma accepts only text, numbers and true/false here."""
-    lines = [location["line"] for location in chunk["locations"]]
-    return {
+    key = where_key(chunk)
+    places = [location[key] for location in chunk["locations"]]
+    metadata = {
         "company": chunk["company"],
         "path": chunk["path"],
         "doc_key": " | ".join(chunk["doc_key"]),                       # a list, joined into text
         "format": chunk["format"],
-        "first_line": min(lines),
-        "last_line": max(lines),
+        "first_" + key: min(places),                                   # first_line, first_page or first_position
+        "last_" + key: max(places),
         "locations": json.dumps(chunk["locations"], ensure_ascii=False),   # the full list, as text
     }
+    if chunk.get("parser"):
+        metadata["parser"] = chunk["parser"]                           # pymupdf or docling, for a PDF
+    return metadata
 
 
-def load_variant(vector_folder, collection_name, host=CHROMA_HOST, port=CHROMA_PORT):
-    """Create the collection (fresh) and fill it with the vectors saved in vector_folder."""
+def load_variant(vector_folder, collection_name, host=CHROMA_HOST, port=CHROMA_PORT, source=None):
+    """Create the collection (fresh) and fill it with the vectors saved in vector_folder.
+    source = which chunks the vectors belong to (None = the Markdown ones, see read_chunks)."""
     vector_folder = Path(vector_folder)
     vectors = np.load(vector_folder / "vectors.npy")
     ids = json.loads((vector_folder / "ids.json").read_text(encoding="utf-8"))
@@ -47,7 +60,7 @@ def load_variant(vector_folder, collection_name, host=CHROMA_HOST, port=CHROMA_P
 
     # Find every chunk by its id, so we can give each vector its text and metadata.
     chunks = {}
-    for chunk in read_chunks(None):
+    for chunk in read_chunks(None, source):
         chunks[chunk["id"]] = chunk
     missing = [chunk_id for chunk_id in ids if chunk_id not in chunks]
     if missing:
