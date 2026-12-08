@@ -102,19 +102,18 @@ def detect(tmp_path, name, data=None, zip_member=None):
 def test_each_supported_format(tmp_path):
     assert detect(tmp_path, "a.pdf", PDF) == "pdf"
     assert detect(tmp_path, "a.docx", zip_member="word/document.xml") == "docx"
-    assert detect(tmp_path, "a.pptx", zip_member="ppt/presentation.xml") == "pptx"
-    assert detect(tmp_path, "a.html", HTML_FRAGMENT) == "html"
-    assert detect(tmp_path, "b.html", HTML_DOCUMENT) == "html"
     assert detect(tmp_path, "a.md", MD) == "md"
 
 
-def test_html_after_bom_and_blank_space(tmp_path):
-    assert detect(tmp_path, "bom.html", b"\xef\xbb\xbf\n  <p>text</p>") == "html"
+def test_pptx_and_html_are_not_supported(tmp_path):
+    assert detect(tmp_path, "a.pptx", zip_member="ppt/presentation.xml") is None
+    assert detect(tmp_path, "a.html", HTML_FRAGMENT) is None
+    assert detect(tmp_path, "b.html", HTML_DOCUMENT) is None
 
 
 def test_format_comes_from_content_not_extension(tmp_path):
     assert detect(tmp_path, "misnamed.txt", PDF) == "pdf"
-    assert detect(tmp_path, "misnamed.md", HTML_FRAGMENT) == "html"
+    assert detect(tmp_path, "misnamed.md", HTML_FRAGMENT) == "md"   # text with an .md extension counts as markdown
 
 
 def test_markdown_that_mentions_a_tag_stays_markdown(tmp_path):
@@ -139,19 +138,29 @@ def test_each_format_gets_its_own_registry_file(folders):
     data, out = folders
     put(data / "Acme/pdf/Guide.pdf", PDF)
     put_zip(data / "Acme/docx/Guide.docx", "word/document.xml")
-    put_zip(data / "Acme/pptx/Guide.pptx", "ppt/presentation.xml")
-    put(data / "Acme/html/Guide.html", HTML_FRAGMENT)
     put(data / "Acme/md/Guide.md", MD)
 
     result = ingest(data, out)
 
-    assert result.registered == 5
+    assert result.registered == 3
     assert result.rejected == []
     names = sorted(p.name for p in (out / "Acme").iterdir())
     assert names == sorted(list(FORMATS) + ["rejected.jsonl"])
     for fmt in FORMATS:
         (record,) = read_jsonl(out / "Acme" / fmt / "registry.jsonl")
         assert record["doc_key"] == ["guide"]
+
+
+def test_pptx_and_html_files_are_rejected_as_unsupported(folders):
+    data, out = folders
+    put_zip(data / "Acme/pptx/Guide.pptx", "ppt/presentation.xml")
+    put(data / "Acme/html/Guide.html", HTML_FRAGMENT)
+
+    result = ingest(data, out)
+
+    assert result.registered == 0
+    reasons = {r["path"]: r["reason"] for r in read_jsonl(out / "Acme/rejected.jsonl")}
+    assert reasons == {"Acme/pptx/Guide.pptx": "unsupported type", "Acme/html/Guide.html": "unsupported type"}
 
 
 def test_record_has_hash_key_and_relative_path(folders):

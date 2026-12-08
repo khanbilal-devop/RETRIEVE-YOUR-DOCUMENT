@@ -23,18 +23,13 @@ import zipfile
 from dataclasses import dataclass
 from pathlib import Path
 
-FORMATS = ("pdf", "docx", "pptx", "html", "md")
+# The formats this project uses. A file of any other type (pptx, html, ...) is logged as unsupported.
+FORMATS = ("pdf", "docx", "md")
 
 _SYSTEM_NAMES = {".ds_store", "thumbs.db", "desktop.ini"}
 _KNOWN_EXTENSIONS = (".pdf", ".docx", ".pptx", ".html", ".htm", ".md", ".markdown")
 _ESCAPE = re.compile(r"#U([0-9A-Fa-f]{4})")
 _SUFFIX = re.compile(r"_\d+$")
-# The dataset's HTML files are fragments (they start "<h1 ...>" with no <html> or
-# <body>), so HTML is recognized by a tag at the very start of the file.
-_HTML_START = re.compile(
-    rb"^(?:\xef\xbb\xbf)?\s*<\s*(?:!doctype|html|head|body|h[1-6]|p|div|ul|ol|table|section|article|span|a|br|hr)\b",
-    re.IGNORECASE,
-)
 _SNIFF_BYTES = 8192
 
 
@@ -79,9 +74,9 @@ def is_system_file(name: str) -> bool:
 def detect_format(path: Path) -> str | None:
     """Return the file's format judged from its content, or None if unsupported.
 
-    PDF and the zip-based Office formats have signatures and HTML starts with a
-    tag. Markdown has no signature, so plain text counts as markdown only when
-    the extension is ``.md``.
+    PDF and DOCX have signatures. Markdown has no signature, so plain text counts
+    as markdown only when the extension is ``.md``. Other formats (pptx, html)
+    are not supported and return None.
     """
     with open(path, "rb") as handle:
         head = handle.read(_SNIFF_BYTES)
@@ -95,11 +90,7 @@ def detect_format(path: Path) -> str | None:
             return None
         if "word/document.xml" in names:
             return "docx"
-        if "ppt/presentation.xml" in names:
-            return "pptx"
         return None
-    if _HTML_START.match(head):
-        return "html"
     if path.suffix.lower() == ".md" and b"\x00" not in head:
         return "md"
     return None
