@@ -1,0 +1,4724 @@
+{
+ "answer_sets": [
+  "docx/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_docx_filtered",
+  "docx/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_docx_filtered",
+  "docx/Qwen2.5-32B-Instruct/plain_chunks_docx_filtered",
+  "docx/Qwen2.5-32B-Instruct/chunks_with_path_docx_filtered",
+  "pdf_pymupdf/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_pymupdf_filtered",
+  "pdf_pymupdf/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_pymupdf_filtered",
+  "pdf_pymupdf/Qwen2.5-32B-Instruct/plain_chunks_pymupdf_filtered",
+  "pdf_pymupdf/Qwen2.5-32B-Instruct/chunks_with_path_pymupdf_filtered",
+  "pdf_docling/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_docling_filtered",
+  "pdf_docling/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_docling_filtered",
+  "pdf_docling/Qwen2.5-32B-Instruct/plain_chunks_docling_filtered",
+  "pdf_docling/Qwen2.5-32B-Instruct/chunks_with_path_docling_filtered"
+ ],
+ "questions": {
+  "q0013": {
+   "company": "ZX Bank",
+   "type": "Descriptive",
+   "question": "What are the different ways to apply for a cheque book at ZX Bank?",
+   "facts": 1,
+   "answers": {
+    "a1": [
+     "pdf_docling/Qwen2.5-32B-Instruct/plain_chunks_docling_filtered"
+    ],
+    "a2": [
+     "pdf_pymupdf/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_pymupdf_filtered",
+     "pdf_docling/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_docling_filtered"
+    ],
+    "a3": [
+     "pdf_pymupdf/Qwen2.5-32B-Instruct/plain_chunks_pymupdf_filtered"
+    ],
+    "a4": [
+     "pdf_pymupdf/Qwen2.5-32B-Instruct/chunks_with_path_pymupdf_filtered",
+     "pdf_docling/Qwen2.5-32B-Instruct/chunks_with_path_docling_filtered"
+    ],
+    "a7": [
+     "pdf_pymupdf/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_pymupdf_filtered",
+     "pdf_docling/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_docling_filtered"
+    ]
+   },
+   "no_answer": [],
+   "cut_off": [],
+   "same_as_earlier": [
+    {
+     "round": 1,
+     "aid": "a6",
+     "sets": [
+      "docx/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_docx_filtered"
+     ]
+    },
+    {
+     "round": 1,
+     "aid": "a3",
+     "sets": [
+      "docx/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_docx_filtered"
+     ]
+    },
+    {
+     "round": 1,
+     "aid": "a8",
+     "sets": [
+      "docx/Qwen2.5-32B-Instruct/plain_chunks_docx_filtered"
+     ]
+    },
+    {
+     "round": 1,
+     "aid": "a1",
+     "sets": [
+      "docx/Qwen2.5-32B-Instruct/chunks_with_path_docx_filtered"
+     ]
+    }
+   ],
+   "anchors": {
+    "a5": "a5",
+    "a6": "a9"
+   }
+  },
+  "q0027": {
+   "company": "ZX Bank",
+   "type": "Temporal",
+   "question": "How many branches does ZX Bank have in Central Bangalore?",
+   "facts": 1,
+   "answers": {},
+   "no_answer": [
+    "docx/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_docx_filtered",
+    "docx/Qwen2.5-32B-Instruct/plain_chunks_docx_filtered",
+    "pdf_pymupdf/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_pymupdf_filtered",
+    "pdf_pymupdf/Qwen2.5-32B-Instruct/plain_chunks_pymupdf_filtered",
+    "pdf_docling/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_docling_filtered",
+    "pdf_docling/Qwen2.5-32B-Instruct/plain_chunks_docling_filtered"
+   ],
+   "cut_off": [],
+   "same_as_earlier": [
+    {
+     "round": 1,
+     "aid": "a2",
+     "sets": [
+      "docx/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_docx_filtered",
+      "docx/Qwen2.5-32B-Instruct/chunks_with_path_docx_filtered",
+      "pdf_pymupdf/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_pymupdf_filtered",
+      "pdf_pymupdf/Qwen2.5-32B-Instruct/chunks_with_path_pymupdf_filtered",
+      "pdf_docling/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_docling_filtered",
+      "pdf_docling/Qwen2.5-32B-Instruct/chunks_with_path_docling_filtered"
+     ]
+    }
+   ],
+   "anchors": {
+    "a1": "a1"
+   }
+  },
+  "q0032": {
+   "company": "ZX Bank",
+   "type": "Temporal",
+   "question": "When did ZX Bank Ltd. establish its branch in Colombo, Western Province?",
+   "facts": 1,
+   "answers": {},
+   "no_answer": [
+    "docx/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_docx_filtered",
+    "docx/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_docx_filtered",
+    "docx/Qwen2.5-32B-Instruct/plain_chunks_docx_filtered",
+    "docx/Qwen2.5-32B-Instruct/chunks_with_path_docx_filtered",
+    "pdf_pymupdf/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_pymupdf_filtered",
+    "pdf_pymupdf/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_pymupdf_filtered",
+    "pdf_pymupdf/Qwen2.5-32B-Instruct/plain_chunks_pymupdf_filtered",
+    "pdf_pymupdf/Qwen2.5-32B-Instruct/chunks_with_path_pymupdf_filtered",
+    "pdf_docling/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_docling_filtered",
+    "pdf_docling/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_docling_filtered",
+    "pdf_docling/Qwen2.5-32B-Instruct/plain_chunks_docling_filtered",
+    "pdf_docling/Qwen2.5-32B-Instruct/chunks_with_path_docling_filtered"
+   ],
+   "cut_off": [],
+   "same_as_earlier": [],
+   "anchors": {}
+  },
+  "q0037": {
+   "company": "ZX Bank",
+   "type": "Procedural",
+   "question": "How can I convert my salary account to a savings account at ZX Bank?",
+   "facts": 6,
+   "answers": {
+    "a2": [
+     "pdf_docling/Qwen2.5-32B-Instruct/chunks_with_path_docling_filtered"
+    ],
+    "a3": [
+     "docx/Qwen2.5-32B-Instruct/chunks_with_path_docx_filtered"
+    ],
+    "a4": [
+     "pdf_pymupdf/Qwen2.5-32B-Instruct/chunks_with_path_pymupdf_filtered"
+    ],
+    "a5": [
+     "docx/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_docx_filtered"
+    ],
+    "a6": [
+     "pdf_docling/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_docling_filtered"
+    ],
+    "a7": [
+     "pdf_pymupdf/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_pymupdf_filtered"
+    ],
+    "a8": [
+     "pdf_pymupdf/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_pymupdf_filtered"
+    ],
+    "a10": [
+     "pdf_docling/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_docling_filtered"
+    ],
+    "a11": [
+     "pdf_docling/Qwen2.5-32B-Instruct/plain_chunks_docling_filtered"
+    ]
+   },
+   "no_answer": [],
+   "cut_off": [],
+   "same_as_earlier": [
+    {
+     "round": 1,
+     "aid": "a6",
+     "sets": [
+      "docx/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_docx_filtered"
+     ]
+    },
+    {
+     "round": 1,
+     "aid": "a10",
+     "sets": [
+      "docx/Qwen2.5-32B-Instruct/plain_chunks_docx_filtered",
+      "pdf_pymupdf/Qwen2.5-32B-Instruct/plain_chunks_pymupdf_filtered"
+     ]
+    }
+   ],
+   "anchors": {
+    "a1": "a7",
+    "a9": "a5"
+   }
+  },
+  "q0059": {
+   "company": "ZX Bank",
+   "type": "Analytical",
+   "question": "Why does ZX Bank offer special schemes for women-led agri ventures?",
+   "facts": 1,
+   "answers": {
+    "a3": [
+     "docx/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_docx_filtered"
+    ],
+    "a4": [
+     "docx/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_docx_filtered",
+     "docx/Qwen2.5-32B-Instruct/chunks_with_path_docx_filtered",
+     "pdf_pymupdf/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_pymupdf_filtered",
+     "pdf_pymupdf/Qwen2.5-32B-Instruct/chunks_with_path_pymupdf_filtered",
+     "pdf_docling/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_docling_filtered",
+     "pdf_docling/Qwen2.5-32B-Instruct/chunks_with_path_docling_filtered"
+    ]
+   },
+   "no_answer": [
+    "pdf_pymupdf/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_pymupdf_filtered",
+    "pdf_pymupdf/Qwen2.5-32B-Instruct/plain_chunks_pymupdf_filtered",
+    "pdf_docling/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_docling_filtered",
+    "pdf_docling/Qwen2.5-32B-Instruct/plain_chunks_docling_filtered"
+   ],
+   "cut_off": [],
+   "same_as_earlier": [
+    {
+     "round": 1,
+     "aid": "a6",
+     "sets": [
+      "docx/Qwen2.5-32B-Instruct/plain_chunks_docx_filtered"
+     ]
+    }
+   ],
+   "anchors": {
+    "a1": "a9",
+    "a2": "a4"
+   }
+  },
+  "q0065": {
+   "company": "ZX Bank",
+   "type": "Analytical",
+   "question": "Why might ZX Bank have chosen to place an ATM in Gulshan, Dhaka?",
+   "facts": 1,
+   "answers": {},
+   "no_answer": [
+    "docx/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_docx_filtered",
+    "docx/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_docx_filtered",
+    "docx/Qwen2.5-32B-Instruct/plain_chunks_docx_filtered",
+    "docx/Qwen2.5-32B-Instruct/chunks_with_path_docx_filtered",
+    "pdf_pymupdf/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_pymupdf_filtered",
+    "pdf_pymupdf/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_pymupdf_filtered",
+    "pdf_pymupdf/Qwen2.5-32B-Instruct/plain_chunks_pymupdf_filtered",
+    "pdf_pymupdf/Qwen2.5-32B-Instruct/chunks_with_path_pymupdf_filtered",
+    "pdf_docling/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_docling_filtered",
+    "pdf_docling/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_docling_filtered",
+    "pdf_docling/Qwen2.5-32B-Instruct/plain_chunks_docling_filtered",
+    "pdf_docling/Qwen2.5-32B-Instruct/chunks_with_path_docling_filtered"
+   ],
+   "cut_off": [],
+   "same_as_earlier": [],
+   "anchors": {
+    "a1": "a1",
+    "a2": "a2"
+   }
+  },
+  "q0079": {
+   "company": "ZX Bank",
+   "type": "Analytical",
+   "question": "Why is Digha Beach included in the Kolkata list of ATMs?",
+   "facts": 1,
+   "answers": {
+    "a2": [
+     "pdf_docling/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_docling_filtered"
+    ]
+   },
+   "no_answer": [],
+   "cut_off": [],
+   "same_as_earlier": [
+    {
+     "round": 1,
+     "aid": "a3",
+     "sets": [
+      "docx/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_docx_filtered",
+      "pdf_pymupdf/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_pymupdf_filtered"
+     ]
+    },
+    {
+     "round": 1,
+     "aid": "a2",
+     "sets": [
+      "docx/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_docx_filtered",
+      "pdf_pymupdf/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_pymupdf_filtered",
+      "pdf_docling/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_docling_filtered"
+     ]
+    },
+    {
+     "round": 1,
+     "aid": "a1",
+     "sets": [
+      "docx/Qwen2.5-32B-Instruct/plain_chunks_docx_filtered",
+      "pdf_pymupdf/Qwen2.5-32B-Instruct/plain_chunks_pymupdf_filtered"
+     ]
+    },
+    {
+     "round": 1,
+     "aid": "a4",
+     "sets": [
+      "docx/Qwen2.5-32B-Instruct/chunks_with_path_docx_filtered",
+      "pdf_pymupdf/Qwen2.5-32B-Instruct/chunks_with_path_pymupdf_filtered",
+      "pdf_docling/Qwen2.5-32B-Instruct/plain_chunks_docling_filtered",
+      "pdf_docling/Qwen2.5-32B-Instruct/chunks_with_path_docling_filtered"
+     ]
+    }
+   ],
+   "anchors": {
+    "a1": "a6",
+    "a3": "a5"
+   }
+  },
+  "q0103": {
+   "company": "ZX Bank",
+   "type": "Procedural",
+   "question": "How can I contact the branch in Gulshan, Dhaka?",
+   "facts": 1,
+   "answers": {},
+   "no_answer": [],
+   "cut_off": [],
+   "same_as_earlier": [
+    {
+     "round": 1,
+     "aid": "a2",
+     "sets": [
+      "docx/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_docx_filtered",
+      "pdf_docling/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_docling_filtered"
+     ]
+    },
+    {
+     "round": 1,
+     "aid": "a6",
+     "sets": [
+      "docx/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_docx_filtered",
+      "pdf_pymupdf/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_pymupdf_filtered",
+      "pdf_pymupdf/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_pymupdf_filtered",
+      "pdf_docling/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_docling_filtered"
+     ]
+    },
+    {
+     "round": 1,
+     "aid": "a1",
+     "sets": [
+      "docx/Qwen2.5-32B-Instruct/plain_chunks_docx_filtered",
+      "pdf_pymupdf/Qwen2.5-32B-Instruct/plain_chunks_pymupdf_filtered",
+      "pdf_pymupdf/Qwen2.5-32B-Instruct/chunks_with_path_pymupdf_filtered",
+      "pdf_docling/Qwen2.5-32B-Instruct/plain_chunks_docling_filtered"
+     ]
+    },
+    {
+     "round": 1,
+     "aid": "a5",
+     "sets": [
+      "docx/Qwen2.5-32B-Instruct/chunks_with_path_docx_filtered",
+      "pdf_docling/Qwen2.5-32B-Instruct/chunks_with_path_docling_filtered"
+     ]
+    }
+   ],
+   "anchors": {
+    "a1": "a3",
+    "a2": "a4"
+   }
+  },
+  "q0110": {
+   "company": "ZX Bank",
+   "type": "Descriptive",
+   "question": "What services does ZX Bank provide at bus stands?",
+   "facts": 1,
+   "answers": {
+    "a1": [
+     "pdf_pymupdf/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_pymupdf_filtered"
+    ]
+   },
+   "no_answer": [
+    "docx/Qwen2.5-32B-Instruct/plain_chunks_docx_filtered",
+    "pdf_pymupdf/Qwen2.5-32B-Instruct/plain_chunks_pymupdf_filtered",
+    "pdf_docling/Qwen2.5-32B-Instruct/plain_chunks_docling_filtered"
+   ],
+   "cut_off": [],
+   "same_as_earlier": [
+    {
+     "round": 1,
+     "aid": "a2",
+     "sets": [
+      "docx/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_docx_filtered",
+      "pdf_docling/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_docling_filtered"
+     ]
+    },
+    {
+     "round": 1,
+     "aid": "a6",
+     "sets": [
+      "docx/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_docx_filtered",
+      "pdf_pymupdf/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_pymupdf_filtered",
+      "pdf_docling/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_docling_filtered"
+     ]
+    },
+    {
+     "round": 1,
+     "aid": "a3",
+     "sets": [
+      "docx/Qwen2.5-32B-Instruct/chunks_with_path_docx_filtered",
+      "pdf_pymupdf/Qwen2.5-32B-Instruct/chunks_with_path_pymupdf_filtered",
+      "pdf_docling/Qwen2.5-32B-Instruct/chunks_with_path_docling_filtered"
+     ]
+    }
+   ],
+   "anchors": {
+    "a2": "a1",
+    "a3": "a7"
+   }
+  },
+  "q0117": {
+   "company": "ZX Bank",
+   "type": "Comparative",
+   "question": "What are the minimum balance requirements for different ZX Bank account types?",
+   "facts": 1,
+   "answers": {
+    "a3": [
+     "pdf_docling/Qwen2.5-32B-Instruct/plain_chunks_docling_filtered"
+    ],
+    "a4": [
+     "pdf_pymupdf/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_pymupdf_filtered"
+    ],
+    "a5": [
+     "pdf_pymupdf/Qwen2.5-32B-Instruct/chunks_with_path_pymupdf_filtered"
+    ],
+    "a6": [
+     "pdf_docling/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_docling_filtered"
+    ],
+    "a7": [
+     "pdf_docling/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_docling_filtered"
+    ]
+   },
+   "no_answer": [
+    "docx/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_docx_filtered",
+    "docx/Qwen2.5-32B-Instruct/plain_chunks_docx_filtered",
+    "pdf_pymupdf/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_pymupdf_filtered",
+    "pdf_pymupdf/Qwen2.5-32B-Instruct/plain_chunks_pymupdf_filtered"
+   ],
+   "cut_off": [],
+   "same_as_earlier": [
+    {
+     "round": 1,
+     "aid": "a6",
+     "sets": [
+      "docx/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_docx_filtered"
+     ]
+    },
+    {
+     "round": 1,
+     "aid": "a5",
+     "sets": [
+      "docx/Qwen2.5-32B-Instruct/chunks_with_path_docx_filtered"
+     ]
+    },
+    {
+     "round": 1,
+     "aid": "a7",
+     "sets": [
+      "pdf_docling/Qwen2.5-32B-Instruct/chunks_with_path_docling_filtered"
+     ]
+    }
+   ],
+   "anchors": {
+    "a1": "a4",
+    "a2": "a2"
+   }
+  },
+  "q0121": {
+   "company": "ZX Bank",
+   "type": "Analytical",
+   "question": "Why is it important to keep software up to date for online safety?",
+   "facts": 1,
+   "answers": {
+    "a1": [
+     "pdf_pymupdf/Qwen2.5-32B-Instruct/plain_chunks_pymupdf_filtered"
+    ],
+    "a3": [
+     "pdf_pymupdf/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_pymupdf_filtered"
+    ]
+   },
+   "no_answer": [],
+   "cut_off": [],
+   "same_as_earlier": [
+    {
+     "round": 1,
+     "aid": "a3",
+     "sets": [
+      "docx/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_docx_filtered",
+      "docx/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_docx_filtered",
+      "pdf_pymupdf/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_pymupdf_filtered",
+      "pdf_docling/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_docling_filtered",
+      "pdf_docling/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_docling_filtered"
+     ]
+    },
+    {
+     "round": 1,
+     "aid": "a2",
+     "sets": [
+      "docx/Qwen2.5-32B-Instruct/plain_chunks_docx_filtered",
+      "docx/Qwen2.5-32B-Instruct/chunks_with_path_docx_filtered",
+      "pdf_pymupdf/Qwen2.5-32B-Instruct/chunks_with_path_pymupdf_filtered",
+      "pdf_docling/Qwen2.5-32B-Instruct/plain_chunks_docling_filtered",
+      "pdf_docling/Qwen2.5-32B-Instruct/chunks_with_path_docling_filtered"
+     ]
+    }
+   ],
+   "anchors": {
+    "a2": "a1",
+    "a4": "a5"
+   }
+  },
+  "q0124": {
+   "company": "ZX Bank",
+   "type": "Analytical",
+   "question": "Why might ZX Bank have chosen these locations for their ATMs in Bhutan?",
+   "facts": 1,
+   "answers": {},
+   "no_answer": [
+    "docx/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_docx_filtered",
+    "docx/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_docx_filtered",
+    "docx/Qwen2.5-32B-Instruct/plain_chunks_docx_filtered",
+    "docx/Qwen2.5-32B-Instruct/chunks_with_path_docx_filtered",
+    "pdf_pymupdf/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_pymupdf_filtered",
+    "pdf_pymupdf/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_pymupdf_filtered",
+    "pdf_pymupdf/Qwen2.5-32B-Instruct/plain_chunks_pymupdf_filtered",
+    "pdf_pymupdf/Qwen2.5-32B-Instruct/chunks_with_path_pymupdf_filtered",
+    "pdf_docling/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_docling_filtered",
+    "pdf_docling/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_docling_filtered",
+    "pdf_docling/Qwen2.5-32B-Instruct/plain_chunks_docling_filtered",
+    "pdf_docling/Qwen2.5-32B-Instruct/chunks_with_path_docling_filtered"
+   ],
+   "cut_off": [],
+   "same_as_earlier": [],
+   "anchors": {
+    "a1": "a5",
+    "a2": "a4"
+   }
+  },
+  "q0134": {
+   "company": "ZX Bank",
+   "type": "Comparative",
+   "question": "How does the number of branches in Central Pune compare to West Pune for ZX Bank Ltd.?",
+   "facts": 1,
+   "answers": {},
+   "no_answer": [
+    "docx/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_docx_filtered",
+    "docx/Qwen2.5-32B-Instruct/plain_chunks_docx_filtered",
+    "pdf_pymupdf/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_pymupdf_filtered",
+    "pdf_pymupdf/Qwen2.5-32B-Instruct/plain_chunks_pymupdf_filtered",
+    "pdf_docling/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_docling_filtered",
+    "pdf_docling/Qwen2.5-32B-Instruct/plain_chunks_docling_filtered"
+   ],
+   "cut_off": [],
+   "same_as_earlier": [
+    {
+     "round": 1,
+     "aid": "a4",
+     "sets": [
+      "docx/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_docx_filtered",
+      "pdf_pymupdf/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_pymupdf_filtered",
+      "pdf_docling/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_docling_filtered"
+     ]
+    },
+    {
+     "round": 1,
+     "aid": "a3",
+     "sets": [
+      "docx/Qwen2.5-32B-Instruct/chunks_with_path_docx_filtered",
+      "pdf_pymupdf/Qwen2.5-32B-Instruct/chunks_with_path_pymupdf_filtered",
+      "pdf_docling/Qwen2.5-32B-Instruct/chunks_with_path_docling_filtered"
+     ]
+    }
+   ],
+   "anchors": {
+    "a1": "a2",
+    "a2": "a1"
+   }
+  },
+  "q0140": {
+   "company": "ZX Bank",
+   "type": "Comparative",
+   "question": "How does ZX Bank’s presence in Indore differ between the Palasia and Sudama Nagar regions?",
+   "facts": 2,
+   "answers": {
+    "a1": [
+     "pdf_pymupdf/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_pymupdf_filtered"
+    ],
+    "a4": [
+     "pdf_docling/Qwen2.5-32B-Instruct/plain_chunks_docling_filtered"
+    ],
+    "a5": [
+     "pdf_docling/Qwen2.5-32B-Instruct/chunks_with_path_docling_filtered"
+    ],
+    "a6": [
+     "pdf_pymupdf/Qwen2.5-32B-Instruct/plain_chunks_pymupdf_filtered"
+    ],
+    "a7": [
+     "pdf_pymupdf/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_pymupdf_filtered"
+    ],
+    "a8": [
+     "pdf_pymupdf/Qwen2.5-32B-Instruct/chunks_with_path_pymupdf_filtered"
+    ],
+    "a9": [
+     "pdf_docling/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_docling_filtered"
+    ]
+   },
+   "no_answer": [
+    "docx/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_docx_filtered",
+    "docx/Qwen2.5-32B-Instruct/plain_chunks_docx_filtered",
+    "pdf_docling/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_docling_filtered"
+   ],
+   "cut_off": [],
+   "same_as_earlier": [
+    {
+     "round": 1,
+     "aid": "a1",
+     "sets": [
+      "docx/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_docx_filtered"
+     ]
+    },
+    {
+     "round": 1,
+     "aid": "a3",
+     "sets": [
+      "docx/Qwen2.5-32B-Instruct/chunks_with_path_docx_filtered"
+     ]
+    }
+   ],
+   "anchors": {
+    "a2": "a6",
+    "a3": "a5"
+   }
+  },
+  "q0141": {
+   "company": "ZX Bank",
+   "type": "Comparative",
+   "question": "How does ZX Bank's payment service differ from traditional banks in South Asia?",
+   "facts": 2,
+   "answers": {
+    "a2": [
+     "pdf_pymupdf/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_pymupdf_filtered",
+     "pdf_docling/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_docling_filtered"
+    ]
+   },
+   "no_answer": [
+    "docx/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_docx_filtered",
+    "docx/Qwen2.5-32B-Instruct/plain_chunks_docx_filtered",
+    "docx/Qwen2.5-32B-Instruct/chunks_with_path_docx_filtered",
+    "pdf_pymupdf/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_pymupdf_filtered",
+    "pdf_pymupdf/Qwen2.5-32B-Instruct/plain_chunks_pymupdf_filtered",
+    "pdf_pymupdf/Qwen2.5-32B-Instruct/chunks_with_path_pymupdf_filtered",
+    "pdf_docling/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_docling_filtered",
+    "pdf_docling/Qwen2.5-32B-Instruct/plain_chunks_docling_filtered",
+    "pdf_docling/Qwen2.5-32B-Instruct/chunks_with_path_docling_filtered"
+   ],
+   "cut_off": [],
+   "same_as_earlier": [
+    {
+     "round": 1,
+     "aid": "a1",
+     "sets": [
+      "docx/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_docx_filtered"
+     ]
+    }
+   ],
+   "anchors": {
+    "a1": "a4",
+    "a3": "a2"
+   }
+  },
+  "q0144": {
+   "company": "ZX Bank",
+   "type": "Boolean",
+   "question": "Is ZX Bank compliant with international financial regulations?",
+   "facts": 1,
+   "answers": {
+    "a1": [
+     "pdf_docling/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_docling_filtered"
+    ],
+    "a3": [
+     "pdf_pymupdf/Qwen2.5-32B-Instruct/chunks_with_path_pymupdf_filtered"
+    ],
+    "a4": [
+     "docx/Qwen2.5-32B-Instruct/chunks_with_path_docx_filtered"
+    ],
+    "a5": [
+     "docx/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_docx_filtered"
+    ],
+    "a6": [
+     "pdf_docling/Qwen2.5-32B-Instruct/chunks_with_path_docling_filtered"
+    ]
+   },
+   "no_answer": [
+    "docx/Qwen2.5-32B-Instruct/plain_chunks_docx_filtered",
+    "pdf_pymupdf/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_pymupdf_filtered",
+    "pdf_pymupdf/Qwen2.5-32B-Instruct/plain_chunks_pymupdf_filtered",
+    "pdf_docling/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_docling_filtered",
+    "pdf_docling/Qwen2.5-32B-Instruct/plain_chunks_docling_filtered"
+   ],
+   "cut_off": [],
+   "same_as_earlier": [
+    {
+     "round": 1,
+     "aid": "a3",
+     "sets": [
+      "docx/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_docx_filtered"
+     ]
+    },
+    {
+     "round": 1,
+     "aid": "a7",
+     "sets": [
+      "pdf_pymupdf/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_pymupdf_filtered"
+     ]
+    }
+   ],
+   "anchors": {
+    "a2": "a5",
+    "a7": "a1"
+   }
+  },
+  "q0160": {
+   "company": "ZX Bank",
+   "type": "Descriptive",
+   "question": "How is ZX Bank's branch network distributed in Kolkata?",
+   "facts": 1,
+   "answers": {
+    "a1": [
+     "pdf_docling/Qwen2.5-32B-Instruct/chunks_with_path_docling_filtered"
+    ],
+    "a2": [
+     "pdf_pymupdf/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_pymupdf_filtered"
+    ],
+    "a3": [
+     "pdf_docling/Qwen2.5-32B-Instruct/plain_chunks_docling_filtered"
+    ],
+    "a4": [
+     "pdf_docling/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_docling_filtered"
+    ],
+    "a5": [
+     "pdf_docling/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_docling_filtered"
+    ],
+    "a6": [
+     "pdf_pymupdf/Qwen2.5-32B-Instruct/chunks_with_path_pymupdf_filtered"
+    ],
+    "a8": [
+     "pdf_pymupdf/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_pymupdf_filtered"
+    ]
+   },
+   "no_answer": [],
+   "cut_off": [],
+   "same_as_earlier": [
+    {
+     "round": 1,
+     "aid": "a10",
+     "sets": [
+      "docx/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_docx_filtered"
+     ]
+    },
+    {
+     "round": 1,
+     "aid": "a9",
+     "sets": [
+      "docx/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_docx_filtered"
+     ]
+    },
+    {
+     "round": 1,
+     "aid": "a8",
+     "sets": [
+      "docx/Qwen2.5-32B-Instruct/plain_chunks_docx_filtered",
+      "pdf_pymupdf/Qwen2.5-32B-Instruct/plain_chunks_pymupdf_filtered"
+     ]
+    },
+    {
+     "round": 1,
+     "aid": "a2",
+     "sets": [
+      "docx/Qwen2.5-32B-Instruct/chunks_with_path_docx_filtered"
+     ]
+    }
+   ],
+   "anchors": {
+    "a7": "a5",
+    "a9": "a1"
+   }
+  },
+  "q0161": {
+   "company": "ZX Bank",
+   "type": "Comparative",
+   "question": "How does the branch coverage in North Kolkata differ from Central Kolkata?",
+   "facts": 1,
+   "answers": {
+    "a1": [
+     "pdf_docling/Qwen2.5-32B-Instruct/plain_chunks_docling_filtered"
+    ]
+   },
+   "no_answer": [
+    "docx/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_docx_filtered",
+    "docx/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_docx_filtered",
+    "docx/Qwen2.5-32B-Instruct/plain_chunks_docx_filtered",
+    "pdf_pymupdf/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_pymupdf_filtered",
+    "pdf_pymupdf/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_pymupdf_filtered",
+    "pdf_pymupdf/Qwen2.5-32B-Instruct/plain_chunks_pymupdf_filtered",
+    "pdf_pymupdf/Qwen2.5-32B-Instruct/chunks_with_path_pymupdf_filtered",
+    "pdf_docling/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_docling_filtered",
+    "pdf_docling/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_docling_filtered"
+   ],
+   "cut_off": [],
+   "same_as_earlier": [
+    {
+     "round": 1,
+     "aid": "a2",
+     "sets": [
+      "docx/Qwen2.5-32B-Instruct/chunks_with_path_docx_filtered",
+      "pdf_docling/Qwen2.5-32B-Instruct/chunks_with_path_docling_filtered"
+     ]
+    }
+   ],
+   "anchors": {
+    "a2": "a1"
+   }
+  },
+  "q0172": {
+   "company": "ZX Bank",
+   "type": "Comparative",
+   "question": "How does the number of branches of ZX Bank differ between North and South Patna?",
+   "facts": 1,
+   "answers": {},
+   "no_answer": [
+    "docx/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_docx_filtered",
+    "docx/Qwen2.5-32B-Instruct/plain_chunks_docx_filtered",
+    "pdf_pymupdf/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_pymupdf_filtered",
+    "pdf_pymupdf/Qwen2.5-32B-Instruct/plain_chunks_pymupdf_filtered",
+    "pdf_docling/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_docling_filtered",
+    "pdf_docling/Qwen2.5-32B-Instruct/plain_chunks_docling_filtered"
+   ],
+   "cut_off": [],
+   "same_as_earlier": [
+    {
+     "round": 1,
+     "aid": "a4",
+     "sets": [
+      "docx/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_docx_filtered",
+      "docx/Qwen2.5-32B-Instruct/chunks_with_path_docx_filtered",
+      "pdf_pymupdf/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_pymupdf_filtered",
+      "pdf_pymupdf/Qwen2.5-32B-Instruct/chunks_with_path_pymupdf_filtered",
+      "pdf_docling/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_docling_filtered",
+      "pdf_docling/Qwen2.5-32B-Instruct/chunks_with_path_docling_filtered"
+     ]
+    }
+   ],
+   "anchors": {
+    "a1": "a1",
+    "a2": "a2"
+   }
+  },
+  "q0173": {
+   "company": "ZX Bank",
+   "type": "Analytical",
+   "question": "Why might ZX Bank have chosen to distribute its branches evenly across Patna?",
+   "facts": 1,
+   "answers": {
+    "a2": [
+     "docx/Qwen2.5-32B-Instruct/plain_chunks_docx_filtered",
+     "pdf_pymupdf/Qwen2.5-32B-Instruct/plain_chunks_pymupdf_filtered"
+    ],
+    "a3": [
+     "pdf_docling/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_docling_filtered",
+     "pdf_docling/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_docling_filtered"
+    ],
+    "a4": [
+     "pdf_docling/Qwen2.5-32B-Instruct/plain_chunks_docling_filtered",
+     "pdf_docling/Qwen2.5-32B-Instruct/chunks_with_path_docling_filtered"
+    ]
+   },
+   "no_answer": [],
+   "cut_off": [],
+   "same_as_earlier": [
+    {
+     "round": 1,
+     "aid": "a7",
+     "sets": [
+      "docx/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_docx_filtered",
+      "docx/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_docx_filtered",
+      "pdf_pymupdf/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_pymupdf_filtered",
+      "pdf_pymupdf/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_pymupdf_filtered"
+     ]
+    },
+    {
+     "round": 1,
+     "aid": "a4",
+     "sets": [
+      "docx/Qwen2.5-32B-Instruct/chunks_with_path_docx_filtered",
+      "pdf_pymupdf/Qwen2.5-32B-Instruct/chunks_with_path_pymupdf_filtered"
+     ]
+    }
+   ],
+   "anchors": {
+    "a1": "a2",
+    "a5": "a6"
+   }
+  },
+  "q0180": {
+   "company": "ZX Bank",
+   "type": "Boolean",
+   "question": "Is there a ZX Bank branch in Bagmati Province?",
+   "facts": 1,
+   "answers": {},
+   "no_answer": [
+    "docx/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_docx_filtered",
+    "docx/Qwen2.5-32B-Instruct/plain_chunks_docx_filtered",
+    "pdf_pymupdf/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_pymupdf_filtered",
+    "pdf_pymupdf/Qwen2.5-32B-Instruct/plain_chunks_pymupdf_filtered",
+    "pdf_docling/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_docling_filtered",
+    "pdf_docling/Qwen2.5-32B-Instruct/plain_chunks_docling_filtered"
+   ],
+   "cut_off": [],
+   "same_as_earlier": [
+    {
+     "round": 1,
+     "aid": "a1",
+     "sets": [
+      "docx/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_docx_filtered",
+      "pdf_pymupdf/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_pymupdf_filtered",
+      "pdf_docling/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_docling_filtered"
+     ]
+    },
+    {
+     "round": 1,
+     "aid": "a3",
+     "sets": [
+      "docx/Qwen2.5-32B-Instruct/chunks_with_path_docx_filtered",
+      "pdf_pymupdf/Qwen2.5-32B-Instruct/chunks_with_path_pymupdf_filtered",
+      "pdf_docling/Qwen2.5-32B-Instruct/chunks_with_path_docling_filtered"
+     ]
+    }
+   ],
+   "anchors": {
+    "a1": "a2"
+   }
+  },
+  "q0181": {
+   "company": "ZX Bank",
+   "type": "Comparative",
+   "question": "How does the branch network of ZX Bank in Lumbini Province compare to that in Gandaki Province?",
+   "facts": 2,
+   "answers": {},
+   "no_answer": [
+    "docx/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_docx_filtered",
+    "docx/Qwen2.5-32B-Instruct/plain_chunks_docx_filtered",
+    "pdf_pymupdf/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_pymupdf_filtered",
+    "pdf_pymupdf/Qwen2.5-32B-Instruct/plain_chunks_pymupdf_filtered",
+    "pdf_docling/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_docling_filtered",
+    "pdf_docling/Qwen2.5-32B-Instruct/plain_chunks_docling_filtered"
+   ],
+   "cut_off": [],
+   "same_as_earlier": [
+    {
+     "round": 1,
+     "aid": "a3",
+     "sets": [
+      "docx/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_docx_filtered",
+      "pdf_pymupdf/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_pymupdf_filtered",
+      "pdf_docling/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_docling_filtered"
+     ]
+    },
+    {
+     "round": 1,
+     "aid": "a5",
+     "sets": [
+      "docx/Qwen2.5-32B-Instruct/chunks_with_path_docx_filtered",
+      "pdf_pymupdf/Qwen2.5-32B-Instruct/chunks_with_path_pymupdf_filtered",
+      "pdf_docling/Qwen2.5-32B-Instruct/chunks_with_path_docling_filtered"
+     ]
+    }
+   ],
+   "anchors": {
+    "a1": "a1",
+    "a2": "a2"
+   }
+  },
+  "q0184": {
+   "company": "ZX Bank",
+   "type": "Procedural",
+   "question": "What should I do if I see continuing charges after closing my ZX Bank Credit Card?",
+   "facts": 1,
+   "answers": {},
+   "no_answer": [],
+   "cut_off": [],
+   "same_as_earlier": [
+    {
+     "round": 1,
+     "aid": "a2",
+     "sets": [
+      "docx/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_docx_filtered",
+      "docx/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_docx_filtered",
+      "docx/Qwen2.5-32B-Instruct/plain_chunks_docx_filtered",
+      "docx/Qwen2.5-32B-Instruct/chunks_with_path_docx_filtered",
+      "pdf_pymupdf/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_pymupdf_filtered",
+      "pdf_pymupdf/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_pymupdf_filtered",
+      "pdf_pymupdf/Qwen2.5-32B-Instruct/plain_chunks_pymupdf_filtered",
+      "pdf_pymupdf/Qwen2.5-32B-Instruct/chunks_with_path_pymupdf_filtered",
+      "pdf_docling/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_docling_filtered",
+      "pdf_docling/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_docling_filtered",
+      "pdf_docling/Qwen2.5-32B-Instruct/plain_chunks_docling_filtered",
+      "pdf_docling/Qwen2.5-32B-Instruct/chunks_with_path_docling_filtered"
+     ]
+    }
+   ],
+   "anchors": {
+    "a1": "a1"
+   }
+  },
+  "q0191": {
+   "company": "ZX Bank",
+   "type": "Procedural",
+   "question": "How can I find the latest locations of ZX Bank ATMs?",
+   "facts": 1,
+   "answers": {
+    "a2": [
+     "pdf_pymupdf/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_pymupdf_filtered",
+     "pdf_docling/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_docling_filtered"
+    ],
+    "a3": [
+     "pdf_pymupdf/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_pymupdf_filtered",
+     "pdf_docling/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_docling_filtered"
+    ],
+    "a4": [
+     "pdf_pymupdf/Qwen2.5-32B-Instruct/plain_chunks_pymupdf_filtered",
+     "pdf_pymupdf/Qwen2.5-32B-Instruct/chunks_with_path_pymupdf_filtered",
+     "pdf_docling/Qwen2.5-32B-Instruct/plain_chunks_docling_filtered",
+     "pdf_docling/Qwen2.5-32B-Instruct/chunks_with_path_docling_filtered"
+    ],
+    "a6": [
+     "docx/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_docx_filtered"
+    ]
+   },
+   "no_answer": [],
+   "cut_off": [],
+   "same_as_earlier": [
+    {
+     "round": 1,
+     "aid": "a6",
+     "sets": [
+      "docx/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_docx_filtered"
+     ]
+    },
+    {
+     "round": 1,
+     "aid": "a7",
+     "sets": [
+      "docx/Qwen2.5-32B-Instruct/plain_chunks_docx_filtered",
+      "docx/Qwen2.5-32B-Instruct/chunks_with_path_docx_filtered"
+     ]
+    }
+   ],
+   "anchors": {
+    "a1": "a1",
+    "a5": "a2"
+   }
+  },
+  "q0196": {
+   "company": "ZX Bank",
+   "type": "Procedural",
+   "question": "How can I contact the branch located in North Kanpur on GT Road?",
+   "facts": 1,
+   "answers": {
+    "a1": [
+     "pdf_pymupdf/Qwen2.5-32B-Instruct/plain_chunks_pymupdf_filtered",
+     "pdf_pymupdf/Qwen2.5-32B-Instruct/chunks_with_path_pymupdf_filtered"
+    ],
+    "a2": [
+     "pdf_docling/Qwen2.5-32B-Instruct/plain_chunks_docling_filtered"
+    ],
+    "a5": [
+     "pdf_docling/Qwen2.5-32B-Instruct/chunks_with_path_docling_filtered"
+    ],
+    "a6": [
+     "pdf_pymupdf/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_pymupdf_filtered",
+     "pdf_pymupdf/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_pymupdf_filtered"
+    ],
+    "a7": [
+     "pdf_docling/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_docling_filtered",
+     "pdf_docling/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_docling_filtered"
+    ]
+   },
+   "no_answer": [],
+   "cut_off": [],
+   "same_as_earlier": [
+    {
+     "round": 1,
+     "aid": "a8",
+     "sets": [
+      "docx/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_docx_filtered",
+      "docx/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_docx_filtered"
+     ]
+    },
+    {
+     "round": 1,
+     "aid": "a5",
+     "sets": [
+      "docx/Qwen2.5-32B-Instruct/plain_chunks_docx_filtered",
+      "docx/Qwen2.5-32B-Instruct/chunks_with_path_docx_filtered"
+     ]
+    }
+   ],
+   "anchors": {
+    "a3": "a3",
+    "a4": "a7"
+   }
+  },
+  "q0331": {
+   "company": "Cendara University",
+   "type": "Analytical",
+   "question": "Why does Cendara University encourage participation in regional alumni chapters?",
+   "facts": 1,
+   "answers": {
+    "a2": [
+     "pdf_docling/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_docling_filtered"
+    ]
+   },
+   "no_answer": [
+    "docx/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_docx_filtered",
+    "docx/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_docx_filtered",
+    "docx/Qwen2.5-32B-Instruct/plain_chunks_docx_filtered",
+    "docx/Qwen2.5-32B-Instruct/chunks_with_path_docx_filtered",
+    "pdf_pymupdf/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_pymupdf_filtered",
+    "pdf_pymupdf/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_pymupdf_filtered",
+    "pdf_pymupdf/Qwen2.5-32B-Instruct/plain_chunks_pymupdf_filtered",
+    "pdf_pymupdf/Qwen2.5-32B-Instruct/chunks_with_path_pymupdf_filtered",
+    "pdf_docling/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_docling_filtered",
+    "pdf_docling/Qwen2.5-32B-Instruct/plain_chunks_docling_filtered",
+    "pdf_docling/Qwen2.5-32B-Instruct/chunks_with_path_docling_filtered"
+   ],
+   "cut_off": [],
+   "same_as_earlier": [],
+   "anchors": {
+    "a1": "a2",
+    "a3": "a1"
+   }
+  },
+  "q0344": {
+   "company": "Cendara University",
+   "type": "Procedural",
+   "question": "“How do I apply for on-campus employment at Cendara University?”",
+   "facts": 2,
+   "answers": {
+    "a1": [
+     "docx/Qwen2.5-32B-Instruct/chunks_with_path_docx_filtered"
+    ]
+   },
+   "no_answer": [
+    "docx/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_docx_filtered",
+    "docx/Qwen2.5-32B-Instruct/plain_chunks_docx_filtered",
+    "pdf_pymupdf/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_pymupdf_filtered",
+    "pdf_pymupdf/Qwen2.5-32B-Instruct/plain_chunks_pymupdf_filtered",
+    "pdf_docling/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_docling_filtered",
+    "pdf_docling/Qwen2.5-32B-Instruct/plain_chunks_docling_filtered"
+   ],
+   "cut_off": [],
+   "same_as_earlier": [
+    {
+     "round": 1,
+     "aid": "a3",
+     "sets": [
+      "docx/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_docx_filtered",
+      "pdf_pymupdf/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_pymupdf_filtered",
+      "pdf_docling/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_docling_filtered"
+     ]
+    },
+    {
+     "round": 1,
+     "aid": "a1",
+     "sets": [
+      "pdf_pymupdf/Qwen2.5-32B-Instruct/chunks_with_path_pymupdf_filtered",
+      "pdf_docling/Qwen2.5-32B-Instruct/chunks_with_path_docling_filtered"
+     ]
+    }
+   ],
+   "anchors": {
+    "a2": "a2"
+   }
+  },
+  "q0347": {
+   "company": "Cendara University",
+   "type": "Boolean",
+   "question": "“Is health insurance mandatory for international students at Cendara University?”",
+   "facts": 2,
+   "answers": {
+    "a2": [
+     "pdf_pymupdf/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_pymupdf_filtered"
+    ]
+   },
+   "no_answer": [],
+   "cut_off": [],
+   "same_as_earlier": [
+    {
+     "round": 1,
+     "aid": "a3",
+     "sets": [
+      "docx/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_docx_filtered",
+      "pdf_docling/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_docling_filtered"
+     ]
+    },
+    {
+     "round": 1,
+     "aid": "a6",
+     "sets": [
+      "docx/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_docx_filtered",
+      "pdf_pymupdf/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_pymupdf_filtered",
+      "pdf_docling/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_docling_filtered"
+     ]
+    },
+    {
+     "round": 1,
+     "aid": "a5",
+     "sets": [
+      "docx/Qwen2.5-32B-Instruct/plain_chunks_docx_filtered",
+      "docx/Qwen2.5-32B-Instruct/chunks_with_path_docx_filtered",
+      "pdf_pymupdf/Qwen2.5-32B-Instruct/plain_chunks_pymupdf_filtered",
+      "pdf_pymupdf/Qwen2.5-32B-Instruct/chunks_with_path_pymupdf_filtered",
+      "pdf_docling/Qwen2.5-32B-Instruct/plain_chunks_docling_filtered",
+      "pdf_docling/Qwen2.5-32B-Instruct/chunks_with_path_docling_filtered"
+     ]
+    }
+   ],
+   "anchors": {
+    "a1": "a2",
+    "a3": "a4"
+   }
+  },
+  "q0361": {
+   "company": "Cendara University",
+   "type": "Boolean",
+   "question": "Is there a dedicated research center for digital humanities at Cendara University?",
+   "facts": 1,
+   "answers": {
+    "a1": [
+     "docx/Qwen2.5-32B-Instruct/chunks_with_path_docx_filtered",
+     "pdf_docling/Qwen2.5-32B-Instruct/chunks_with_path_docling_filtered"
+    ],
+    "a2": [
+     "docx/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_docx_filtered",
+     "pdf_docling/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_docling_filtered"
+    ],
+    "a4": [
+     "pdf_pymupdf/Qwen2.5-32B-Instruct/chunks_with_path_pymupdf_filtered"
+    ]
+   },
+   "no_answer": [
+    "docx/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_docx_filtered",
+    "docx/Qwen2.5-32B-Instruct/plain_chunks_docx_filtered",
+    "pdf_pymupdf/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_pymupdf_filtered",
+    "pdf_pymupdf/Qwen2.5-32B-Instruct/plain_chunks_pymupdf_filtered",
+    "pdf_docling/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_docling_filtered",
+    "pdf_docling/Qwen2.5-32B-Instruct/plain_chunks_docling_filtered"
+   ],
+   "cut_off": [],
+   "same_as_earlier": [
+    {
+     "round": 1,
+     "aid": "a1",
+     "sets": [
+      "pdf_pymupdf/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_pymupdf_filtered"
+     ]
+    }
+   ],
+   "anchors": {
+    "a3": "a2",
+    "a5": "a4"
+   }
+  },
+  "q0378": {
+   "company": "Cendara University",
+   "type": "Temporal",
+   "question": "When do varsity tryouts begin at Cendara University?",
+   "facts": 1,
+   "answers": {},
+   "no_answer": [
+    "docx/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_docx_filtered",
+    "docx/Qwen2.5-32B-Instruct/plain_chunks_docx_filtered",
+    "pdf_pymupdf/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_pymupdf_filtered",
+    "pdf_pymupdf/Qwen2.5-32B-Instruct/plain_chunks_pymupdf_filtered",
+    "pdf_docling/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_docling_filtered",
+    "pdf_docling/Qwen2.5-32B-Instruct/plain_chunks_docling_filtered"
+   ],
+   "cut_off": [],
+   "same_as_earlier": [
+    {
+     "round": 1,
+     "aid": "a3",
+     "sets": [
+      "docx/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_docx_filtered",
+      "pdf_pymupdf/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_pymupdf_filtered",
+      "pdf_docling/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_docling_filtered"
+     ]
+    },
+    {
+     "round": 1,
+     "aid": "a1",
+     "sets": [
+      "docx/Qwen2.5-32B-Instruct/chunks_with_path_docx_filtered",
+      "pdf_pymupdf/Qwen2.5-32B-Instruct/chunks_with_path_pymupdf_filtered",
+      "pdf_docling/Qwen2.5-32B-Instruct/chunks_with_path_docling_filtered"
+     ]
+    }
+   ],
+   "anchors": {
+    "a1": "a2",
+    "a2": "a4"
+   }
+  },
+  "q0389": {
+   "company": "Cendara University",
+   "type": "Procedural",
+   "question": "How do I register for the entrance exam at Cendara University?",
+   "facts": 1,
+   "answers": {
+    "a1": [
+     "pdf_docling/Qwen2.5-32B-Instruct/plain_chunks_docling_filtered"
+    ],
+    "a2": [
+     "pdf_pymupdf/Qwen2.5-32B-Instruct/plain_chunks_pymupdf_filtered"
+    ],
+    "a3": [
+     "pdf_pymupdf/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_pymupdf_filtered"
+    ],
+    "a4": [
+     "pdf_docling/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_docling_filtered"
+    ],
+    "a5": [
+     "pdf_docling/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_docling_filtered",
+     "pdf_docling/Qwen2.5-32B-Instruct/chunks_with_path_docling_filtered"
+    ],
+    "a6": [
+     "docx/Qwen2.5-32B-Instruct/plain_chunks_docx_filtered"
+    ]
+   },
+   "no_answer": [],
+   "cut_off": [],
+   "same_as_earlier": [
+    {
+     "round": 1,
+     "aid": "a3",
+     "sets": [
+      "docx/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_docx_filtered"
+     ]
+    },
+    {
+     "round": 1,
+     "aid": "a2",
+     "sets": [
+      "docx/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_docx_filtered",
+      "docx/Qwen2.5-32B-Instruct/chunks_with_path_docx_filtered",
+      "pdf_pymupdf/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_pymupdf_filtered",
+      "pdf_pymupdf/Qwen2.5-32B-Instruct/chunks_with_path_pymupdf_filtered"
+     ]
+    }
+   ],
+   "anchors": {
+    "a7": "a1"
+   }
+  },
+  "q0398": {
+   "company": "Cendara University",
+   "type": "Descriptive",
+   "question": "What is Cendara University's fee structure for 2024–2025?",
+   "facts": 2,
+   "answers": {
+    "a1": [
+     "pdf_pymupdf/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_pymupdf_filtered"
+    ],
+    "a2": [
+     "pdf_docling/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_docling_filtered"
+    ],
+    "a4": [
+     "pdf_pymupdf/Qwen2.5-32B-Instruct/chunks_with_path_pymupdf_filtered"
+    ],
+    "a5": [
+     "pdf_docling/Qwen2.5-32B-Instruct/chunks_with_path_docling_filtered"
+    ],
+    "a7": [
+     "pdf_pymupdf/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_pymupdf_filtered"
+    ]
+   },
+   "no_answer": [
+    "docx/Qwen2.5-32B-Instruct/plain_chunks_docx_filtered",
+    "pdf_pymupdf/Qwen2.5-32B-Instruct/plain_chunks_pymupdf_filtered",
+    "pdf_docling/Qwen2.5-32B-Instruct/plain_chunks_docling_filtered"
+   ],
+   "cut_off": [],
+   "same_as_earlier": [
+    {
+     "round": 1,
+     "aid": "a4",
+     "sets": [
+      "docx/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_docx_filtered",
+      "pdf_docling/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_docling_filtered"
+     ]
+    },
+    {
+     "round": 1,
+     "aid": "a5",
+     "sets": [
+      "docx/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_docx_filtered"
+     ]
+    },
+    {
+     "round": 1,
+     "aid": "a2",
+     "sets": [
+      "docx/Qwen2.5-32B-Instruct/chunks_with_path_docx_filtered"
+     ]
+    }
+   ],
+   "anchors": {
+    "a3": "a6",
+    "a6": "a1"
+   }
+  },
+  "q0399": {
+   "company": "Cendara University",
+   "type": "Comparative",
+   "question": "How does the tuition for undergraduate vs. graduate programs at Cendara University differ?",
+   "facts": 2,
+   "answers": {
+    "a2": [
+     "pdf_pymupdf/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_pymupdf_filtered"
+    ],
+    "a3": [
+     "pdf_pymupdf/Qwen2.5-32B-Instruct/chunks_with_path_pymupdf_filtered"
+    ]
+   },
+   "no_answer": [
+    "docx/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_docx_filtered",
+    "docx/Qwen2.5-32B-Instruct/plain_chunks_docx_filtered",
+    "pdf_pymupdf/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_pymupdf_filtered",
+    "pdf_pymupdf/Qwen2.5-32B-Instruct/plain_chunks_pymupdf_filtered",
+    "pdf_docling/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_docling_filtered",
+    "pdf_docling/Qwen2.5-32B-Instruct/plain_chunks_docling_filtered"
+   ],
+   "cut_off": [],
+   "same_as_earlier": [
+    {
+     "round": 1,
+     "aid": "a4",
+     "sets": [
+      "docx/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_docx_filtered",
+      "pdf_docling/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_docling_filtered"
+     ]
+    },
+    {
+     "round": 1,
+     "aid": "a3",
+     "sets": [
+      "docx/Qwen2.5-32B-Instruct/chunks_with_path_docx_filtered",
+      "pdf_docling/Qwen2.5-32B-Instruct/chunks_with_path_docling_filtered"
+     ]
+    }
+   ],
+   "anchors": {
+    "a1": "a2",
+    "a4": "a5"
+   }
+  },
+  "q0404": {
+   "company": "Cendara University",
+   "type": "Comparative",
+   "question": "How does MGMT 112 differ from MGMT 203 in terms of content and prerequisites?",
+   "facts": 2,
+   "answers": {
+    "a3": [
+     "pdf_docling/Qwen2.5-32B-Instruct/chunks_with_path_docling_filtered"
+    ],
+    "a4": [
+     "pdf_pymupdf/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_pymupdf_filtered",
+     "pdf_docling/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_docling_filtered"
+    ]
+   },
+   "no_answer": [
+    "docx/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_docx_filtered",
+    "docx/Qwen2.5-32B-Instruct/plain_chunks_docx_filtered",
+    "pdf_pymupdf/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_pymupdf_filtered",
+    "pdf_pymupdf/Qwen2.5-32B-Instruct/plain_chunks_pymupdf_filtered",
+    "pdf_docling/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_docling_filtered",
+    "pdf_docling/Qwen2.5-32B-Instruct/plain_chunks_docling_filtered"
+   ],
+   "cut_off": [],
+   "same_as_earlier": [
+    {
+     "round": 1,
+     "aid": "a4",
+     "sets": [
+      "docx/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_docx_filtered"
+     ]
+    },
+    {
+     "round": 1,
+     "aid": "a3",
+     "sets": [
+      "docx/Qwen2.5-32B-Instruct/chunks_with_path_docx_filtered",
+      "pdf_pymupdf/Qwen2.5-32B-Instruct/chunks_with_path_pymupdf_filtered"
+     ]
+    }
+   ],
+   "anchors": {
+    "a1": "a2",
+    "a2": "a1"
+   }
+  },
+  "q0405": {
+   "company": "Cendara University",
+   "type": "Open-Ended",
+   "question": "What are the prerequisites for the M.B.A. course MGMT 512: Executive Leadership?",
+   "facts": 1,
+   "answers": {},
+   "no_answer": [],
+   "cut_off": [],
+   "same_as_earlier": [
+    {
+     "round": 1,
+     "aid": "a1",
+     "sets": [
+      "docx/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_docx_filtered",
+      "docx/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_docx_filtered",
+      "docx/Qwen2.5-32B-Instruct/plain_chunks_docx_filtered",
+      "docx/Qwen2.5-32B-Instruct/chunks_with_path_docx_filtered",
+      "pdf_pymupdf/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_pymupdf_filtered",
+      "pdf_pymupdf/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_pymupdf_filtered",
+      "pdf_pymupdf/Qwen2.5-32B-Instruct/plain_chunks_pymupdf_filtered",
+      "pdf_pymupdf/Qwen2.5-32B-Instruct/chunks_with_path_pymupdf_filtered",
+      "pdf_docling/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_docling_filtered",
+      "pdf_docling/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_docling_filtered",
+      "pdf_docling/Qwen2.5-32B-Instruct/plain_chunks_docling_filtered",
+      "pdf_docling/Qwen2.5-32B-Instruct/chunks_with_path_docling_filtered"
+     ]
+    }
+   ],
+   "anchors": {
+    "a1": "a2"
+   }
+  },
+  "q0412": {
+   "company": "Cendara University",
+   "type": "Temporal",
+   "question": "What is the academic year for the courses listed in the Department of Chemistry?",
+   "facts": 1,
+   "answers": {},
+   "no_answer": [
+    "docx/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_docx_filtered",
+    "docx/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_docx_filtered",
+    "docx/Qwen2.5-32B-Instruct/plain_chunks_docx_filtered",
+    "docx/Qwen2.5-32B-Instruct/chunks_with_path_docx_filtered",
+    "pdf_pymupdf/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_pymupdf_filtered",
+    "pdf_pymupdf/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_pymupdf_filtered",
+    "pdf_pymupdf/Qwen2.5-32B-Instruct/plain_chunks_pymupdf_filtered",
+    "pdf_pymupdf/Qwen2.5-32B-Instruct/chunks_with_path_pymupdf_filtered",
+    "pdf_docling/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_docling_filtered",
+    "pdf_docling/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_docling_filtered",
+    "pdf_docling/Qwen2.5-32B-Instruct/plain_chunks_docling_filtered",
+    "pdf_docling/Qwen2.5-32B-Instruct/chunks_with_path_docling_filtered"
+   ],
+   "cut_off": [],
+   "same_as_earlier": [],
+   "anchors": {}
+  },
+  "q0414": {
+   "company": "Cendara University",
+   "type": "Procedural",
+   "question": "How can an employee apply for conference funding at Cendara University?",
+   "facts": 1,
+   "answers": {
+    "a2": [
+     "pdf_pymupdf/Qwen2.5-32B-Instruct/chunks_with_path_pymupdf_filtered",
+     "pdf_docling/Qwen2.5-32B-Instruct/chunks_with_path_docling_filtered"
+    ],
+    "a3": [
+     "pdf_pymupdf/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_pymupdf_filtered"
+    ]
+   },
+   "no_answer": [
+    "docx/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_docx_filtered",
+    "docx/Qwen2.5-32B-Instruct/plain_chunks_docx_filtered",
+    "pdf_pymupdf/Qwen2.5-32B-Instruct/plain_chunks_pymupdf_filtered",
+    "pdf_docling/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_docling_filtered",
+    "pdf_docling/Qwen2.5-32B-Instruct/plain_chunks_docling_filtered"
+   ],
+   "cut_off": [],
+   "same_as_earlier": [
+    {
+     "round": 1,
+     "aid": "a2",
+     "sets": [
+      "docx/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_docx_filtered",
+      "pdf_pymupdf/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_pymupdf_filtered",
+      "pdf_docling/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_docling_filtered"
+     ]
+    },
+    {
+     "round": 1,
+     "aid": "a1",
+     "sets": [
+      "docx/Qwen2.5-32B-Instruct/chunks_with_path_docx_filtered"
+     ]
+    }
+   ],
+   "anchors": {
+    "a1": "a5",
+    "a4": "a4"
+   }
+  },
+  "q0416": {
+   "company": "Cendara University",
+   "type": "Analytical",
+   "question": "Why does Cendara University prioritize leadership development?",
+   "facts": 1,
+   "answers": {
+    "a1": [
+     "pdf_docling/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_docling_filtered"
+    ]
+   },
+   "no_answer": [
+    "docx/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_docx_filtered",
+    "docx/Qwen2.5-32B-Instruct/plain_chunks_docx_filtered",
+    "docx/Qwen2.5-32B-Instruct/chunks_with_path_docx_filtered",
+    "pdf_pymupdf/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_pymupdf_filtered",
+    "pdf_pymupdf/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_pymupdf_filtered",
+    "pdf_pymupdf/Qwen2.5-32B-Instruct/plain_chunks_pymupdf_filtered",
+    "pdf_pymupdf/Qwen2.5-32B-Instruct/chunks_with_path_pymupdf_filtered",
+    "pdf_docling/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_docling_filtered",
+    "pdf_docling/Qwen2.5-32B-Instruct/plain_chunks_docling_filtered",
+    "pdf_docling/Qwen2.5-32B-Instruct/chunks_with_path_docling_filtered"
+   ],
+   "cut_off": [],
+   "same_as_earlier": [
+    {
+     "round": 1,
+     "aid": "a1",
+     "sets": [
+      "docx/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_docx_filtered"
+     ]
+    }
+   ],
+   "anchors": {
+    "a2": "a2",
+    "a3": "a5"
+   }
+  },
+  "q0419": {
+   "company": "Cendara University",
+   "type": "Procedural",
+   "question": "“How can students enroll in upper-level finance courses?”",
+   "facts": 2,
+   "answers": {
+    "a1": [
+     "pdf_pymupdf/Qwen2.5-32B-Instruct/chunks_with_path_pymupdf_filtered"
+    ],
+    "a2": [
+     "docx/Qwen2.5-32B-Instruct/plain_chunks_docx_filtered"
+    ],
+    "a3": [
+     "pdf_pymupdf/Qwen2.5-32B-Instruct/plain_chunks_pymupdf_filtered"
+    ],
+    "a4": [
+     "docx/Qwen2.5-32B-Instruct/chunks_with_path_docx_filtered"
+    ],
+    "a5": [
+     "pdf_docling/Qwen2.5-32B-Instruct/chunks_with_path_docling_filtered"
+    ],
+    "a6": [
+     "pdf_pymupdf/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_pymupdf_filtered"
+    ],
+    "a7": [
+     "pdf_pymupdf/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_pymupdf_filtered"
+    ],
+    "a9": [
+     "pdf_docling/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_docling_filtered"
+    ],
+    "a10": [
+     "pdf_docling/Qwen2.5-32B-Instruct/plain_chunks_docling_filtered"
+    ],
+    "a11": [
+     "docx/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_docx_filtered"
+    ],
+    "a12": [
+     "pdf_docling/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_docling_filtered"
+    ],
+    "a13": [
+     "docx/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_docx_filtered"
+    ]
+   },
+   "no_answer": [],
+   "cut_off": [],
+   "same_as_earlier": [],
+   "anchors": {
+    "a8": "a7",
+    "a14": "a9"
+   }
+  },
+  "q0421": {
+   "company": "Cendara University",
+   "type": "Analytical",
+   "question": "“Why might FINA 480 be considered a vital course for finance majors?”",
+   "facts": 2,
+   "answers": {},
+   "no_answer": [],
+   "cut_off": [],
+   "same_as_earlier": [
+    {
+     "round": 1,
+     "aid": "a8",
+     "sets": [
+      "docx/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_docx_filtered",
+      "pdf_pymupdf/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_pymupdf_filtered",
+      "pdf_docling/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_docling_filtered"
+     ]
+    },
+    {
+     "round": 1,
+     "aid": "a6",
+     "sets": [
+      "docx/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_docx_filtered",
+      "pdf_pymupdf/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_pymupdf_filtered",
+      "pdf_docling/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_docling_filtered"
+     ]
+    },
+    {
+     "round": 1,
+     "aid": "a1",
+     "sets": [
+      "docx/Qwen2.5-32B-Instruct/plain_chunks_docx_filtered",
+      "pdf_pymupdf/Qwen2.5-32B-Instruct/plain_chunks_pymupdf_filtered",
+      "pdf_docling/Qwen2.5-32B-Instruct/plain_chunks_docling_filtered"
+     ]
+    },
+    {
+     "round": 1,
+     "aid": "a7",
+     "sets": [
+      "docx/Qwen2.5-32B-Instruct/chunks_with_path_docx_filtered",
+      "pdf_pymupdf/Qwen2.5-32B-Instruct/chunks_with_path_pymupdf_filtered",
+      "pdf_docling/Qwen2.5-32B-Instruct/chunks_with_path_docling_filtered"
+     ]
+    }
+   ],
+   "anchors": {
+    "a1": "a4",
+    "a2": "a3"
+   }
+  },
+  "q0426": {
+   "company": "Cendara University",
+   "type": "Analytical",
+   "question": "Why might the Environmental Action Network partner with local non-profits for tree planting and river restoration?",
+   "facts": 1,
+   "answers": {
+    "a2": [
+     "pdf_pymupdf/Qwen2.5-32B-Instruct/plain_chunks_pymupdf_filtered",
+     "pdf_pymupdf/Qwen2.5-32B-Instruct/chunks_with_path_pymupdf_filtered",
+     "pdf_docling/Qwen2.5-32B-Instruct/plain_chunks_docling_filtered",
+     "pdf_docling/Qwen2.5-32B-Instruct/chunks_with_path_docling_filtered"
+    ]
+   },
+   "no_answer": [],
+   "cut_off": [],
+   "same_as_earlier": [
+    {
+     "round": 1,
+     "aid": "a2",
+     "sets": [
+      "docx/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_docx_filtered"
+     ]
+    },
+    {
+     "round": 1,
+     "aid": "a3",
+     "sets": [
+      "docx/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_docx_filtered",
+      "pdf_pymupdf/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_pymupdf_filtered",
+      "pdf_pymupdf/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_pymupdf_filtered",
+      "pdf_docling/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_docling_filtered",
+      "pdf_docling/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_docling_filtered"
+     ]
+    },
+    {
+     "round": 1,
+     "aid": "a1",
+     "sets": [
+      "docx/Qwen2.5-32B-Instruct/plain_chunks_docx_filtered",
+      "docx/Qwen2.5-32B-Instruct/chunks_with_path_docx_filtered"
+     ]
+    }
+   ],
+   "anchors": {
+    "a1": "a5",
+    "a3": "a4"
+   }
+  },
+  "q0442": {
+   "company": "Cendara University",
+   "type": "Analytical",
+   "question": "Why is Cendara University recognized internationally?",
+   "facts": 2,
+   "answers": {
+    "a1": [
+     "pdf_pymupdf/Qwen2.5-32B-Instruct/chunks_with_path_pymupdf_filtered"
+    ],
+    "a2": [
+     "pdf_docling/Qwen2.5-32B-Instruct/plain_chunks_docling_filtered"
+    ],
+    "a3": [
+     "docx/Qwen2.5-32B-Instruct/plain_chunks_docx_filtered",
+     "pdf_pymupdf/Qwen2.5-32B-Instruct/plain_chunks_pymupdf_filtered"
+    ],
+    "a5": [
+     "docx/Qwen2.5-32B-Instruct/chunks_with_path_docx_filtered",
+     "pdf_docling/Qwen2.5-32B-Instruct/chunks_with_path_docling_filtered"
+    ]
+   },
+   "no_answer": [],
+   "cut_off": [],
+   "same_as_earlier": [
+    {
+     "round": 1,
+     "aid": "a7",
+     "sets": [
+      "docx/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_docx_filtered",
+      "docx/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_docx_filtered",
+      "pdf_pymupdf/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_pymupdf_filtered",
+      "pdf_pymupdf/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_pymupdf_filtered",
+      "pdf_docling/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_docling_filtered",
+      "pdf_docling/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_docling_filtered"
+     ]
+    }
+   ],
+   "anchors": {
+    "a4": "a8",
+    "a6": "a5"
+   }
+  },
+  "q0450": {
+   "company": "Cendara University",
+   "type": "Descriptive",
+   "question": "What is the structure for the B.Sc. in Public Health program at Cendara University?",
+   "facts": 2,
+   "answers": {
+    "a1": [
+     "pdf_pymupdf/Qwen2.5-32B-Instruct/chunks_with_path_pymupdf_filtered"
+    ],
+    "a3": [
+     "pdf_docling/Qwen2.5-32B-Instruct/chunks_with_path_docling_filtered"
+    ],
+    "a4": [
+     "pdf_docling/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_docling_filtered"
+    ]
+   },
+   "no_answer": [
+    "docx/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_docx_filtered",
+    "docx/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_docx_filtered",
+    "docx/Qwen2.5-32B-Instruct/plain_chunks_docx_filtered",
+    "pdf_pymupdf/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_pymupdf_filtered",
+    "pdf_pymupdf/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_pymupdf_filtered",
+    "pdf_pymupdf/Qwen2.5-32B-Instruct/plain_chunks_pymupdf_filtered",
+    "pdf_docling/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_docling_filtered",
+    "pdf_docling/Qwen2.5-32B-Instruct/plain_chunks_docling_filtered"
+   ],
+   "cut_off": [],
+   "same_as_earlier": [
+    {
+     "round": 1,
+     "aid": "a4",
+     "sets": [
+      "docx/Qwen2.5-32B-Instruct/chunks_with_path_docx_filtered"
+     ]
+    }
+   ],
+   "anchors": {
+    "a2": "a3",
+    "a5": "a5"
+   }
+  },
+  "q0456": {
+   "company": "Cendara University",
+   "type": "Analytical",
+   "question": "Why might Cendara University emphasize diversity and inclusion?",
+   "facts": 3,
+   "answers": {
+    "a1": [
+     "pdf_docling/Qwen2.5-32B-Instruct/chunks_with_path_docling_filtered"
+    ],
+    "a2": [
+     "pdf_pymupdf/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_pymupdf_filtered"
+    ],
+    "a3": [
+     "pdf_pymupdf/Qwen2.5-32B-Instruct/plain_chunks_pymupdf_filtered",
+     "pdf_docling/Qwen2.5-32B-Instruct/plain_chunks_docling_filtered"
+    ],
+    "a4": [
+     "docx/Qwen2.5-32B-Instruct/chunks_with_path_docx_filtered"
+    ],
+    "a5": [
+     "pdf_pymupdf/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_pymupdf_filtered"
+    ],
+    "a7": [
+     "pdf_docling/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_docling_filtered"
+    ],
+    "a8": [
+     "docx/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_docx_filtered"
+    ],
+    "a10": [
+     "pdf_docling/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_docling_filtered"
+    ]
+   },
+   "no_answer": [],
+   "cut_off": [],
+   "same_as_earlier": [
+    {
+     "round": 1,
+     "aid": "a10",
+     "sets": [
+      "docx/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_docx_filtered"
+     ]
+    },
+    {
+     "round": 1,
+     "aid": "a4",
+     "sets": [
+      "docx/Qwen2.5-32B-Instruct/plain_chunks_docx_filtered"
+     ]
+    },
+    {
+     "round": 1,
+     "aid": "a8",
+     "sets": [
+      "pdf_pymupdf/Qwen2.5-32B-Instruct/chunks_with_path_pymupdf_filtered"
+     ]
+    }
+   ],
+   "anchors": {
+    "a6": "a3",
+    "a9": "a6"
+   }
+  },
+  "q0462": {
+   "company": "Cendara University",
+   "type": "Comparative",
+   "question": "“How does Cendara University’s exchange program with Humboldt School of Technology differ from its program with Victoria State University?”",
+   "facts": 1,
+   "answers": {
+    "a2": [
+     "pdf_docling/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_docling_filtered"
+    ],
+    "a3": [
+     "pdf_docling/Qwen2.5-32B-Instruct/plain_chunks_docling_filtered"
+    ],
+    "a5": [
+     "docx/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_docx_filtered"
+    ],
+    "a6": [
+     "docx/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_docx_filtered"
+    ],
+    "a7": [
+     "pdf_pymupdf/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_pymupdf_filtered"
+    ]
+   },
+   "no_answer": [
+    "docx/Qwen2.5-32B-Instruct/chunks_with_path_docx_filtered",
+    "pdf_pymupdf/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_pymupdf_filtered",
+    "pdf_pymupdf/Qwen2.5-32B-Instruct/plain_chunks_pymupdf_filtered",
+    "pdf_pymupdf/Qwen2.5-32B-Instruct/chunks_with_path_pymupdf_filtered",
+    "pdf_docling/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_docling_filtered",
+    "pdf_docling/Qwen2.5-32B-Instruct/chunks_with_path_docling_filtered"
+   ],
+   "cut_off": [],
+   "same_as_earlier": [
+    {
+     "round": 1,
+     "aid": "a5",
+     "sets": [
+      "docx/Qwen2.5-32B-Instruct/plain_chunks_docx_filtered"
+     ]
+    }
+   ],
+   "anchors": {
+    "a1": "a9",
+    "a4": "a3"
+   }
+  },
+  "q0467": {
+   "company": "Cendara University",
+   "type": "Descriptive",
+   "question": "What is the course BIOL 101 about?",
+   "facts": 1,
+   "answers": {},
+   "no_answer": [
+    "docx/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_docx_filtered",
+    "docx/Qwen2.5-32B-Instruct/plain_chunks_docx_filtered",
+    "pdf_pymupdf/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_pymupdf_filtered",
+    "pdf_pymupdf/Qwen2.5-32B-Instruct/plain_chunks_pymupdf_filtered",
+    "pdf_docling/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_docling_filtered",
+    "pdf_docling/Qwen2.5-32B-Instruct/plain_chunks_docling_filtered"
+   ],
+   "cut_off": [],
+   "same_as_earlier": [
+    {
+     "round": 1,
+     "aid": "a4",
+     "sets": [
+      "docx/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_docx_filtered",
+      "pdf_pymupdf/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_pymupdf_filtered",
+      "pdf_docling/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_docling_filtered"
+     ]
+    },
+    {
+     "round": 1,
+     "aid": "a2",
+     "sets": [
+      "docx/Qwen2.5-32B-Instruct/chunks_with_path_docx_filtered",
+      "pdf_pymupdf/Qwen2.5-32B-Instruct/chunks_with_path_pymupdf_filtered",
+      "pdf_docling/Qwen2.5-32B-Instruct/chunks_with_path_docling_filtered"
+     ]
+    }
+   ],
+   "anchors": {
+    "a1": "a1",
+    "a2": "a3"
+   }
+  },
+  "q0472": {
+   "company": "Cendara University",
+   "type": "Comparative",
+   "question": "How does the undergraduate program differ from the graduate program at Cendara University's Department of Computer Science?",
+   "facts": 2,
+   "answers": {
+    "a3": [
+     "pdf_docling/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_docling_filtered"
+    ]
+   },
+   "no_answer": [
+    "docx/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_docx_filtered",
+    "docx/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_docx_filtered",
+    "docx/Qwen2.5-32B-Instruct/plain_chunks_docx_filtered",
+    "docx/Qwen2.5-32B-Instruct/chunks_with_path_docx_filtered",
+    "pdf_pymupdf/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_pymupdf_filtered",
+    "pdf_pymupdf/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_pymupdf_filtered",
+    "pdf_pymupdf/Qwen2.5-32B-Instruct/plain_chunks_pymupdf_filtered",
+    "pdf_pymupdf/Qwen2.5-32B-Instruct/chunks_with_path_pymupdf_filtered",
+    "pdf_docling/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_docling_filtered",
+    "pdf_docling/Qwen2.5-32B-Instruct/plain_chunks_docling_filtered",
+    "pdf_docling/Qwen2.5-32B-Instruct/chunks_with_path_docling_filtered"
+   ],
+   "cut_off": [],
+   "same_as_earlier": [],
+   "anchors": {
+    "a1": "a1",
+    "a2": "a2"
+   }
+  },
+  "q0488": {
+   "company": "Cendara University",
+   "type": "Descriptive",
+   "question": "Can you describe the academic structure of Cendara University?",
+   "facts": 1,
+   "answers": {},
+   "no_answer": [
+    "docx/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_docx_filtered",
+    "docx/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_docx_filtered",
+    "docx/Qwen2.5-32B-Instruct/plain_chunks_docx_filtered",
+    "docx/Qwen2.5-32B-Instruct/chunks_with_path_docx_filtered",
+    "pdf_pymupdf/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_pymupdf_filtered",
+    "pdf_pymupdf/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_pymupdf_filtered",
+    "pdf_pymupdf/Qwen2.5-32B-Instruct/plain_chunks_pymupdf_filtered",
+    "pdf_pymupdf/Qwen2.5-32B-Instruct/chunks_with_path_pymupdf_filtered",
+    "pdf_docling/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_docling_filtered",
+    "pdf_docling/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_docling_filtered",
+    "pdf_docling/Qwen2.5-32B-Instruct/plain_chunks_docling_filtered",
+    "pdf_docling/Qwen2.5-32B-Instruct/chunks_with_path_docling_filtered"
+   ],
+   "cut_off": [],
+   "same_as_earlier": [],
+   "anchors": {
+    "a1": "a1"
+   }
+  },
+  "q0498": {
+   "company": "Cendara University",
+   "type": "Descriptive",
+   "question": "What are the work-study opportunities at Cendara University?",
+   "facts": 2,
+   "answers": {
+    "a2": [
+     "docx/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_docx_filtered"
+    ],
+    "a4": [
+     "pdf_pymupdf/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_pymupdf_filtered"
+    ],
+    "a5": [
+     "docx/Qwen2.5-32B-Instruct/plain_chunks_docx_filtered"
+    ],
+    "a6": [
+     "pdf_pymupdf/Qwen2.5-32B-Instruct/chunks_with_path_pymupdf_filtered"
+    ]
+   },
+   "no_answer": [
+    "docx/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_docx_filtered",
+    "docx/Qwen2.5-32B-Instruct/chunks_with_path_docx_filtered",
+    "pdf_pymupdf/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_pymupdf_filtered",
+    "pdf_pymupdf/Qwen2.5-32B-Instruct/plain_chunks_pymupdf_filtered",
+    "pdf_docling/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_docling_filtered",
+    "pdf_docling/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_docling_filtered",
+    "pdf_docling/Qwen2.5-32B-Instruct/plain_chunks_docling_filtered",
+    "pdf_docling/Qwen2.5-32B-Instruct/chunks_with_path_docling_filtered"
+   ],
+   "cut_off": [],
+   "same_as_earlier": [],
+   "anchors": {
+    "a1": "a2",
+    "a3": "a1"
+   }
+  },
+  "q0500": {
+   "company": "Cendara University",
+   "type": "Descriptive",
+   "question": "What awards did Cendara University receive for sustainability and inclusion in 2023?",
+   "facts": 1,
+   "answers": {
+    "a1": [
+     "docx/Qwen2.5-32B-Instruct/plain_chunks_docx_filtered"
+    ],
+    "a2": [
+     "pdf_docling/Qwen2.5-32B-Instruct/plain_chunks_docling_filtered"
+    ],
+    "a4": [
+     "pdf_docling/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_docling_filtered"
+    ],
+    "a5": [
+     "pdf_docling/Qwen2.5-32B-Instruct/chunks_with_path_docling_filtered"
+    ],
+    "a6": [
+     "pdf_docling/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_docling_filtered"
+    ],
+    "a7": [
+     "pdf_pymupdf/Qwen2.5-32B-Instruct/plain_chunks_pymupdf_filtered"
+    ],
+    "a8": [
+     "pdf_pymupdf/Qwen2.5-32B-Instruct/chunks_with_path_pymupdf_filtered"
+    ]
+   },
+   "no_answer": [],
+   "cut_off": [],
+   "same_as_earlier": [
+    {
+     "round": 1,
+     "aid": "a8",
+     "sets": [
+      "docx/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_docx_filtered",
+      "pdf_pymupdf/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_pymupdf_filtered"
+     ]
+    },
+    {
+     "round": 1,
+     "aid": "a4",
+     "sets": [
+      "docx/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_docx_filtered"
+     ]
+    },
+    {
+     "round": 1,
+     "aid": "a5",
+     "sets": [
+      "docx/Qwen2.5-32B-Instruct/chunks_with_path_docx_filtered",
+      "pdf_pymupdf/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_pymupdf_filtered"
+     ]
+    }
+   ],
+   "anchors": {
+    "a3": "a1",
+    "a9": "a6"
+   }
+  },
+  "q0510": {
+   "company": "Aventro Motors",
+   "type": "Descriptive",
+   "question": "What are the key features of the Aventro Edge Sedan?",
+   "facts": 2,
+   "answers": {
+    "a1": [
+     "pdf_pymupdf/Qwen2.5-32B-Instruct/chunks_with_path_pymupdf_filtered"
+    ],
+    "a3": [
+     "pdf_docling/Qwen2.5-32B-Instruct/chunks_with_path_docling_filtered"
+    ],
+    "a5": [
+     "pdf_docling/Qwen2.5-32B-Instruct/plain_chunks_docling_filtered"
+    ],
+    "a6": [
+     "docx/Qwen2.5-32B-Instruct/chunks_with_path_docx_filtered"
+    ],
+    "a7": [
+     "pdf_docling/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_docling_filtered"
+    ],
+    "a8": [
+     "pdf_pymupdf/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_pymupdf_filtered"
+    ],
+    "a9": [
+     "pdf_docling/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_docling_filtered"
+    ]
+   },
+   "no_answer": [],
+   "cut_off": [],
+   "same_as_earlier": [
+    {
+     "round": 1,
+     "aid": "a8",
+     "sets": [
+      "docx/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_docx_filtered",
+      "pdf_pymupdf/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_pymupdf_filtered"
+     ]
+    },
+    {
+     "round": 1,
+     "aid": "a4",
+     "sets": [
+      "docx/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_docx_filtered"
+     ]
+    },
+    {
+     "round": 1,
+     "aid": "a9",
+     "sets": [
+      "docx/Qwen2.5-32B-Instruct/plain_chunks_docx_filtered",
+      "pdf_pymupdf/Qwen2.5-32B-Instruct/plain_chunks_pymupdf_filtered"
+     ]
+    }
+   ],
+   "anchors": {
+    "a2": "a3",
+    "a4": "a2"
+   }
+  },
+  "q0512": {
+   "company": "Aventro Motors",
+   "type": "Boolean",
+   "question": "Is cruise control available in all variants of the Aventro Edge Sedan?",
+   "facts": 1,
+   "answers": {},
+   "no_answer": [
+    "docx/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_docx_filtered",
+    "docx/Qwen2.5-32B-Instruct/plain_chunks_docx_filtered",
+    "pdf_pymupdf/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_pymupdf_filtered",
+    "pdf_pymupdf/Qwen2.5-32B-Instruct/plain_chunks_pymupdf_filtered",
+    "pdf_docling/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_docling_filtered",
+    "pdf_docling/Qwen2.5-32B-Instruct/plain_chunks_docling_filtered"
+   ],
+   "cut_off": [],
+   "same_as_earlier": [
+    {
+     "round": 1,
+     "aid": "a1",
+     "sets": [
+      "docx/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_docx_filtered",
+      "docx/Qwen2.5-32B-Instruct/chunks_with_path_docx_filtered",
+      "pdf_pymupdf/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_pymupdf_filtered",
+      "pdf_pymupdf/Qwen2.5-32B-Instruct/chunks_with_path_pymupdf_filtered",
+      "pdf_docling/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_docling_filtered",
+      "pdf_docling/Qwen2.5-32B-Instruct/chunks_with_path_docling_filtered"
+     ]
+    }
+   ],
+   "anchors": {
+    "a1": "a3",
+    "a2": "a2"
+   }
+  },
+  "q0530": {
+   "company": "Aventro Motors",
+   "type": "Procedural",
+   "question": "How can I book a test drive for the Aventro Storm SUV?",
+   "facts": 1,
+   "answers": {
+    "a1": [
+     "pdf_pymupdf/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_pymupdf_filtered"
+    ],
+    "a2": [
+     "pdf_pymupdf/Qwen2.5-32B-Instruct/plain_chunks_pymupdf_filtered"
+    ],
+    "a4": [
+     "docx/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_docx_filtered"
+    ],
+    "a5": [
+     "docx/Qwen2.5-32B-Instruct/plain_chunks_docx_filtered",
+     "pdf_docling/Qwen2.5-32B-Instruct/plain_chunks_docling_filtered"
+    ],
+    "a6": [
+     "pdf_docling/Qwen2.5-32B-Instruct/chunks_with_path_docling_filtered"
+    ],
+    "a8": [
+     "pdf_pymupdf/Qwen2.5-32B-Instruct/chunks_with_path_pymupdf_filtered"
+    ]
+   },
+   "no_answer": [],
+   "cut_off": [],
+   "same_as_earlier": [
+    {
+     "round": 1,
+     "aid": "a5",
+     "sets": [
+      "docx/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_docx_filtered",
+      "pdf_pymupdf/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_pymupdf_filtered",
+      "pdf_docling/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_docling_filtered"
+     ]
+    },
+    {
+     "round": 1,
+     "aid": "a3",
+     "sets": [
+      "docx/Qwen2.5-32B-Instruct/chunks_with_path_docx_filtered"
+     ]
+    },
+    {
+     "round": 1,
+     "aid": "a6",
+     "sets": [
+      "pdf_docling/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_docling_filtered"
+     ]
+    }
+   ],
+   "anchors": {
+    "a3": "a10",
+    "a7": "a1"
+   }
+  },
+  "q0535": {
+   "company": "Aventro Motors",
+   "type": "Boolean",
+   "question": "Does the fuel knob release lever in Aventro cars come with a fuel pump icon?",
+   "facts": 2,
+   "answers": {
+    "a3": [
+     "docx/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_docx_filtered",
+     "pdf_docling/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_docling_filtered"
+    ],
+    "a4": [
+     "docx/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_docx_filtered"
+    ]
+   },
+   "no_answer": [
+    "pdf_pymupdf/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_pymupdf_filtered",
+    "pdf_pymupdf/Qwen2.5-32B-Instruct/plain_chunks_pymupdf_filtered"
+   ],
+   "cut_off": [],
+   "same_as_earlier": [
+    {
+     "round": 1,
+     "aid": "a2",
+     "sets": [
+      "docx/Qwen2.5-32B-Instruct/plain_chunks_docx_filtered",
+      "docx/Qwen2.5-32B-Instruct/chunks_with_path_docx_filtered",
+      "pdf_docling/Qwen2.5-32B-Instruct/plain_chunks_docling_filtered"
+     ]
+    },
+    {
+     "round": 1,
+     "aid": "a6",
+     "sets": [
+      "pdf_pymupdf/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_pymupdf_filtered"
+     ]
+    },
+    {
+     "round": 1,
+     "aid": "a5",
+     "sets": [
+      "pdf_pymupdf/Qwen2.5-32B-Instruct/chunks_with_path_pymupdf_filtered",
+      "pdf_docling/Qwen2.5-32B-Instruct/chunks_with_path_docling_filtered"
+     ]
+    },
+    {
+     "round": 1,
+     "aid": "a1",
+     "sets": [
+      "pdf_docling/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_docling_filtered"
+     ]
+    }
+   ],
+   "anchors": {
+    "a1": "a7",
+    "a2": "a3"
+   }
+  },
+  "q0536": {
+   "company": "Aventro Motors",
+   "type": "Descriptive",
+   "question": "What should I do if the fuel knob in an Aventro car is stuck?",
+   "facts": 2,
+   "answers": {
+    "a2": [
+     "pdf_docling/Qwen2.5-32B-Instruct/plain_chunks_docling_filtered"
+    ],
+    "a3": [
+     "docx/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_docx_filtered"
+    ],
+    "a4": [
+     "pdf_docling/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_docling_filtered"
+    ],
+    "a5": [
+     "docx/Qwen2.5-32B-Instruct/chunks_with_path_docx_filtered",
+     "pdf_pymupdf/Qwen2.5-32B-Instruct/chunks_with_path_pymupdf_filtered"
+    ],
+    "a7": [
+     "pdf_docling/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_docling_filtered",
+     "pdf_docling/Qwen2.5-32B-Instruct/chunks_with_path_docling_filtered"
+    ],
+    "a8": [
+     "docx/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_docx_filtered",
+     "pdf_pymupdf/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_pymupdf_filtered",
+     "pdf_pymupdf/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_pymupdf_filtered"
+    ],
+    "a9": [
+     "docx/Qwen2.5-32B-Instruct/plain_chunks_docx_filtered",
+     "pdf_pymupdf/Qwen2.5-32B-Instruct/plain_chunks_pymupdf_filtered"
+    ]
+   },
+   "no_answer": [],
+   "cut_off": [],
+   "same_as_earlier": [],
+   "anchors": {
+    "a1": "a1",
+    "a6": "a3"
+   }
+  },
+  "q0538": {
+   "company": "Aventro Motors",
+   "type": "Descriptive",
+   "question": "What documents are required to sell a car to Aventro Motors?",
+   "facts": 1,
+   "answers": {
+    "a1": [
+     "pdf_docling/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_docling_filtered"
+    ],
+    "a4": [
+     "pdf_pymupdf/Qwen2.5-32B-Instruct/chunks_with_path_pymupdf_filtered"
+    ],
+    "a5": [
+     "pdf_docling/Qwen2.5-32B-Instruct/chunks_with_path_docling_filtered"
+    ]
+   },
+   "no_answer": [
+    "docx/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_docx_filtered",
+    "docx/Qwen2.5-32B-Instruct/plain_chunks_docx_filtered",
+    "pdf_pymupdf/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_pymupdf_filtered",
+    "pdf_pymupdf/Qwen2.5-32B-Instruct/plain_chunks_pymupdf_filtered",
+    "pdf_docling/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_docling_filtered",
+    "pdf_docling/Qwen2.5-32B-Instruct/plain_chunks_docling_filtered"
+   ],
+   "cut_off": [],
+   "same_as_earlier": [
+    {
+     "round": 1,
+     "aid": "a4",
+     "sets": [
+      "docx/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_docx_filtered",
+      "pdf_pymupdf/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_pymupdf_filtered"
+     ]
+    },
+    {
+     "round": 1,
+     "aid": "a1",
+     "sets": [
+      "docx/Qwen2.5-32B-Instruct/chunks_with_path_docx_filtered"
+     ]
+    }
+   ],
+   "anchors": {
+    "a2": "a3",
+    "a3": "a2"
+   }
+  },
+  "q0540": {
+   "company": "Aventro Motors",
+   "type": "Temporal",
+   "question": "How long does the Aventro car selling process take?",
+   "facts": 1,
+   "answers": {
+    "a1": [
+     "pdf_pymupdf/Qwen2.5-32B-Instruct/chunks_with_path_pymupdf_filtered",
+     "pdf_docling/Qwen2.5-32B-Instruct/chunks_with_path_docling_filtered"
+    ]
+   },
+   "no_answer": [
+    "docx/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_docx_filtered",
+    "docx/Qwen2.5-32B-Instruct/plain_chunks_docx_filtered",
+    "pdf_pymupdf/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_pymupdf_filtered",
+    "pdf_pymupdf/Qwen2.5-32B-Instruct/plain_chunks_pymupdf_filtered",
+    "pdf_docling/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_docling_filtered",
+    "pdf_docling/Qwen2.5-32B-Instruct/plain_chunks_docling_filtered"
+   ],
+   "cut_off": [],
+   "same_as_earlier": [
+    {
+     "round": 1,
+     "aid": "a1",
+     "sets": [
+      "docx/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_docx_filtered",
+      "docx/Qwen2.5-32B-Instruct/chunks_with_path_docx_filtered",
+      "pdf_pymupdf/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_pymupdf_filtered",
+      "pdf_docling/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_docling_filtered"
+     ]
+    }
+   ],
+   "anchors": {
+    "a2": "a2"
+   }
+  },
+  "q0567": {
+   "company": "Aventro Motors",
+   "type": "Procedural",
+   "question": "How do I connect my smartwatch to my Aventro vehicle?",
+   "facts": 1,
+   "answers": {
+    "a2": [
+     "pdf_docling/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_docling_filtered"
+    ],
+    "a4": [
+     "pdf_pymupdf/Qwen2.5-32B-Instruct/plain_chunks_pymupdf_filtered"
+    ],
+    "a5": [
+     "pdf_docling/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_docling_filtered"
+    ],
+    "a6": [
+     "pdf_docling/Qwen2.5-32B-Instruct/chunks_with_path_docling_filtered"
+    ],
+    "a7": [
+     "docx/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_docx_filtered"
+    ],
+    "a8": [
+     "docx/Qwen2.5-32B-Instruct/chunks_with_path_docx_filtered"
+    ],
+    "a9": [
+     "pdf_docling/Qwen2.5-32B-Instruct/plain_chunks_docling_filtered"
+    ],
+    "a10": [
+     "docx/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_docx_filtered",
+     "pdf_pymupdf/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_pymupdf_filtered"
+    ]
+   },
+   "no_answer": [],
+   "cut_off": [],
+   "same_as_earlier": [
+    {
+     "round": 1,
+     "aid": "a2",
+     "sets": [
+      "docx/Qwen2.5-32B-Instruct/plain_chunks_docx_filtered"
+     ]
+    },
+    {
+     "round": 1,
+     "aid": "a7",
+     "sets": [
+      "pdf_pymupdf/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_pymupdf_filtered"
+     ]
+    },
+    {
+     "round": 1,
+     "aid": "a1",
+     "sets": [
+      "pdf_pymupdf/Qwen2.5-32B-Instruct/chunks_with_path_pymupdf_filtered"
+     ]
+    }
+   ],
+   "anchors": {
+    "a1": "a8",
+    "a3": "a6"
+   }
+  },
+  "q0571": {
+   "company": "Aventro Motors",
+   "type": "Open-Ended",
+   "question": "What are the available fuel types for the Aventro Pulse Hatchback?",
+   "facts": 1,
+   "answers": {},
+   "no_answer": [],
+   "cut_off": [],
+   "same_as_earlier": [
+    {
+     "round": 1,
+     "aid": "a2",
+     "sets": [
+      "docx/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_docx_filtered",
+      "docx/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_docx_filtered",
+      "docx/Qwen2.5-32B-Instruct/plain_chunks_docx_filtered",
+      "docx/Qwen2.5-32B-Instruct/chunks_with_path_docx_filtered",
+      "pdf_pymupdf/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_pymupdf_filtered",
+      "pdf_pymupdf/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_pymupdf_filtered",
+      "pdf_pymupdf/Qwen2.5-32B-Instruct/plain_chunks_pymupdf_filtered",
+      "pdf_pymupdf/Qwen2.5-32B-Instruct/chunks_with_path_pymupdf_filtered",
+      "pdf_docling/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_docling_filtered",
+      "pdf_docling/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_docling_filtered",
+      "pdf_docling/Qwen2.5-32B-Instruct/plain_chunks_docling_filtered",
+      "pdf_docling/Qwen2.5-32B-Instruct/chunks_with_path_docling_filtered"
+     ]
+    }
+   ],
+   "anchors": {
+    "a1": "a1"
+   }
+  },
+  "q0583": {
+   "company": "Aventro Motors",
+   "type": "Procedural",
+   "question": "What should I do if my Aventro Motors vehicle shows a Battery Warning Light?",
+   "facts": 1,
+   "answers": {
+    "a1": [
+     "docx/Qwen2.5-32B-Instruct/plain_chunks_docx_filtered",
+     "docx/Qwen2.5-32B-Instruct/chunks_with_path_docx_filtered",
+     "pdf_pymupdf/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_pymupdf_filtered",
+     "pdf_pymupdf/Qwen2.5-32B-Instruct/plain_chunks_pymupdf_filtered",
+     "pdf_pymupdf/Qwen2.5-32B-Instruct/chunks_with_path_pymupdf_filtered"
+    ],
+    "a3": [
+     "pdf_docling/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_docling_filtered"
+    ],
+    "a4": [
+     "docx/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_docx_filtered"
+    ],
+    "a6": [
+     "docx/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_docx_filtered"
+    ],
+    "a7": [
+     "pdf_pymupdf/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_pymupdf_filtered"
+    ],
+    "a8": [
+     "pdf_docling/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_docling_filtered"
+    ]
+   },
+   "no_answer": [],
+   "cut_off": [],
+   "same_as_earlier": [
+    {
+     "round": 1,
+     "aid": "a1",
+     "sets": [
+      "pdf_docling/Qwen2.5-32B-Instruct/plain_chunks_docling_filtered",
+      "pdf_docling/Qwen2.5-32B-Instruct/chunks_with_path_docling_filtered"
+     ]
+    }
+   ],
+   "anchors": {
+    "a2": "a3",
+    "a5": "a6"
+   }
+  },
+  "q0591": {
+   "company": "Aventro Motors",
+   "type": "Open-Ended",
+   "question": "What are the benefits of adjusting the steering wheel?",
+   "facts": 2,
+   "answers": {
+    "a3": [
+     "pdf_pymupdf/Qwen2.5-32B-Instruct/chunks_with_path_pymupdf_filtered",
+     "pdf_docling/Qwen2.5-32B-Instruct/chunks_with_path_docling_filtered"
+    ],
+    "a4": [
+     "pdf_docling/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_docling_filtered"
+    ]
+   },
+   "no_answer": [],
+   "cut_off": [],
+   "same_as_earlier": [
+    {
+     "round": 1,
+     "aid": "a3",
+     "sets": [
+      "docx/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_docx_filtered",
+      "pdf_pymupdf/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_pymupdf_filtered"
+     ]
+    },
+    {
+     "round": 1,
+     "aid": "a7",
+     "sets": [
+      "docx/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_docx_filtered",
+      "pdf_pymupdf/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_pymupdf_filtered",
+      "pdf_docling/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_docling_filtered"
+     ]
+    },
+    {
+     "round": 1,
+     "aid": "a2",
+     "sets": [
+      "docx/Qwen2.5-32B-Instruct/plain_chunks_docx_filtered",
+      "pdf_pymupdf/Qwen2.5-32B-Instruct/plain_chunks_pymupdf_filtered",
+      "pdf_docling/Qwen2.5-32B-Instruct/plain_chunks_docling_filtered"
+     ]
+    },
+    {
+     "round": 1,
+     "aid": "a1",
+     "sets": [
+      "docx/Qwen2.5-32B-Instruct/chunks_with_path_docx_filtered"
+     ]
+    }
+   ],
+   "anchors": {
+    "a1": "a8",
+    "a2": "a5"
+   }
+  },
+  "q0617": {
+   "company": "Aventro Motors",
+   "type": "Open-Ended",
+   "question": "What are the engine options for the Aventro Grand SUV?",
+   "facts": 1,
+   "answers": {
+    "a1": [
+     "pdf_docling/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_docling_filtered",
+     "pdf_docling/Qwen2.5-32B-Instruct/chunks_with_path_docling_filtered"
+    ],
+    "a3": [
+     "pdf_pymupdf/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_pymupdf_filtered"
+    ],
+    "a5": [
+     "docx/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_docx_filtered"
+    ]
+   },
+   "no_answer": [],
+   "cut_off": [],
+   "same_as_earlier": [
+    {
+     "round": 1,
+     "aid": "a6",
+     "sets": [
+      "docx/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_docx_filtered",
+      "docx/Qwen2.5-32B-Instruct/plain_chunks_docx_filtered",
+      "docx/Qwen2.5-32B-Instruct/chunks_with_path_docx_filtered",
+      "pdf_pymupdf/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_pymupdf_filtered",
+      "pdf_pymupdf/Qwen2.5-32B-Instruct/plain_chunks_pymupdf_filtered",
+      "pdf_docling/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_docling_filtered",
+      "pdf_docling/Qwen2.5-32B-Instruct/plain_chunks_docling_filtered"
+     ]
+    },
+    {
+     "round": 1,
+     "aid": "a4",
+     "sets": [
+      "pdf_pymupdf/Qwen2.5-32B-Instruct/chunks_with_path_pymupdf_filtered"
+     ]
+    }
+   ],
+   "anchors": {
+    "a2": "a1",
+    "a4": "a3"
+   }
+  },
+  "q0622": {
+   "company": "Aventro Motors",
+   "type": "Analytical",
+   "question": "Why is it essential to consult Aventro Service Centers before installing third-party accessories?",
+   "facts": 2,
+   "answers": {
+    "a2": [
+     "pdf_docling/Qwen2.5-32B-Instruct/plain_chunks_docling_filtered"
+    ],
+    "a3": [
+     "docx/Qwen2.5-32B-Instruct/plain_chunks_docx_filtered"
+    ],
+    "a4": [
+     "docx/Qwen2.5-32B-Instruct/chunks_with_path_docx_filtered",
+     "pdf_pymupdf/Qwen2.5-32B-Instruct/chunks_with_path_pymupdf_filtered",
+     "pdf_docling/Qwen2.5-32B-Instruct/chunks_with_path_docling_filtered"
+    ],
+    "a5": [
+     "pdf_pymupdf/Qwen2.5-32B-Instruct/plain_chunks_pymupdf_filtered"
+    ],
+    "a6": [
+     "docx/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_docx_filtered",
+     "pdf_pymupdf/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_pymupdf_filtered",
+     "pdf_docling/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_docling_filtered",
+     "pdf_docling/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_docling_filtered"
+    ],
+    "a7": [
+     "pdf_pymupdf/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_pymupdf_filtered"
+    ]
+   },
+   "no_answer": [],
+   "cut_off": [],
+   "same_as_earlier": [
+    {
+     "round": 1,
+     "aid": "a6",
+     "sets": [
+      "docx/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_docx_filtered"
+     ]
+    }
+   ],
+   "anchors": {
+    "a1": "a8",
+    "a8": "a3"
+   }
+  },
+  "q0625": {
+   "company": "Aventro Motors",
+   "type": "Descriptive",
+   "question": "Where is the Aventro Service Center located in Mumbai?",
+   "facts": 1,
+   "answers": {},
+   "no_answer": [],
+   "cut_off": [],
+   "same_as_earlier": [
+    {
+     "round": 1,
+     "aid": "a2",
+     "sets": [
+      "docx/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_docx_filtered",
+      "docx/Qwen2.5-32B-Instruct/plain_chunks_docx_filtered",
+      "docx/Qwen2.5-32B-Instruct/chunks_with_path_docx_filtered",
+      "pdf_pymupdf/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_pymupdf_filtered",
+      "pdf_pymupdf/Qwen2.5-32B-Instruct/plain_chunks_pymupdf_filtered",
+      "pdf_pymupdf/Qwen2.5-32B-Instruct/chunks_with_path_pymupdf_filtered",
+      "pdf_docling/Qwen2.5-32B-Instruct/plain_chunks_docling_filtered",
+      "pdf_docling/Qwen2.5-32B-Instruct/chunks_with_path_docling_filtered"
+     ]
+    },
+    {
+     "round": 1,
+     "aid": "a3",
+     "sets": [
+      "docx/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_docx_filtered",
+      "pdf_pymupdf/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_pymupdf_filtered",
+      "pdf_docling/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_docling_filtered",
+      "pdf_docling/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_docling_filtered"
+     ]
+    }
+   ],
+   "anchors": {
+    "a1": "a1"
+   }
+  },
+  "q0635": {
+   "company": "Aventro Motors",
+   "type": "Analytical",
+   "question": "Why are Traction Control systems important for vehicle safety?",
+   "facts": 1,
+   "answers": {
+    "a3": [
+     "docx/Qwen2.5-32B-Instruct/plain_chunks_docx_filtered",
+     "pdf_pymupdf/Qwen2.5-32B-Instruct/plain_chunks_pymupdf_filtered",
+     "pdf_docling/Qwen2.5-32B-Instruct/plain_chunks_docling_filtered"
+    ]
+   },
+   "no_answer": [],
+   "cut_off": [],
+   "same_as_earlier": [
+    {
+     "round": 1,
+     "aid": "a6",
+     "sets": [
+      "docx/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_docx_filtered",
+      "pdf_pymupdf/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_pymupdf_filtered",
+      "pdf_docling/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_docling_filtered"
+     ]
+    },
+    {
+     "round": 1,
+     "aid": "a3",
+     "sets": [
+      "docx/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_docx_filtered",
+      "pdf_pymupdf/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_pymupdf_filtered",
+      "pdf_docling/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_docling_filtered"
+     ]
+    },
+    {
+     "round": 1,
+     "aid": "a8",
+     "sets": [
+      "docx/Qwen2.5-32B-Instruct/chunks_with_path_docx_filtered",
+      "pdf_pymupdf/Qwen2.5-32B-Instruct/chunks_with_path_pymupdf_filtered",
+      "pdf_docling/Qwen2.5-32B-Instruct/chunks_with_path_docling_filtered"
+     ]
+    }
+   ],
+   "anchors": {
+    "a1": "a9",
+    "a2": "a5"
+   }
+  },
+  "q0638": {
+   "company": "Aventro Motors",
+   "type": "Comparative",
+   "question": "How does Aventro Motors' ownership compare to other automotive companies?",
+   "facts": 1,
+   "answers": {
+    "a2": [
+     "docx/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_docx_filtered"
+    ],
+    "a4": [
+     "pdf_docling/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_docling_filtered"
+    ]
+   },
+   "no_answer": [
+    "docx/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_docx_filtered",
+    "docx/Qwen2.5-32B-Instruct/plain_chunks_docx_filtered",
+    "docx/Qwen2.5-32B-Instruct/chunks_with_path_docx_filtered",
+    "pdf_pymupdf/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_pymupdf_filtered",
+    "pdf_pymupdf/Qwen2.5-32B-Instruct/plain_chunks_pymupdf_filtered",
+    "pdf_pymupdf/Qwen2.5-32B-Instruct/chunks_with_path_pymupdf_filtered",
+    "pdf_docling/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_docling_filtered",
+    "pdf_docling/Qwen2.5-32B-Instruct/plain_chunks_docling_filtered",
+    "pdf_docling/Qwen2.5-32B-Instruct/chunks_with_path_docling_filtered"
+   ],
+   "cut_off": [],
+   "same_as_earlier": [
+    {
+     "round": 1,
+     "aid": "a1",
+     "sets": [
+      "pdf_pymupdf/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_pymupdf_filtered"
+     ]
+    }
+   ],
+   "anchors": {
+    "a1": "a3",
+    "a3": "a2"
+   }
+  },
+  "q0641": {
+   "company": "Aventro Motors",
+   "type": "Boolean",
+   "question": "Is Aventro Motors led by its founders?",
+   "facts": 1,
+   "answers": {
+    "a2": [
+     "pdf_pymupdf/Qwen2.5-32B-Instruct/chunks_with_path_pymupdf_filtered",
+     "pdf_docling/Qwen2.5-32B-Instruct/chunks_with_path_docling_filtered"
+    ]
+   },
+   "no_answer": [
+    "docx/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_docx_filtered",
+    "docx/Qwen2.5-32B-Instruct/plain_chunks_docx_filtered",
+    "pdf_pymupdf/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_pymupdf_filtered",
+    "pdf_pymupdf/Qwen2.5-32B-Instruct/plain_chunks_pymupdf_filtered",
+    "pdf_docling/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_docling_filtered",
+    "pdf_docling/Qwen2.5-32B-Instruct/plain_chunks_docling_filtered"
+   ],
+   "cut_off": [],
+   "same_as_earlier": [
+    {
+     "round": 1,
+     "aid": "a5",
+     "sets": [
+      "docx/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_docx_filtered",
+      "pdf_pymupdf/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_pymupdf_filtered",
+      "pdf_docling/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_docling_filtered"
+     ]
+    },
+    {
+     "round": 1,
+     "aid": "a4",
+     "sets": [
+      "docx/Qwen2.5-32B-Instruct/chunks_with_path_docx_filtered"
+     ]
+    }
+   ],
+   "anchors": {
+    "a1": "a3",
+    "a3": "a1"
+   }
+  },
+  "q0650": {
+   "company": "Aventro Motors",
+   "type": "Comparative",
+   "question": "How does ABS differ in effectiveness on wet roads compared to loose gravel?",
+   "facts": 1,
+   "answers": {
+    "a1": [
+     "docx/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_docx_filtered"
+    ],
+    "a3": [
+     "docx/Qwen2.5-32B-Instruct/chunks_with_path_docx_filtered"
+    ]
+   },
+   "no_answer": [],
+   "cut_off": [],
+   "same_as_earlier": [
+    {
+     "round": 1,
+     "aid": "a6",
+     "sets": [
+      "docx/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_docx_filtered",
+      "pdf_pymupdf/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_pymupdf_filtered",
+      "pdf_docling/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_docling_filtered"
+     ]
+    },
+    {
+     "round": 1,
+     "aid": "a10",
+     "sets": [
+      "docx/Qwen2.5-32B-Instruct/plain_chunks_docx_filtered",
+      "pdf_pymupdf/Qwen2.5-32B-Instruct/plain_chunks_pymupdf_filtered",
+      "pdf_docling/Qwen2.5-32B-Instruct/plain_chunks_docling_filtered"
+     ]
+    },
+    {
+     "round": 1,
+     "aid": "a5",
+     "sets": [
+      "pdf_pymupdf/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_pymupdf_filtered",
+      "pdf_docling/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_docling_filtered"
+     ]
+    },
+    {
+     "round": 1,
+     "aid": "a7",
+     "sets": [
+      "pdf_pymupdf/Qwen2.5-32B-Instruct/chunks_with_path_pymupdf_filtered",
+      "pdf_docling/Qwen2.5-32B-Instruct/chunks_with_path_docling_filtered"
+     ]
+    }
+   ],
+   "anchors": {
+    "a2": "a1",
+    "a4": "a3"
+   }
+  },
+  "q0652": {
+   "company": "Aventro Motors",
+   "type": "Descriptive",
+   "question": "What is the Aventro Prime Sedan?",
+   "facts": 1,
+   "answers": {
+    "a3": [
+     "docx/Qwen2.5-32B-Instruct/plain_chunks_docx_filtered"
+    ],
+    "a4": [
+     "pdf_pymupdf/Qwen2.5-32B-Instruct/plain_chunks_pymupdf_filtered"
+    ]
+   },
+   "no_answer": [],
+   "cut_off": [],
+   "same_as_earlier": [
+    {
+     "round": 1,
+     "aid": "a5",
+     "sets": [
+      "docx/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_docx_filtered",
+      "pdf_docling/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_docling_filtered"
+     ]
+    },
+    {
+     "round": 1,
+     "aid": "a8",
+     "sets": [
+      "docx/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_docx_filtered",
+      "pdf_pymupdf/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_pymupdf_filtered",
+      "pdf_pymupdf/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_pymupdf_filtered",
+      "pdf_docling/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_docling_filtered"
+     ]
+    },
+    {
+     "round": 1,
+     "aid": "a7",
+     "sets": [
+      "docx/Qwen2.5-32B-Instruct/chunks_with_path_docx_filtered",
+      "pdf_pymupdf/Qwen2.5-32B-Instruct/chunks_with_path_pymupdf_filtered",
+      "pdf_docling/Qwen2.5-32B-Instruct/chunks_with_path_docling_filtered"
+     ]
+    },
+    {
+     "round": 1,
+     "aid": "a1",
+     "sets": [
+      "pdf_docling/Qwen2.5-32B-Instruct/plain_chunks_docling_filtered"
+     ]
+    }
+   ],
+   "anchors": {
+    "a1": "a6",
+    "a2": "a2"
+   }
+  },
+  "q0656": {
+   "company": "Aventro Motors",
+   "type": "Procedural",
+   "question": "How do I set my car AC to defog quickly during the monsoon?",
+   "facts": 1,
+   "answers": {
+    "a2": [
+     "docx/Qwen2.5-32B-Instruct/plain_chunks_docx_filtered"
+    ],
+    "a3": [
+     "docx/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_docx_filtered"
+    ],
+    "a4": [
+     "pdf_docling/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_docling_filtered"
+    ],
+    "a5": [
+     "pdf_pymupdf/Qwen2.5-32B-Instruct/plain_chunks_pymupdf_filtered"
+    ],
+    "a6": [
+     "docx/Qwen2.5-32B-Instruct/chunks_with_path_docx_filtered"
+    ],
+    "a8": [
+     "pdf_pymupdf/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_pymupdf_filtered"
+    ],
+    "a9": [
+     "pdf_docling/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_docling_filtered"
+    ],
+    "a10": [
+     "pdf_docling/Qwen2.5-32B-Instruct/plain_chunks_docling_filtered",
+     "pdf_docling/Qwen2.5-32B-Instruct/chunks_with_path_docling_filtered"
+    ]
+   },
+   "no_answer": [],
+   "cut_off": [],
+   "same_as_earlier": [
+    {
+     "round": 1,
+     "aid": "a5",
+     "sets": [
+      "docx/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_docx_filtered"
+     ]
+    },
+    {
+     "round": 1,
+     "aid": "a1",
+     "sets": [
+      "pdf_pymupdf/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_pymupdf_filtered"
+     ]
+    },
+    {
+     "round": 1,
+     "aid": "a4",
+     "sets": [
+      "pdf_pymupdf/Qwen2.5-32B-Instruct/chunks_with_path_pymupdf_filtered"
+     ]
+    }
+   ],
+   "anchors": {
+    "a1": "a6",
+    "a7": "a3"
+   }
+  },
+  "q0660": {
+   "company": "Aventro Motors",
+   "type": "Descriptive",
+   "question": "What is the process for ensuring the quality of Aventro Certified Pre-Owned Cars?",
+   "facts": 2,
+   "answers": {
+    "a1": [
+     "docx/Qwen2.5-32B-Instruct/chunks_with_path_docx_filtered"
+    ],
+    "a2": [
+     "docx/Qwen2.5-32B-Instruct/plain_chunks_docx_filtered"
+    ],
+    "a3": [
+     "pdf_pymupdf/Qwen2.5-32B-Instruct/chunks_with_path_pymupdf_filtered",
+     "pdf_docling/Qwen2.5-32B-Instruct/chunks_with_path_docling_filtered"
+    ],
+    "a4": [
+     "pdf_pymupdf/Qwen2.5-32B-Instruct/plain_chunks_pymupdf_filtered"
+    ],
+    "a5": [
+     "pdf_pymupdf/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_pymupdf_filtered"
+    ],
+    "a6": [
+     "docx/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_docx_filtered"
+    ],
+    "a8": [
+     "pdf_pymupdf/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_pymupdf_filtered",
+     "pdf_docling/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_docling_filtered"
+    ],
+    "a9": [
+     "pdf_docling/Qwen2.5-32B-Instruct/plain_chunks_docling_filtered"
+    ],
+    "a10": [
+     "docx/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_docx_filtered"
+    ],
+    "a11": [
+     "pdf_docling/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_docling_filtered"
+    ]
+   },
+   "no_answer": [],
+   "cut_off": [],
+   "same_as_earlier": [],
+   "anchors": {
+    "a7": "a10",
+    "a12": "a2"
+   }
+  },
+  "q0663": {
+   "company": "Aventro Motors",
+   "type": "Procedural",
+   "question": "How can I purchase a pre-owned car from Aventro Motors?",
+   "facts": 2,
+   "answers": {
+    "a2": [
+     "docx/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_docx_filtered"
+    ],
+    "a3": [
+     "docx/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_docx_filtered"
+    ],
+    "a4": [
+     "pdf_docling/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_docling_filtered"
+    ],
+    "a6": [
+     "pdf_docling/Qwen2.5-32B-Instruct/plain_chunks_docling_filtered"
+    ],
+    "a7": [
+     "docx/Qwen2.5-32B-Instruct/plain_chunks_docx_filtered"
+    ],
+    "a8": [
+     "pdf_pymupdf/Qwen2.5-32B-Instruct/plain_chunks_pymupdf_filtered"
+    ],
+    "a9": [
+     "pdf_docling/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_docling_filtered"
+    ],
+    "a10": [
+     "pdf_pymupdf/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_pymupdf_filtered"
+    ],
+    "a11": [
+     "pdf_pymupdf/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_pymupdf_filtered"
+    ]
+   },
+   "no_answer": [
+    "docx/Qwen2.5-32B-Instruct/chunks_with_path_docx_filtered",
+    "pdf_pymupdf/Qwen2.5-32B-Instruct/chunks_with_path_pymupdf_filtered",
+    "pdf_docling/Qwen2.5-32B-Instruct/chunks_with_path_docling_filtered"
+   ],
+   "cut_off": [],
+   "same_as_earlier": [],
+   "anchors": {
+    "a1": "a4",
+    "a5": "a1"
+   }
+  },
+  "q0667": {
+   "company": "Aventro Motors",
+   "type": "Procedural",
+   "question": "How do I use the hands-free option to open the boot?",
+   "facts": 1,
+   "answers": {
+    "a1": [
+     "pdf_docling/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_docling_filtered"
+    ]
+   },
+   "no_answer": [],
+   "cut_off": [],
+   "same_as_earlier": [
+    {
+     "round": 1,
+     "aid": "a5",
+     "sets": [
+      "docx/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_docx_filtered",
+      "pdf_pymupdf/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_pymupdf_filtered"
+     ]
+    },
+    {
+     "round": 1,
+     "aid": "a1",
+     "sets": [
+      "docx/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_docx_filtered",
+      "pdf_pymupdf/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_pymupdf_filtered",
+      "pdf_docling/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_docling_filtered"
+     ]
+    },
+    {
+     "round": 1,
+     "aid": "a4",
+     "sets": [
+      "docx/Qwen2.5-32B-Instruct/plain_chunks_docx_filtered",
+      "pdf_pymupdf/Qwen2.5-32B-Instruct/plain_chunks_pymupdf_filtered",
+      "pdf_docling/Qwen2.5-32B-Instruct/plain_chunks_docling_filtered"
+     ]
+    },
+    {
+     "round": 1,
+     "aid": "a2",
+     "sets": [
+      "docx/Qwen2.5-32B-Instruct/chunks_with_path_docx_filtered",
+      "pdf_pymupdf/Qwen2.5-32B-Instruct/chunks_with_path_pymupdf_filtered",
+      "pdf_docling/Qwen2.5-32B-Instruct/chunks_with_path_docling_filtered"
+     ]
+    }
+   ],
+   "anchors": {
+    "a2": "a3",
+    "a3": "a6"
+   }
+  },
+  "q0669": {
+   "company": "Aventro Motors",
+   "type": "Comparative",
+   "question": "How does the Aventro Swift Sedan compare to other sedans on the market?",
+   "facts": 1,
+   "answers": {
+    "a1": [
+     "pdf_docling/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_docling_filtered"
+    ],
+    "a3": [
+     "pdf_pymupdf/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_pymupdf_filtered"
+    ],
+    "a4": [
+     "docx/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_docx_filtered"
+    ],
+    "a5": [
+     "pdf_pymupdf/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_pymupdf_filtered",
+     "pdf_docling/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_docling_filtered"
+    ],
+    "a7": [
+     "docx/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_docx_filtered"
+    ]
+   },
+   "no_answer": [
+    "docx/Qwen2.5-32B-Instruct/plain_chunks_docx_filtered",
+    "docx/Qwen2.5-32B-Instruct/chunks_with_path_docx_filtered",
+    "pdf_pymupdf/Qwen2.5-32B-Instruct/plain_chunks_pymupdf_filtered",
+    "pdf_pymupdf/Qwen2.5-32B-Instruct/chunks_with_path_pymupdf_filtered",
+    "pdf_docling/Qwen2.5-32B-Instruct/plain_chunks_docling_filtered",
+    "pdf_docling/Qwen2.5-32B-Instruct/chunks_with_path_docling_filtered"
+   ],
+   "cut_off": [],
+   "same_as_earlier": [],
+   "anchors": {
+    "a2": "a4",
+    "a6": "a2"
+   }
+  },
+  "q0675": {
+   "company": "Aventro Motors",
+   "type": "Analytical",
+   "question": "Why does Aventro Motors offer different discount rates to corporate and government entities?",
+   "facts": 3,
+   "answers": {
+    "a1": [
+     "docx/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_docx_filtered"
+    ],
+    "a2": [
+     "pdf_pymupdf/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_pymupdf_filtered"
+    ]
+   },
+   "no_answer": [
+    "docx/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_docx_filtered",
+    "docx/Qwen2.5-32B-Instruct/plain_chunks_docx_filtered",
+    "docx/Qwen2.5-32B-Instruct/chunks_with_path_docx_filtered",
+    "pdf_pymupdf/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_pymupdf_filtered",
+    "pdf_pymupdf/Qwen2.5-32B-Instruct/plain_chunks_pymupdf_filtered",
+    "pdf_pymupdf/Qwen2.5-32B-Instruct/chunks_with_path_pymupdf_filtered",
+    "pdf_docling/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_docling_filtered",
+    "pdf_docling/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_docling_filtered",
+    "pdf_docling/Qwen2.5-32B-Instruct/plain_chunks_docling_filtered",
+    "pdf_docling/Qwen2.5-32B-Instruct/chunks_with_path_docling_filtered"
+   ],
+   "cut_off": [],
+   "same_as_earlier": [],
+   "anchors": {
+    "a3": "a4",
+    "a4": "a1"
+   }
+  },
+  "q0737": {
+   "company": "Velvera Technologies",
+   "type": "Procedural",
+   "question": "How do I initiate a corporate booking with Velvera?",
+   "facts": 1,
+   "answers": {
+    "a1": [
+     "docx/Qwen2.5-32B-Instruct/plain_chunks_docx_filtered",
+     "docx/Qwen2.5-32B-Instruct/chunks_with_path_docx_filtered"
+    ],
+    "a3": [
+     "pdf_pymupdf/Qwen2.5-32B-Instruct/plain_chunks_pymupdf_filtered",
+     "pdf_pymupdf/Qwen2.5-32B-Instruct/chunks_with_path_pymupdf_filtered",
+     "pdf_docling/Qwen2.5-32B-Instruct/plain_chunks_docling_filtered",
+     "pdf_docling/Qwen2.5-32B-Instruct/chunks_with_path_docling_filtered"
+    ],
+    "a4": [
+     "pdf_pymupdf/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_pymupdf_filtered",
+     "pdf_pymupdf/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_pymupdf_filtered",
+     "pdf_docling/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_docling_filtered",
+     "pdf_docling/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_docling_filtered"
+    ]
+   },
+   "no_answer": [],
+   "cut_off": [],
+   "same_as_earlier": [
+    {
+     "round": 1,
+     "aid": "a3",
+     "sets": [
+      "docx/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_docx_filtered",
+      "docx/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_docx_filtered"
+     ]
+    }
+   ],
+   "anchors": {
+    "a2": "a5",
+    "a5": "a2"
+   }
+  },
+  "q0754": {
+   "company": "Velvera Technologies",
+   "type": "Comparative",
+   "question": "How do Velvera Buds Deluxe and Velvera Headphones Deluxe differ?",
+   "facts": 1,
+   "answers": {
+    "a1": [
+     "pdf_pymupdf/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_pymupdf_filtered"
+    ],
+    "a2": [
+     "docx/Qwen2.5-32B-Instruct/plain_chunks_docx_filtered"
+    ],
+    "a3": [
+     "pdf_docling/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_docling_filtered"
+    ],
+    "a4": [
+     "pdf_docling/Qwen2.5-32B-Instruct/plain_chunks_docling_filtered"
+    ],
+    "a6": [
+     "pdf_docling/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_docling_filtered"
+    ],
+    "a7": [
+     "docx/Qwen2.5-32B-Instruct/chunks_with_path_docx_filtered"
+    ],
+    "a8": [
+     "pdf_pymupdf/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_pymupdf_filtered"
+    ],
+    "a9": [
+     "pdf_pymupdf/Qwen2.5-32B-Instruct/chunks_with_path_pymupdf_filtered"
+    ],
+    "a11": [
+     "pdf_docling/Qwen2.5-32B-Instruct/chunks_with_path_docling_filtered"
+    ],
+    "a12": [
+     "docx/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_docx_filtered"
+    ]
+   },
+   "no_answer": [
+    "pdf_pymupdf/Qwen2.5-32B-Instruct/plain_chunks_pymupdf_filtered"
+   ],
+   "cut_off": [],
+   "same_as_earlier": [
+    {
+     "round": 1,
+     "aid": "a2",
+     "sets": [
+      "docx/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_docx_filtered"
+     ]
+    }
+   ],
+   "anchors": {
+    "a5": "a4",
+    "a10": "a10"
+   }
+  },
+  "q0760": {
+   "company": "Velvera Technologies",
+   "type": "Analytical",
+   "question": "Why is it important to keep my Velvera device updated?",
+   "facts": 1,
+   "answers": {
+    "a1": [
+     "pdf_pymupdf/Qwen2.5-32B-Instruct/plain_chunks_pymupdf_filtered",
+     "pdf_pymupdf/Qwen2.5-32B-Instruct/chunks_with_path_pymupdf_filtered"
+    ],
+    "a2": [
+     "pdf_docling/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_docling_filtered"
+    ],
+    "a3": [
+     "docx/Qwen2.5-32B-Instruct/chunks_with_path_docx_filtered"
+    ],
+    "a4": [
+     "pdf_docling/Qwen2.5-32B-Instruct/chunks_with_path_docling_filtered"
+    ],
+    "a5": [
+     "docx/Qwen2.5-32B-Instruct/plain_chunks_docx_filtered",
+     "pdf_docling/Qwen2.5-32B-Instruct/plain_chunks_docling_filtered"
+    ],
+    "a6": [
+     "docx/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_docx_filtered"
+    ],
+    "a7": [
+     "pdf_pymupdf/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_pymupdf_filtered"
+    ],
+    "a8": [
+     "docx/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_docx_filtered"
+    ],
+    "a10": [
+     "pdf_docling/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_docling_filtered"
+    ],
+    "a12": [
+     "pdf_pymupdf/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_pymupdf_filtered"
+    ]
+   },
+   "no_answer": [],
+   "cut_off": [],
+   "same_as_earlier": [],
+   "anchors": {
+    "a9": "a6",
+    "a11": "a2"
+   }
+  },
+  "q0764": {
+   "company": "Velvera Technologies",
+   "type": "Open-Ended",
+   "question": "What types of services are offered at the Delhi service center?",
+   "facts": 1,
+   "answers": {
+    "a1": [
+     "pdf_pymupdf/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_pymupdf_filtered"
+    ],
+    "a2": [
+     "pdf_pymupdf/Qwen2.5-32B-Instruct/plain_chunks_pymupdf_filtered"
+    ],
+    "a3": [
+     "pdf_docling/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_docling_filtered"
+    ],
+    "a4": [
+     "pdf_pymupdf/Qwen2.5-32B-Instruct/chunks_with_path_pymupdf_filtered"
+    ],
+    "a5": [
+     "pdf_pymupdf/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_pymupdf_filtered"
+    ],
+    "a6": [
+     "pdf_docling/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_docling_filtered"
+    ]
+   },
+   "no_answer": [],
+   "cut_off": [],
+   "same_as_earlier": [
+    {
+     "round": 1,
+     "aid": "a2",
+     "sets": [
+      "docx/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_docx_filtered",
+      "docx/Qwen2.5-32B-Instruct/plain_chunks_docx_filtered",
+      "docx/Qwen2.5-32B-Instruct/chunks_with_path_docx_filtered",
+      "pdf_docling/Qwen2.5-32B-Instruct/plain_chunks_docling_filtered",
+      "pdf_docling/Qwen2.5-32B-Instruct/chunks_with_path_docling_filtered"
+     ]
+    },
+    {
+     "round": 1,
+     "aid": "a3",
+     "sets": [
+      "docx/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_docx_filtered"
+     ]
+    }
+   ],
+   "anchors": {
+    "a7": "a1"
+   }
+  },
+  "q0788": {
+   "company": "Velvera Technologies",
+   "type": "Temporal",
+   "question": "When will the official support end for the One and Core Series?",
+   "facts": 1,
+   "answers": {},
+   "no_answer": [],
+   "cut_off": [],
+   "same_as_earlier": [
+    {
+     "round": 1,
+     "aid": "a2",
+     "sets": [
+      "docx/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_docx_filtered",
+      "docx/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_docx_filtered",
+      "docx/Qwen2.5-32B-Instruct/plain_chunks_docx_filtered",
+      "docx/Qwen2.5-32B-Instruct/chunks_with_path_docx_filtered",
+      "pdf_pymupdf/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_pymupdf_filtered",
+      "pdf_pymupdf/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_pymupdf_filtered",
+      "pdf_pymupdf/Qwen2.5-32B-Instruct/plain_chunks_pymupdf_filtered",
+      "pdf_pymupdf/Qwen2.5-32B-Instruct/chunks_with_path_pymupdf_filtered",
+      "pdf_docling/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_docling_filtered",
+      "pdf_docling/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_docling_filtered",
+      "pdf_docling/Qwen2.5-32B-Instruct/plain_chunks_docling_filtered",
+      "pdf_docling/Qwen2.5-32B-Instruct/chunks_with_path_docling_filtered"
+     ]
+    }
+   ],
+   "anchors": {
+    "a1": "a3",
+    "a2": "a1"
+   }
+  },
+  "q0797": {
+   "company": "Velvera Technologies",
+   "type": "Open-Ended",
+   "question": "What is Velvera's primary mission?",
+   "facts": 1,
+   "answers": {
+    "a1": [
+     "pdf_docling/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_docling_filtered"
+    ],
+    "a2": [
+     "docx/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_docx_filtered"
+    ]
+   },
+   "no_answer": [
+    "pdf_pymupdf/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_pymupdf_filtered"
+   ],
+   "cut_off": [],
+   "same_as_earlier": [
+    {
+     "round": 1,
+     "aid": "a6",
+     "sets": [
+      "docx/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_docx_filtered",
+      "docx/Qwen2.5-32B-Instruct/chunks_with_path_docx_filtered",
+      "pdf_pymupdf/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_pymupdf_filtered",
+      "pdf_pymupdf/Qwen2.5-32B-Instruct/chunks_with_path_pymupdf_filtered",
+      "pdf_docling/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_docling_filtered",
+      "pdf_docling/Qwen2.5-32B-Instruct/chunks_with_path_docling_filtered"
+     ]
+    },
+    {
+     "round": 1,
+     "aid": "a1",
+     "sets": [
+      "docx/Qwen2.5-32B-Instruct/plain_chunks_docx_filtered",
+      "pdf_pymupdf/Qwen2.5-32B-Instruct/plain_chunks_pymupdf_filtered",
+      "pdf_docling/Qwen2.5-32B-Instruct/plain_chunks_docling_filtered"
+     ]
+    }
+   ],
+   "anchors": {
+    "a3": "a3",
+    "a4": "a4"
+   }
+  },
+  "q0824": {
+   "company": "Velvera Technologies",
+   "type": "Descriptive",
+   "question": "What are the unique features of Velvera's Special & Anniversary Edition smartphones?",
+   "facts": 1,
+   "answers": {
+    "a1": [
+     "pdf_docling/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_docling_filtered"
+    ],
+    "a2": [
+     "pdf_pymupdf/Qwen2.5-32B-Instruct/chunks_with_path_pymupdf_filtered"
+    ],
+    "a3": [
+     "pdf_pymupdf/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_pymupdf_filtered"
+    ],
+    "a4": [
+     "pdf_docling/Qwen2.5-32B-Instruct/plain_chunks_docling_filtered"
+    ],
+    "a5": [
+     "pdf_docling/Qwen2.5-32B-Instruct/chunks_with_path_docling_filtered"
+    ],
+    "a7": [
+     "pdf_pymupdf/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_pymupdf_filtered"
+    ],
+    "a9": [
+     "docx/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_docx_filtered"
+    ],
+    "a10": [
+     "pdf_docling/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_docling_filtered"
+    ],
+    "a11": [
+     "pdf_pymupdf/Qwen2.5-32B-Instruct/plain_chunks_pymupdf_filtered"
+    ],
+    "a12": [
+     "docx/Qwen2.5-32B-Instruct/plain_chunks_docx_filtered",
+     "docx/Qwen2.5-32B-Instruct/chunks_with_path_docx_filtered"
+    ]
+   },
+   "no_answer": [],
+   "cut_off": [],
+   "same_as_earlier": [
+    {
+     "round": 1,
+     "aid": "a3",
+     "sets": [
+      "docx/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_docx_filtered"
+     ]
+    }
+   ],
+   "anchors": {
+    "a6": "a6",
+    "a8": "a2"
+   }
+  },
+  "q0832": {
+   "company": "Velvera Technologies",
+   "type": "Open-Ended",
+   "question": "Can add-ons be purchased after the initial order at Velvera Technologies?",
+   "facts": 1,
+   "answers": {},
+   "no_answer": [
+    "docx/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_docx_filtered",
+    "docx/Qwen2.5-32B-Instruct/plain_chunks_docx_filtered",
+    "pdf_pymupdf/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_pymupdf_filtered",
+    "pdf_pymupdf/Qwen2.5-32B-Instruct/plain_chunks_pymupdf_filtered",
+    "pdf_docling/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_docling_filtered",
+    "pdf_docling/Qwen2.5-32B-Instruct/plain_chunks_docling_filtered"
+   ],
+   "cut_off": [],
+   "same_as_earlier": [
+    {
+     "round": 1,
+     "aid": "a2",
+     "sets": [
+      "docx/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_docx_filtered",
+      "pdf_pymupdf/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_pymupdf_filtered",
+      "pdf_docling/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_docling_filtered"
+     ]
+    },
+    {
+     "round": 1,
+     "aid": "a5",
+     "sets": [
+      "docx/Qwen2.5-32B-Instruct/chunks_with_path_docx_filtered",
+      "pdf_pymupdf/Qwen2.5-32B-Instruct/chunks_with_path_pymupdf_filtered",
+      "pdf_docling/Qwen2.5-32B-Instruct/chunks_with_path_docling_filtered"
+     ]
+    }
+   ],
+   "anchors": {
+    "a1": "a4",
+    "a2": "a1"
+   }
+  },
+  "q0833": {
+   "company": "Velvera Technologies",
+   "type": "Descriptive",
+   "question": "What services does Velvera offer for its products?",
+   "facts": 2,
+   "answers": {
+    "a1": [
+     "docx/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_docx_filtered"
+    ],
+    "a2": [
+     "pdf_docling/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_docling_filtered"
+    ],
+    "a5": [
+     "docx/Qwen2.5-32B-Instruct/plain_chunks_docx_filtered"
+    ],
+    "a6": [
+     "pdf_docling/Qwen2.5-32B-Instruct/chunks_with_path_docling_filtered"
+    ],
+    "a7": [
+     "pdf_docling/Qwen2.5-32B-Instruct/plain_chunks_docling_filtered"
+    ]
+   },
+   "no_answer": [
+    "docx/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_docx_filtered",
+    "docx/Qwen2.5-32B-Instruct/chunks_with_path_docx_filtered",
+    "pdf_pymupdf/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_pymupdf_filtered",
+    "pdf_pymupdf/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_pymupdf_filtered",
+    "pdf_pymupdf/Qwen2.5-32B-Instruct/plain_chunks_pymupdf_filtered",
+    "pdf_pymupdf/Qwen2.5-32B-Instruct/chunks_with_path_pymupdf_filtered",
+    "pdf_docling/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_docling_filtered"
+   ],
+   "cut_off": [],
+   "same_as_earlier": [],
+   "anchors": {
+    "a3": "a4",
+    "a4": "a5"
+   }
+  },
+  "q0838": {
+   "company": "Velvera Technologies",
+   "type": "Comparative",
+   "question": "“How does Velvera One differ from Velvera Edge?”",
+   "facts": 1,
+   "answers": {
+    "a1": [
+     "pdf_pymupdf/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_pymupdf_filtered"
+    ],
+    "a2": [
+     "pdf_docling/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_docling_filtered"
+    ],
+    "a3": [
+     "pdf_docling/Qwen2.5-32B-Instruct/chunks_with_path_docling_filtered"
+    ],
+    "a4": [
+     "docx/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_docx_filtered"
+    ],
+    "a5": [
+     "docx/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_docx_filtered"
+    ],
+    "a6": [
+     "pdf_docling/Qwen2.5-32B-Instruct/plain_chunks_docling_filtered"
+    ],
+    "a7": [
+     "docx/Qwen2.5-32B-Instruct/plain_chunks_docx_filtered"
+    ],
+    "a8": [
+     "docx/Qwen2.5-32B-Instruct/chunks_with_path_docx_filtered"
+    ],
+    "a9": [
+     "pdf_pymupdf/Qwen2.5-32B-Instruct/plain_chunks_pymupdf_filtered"
+    ],
+    "a10": [
+     "pdf_docling/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_docling_filtered"
+    ]
+   },
+   "no_answer": [
+    "pdf_pymupdf/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_pymupdf_filtered",
+    "pdf_pymupdf/Qwen2.5-32B-Instruct/chunks_with_path_pymupdf_filtered"
+   ],
+   "cut_off": [],
+   "same_as_earlier": [],
+   "anchors": {
+    "a11": "a7",
+    "a12": "a8"
+   }
+  },
+  "q0839": {
+   "company": "Velvera Technologies",
+   "type": "Procedural",
+   "question": "How can I customize a Velvera device to suit my needs?",
+   "facts": 1,
+   "answers": {
+    "a1": [
+     "pdf_pymupdf/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_pymupdf_filtered"
+    ],
+    "a3": [
+     "pdf_docling/Qwen2.5-32B-Instruct/plain_chunks_docling_filtered"
+    ],
+    "a4": [
+     "pdf_docling/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_docling_filtered"
+    ],
+    "a5": [
+     "pdf_pymupdf/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_pymupdf_filtered"
+    ],
+    "a6": [
+     "pdf_docling/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_docling_filtered"
+    ],
+    "a7": [
+     "docx/Qwen2.5-32B-Instruct/plain_chunks_docx_filtered"
+    ],
+    "a9": [
+     "pdf_pymupdf/Qwen2.5-32B-Instruct/chunks_with_path_pymupdf_filtered"
+    ],
+    "a10": [
+     "docx/Qwen2.5-32B-Instruct/chunks_with_path_docx_filtered"
+    ],
+    "a11": [
+     "pdf_docling/Qwen2.5-32B-Instruct/chunks_with_path_docling_filtered"
+    ],
+    "a12": [
+     "pdf_pymupdf/Qwen2.5-32B-Instruct/plain_chunks_pymupdf_filtered"
+    ],
+    "a13": [
+     "docx/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_docx_filtered"
+    ]
+   },
+   "no_answer": [],
+   "cut_off": [],
+   "same_as_earlier": [
+    {
+     "round": 1,
+     "aid": "a9",
+     "sets": [
+      "docx/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_docx_filtered"
+     ]
+    }
+   ],
+   "anchors": {
+    "a2": "a3",
+    "a8": "a4"
+   }
+  },
+  "q0849": {
+   "company": "Velvera Technologies",
+   "type": "Analytical",
+   "question": "Why might a user prefer the Velvera Edge Pro over the standard Velvera Edge?",
+   "facts": 1,
+   "answers": {
+    "a1": [
+     "pdf_docling/Qwen2.5-32B-Instruct/plain_chunks_docling_filtered"
+    ],
+    "a2": [
+     "pdf_pymupdf/Qwen2.5-32B-Instruct/chunks_with_path_pymupdf_filtered"
+    ],
+    "a3": [
+     "pdf_pymupdf/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_pymupdf_filtered"
+    ],
+    "a4": [
+     "pdf_docling/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_docling_filtered"
+    ],
+    "a5": [
+     "pdf_pymupdf/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_pymupdf_filtered"
+    ],
+    "a6": [
+     "docx/Qwen2.5-32B-Instruct/plain_chunks_docx_filtered"
+    ],
+    "a8": [
+     "pdf_pymupdf/Qwen2.5-32B-Instruct/plain_chunks_pymupdf_filtered"
+    ],
+    "a10": [
+     "pdf_docling/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_docling_filtered"
+    ],
+    "a11": [
+     "pdf_docling/Qwen2.5-32B-Instruct/chunks_with_path_docling_filtered"
+    ]
+   },
+   "no_answer": [],
+   "cut_off": [],
+   "same_as_earlier": [
+    {
+     "round": 1,
+     "aid": "a3",
+     "sets": [
+      "docx/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_docx_filtered"
+     ]
+    },
+    {
+     "round": 1,
+     "aid": "a8",
+     "sets": [
+      "docx/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_docx_filtered"
+     ]
+    },
+    {
+     "round": 1,
+     "aid": "a5",
+     "sets": [
+      "docx/Qwen2.5-32B-Instruct/chunks_with_path_docx_filtered"
+     ]
+    }
+   ],
+   "anchors": {
+    "a7": "a1",
+    "a9": "a4"
+   }
+  },
+  "q0853": {
+   "company": "Velvera Technologies",
+   "type": "Procedural",
+   "question": "How do I enroll in the Velvera Plus plan?",
+   "facts": 1,
+   "answers": {
+    "a1": [
+     "docx/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_docx_filtered",
+     "pdf_pymupdf/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_pymupdf_filtered"
+    ],
+    "a2": [
+     "docx/Qwen2.5-32B-Instruct/chunks_with_path_docx_filtered"
+    ],
+    "a3": [
+     "pdf_pymupdf/Qwen2.5-32B-Instruct/plain_chunks_pymupdf_filtered"
+    ],
+    "a4": [
+     "pdf_pymupdf/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_pymupdf_filtered"
+    ],
+    "a5": [
+     "pdf_docling/Qwen2.5-32B-Instruct/chunks_with_path_docling_filtered"
+    ],
+    "a6": [
+     "pdf_docling/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_docling_filtered"
+    ],
+    "a8": [
+     "docx/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_docx_filtered",
+     "pdf_docling/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_docling_filtered"
+    ],
+    "a9": [
+     "pdf_docling/Qwen2.5-32B-Instruct/plain_chunks_docling_filtered"
+    ],
+    "a10": [
+     "docx/Qwen2.5-32B-Instruct/plain_chunks_docx_filtered"
+    ]
+   },
+   "no_answer": [],
+   "cut_off": [],
+   "same_as_earlier": [
+    {
+     "round": 1,
+     "aid": "a4",
+     "sets": [
+      "pdf_pymupdf/Qwen2.5-32B-Instruct/chunks_with_path_pymupdf_filtered"
+     ]
+    }
+   ],
+   "anchors": {
+    "a7": "a1",
+    "a11": "a9"
+   }
+  },
+  "q0856": {
+   "company": "Velvera Technologies",
+   "type": "Procedural",
+   "question": "What steps should I follow to make a claim under Velvera Plus?",
+   "facts": 1,
+   "answers": {
+    "a1": [
+     "pdf_pymupdf/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_pymupdf_filtered"
+    ],
+    "a3": [
+     "docx/Qwen2.5-32B-Instruct/plain_chunks_docx_filtered"
+    ],
+    "a4": [
+     "docx/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_docx_filtered"
+    ],
+    "a5": [
+     "docx/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_docx_filtered"
+    ],
+    "a6": [
+     "pdf_docling/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_docling_filtered"
+    ],
+    "a7": [
+     "pdf_docling/Qwen2.5-32B-Instruct/chunks_with_path_docling_filtered"
+    ],
+    "a8": [
+     "pdf_pymupdf/Qwen2.5-32B-Instruct/chunks_with_path_pymupdf_filtered"
+    ],
+    "a9": [
+     "pdf_docling/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_docling_filtered"
+    ],
+    "a11": [
+     "pdf_docling/Qwen2.5-32B-Instruct/plain_chunks_docling_filtered"
+    ],
+    "a12": [
+     "pdf_pymupdf/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_pymupdf_filtered"
+    ]
+   },
+   "no_answer": [
+    "pdf_pymupdf/Qwen2.5-32B-Instruct/plain_chunks_pymupdf_filtered"
+   ],
+   "cut_off": [],
+   "same_as_earlier": [
+    {
+     "round": 1,
+     "aid": "a5",
+     "sets": [
+      "docx/Qwen2.5-32B-Instruct/chunks_with_path_docx_filtered"
+     ]
+    }
+   ],
+   "anchors": {
+    "a2": "a6",
+    "a10": "a4"
+   }
+  },
+  "q0858": {
+   "company": "Velvera Technologies",
+   "type": "Open-Ended",
+   "question": "What are the store locations available for Velvera in Hyderabad?",
+   "facts": 1,
+   "answers": {
+    "a1": [
+     "pdf_docling/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_docling_filtered",
+     "pdf_docling/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_docling_filtered"
+    ],
+    "a3": [
+     "pdf_pymupdf/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_pymupdf_filtered"
+    ],
+    "a5": [
+     "pdf_pymupdf/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_pymupdf_filtered"
+    ],
+    "a6": [
+     "pdf_pymupdf/Qwen2.5-32B-Instruct/plain_chunks_pymupdf_filtered"
+    ],
+    "a7": [
+     "pdf_docling/Qwen2.5-32B-Instruct/plain_chunks_docling_filtered",
+     "pdf_docling/Qwen2.5-32B-Instruct/chunks_with_path_docling_filtered"
+    ],
+    "a8": [
+     "pdf_pymupdf/Qwen2.5-32B-Instruct/chunks_with_path_pymupdf_filtered"
+    ]
+   },
+   "no_answer": [],
+   "cut_off": [],
+   "same_as_earlier": [
+    {
+     "round": 1,
+     "aid": "a4",
+     "sets": [
+      "docx/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_docx_filtered",
+      "docx/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_docx_filtered"
+     ]
+    },
+    {
+     "round": 1,
+     "aid": "a3",
+     "sets": [
+      "docx/Qwen2.5-32B-Instruct/plain_chunks_docx_filtered",
+      "docx/Qwen2.5-32B-Instruct/chunks_with_path_docx_filtered"
+     ]
+    }
+   ],
+   "anchors": {
+    "a2": "a1",
+    "a4": "a2"
+   }
+  },
+  "q0860": {
+   "company": "Velvera Technologies",
+   "type": "Procedural",
+   "question": "How can I contact the Velvera store in New Delhi?",
+   "facts": 1,
+   "answers": {
+    "a2": [
+     "pdf_pymupdf/Qwen2.5-32B-Instruct/plain_chunks_pymupdf_filtered"
+    ],
+    "a3": [
+     "pdf_docling/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_docling_filtered"
+    ],
+    "a4": [
+     "pdf_docling/Qwen2.5-32B-Instruct/plain_chunks_docling_filtered"
+    ],
+    "a5": [
+     "pdf_docling/Qwen2.5-32B-Instruct/chunks_with_path_docling_filtered"
+    ],
+    "a6": [
+     "pdf_pymupdf/Qwen2.5-32B-Instruct/chunks_with_path_pymupdf_filtered"
+    ],
+    "a7": [
+     "pdf_docling/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_docling_filtered"
+    ],
+    "a9": [
+     "pdf_pymupdf/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_pymupdf_filtered"
+    ]
+   },
+   "no_answer": [
+    "pdf_pymupdf/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_pymupdf_filtered"
+   ],
+   "cut_off": [],
+   "same_as_earlier": [
+    {
+     "round": 1,
+     "aid": "a3",
+     "sets": [
+      "docx/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_docx_filtered"
+     ]
+    },
+    {
+     "round": 1,
+     "aid": "a6",
+     "sets": [
+      "docx/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_docx_filtered"
+     ]
+    },
+    {
+     "round": 1,
+     "aid": "a7",
+     "sets": [
+      "docx/Qwen2.5-32B-Instruct/plain_chunks_docx_filtered"
+     ]
+    },
+    {
+     "round": 1,
+     "aid": "a5",
+     "sets": [
+      "docx/Qwen2.5-32B-Instruct/chunks_with_path_docx_filtered"
+     ]
+    }
+   ],
+   "anchors": {
+    "a1": "a1",
+    "a8": "a4"
+   }
+  },
+  "q0862": {
+   "company": "Velvera Technologies",
+   "type": "Comparative",
+   "question": "How does the Creator Pro Pack differ from the Ultimate Power Kit?",
+   "facts": 1,
+   "answers": {
+    "a2": [
+     "docx/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_docx_filtered"
+    ],
+    "a3": [
+     "pdf_pymupdf/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_pymupdf_filtered"
+    ],
+    "a4": [
+     "pdf_pymupdf/Qwen2.5-32B-Instruct/chunks_with_path_pymupdf_filtered"
+    ],
+    "a5": [
+     "pdf_docling/Qwen2.5-32B-Instruct/plain_chunks_docling_filtered",
+     "pdf_docling/Qwen2.5-32B-Instruct/chunks_with_path_docling_filtered"
+    ],
+    "a6": [
+     "pdf_pymupdf/Qwen2.5-32B-Instruct/plain_chunks_pymupdf_filtered"
+    ],
+    "a7": [
+     "pdf_docling/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_docling_filtered"
+    ]
+   },
+   "no_answer": [
+    "pdf_pymupdf/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_pymupdf_filtered"
+   ],
+   "cut_off": [],
+   "same_as_earlier": [
+    {
+     "round": 1,
+     "aid": "a7",
+     "sets": [
+      "docx/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_docx_filtered",
+      "pdf_docling/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_docling_filtered"
+     ]
+    },
+    {
+     "round": 1,
+     "aid": "a4",
+     "sets": [
+      "docx/Qwen2.5-32B-Instruct/plain_chunks_docx_filtered"
+     ]
+    },
+    {
+     "round": 1,
+     "aid": "a2",
+     "sets": [
+      "docx/Qwen2.5-32B-Instruct/chunks_with_path_docx_filtered"
+     ]
+    }
+   ],
+   "anchors": {
+    "a1": "a3",
+    "a8": "a1"
+   }
+  },
+  "q0863": {
+   "company": "Velvera Technologies",
+   "type": "Descriptive",
+   "question": "What devices are included in the Family Connect Pack?",
+   "facts": 1,
+   "answers": {
+    "a1": [
+     "pdf_pymupdf/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_pymupdf_filtered",
+     "pdf_pymupdf/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_pymupdf_filtered"
+    ]
+   },
+   "no_answer": [
+    "pdf_pymupdf/Qwen2.5-32B-Instruct/plain_chunks_pymupdf_filtered",
+    "pdf_pymupdf/Qwen2.5-32B-Instruct/chunks_with_path_pymupdf_filtered"
+   ],
+   "cut_off": [],
+   "same_as_earlier": [
+    {
+     "round": 1,
+     "aid": "a1",
+     "sets": [
+      "docx/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_docx_filtered",
+      "docx/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_docx_filtered",
+      "docx/Qwen2.5-32B-Instruct/plain_chunks_docx_filtered",
+      "docx/Qwen2.5-32B-Instruct/chunks_with_path_docx_filtered",
+      "pdf_docling/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_docling_filtered",
+      "pdf_docling/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_docling_filtered",
+      "pdf_docling/Qwen2.5-32B-Instruct/plain_chunks_docling_filtered",
+      "pdf_docling/Qwen2.5-32B-Instruct/chunks_with_path_docling_filtered"
+     ]
+    }
+   ],
+   "anchors": {}
+  },
+  "q0865": {
+   "company": "Velvera Technologies",
+   "type": "Boolean",
+   "question": "Is a 1TB device included in the AI Productivity Suite?",
+   "facts": 1,
+   "answers": {
+    "a2": [
+     "pdf_pymupdf/Qwen2.5-32B-Instruct/plain_chunks_pymupdf_filtered"
+    ],
+    "a4": [
+     "pdf_pymupdf/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_pymupdf_filtered"
+    ],
+    "a5": [
+     "pdf_docling/Qwen2.5-32B-Instruct/chunks_with_path_docling_filtered"
+    ],
+    "a6": [
+     "pdf_pymupdf/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_pymupdf_filtered"
+    ]
+   },
+   "no_answer": [],
+   "cut_off": [],
+   "same_as_earlier": [
+    {
+     "round": 1,
+     "aid": "a7",
+     "sets": [
+      "docx/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_docx_filtered"
+     ]
+    },
+    {
+     "round": 1,
+     "aid": "a1",
+     "sets": [
+      "docx/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_docx_filtered",
+      "pdf_docling/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_docling_filtered"
+     ]
+    },
+    {
+     "round": 1,
+     "aid": "a6",
+     "sets": [
+      "docx/Qwen2.5-32B-Instruct/plain_chunks_docx_filtered",
+      "pdf_docling/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_docling_filtered",
+      "pdf_docling/Qwen2.5-32B-Instruct/plain_chunks_docling_filtered"
+     ]
+    },
+    {
+     "round": 1,
+     "aid": "a4",
+     "sets": [
+      "docx/Qwen2.5-32B-Instruct/chunks_with_path_docx_filtered",
+      "pdf_pymupdf/Qwen2.5-32B-Instruct/chunks_with_path_pymupdf_filtered"
+     ]
+    }
+   ],
+   "anchors": {
+    "a1": "a2",
+    "a3": "a5"
+   }
+  },
+  "q0872": {
+   "company": "Velvera Technologies",
+   "type": "Open-Ended",
+   "question": "What are the safety precautions for using the Velvera Pencil?",
+   "facts": 1,
+   "answers": {
+    "a1": [
+     "pdf_docling/Qwen2.5-32B-Instruct/plain_chunks_docling_filtered"
+    ],
+    "a3": [
+     "pdf_pymupdf/Qwen2.5-32B-Instruct/plain_chunks_pymupdf_filtered"
+    ]
+   },
+   "no_answer": [],
+   "cut_off": [],
+   "same_as_earlier": [
+    {
+     "round": 1,
+     "aid": "a4",
+     "sets": [
+      "docx/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_docx_filtered",
+      "docx/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_docx_filtered",
+      "pdf_pymupdf/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_pymupdf_filtered",
+      "pdf_pymupdf/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_pymupdf_filtered",
+      "pdf_docling/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_docling_filtered",
+      "pdf_docling/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_docling_filtered"
+     ]
+    },
+    {
+     "round": 1,
+     "aid": "a2",
+     "sets": [
+      "docx/Qwen2.5-32B-Instruct/plain_chunks_docx_filtered",
+      "docx/Qwen2.5-32B-Instruct/chunks_with_path_docx_filtered",
+      "pdf_pymupdf/Qwen2.5-32B-Instruct/chunks_with_path_pymupdf_filtered",
+      "pdf_docling/Qwen2.5-32B-Instruct/chunks_with_path_docling_filtered"
+     ]
+    }
+   ],
+   "anchors": {
+    "a2": "a5",
+    "a4": "a1"
+   }
+  },
+  "q0875": {
+   "company": "Velvera Technologies",
+   "type": "Comparative",
+   "question": "How does charging the Velvera Pencil differ from the Velvera Stand Pro?",
+   "facts": 2,
+   "answers": {
+    "a1": [
+     "pdf_pymupdf/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_pymupdf_filtered"
+    ],
+    "a2": [
+     "pdf_docling/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_docling_filtered"
+    ],
+    "a3": [
+     "docx/Qwen2.5-32B-Instruct/chunks_with_path_docx_filtered"
+    ],
+    "a5": [
+     "pdf_pymupdf/Qwen2.5-32B-Instruct/chunks_with_path_pymupdf_filtered"
+    ],
+    "a6": [
+     "docx/Qwen2.5-32B-Instruct/plain_chunks_docx_filtered"
+    ],
+    "a8": [
+     "docx/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_docx_filtered",
+     "pdf_docling/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_docling_filtered"
+    ],
+    "a9": [
+     "pdf_pymupdf/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_pymupdf_filtered"
+    ]
+   },
+   "no_answer": [
+    "pdf_pymupdf/Qwen2.5-32B-Instruct/plain_chunks_pymupdf_filtered",
+    "pdf_docling/Qwen2.5-32B-Instruct/plain_chunks_docling_filtered"
+   ],
+   "cut_off": [],
+   "same_as_earlier": [
+    {
+     "round": 1,
+     "aid": "a3",
+     "sets": [
+      "docx/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_docx_filtered"
+     ]
+    },
+    {
+     "round": 1,
+     "aid": "a2",
+     "sets": [
+      "pdf_docling/Qwen2.5-32B-Instruct/chunks_with_path_docling_filtered"
+     ]
+    }
+   ],
+   "anchors": {
+    "a4": "a1",
+    "a7": "a6"
+   }
+  },
+  "q0878": {
+   "company": "Velvera Technologies",
+   "type": "Boolean",
+   "question": "Does the Velvera One Ultra support reverse wireless charging?",
+   "facts": 1,
+   "answers": {},
+   "no_answer": [],
+   "cut_off": [],
+   "same_as_earlier": [
+    {
+     "round": 1,
+     "aid": "a2",
+     "sets": [
+      "docx/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_docx_filtered",
+      "docx/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_docx_filtered",
+      "pdf_pymupdf/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_pymupdf_filtered",
+      "pdf_pymupdf/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_pymupdf_filtered",
+      "pdf_docling/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_docling_filtered",
+      "pdf_docling/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_docling_filtered"
+     ]
+    },
+    {
+     "round": 1,
+     "aid": "a3",
+     "sets": [
+      "docx/Qwen2.5-32B-Instruct/plain_chunks_docx_filtered",
+      "docx/Qwen2.5-32B-Instruct/chunks_with_path_docx_filtered",
+      "pdf_pymupdf/Qwen2.5-32B-Instruct/plain_chunks_pymupdf_filtered",
+      "pdf_pymupdf/Qwen2.5-32B-Instruct/chunks_with_path_pymupdf_filtered",
+      "pdf_docling/Qwen2.5-32B-Instruct/plain_chunks_docling_filtered",
+      "pdf_docling/Qwen2.5-32B-Instruct/chunks_with_path_docling_filtered"
+     ]
+    }
+   ],
+   "anchors": {
+    "a1": "a4",
+    "a2": "a1"
+   }
+  },
+  "q0880": {
+   "company": "Velvera Technologies",
+   "type": "Temporal",
+   "question": "For how long does Velvera guarantee software and security updates for the Velvera One Ultra?",
+   "facts": 1,
+   "answers": {
+    "a2": [
+     "docx/Qwen2.5-32B-Instruct/plain_chunks_docx_filtered",
+     "pdf_pymupdf/Qwen2.5-32B-Instruct/plain_chunks_pymupdf_filtered",
+     "pdf_docling/Qwen2.5-32B-Instruct/plain_chunks_docling_filtered"
+    ]
+   },
+   "no_answer": [],
+   "cut_off": [],
+   "same_as_earlier": [
+    {
+     "round": 1,
+     "aid": "a1",
+     "sets": [
+      "docx/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_docx_filtered",
+      "docx/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_docx_filtered",
+      "pdf_pymupdf/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_pymupdf_filtered",
+      "pdf_pymupdf/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_pymupdf_filtered",
+      "pdf_docling/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_docling_filtered",
+      "pdf_docling/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_docling_filtered"
+     ]
+    },
+    {
+     "round": 1,
+     "aid": "a4",
+     "sets": [
+      "docx/Qwen2.5-32B-Instruct/chunks_with_path_docx_filtered",
+      "pdf_pymupdf/Qwen2.5-32B-Instruct/chunks_with_path_pymupdf_filtered",
+      "pdf_docling/Qwen2.5-32B-Instruct/chunks_with_path_docling_filtered"
+     ]
+    }
+   ],
+   "anchors": {
+    "a1": "a3",
+    "a3": "a2"
+   }
+  },
+  "q0884": {
+   "company": "Velvera Technologies",
+   "type": "Analytical",
+   "question": "Why is it important for Velvera to have a dedicated investor communication channel?",
+   "facts": 2,
+   "answers": {
+    "a1": [
+     "pdf_docling/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_docling_filtered"
+    ],
+    "a2": [
+     "pdf_pymupdf/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_pymupdf_filtered"
+    ]
+   },
+   "no_answer": [
+    "docx/Qwen2.5-32B-Instruct/plain_chunks_docx_filtered",
+    "docx/Qwen2.5-32B-Instruct/chunks_with_path_docx_filtered",
+    "pdf_pymupdf/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_pymupdf_filtered",
+    "pdf_pymupdf/Qwen2.5-32B-Instruct/plain_chunks_pymupdf_filtered",
+    "pdf_pymupdf/Qwen2.5-32B-Instruct/chunks_with_path_pymupdf_filtered",
+    "pdf_docling/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_docling_filtered",
+    "pdf_docling/Qwen2.5-32B-Instruct/plain_chunks_docling_filtered",
+    "pdf_docling/Qwen2.5-32B-Instruct/chunks_with_path_docling_filtered"
+   ],
+   "cut_off": [],
+   "same_as_earlier": [
+    {
+     "round": 1,
+     "aid": "a4",
+     "sets": [
+      "docx/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_docx_filtered",
+      "docx/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_docx_filtered"
+     ]
+    }
+   ],
+   "anchors": {
+    "a3": "a1",
+    "a4": "a5"
+   }
+  },
+  "q0905": {
+   "company": "Velvera Technologies",
+   "type": "Comparative",
+   "question": "How does Velvera's achievement in privacy compare to its sustainability efforts?",
+   "facts": 1,
+   "answers": {
+    "a1": [
+     "docx/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_docx_filtered"
+    ],
+    "a2": [
+     "pdf_pymupdf/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_pymupdf_filtered"
+    ],
+    "a3": [
+     "pdf_docling/Qwen2.5-32B-Instruct/chunks_with_path_docling_filtered"
+    ],
+    "a4": [
+     "docx/Qwen2.5-32B-Instruct/chunks_with_path_docx_filtered"
+    ],
+    "a5": [
+     "pdf_pymupdf/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_pymupdf_filtered"
+    ],
+    "a7": [
+     "pdf_docling/Qwen2.5-32B-Instruct/plain_chunks_docling_filtered"
+    ],
+    "a9": [
+     "pdf_docling/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_docling_filtered"
+    ],
+    "a10": [
+     "pdf_docling/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_docling_filtered"
+    ]
+   },
+   "no_answer": [
+    "pdf_pymupdf/Qwen2.5-32B-Instruct/chunks_with_path_pymupdf_filtered"
+   ],
+   "cut_off": [],
+   "same_as_earlier": [
+    {
+     "round": 1,
+     "aid": "a9",
+     "sets": [
+      "docx/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_docx_filtered"
+     ]
+    },
+    {
+     "round": 1,
+     "aid": "a5",
+     "sets": [
+      "docx/Qwen2.5-32B-Instruct/plain_chunks_docx_filtered",
+      "pdf_pymupdf/Qwen2.5-32B-Instruct/plain_chunks_pymupdf_filtered"
+     ]
+    }
+   ],
+   "anchors": {
+    "a6": "a4",
+    "a8": "a8"
+   }
+  }
+ },
+ "batches": [
+  [
+   "q0656",
+   "q0472",
+   "q0172",
+   "q0027",
+   "q0878",
+   "q0667",
+   "q0361",
+   "q0538",
+   "q0191",
+   "q0184",
+   "q0638",
+   "q0180",
+   "q0625",
+   "q0865",
+   "q0419",
+   "q0512",
+   "q0426",
+   "q0839",
+   "q0838",
+   "q0591",
+   "q0421",
+   "q0583"
+  ],
+  [
+   "q0849",
+   "q0500",
+   "q0754",
+   "q0860",
+   "q0144",
+   "q0737",
+   "q0797",
+   "q0875",
+   "q0641",
+   "q0103",
+   "q0141",
+   "q0173",
+   "q0196",
+   "q0567",
+   "q0398",
+   "q0824",
+   "q0161",
+   "q0378",
+   "q0832",
+   "q0498",
+   "q0656",
+   "q0472"
+  ],
+  [
+   "q0442",
+   "q0669",
+   "q0059",
+   "q0530",
+   "q0467",
+   "q0872",
+   "q0416",
+   "q0404",
+   "q0347",
+   "q0462",
+   "q0853",
+   "q0863",
+   "q0344",
+   "q0405",
+   "q0124",
+   "q0399",
+   "q0013",
+   "q0675",
+   "q0140",
+   "q0858",
+   "q0849",
+   "q0500"
+  ],
+  [
+   "q0617",
+   "q0510",
+   "q0760",
+   "q0079",
+   "q0134",
+   "q0037",
+   "q0540",
+   "q0663",
+   "q0764",
+   "q0660",
+   "q0535",
+   "q0571",
+   "q0788",
+   "q0856",
+   "q0635",
+   "q0650",
+   "q0065",
+   "q0331",
+   "q0414",
+   "q0442",
+   "q0669"
+  ],
+  [
+   "q0421",
+   "q0583",
+   "q0905",
+   "q0536",
+   "q0181",
+   "q0880",
+   "q0884",
+   "q0160",
+   "q0117",
+   "q0450",
+   "q0622",
+   "q0110",
+   "q0488",
+   "q0833",
+   "q0389",
+   "q0456",
+   "q0862",
+   "q0652",
+   "q0121",
+   "q0617",
+   "q0510"
+  ]
+ ],
+ "judged_twice": [
+  "q0656",
+  "q0472",
+  "q0849",
+  "q0500",
+  "q0442",
+  "q0669",
+  "q0617",
+  "q0510",
+  "q0421",
+  "q0583"
+ ]
+}
