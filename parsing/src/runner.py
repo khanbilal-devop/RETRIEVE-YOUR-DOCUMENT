@@ -17,7 +17,7 @@ from pathlib import Path
 from config.src.config import load_config, path_setting
 from config.src.constants import DATASET_DIR, PARSED_DIR, REGISTRY_DIR
 from ingestion.src.ingest import matches
-from parsing.src.md_parser import parse_md_file
+from parsing.src.md.md_parser import parse_md_file
 
 # The format this runner handles. Used in file names and folder names.
 FORMAT = "md"

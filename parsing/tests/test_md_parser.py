@@ -1,4 +1,4 @@
-"""Tests for the Markdown parser (parsing/src/md_parser.py).
+"""Tests for the Markdown parser (parsing/src/md/md_parser.py).
 
 Every test feeds a tiny piece of Markdown to the parser and checks what comes out.
 The tests are grouped by the rule they protect. Each group and each test has a
@@ -6,7 +6,7 @@ plain-English comment, so anyone can see which rule a test belongs to and what
 would be broken if it failed.
 """
 
-from parsing.src.md_parser import nest_blocks, parse_md_file, parse_markdown
+from parsing.src.md.md_parser import nest_blocks, parse_md_file, parse_markdown
 
 
 # ---- helpers used by the tests ---------------------------------------------
