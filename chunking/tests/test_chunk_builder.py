@@ -396,3 +396,25 @@ def test_chunks_come_in_reading_order():
         ]
     )
     assert texts(doc) == [long("One"), long("Two"), long("Three"), long("Four")]
+
+
+# A chunk of a PDF carries its parser, and the parser is in the id: the two PDF parsers keep the
+# same doc id, so without it their chunks would share ids.
+def test_a_pdf_chunk_carries_its_parser_in_the_id():
+    doc = {**document(blocks=[para(long("First")), para(long("Second"))]), "format": "pdf", "parser": "docling"}
+    chunks = build_chunks(doc)
+    assert [c["id"] for c in chunks] == ["d1_docling_1", "d1_docling_2"]
+    assert chunks[0]["parser"] == "docling"
+
+
+# A document with no parser (Markdown, DOCX) keeps its ids as before and has no parser field.
+def test_a_document_without_a_parser_has_no_parser_field():
+    chunk = build_chunks(document(blocks=[para(long("Body"))]))[0]
+    assert chunk["id"] == "d1_1" and "parser" not in chunk
+
+
+# A PDF location (a page) and a DOCX location (a position) are kept as they are.
+def test_page_and_position_locations_are_kept():
+    for where in ({"page": 3, "heading": "Specs"}, {"position": 12, "heading": "Specs"}):
+        block = {**para(long("Body")), "location": where}
+        assert build_chunks(document(blocks=[block]))[0]["locations"] == [where]

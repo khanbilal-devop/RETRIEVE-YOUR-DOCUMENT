@@ -14,6 +14,7 @@ Every block starts as its own chunk. Then three merge steps run, in this order:
 A chunk is saved as a dict:
 ``{"id", "text", "path", "doc_key", "company", "format", "locations"}``
 where ``path`` is one line, the section titles joined with " > ".
+A chunk of a PDF also has ``parser`` (pymupdf or docling), and the parser is in its id.
 """
 
 from __future__ import annotations
@@ -203,9 +204,16 @@ def build_chunks(doc: dict) -> list[dict]:
     chunks = _merge_notes(chunks)
     chunks = _merge_small(chunks)
 
-    return [
-        {
-            "id": f"{doc['doc_id']}_{number}",
+    # A PDF is parsed by two parsers, and both keep the doc_id of the file. The parser goes into
+    # the id so the chunks of the two never share an id. Other formats have one parser and keep
+    # their ids as they were.
+    parser = doc.get("parser")
+    prefix = f"{doc['doc_id']}_{parser}" if parser else doc["doc_id"]
+
+    built = []
+    for number, chunk in enumerate(chunks, start=1):
+        record = {
+            "id": f"{prefix}_{number}",
             "text": "\n".join(_render(entry["block"]) for entry in chunk),
             "path": PATH_SEPARATOR.join(chunk[0]["path"]),  # the path of the first block, on one line
             "doc_key": doc["doc_key"],
@@ -213,5 +221,7 @@ def build_chunks(doc: dict) -> list[dict]:
             "format": doc["format"],
             "locations": [entry["block"]["location"] for entry in chunk],
         }
-        for number, chunk in enumerate(chunks, start=1)
-    ]
+        if parser:
+            record["parser"] = parser
+        built.append(record)
+    return built

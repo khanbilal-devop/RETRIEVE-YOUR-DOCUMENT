@@ -72,11 +72,15 @@ def is_note(block):
     return block["type"] == "quote" or (block["type"] == "paragraph" and bool(NOTE.match(block["text"])))
 
 
-@pytest.fixture(scope="module")
-def corpus():
-    """Every document: its name, its parsed blocks, and its chunks, each chunk paired with its blocks."""
+# The sources the runner chunks. Every check runs once for each of them.
+SOURCES = ["md", "docx", "pdf/pymupdf", "pdf/docling"]
+
+
+@pytest.fixture(scope="module", params=SOURCES)
+def corpus(request):
+    """Every document of one source: its name, its parsed blocks, and its chunks, each chunk paired with its blocks."""
     documents = []
-    for chunk_file in sorted(CHUNKS_DIR.glob("*/md/*.json")):
+    for chunk_file in sorted(CHUNKS_DIR.glob(f"*/{request.param}/*.json")):
         parsed_file = PARSED_DIR / chunk_file.relative_to(CHUNKS_DIR)
         if not parsed_file.is_file():
             continue
@@ -194,13 +198,15 @@ def test_a_note_starts_a_chunk_only_where_allowed(corpus):
 # ============================================================================
 
 
-# Ids count from 1 in reading order, the document fields are copied, and no chunk is empty.
+# Ids count from 1 in reading order (a PDF chunk has its parser in the id), the document fields
+# are copied, and no chunk is empty.
 def test_every_chunk_has_its_fields(corpus):
     problems = []
     for doc in corpus:
         parsed = doc["parsed"]
+        prefix = f"{parsed['doc_id']}_{parsed['parser']}" if parsed.get("parser") else parsed["doc_id"]
         for number, chunk in enumerate(doc["chunks"], start=1):
-            if chunk["id"] != f"{parsed['doc_id']}_{number}":
+            if chunk["id"] != f"{prefix}_{number}" or chunk.get("parser") != parsed.get("parser"):
                 problems.append(f"{doc['name']} chunk {number}: id {chunk['id']}")
             if (chunk["doc_key"], chunk["company"], chunk["format"]) != (parsed["doc_key"], parsed["company"], parsed["format"]):
                 problems.append(f"{doc['name']} chunk {number}: document fields do not match")
