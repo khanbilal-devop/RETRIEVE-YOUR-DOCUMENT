@@ -19,7 +19,13 @@
 # A reply that cannot be read is no longer thrown away: the reason and the raw reply are saved
 # in the chunk, under "failures" (or, after a repair, under "repaired").
 #
-# Results go to  ~/enrichment/results/<Company>/md/<document>.json  (the chunk, plus "enrichment").
+# It enriches the chunks of every source in SOURCES: md, docx, pdf/pymupdf and pdf/docling.
+# Results go to  ~/enrichment/results/<Company>/<source>/<document>.json  (the chunk, plus "enrichment"),
+# the same place under results/ as the chunk file has under chunks/.
+#
+# The summary prompt shows the whole document. For md that is the original Markdown file, as before.
+# For the other sources it is the document as that source's own parser read it: its chunks put back
+# together in order. So each format is enriched only from its own parsing, and the formats can be compared.
 
 import gc
 import importlib.util
@@ -42,7 +48,8 @@ SCRIPTS_DIR = home(os.environ.get("SCRIPTS_DIR", "~/expirements/enrichment"))   
 OUT_DIR = home(os.environ.get("OUT_DIR", "~/enrichment/results"))         # where the results go
 GROUP_DOCS = int(os.environ.get("GROUP_DOCS", "25"))                      # documents per group (saved together)
 REPAIR = os.environ.get("REPAIR", "") == "1"                              # repair mode (see above)
-MAX_PROMPT_TOKENS = 30000                                                 # the model accepts 32768 in all
+SOURCES = os.environ.get("SOURCES", "md,docx,pdf/pymupdf,pdf/docling").split(",")   # the chunk folders to enrich
+MAX_PROMPT_TOKENS = 30000                                                # the model accepts 32768 in all
 SUMMARY_FAILED = "summary and questions: bad reply"                       # the text we look for in "missing"
 
 # The three tested scripts. We import them to use their prompts and their checks.
@@ -127,23 +134,66 @@ def check_model_marker():
     return marker
 
 
+# ---- Finding the files and the whole-document text ----------------------------------------
+def markdown_documents(clean):
+    """The original Markdown files: {(company, cleaned name): file}."""
+    return {(p.parent.parent.name, clean(p.stem)): p for p in DOCS_DIR.glob("*/md/*.md")}
+
+
+def document_from_chunks(chunks):
+    """The document as its own parser read it: the chunks in order, with the section path above
+    each new section, like the headings of a document."""
+    lines, last_path = [], None
+    for chunk in chunks:
+        if chunk.get("path") and chunk["path"] != last_path:
+            lines.append(f"\n## {chunk['path']}")
+            last_path = chunk["path"]
+        lines.append(chunk["text"])
+    return "\n".join(lines).strip()
+
+
+def document_text(relative, chunks, markdown_files, clean):
+    """The whole-document text for the summary prompt, or None if it cannot be found.
+    `relative` is the chunk file's place under chunks/, for example Acme/pdf/docling/guide.json."""
+    company, source = relative.parts[0], "/".join(relative.parts[1:-1])
+    if source == "md":
+        found = markdown_files.get((company, clean(relative.stem)))
+        return found.read_text(encoding="utf-8") if found else None
+    return document_from_chunks(chunks)
+
+
+def find_chunk_files(folder):
+    """Every chunk (or result) file of the chosen sources under `folder`, in order."""
+    files = []
+    for source in SOURCES:
+        files += folder.glob(f"*/{source}/*.json")
+    return sorted(files)
+
+
+def find_pending(clean):
+    """The chunk files not done yet. Returns (all chunk files, [(chunk file, document text)], files with no document)."""
+    markdown_files = markdown_documents(clean)
+    chunk_files = find_chunk_files(CHUNKS_DIR)
+    pending, no_document = [], []
+    for chunk_file in chunk_files:
+        relative = chunk_file.relative_to(CHUNKS_DIR)
+        if (OUT_DIR / relative).exists():
+            continue                                                  # already done by an earlier job
+        chunks = json.loads(chunk_file.read_text(encoding="utf-8"))
+        document = document_text(relative, chunks, markdown_files, clean)
+        if document is None:
+            no_document.append(chunk_file)
+            print("NO DOCUMENT FOUND:", relative, flush=True)
+            continue
+        pending.append((chunk_file, document))
+    return chunk_files, pending, no_document
+
+
 # ---- Normal mode: enrich the documents that are not done yet --------------------------
 def enrich(summary_mod, keywords_mod, related_mod):
     marker = check_model_marker()
 
-    documents = {(p.parent.parent.name, summary_mod.clean(p.stem)): p for p in DOCS_DIR.glob("*/md/*.md")}
-    chunk_files = sorted(CHUNKS_DIR.glob("*/md/*.json"))
-    pending, no_document = [], []
-    for chunk_file in chunk_files:
-        if (OUT_DIR / chunk_file.relative_to(CHUNKS_DIR)).exists():
-            continue                                                  # already done by an earlier job
-        company = chunk_file.parent.parent.name
-        document_file = documents.get((company, summary_mod.clean(chunk_file.stem)))
-        if document_file is None:
-            no_document.append(chunk_file)
-            print("NO DOCUMENT FOUND:", company, "/", chunk_file.name, flush=True)
-            continue
-        pending.append((chunk_file, document_file))
+    chunk_files, pending, no_document = find_pending(summary_mod.clean)
 
     print(f"model: {MODEL_PATH.name} | {len(chunk_files)} chunk files | done: {len(chunk_files) - len(pending) - len(no_document)}"
           f" | to do: {len(pending)} | no document: {len(no_document)}", flush=True)
@@ -176,9 +226,8 @@ def enrich(summary_mod, keywords_mod, related_mod):
         group = pending[start:start + GROUP_DOCS]
         conversations, plan = [], []       # plan[i] says what conversation i is: (file number, chunk number, kind)
         loaded = []
-        for file_number, (chunk_file, document_file) in enumerate(group):
+        for file_number, (chunk_file, document) in enumerate(group):
             chunks = json.loads(chunk_file.read_text(encoding="utf-8"))
-            document = document_file.read_text(encoding="utf-8")
             loaded.append(chunks)
             for chunk_number, chunk in enumerate(chunks):
                 summary_message = summary_mod.make_user_message(document, chunk)
@@ -276,20 +325,20 @@ def repair(summary_mod):
     check_model_marker()
 
     # 1. Find the chunks to repair, in the result files that already exist.
-    documents = {(p.parent.parent.name, summary_mod.clean(p.stem)): p for p in DOCS_DIR.glob("*/md/*.md")}
+    markdown_files = markdown_documents(summary_mod.clean)
     files = {}                                                        # {result file: its chunks}
     targets = []                                                      # (result file, position in file, document text)
-    for result_file in sorted(OUT_DIR.glob("*/md/*.json")):
+    for result_file in find_chunk_files(OUT_DIR):
         records = json.loads(result_file.read_text(encoding="utf-8"))
         for position, record in enumerate(records):
             if SUMMARY_FAILED in record.get("missing", []):
-                company = result_file.parent.parent.name
-                document_file = documents.get((company, summary_mod.clean(result_file.stem)))
-                if document_file is None:
-                    print("NO DOCUMENT FOUND:", company, "/", result_file.name, flush=True)
+                # The records hold the chunk fields too, so the document is built the same way as before.
+                document = document_text(result_file.relative_to(OUT_DIR), records, markdown_files, summary_mod.clean)
+                if document is None:
+                    print("NO DOCUMENT FOUND:", result_file.relative_to(OUT_DIR), flush=True)
                     continue
                 files[result_file] = records
-                targets.append((result_file, position, document_file.read_text(encoding="utf-8")))
+                targets.append((result_file, position, document))
 
     print(f"model: {MODEL_PATH.name} | REPAIR mode | chunks to repair: {len(targets)}", flush=True)
     if not targets:
