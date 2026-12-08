@@ -1,0 +1,366 @@
+[
+  {
+    "id": "9e5a6036e2928114a04562182a3ca5efeb86b1c8d79a7c81af999025aaa4ea73_pymupdf_1",
+    "text": "Meet ASK Zia, ZX Bank’s intelligent AI-powered chatbot, designed to make your banking experience seamless, simple, and secure. Now available on both our website and WhatsApp!",
+    "path": "ASK Zia – Your 24/7 Banking Assistant",
+    "doc_key": [
+      "ask zia - your 24:7 banking assistant"
+    ],
+    "company": "ZX Bank",
+    "format": "pdf",
+    "locations": [
+      {
+        "page": 1,
+        "heading": "ASK Zia – Your 24/7 Banking Assistant"
+      }
+    ],
+    "parser": "pymupdf",
+    "enrichment": {
+      "summary": "ASK Zia is ZX Bank's AI chatbot, providing seamless, simple, and secure banking assistance via the website and WhatsApp.",
+      "questions": [
+        "What is ASK Zia?",
+        "Where can I access ASK Zia?",
+        "How does ASK Zia make banking easier?"
+      ],
+      "keywords": [
+        "ASK Zia",
+        "ZX Bank",
+        "AI-powered chatbot",
+        "seamless",
+        "simple",
+        "secure",
+        "website",
+        "WhatsApp"
+      ],
+      "related_words": [
+        "virtual assistant",
+        "AI chatbot",
+        "banking bot",
+        "customer service bot",
+        "24/7 support",
+        "digital assistant",
+        "smart chatbot"
+      ],
+      "dropped_keywords": [],
+      "dropped_related_words": []
+    },
+    "missing": []
+  },
+  {
+    "id": "9e5a6036e2928114a04562182a3ca5efeb86b1c8d79a7c81af999025aaa4ea73_pymupdf_2",
+    "text": "- Instant Answers: Get real-time responses to your banking queries.\n- Smart Assistance: From locating branches and ATMs to product information (accounts, loans, credit cards, etc.).\n- Secure Service Requests: Request statements, check balances, or block lost cards—directly from your browser.\n- Product Comparisons: Let Zia guide you to the right savings account, loan, or card.\n- 24/7 Availability: Zia is always online, ready to help whenever you visit www.zxbank.asia.",
+    "path": "ASK Zia – Your 24/7 Banking Assistant > ASK Zia on Website",
+    "doc_key": [
+      "ask zia - your 24:7 banking assistant"
+    ],
+    "company": "ZX Bank",
+    "format": "pdf",
+    "locations": [
+      {
+        "page": 1,
+        "heading": "ASK Zia on Website"
+      }
+    ],
+    "parser": "pymupdf",
+    "enrichment": {
+      "summary": "ASK Zia on ZX Bank's website offers real-time banking assistance, including branch location, product info, secure service requests, product comparisons, and 24/7 availability.",
+      "questions": [
+        "What services does ASK Zia provide on the ZX Bank website?",
+        "Can I check my account balance and block a lost card using ASK Zia on the website?",
+        "How can ASK Zia help with product comparisons on the ZX Bank website?",
+        "Is ASK Zia available 24/7 on the ZX Bank website?",
+        "Can ASK Zia help me find ZX Bank branches and ATMs on the website?"
+      ],
+      "keywords": [
+        "Instant Answers",
+        "Smart Assistance",
+        "Secure Service Requests",
+        "Product Comparisons",
+        "24/7 Availability",
+        "banking queries",
+        "www.zxbank.asia"
+      ],
+      "related_words": [
+        "live replies",
+        "branch finder",
+        "ATM locator",
+        "account details",
+        "loan info",
+        "card blocking",
+        "balance inquiry",
+        "24/7 support"
+      ],
+      "dropped_keywords": [],
+      "dropped_related_words": []
+    },
+    "missing": []
+  },
+  {
+    "id": "9e5a6036e2928114a04562182a3ca5efeb86b1c8d79a7c81af999025aaa4ea73_pymupdf_3",
+    "text": "- Easy Onboarding: Start a chat by saving our official number and saying “Hello Zia!”\n- Quick Banking Tasks: Balance checks, mini statements, fund transfers, bill payments—all from your WhatsApp chat.\n- Bill Reminders & Alerts: Receive timely reminders and transaction notifications.\n- Personal Financial Insights: Zia summarizes spending and gives savings tips.\n- Language Support: Interact in English, Hindi, Sinhala, Bengali, and Nepali.",
+    "path": "ASK Zia – Your 24/7 Banking Assistant > ASK Zia on WhatsApp",
+    "doc_key": [
+      "ask zia - your 24:7 banking assistant"
+    ],
+    "company": "ZX Bank",
+    "format": "pdf",
+    "locations": [
+      {
+        "page": 1,
+        "heading": "ASK Zia on WhatsApp"
+      }
+    ],
+    "parser": "pymupdf",
+    "enrichment": {
+      "summary": "ASK Zia on WhatsApp offers easy onboarding, quick banking tasks, bill reminders, personal financial insights, and multilingual support in English, Hindi, Sinhala, Bengali, and Nepali.",
+      "questions": [
+        "How do I start chatting with ASK Zia on WhatsApp?",
+        "What banking tasks can I perform through ASK Zia on WhatsApp?",
+        "Does ASK Zia on WhatsApp provide bill reminders and alerts?",
+        "Can ASK Zia on WhatsApp give me financial insights and savings tips?",
+        "Which languages does ASK Zia on WhatsApp support?"
+      ],
+      "keywords": [
+        "ASK Zia",
+        "24/7 Banking Assistant",
+        "WhatsApp",
+        "Easy Onboarding",
+        "Quick Banking Tasks",
+        "Bill Reminders & Alerts",
+        "Personal Financial Insights",
+        "Language Support"
+      ],
+      "related_words": [
+        "instant setup",
+        "fast transactions",
+        "payment reminders",
+        "money management tips",
+        "multilingual support"
+      ],
+      "dropped_keywords": [],
+      "dropped_related_words": []
+    },
+    "missing": [],
+    "repaired": {
+      "first_failure": "invalid JSON: Expecting value (at character 15)",
+      "first_raw_reply": "{\n  \"summary\": ASK Zia on WhatsApp offers easy onboarding, quick banking tasks, bill reminders, personal financial insights, and multilingual support.\n  \"questions\": [\n    \"How do I start using ASK Zia on WhatsApp?\",\n    \"What banking tasks can I perform with ASK Zia on WhatsApp?\",\n    \"Does ASK Zia on WhatsApp provide bill reminders and transaction notifications?\",\n    \"Can ASK Zia on WhatsApp give me financial insights and savings tips?\",\n    \"Which languages does ASK Zia on WhatsApp support?\"\n  ]\n}",
+      "fixed_by": "temperature 0.5, attempt 1 of 8"
+    }
+  },
+  {
+    "id": "9e5a6036e2928114a04562182a3ca5efeb86b1c8d79a7c81af999025aaa4ea73_pymupdf_4",
+    "text": "ASK Zia uses end-to-end encryption, secure authentication, and never asks for sensitive data like your PIN or passwords.",
+    "path": "ASK Zia – Your 24/7 Banking Assistant > Safe & Private",
+    "doc_key": [
+      "ask zia - your 24:7 banking assistant"
+    ],
+    "company": "ZX Bank",
+    "format": "pdf",
+    "locations": [
+      {
+        "page": 1,
+        "heading": "Safe & Private"
+      }
+    ],
+    "parser": "pymupdf",
+    "enrichment": {
+      "summary": "ASK Zia uses end-to-end encryption, secure authentication, and avoids requesting sensitive data like PINs or passwords.",
+      "questions": [
+        "How does ASK Zia ensure secure communication?",
+        "Does ASK Zia ask for sensitive data like PINs or passwords?",
+        "What security measures does ASK Zia use?"
+      ],
+      "keywords": [
+        "end-to-end encryption",
+        "secure authentication",
+        "sensitive data",
+        "PIN",
+        "passwords"
+      ],
+      "related_words": [
+        "data protection",
+        "encrypted",
+        "secure login",
+        "password security",
+        "personal information"
+      ],
+      "dropped_keywords": [],
+      "dropped_related_words": []
+    },
+    "missing": []
+  },
+  {
+    "id": "9e5a6036e2928114a04562182a3ca5efeb86b1c8d79a7c81af999025aaa4ea73_pymupdf_5",
+    "text": "All actions performed via Zia comply with ZX Bank’s privacy and security policies.",
+    "path": "ASK Zia – Your 24/7 Banking Assistant > Safe & Private",
+    "doc_key": [
+      "ask zia - your 24:7 banking assistant"
+    ],
+    "company": "ZX Bank",
+    "format": "pdf",
+    "locations": [
+      {
+        "page": 1,
+        "heading": "Safe & Private"
+      }
+    ],
+    "parser": "pymupdf",
+    "enrichment": {
+      "summary": "All actions through ASK Zia adhere to ZX Bank's privacy and security policies.",
+      "questions": [
+        "Does ASK Zia comply with ZX Bank's privacy policies?",
+        "How does ASK Zia ensure user security?"
+      ],
+      "keywords": [
+        "Zia",
+        "ZX Bank",
+        "privacy",
+        "security policies"
+      ],
+      "related_words": [
+        "data protection",
+        "security measures",
+        "confidentiality",
+        "safe practices"
+      ],
+      "dropped_keywords": [],
+      "dropped_related_words": []
+    },
+    "missing": []
+  },
+  {
+    "id": "9e5a6036e2928114a04562182a3ca5efeb86b1c8d79a7c81af999025aaa4ea73_pymupdf_6",
+    "text": "1. Look for the Zia chat icon on www.zxbank.asia.\n2. Start typing your question – Zia responds instantly!",
+    "path": "ASK Zia – Your 24/7 Banking Assistant > How to Use > On Website",
+    "doc_key": [
+      "ask zia - your 24:7 banking assistant"
+    ],
+    "company": "ZX Bank",
+    "format": "pdf",
+    "locations": [
+      {
+        "page": 2,
+        "heading": "On Website"
+      }
+    ],
+    "parser": "pymupdf",
+    "enrichment": {
+      "summary": "To use ASK Zia on the website, find the Zia chat icon on www.zxbank.asia and start typing your question for instant responses.",
+      "questions": [
+        "How do I start a chat with ASK Zia on the ZX Bank website?",
+        "What should I do to get instant answers from ASK Zia on the website?",
+        "Where do I find the Zia chat icon on the ZX Bank website?"
+      ],
+      "keywords": [
+        "Zia chat icon",
+        "www.zxbank.asia",
+        "Start typing",
+        "Zia responds instantly"
+      ],
+      "related_words": [
+        "chatbot",
+        "virtual assistant",
+        "online support",
+        "instant reply",
+        "customer service"
+      ],
+      "dropped_keywords": [],
+      "dropped_related_words": []
+    },
+    "missing": []
+  },
+  {
+    "id": "9e5a6036e2928114a04562182a3ca5efeb86b1c8d79a7c81af999025aaa4ea73_pymupdf_7",
+    "text": "1. Save our official WhatsApp number: +91-XXX-XXX-XXXX\n2. Send a message: Hello Zia\n3. Follow prompts to access banking features.",
+    "path": "ASK Zia – Your 24/7 Banking Assistant > How to Use > On WhatsApp",
+    "doc_key": [
+      "ask zia - your 24:7 banking assistant"
+    ],
+    "company": "ZX Bank",
+    "format": "pdf",
+    "locations": [
+      {
+        "page": 2,
+        "heading": "On WhatsApp"
+      }
+    ],
+    "parser": "pymupdf",
+    "enrichment": {
+      "summary": "To use ASK Zia on WhatsApp, save the official number, send 'Hello Zia', and follow the prompts for banking features.",
+      "questions": [
+        "How do I start using ASK Zia on WhatsApp?",
+        "What is the first step to use ASK Zia on WhatsApp?",
+        "What message should I send to start chatting with ASK Zia on WhatsApp?",
+        "How do I access banking features with ASK Zia on WhatsApp?"
+      ],
+      "keywords": [
+        "WhatsApp",
+        "+91-XXX-XXX-XXXX",
+        "Hello Zia"
+      ],
+      "related_words": [
+        "chatbot",
+        "virtual assistant",
+        "messaging service",
+        "customer service"
+      ],
+      "dropped_keywords": [],
+      "dropped_related_words": [
+        "banking features"
+      ]
+    },
+    "missing": []
+  },
+  {
+    "id": "9e5a6036e2928114a04562182a3ca5efeb86b1c8d79a7c81af999025aaa4ea73_pymupdf_8",
+    "text": "- No queues, no waiting.\n- Simple answers for complex questions.\n- Personalized, friendly, and multilingual support.\n- Works anytime, anywhere in South Asia.\nHave a question? Just ASK Zia!",
+    "path": "ASK Zia – Your 24/7 Banking Assistant > Why Ask Zia?",
+    "doc_key": [
+      "ask zia - your 24:7 banking assistant"
+    ],
+    "company": "ZX Bank",
+    "format": "pdf",
+    "locations": [
+      {
+        "page": 2,
+        "heading": "Why Ask Zia?"
+      },
+      {
+        "page": 2,
+        "heading": "Why Ask Zia?"
+      }
+    ],
+    "parser": "pymupdf",
+    "enrichment": {
+      "summary": "ASK Zia offers queue-free, instant, personalized, and multilingual banking support across South Asia.",
+      "questions": [
+        "What are the benefits of using ASK Zia for banking?",
+        "Does ASK Zia provide support in multiple languages?",
+        "How does ASK Zia help with complex banking questions?",
+        "Is ASK Zia available 24/7 in South Asia?"
+      ],
+      "keywords": [
+        "no queues",
+        "simple answers",
+        "complex questions",
+        "multilingual support",
+        "Works anytime",
+        "South Asia"
+      ],
+      "related_words": [
+        "instant responses",
+        "quick replies",
+        "customized help",
+        "language support",
+        "24/7 assistance",
+        "on-demand service"
+      ],
+      "dropped_keywords": [
+        "personalized support",
+        "friendly support"
+      ],
+      "dropped_related_words": []
+    },
+    "missing": []
+  }
+]

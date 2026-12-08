@@ -1,0 +1,441 @@
+[
+  {
+    "id": "6f5280f8af28eecc2db9e6bb0c7660e2af1171f25455c8ab5d2fd873207f04c6_pymupdf_1",
+    "text": "CloudWay 24 offers generous and convenient baggage allowances tailored to each cabin class, ensuring a comfortable and seamless journey for all passengers.",
+    "path": "CloudWay 24 Baggage Allowance Policy",
+    "doc_key": [
+      "baggage allowance"
+    ],
+    "company": "CloudWay-24",
+    "format": "pdf",
+    "locations": [
+      {
+        "page": 1,
+        "heading": "CloudWay 24 Baggage Allowance Policy"
+      }
+    ],
+    "parser": "pymupdf",
+    "enrichment": {
+      "summary": "CloudWay 24 provides customized baggage allowances for each cabin class to ensure a comfortable travel experience.",
+      "questions": [
+        "What baggage allowances does CloudWay 24 offer for different cabin classes?",
+        "How does CloudWay 24 ensure a comfortable journey for all passengers?"
+      ],
+      "keywords": [
+        "CloudWay 24",
+        "baggage allowances",
+        "cabin class"
+      ],
+      "related_words": [
+        "luggage policies",
+        "carry-on rules",
+        "checked bags",
+        "travel bags",
+        "passenger benefits",
+        "flight luggage"
+      ],
+      "dropped_keywords": [],
+      "dropped_related_words": []
+    },
+    "missing": []
+  },
+  {
+    "id": "6f5280f8af28eecc2db9e6bb0c7660e2af1171f25455c8ab5d2fd873207f04c6_pymupdf_2",
+    "text": "- Class: CloudLux (First) | Number of Bags: 2 | Max Weight (per bag): 10 kg each | Maximum Dimensions (L x W x H): 55 x 40 x 23 cm\n- Class: CloudElite (Business) | Number of Bags: 2 | Max Weight (per bag): 8 kg each | Maximum Dimensions (L x W x H): 55 x 40 x 23 cm\n- Class: CloudComfor1t (Premium Economy) | Number of Bags:  | Max Weight (per bag): 8 kg | Maximum Dimensions (L x W x H): 55 x 40 x 23 cm\n- Class: CloudSaver (Economy) | Number of Bags: 1 | Max Weight (per bag): 7 kg | Maximum Dimensions (L x W x H): 55 x 40 x 23 cm",
+    "path": "CloudWay 24 Baggage Allowance Policy > Cabin Baggage Allowance",
+    "doc_key": [
+      "baggage allowance"
+    ],
+    "company": "CloudWay-24",
+    "format": "pdf",
+    "locations": [
+      {
+        "page": 1,
+        "heading": "Cabin Baggage Allowance"
+      }
+    ],
+    "parser": "pymupdf",
+    "enrichment": {
+      "summary": "CloudWay 24's cabin baggage allowance varies by class: CloudLux allows 2 bags at 10 kg each, CloudElite 2 bags at 8 kg each, CloudComfort 8 kg per bag, and CloudSaver 1 bag at 7 kg, all with the same size limit.",
+      "questions": [
+        "What is the cabin baggage allowance for CloudLux on CloudWay 24?",
+        "How many bags can I bring as cabin baggage in CloudElite on CloudWay 24?",
+        "What is the maximum weight for cabin baggage in CloudComfort on CloudWay 24?",
+        "What are the size restrictions for cabin baggage on CloudWay 24?",
+        "How much can my cabin baggage weigh if I'm flying in CloudSaver on CloudWay 24?"
+      ],
+      "keywords": [
+        "CloudLux (First)",
+        "CloudElite (Business)",
+        "CloudComfor1t (Premium Economy)",
+        "CloudSaver (Economy)",
+        "2",
+        "10 kg",
+        "8 kg",
+        "7 kg"
+      ],
+      "related_words": [
+        "first class",
+        "business class",
+        "economy class",
+        "carry-on",
+        "weight limit",
+        "baggage dimensions"
+      ],
+      "dropped_keywords": [],
+      "dropped_related_words": [
+        "premium economy"
+      ]
+    },
+    "missing": []
+  },
+  {
+    "id": "6f5280f8af28eecc2db9e6bb0c7660e2af1171f25455c8ab5d2fd873207f04c6_pymupdf_3",
+    "text": "In addition: 1 small personal item (laptop bag/handbag) per passenger is permitted.",
+    "path": "CloudWay 24 Baggage Allowance Policy > Cabin Baggage Allowance",
+    "doc_key": [
+      "baggage allowance"
+    ],
+    "company": "CloudWay-24",
+    "format": "pdf",
+    "locations": [
+      {
+        "page": 1,
+        "heading": "Cabin Baggage Allowance"
+      }
+    ],
+    "parser": "pymupdf",
+    "enrichment": {
+      "summary": "CloudWay 24 allows one small personal item like a laptop bag or handbag per passenger in addition to cabin baggage.",
+      "questions": [
+        "What additional personal items are allowed by CloudWay 24 besides cabin baggage?",
+        "How many small personal items can a CloudWay 24 passenger bring on board?",
+        "Does CloudWay 24 permit passengers to bring a laptop bag or handbag on board?"
+      ],
+      "keywords": [
+        "small personal item",
+        "laptop bag",
+        "handbag",
+        "per passenger"
+      ],
+      "related_words": [
+        "carry-on item",
+        "personal bag",
+        "hand luggage",
+        "laptop sack",
+        "purse"
+      ],
+      "dropped_keywords": [],
+      "dropped_related_words": []
+    },
+    "missing": []
+  },
+  {
+    "id": "6f5280f8af28eecc2db9e6bb0c7660e2af1171f25455c8ab5d2fd873207f04c6_pymupdf_4",
+    "text": "- Class: CloudLux (First) | Number of Bags: 3 | Max Weight (per bag): 32 kg | Total Allowance: 96 kg\n- Class: CloudElite | Number of Bags: 2 | Max Weight (per bag): 32 kg | Total Allowance: 64 kg\n- Class: (Business) CloudComfort (Premium Economy) | Number of Bags: 2 | Max Weight (per bag): 23 kg | Total Allowance: 46 kg\n- Class: CloudSaver (Economy) | Number of Bags: 1 | Max Weight (per bag): 23 kg | Total Allowance: 23 kg",
+    "path": "CloudWay 24 Baggage Allowance Policy > Checked Baggage Allowance",
+    "doc_key": [
+      "baggage allowance"
+    ],
+    "company": "CloudWay-24",
+    "format": "pdf",
+    "locations": [
+      {
+        "page": 1,
+        "heading": "Checked Baggage Allowance"
+      }
+    ],
+    "parser": "pymupdf",
+    "enrichment": {
+      "summary": "CloudWay 24's checked baggage allowance varies by cabin class: CloudLux allows 3 bags up to 96 kg, CloudElite 2 bags up to 64 kg, CloudComfort 2 bags up to 46 kg, and CloudSaver 1 bag up to 23 kg.",
+      "questions": [
+        "What is the checked baggage allowance for CloudLux on CloudWay 24?",
+        "How many checked bags can I have in CloudElite on CloudWay 24?",
+        "What is the total weight allowance for checked baggage in CloudComfort on CloudWay 24?",
+        "What is the maximum weight per checked bag in CloudSaver on CloudWay 24?"
+      ],
+      "keywords": [
+        "CloudLux",
+        "CloudElite",
+        "CloudComfort",
+        "CloudSaver",
+        "32 kg",
+        "23 kg"
+      ],
+      "related_words": [
+        "first class",
+        "business class",
+        "economy class",
+        "baggage weight",
+        "total weight",
+        "allowed weight"
+      ],
+      "dropped_keywords": [],
+      "dropped_related_words": [
+        "premium economy"
+      ]
+    },
+    "missing": []
+  },
+  {
+    "id": "6f5280f8af28eecc2db9e6bb0c7660e2af1171f25455c8ab5d2fd873207f04c6_pymupdf_5",
+    "text": "Bags exceeding 158 cm (62 in) in total dimensions (L+W+H) or the\npermitted weight may incur excess baggage fees.",
+    "path": "CloudWay 24 Baggage Allowance Policy > Checked Baggage Allowance",
+    "doc_key": [
+      "baggage allowance"
+    ],
+    "company": "CloudWay-24",
+    "format": "pdf",
+    "locations": [
+      {
+        "page": 1,
+        "heading": "Checked Baggage Allowance"
+      },
+      {
+        "page": 1,
+        "heading": "Checked Baggage Allowance"
+      }
+    ],
+    "parser": "pymupdf",
+    "enrichment": {
+      "summary": "Bags exceeding 158 cm in total dimensions or permitted weight incur excess baggage fees at CloudWay 24.",
+      "questions": [
+        "What are the size limits for checked baggage on CloudWay 24?",
+        "What happens if my checked baggage exceeds the weight limit on CloudWay 24?",
+        "Does CloudWay 24 charge for bags that are too large or heavy?"
+      ],
+      "keywords": [
+        "158 cm",
+        "62 in",
+        "total dimensions",
+        "L+W+H",
+        "permitted weight",
+        "excess baggage fees"
+      ],
+      "related_words": [
+        "overweight luggage",
+        "extra charges",
+        "baggage dimensions",
+        "size limits"
+      ],
+      "dropped_keywords": [],
+      "dropped_related_words": []
+    },
+    "missing": []
+  },
+  {
+    "id": "6f5280f8af28eecc2db9e6bb0c7660e2af1171f25455c8ab5d2fd873207f04c6_pymupdf_6",
+    "text": "- Excess Baggage: Can be pre-purchased at a discounted rate via the CloudWay24 app or website during booking or under “Manage My Flight.”\n- At Airport: Higher fees apply for additional or overweight baggage checked at the airport counter.\n- SkyPoints 24 Members: Elite tier members may enjoy additional free allowance—check your SkyPoints 24 tier benefits.",
+    "path": "CloudWay 24 Baggage Allowance Policy > Excess Baggage Policy",
+    "doc_key": [
+      "baggage allowance"
+    ],
+    "company": "CloudWay-24",
+    "format": "pdf",
+    "locations": [
+      {
+        "page": 2,
+        "heading": "Excess Baggage Policy"
+      }
+    ],
+    "parser": "pymupdf",
+    "enrichment": {
+      "summary": "CloudWay 24 allows pre-purchasing excess baggage at a discount via their app or website. Higher fees apply at the airport. SkyPoints 24 elite members get extra free allowance.",
+      "questions": [
+        "How can I purchase excess baggage on CloudWay 24?",
+        "What are the fees for excess baggage at the airport for CloudWay 24?",
+        "Do SkyPoints 24 elite members get extra baggage allowance on CloudWay 24?"
+      ],
+      "keywords": [
+        "Excess Baggage",
+        "CloudWay24 app",
+        "Manage My Flight",
+        "Higher fees",
+        "SkyPoints 24 Members",
+        "Elite tier members"
+      ],
+      "related_words": [
+        "extra luggage",
+        "overweight luggage",
+        "additional baggage",
+        "baggage fees",
+        "discounted charges",
+        "flight management",
+        "Elite member benefits",
+        "free baggage allowance"
+      ],
+      "dropped_keywords": [],
+      "dropped_related_words": []
+    },
+    "missing": []
+  },
+  {
+    "id": "6f5280f8af28eecc2db9e6bb0c7660e2af1171f25455c8ab5d2fd873207f04c6_pymupdf_7",
+    "text": "- Sporting equipment and musical instruments accepted as part of checked baggage allowance; items exceeding size/weight limits may attract charges.\n- Contact customer service for special arrangements or detailed advice.",
+    "path": "CloudWay 24 Baggage Allowance Policy > Special Baggage",
+    "doc_key": [
+      "baggage allowance"
+    ],
+    "company": "CloudWay-24",
+    "format": "pdf",
+    "locations": [
+      {
+        "page": 2,
+        "heading": "Special Baggage"
+      }
+    ],
+    "parser": "pymupdf",
+    "enrichment": {
+      "summary": "CloudWay 24 allows sporting equipment and musical instruments as checked baggage, with potential charges for exceeding size/weight limits. Special arrangements can be made by contacting customer service.",
+      "questions": [
+        "Does CloudWay 24 allow sporting equipment as checked baggage?",
+        "Can I bring a musical instrument as checked baggage on CloudWay 24?",
+        "What happens if my sporting equipment exceeds the size/weight limits on CloudWay 24?",
+        "How do I make special arrangements for baggage on CloudWay 24?"
+      ],
+      "keywords": [
+        "Sporting equipment",
+        "musical instruments",
+        "checked baggage allowance",
+        "size/weight limits",
+        "Contact customer service",
+        "special arrangements"
+      ],
+      "related_words": [
+        "sports gear",
+        "musical gear",
+        "oversized items",
+        "extra fees",
+        "customer support"
+      ],
+      "dropped_keywords": [],
+      "dropped_related_words": []
+    },
+    "missing": []
+  },
+  {
+    "id": "6f5280f8af28eecc2db9e6bb0c7660e2af1171f25455c8ab5d2fd873207f04c6_pymupdf_8",
+    "text": "- All baggage must be properly labeled with your name and contact information.\n- Carry-on luggage must fit in the overhead bin or under the seat.\n- Dangerous or prohibited items not allowed.",
+    "path": "CloudWay 24 Baggage Allowance Policy > Important Guidelines",
+    "doc_key": [
+      "baggage allowance"
+    ],
+    "company": "CloudWay-24",
+    "format": "pdf",
+    "locations": [
+      {
+        "page": 2,
+        "heading": "Important Guidelines"
+      }
+    ],
+    "parser": "pymupdf",
+    "enrichment": {
+      "summary": "CloudWay 24 requires all baggage to be labeled with name and contact info, carry-on must fit in overhead bin or under seat, and dangerous items are prohibited.",
+      "questions": [
+        "What are the labeling requirements for baggage on CloudWay 24?",
+        "Where must carry-on luggage fit on CloudWay 24 flights?",
+        "Are dangerous items allowed on CloudWay 24 flights?"
+      ],
+      "keywords": [
+        "properly labeled",
+        "name",
+        "contact information",
+        "carry-on luggage",
+        "overhead bin",
+        "Dangerous",
+        "prohibited items"
+      ],
+      "related_words": [
+        "tagged",
+        "identified",
+        "hand luggage",
+        "forbidden items"
+      ],
+      "dropped_keywords": [],
+      "dropped_related_words": []
+    },
+    "missing": []
+  },
+  {
+    "id": "6f5280f8af28eecc2db9e6bb0c7660e2af1171f25455c8ab5d2fd873207f04c6_pymupdf_9",
+    "text": "For the most up-to-date baggage rules and detailed FAQs, visit Cloud-Way24.com/Baggage or check the “Baggage Policy” section in the CloudWay24",
+    "path": "CloudWay 24 Baggage Allowance Policy > Important Guidelines",
+    "doc_key": [
+      "baggage allowance"
+    ],
+    "company": "CloudWay-24",
+    "format": "pdf",
+    "locations": [
+      {
+        "page": 2,
+        "heading": "Important Guidelines"
+      }
+    ],
+    "parser": "pymupdf",
+    "enrichment": {
+      "summary": "For current baggage rules and FAQs, visit Cloud-Way24.com/Baggage or check the CloudWay24 app's 'Baggage Policy' section.",
+      "questions": [
+        "Where can I find the most up-to-date baggage rules for CloudWay 24?",
+        "What is the URL for CloudWay 24's baggage policy FAQs?",
+        "How can I access CloudWay 24's baggage policy section in the app?"
+      ],
+      "keywords": [
+        "Cloud-Way24.com/Baggage",
+        "Baggage Policy",
+        "CloudWay24"
+      ],
+      "related_words": [
+        "luggage regulations",
+        "bag rules",
+        "travel baggage",
+        "checked baggage",
+        "carry-on policy",
+        "baggage information",
+        "baggage guidelines"
+      ],
+      "dropped_keywords": [],
+      "dropped_related_words": []
+    },
+    "missing": []
+  },
+  {
+    "id": "6f5280f8af28eecc2db9e6bb0c7660e2af1171f25455c8ab5d2fd873207f04c6_pymupdf_10",
+    "text": "app.\nTravel smooth. Travel CloudWay 24 – Seamless Skies, Global Reach.",
+    "path": "CloudWay 24 Baggage Allowance Policy > Important Guidelines",
+    "doc_key": [
+      "baggage allowance"
+    ],
+    "company": "CloudWay-24",
+    "format": "pdf",
+    "locations": [
+      {
+        "page": 2,
+        "heading": "Important Guidelines"
+      },
+      {
+        "page": 2,
+        "heading": "Important Guidelines"
+      }
+    ],
+    "parser": "pymupdf",
+    "enrichment": {
+      "summary": "CloudWay 24 encourages smooth travel with the slogan 'Seamless Skies, Global Reach.'",
+      "questions": [],
+      "keywords": [
+        "CloudWay 24",
+        "Seamless Skies",
+        "Global Reach"
+      ],
+      "related_words": [
+        "airline",
+        "flight",
+        "traveling",
+        "global flights",
+        "seamless travel"
+      ],
+      "dropped_keywords": [],
+      "dropped_related_words": []
+    },
+    "missing": []
+  }
+]

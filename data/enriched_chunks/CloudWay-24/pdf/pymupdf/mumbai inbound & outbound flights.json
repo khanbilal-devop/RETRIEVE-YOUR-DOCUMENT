@@ -1,0 +1,1179 @@
+[
+  {
+    "id": "ba4a7491e15ef37979577fb4351088d3c2cb8ccd78f3cc2ddcdde89668f38b66_pymupdf_1",
+    "text": "All timings are local. Aircraft type and durations are approximate. Flight numbers and schedules for illustrative purposes.",
+    "path": "CloudWay 24: Mumbai–USA Flight Schedule",
+    "doc_key": [
+      "mumbai inbound & outbound flights"
+    ],
+    "company": "CloudWay-24",
+    "format": "pdf",
+    "locations": [
+      {
+        "page": 1,
+        "heading": "CloudWay 24: Mumbai–USA Flight Schedule"
+      }
+    ],
+    "parser": "pymupdf",
+    "enrichment": {
+      "summary": "CloudWay 24's Mumbai–USA flight schedule provides local timings, approximate aircraft types, and durations for illustrative purposes only.",
+      "questions": [
+        "What are the timings for CloudWay 24's Mumbai to USA flights?",
+        "Are the aircraft types and durations in CloudWay 24's Mumbai to USA flight schedule exact?",
+        "Are the flight numbers and schedules in CloudWay 24's Mumbai to USA flight schedule accurate?"
+      ],
+      "keywords": [
+        "CloudWay 24",
+        "Mumbai–USA",
+        "Flight Schedule"
+      ],
+      "related_words": [
+        "local times",
+        "estimated",
+        "example flights"
+      ],
+      "dropped_keywords": [],
+      "dropped_related_words": []
+    },
+    "missing": []
+  },
+  {
+    "id": "ba4a7491e15ef37979577fb4351088d3c2cb8ccd78f3cc2ddcdde89668f38b66_pymupdf_2",
+    "text": "- Flight: No. | Destination: City | Departure: (BOM) | Arrival: (Local) | Aircraft: Type | Travel: Time\n- Flight: CW241 | Destination: New York | Departure: 01:10 | Arrival: 07:30 | Aircraft: Boeing 787-9 | Travel: 15h 50m\n- Flight: CW243 | Destination: (JFK) Chicago | Departure: 02:40 | Arrival: 09:20 | Aircraft: Airbus | Travel: 16h 10m\n- Flight: CW245 | Destination: (ORD) San Francisco | Departure: 00:25 | Arrival: 06:25 | Aircraft: A350-900 Airbus A350-1000 | Travel: 16h 30m\n- Flight: CW247 | Destination: (SFO) Los Angeles (LAX) | Departure: 23:50 | Arrival: 05:20 | Aircraft: Boeing 787-10 | Travel: 16h 00m\n- Flight: CW249 | Destination: Dallas (DFW) | Departure: 03:15 | Arrival: 09:35 | Aircraft: Airbus A380 | Travel: 16h 50m\n- Flight: CW251 | Destination: Washington D.C. (IAD) | Departure: 01:55 | Arrival: 08:10 | Aircraft: Boeing 787-9 | Travel: 15h 45m\n- Flight: CW253 | Destination: Boston (BOS) | Departure: 00:40 | Arrival: 06:55 | Aircraft: Airbus A350-900 | Travel: 15h 45m\n- Flight: CW255 | Destination: Seattle (SEA) | Departure: 04:25 | Arrival: 07:55 | Aircraft: Boeing 787-10 | Travel: 16h 00m\n- Flight: CW257 | Destination: Houston (IAH) | Departure: 02:10 | Arrival: 09:10 | Aircraft: Airbus A350-1000 | Travel: 16h 30m\n- Flight: CW259 | Destination: Miami (MIA) | Departure: 22:20 | Arrival: 04:40 | Aircraft: Boeing 787-9 | Travel: 17h 50m",
+    "path": "CloudWay 24: Mumbai–USA Flight Schedule > Outbound Flights: Mumbai to USA",
+    "doc_key": [
+      "mumbai inbound & outbound flights"
+    ],
+    "company": "CloudWay-24",
+    "format": "pdf",
+    "locations": [
+      {
+        "page": 1,
+        "heading": "Outbound Flights: Mumbai to USA"
+      }
+    ],
+    "parser": "pymupdf",
+    "enrichment": {
+      "summary": "CloudWay 24 provides outbound flight details from Mumbai to various US cities, including departure and arrival times, aircraft types, and travel durations.",
+      "questions": [
+        "What are the departure and arrival times for CloudWay 24 flights from Mumbai to New York?",
+        "Which aircraft type is used for CloudWay 24 flights from Mumbai to San Francisco?",
+        "What is the travel time for CloudWay 24 flights from Mumbai to Los Angeles?",
+        "What is the departure time for CloudWay 24 flights from Mumbai to Dallas?",
+        "Which aircraft type is used for CloudWay 24 flights from Mumbai to Miami?"
+      ],
+      "keywords": [
+        "Mumbai",
+        "USA",
+        "Boeing 787-9",
+        "Airbus",
+        "A350-900 Airbus A350-1000",
+        "Boeing 787-10",
+        "Airbus A380",
+        "Washington D.C."
+      ],
+      "related_words": [
+        "outgoing",
+        "leaving",
+        "takeoff",
+        "boarding",
+        "airplane",
+        "jet",
+        "duration",
+        "elapsed"
+      ],
+      "dropped_keywords": [],
+      "dropped_related_words": []
+    },
+    "missing": []
+  },
+  {
+    "id": "ba4a7491e15ef37979577fb4351088d3c2cb8ccd78f3cc2ddcdde89668f38b66_pymupdf_3",
+    "text": "- Flight No.: CW242 | Origin City: New York (JFK) | Departure (Local): 10:30 | Arrival (BOM): 11:20 (+1) | Aircraft Type: Boeing 787-9 | Travel Time: 14h 20m\n- Flight No.: CW244 | Origin City: Chicago (ORD) | Departure (Local): 12:35 | Arrival (BOM): 13:35 (+1) | Aircraft Type: Airbus A350-900 | Travel Time: 15h 30m\n- Flight No.: CW246 | Origin City: San Francisco | Departure (Local): 09:15 | Arrival (BOM): 12:00 (+1) | Aircraft Type: Airbus A350-1000 | Travel Time: 16h 15m\n- Flight No.: CW248 | Origin City: (SFO) Los Angeles (LAX) | Departure (Local): 08:20 | Arrival (BOM): 13:05 (+1) | Aircraft Type: Boeing 787-10 | Travel Time: 16h 15m\n- Flight No.: CW250 | Origin City: Dallas (DFW) | Departure (Local): 13:10 | Arrival (BOM): 15:10 (+1) | Aircraft Type: Airbus A380 | Travel Time: 16h 30m\n- Flight No.: CW252 | Origin City: Washington D.C. (IAD) | Departure (Local): 10:30 | Arrival (BOM): 12:35 (+1) | Aircraft Type: Boeing 787-9 | Travel Time: 15h 35m\n- Flight No.: CW254 | Origin City: Boston (BOS) | Departure (Local): 08:35 | Arrival (BOM): 11:40 (+1) | Aircraft Type: Airbus A350-900 | Travel Time: 15h 35m\n- Flight No.: CW256 | Origin City: Seattle (SEA) | Departure (Local): 09:30 | Arrival (BOM): 13:20 (+1) | Aircraft Type: Boeing 787-10 | Travel Time: 15h 20m\n- Flight No.: CW258 | Origin City: Houston (IAH) | Departure (Local): 13:50 | Arrival (BOM): 17:05 (+1) | Aircraft Type: Airbus A350-1000 | Travel Time: 16h 45m\n- Flight No.: CW260 | Origin City: Miami (MIA) | Departure (Local): 07:30 | Arrival (BOM): 12:35 (+1) | Aircraft Type: Boeing 787-9 | Travel Time: 17h 35m\nFor real-time schedules and booking, visit CloudWay24.com.",
+    "path": "CloudWay 24: Mumbai–USA Flight Schedule > Inbound Flights: USA to Mumbai",
+    "doc_key": [
+      "mumbai inbound & outbound flights"
+    ],
+    "company": "CloudWay-24",
+    "format": "pdf",
+    "locations": [
+      {
+        "page": 2,
+        "heading": "Inbound Flights: USA to Mumbai"
+      },
+      {
+        "page": 2,
+        "heading": "Inbound Flights: USA to Mumbai"
+      }
+    ],
+    "parser": "pymupdf",
+    "enrichment": {
+      "summary": "CloudWay 24 provides inbound flight schedules from major U.S. cities to Mumbai, detailing flight numbers, departure times, aircraft types, and travel durations.",
+      "questions": [
+        "What is the departure time for CloudWay 24 flight CW242 from New York to Mumbai?",
+        "Which aircraft type is used for CloudWay 24 flight CW246 from San Francisco to Mumbai?",
+        "What is the travel time for CloudWay 24 flight CW250 from Dallas to Mumbai?",
+        "When does CloudWay 24 flight CW254 from Boston arrive in Mumbai?",
+        "What is the flight number for CloudWay 24's flight from Miami to Mumbai?"
+      ],
+      "keywords": [
+        "CW242",
+        "New York (JFK)",
+        "Boeing 787-9",
+        "CW244",
+        "Chicago (ORD)",
+        "Airbus A350-900",
+        "CW246",
+        "San Francisco"
+      ],
+      "related_words": [
+        "landing",
+        "plane",
+        "timetable"
+      ],
+      "dropped_keywords": [],
+      "dropped_related_words": [
+        "inbound",
+        "arrival",
+        "aircraft",
+        "flight",
+        "schedule"
+      ]
+    },
+    "missing": []
+  },
+  {
+    "id": "ba4a7491e15ef37979577fb4351088d3c2cb8ccd78f3cc2ddcdde89668f38b66_pymupdf_4",
+    "text": "Below are sample schedules for direct flights from Mumbai to major European cities and return legs, with dummy flight numbers, aircraft types, and typical non-stop travel times.",
+    "path": "CloudWay 24: Mumbai ↔ Europe Flight Schedule",
+    "doc_key": [
+      "mumbai inbound & outbound flights"
+    ],
+    "company": "CloudWay-24",
+    "format": "pdf",
+    "locations": [
+      {
+        "page": 2,
+        "heading": "CloudWay 24: Mumbai ↔ Europe Flight Schedule"
+      }
+    ],
+    "parser": "pymupdf",
+    "enrichment": {
+      "summary": "Sample schedules for CloudWay 24's direct flights from Mumbai to major European cities, including flight numbers, aircraft types, and travel times.",
+      "questions": [
+        "What are the sample flight schedules for CloudWay 24 from Mumbai to major European cities?",
+        "Which aircraft types does CloudWay 24 use for flights from Mumbai to Europe?",
+        "What are the typical travel times for CloudWay 24's direct flights from Mumbai to European cities?"
+      ],
+      "keywords": [
+        "CloudWay 24",
+        "Mumbai",
+        "Europe",
+        "Flight Schedule",
+        "direct flights",
+        "major European cities",
+        "dummy flight numbers",
+        "aircraft types"
+      ],
+      "related_words": [
+        "flight plans",
+        "air routes",
+        "sample itineraries",
+        "dummy航班号",
+        "飞机类型"
+      ],
+      "dropped_keywords": [],
+      "dropped_related_words": [
+        "travel times"
+      ]
+    },
+    "missing": []
+  },
+  {
+    "id": "ba4a7491e15ef37979577fb4351088d3c2cb8ccd78f3cc2ddcdde89668f38b66_pymupdf_5",
+    "text": "- Flight: No. | Departure Destination (Mumbai: City Time) | Arrival (Local: Time) | Aircraft: Type | Approx. Travel: Time\n- Flight: CW241 | Departure Destination (Mumbai: London 02:15 (LHR) | Arrival (Local: 06:40 | Aircraft: Boeing 787 Dreamliner | Approx. Travel: 9h 55m\n- Flight: CW243 | Departure Destination (Mumbai: Paris 01:10 | Arrival (Local: 06:00 | Aircraft: Airbus | Approx. Travel: 9h 20m\n- Flight: CW247 | Departure Destination (Mumbai: (CDG) Frankfurt 03:25 (FRA) | Arrival (Local: 08:10 | Aircraft: A350 Airbus A350 | Approx. Travel: 8h 15m\n- Flight: No. | Departure Destination (Mumbai: City Time) | Arrival (Local: Time) | Aircraft: Type | Approx. Travel: Time\n- Flight: CW249 | Departure Destination (Mumbai: Amsterdam 02:50 (AMS) | Arrival (Local: 07:10 | Aircraft: Boeing 787 Dreamliner | Approx. Travel: 9h 50m\n- Flight: CW251 | Departure Destination (Mumbai: Zurich 01:55 (ZRH) | Arrival (Local: 06:20 | Aircraft: Airbus A350 | Approx. Travel: 8h 55m\n- Flight: CW253 | Departure Destination (Mumbai: Rome 04:20 (FCO) | Arrival (Local: 09:10 | Aircraft: Boeing 787 Dreamliner | Approx. Travel: 8h 40m\n- Flight: CW255 | Departure Destination (Mumbai: Madrid 01:00 (MAD) | Arrival (Local: 06:25 | Aircraft: Airbus A350 | Approx. Travel: 10h 55m\n- Flight: CW257 | Departure Destination (Mumbai: Munich 03:10 (MUC) | Arrival (Local: 07:15 | Aircraft: Airbus A350 | Approx. Travel: 8h 35m\n- Flight: CW259 | Departure Destination (Mumbai: Vienna 01:45 (VIE) | Arrival (Local: 06:10 | Aircraft: Boeing 787 Dreamliner | Approx. Travel: 8h 55m\n- Flight: CW261 | Departure Destination (Mumbai: Brussels 02:35 (BRU) | Arrival (Local: 07:30 | Aircraft: Airbus A350 | Approx. Travel: 8h 55m",
+    "path": "CloudWay 24: Mumbai ↔ Europe Flight Schedule > Outbound Flights: Departing from Mumbai",
+    "doc_key": [
+      "mumbai inbound & outbound flights"
+    ],
+    "company": "CloudWay-24",
+    "format": "pdf",
+    "locations": [
+      {
+        "page": 3,
+        "heading": "Outbound Flights: Departing from Mumbai"
+      }
+    ],
+    "parser": "pymupdf",
+    "enrichment": {
+      "summary": "CloudWay 24 provides outbound flight schedules from Mumbai to major European cities, including London, Paris, Frankfurt, Amsterdam, Zurich, Rome, Madrid, Munich, Vienna, and Brussels, with Boeing and Airbus aircraft.",
+      "questions": [
+        "What are the departure times for CloudWay 24 flights from Mumbai to London?",
+        "What is the travel time for the CloudWay 24 flight from Mumbai to Paris?",
+        "Which aircraft type does CloudWay 24 use for the Mumbai to Frankfurt flight?",
+        "What is the arrival time in Amsterdam for the CloudWay 24 flight departing from Mumbai?",
+        "What is the flight number for the CloudWay 24 flight from Mumbai to Madrid?"
+      ],
+      "keywords": [
+        "Mumbai",
+        "London",
+        "Paris",
+        "Frankfurt",
+        "Amsterdam",
+        "Zurich",
+        "Rome",
+        "Madrid"
+      ],
+      "related_words": [
+        "takeoff",
+        "landing",
+        "aircraft model",
+        "flight duration",
+        "departure time",
+        "arrival time",
+        "airplane type",
+        "estimated travel time"
+      ],
+      "dropped_keywords": [],
+      "dropped_related_words": []
+    },
+    "missing": []
+  },
+  {
+    "id": "ba4a7491e15ef37979577fb4351088d3c2cb8ccd78f3cc2ddcdde89668f38b66_pymupdf_6",
+    "text": "- Flight: No. | Origin Departure: City (Local Time) | Arrival (Mumbai: Time) | Aircraft: Type | Approx. Travel: Time\n- Flight: CW242 | Origin Departure: London 10:20 (LHR) | Arrival (Mumbai: 00:35 (+1 day) | Aircraft: Boeing 787 Dreamliner | Approx. Travel: 8h 45m\n- Flight: CW244 | Origin Departure: Paris 11:20 | Arrival (Mumbai: 23:35 | Aircraft: Airbus | Approx. Travel: 8h 45m\n- Flight: CW248 | Origin Departure: (CDG) Frankfurt 12:30 (FRA) | Arrival (Mumbai: 01:05 (+1 day) | Aircraft: A350 Airbus A350 | Approx. Travel: 7h 45m\n- Flight: CW250 | Origin Departure: Amsterdam 12:25 (AMS) | Arrival (Mumbai: 00:25 (+1 day) | Aircraft: Boeing 787 Dreamliner | Approx. Travel: 8h 30m\n- Flight: CW252 | Origin Departure: Zurich 11:30 (ZRH) | Arrival (Mumbai: 23:25 | Aircraft: Airbus A350 | Approx. Travel: 8h 25m\n- Flight: CW254 | Origin Departure: Rome 14:25 (FCO) | Arrival (Mumbai: 02:35 (+1 day) | Aircraft: Boeing 787 Dreamliner | Approx. Travel: 8h 40m\n- Flight: CW256 | Origin Departure: Madrid 11:50 (MAD) | Arrival (Mumbai: 01:05 (+1 day) | Aircraft: Airbus A350 | Approx. Travel: 9h 45m\n- Flight: CW258 | Origin Departure: Munich 10:45 (MUC) | Arrival (Mumbai: 22:40 | Aircraft: Airbus A350 | Approx. Travel: 8h 25m\n- Flight: CW260 | Origin Departure: Vienna 11:55 (VIE) | Arrival (Mumbai: 23:45 | Aircraft: Boeing 787 Dreamliner | Approx. Travel: 8h 20m",
+    "path": "CloudWay 24: Mumbai ↔ Europe Flight Schedule > Inbound Flights: Arriving to Mumbai",
+    "doc_key": [
+      "mumbai inbound & outbound flights"
+    ],
+    "company": "CloudWay-24",
+    "format": "pdf",
+    "locations": [
+      {
+        "page": 3,
+        "heading": "Inbound Flights: Arriving to Mumbai"
+      }
+    ],
+    "parser": "pymupdf",
+    "enrichment": {
+      "summary": "CloudWay 24 provides inbound flight schedules from major European cities to Mumbai, detailing departure times, aircraft types, and approximate travel durations.",
+      "questions": [
+        "What are the inbound flight schedules from European cities to Mumbai with CloudWay 24?",
+        "Which aircraft type does CloudWay 24 use for the flight from London to Mumbai?",
+        "What is the approximate travel time for the flight from Frankfurt to Mumbai with CloudWay 24?",
+        "When does the flight from Paris to Mumbai arrive in Mumbai according to CloudWay 24?",
+        "What is the departure time from Madrid to Mumbai with CloudWay 24?"
+      ],
+      "keywords": [
+        "Flight",
+        "Mumbai",
+        "Boeing 787 Dreamliner",
+        "Airbus A350",
+        "London",
+        "Paris",
+        "Frankfurt",
+        "Amsterdam"
+      ],
+      "related_words": [
+        "landing",
+        "flight duration",
+        "travel time",
+        "airplane",
+        "jet"
+      ],
+      "dropped_keywords": [],
+      "dropped_related_words": [
+        "inbound",
+        "arrival",
+        "aircraft"
+      ]
+    },
+    "missing": []
+  },
+  {
+    "id": "ba4a7491e15ef37979577fb4351088d3c2cb8ccd78f3cc2ddcdde89668f38b66_pymupdf_7",
+    "text": "- Flight: No. | Origin: City | Departure: (Local Time) | Arrival (Mumbai: Time) | Aircraft: Type | Approx. Travel: Time\n- Flight: CW262 | Origin: Brussels (BRU) | Departure: 13:10 | Arrival (Mumbai: 01:30 (+1 day) | Aircraft: Airbus A350 | Approx. Travel: 8h 50m\nNote: All timings and flight numbers are sample data for illustrative purposes only. Please verify with CloudWay 24 for up-to-date flight schedules and operational details.",
+    "path": "CloudWay 24: Mumbai ↔ Europe Flight Schedule > Inbound Flights: Arriving to Mumbai",
+    "doc_key": [
+      "mumbai inbound & outbound flights"
+    ],
+    "company": "CloudWay-24",
+    "format": "pdf",
+    "locations": [
+      {
+        "page": 4,
+        "heading": "Inbound Flights: Arriving to Mumbai"
+      },
+      {
+        "page": 4,
+        "heading": "Inbound Flights: Arriving to Mumbai"
+      }
+    ],
+    "parser": "pymupdf",
+    "enrichment": {
+      "summary": "Flight CW262 from Brussels (BRU) departs at 13:10 and arrives in Mumbai at 01:30 the next day, using an Airbus A350 with an approximate travel time of 8h 50m.",
+      "questions": [
+        "What is the arrival time in Mumbai for flight CW262 from Brussels?",
+        "Which aircraft type is used for flight CW262 from Brussels to Mumbai?",
+        "What is the approximate travel time for flight CW262 from Brussels to Mumbai?"
+      ],
+      "keywords": [
+        "Flight: CW262",
+        "Brussels (BRU)",
+        "Airbus A350",
+        "8h 50m"
+      ],
+      "related_words": [
+        "flight details",
+        "sample schedule",
+        "estimated travel time"
+      ],
+      "dropped_keywords": [],
+      "dropped_related_words": [
+        "inbound",
+        "arrival"
+      ]
+    },
+    "missing": []
+  },
+  {
+    "id": "ba4a7491e15ef37979577fb4351088d3c2cb8ccd78f3cc2ddcdde89668f38b66_pymupdf_8",
+    "text": "CloudWay 24 offers seamless non-stop and one-stop connectivity from Mumbai to all major cities across Canada with top-notch comfort, modern aircraft, and world-class service.",
+    "path": "CloudWay 24: Mumbai – Canada Flight Schedule",
+    "doc_key": [
+      "mumbai inbound & outbound flights"
+    ],
+    "company": "CloudWay-24",
+    "format": "pdf",
+    "locations": [
+      {
+        "page": 4,
+        "heading": "CloudWay 24: Mumbai – Canada Flight Schedule"
+      }
+    ],
+    "parser": "pymupdf",
+    "enrichment": {
+      "summary": "CloudWay 24 provides non-stop and one-stop flights from Mumbai to major Canadian cities with modern aircraft and excellent service.",
+      "questions": [
+        "What kind of service does CloudWay 24 offer for flights from Mumbai to Canada?",
+        "Does CloudWay 24 provide non-stop flights from Mumbai to major Canadian cities?",
+        "What type of aircraft does CloudWay 24 use for flights from Mumbai to Canada?"
+      ],
+      "keywords": [
+        "CloudWay 24",
+        "Mumbai",
+        "Canada",
+        "non-stop",
+        "one-stop",
+        "top-notch comfort",
+        "modern aircraft",
+        "world-class service"
+      ],
+      "related_words": [
+        "direct flights",
+        "connecting flights",
+        "comfortable travel",
+        "state-of-the-art planes",
+        "excellent service"
+      ],
+      "dropped_keywords": [],
+      "dropped_related_words": []
+    },
+    "missing": []
+  },
+  {
+    "id": "ba4a7491e15ef37979577fb4351088d3c2cb8ccd78f3cc2ddcdde89668f38b66_pymupdf_9",
+    "text": "- Flight No.: CW24201 | Departure (Mumbai, IST): 01:30 | Arrival (Local, Canada): 07:30 | Destination City: Toronto (YYZ) | Aircraft Type: Boeing 787 Dreamliner | Travel Time: 16h 30m\n- Flight No.: CW24203 | Departure (Mumbai, IST): 10:45 | Arrival (Local, Canada): 13:10 | Destination City: Vancouver (YVR) | Aircraft Type: Airbus A350-900 | Travel Time: 15h 55m\n- Flight No.: CW24205 | Departure (Mumbai, IST): 23:15 | Arrival (Local, Canada): 06:00 (+1) | Destination City: Montreal (YUL) | Aircraft Type: Boeing 787 Dreamliner | Travel Time: 16h 15m\n- Flight No.: CW24209 | Departure (Mumbai, IST): 03:40 | Arrival (Local, Canada): 09:35 | Destination City: Calgary (YYC) | Aircraft Type: Airbus A350-900 | Travel Time: 16h 25m\n- Flight No.: CW24211 | Departure (Mumbai, IST): 21:00 | Arrival (Local, Canada): 23:25 | Destination City: Ottawa (YOW) | Aircraft Type: Boeing 787 Dreamliner | Travel Time: 16h 55m\n- Flight No.: CW24213 | Departure (Mumbai, IST): 02:05 | Arrival (Local, Canada): 08:35 | Destination City: Edmonton (YEG) | Aircraft Type: Airbus A350-900 | Travel Time: 16h 00m\n- Flight No.: CW24215 | Departure (Mumbai, IST): 12:25 | Arrival (Local, Canada): 15:50 | Destination City: Halifax (YHZ) | Aircraft Type: Boeing 787 Dreamliner | Travel Time: 18h 55m",
+    "path": "CloudWay 24: Mumbai – Canada Flight Schedule > ✈️ Outbound Flights: Mumbai to Canada",
+    "doc_key": [
+      "mumbai inbound & outbound flights"
+    ],
+    "company": "CloudWay-24",
+    "format": "pdf",
+    "locations": [
+      {
+        "page": 4,
+        "heading": "✈️ Outbound Flights: Mumbai to Canada"
+      }
+    ],
+    "parser": "pymupdf",
+    "enrichment": {
+      "summary": "CloudWay 24 offers outbound flights from Mumbai to major Canadian cities, including Toronto, Vancouver, Montreal, Calgary, Ottawa, Edmonton, and Halifax, with travel times ranging from 16 to 19 hours.",
+      "questions": [
+        "What are the departure and arrival times for CloudWay 24 flights from Mumbai to Toronto?",
+        "Which aircraft type does CloudWay 24 use for the Mumbai to Vancouver flight?",
+        "What is the travel time for the CloudWay 24 flight from Mumbai to Montreal?",
+        "When does the CloudWay 24 flight depart from Mumbai to Calgary?",
+        "What is the flight number and aircraft type for the CloudWay 24 flight from Mumbai to Halifax?"
+      ],
+      "keywords": [
+        "CW24201",
+        "Toronto (YYZ)",
+        "Boeing 787 Dreamliner",
+        "Vancouver (YVR)",
+        "Airbus A350-900",
+        "Montreal (YUL)",
+        "Calgary (YYC)",
+        "Ottawa (YOW)"
+      ],
+      "related_words": [
+        "outgoing flights",
+        "eastbound flights",
+        "non-stop flights",
+        "direct flights",
+        "long-haul flights",
+        "international flights"
+      ],
+      "dropped_keywords": [],
+      "dropped_related_words": [
+        "Boeing 787",
+        "A350"
+      ]
+    },
+    "missing": []
+  },
+  {
+    "id": "ba4a7491e15ef37979577fb4351088d3c2cb8ccd78f3cc2ddcdde89668f38b66_pymupdf_10",
+    "text": "- Flight No.: CW24202 | Departure (Canada, Local): 21:30 | Arrival (Mumbai, IST): 23:15 (+1) | Origin City: Toronto (YYZ) | Aircraft Type: Boeing 787 Dreamliner | Travel Time: 14h 15m\n- Flight No.: CW24204 | Departure (Canada, Local): 17:50 | Arrival (Mumbai, IST): 22:25 (+1) | Origin City: Vancouver (YVR) | Aircraft Type: Airbus A350-900 | Travel Time: 15h 05m\n- Flight No.: CW24206 | Departure (Canada, Local): 19:10 | Arrival (Mumbai, IST): 23:45 (+1) | Origin City: Montreal (YUL) | Aircraft Type: Boeing 787 Dreamliner | Travel Time: 14h 35m\n- Flight No.: CW24210 | Departure (Canada, Local): 13:00 | Arrival (Mumbai, IST): 17:55 (+1) | Origin City: Calgary (YYC) | Aircraft Type: Airbus A350-900 | Travel Time: 16h 25m\n- Flight No.: CW24212 | Departure (Canada, Local): 17:45 | Arrival (Mumbai, IST): 22:45 (+1) | Origin City: Ottawa (YOW) | Aircraft Type: Boeing 787 Dreamliner | Travel Time: 15h 30m\n- Flight No.: CW24214 | Departure (Canada, Local): 15:45 | Arrival (Mumbai, IST): 21:10 (+1) | Origin City: Edmonton (YEG) | Aircraft Type: Airbus A350-900 | Travel Time: 16h 55m\n- Flight No.: CW24216 | Departure (Canada, Local): 20:20 | Arrival (Mumbai, IST): 00:25 (+2) | Origin City: Halifax (YHZ) | Aircraft Type: Boeing 787 Dreamliner | Travel Time: 17h 35m\nNote: All timings are approximate and may vary seasonally. (+1) and (+2) denote next-day and two days later arrival, respectively, based on time difference and total flight duration.",
+    "path": "CloudWay 24: Mumbai – Canada Flight Schedule > 🛬 Inbound Flights: Canada to Mumbai",
+    "doc_key": [
+      "mumbai inbound & outbound flights"
+    ],
+    "company": "CloudWay-24",
+    "format": "pdf",
+    "locations": [
+      {
+        "page": 5,
+        "heading": "🛬 Inbound Flights: Canada to Mumbai"
+      },
+      {
+        "page": 5,
+        "heading": "🛬 Inbound Flights: Canada to Mumbai"
+      }
+    ],
+    "parser": "pymupdf",
+    "enrichment": {
+      "summary": "CloudWay 24 provides inbound flight schedules from major Canadian cities to Mumbai, detailing departure times, aircraft types, and travel durations.",
+      "questions": [
+        "What are the inbound flight schedules from Toronto to Mumbai with CloudWay 24?",
+        "What is the departure and arrival time for the CloudWay 24 flight from Vancouver to Mumbai?",
+        "Which aircraft type is used for the CloudWay 24 flight from Montreal to Mumbai?",
+        "What is the travel time for the CloudWay 24 flight from Calgary to Mumbai?",
+        "What is the departure time for the CloudWay 24 flight from Halifax to Mumbai?"
+      ],
+      "keywords": [
+        "CW24202",
+        "Toronto (YYZ)",
+        "Boeing 787 Dreamliner",
+        "Vancouver (YVR)",
+        "Airbus A350-900",
+        "Montreal (YUL)",
+        "Calgary (YYC)",
+        "Ottawa (YOW)"
+      ],
+      "related_words": [
+        "international flights",
+        "air travel",
+        "long haul",
+        "transatlantic flights",
+        "aircraft models",
+        "estimated times",
+        "time zones"
+      ],
+      "dropped_keywords": [],
+      "dropped_related_words": [
+        "flight schedule"
+      ]
+    },
+    "missing": []
+  },
+  {
+    "id": "ba4a7491e15ef37979577fb4351088d3c2cb8ccd78f3cc2ddcdde89668f38b66_pymupdf_11",
+    "text": "For booking and the latest schedule, visit CloudWay24.com or use the Cloud-Way24 app!",
+    "path": "CloudWay 24: Mumbai – Canada Flight Schedule > 🛬 Inbound Flights: Canada to Mumbai",
+    "doc_key": [
+      "mumbai inbound & outbound flights"
+    ],
+    "company": "CloudWay-24",
+    "format": "pdf",
+    "locations": [
+      {
+        "page": 5,
+        "heading": "🛬 Inbound Flights: Canada to Mumbai"
+      }
+    ],
+    "parser": "pymupdf",
+    "enrichment": {
+      "summary": "Instructions to book flights and access the latest schedules via CloudWay24's website or app.",
+      "questions": [
+        "How can I book flights with CloudWay24?",
+        "Where can I find the latest flight schedules for CloudWay24?"
+      ],
+      "keywords": [
+        "CloudWay24.com",
+        "Cloud-Way24 app"
+      ],
+      "related_words": [
+        "reservation",
+        "timetable",
+        "website",
+        "mobile app"
+      ],
+      "dropped_keywords": [],
+      "dropped_related_words": []
+    },
+    "missing": []
+  },
+  {
+    "id": "ba4a7491e15ef37979577fb4351088d3c2cb8ccd78f3cc2ddcdde89668f38b66_pymupdf_12",
+    "text": "- Flight No.: CW241 | Destination City: Dubai | Departure (Mumbai): 09:30 IST | Arrival (Local): 11:15 GST | Aircraft: Boeing 787 | Duration: 3h 15m\n- Flight No.: CW243 | Destination City: (DXB) Abu Dhabi (AUH) | Departure (Mumbai): 16:00 IST | Arrival (Local): 17:45 GST | Aircraft: Airbus A350 | Duration: 3h 15m\n- Flight No.: CW245 | Destination City: Doha (DOH) | Departure (Mumbai): 12:10 IST | Arrival (Local): 13:15 AST | Aircraft: Boeing 787 | Duration: 4h 35m\n- Flight No.: CW247 | Destination City: Muscat (MCT) | Departure (Mumbai): 21:25 IST | Arrival (Local): 22:45 GST | Aircraft: Airbus A350 | Duration: 2h 50m\n- Flight No.: CW249 | Destination City: Riyadh (RUH) | Departure (Mumbai): 23:55 IST | Arrival (Local): 02:15 AST (+1) | Aircraft: Airbus A380 | Duration: 4h 50m\n- Flight No.: CW251 | Destination City: Jeddah (JED) | Departure (Mumbai): 07:30 IST | Arrival (Local): 10:30 AST | Aircraft: Boeing 787 | Duration: 5h 30m\n- Flight No.: CW253 | Destination City: Kuwait City (KWI) | Departure (Mumbai): 20:15 IST | Arrival (Local): 22:05 AST | Aircraft: Airbus A350 | Duration: 3h 20m\n- Flight No.: CW255 | Destination City: Bahrain (BAH) | Departure (Mumbai): 14:45 IST | Arrival (Local): 16:55 AST | Aircraft: Boeing 787 | Duration: 3h 40m",
+    "path": "✈️ CloudWay 24: Mumbai ⇄ Middle East Major Cities Flight Schedule > Outbound Flights: Mumbai → Middle East",
+    "doc_key": [
+      "mumbai inbound & outbound flights"
+    ],
+    "company": "CloudWay-24",
+    "format": "pdf",
+    "locations": [
+      {
+        "page": 6,
+        "heading": "Outbound Flights: Mumbai → Middle East"
+      }
+    ],
+    "parser": "pymupdf",
+    "enrichment": {
+      "summary": "CloudWay 24 provides outbound flight schedules from Mumbai to major Middle Eastern cities, including Dubai, Abu Dhabi, Doha, Muscat, Riyadh, Jeddah, Kuwait City, and Bahrain, with specific departure and arrival times and aircraft types.",
+      "questions": [
+        "What are the departure and arrival times for CloudWay 24 flights from Mumbai to Dubai?",
+        "Which aircraft type does CloudWay 24 use for the Mumbai to Abu Dhabi flight?",
+        "What is the duration of the CloudWay 24 flight from Mumbai to Doha?",
+        "When does the CloudWay 24 flight depart from Mumbai to Muscat?",
+        "What is the aircraft type for the CloudWay 24 flight from Mumbai to Riyadh?"
+      ],
+      "keywords": [
+        "CW241",
+        "Dubai",
+        "Boeing 787",
+        "CW243",
+        "Abu Dhabi",
+        "Airbus A350",
+        "Doha",
+        "Muscat"
+      ],
+      "related_words": [
+        "departure time",
+        "arrival time",
+        "flight duration",
+        "aircraft type",
+        "time zones",
+        "international flights"
+      ],
+      "dropped_keywords": [],
+      "dropped_related_words": [
+        "flight schedule"
+      ]
+    },
+    "missing": []
+  },
+  {
+    "id": "ba4a7491e15ef37979577fb4351088d3c2cb8ccd78f3cc2ddcdde89668f38b66_pymupdf_13",
+    "text": "- Flight No.: CW242 | Origin City: Dubai | Departure (Local): 12:30 GST | Arrival (Mumbai): 17:00 IST | Aircraft: Boeing 787 | Duration: 3h 00m\n- Flight No.: CW244 | Origin City: (DXB) Abu Dhabi (AUH) | Departure (Local): 18:55 GST | Arrival (Mumbai): 23:50 IST | Aircraft: Airbus A350 | Duration: 3h 25m\n- Flight No.: CW246 | Origin City: Doha (DOH) | Departure (Local): 14:30 AST | Arrival (Mumbai): 20:05 IST | Aircraft: Boeing 787 | Duration: 3h 55m\n- Flight No.: CW248 | Origin City: Muscat (MCT) | Departure (Local): 23:55 GST | Arrival (Mumbai): 04:20 IST (+1) | Aircraft: Airbus A350 | Duration: 2h 55m\n- Flight No.: CW250 | Origin City: Riyadh (RUH) | Departure (Local): 03:30 AST | Arrival (Mumbai): 09:00 IST | Aircraft: Airbus A380 | Duration: 4h 00m\n- Flight No.: CW252 | Origin City: Jeddah (JED) | Departure (Local): 12:05 AST | Arrival (Mumbai): 20:10 IST | Aircraft: Boeing 787 | Duration: 5h 35m\n- Flight No.: CW254 | Origin City: Kuwait City (KWI) | Departure (Local): 22:55 AST | Arrival (Mumbai): 04:25 IST (+1) | Aircraft: Airbus A350 | Duration: 3h 30m\n- Flight No.: CW256 | Origin City: Bahrain (BAH) | Departure (Local): 18:20 AST | Arrival (Mumbai): 00:20 IST (+1) | Aircraft: Boeing 787 | Duration: 3h 30m",
+    "path": "✈️ CloudWay 24: Mumbai ⇄ Middle East Major Cities Flight Schedule > Inbound Flights: Middle East → Mumbai",
+    "doc_key": [
+      "mumbai inbound & outbound flights"
+    ],
+    "company": "CloudWay-24",
+    "format": "pdf",
+    "locations": [
+      {
+        "page": 6,
+        "heading": "Inbound Flights: Middle East → Mumbai"
+      }
+    ],
+    "parser": "pymupdf",
+    "enrichment": {
+      "summary": "CloudWay 24 inbound flights from Middle East cities to Mumbai, including departure and arrival times, aircraft types, and durations.",
+      "questions": [
+        "What are the inbound flight details from Dubai to Mumbai with CloudWay 24?",
+        "When does the Airbus A350 flight from Abu Dhabi to Mumbai arrive?",
+        "Which aircraft type is used for the flight from Doha to Mumbai?",
+        "What is the duration of the flight from Riyadh to Mumbai with CloudWay 24?",
+        "What is the arrival time in Mumbai for the flight from Jeddah?"
+      ],
+      "keywords": [
+        "CW242",
+        "Dubai",
+        "Boeing 787",
+        "CW244",
+        "Abu Dhabi",
+        "Airbus A350",
+        "CW246",
+        "Doha"
+      ],
+      "related_words": [
+        "aircraft types",
+        "flight duration",
+        "local time",
+        "international flights",
+        "airline routes",
+        "flight timings",
+        "time zones"
+      ],
+      "dropped_keywords": [],
+      "dropped_related_words": [
+        "flight schedule"
+      ]
+    },
+    "missing": []
+  },
+  {
+    "id": "ba4a7491e15ef37979577fb4351088d3c2cb8ccd78f3cc2ddcdde89668f38b66_pymupdf_14",
+    "text": "Explore seamless connectivity from Mumbai to all major cities in South East Asia with CloudWay 24. Below are sample schedules with dummy flight numbers, timings, aircraft type, and travel durations for your planning ease.",
+    "path": "CloudWay 24 – Mumbai to South East Asia Flight Schedule",
+    "doc_key": [
+      "mumbai inbound & outbound flights"
+    ],
+    "company": "CloudWay-24",
+    "format": "pdf",
+    "locations": [
+      {
+        "page": 6,
+        "heading": "CloudWay 24 – Mumbai to South East Asia Flight Schedule"
+      }
+    ],
+    "parser": "pymupdf",
+    "enrichment": {
+      "summary": "CloudWay 24 provides sample flight schedules for flights from Mumbai to major cities in South East Asia, including flight numbers, timings, aircraft types, and travel durations.",
+      "questions": [
+        "What are the sample flight schedules for CloudWay 24 flights from Mumbai to South East Asia?",
+        "Which aircraft types does CloudWay 24 use for flights from Mumbai to South East Asia?",
+        "What are the travel durations for CloudWay 24 flights from Mumbai to major cities in South East Asia?"
+      ],
+      "keywords": [
+        "CloudWay 24",
+        "Mumbai",
+        "South East Asia",
+        "flight schedule",
+        "dummy flight numbers",
+        "timings",
+        "aircraft type",
+        "travel durations"
+      ],
+      "related_words": [
+        "flight routes",
+        "air travel",
+        "sample timetables",
+        "dummy schedules",
+        "aircraft models",
+        "travel times"
+      ],
+      "dropped_keywords": [],
+      "dropped_related_words": []
+    },
+    "missing": []
+  },
+  {
+    "id": "ba4a7491e15ef37979577fb4351088d3c2cb8ccd78f3cc2ddcdde89668f38b66_pymupdf_15",
+    "text": "- Flight No.: CW24101 | Departure: 09:00 | Arrival City: Singapore (SIN) | Arrival: 16:00 | Aircraft: A350 | Travel Time: 5h 30m\n- Flight No.: CW24105 | Departure: 23:30 | Arrival City: Bangkok (BKK) | Arrival: 05:10+1 | Aircraft: B787 | Travel Time: 4h 10m\n- Flight No.: CW24109 | Departure: 14:45 | Arrival City: Kuala Lumpur | Arrival: 22:05 | Aircraft: A350 | Travel Time: 5h 10m\n- Flight No.: CW24113 | Departure: 22:15 | Arrival City: (KUL) Jakarta (CGK) | Arrival: 05:15+1 | Aircraft: A350 | Travel Time: 5h 30m\n- Flight No.: CW24117 | Departure: 13:00 | Arrival City: Ho Chi Minh | Arrival: 20:50 | Aircraft: B787 | Travel Time: 5h 20m\n- Flight No.: CW24121 | Departure: 02:30 | Arrival City: (SGN) Manila (MNL) | Arrival: 10:55 | Aircraft: B787 | Travel Time: 5h 55m\n- Flight No.: CW24125 | Departure: 07:45 | Arrival City: Hanoi (HAN) | Arrival: 15:10 | Aircraft: A350 | Travel Time: 5h 55m\n- Flight No.: CW24129 | Departure: 17:20 | Arrival City: Phnom Penh | Arrival: 00:35+1 | Aircraft: A350 | Travel Time: 5h 45m\n- Flight No.: CW24133 | Departure: 12:15 | Arrival City: (PNH) Yangon (RGN) | Arrival: 17:15 | Aircraft: B787 | Travel Time: 4h 30m\n- Flight No.: CW24137 | Departure: 20:50 | Arrival City: Bali (DPS) | Arrival: 06:20+1 | Aircraft: B787 | Travel Time: 6h 00m",
+    "path": "CloudWay 24 – Mumbai to South East Asia Flight Schedule > Outbound Flights: Mumbai to Major South East Asian Cities",
+    "doc_key": [
+      "mumbai inbound & outbound flights"
+    ],
+    "company": "CloudWay-24",
+    "format": "pdf",
+    "locations": [
+      {
+        "page": 7,
+        "heading": "Outbound Flights: Mumbai to Major South East Asian Cities"
+      }
+    ],
+    "parser": "pymupdf",
+    "enrichment": {
+      "summary": "CloudWay 24 provides outbound flight schedules from Mumbai to major South East Asian cities, including Singapore, Bangkok, Kuala Lumpur, Jakarta, Ho Chi Minh, Manila, Hanoi, Phnom Penh, Yangon, and Bali.",
+      "questions": [
+        "What are the departure and arrival times for CloudWay 24 flights from Mumbai to Singapore?",
+        "Which aircraft type is used for CloudWay 24 flights from Mumbai to Bangkok?",
+        "What is the travel time for CloudWay 24 flights from Mumbai to Hanoi?",
+        "When does the CloudWay 24 flight depart from Mumbai to Phnom Penh?",
+        "What is the arrival time in Bali for CloudWay 24 flights departing from Mumbai?"
+      ],
+      "keywords": [
+        "CW24101",
+        "Singapore (SIN)",
+        "A350",
+        "B787",
+        "Bangkok (BKK)",
+        "Kuala Lumpur",
+        "Jakarta (CGK)",
+        "Ho Chi Minh"
+      ],
+      "related_words": [
+        "takeoff",
+        "landing",
+        "airplane",
+        "flight duration",
+        "jet",
+        "next day",
+        "air travel",
+        "international flights"
+      ],
+      "dropped_keywords": [],
+      "dropped_related_words": []
+    },
+    "missing": []
+  },
+  {
+    "id": "ba4a7491e15ef37979577fb4351088d3c2cb8ccd78f3cc2ddcdde89668f38b66_pymupdf_16",
+    "text": "- Flight No.: CW24102 | Departure City: Singapore (SIN) | Departure: 18:00 | Arrival Mumbai: 21:30 | Aircraft: A350 | Travel Time: 5h 00m\n- Flight No.: CW24106 | Departure City: Bangkok (BKK) | Departure: 07:00 | Arrival Mumbai: 10:40 | Aircraft: B787 | Travel Time: 4h 10m\n- Flight No.: CW24110 | Departure City: Kuala Lumpur | Departure: 00:10 | Arrival Mumbai: 03:40 | Aircraft: A350 | Travel Time: 5h 00m\n- Flight No.: CW24114 | Departure City: (KUL) Jakarta (CGK) | Departure: 07:00 | Arrival Mumbai: 10:30 | Aircraft: A350 | Travel Time: 5h 00m\n- Flight No.: CW24118 | Departure City: Ho Chi Minh | Departure: 22:30 | Arrival Mumbai: 02:20+1 | Aircraft: B787 | Travel Time: 5h 20m\n- Flight No.: CW24122 | Departure City: (SGN) Manila (MNL) | Departure: 12:30 | Arrival Mumbai: 16:00 | Aircraft: B787 | Travel Time: 5h 00m\n- Flight No.: CW24126 | Departure City: Hanoi (HAN) | Departure: 17:00 | Arrival Mumbai: 20:30 | Aircraft: A350 | Travel Time: 5h 00m\n- Flight No.: CW24130 | Departure City: Phnom Penh | Departure: 02:00 | Arrival Mumbai: 07:15 | Aircraft: A350 | Travel Time: 5h 45m\n- Flight No.: CW24134 | Departure City: (PNH) Yangon (RGN) | Departure: 19:30 | Arrival Mumbai: 22:30 | Aircraft: B787 | Travel Time: 4h 30m\n- Flight No.: CW24138 | Departure City: Bali (DPS) | Departure: 09:00 | Arrival Mumbai: 14:30 | Aircraft: B787 | Travel Time: 6h 00m\nNote: All timings are local. “+1” indicates arrival on the next day. Schedule, flight numbers, and times are for illustrative purposes; actual schedules may vary. For latest updates and bookings, visit CloudWay24.com or use the CloudWay24 app.",
+    "path": "CloudWay 24 – Mumbai to South East Asia Flight Schedule > Inbound Flights: South East Asian Cities to Mumbai",
+    "doc_key": [
+      "mumbai inbound & outbound flights"
+    ],
+    "company": "CloudWay-24",
+    "format": "pdf",
+    "locations": [
+      {
+        "page": 7,
+        "heading": "Inbound Flights: South East Asian Cities to Mumbai"
+      },
+      {
+        "page": 8,
+        "heading": "Inbound Flights: South East Asian Cities to Mumbai"
+      }
+    ],
+    "parser": "pymupdf",
+    "enrichment": {
+      "summary": "CloudWay 24 provides inbound flight schedules from major South East Asian cities to Mumbai, detailing flight numbers, departure times, aircraft types, and travel durations.",
+      "questions": [
+        "What are the inbound flight schedules from South East Asian cities to Mumbai on CloudWay 24?",
+        "Which aircraft type is used for the flight from Singapore to Mumbai on CloudWay 24?",
+        "What is the travel time for the flight from Bangkok to Mumbai on CloudWay 24?",
+        "When does the flight from Ho Chi Minh to Mumbai arrive on CloudWay 24?",
+        "What is the departure time from Manila to Mumbai on CloudWay 24?"
+      ],
+      "keywords": [
+        "CW24102",
+        "Singapore (SIN)",
+        "A350",
+        "B787",
+        "Kuala Lumpur",
+        "Jakarta (CGK)",
+        "Ho Chi Minh",
+        "Manila (MNL)"
+      ],
+      "related_words": [
+        "airline timetable",
+        "boarding time",
+        "landing time",
+        "aircraft type",
+        "travel duration",
+        "local time",
+        "next day arrival"
+      ],
+      "dropped_keywords": [],
+      "dropped_related_words": [
+        "flight schedule"
+      ]
+    },
+    "missing": []
+  },
+  {
+    "id": "ba4a7491e15ef37979577fb4351088d3c2cb8ccd78f3cc2ddcdde89668f38b66_pymupdf_17",
+    "text": "Below are sample outbound and inbound flight schedules for direct CloudWay 24 flights between Mumbai and major cities in China and Australia. Information includes flight number, departure/arrival times, aircraft type, and total travel duration.",
+    "path": "CloudWay 24: Mumbai to China & Australia Flight Schedule",
+    "doc_key": [
+      "mumbai inbound & outbound flights"
+    ],
+    "company": "CloudWay-24",
+    "format": "pdf",
+    "locations": [
+      {
+        "page": 8,
+        "heading": "CloudWay 24: Mumbai to China & Australia Flight Schedule"
+      }
+    ],
+    "parser": "pymupdf",
+    "enrichment": {
+      "summary": "CloudWay 24 provides sample schedules for direct flights between Mumbai and major cities in China and Australia, including flight numbers, times, aircraft types, and travel durations.",
+      "questions": [
+        "What are the sample flight schedules for CloudWay 24 flights from Mumbai to China and Australia?",
+        "Which aircraft types does CloudWay 24 use for flights between Mumbai and major cities in China and Australia?",
+        "What is the total travel duration for CloudWay 24 flights from Mumbai to Beijing?",
+        "What are the departure and arrival times for CloudWay 24 flights from Mumbai to Sydney?"
+      ],
+      "keywords": [
+        "CloudWay 24",
+        "Mumbai",
+        "China",
+        "Australia",
+        "flight schedules",
+        "flight number",
+        "departure/arrival times",
+        "aircraft type"
+      ],
+      "related_words": [
+        "flight timetable",
+        "air travel",
+        "direct flights",
+        "travel time",
+        "plane type"
+      ],
+      "dropped_keywords": [],
+      "dropped_related_words": []
+    },
+    "missing": []
+  },
+  {
+    "id": "ba4a7491e15ef37979577fb4351088d3c2cb8ccd78f3cc2ddcdde89668f38b66_pymupdf_18",
+    "text": "- Flight Departure Destination Num- Time: City Countryber (Mumbai) | Arrival Time: (Local) | Aircraft: Type | Travel: Time\n- Flight Departure Destination Num- Time: Beijing China CW2401 00:30 | Arrival Time: 08:35 | Aircraft: Boeing | Travel: 6h\n- Flight Departure Destination Num- Time: (PEK) | Arrival Time:  | Aircraft: 787 Dream- | Travel: 35m\n- Flight Departure Destination Num- Time: Shanghai China CW2403 13:45 | Arrival Time: 22:10 | Aircraft: liner Airbus | Travel: 6h\n- Flight Departure Destination Num- Time: (PVG) | Arrival Time:  | Aircraft: A350 | Travel: 55m\n- Flight Departure Destination Num- Time: Guangzhou China CW2405 21:00 | Arrival Time: 04:30 (+1) | Aircraft: Boeing | Travel: 6h\n- Flight Departure Destination Num- Time: (CAN) | Arrival Time:  | Aircraft: 787 Dream- | Travel: 00m\n- Flight Departure Destination Num- Time: Shenzhen China CW2407 11:25 | Arrival Time: 19:25 | Aircraft: liner Airbus | Travel: 5h\n- Flight Departure Destination Num- Time: (SZX) | Arrival Time:  | Aircraft: A350 | Travel: 30m\n- Flight Departure Destination Num- Time: Chengdu China CW2409 16:40 | Arrival Time: 23:45 | Aircraft: Boeing | Travel: 5h\n- Flight Departure Destination Num- Time: (CTU) | Arrival Time:  | Aircraft: 787 Dream- | Travel: 35m\n- Flight Departure Destination Num- Time: Sydney AustraliaCW2411 19:30 | Arrival Time: 12:00 (+1) | Aircraft: liner Airbus | Travel: 11h\n- Flight Departure Destination Num- Time: (SYD) | Arrival Time:  | Aircraft: A380 | Travel: 00m\n- Flight Departure Destination Num- Time: Melbourne AustraliaCW2413 21:55 | Arrival Time: 14:05 (+1) | Aircraft: Boeing | Travel: 11h\n- Flight Departure Destination Num- Time: (MEL) | Arrival Time:  | Aircraft: 787 Dream- | Travel: 40m\n- Flight Departure Destination Num- Time: Brisbane AustraliaCW2415 00:20 | Arrival Time: 16:15 (+1) | Aircraft: liner Airbus | Travel: 11h\n- Flight Departure Destination Num- Time: (BNE) | Arrival Time:  | Aircraft: A350 | Travel: 25m\n- Flight Departure Destination Num- Time: City Countryber (Mumbai) | Arrival Time: (Local) | Aircraft: Type | Travel: Time\n- Flight Departure Destination Num- Time: Perth AustraliaCW2417 09:00 | Arrival Time: 17:30 | Aircraft: Boeing | Travel: 7h\n- Flight Departure Destination Num- Time: (PER) | Arrival Time:  | Aircraft: 787 Dream- | Travel: 00m\n- Flight Departure Destination Num- Time: Adelaide AustraliaCW2419 23:50 | Arrival Time: 16:10 (+1) | Aircraft: liner Airbus | Travel: 10h\n- Flight Departure Destination Num- Time: (ADL) | Arrival Time:  | Aircraft: A350 | Travel: 50m",
+    "path": "CloudWay 24: Mumbai to China & Australia Flight Schedule > Outbound Flights: Departing from Mumbai",
+    "doc_key": [
+      "mumbai inbound & outbound flights"
+    ],
+    "company": "CloudWay-24",
+    "format": "pdf",
+    "locations": [
+      {
+        "page": 9,
+        "heading": "Outbound Flights: Departing from Mumbai"
+      }
+    ],
+    "parser": "pymupdf",
+    "enrichment": {
+      "summary": "CloudWay 24 provides outbound flight schedules from Mumbai to major cities in China and Australia, detailing flight numbers, departure times, aircraft types, and travel durations.",
+      "questions": [
+        "What are the outbound flight schedules from Mumbai to Beijing with CloudWay 24?",
+        "What is the departure time and aircraft type for the CloudWay 24 flight from Mumbai to Shanghai?",
+        "What is the travel duration for the CloudWay 24 flight from Mumbai to Sydney?",
+        "Which aircraft type is used for the CloudWay 24 flight from Mumbai to Melbourne?",
+        "What is the arrival time in Perth for the CloudWay 24 flight departing from Mumbai?"
+      ],
+      "keywords": [
+        "Beijing China",
+        "Shanghai China",
+        "Guangzhou China",
+        "Shenzhen China",
+        "Chengdu China",
+        "Boeing",
+        "Airbus",
+        "787 Dream-"
+      ],
+      "related_words": [
+        "takeoff",
+        "boarding",
+        "aircraft type",
+        "flight duration",
+        "airplane",
+        "flight time",
+        "departure time"
+      ],
+      "dropped_keywords": [
+        "Sydney Australia",
+        "Melbourne Australia",
+        "Brisbane Australia",
+        "Perth Australia",
+        "Adelaide Australia"
+      ],
+      "dropped_related_words": [
+        "arrival time"
+      ]
+    },
+    "missing": []
+  },
+  {
+    "id": "ba4a7491e15ef37979577fb4351088d3c2cb8ccd78f3cc2ddcdde89668f38b66_pymupdf_19",
+    "text": "- Flight Departure Origin Num- Time: City Countryber (Local) | Arrival Time: (Mumbai) | Aircraft: Type | Travel: Time\n- Flight Departure Origin Num- Time: Beijing China CW2402 10:30 | Arrival Time: 15:15 | Aircraft: Boeing | Travel: 6h\n- Flight Departure Origin Num- Time: (PEK) | Arrival Time:  | Aircraft: 787 Dream- | Travel: 15m\n- Flight Departure Origin Num- Time: Shanghai China CW2404 23:10 | Arrival Time: 04:55 (+1) | Aircraft: liner Airbus | Travel: 6h\n- Flight Departure Origin Num- Time: (PVG) | Arrival Time:  | Aircraft: A350 | Travel: 15m\n- Flight Departure Origin Num- Time: Guangzhou China CW2406 08:00 | Arrival Time: 12:30 | Aircraft: Boeing | Travel: 5h\n- Flight Departure Origin Num- Time: (CAN) | Arrival Time:  | Aircraft: 787 Dream- | Travel: 00m\n- Flight Departure Origin Num- Time: Shenzhen China CW2408 21:45 | Arrival Time: 02:10 (+1) | Aircraft: liner Airbus | Travel: 5h\n- Flight Departure Origin Num- Time: (SZX) | Arrival Time:  | Aircraft: A350 | Travel: 55m\n- Flight Departure Origin Num- Time: Chengdu China CW2410 13:15 | Arrival Time: 17:10 | Aircraft: Boeing | Travel: 5h\n- Flight Departure Origin Num- Time: (CTU) | Arrival Time:  | Aircraft: 787 Dream- | Travel: 25m\n- Flight Departure Origin Num- Time: Sydney AustraliaCW2412 13:50 | Arrival Time: 19:45 | Aircraft: liner Airbus | Travel: 10h\n- Flight Departure Origin Num- Time: (SYD) | Arrival Time:  | Aircraft: A380 | Travel: 25m\n- Flight Departure Origin Num- Time: Melbourne AustraliaCW2414 16:30 | Arrival Time: 22:20 | Aircraft: Boeing | Travel: 10h\n- Flight Departure Origin Num- Time: (MEL) | Arrival Time:  | Aircraft: 787 Dream- | Travel: 20m\n- Flight Departure Origin Num- Time: Brisbane AustraliaCW2416 19:15 | Arrival Time: 00:35 (+1) | Aircraft: liner Airbus | Travel: 10h\n- Flight Departure Origin Num- Time: (BNE) | Arrival Time:  | Aircraft: A350 | Travel: 50m",
+    "path": "CloudWay 24: Mumbai to China & Australia Flight Schedule > Inbound Flights: Arriving to Mumbai",
+    "doc_key": [
+      "mumbai inbound & outbound flights"
+    ],
+    "company": "CloudWay-24",
+    "format": "pdf",
+    "locations": [
+      {
+        "page": 9,
+        "heading": "Inbound Flights: Arriving to Mumbai"
+      }
+    ],
+    "parser": "pymupdf",
+    "enrichment": {
+      "summary": "CloudWay 24 inbound flight schedule from major Chinese and Australian cities to Mumbai, including departure times, aircraft types, and travel durations.",
+      "questions": [
+        "What are the inbound flight details from Beijing to Mumbai with CloudWay 24?",
+        "When does the flight from Shanghai to Mumbai arrive, and what type of aircraft is used?",
+        "What is the travel time for the flight from Sydney to Mumbai with CloudWay 24?",
+        "Which aircraft type is used for the flight from Melbourne to Mumbai with CloudWay 24?",
+        "What is the arrival time in Mumbai for the flight from Brisbane, Australia with CloudWay 24?"
+      ],
+      "keywords": [
+        "Beijing",
+        "Shanghai",
+        "Guangzhou",
+        "Shenzhen",
+        "Chengdu",
+        "Sydney",
+        "Melbourne",
+        "Brisbane"
+      ],
+      "related_words": [
+        "takeoff",
+        "destination",
+        "flight number",
+        "airplane",
+        "travel duration",
+        "boarding",
+        "flight time",
+        "aircraft type"
+      ],
+      "dropped_keywords": [],
+      "dropped_related_words": []
+    },
+    "missing": []
+  },
+  {
+    "id": "ba4a7491e15ef37979577fb4351088d3c2cb8ccd78f3cc2ddcdde89668f38b66_pymupdf_20",
+    "text": "- Origin: City | Flight Departure Num- Time: Countryber (Local) | Arrival Time: (Mumbai) | Aircraft: Type | Travel: Time\n- Origin: Perth | Flight Departure Num- Time: AustraliaCW2418 19:00 | Arrival Time: 00:10 (+1) | Aircraft: Boeing | Travel: 7h\n- Origin: (PER) | Flight Departure Num- Time:  | Arrival Time:  | Aircraft: 787 Dream- | Travel: 40m\n- Origin: Adelaide | Flight Departure Num- Time: AustraliaCW2420 17:25 | Arrival Time: 22:50 | Aircraft: liner Airbus | Travel: 8h\n- Origin: (ADL) | Flight Departure Num- Time:  | Arrival Time:  | Aircraft: A350 | Travel: 55m\nNote: Flight numbers, timings, and travel durations are for illustrative purposes only and do not reflect actual schedules. Time differences have been reflected where applicable (+1 = next day arrival).",
+    "path": "CloudWay 24: Mumbai to China & Australia Flight Schedule > Inbound Flights: Arriving to Mumbai",
+    "doc_key": [
+      "mumbai inbound & outbound flights"
+    ],
+    "company": "CloudWay-24",
+    "format": "pdf",
+    "locations": [
+      {
+        "page": 10,
+        "heading": "Inbound Flights: Arriving to Mumbai"
+      },
+      {
+        "page": 10,
+        "heading": "Inbound Flights: Arriving to Mumbai"
+      }
+    ],
+    "parser": "pymupdf",
+    "enrichment": {
+      "summary": "CloudWay 24 provides inbound flight schedules from Perth and Adelaide to Mumbai, detailing departure times, aircraft types, and travel durations.",
+      "questions": [
+        "What are the inbound flight details from Perth to Mumbai with CloudWay 24?",
+        "What is the arrival time in Mumbai for the flight from Adelaide with CloudWay 24?",
+        "Which aircraft type is used for the flight from Perth to Mumbai by CloudWay 24?",
+        "How long does the flight from Adelaide to Mumbai take with CloudWay 24?"
+      ],
+      "keywords": [
+        "Perth",
+        "AustraliaCW2418",
+        "Boeing",
+        "Adelaide",
+        "AustraliaCW2420",
+        "Airbus",
+        "787 Dream-",
+        "A350"
+      ],
+      "related_words": [
+        "destination",
+        "flight arrival",
+        "aircraft type",
+        "flight duration",
+        "local time"
+      ],
+      "dropped_keywords": [],
+      "dropped_related_words": [
+        "next day"
+      ]
+    },
+    "missing": []
+  },
+  {
+    "id": "ba4a7491e15ef37979577fb4351088d3c2cb8ccd78f3cc2ddcdde89668f38b66_pymupdf_21",
+    "text": "CloudWay 24 offers premium non-stop and one-stop services between Mumbai and major cities across Africa, operating with state-of-the-art aircraft to ensure comfort and reliability. Below are sample schedules with dummy flight numbers, timings, types of aircraft, and approximate travel times.",
+    "path": "CloudWay 24: Mumbai–Africa Route Schedule",
+    "doc_key": [
+      "mumbai inbound & outbound flights"
+    ],
+    "company": "CloudWay-24",
+    "format": "pdf",
+    "locations": [
+      {
+        "page": 10,
+        "heading": "CloudWay 24: Mumbai–Africa Route Schedule"
+      }
+    ],
+    "parser": "pymupdf",
+    "enrichment": {
+      "summary": "CloudWay 24 provides premium non-stop and one-stop flights between Mumbai and major African cities using advanced aircraft for comfort and reliability.",
+      "questions": [
+        "What types of services does CloudWay 24 offer between Mumbai and African cities?",
+        "What kind of aircraft does CloudWay 24 use for flights to Africa?",
+        "Does CloudWay 24 offer non-stop flights between Mumbai and African cities?",
+        "Does CloudWay 24 provide one-stop flights between Mumbai and African cities?"
+      ],
+      "keywords": [
+        "CloudWay 24",
+        "Mumbai",
+        "Africa",
+        "premium non-stop",
+        "one-stop services",
+        "state-of-the-art aircraft",
+        "dummy flight numbers",
+        "approximate travel times"
+      ],
+      "related_words": [
+        "direct flights",
+        "connecting flights",
+        "air travel",
+        "international routes",
+        "modern planes",
+        "flight plans",
+        "estimated durations"
+      ],
+      "dropped_keywords": [],
+      "dropped_related_words": []
+    },
+    "missing": []
+  },
+  {
+    "id": "ba4a7491e15ef37979577fb4351088d3c2cb8ccd78f3cc2ddcdde89668f38b66_pymupdf_22",
+    "text": "- Destination City: JohannesburgCW241 | Flight No.:  | Departure (BOM): 22:15 | Arrival (Local): 03:50 | Aircraft: Boeing | Nonstop/1- stop: Non-stop | Travel Time: 9h\n- Destination City: (JNB) | Flight No.:  | Departure (BOM):  | Arrival (Local): (+1) | Aircraft: 787 | Nonstop/1- stop:  | Travel Time: 05m\n- Destination City: Nairobi | Flight No.: CW243 | Departure (BOM): 01:25 | Arrival (Local): 05:45 | Aircraft: Airbus | Nonstop/1- stop: Non-stop | Travel Time: 6h\n- Destination City: (NBO) | Flight No.:  | Departure (BOM):  | Arrival (Local):  | Aircraft: A350 | Nonstop/1- stop:  | Travel Time: 50m\n- Destination City: Addis | Flight No.: CW245 | Departure (BOM): 11:00 | Arrival (Local): 14:30 | Aircraft: Boeing | Nonstop/1- stop: Non-stop | Travel Time: 6h\n- Destination City: Ababa | Flight No.:  | Departure (BOM):  | Arrival (Local):  | Aircraft: 787 | Nonstop/1- stop:  | Travel Time: 00m\n- Destination City: (ADD) Cairo | Flight No.: CW247 | Departure (BOM): 17:45 | Arrival (Local): 21:05 | Aircraft: Airbus | Nonstop/1- stop: Non-stop | Travel Time: 6h\n- Destination City: (CAI) | Flight No.:  | Departure (BOM):  | Arrival (Local):  | Aircraft: A350 | Nonstop/1- stop:  | Travel Time: 50m\n- Destination City: Lagos | Flight No.: CW249 | Departure (BOM): 23:30 | Arrival (Local): 05:30 | Aircraft: Boeing | Nonstop/1- stop: 1-stop in | Travel Time: 10h\n- Destination City: (LOS) | Flight No.:  | Departure (BOM):  | Arrival (Local): (+1) | Aircraft: 787 | Nonstop/1- stop: Nairobi | Travel Time: 30m\n- Destination City: Casablanca | Flight No.: CW251 | Departure (BOM): 10:30 | Arrival (Local): 17:35 | Aircraft: Airbus | Nonstop/1- stop: 1-stop in | Travel Time: 11h\n- Destination City: (CMN) | Flight No.:  | Departure (BOM):  | Arrival (Local):  | Aircraft: A350 | Nonstop/1- stop: Cairo | Travel Time: 35m\n- Destination City: Cape | Flight No.: CW253 | Departure (BOM): 21:10 | Arrival (Local): 07:25 | Aircraft: Boeing | Nonstop/1- stop: 1-stop in | Travel Time: 12h\n- Destination City: Town | Flight No.:  | Departure (BOM):  | Arrival (Local): (+1) | Aircraft: 787 | Nonstop/1- stop: Johan- | Travel Time: 45m\n- Destination City: (CPT) | Flight No.:  | Departure (BOM):  | Arrival (Local):  | Aircraft:  | Nonstop/1- stop: nesburg | Travel Time: \n- Destination City: Accra | Flight No.: CW255 | Departure (BOM): 09:05 | Arrival (Local): 15:45 | Aircraft: Airbus | Nonstop/1- stop: 1-stop in | Travel Time: 10h\n- Destination City: (ACC) | Flight No.:  | Departure (BOM):  | Arrival (Local):  | Aircraft: A350 | Nonstop/1- stop: Addis Ababa | Travel Time: 10m\n- Destination City: Dar es | Flight No.: CW257 | Departure (BOM): 13:10 | Arrival (Local): 18:45 | Aircraft: Boeing | Nonstop/1- stop: Non-stop | Travel Time: 7h\n- Destination City: Salaam (DAR) | Flight No.:  | Departure (BOM):  | Arrival (Local):  | Aircraft: 787 | Nonstop/1- stop:  | Travel Time: 05m",
+    "path": "CloudWay 24: Mumbai–Africa Route Schedule > ✈️ Outbound Flights: Departing from Mumbai (BOM)",
+    "doc_key": [
+      "mumbai inbound & outbound flights"
+    ],
+    "company": "CloudWay-24",
+    "format": "pdf",
+    "locations": [
+      {
+        "page": 11,
+        "heading": "✈️ Outbound Flights: Departing from Mumbai (BOM)"
+      }
+    ],
+    "parser": "pymupdf",
+    "enrichment": {
+      "summary": "CloudWay 24 provides outbound flight schedules from Mumbai to various African cities, including Johannesburg, Nairobi, Addis Ababa, Cairo, Lagos, Casablanca, Cape Town, Accra, and Dar es Salaam, with details on departure times, aircraft types, and travel durations.",
+      "questions": [
+        "What are the departure times for CloudWay 24 flights from Mumbai to Johannesburg?",
+        "Which aircraft type is used for CloudWay 24 flights from Mumbai to Nairobi?",
+        "How long does it take to fly from Mumbai to Addis Ababa with CloudWay 24?",
+        "What is the travel time for CloudWay 24 flights from Mumbai to Cape Town?",
+        "Which African cities can be reached from Mumbai with CloudWay 24 in a non-stop flight?"
+      ],
+      "keywords": [
+        "Nairobi",
+        "Addis",
+        "Ababa",
+        "Cairo",
+        "Lagos",
+        "Casablanca"
+      ],
+      "related_words": [
+        "Johannesburg",
+        "Cape Town"
+      ],
+      "dropped_keywords": [
+        "Johannesburg",
+        "Cape Town"
+      ],
+      "dropped_related_words": [
+        "Nairobi",
+        "Addis Ababa",
+        "Cairo",
+        "Lagos",
+        "Casablanca",
+        "Accra"
+      ]
+    },
+    "missing": []
+  },
+  {
+    "id": "ba4a7491e15ef37979577fb4351088d3c2cb8ccd78f3cc2ddcdde89668f38b66_pymupdf_23",
+    "text": "- Origin City: JohannesburgCW242 | Flight No.:  | Departure (Local): 18:00 | Arrival (BOM): 05:25 | Aircraft: Boeing | Nonstop/1- stop: Non-stop | Travel Time: 8h\n- Origin City: (JNB) | Flight No.:  | Departure (Local):  | Arrival (BOM): (+1) | Aircraft: 787 | Nonstop/1- stop:  | Travel Time: 55m\n- Origin City: Nairobi | Flight No.: CW244 | Departure (Local): 22:55 | Arrival (BOM): 07:25 | Aircraft: Airbus | Nonstop/1- stop: Non-stop | Travel Time: 6h\n- Origin City: (NBO) | Flight No.:  | Departure (Local):  | Arrival (BOM): (+1) | Aircraft: A350 | Nonstop/1- stop:  | Travel Time: 00m\n- Origin City: Addis | Flight No.: CW246 | Departure (Local): 23:30 | Arrival (BOM): 07:45 | Aircraft: Boeing | Nonstop/1- stop: Non-stop | Travel Time: 6h\n- Origin City: Ababa | Flight No.:  | Departure (Local):  | Arrival (BOM): (+1) | Aircraft: 787 | Nonstop/1- stop:  | Travel Time: 45m\n- Origin City: (ADD) Cairo | Flight No.: CW248 | Departure (Local): 01:00 | Arrival (BOM): 10:05 | Aircraft: Airbus | Nonstop/1- stop: Non-stop | Travel Time: 6h\n- Origin City: (CAI) | Flight No.:  | Departure (Local):  | Arrival (BOM):  | Aircraft: A350 | Nonstop/1- stop:  | Travel Time: 35m\n- Origin City: Lagos | Flight No.: CW250 | Departure (Local): 09:15 | Arrival (BOM): 02:05 | Aircraft: Boeing | Nonstop/1- stop: 1-stop in | Travel Time: 10h\n- Origin City: (LOS) | Flight No.:  | Departure (Local):  | Arrival (BOM): (+1) | Aircraft: 787 | Nonstop/1- stop: Nairobi | Travel Time: 20m\n- Origin City: Casablanca | Flight No.: CW252 | Departure (Local): 19:10 | Arrival (BOM): 09:55 | Aircraft: Airbus | Nonstop/1- stop: 1-stop in | Travel Time: 11h\n- Origin City: (CMN) | Flight No.:  | Departure (Local):  | Arrival (BOM): (+1) | Aircraft: A350 | Nonstop/1- stop: Cairo | Travel Time: 15m\n- Origin City: Cape | Flight No.: CW254 | Departure (Local): 15:10 | Arrival (BOM): 06:35 | Aircraft: Boeing | Nonstop/1- stop: 1-stop in | Travel Time: 11h\n- Origin City: Town | Flight No.:  | Departure (Local):  | Arrival (BOM): (+1) | Aircraft: 787 | Nonstop/1- stop: Johan- | Travel Time: 55m\n- Origin City: (CPT) | Flight No.:  | Departure (Local):  | Arrival (BOM):  | Aircraft:  | Nonstop/1- stop: nesburg | Travel Time: \n- Origin City: Accra | Flight No.: CW256 | Departure (Local): 21:40 | Arrival (BOM): 10:20 | Aircraft: Airbus | Nonstop/1- stop: 1-stop in | Travel Time: 9h\n- Origin City: (ACC) | Flight No.:  | Departure (Local):  | Arrival (BOM): (+1) | Aircraft: A350 | Nonstop/1- stop: Addis Ababa | Travel Time: 10m\n- Origin City: Dar es | Flight No.: CW258 | Departure (Local): 09:35 | Arrival (BOM): 18:20 | Aircraft: Boeing | Nonstop/1- stop: Non-stop | Travel Time: 7h\n- Origin City: Salaam (DAR) | Flight No.:  | Departure (Local):  | Arrival (BOM):  | Aircraft: 787 | Nonstop/1- stop:  | Travel Time: 15m\nNote: All timings are local to the respective cities; (+1) indicates next day arrival. Aircraft and schedules subject to operational changes.",
+    "path": "CloudWay 24: Mumbai–Africa Route Schedule > 🛬 Inbound Flights: Arriving at Mumbai (BOM)",
+    "doc_key": [
+      "mumbai inbound & outbound flights"
+    ],
+    "company": "CloudWay-24",
+    "format": "pdf",
+    "locations": [
+      {
+        "page": 11,
+        "heading": "🛬 Inbound Flights: Arriving at Mumbai (BOM)"
+      },
+      {
+        "page": 12,
+        "heading": "🛬 Inbound Flights: Arriving at Mumbai (BOM)"
+      }
+    ],
+    "parser": "pymupdf",
+    "enrichment": {
+      "summary": "CloudWay 24 provides inbound flight schedules from African cities like Johannesburg, Nairobi, and Cairo to Mumbai, detailing departure times, aircraft types, and travel durations.",
+      "questions": [
+        "What is the departure time from Johannesburg to Mumbai on CloudWay 24?",
+        "Which aircraft type is used for the flight from Nairobi to Mumbai on CloudWay 24?",
+        "How long does the flight from Cairo to Mumbai take on CloudWay 24?",
+        "What is the arrival time in Mumbai for the flight from Lagos on CloudWay 24?",
+        "Which African cities have non-stop flights to Mumbai on CloudWay 24?"
+      ],
+      "keywords": [
+        "JohannesburgCW242",
+        "JNB",
+        "Nairobi",
+        "NBO",
+        "Addis",
+        "Ababa",
+        "ADD",
+        "Cairo"
+      ],
+      "related_words": [
+        "direct",
+        "non-direct",
+        "layover",
+        "connecting",
+        "flight duration",
+        "aircraft type",
+        "local time"
+      ],
+      "dropped_keywords": [],
+      "dropped_related_words": [
+        "next day"
+      ]
+    },
+    "missing": []
+  },
+  {
+    "id": "ba4a7491e15ef37979577fb4351088d3c2cb8ccd78f3cc2ddcdde89668f38b66_pymupdf_24",
+    "text": "Enjoy world-class service, multiple cabin choices, and seamless connectivity with CloudWay 24 – Seamless Skies, Global Reach!",
+    "path": "CloudWay 24: Mumbai–Africa Route Schedule > 🛬 Inbound Flights: Arriving at Mumbai (BOM)",
+    "doc_key": [
+      "mumbai inbound & outbound flights"
+    ],
+    "company": "CloudWay-24",
+    "format": "pdf",
+    "locations": [
+      {
+        "page": 12,
+        "heading": "🛬 Inbound Flights: Arriving at Mumbai (BOM)"
+      }
+    ],
+    "parser": "pymupdf",
+    "enrichment": {
+      "summary": "CloudWay 24 offers world-class service, multiple cabin choices, and seamless connectivity for flights arriving at Mumbai from Africa.",
+      "questions": [
+        "What services does CloudWay 24 provide for flights arriving at Mumbai from Africa?",
+        "Does CloudWay 24 offer multiple cabin choices for flights arriving in Mumbai?",
+        "How does CloudWay 24 ensure seamless connectivity for flights arriving in Mumbai?"
+      ],
+      "keywords": [
+        "CloudWay 24",
+        "Mumbai",
+        "BOM"
+      ],
+      "related_words": [
+        "first-class service",
+        "various seating options",
+        "smooth connections",
+        "international flights",
+        "global network"
+      ],
+      "dropped_keywords": [],
+      "dropped_related_words": []
+    },
+    "missing": []
+  }
+]

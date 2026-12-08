@@ -1,0 +1,177 @@
+[
+  {
+    "id": "6e813a683a1f3b4f7f859fbcee196aa70eb4c5bac341b77bab4410e1788fa03a_pymupdf_1",
+    "text": "- S.No: 1 | Part Name: Seats | Industry Standard Price (₹, in thousands): 18 – 45 | Notes: Varies by material,\n- S.No: 2 | Part Name: Door Locks | Industry Standard Price (₹, in thousands): 2.5 – 7 | Notes: segment Central locking cost\n- S.No: 3 | Part Name: Exhaust | Industry Standard Price (₹, in thousands): 9 – 20 | Notes: extra Depends on vehicle &\n- S.No: 4 | Part Name: System Steering | Industry Standard Price (₹, in thousands): 11 – 22 | Notes: material Could be manual or\n- S.No: 5 | Part Name: Column Side Mirrors | Industry Standard Price (₹, in thousands): 2 – 8 | Notes: power With/without electrical adjust",
+    "path": "Aventro Motors Pvt. Ltd. > Parts Price List",
+    "doc_key": [
+      "parts-4"
+    ],
+    "company": "Aventro Motors",
+    "format": "pdf",
+    "locations": [
+      {
+        "page": 1,
+        "heading": "Parts Price List"
+      }
+    ],
+    "parser": "pymupdf",
+    "enrichment": {
+      "summary": "Aventro Motors Pvt. Ltd. lists prices for car parts including seats, door locks, exhaust, steering systems, and side mirrors, with costs varying by material and features.",
+      "questions": [
+        "What is the industry standard price range for seats at Aventro Motors Pvt. Ltd.?",
+        "What is the price range for door locks at Aventro Motors Pvt. Ltd.?",
+        "What is the price range for exhaust parts at Aventro Motors Pvt. Ltd.?",
+        "What is the price range for steering systems at Aventro Motors Pvt. Ltd.?",
+        "What is the price range for column side mirrors at Aventro Motors Pvt. Ltd.?"
+      ],
+      "keywords": [
+        "Seats",
+        "Door Locks",
+        "Exhaust",
+        "System Steering",
+        "Column Side Mirrors"
+      ],
+      "related_words": [
+        "seat covers",
+        "door mechanisms",
+        "exhaust system",
+        "steering wheel",
+        "side view mirrors"
+      ],
+      "dropped_keywords": [],
+      "dropped_related_words": []
+    },
+    "missing": []
+  },
+  {
+    "id": "6e813a683a1f3b4f7f859fbcee196aa70eb4c5bac341b77bab4410e1788fa03a_pymupdf_2",
+    "text": "- S.No: 1 | Service Type: Regular Maintenance | Industry Standard Price (₹, in thousands): 3.5 – 7.5 | Frequency/Notes: Per service, varies by model\n- S.No: 2 | Service Type: Engine Overhaul | Industry Standard Price (₹, in thousands): 18 – 35 | Frequency/Notes: Rare, depends on engine size\n- S.No: 3 | Service Type: Battery Replacement | Industry Standard Price (₹, in thousands): 5 – 18 (petrol/diesel)50 – 160 (EV) | Frequency/Notes: Lower for standard, high for EV\n- S.No: 4 | Service Type: Transmission | Industry Standard Price (₹, in thousands): 10 – 28 | Frequency/Notes: AT costlier than MT\n- S.No: 5 | Service Type: Repair Brake Service | Industry Standard Price (₹, in thousands): 2.2 – 6.5 | Frequency/Notes: Pads & discs extra\n- S.No: 6 | Service Type: Suspension Check | Industry Standard Price (₹, in thousands): 1.2 – 3.5 | Frequency/Notes: Excludes actual part replacement",
+    "path": "Aventro Motors Pvt. Ltd. > Types of Services & Pricing",
+    "doc_key": [
+      "parts-4"
+    ],
+    "company": "Aventro Motors",
+    "format": "pdf",
+    "locations": [
+      {
+        "page": 1,
+        "heading": "Types of Services & Pricing"
+      }
+    ],
+    "parser": "pymupdf",
+    "enrichment": {
+      "summary": "Aventro Motors Pvt. Ltd. lists various automotive services with their industry standard prices, including regular maintenance, engine overhaul, battery replacement, transmission, brake repair, and suspension check.",
+      "questions": [
+        "What is the industry standard price for regular maintenance at Aventro Motors Pvt. Ltd.?",
+        "How much does an engine overhaul cost at Aventro Motors Pvt. Ltd.?",
+        "What is the price range for battery replacement at Aventro Motors Pvt. Ltd.?",
+        "What is the cost of transmission service at Aventro Motors Pvt. Ltd.?",
+        "What does a brake repair service cost at Aventro Motors Pvt. Ltd.?"
+      ],
+      "keywords": [
+        "Regular Maintenance",
+        "Engine Overhaul",
+        "Battery Replacement",
+        "Transmission",
+        "Repair Brake Service",
+        "Suspension Check"
+      ],
+      "related_words": [
+        "routine check",
+        "engine rebuild",
+        "battery swap",
+        "gearbox service",
+        "brake repair",
+        "shock absorber inspection"
+      ],
+      "dropped_keywords": [],
+      "dropped_related_words": []
+    },
+    "missing": []
+  },
+  {
+    "id": "6e813a683a1f3b4f7f859fbcee196aa70eb4c5bac341b77bab4410e1788fa03a_pymupdf_3",
+    "text": "- Prices are in thousands of Indian Rupees (₹), exclusive of taxes and labour unless specified.\n- Actual prices at Aventro Motors authorized service centers may vary depending on city, model, and part variants.\n- For Electric Vehicles (EV), battery costs are significantly higher due to advanced technology.\n- All service estimates are approximations and subject to vehicle condition and variant.",
+    "path": "Aventro Motors Pvt. Ltd. > Notes",
+    "doc_key": [
+      "parts-4"
+    ],
+    "company": "Aventro Motors",
+    "format": "pdf",
+    "locations": [
+      {
+        "page": 1,
+        "heading": "Notes"
+      }
+    ],
+    "parser": "pymupdf",
+    "enrichment": {
+      "summary": "Aventro Motors' prices are in thousands of ₹, excluding taxes and labour. Prices vary by city, model, and part. EV batteries are more expensive. Estimates are approximate.",
+      "questions": [
+        "Are Aventro Motors' prices inclusive of taxes and labour?",
+        "How do prices at Aventro Motors vary?",
+        "Why are EV battery costs higher at Aventro Motors?",
+        "Are Aventro Motors' service estimates exact or approximate?"
+      ],
+      "keywords": [
+        "Indian Rupees",
+        "Aventro Motors",
+        "Electric Vehicles",
+        "battery costs"
+      ],
+      "related_words": [
+        "thousands of INR",
+        "without taxes",
+        "service stations",
+        "car models",
+        "part types",
+        "electric cars",
+        "battery prices",
+        "service approximations"
+      ],
+      "dropped_keywords": [],
+      "dropped_related_words": []
+    },
+    "missing": []
+  },
+  {
+    "id": "6e813a683a1f3b4f7f859fbcee196aa70eb4c5bac341b77bab4410e1788fa03a_pymupdf_4",
+    "text": "For parts/service-specific quote and booking: Contact: info@aventromotors.com Or visit your nearest Aventro Service Center",
+    "path": "Aventro Motors Pvt. Ltd. > Notes",
+    "doc_key": [
+      "parts-4"
+    ],
+    "company": "Aventro Motors",
+    "format": "pdf",
+    "locations": [
+      {
+        "page": 2,
+        "heading": "Notes"
+      }
+    ],
+    "parser": "pymupdf",
+    "enrichment": {
+      "summary": "Aventro Motors provides contact information for specific quotes and bookings: email or visit a service center.",
+      "questions": [
+        "How can I get a specific quote for parts or services from Aventro Motors?",
+        "Where can I book a service or part from Aventro Motors?"
+      ],
+      "keywords": [
+        "parts/service-specific quote",
+        "booking",
+        "info@aventromotors.com",
+        "Aventro Service Center"
+      ],
+      "related_words": [
+        "estimate",
+        "appointment",
+        "repair shop"
+      ],
+      "dropped_keywords": [],
+      "dropped_related_words": [
+        "service center"
+      ]
+    },
+    "missing": []
+  }
+]

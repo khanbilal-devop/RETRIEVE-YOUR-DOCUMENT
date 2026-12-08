@@ -1,0 +1,912 @@
+[
+  {
+    "id": "1bb544942d6fe0a7d76d35a8bb2a519d5aa9bcf4ee33d04a35e21d95b076535c_docling_1",
+    "text": "Below is a list of ZX Bank ATM locations situated in prominent Tech Parks across major Indian cities.",
+    "path": "ZX Bank – ATM Locations at Tech Parks in Major Indian Cities",
+    "doc_key": [
+      "atm locations at tech parks in major indian cities"
+    ],
+    "company": "ZX Bank",
+    "format": "pdf",
+    "locations": [
+      {
+        "page": 1,
+        "heading": "ZX Bank – ATM Locations at Tech Parks in Major Indian Cities"
+      }
+    ],
+    "parser": "docling",
+    "enrichment": {
+      "summary": "ZX Bank provides ATM locations within major tech parks across several Indian cities.",
+      "questions": [
+        "Where can I find ZX Bank ATMs in major Indian cities?",
+        "Which tech parks in Indian cities have ZX Bank ATMs?"
+      ],
+      "keywords": [
+        "ZX Bank",
+        "ATM locations",
+        "Tech Parks",
+        "major Indian cities"
+      ],
+      "related_words": [
+        "ATM sites",
+        "tech hubs",
+        "major cities",
+        "bank machines",
+        "technology parks"
+      ],
+      "dropped_keywords": [],
+      "dropped_related_words": []
+    },
+    "missing": [],
+    "repaired": {
+      "first_failure": "invalid JSON: Expecting value (at character 15)",
+      "first_raw_reply": "{\n  \"summary\": ZX Bank provides ATM locations in major tech parks across several Indian cities.\n  \"questions\": [\n    \"Where are the ZX Bank ATMs located in major Indian cities?\",\n    \"Which tech parks in Indian cities have ZX Bank ATMs?\"\n  ]\n}",
+      "fixed_by": "temperature 0.5, attempt 4 of 8"
+    }
+  },
+  {
+    "id": "1bb544942d6fe0a7d76d35a8bb2a519d5aa9bcf4ee33d04a35e21d95b076535c_docling_2",
+    "text": "1. 1. Mindspace Airoli IT Park Building 2, Mindspace, Thane-Belapur Road, Airoli, Navi Mumbai, Maharashtra 400708\n2. 2. Nesco IT Park Gate 3, Western Express Highway, Goregaon (East), Mumbai, Maharashtra 400063\n3. 3. Infinity IT Park New Link Road, Malad (West), Mumbai, Maharashtra 400064",
+    "path": "ZX Bank – ATM Locations at Tech Parks in Major Indian Cities > Mumbai – Maharashtra",
+    "doc_key": [
+      "atm locations at tech parks in major indian cities"
+    ],
+    "company": "ZX Bank",
+    "format": "pdf",
+    "locations": [
+      {
+        "page": 1,
+        "heading": "Mumbai – Maharashtra"
+      }
+    ],
+    "parser": "docling",
+    "enrichment": {
+      "summary": "ZX Bank has ATMs in three tech parks in Mumbai: Mindspace Airoli IT Park, Nesco IT Park, and Infinity IT Park.",
+      "questions": [
+        "Where are the ZX Bank ATMs located in Mumbai?",
+        "What are the addresses of ZX Bank ATMs in Mumbai's tech parks?",
+        "Which tech parks in Mumbai have ZX Bank ATMs?"
+      ],
+      "keywords": [
+        "Mindspace Airoli IT Park",
+        "Nesco IT Park",
+        "Infinity IT Park",
+        "Mumbai",
+        "Maharashtra"
+      ],
+      "related_words": [
+        "IT hubs",
+        "business parks",
+        "industrial estates",
+        "commercial areas"
+      ],
+      "dropped_keywords": [],
+      "dropped_related_words": [
+        "tech parks"
+      ]
+    },
+    "missing": []
+  },
+  {
+    "id": "1bb544942d6fe0a7d76d35a8bb2a519d5aa9bcf4ee33d04a35e21d95b076535c_docling_3",
+    "text": "1. 1. DLF Cyber City Block 2B, DLF Cyber City, Phase III, Gurugram, Haryana 122002 (Delhi NCR)\n2. 2. Okhla Industrial Estate Phase III, Okhla Industrial Area, New Delhi, Delhi 110020\n3. 3. Netaji Subhash Place IT Park Wazirpur District Centre, Pitampura, Delhi 110034",
+    "path": "ZX Bank – ATM Locations at Tech Parks in Major Indian Cities > Delhi – National Capital Territory",
+    "doc_key": [
+      "atm locations at tech parks in major indian cities"
+    ],
+    "company": "ZX Bank",
+    "format": "pdf",
+    "locations": [
+      {
+        "page": 1,
+        "heading": "Delhi – National Capital Territory"
+      }
+    ],
+    "parser": "docling",
+    "enrichment": {
+      "summary": "ZX Bank has ATMs in three tech parks in Delhi: DLF Cyber City in Gurugram, Okhla Industrial Estate in New Delhi, and Netaji Subhash Place IT Park in Pitampura.",
+      "questions": [
+        "Where are the ZX Bank ATMs located in Delhi?",
+        "What are the addresses of ZX Bank ATMs in Gurugram?",
+        "Which tech parks in Delhi have ZX Bank ATMs?"
+      ],
+      "keywords": [
+        "DLF Cyber City",
+        "Gurugram",
+        "Okhla Industrial Estate",
+        "New Delhi",
+        "Netaji Subhash Place IT Park",
+        "Pitampura"
+      ],
+      "related_words": [
+        "bank branches",
+        "financial services"
+      ],
+      "dropped_keywords": [],
+      "dropped_related_words": [
+        "ATM locations",
+        "tech parks",
+        "Indian cities",
+        "cyber city",
+        "industrial estate",
+        "IT park"
+      ]
+    },
+    "missing": []
+  },
+  {
+    "id": "1bb544942d6fe0a7d76d35a8bb2a519d5aa9bcf4ee33d04a35e21d95b076535c_docling_4",
+    "text": "1. 1. Manyata Tech Park Nagawara Outer Ring Road, Rachenahalli, Bangalore, Karnataka 560045\n2. Bagmane Tech Park C.V. Raman Nagar, Bangalore, Karnataka 560093\n3. 3. RMZ Ecospace Outer Ring Road, Bellandur, Bangalore, Karnataka 560103",
+    "path": "ZX Bank – ATM Locations at Tech Parks in Major Indian Cities > Bangalore (Bengaluru) – Karnataka",
+    "doc_key": [
+      "atm locations at tech parks in major indian cities"
+    ],
+    "company": "ZX Bank",
+    "format": "pdf",
+    "locations": [
+      {
+        "page": 1,
+        "heading": "Bangalore (Bengaluru) – Karnataka"
+      }
+    ],
+    "parser": "docling",
+    "enrichment": {
+      "summary": "ZX Bank has ATMs in Manyata Tech Park, Bagmane Tech Park, and RMZ Ecospace in Bangalore, Karnataka.",
+      "questions": [
+        "Where are the ZX Bank ATMs located in Bangalore?",
+        "What are the addresses of ZX Bank ATMs in Bangalore tech parks?",
+        "Which tech parks in Bangalore have ZX Bank ATMs?"
+      ],
+      "keywords": [
+        "Manyata Tech Park",
+        "Bagmane Tech Park",
+        "RMZ Ecospace",
+        "Bangalore",
+        "Karnataka"
+      ],
+      "related_words": [
+        "technopark",
+        "technology park",
+        "business park",
+        "industrial park"
+      ],
+      "dropped_keywords": [],
+      "dropped_related_words": []
+    },
+    "missing": []
+  },
+  {
+    "id": "1bb544942d6fe0a7d76d35a8bb2a519d5aa9bcf4ee33d04a35e21d95b076535c_docling_5",
+    "text": "1. HITEC City Madhapur, Hyderabad, Telangana 500081\n2. Raheja Mindspace IT Park Cyberabad, Hyderabad, Telangana 500081\n3. 3. Cyber Pearl Hitech City Road, Madhapur, Hyderabad, Telangana 500081",
+    "path": "ZX Bank – ATM Locations at Tech Parks in Major Indian Cities > Hyderabad – Telangana",
+    "doc_key": [
+      "atm locations at tech parks in major indian cities"
+    ],
+    "company": "ZX Bank",
+    "format": "pdf",
+    "locations": [
+      {
+        "page": 2,
+        "heading": "Hyderabad – Telangana"
+      }
+    ],
+    "parser": "docling",
+    "enrichment": {
+      "summary": "ZX Bank has three ATM locations in Hyderabad, Telangana: HITEC City Madhapur, Raheja Mindspace IT Park Cyberabad, and Cyber Pearl Hitech City Road.",
+      "questions": [
+        "Where are the ZX Bank ATMs located in Hyderabad, Telangana?",
+        "What are the addresses of ZX Bank ATMs in HITEC City Madhapur, Hyderabad?",
+        "Which tech parks in Hyderabad have ZX Bank ATMs?"
+      ],
+      "keywords": [
+        "HITEC City Madhapur",
+        "Raheja Mindspace IT Park",
+        "Cyberabad",
+        "Cyber Pearl Hitech City Road",
+        "Hyderabad",
+        "Telangana 500081"
+      ],
+      "related_words": [
+        "technology parks",
+        "IT hubs",
+        "cyber cities",
+        "high-tech zones"
+      ],
+      "dropped_keywords": [],
+      "dropped_related_words": []
+    },
+    "missing": []
+  },
+  {
+    "id": "1bb544942d6fe0a7d76d35a8bb2a519d5aa9bcf4ee33d04a35e21d95b076535c_docling_6",
+    "text": "1. 1. TIDEL Park No. 4, Rajiv Gandhi Salai, Taramani, Chennai, Tamil Nadu 600113\n2. 2. DLF IT Park 1/124, Mount Poonamallee Road, Manapakkam, Chennai, Tamil Nadu 600089\n3. Olympia Tech Park SIDCO Industrial Estate, Guindy, Chennai, Tamil Nadu 600032",
+    "path": "ZX Bank – ATM Locations at Tech Parks in Major Indian Cities > Chennai – Tamil Nadu",
+    "doc_key": [
+      "atm locations at tech parks in major indian cities"
+    ],
+    "company": "ZX Bank",
+    "format": "pdf",
+    "locations": [
+      {
+        "page": 2,
+        "heading": "Chennai – Tamil Nadu"
+      }
+    ],
+    "parser": "docling",
+    "enrichment": {
+      "summary": "ZX Bank has ATMs in three tech parks in Chennai, Tamil Nadu: TIDEL Park, DLF IT Park, and Olympia Tech Park.",
+      "questions": [
+        "Where are the ZX Bank ATMs located in Chennai?",
+        "What are the addresses of ZX Bank ATMs in Chennai's tech parks?",
+        "Which tech parks in Chennai have ZX Bank ATMs?"
+      ],
+      "keywords": [
+        "TIDEL Park",
+        "Rajiv Gandhi Salai",
+        "Taramani",
+        "DLF IT Park",
+        "Mount Poonamallee Road",
+        "Manapakkam",
+        "Olympia Tech Park",
+        "SIDCO Industrial Estate"
+      ],
+      "related_words": [
+        "technology parks",
+        "IT parks",
+        "business parks",
+        "industrial estates"
+      ],
+      "dropped_keywords": [],
+      "dropped_related_words": []
+    },
+    "missing": [],
+    "repaired": {
+      "first_failure": "the reply was cut off at the old limit of 1024 tokens (it reads fine with 4096)",
+      "first_raw_reply": null,
+      "fixed_by": "same prompt, temperature 0, longer reply limit (4096 tokens)"
+    }
+  },
+  {
+    "id": "1bb544942d6fe0a7d76d35a8bb2a519d5aa9bcf4ee33d04a35e21d95b076535c_docling_7",
+    "text": "1. 1. DLF IT Park Tower A, Block AF, New Town, Rajarhat, Kolkata, West Bengal 700156\n2. Salt Lake Electronics Complex (Sector V) GP Block, Sector V, Salt Lake City, Kolkata, West Bengal 700091\n3. Godrej Waterside DP Block, Sector V, Salt Lake City, Kolkata, West Bengal 700091",
+    "path": "ZX Bank – ATM Locations at Tech Parks in Major Indian Cities > Kolkata – West Bengal",
+    "doc_key": [
+      "atm locations at tech parks in major indian cities"
+    ],
+    "company": "ZX Bank",
+    "format": "pdf",
+    "locations": [
+      {
+        "page": 2,
+        "heading": "Kolkata – West Bengal"
+      }
+    ],
+    "parser": "docling",
+    "enrichment": {
+      "summary": "ZX Bank ATMs in Kolkata are located at DLF IT Park in Rajarhat and Godrej Waterside and Salt Lake Electronics Complex in Sector V, Salt Lake City.",
+      "questions": [
+        "Where are the ZX Bank ATMs located in Kolkata?",
+        "What are the addresses of ZX Bank ATMs in Rajarhat, Kolkata?",
+        "Which tech parks in Sector V, Salt Lake City, Kolkata have ZX Bank ATMs?"
+      ],
+      "keywords": [
+        "DLF IT Park Tower A",
+        "Salt Lake Electronics Complex",
+        "Godrej Waterside",
+        "Sector V",
+        "Salt Lake City",
+        "Kolkata",
+        "West Bengal"
+      ],
+      "related_words": [
+        "IT hubs",
+        "business districts",
+        "electronic zones",
+        "industrial estates"
+      ],
+      "dropped_keywords": [],
+      "dropped_related_words": [
+        "tech parks"
+      ]
+    },
+    "missing": []
+  },
+  {
+    "id": "1bb544942d6fe0a7d76d35a8bb2a519d5aa9bcf4ee33d04a35e21d95b076535c_docling_8",
+    "text": "1. 1. EON IT Park Kharadi, Pune, Maharashtra 411014\n2. 2. Rajiv Gandhi Infotech Park Hinjewadi Phase 1, Pune, Maharashtra 411057\n3. Magarpatta City Cybercity Hadapsar, Pune, Maharashtra 411013",
+    "path": "ZX Bank – ATM Locations at Tech Parks in Major Indian Cities > Pune – Maharashtra",
+    "doc_key": [
+      "atm locations at tech parks in major indian cities"
+    ],
+    "company": "ZX Bank",
+    "format": "pdf",
+    "locations": [
+      {
+        "page": 2,
+        "heading": "Pune – Maharashtra"
+      }
+    ],
+    "parser": "docling",
+    "enrichment": {
+      "summary": "ZX Bank has ATMs in three tech parks in Pune, Maharashtra: EON IT Park, Rajiv Gandhi Infotech Park, and Magarpatta City Cybercity.",
+      "questions": [
+        "Where are the ZX Bank ATMs located in Pune?",
+        "What are the addresses of ZX Bank ATMs in Pune's tech parks?",
+        "Which tech parks in Pune have ZX Bank ATMs?"
+      ],
+      "keywords": [
+        "EON IT Park",
+        "Kharadi",
+        "Rajiv Gandhi Infotech Park",
+        "Hinjewadi Phase 1",
+        "Magarpatta City Cybercity",
+        "Hadapsar"
+      ],
+      "related_words": [
+        "IT hubs",
+        "cyber cities",
+        "infotech parks",
+        "technology parks"
+      ],
+      "dropped_keywords": [],
+      "dropped_related_words": [
+        "tech parks"
+      ]
+    },
+    "missing": []
+  },
+  {
+    "id": "1bb544942d6fe0a7d76d35a8bb2a519d5aa9bcf4ee33d04a35e21d95b076535c_docling_9",
+    "text": "1. Infocity Gandhinagar IT Park Infocity, Sector 34, Gandhinagar, Ahmedabad, Gujarat 382421\n2. 2. Navratna Business Park Iscon-Ambli Road, Ahmedabad, Gujarat 380058\n3. 3. Mondeal Square S.G. Highway, Ahmedabad, Gujarat 380054",
+    "path": "ZX Bank – ATM Locations at Tech Parks in Major Indian Cities > Ahmedabad – Gujarat",
+    "doc_key": [
+      "atm locations at tech parks in major indian cities"
+    ],
+    "company": "ZX Bank",
+    "format": "pdf",
+    "locations": [
+      {
+        "page": 3,
+        "heading": "Ahmedabad – Gujarat"
+      }
+    ],
+    "parser": "docling",
+    "enrichment": {
+      "summary": "ZX Bank has ATMs in three tech parks in Ahmedabad, Gujarat: Infocity Gandhinagar IT Park, Navratna Business Park, and Mondeal Square.",
+      "questions": [
+        "Where are the ZX Bank ATMs located in Ahmedabad?",
+        "What are the addresses of ZX Bank ATMs in Ahmedabad's tech parks?",
+        "Which tech parks in Ahmedabad have ZX Bank ATMs?"
+      ],
+      "keywords": [
+        "Infocity Gandhinagar IT Park",
+        "Navratna Business Park",
+        "Mondeal Square",
+        "Ahmedabad",
+        "Gujarat"
+      ],
+      "related_words": [
+        "technology parks",
+        "business complexes",
+        "IT hubs",
+        "commercial areas"
+      ],
+      "dropped_keywords": [],
+      "dropped_related_words": []
+    },
+    "missing": []
+  },
+  {
+    "id": "1bb544942d6fe0a7d76d35a8bb2a519d5aa9bcf4ee33d04a35e21d95b076535c_docling_10",
+    "text": "1. 1. iTower IT Park Vesu Main Road, Vesu, Surat, Gujarat 395007\n2. 2. Surat Diamond Bourse (SDB IT Park) DREAM City, Khajod, Surat, Gujarat 394550\n3. 3. International Trade & Technology Park Udhna, Surat, Gujarat 394210",
+    "path": "ZX Bank – ATM Locations at Tech Parks in Major Indian Cities > Surat – Gujarat",
+    "doc_key": [
+      "atm locations at tech parks in major indian cities"
+    ],
+    "company": "ZX Bank",
+    "format": "pdf",
+    "locations": [
+      {
+        "page": 3,
+        "heading": "Surat – Gujarat"
+      }
+    ],
+    "parser": "docling",
+    "enrichment": {
+      "summary": "ZX Bank has three ATM locations in Surat, Gujarat: iTower IT Park, Surat Diamond Bourse, and International Trade & Technology Park.",
+      "questions": [
+        "Where are the ZX Bank ATMs located in Surat, Gujarat?",
+        "What are the addresses of the ZX Bank ATMs in Surat?",
+        "Which tech parks in Surat have ZX Bank ATMs?"
+      ],
+      "keywords": [
+        "iTower IT Park",
+        "Surat Diamond Bourse",
+        "SDB IT Park",
+        "International Trade & Technology Park",
+        "Vesu",
+        "Khajod",
+        "Udhna",
+        "Gujarat"
+      ],
+      "related_words": [
+        "IT hubs",
+        "business parks",
+        "technology parks",
+        "industrial parks"
+      ],
+      "dropped_keywords": [],
+      "dropped_related_words": [
+        "tech parks"
+      ]
+    },
+    "missing": []
+  },
+  {
+    "id": "1bb544942d6fe0a7d76d35a8bb2a519d5aa9bcf4ee33d04a35e21d95b076535c_docling_11",
+    "text": "1. 1. Mahindra World City IT Park Ajmer Road, Near SEZ, Jaipur, Rajasthan 302037\n2. 2. Genpact IT Park Sitapura Industrial Area, Jaipur, Rajasthan 302022\n3. 3. Infosys Infospace SEZ MANSAROVAR Industrial Area, Jaipur, Rajasthan 302020",
+    "path": "ZX Bank – ATM Locations at Tech Parks in Major Indian Cities > Jaipur – Rajasthan",
+    "doc_key": [
+      "atm locations at tech parks in major indian cities"
+    ],
+    "company": "ZX Bank",
+    "format": "pdf",
+    "locations": [
+      {
+        "page": 3,
+        "heading": "Jaipur – Rajasthan"
+      }
+    ],
+    "parser": "docling",
+    "enrichment": {
+      "summary": "ZX Bank has ATMs in three tech parks in Jaipur, Rajasthan: Mahindra World City IT Park, Genpact IT Park, and Infosys Infospace SEZ.",
+      "questions": [
+        "Where are the ZX Bank ATMs located in Jaipur?",
+        "What are the addresses of the ZX Bank ATMs in Jaipur's tech parks?",
+        "Which tech parks in Jaipur have ZX Bank ATMs?"
+      ],
+      "keywords": [
+        "Mahindra World City IT Park",
+        "Genpact IT Park",
+        "Infosys Infospace SEZ",
+        "Jaipur",
+        "Rajasthan"
+      ],
+      "related_words": [
+        "technology parks",
+        "IT hubs",
+        "business parks",
+        "industrial estates",
+        "special economic zones"
+      ],
+      "dropped_keywords": [],
+      "dropped_related_words": []
+    },
+    "missing": []
+  },
+  {
+    "id": "1bb544942d6fe0a7d76d35a8bb2a519d5aa9bcf4ee33d04a35e21d95b076535c_docling_12",
+    "text": "1. 1. Gomti Nagar Tech Park Vibhuti Khand, Gomti Nagar, Lucknow, Uttar Pradesh 226010\n2. 2. TIT Tech Park Deva Road, Chinhat, Lucknow, Uttar Pradesh 226028\n3. 3. Awadh Tech Park Transport Nagar, Lucknow, Uttar Pradesh 226012",
+    "path": "ZX Bank – ATM Locations at Tech Parks in Major Indian Cities > Lucknow – Uttar Pradesh",
+    "doc_key": [
+      "atm locations at tech parks in major indian cities"
+    ],
+    "company": "ZX Bank",
+    "format": "pdf",
+    "locations": [
+      {
+        "page": 3,
+        "heading": "Lucknow – Uttar Pradesh"
+      }
+    ],
+    "parser": "docling",
+    "enrichment": {
+      "summary": "ZX Bank has ATMs located in three tech parks in Lucknow, Uttar Pradesh: Gomti Nagar Tech Park, TIT Tech Park, and Awadh Tech Park.",
+      "questions": [
+        "Where are the ZX Bank ATMs located in Lucknow?",
+        "What are the addresses of ZX Bank ATMs in Gomti Nagar Tech Park, Lucknow?",
+        "Which tech parks in Lucknow have ZX Bank ATMs?"
+      ],
+      "keywords": [
+        "Gomti Nagar Tech Park",
+        "TIT Tech Park",
+        "Awadh Tech Park",
+        "Lucknow",
+        "Uttar Pradesh"
+      ],
+      "related_words": [
+        "technology parks",
+        "tech hubs",
+        "innovation centers",
+        "business parks",
+        "industrial estates"
+      ],
+      "dropped_keywords": [],
+      "dropped_related_words": []
+    },
+    "missing": []
+  },
+  {
+    "id": "1bb544942d6fe0a7d76d35a8bb2a519d5aa9bcf4ee33d04a35e21d95b076535c_docling_13",
+    "text": "1. Kanpur IT Park Lakhanpur, Kalyanpur, Kanpur, Uttar Pradesh 208024\n2. Shastri Nagar Tech Hub Block 8, Shastri Nagar, Kanpur, Uttar Pradesh 208005\n3. Fazalganj Industrial Tech Zone Kalpi Road, Fazalganj, Kanpur, Uttar Pradesh 208012",
+    "path": "ZX Bank – ATM Locations at Tech Parks in Major Indian Cities > Kanpur – Uttar Pradesh",
+    "doc_key": [
+      "atm locations at tech parks in major indian cities"
+    ],
+    "company": "ZX Bank",
+    "format": "pdf",
+    "locations": [
+      {
+        "page": 4,
+        "heading": "Kanpur – Uttar Pradesh"
+      }
+    ],
+    "parser": "docling",
+    "enrichment": {
+      "summary": "ZX Bank has three ATM locations in Kanpur, Uttar Pradesh: Kanpur IT Park in Lakhanpur, Shastri Nagar Tech Hub, and Fazalganj Industrial Tech Zone.",
+      "questions": [
+        "Where are the ZX Bank ATMs located in Kanpur?",
+        "What are the addresses of ZX Bank ATMs in Kanpur, Uttar Pradesh?",
+        "Which tech parks in Kanpur have ZX Bank ATMs?"
+      ],
+      "keywords": [
+        "Kanpur IT Park",
+        "Lakhanpur",
+        "Kalyanpur",
+        "Shastri Nagar Tech Hub",
+        "Block 8",
+        "Shastri Nagar",
+        "Fazalganj Industrial Tech Zone",
+        "Kalpi Road"
+      ],
+      "related_words": [
+        "technology parks",
+        "industrial estates",
+        "tech zones",
+        "business districts"
+      ],
+      "dropped_keywords": [],
+      "dropped_related_words": []
+    },
+    "missing": []
+  },
+  {
+    "id": "1bb544942d6fe0a7d76d35a8bb2a519d5aa9bcf4ee33d04a35e21d95b076535c_docling_14",
+    "text": "1. 1. IT Park Parsodi Rajiv Nagar, South Ambazari Road, Parsodi, Nagpur, Maharashtra 440022\n2. 2. MIDC Hingna IT Zone MIDC, Hingna Road, Nagpur, Maharashtra 440016\n3. Empress City IT Hub Empress Mall Complex, Nagpur, Maharashtra 440018",
+    "path": "ZX Bank – ATM Locations at Tech Parks in Major Indian Cities > Nagpur – Maharashtra",
+    "doc_key": [
+      "atm locations at tech parks in major indian cities"
+    ],
+    "company": "ZX Bank",
+    "format": "pdf",
+    "locations": [
+      {
+        "page": 4,
+        "heading": "Nagpur – Maharashtra"
+      }
+    ],
+    "parser": "docling",
+    "enrichment": {
+      "summary": "ZX Bank has three ATM locations in Nagpur, Maharashtra: IT Park Parsodi Rajiv Nagar, MIDC Hingna IT Zone, and Empress City IT Hub.",
+      "questions": [
+        "Where are the ZX Bank ATMs located in Nagpur, Maharashtra?",
+        "What are the addresses of ZX Bank ATMs in Nagpur?",
+        "Which tech parks in Nagpur have ZX Bank ATMs?"
+      ],
+      "keywords": [
+        "IT Park Parsodi Rajiv Nagar",
+        "MIDC Hingna IT Zone",
+        "Empress City IT Hub",
+        "Nagpur",
+        "Maharashtra"
+      ],
+      "related_words": [
+        "technology parks",
+        "IT hubs",
+        "industrial estates",
+        "business districts"
+      ],
+      "dropped_keywords": [],
+      "dropped_related_words": []
+    },
+    "missing": []
+  },
+  {
+    "id": "1bb544942d6fe0a7d76d35a8bb2a519d5aa9bcf4ee33d04a35e21d95b076535c_docling_15",
+    "text": "1. 1. Crystal IT Park Khandwa Road, Indore, Madhya Pradesh 452001\n2. 2. Super Corridor IT Park Super Corridor, Indore, Madhya Pradesh 453112\n3. Scheme 54 Commercial IT Zone Scheme No 54, Vijay Nagar, Indore, Madhya Pradesh 452010",
+    "path": "ZX Bank – ATM Locations at Tech Parks in Major Indian Cities > Indore – Madhya Pradesh",
+    "doc_key": [
+      "atm locations at tech parks in major indian cities"
+    ],
+    "company": "ZX Bank",
+    "format": "pdf",
+    "locations": [
+      {
+        "page": 4,
+        "heading": "Indore – Madhya Pradesh"
+      }
+    ],
+    "parser": "docling",
+    "enrichment": {
+      "summary": "ZX Bank has ATMs at three tech parks in Indore: Crystal IT Park, Super Corridor IT Park, and Scheme 54 Commercial IT Zone.",
+      "questions": [
+        "Where are the ZX Bank ATMs located in Indore?",
+        "What are the addresses of ZX Bank ATMs in Indore's tech parks?",
+        "Which tech parks in Indore have ZX Bank ATMs?"
+      ],
+      "keywords": [
+        "Crystal IT Park",
+        "Super Corridor IT Park",
+        "Scheme 54 Commercial IT Zone",
+        "Indore",
+        "Madhya Pradesh"
+      ],
+      "related_words": [
+        "IT hubs",
+        "business districts",
+        "commercial zones"
+      ],
+      "dropped_keywords": [],
+      "dropped_related_words": [
+        "tech parks"
+      ]
+    },
+    "missing": []
+  },
+  {
+    "id": "1bb544942d6fe0a7d76d35a8bb2a519d5aa9bcf4ee33d04a35e21d95b076535c_docling_16",
+    "text": "1. MP Nagar IT Park Zone-II, Maharana Pratap Nagar, Bhopal, Madhya Pradesh 462011\n2. 2. Mandideep Tech Park Mandideep Industrial Area, Bhopal, Madhya Pradesh 462046\n3. IT Park Ayodhya Bypass Near Ayodhya Bypass, Bhopal, Madhya Pradesh 462041",
+    "path": "ZX Bank – ATM Locations at Tech Parks in Major Indian Cities > Bhopal – Madhya Pradesh",
+    "doc_key": [
+      "atm locations at tech parks in major indian cities"
+    ],
+    "company": "ZX Bank",
+    "format": "pdf",
+    "locations": [
+      {
+        "page": 4,
+        "heading": "Bhopal – Madhya Pradesh"
+      }
+    ],
+    "parser": "docling",
+    "enrichment": {
+      "summary": "ZX Bank has ATMs in three tech parks in Bhopal, Madhya Pradesh: MP Nagar IT Park, Mandideep Tech Park, and IT Park Ayodhya Bypass.",
+      "questions": [
+        "Where are the ZX Bank ATMs located in Bhopal?",
+        "What are the addresses of ZX Bank ATMs in Bhopal's tech parks?",
+        "Which tech parks in Bhopal have ZX Bank ATMs?"
+      ],
+      "keywords": [
+        "MP Nagar IT Park Zone-II",
+        "Mandideep Tech Park",
+        "IT Park Ayodhya Bypass",
+        "Bhopal",
+        "Madhya Pradesh"
+      ],
+      "related_words": [
+        "technology parks",
+        "industrial estates",
+        "information technology parks",
+        "business parks"
+      ],
+      "dropped_keywords": [],
+      "dropped_related_words": []
+    },
+    "missing": []
+  },
+  {
+    "id": "1bb544942d6fe0a7d76d35a8bb2a519d5aa9bcf4ee33d04a35e21d95b076535c_docling_17",
+    "text": "1. Rushikonda IT SEZ Hill No. 3, Madhurawada, Visakhapatnam, Andhra Pradesh 530048\n2. 2. Cyber Valley IT Park Kapuluppada, Visakhapatnam, Andhra Pradesh 531163\n3. 3. Vizag Tech Hub Resapuvanipalem, Visakhapatnam, Andhra Pradesh 530013",
+    "path": "ZX Bank – ATM Locations at Tech Parks in Major Indian Cities > Visakhapatnam – Andhra Pradesh",
+    "doc_key": [
+      "atm locations at tech parks in major indian cities"
+    ],
+    "company": "ZX Bank",
+    "format": "pdf",
+    "locations": [
+      {
+        "page": 5,
+        "heading": "Visakhapatnam – Andhra Pradesh"
+      }
+    ],
+    "parser": "docling",
+    "enrichment": {
+      "summary": "ZX Bank has ATMs located in three tech parks in Visakhapatnam, Andhra Pradesh: Rushikonda IT SEZ, Cyber Valley IT Park, and Vizag Tech Hub.",
+      "questions": [
+        "Where are the ZX Bank ATMs located in Visakhapatnam?",
+        "What are the addresses of ZX Bank ATMs in Visakhapatnam tech parks?",
+        "Which tech parks in Visakhapatnam have ZX Bank ATMs?"
+      ],
+      "keywords": [
+        "Rushikonda IT SEZ",
+        "Cyber Valley IT Park",
+        "Vizag Tech Hub",
+        "Visakhapatnam",
+        "Andhra Pradesh"
+      ],
+      "related_words": [
+        "technology parks",
+        "IT zones",
+        "high-tech districts",
+        "cyber parks",
+        "tech hubs"
+      ],
+      "dropped_keywords": [],
+      "dropped_related_words": []
+    },
+    "missing": []
+  },
+  {
+    "id": "1bb544942d6fe0a7d76d35a8bb2a519d5aa9bcf4ee33d04a35e21d95b076535c_docling_18",
+    "text": "1. Biscomaun Bhawan IT Park West Gandhi Maidan, Patna, Bihar 800001\n2. 2. Software Technology Park of India (STPI) Near Bailey Road, Walmi Complex, Patna, Bihar 801505\n3. 3. Patliputra Industrial Park Patliputra Industrial Area, Patna, Bihar 800013",
+    "path": "ZX Bank – ATM Locations at Tech Parks in Major Indian Cities > Patna – Bihar",
+    "doc_key": [
+      "atm locations at tech parks in major indian cities"
+    ],
+    "company": "ZX Bank",
+    "format": "pdf",
+    "locations": [
+      {
+        "page": 5,
+        "heading": "Patna – Bihar"
+      }
+    ],
+    "parser": "docling",
+    "enrichment": {
+      "summary": "ZX Bank has three ATM locations in Patna, Bihar: Biscomaun Bhawan IT Park, Software Technology Park of India, and Patliputra Industrial Park.",
+      "questions": [
+        "Where are the ZX Bank ATMs located in Patna, Bihar?",
+        "What are the addresses of the ZX Bank ATMs in Patna?",
+        "Which tech parks in Patna have ZX Bank ATMs?"
+      ],
+      "keywords": [
+        "Biscomaun Bhawan IT Park",
+        "Software Technology Park of India (STPI)",
+        "Patliputra Industrial Park",
+        "Patna",
+        "Bihar"
+      ],
+      "related_words": [
+        "IT hubs",
+        "industrial estates",
+        "business parks",
+        "technology parks",
+        "industrial zones"
+      ],
+      "dropped_keywords": [],
+      "dropped_related_words": [
+        "tech parks"
+      ]
+    },
+    "missing": []
+  },
+  {
+    "id": "1bb544942d6fe0a7d76d35a8bb2a519d5aa9bcf4ee33d04a35e21d95b076535c_docling_19",
+    "text": "1. 1. Crystal IT Park Ajwa Road, Vadodara, Gujarat 390019\n2. 2. iPlex IT Park GIDC, Manjusar, Savli, Vadodara, Gujarat 391775\n3. 3. Notus IT Park Race Course Road, Vadodara, Gujarat 390007",
+    "path": "ZX Bank – ATM Locations at Tech Parks in Major Indian Cities > Vadodara (Baroda) – Gujarat",
+    "doc_key": [
+      "atm locations at tech parks in major indian cities"
+    ],
+    "company": "ZX Bank",
+    "format": "pdf",
+    "locations": [
+      {
+        "page": 5,
+        "heading": "Vadodara (Baroda) – Gujarat"
+      }
+    ],
+    "parser": "docling",
+    "enrichment": {
+      "summary": "ZX Bank has ATMs located in three IT parks in Vadodara, Gujarat: Crystal IT Park, iPlex IT Park, and Notus IT Park.",
+      "questions": [
+        "Where are the ZX Bank ATMs located in Vadodara?",
+        "What are the addresses of ZX Bank ATMs in Vadodara's IT parks?",
+        "Which IT parks in Vadodara have ZX Bank ATMs?"
+      ],
+      "keywords": [
+        "Crystal IT Park",
+        "iPlex IT Park",
+        "Notus IT Park",
+        "Vadodara",
+        "Gujarat"
+      ],
+      "related_words": [
+        "technology parks",
+        "IT hubs",
+        "business parks",
+        "industrial estates",
+        "technoparks"
+      ],
+      "dropped_keywords": [],
+      "dropped_related_words": []
+    },
+    "missing": []
+  },
+  {
+    "id": "1bb544942d6fe0a7d76d35a8bb2a519d5aa9bcf4ee33d04a35e21d95b076535c_docling_20",
+    "text": "1. 1. Ferozepur Road IT Park Ferozepur Road, Ludhiana, Punjab 141001\n2. 2. DLF Industrial Park GT Road, Ludhiana, Punjab 141003\n3. 3. IT Park Chandigarh Road Chandigarh Road, Ludhiana, Punjab 141123",
+    "path": "ZX Bank – ATM Locations at Tech Parks in Major Indian Cities > Ludhiana – Punjab",
+    "doc_key": [
+      "atm locations at tech parks in major indian cities"
+    ],
+    "company": "ZX Bank",
+    "format": "pdf",
+    "locations": [
+      {
+        "page": 5,
+        "heading": "Ludhiana – Punjab"
+      }
+    ],
+    "parser": "docling",
+    "enrichment": {
+      "summary": "ZX Bank has three ATM locations in Ludhiana, Punjab: Ferozepur Road IT Park, DLF Industrial Park, and IT Park on Chandigarh Road.",
+      "questions": [
+        "Where are the ZX Bank ATMs located in Ludhiana, Punjab?",
+        "What are the addresses of ZX Bank ATMs in Ludhiana?",
+        "Which tech parks in Ludhiana have ZX Bank ATMs?"
+      ],
+      "keywords": [
+        "Ferozepur Road IT Park",
+        "DLF Industrial Park",
+        "IT Park Chandigarh Road",
+        "Ludhiana",
+        "Punjab"
+      ],
+      "related_words": [
+        "industrial estates",
+        "business parks",
+        "IT hubs"
+      ],
+      "dropped_keywords": [],
+      "dropped_related_words": [
+        "tech parks"
+      ]
+    },
+    "missing": []
+  },
+  {
+    "id": "1bb544942d6fe0a7d76d35a8bb2a519d5aa9bcf4ee33d04a35e21d95b076535c_docling_21",
+    "text": "1. TIDEL Park Coimbatore Civil Aerodrome Post, Peelamedu, Coimbatore, Tamil Nadu 641014\n2. 2. SPC Tech Park Avinashi Road, Peelamedu, Coimbatore, Tamil Nadu 641004\n3. KCT Tech Park Thudiyalur Road, Saravanampatti, Coimbatore, Tamil Nadu 641035\nNote: Addresses provided are based on major established tech/commercial parks in each city.",
+    "path": "ZX Bank – ATM Locations at Tech Parks in Major Indian Cities > Coimbatore – Tamil Nadu",
+    "doc_key": [
+      "atm locations at tech parks in major indian cities"
+    ],
+    "company": "ZX Bank",
+    "format": "pdf",
+    "locations": [
+      {
+        "page": 6,
+        "heading": "Coimbatore – Tamil Nadu"
+      },
+      {
+        "page": 6,
+        "heading": "Coimbatore – Tamil Nadu"
+      }
+    ],
+    "parser": "docling",
+    "enrichment": {
+      "summary": "ZX Bank ATMs are located in TIDEL Park, SPC Tech Park, and KCT Tech Park in Coimbatore, Tamil Nadu.",
+      "questions": [
+        "Where are the ZX Bank ATMs located in Coimbatore?",
+        "What are the addresses of ZX Bank ATMs in Coimbatore's tech parks?",
+        "Which tech parks in Coimbatore have ZX Bank ATMs?"
+      ],
+      "keywords": [
+        "TIDEL Park",
+        "SPC Tech Park",
+        "KCT Tech Park",
+        "Coimbatore",
+        "Tamil Nadu"
+      ],
+      "related_words": [
+        "business parks",
+        "industrial estates",
+        "technoparks",
+        "commercial zones"
+      ],
+      "dropped_keywords": [],
+      "dropped_related_words": []
+    },
+    "missing": []
+  }
+]
