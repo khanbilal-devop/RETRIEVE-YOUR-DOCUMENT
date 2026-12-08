@@ -1,0 +1,193 @@
+{
+ "k": 5,
+ "questions": 100,
+ "checks": {
+  "round 1, same label twice": "92 of 92",
+  "round 2, same label twice": "98 of 98",
+  "anchors called relevant in round 1, same in round 2": "93 of 97",
+  "anchors called not relevant in round 1, same in round 2": "103 of 103",
+  "authors' chunks judged": 794,
+  "relevant by GPT-4.1": 364,
+  "relevant by our judge": 236,
+  "authors, normal chunks, copies in the top 5": 0,
+  "authors, fewer-token chunks, copies in the top 5": 203
+ },
+ "table": {
+  "authors, normal chunks": {
+   "recall": 0.882,
+   "precision": 0.264,
+   "mrr": 0.809,
+   "ndcg": 0.847,
+   "useful": 96
+  },
+  "authors, fewer-token chunks": {
+   "recall": 0.74,
+   "precision": 0.212,
+   "mrr": 0.728,
+   "ndcg": 0.744,
+   "useful": 83
+  },
+  "ours, plain": {
+   "recall": 0.568,
+   "precision": 0.154,
+   "mrr": 0.48,
+   "ndcg": 0.521,
+   "useful": 64
+  },
+  "ours, with path": {
+   "recall": 0.883,
+   "precision": 0.274,
+   "mrr": 0.811,
+   "ndcg": 0.845,
+   "useful": 95
+  },
+  "ours, enriched (reranked)": {
+   "recall": 0.878,
+   "precision": 0.272,
+   "mrr": 0.841,
+   "ndcg": 0.863,
+   "useful": 94
+  },
+  "ours, enriched + company filter": {
+   "recall": 0.868,
+   "precision": 0.27,
+   "mrr": 0.831,
+   "ndcg": 0.853,
+   "useful": 93
+  }
+ },
+ "differences": {
+  "ours, with path  minus  ours, plain": {
+   "recall": {
+    "mean": 0.315,
+    "low": 0.228,
+    "high": 0.403
+   },
+   "precision": {
+    "mean": 0.12,
+    "low": 0.09,
+    "high": 0.154
+   },
+   "mrr": {
+    "mean": 0.332,
+    "low": 0.244,
+    "high": 0.418
+   },
+   "ndcg": {
+    "mean": 0.325,
+    "low": 0.244,
+    "high": 0.41
+   }
+  },
+  "ours, enriched (reranked)  minus  ours, with path": {
+   "recall": {
+    "mean": -0.005,
+    "low": -0.055,
+    "high": 0.045
+   },
+   "precision": {
+    "mean": -0.002,
+    "low": -0.024,
+    "high": 0.02
+   },
+   "mrr": {
+    "mean": 0.03,
+    "low": -0.035,
+    "high": 0.093
+   },
+   "ndcg": {
+    "mean": 0.017,
+    "low": -0.037,
+    "high": 0.068
+   }
+  },
+  "ours, with path  minus  authors, normal chunks": {
+   "recall": {
+    "mean": 0.002,
+    "low": -0.04,
+    "high": 0.045
+   },
+   "precision": {
+    "mean": 0.01,
+    "low": -0.022,
+    "high": 0.042
+   },
+   "mrr": {
+    "mean": 0.002,
+    "low": -0.06,
+    "high": 0.065
+   },
+   "ndcg": {
+    "mean": -0.001,
+    "low": -0.052,
+    "high": 0.051
+   }
+  },
+  "ours, enriched (reranked)  minus  authors, normal chunks": {
+   "recall": {
+    "mean": -0.003,
+    "low": -0.058,
+    "high": 0.055
+   },
+   "precision": {
+    "mean": 0.008,
+    "low": -0.028,
+    "high": 0.046
+   },
+   "mrr": {
+    "mean": 0.032,
+    "low": -0.04,
+    "high": 0.105
+   },
+   "ndcg": {
+    "mean": 0.016,
+    "low": -0.044,
+    "high": 0.075
+   }
+  },
+  "ours, with path  minus  authors, fewer-token chunks": {
+   "recall": {
+    "mean": 0.143,
+    "low": 0.077,
+    "high": 0.213
+   },
+   "precision": {
+    "mean": 0.062,
+    "low": 0.036,
+    "high": 0.092
+   },
+   "mrr": {
+    "mean": 0.083,
+    "low": 0.002,
+    "high": 0.177
+   },
+   "ndcg": {
+    "mean": 0.101,
+    "low": 0.027,
+    "high": 0.178
+   }
+  },
+  "ours, enriched (reranked)  minus  authors, fewer-token chunks": {
+   "recall": {
+    "mean": 0.138,
+    "low": 0.06,
+    "high": 0.22
+   },
+   "precision": {
+    "mean": 0.06,
+    "low": 0.028,
+    "high": 0.094
+   },
+   "mrr": {
+    "mean": 0.113,
+    "low": 0.018,
+    "high": 0.211
+   },
+   "ndcg": {
+    "mean": 0.118,
+    "low": 0.033,
+    "high": 0.202
+   }
+  }
+ }
+}

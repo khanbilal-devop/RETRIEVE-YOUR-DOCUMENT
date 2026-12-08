@@ -1,0 +1,1478 @@
+JUDGE BATCH 3: 22 questions
+
+======================================================================
+QUESTION q0860: How can I contact the Velvera store in New Delhi?
+EXPECTED PASSAGES:
+  [P1] You can contact the Velvera City Centre Delhi store by calling 011-49300618. Alternatively, you can email Isha Rastogi at cp.delhi@velvera.com. The store is located at F-12, Connaught Place, New Delhi 110001, and operates daily from 10 AM to 8:30 PM.
+CHUNKS TO JUDGE (10):
+--- c1
+Path: Velvera Store Locations
+Text: - Store ID: VL-001 | Store Name: Velvera Experience Center | City: Bengaluru | State/UT: Karnataka | Address: 12 MG Road, Trinity Circle, Bengaluru 560001 | Contact Number: 080-46620013 | Opening Hours: 10 AM - 8 PM, Mon-Sun | Manager Name: Shreya Narayan | Email: mgroad.blr@velvera.com
+- Store ID: VL-002 | Store Name: Velvera Store Mumbai Central | City: Mumbai | State/UT: Maharashtra | Address: 401, Skyhigh Mall, Tardeo, Mumbai 400034 | Contact Number: 022-35012142 | Opening Hours: 10:30 AM - 9 PM, Daily | Manager Name: Pranav Shetty | Email: mum.central@velvera.com
+- Store ID: VL-003 | Store Name: Velvera Signature Hyderabad | City: Hyderabad | State/UT: Telangana | Address: Plot 15, Jubilee Hills, Road No. 36, Hyderabad 500033 | Contact Number: 040-78932216 | Opening Hours: 11 AM - 8 PM, Mon-Sun | Manager Name: Mehul Iyer | Email: jubilee.hyd@velvera.com
+- Store ID: VL-004 | Store Name: Velvera City Centre Delhi | City: New Delhi | State/UT: Delhi | Address: F-12, Connaught Place, New Delhi 110001 | Contact Number: 011-49300618 | Opening Hours: 10 AM - 8:30 PM, Daily | Manager Name: Isha Rastogi | Email: cp.delhi@velvera.com
+- Store ID: VL-005 | Store Name: Velvera Mall of Kochi | City: Kochi | State/UT: Kerala | Address: Unit 108, Lulu Mall, Edappally, Kochi 682024 | Contact Number: 0484-6729021 | Opening Hours: 10 AM - 9 PM, All Days | Manager Name: Thomas Mathew | Email: lulumall.kochi@velvera.com
+- Store ID: VL-006 | Store Name: Velvera Galaxy Ahmedabad | City: Ahmedabad | State/UT: Gujarat | Address: 3rd Floor, Galaxy Highstreet, Prahlad Nagar, Ahmedabad 380015 | Contact Number: 079-65500411 | Opening Hours: 11 AM - 8 PM, Mon-Sun | Manager Name: Vidhi Soni | Email: gal.ahmedabad@velvera.com
+- Store ID: VL-007 | Store Name: Velvera Salt Lake City | City: Kolkata | State/UT: West Bengal | Address: Plot 221, Sector V, Salt Lake City, Kolkata 700091 | Contact Number: 033-41290238 | Opening Hours: 10:30 AM - 8:30 PM, Daily | Manager Name: Rajdeep Banerjee | Email: slc.kolkata@velvera.com
+- Store ID: VL-008 | Store Name: Velvera GVK One | City: Hyderabad | State/UT: Telangana | Address: S-09, GVK One Mall, Road 1, Banjara Hills, Hyderabad 500034 | Contact Number: 040-67824681 | Opening Hours: 10:30 AM - 9 PM, Daily | Manager Name: Smriti Desai | Email: gvkone.hyd@velvera.com
+- Store ID: VL-009 | Store Name: Velvera Sector 29 | City: Gurugram | State/UT: Haryana | Address: Shop 19, Leisure Valley Road, Sector 29, Gurugram 122001 | Contact Number: 0124-4256701 | Opening Hours: 11 AM - 8 PM, Mon-Sun | Manager Name: Harshad Kapoor | Email: sector29.ggn@velvera.com
+- Store ID: VL-010 | Store Name: Velvera Trillium Chandigarh | City: Chandigarh | State/UT: Chandigarh | Address: Unit 2A, Trillium Mall, Industrial Area Phase 1, Chandigarh 160002 | Contact Number: 0172-2990345 | Opening Hours: 10 AM - 8 PM, Daily | Manager Name: Amanjeet Kaur | Email: trillium.chd@velvera.com
+--- c2
+Path: Velvera Authorized Service Centers
+Text: - Center ID: VC-0472 | Service Center Name: Akshara Tech Solutions | City: Pune | State/UT: Maharashtra | Address: B-82, Suyash Park, Baner, Pune 411045 | Contact Number: 020-45100899 | Certified Since: 2019 | Lead Technician: Manas Kulkarni | Email: akshara.pune@velvera.com | Facility Type: ISO 9001:2015 | Walk-in Wait Time: 18 min
+- Center ID: VC-0551 | Service Center Name: Spectra Service Hub | City: Lucknow | State/UT: Uttar Pradesh | Address: 4/489, Vishal Khand, Gomti Nagar, Lucknow 226010 | Contact Number: 0522-4031286 | Certified Since: 2020 | Lead Technician: Priya Tandon | Email: spectra.lko@velvera.com | Facility Type: ISO 9001:2015 | Walk-in Wait Time: 25 min
+- Center ID: VC-0168 | Service Center Name: South India Care Center | City: Chennai | State/UT: Tamil Nadu | Address: 17/3, Kodambakkam High Rd, Nungambakkam, Chennai 600034 | Contact Number: 044-26952101 | Certified Since: 2018 | Lead Technician: Arvind N | Email: sicc.chennai@velvera.com | Facility Type: ISO 9001:2015 | Walk-in Wait Time: 24 min
+- Center ID: VC-0799 | Service Center Name: NewEdge Service Solutions | City: Jaipur | State/UT: Rajasthan | Address: C-59, Malviya Industrial Area, Jaipur 302017 | Contact Number: 0141-2766732 | Certified Since: 2021 | Lead Technician: Shaan Mathur | Email: newedge.jpr@velvera.com | Facility Type: ISO 9001:2015 | Walk-in Wait Time: 16 min
+- Center ID: VC-0242 | Service Center Name: Velocity Mobile Care | City: Surat | State/UT: Gujarat | Address: G-102, VR Mall, Dumas Road, Surat 395007 | Contact Number: 0261-4021711 | Certified Since: 2020 | Lead Technician: Keval Dholakia | Email: velocity.surat@velvera.com | Facility Type: ISO 9001:2015 | Walk-in Wait Time: 29 min
+- Center ID: VC-0331 | Service Center Name: Aries Service Point | City: Indore | State/UT: Madhya Pradesh | Address: 89B, Greater Brijeshwari, Indore 452016 | Contact Number: 0731-2999225 | Certified Since: 2019 | Lead Technician: Rashmi Shukla | Email: aries.indore@velvera.com | Facility Type: ISO 9001:2015 | Walk-in Wait Time: 15 min
+- Center ID: VC-0672 | Service Center Name: Zenith Smart Services | City: Bhubaneshwar | State/UT: Odisha | Address: 64/7, Jaydev Vihar, Bhubaneshwar 751013 | Contact Number: 0674-3029346 | Certified Since: 2021 | Lead Technician: Subrat Mishra | Email: zenith.bbsr@velvera.com | Facility Type: ISO 9001:2015 | Walk-in Wait Time: 23 min
+- Center ID: VC-0603 | Service Center Name: Maxtron Device Care | City: Chandigarh | State/UT: Chandigarh | Address: Plot 41, Industrial Area Phase 2, Chandigarh 160002 | Contact Number: 0172-2995123 | Certified Since: 2019 | Lead Technician: Avneet Saini | Email: maxtron.chd@velvera.com | Facility Type: ISO 9001:2015 | Walk-in Wait Time: 19 min
+- Center ID: VC-0827 | Service Center Name: Riverstone Service Solutions | City: Kochi | State/UT: Kerala | Address: 54, Sarovaram BioPark, Kakkanad, Kochi 682037 | Contact Number: 0484-3560033 | Certified Since: 2022 | Lead Technician: Athira Sebastian | Email: riverstone.kochi@velvera.com | Facility Type: ISO 9001:2015 | Walk-in Wait Time: 22 min
+- Center ID: VC-0104 | Service Center Name: Nexus Authorised Support | City: Noida | State/UT: Uttar Pradesh | Address: D-22, Sector 10, Noida 201301 | Contact Number: 0120-6679014 | Certified Since: 2018 | Lead Technician: Parth Marwah | Email: nexus.noida@velvera.com | Facility Type: ISO 9001:2015 | Walk-in Wait Time: 28 min
+--- c3
+Path: Velvera Watch Series — Product Specification Document > Contact
+Text: For sales inquiries or after-sales support, please visit [company website] or call 1-800-VELVERA.
+--- c4
+Path: Availability & Purchase Options > 📞 Purchase Assistance
+Text: Need help choosing the right Velvera device?
+- Live Chat: 9 AM – 10 PM IST on Velvera.com (https://velvera.com)
+- Phone Support: 1800-123-VELVERA (toll-free)
+- WhatsApp: Message us at +91 91234 56789
+--- c5
+Path: Contact Information
+Text: Velvera — Technology, Refined. Life, Elevated.
+Crafted with precision. Powered by innovation. Designed for tomorrow.
+--- c6
+Path: Corporate Booking Plan — Customizability Documentation > Contact & Next Steps
+Text: To initiate a corporate booking or request a demonstration:
+- Corporate Sales Desk: corpbusiness@velvera.com
+- Phone (Business Support): +91-22-4800-7541
+- Dedicated Account Manager Assignment within 48 hours of inquiry receipt
+--- c7
+Path: Availability & Purchase Options > Where to Buy
+Text: - Official Website:
+  - Purchase directly from Velvera.com (https://Velvera.com) and enjoy exclusive online-only deals, custom configurations, and early access to new releases.
+- Retail Partners:
+  - Available across 2,500+ authorized stores in India including Croma, Reliance Digital, Vijay Sales, and select Apple Premium Resellers.
+- Flagship Experience Centers:
+  - Try before you buy at our premium showrooms in:
+  - Mumbai – Phoenix Palladium, Lower Parel
+  - Delhi – Select Citywalk, Saket
+  - Bangalore – UB City
+  - Chennai – Express Avenue
+  - Hyderabad – Jubilee Hills
+  - Pune – Phoenix Market City
+  - Kolkata – South City Mall
+- Express Delivery:
+  - Same-Day: Available in 45 major metro cities including Mumbai, Delhi, Bengaluru, and Hyderabad.
+  - Next-Day: Delivered in 120+ tier-2 and tier-3 cities with real-time tracking.
+--- c8
+Path: Velvera Audio Series — Product Specification Document > Contact Information
+Text: For more details, bulk orders, or technical support,  call: 1800-123-VELVERA
+--- c9
+Path: Contact Information > Business & Enterprise
+Text: - B2B & Partnerships: business@velvera.com (mailto:business@velvera.com)
+  - For distribution, retail, fleet device programs, and bulk purchase inquiries.
+--- c10
+Path: Contact Information > Customer Support
+Text: - Toll-Free Helpline: 1800-Velvera-1 (1800-8358372)
+  - Available Monday to Saturday, 9 AM – 9 PM IST
+- Technical Assistance: support@velvera.com (mailto:support@velvera.com)
+  - For queries related to setup, troubleshooting, warranty, and device updates.
+
+======================================================================
+QUESTION q0660: What is the process for ensuring the quality of Aventro Certified Pre-Owned Cars?
+EXPECTED PASSAGES:
+  [P1] When you choose a pre-owned car from Aventro Motors, you're not just buying a car, you're investing in peace of mind. Each Aventro Certified Pre-Owned vehicle undergoes an exhaustive **380+ Check Points Inspection** by our trained experts, ensuring you receive the best in safety, reliability, and comfort.
+  [P2] All Aventro Certified Pre-Owned Cars go through a rigorous inspection and reconditioning process at our state-of-the-art service centers. Our checklist covers every detail, including various categories like Engine & Transmission, Battery & Electrical Systems, Suspension & Brakes, and more.
+CHUNKS TO JUDGE (9):
+--- c1
+Path: Aventro Motors Pvt. Ltd. > Pre-Owned Certified Cars > Why Choose Aventro Certified Pre-Owned Cars?
+Text: When you choose a pre-owned car from Aventro Motors, you're not just buying a car, you're investing in peace of mind. Each Aventro Certified Pre-Owned vehicle undergoes an exhaustive 380+ Check Points Inspection by our trained experts, ensuring you receive the best in safety, reliability, and comfort.
+--- c2
+Path: Aventro Motors Pvt. Ltd. > Buy with Confidence
+Text: Find your dream pre-owned Aventro model — hatchback, sedan, SUV, electric, hybrid & more — with nationwide service support at over 20+ major cities.
+--- c3
+Path: Aventro Motors Pvt. Ltd. > Aventro 380+ Checkpoints: The Gold Standard in Assurance > 4. Exterior & Interior Body (70+ Checks)
+Text: - Paint and body surface integrity
+- Bumper, bonnet, roof, door panels
+- Grade of scratch/ dent (if any)
+- Side mirrors, door locks, wiper operation
+- Alloy wheels, tyre tread, spare tyre, jack
+- Windshield, window glasses, water ingress
+--- c4
+Path: Adjusting the Seat Positions in Aventro Motors Vehicles
+Text: Drive safe, drive smart with Aventro!
+--- c5
+Path: Best Ways to Use Your Car AC in All Seasons
+Text: For Aventro Motors Car Owners
+--- c6
+Path: Aventro Motors Pvt. Ltd. > Buy with Confidence > Contact Us
+Text: Aventro Motors Pvt. Ltd.
+Aventro Tower, Sector 18, Gurugram, Haryana 122018, India
+📞 +91 124 1234567
+✉️ info@aventromotors.com
+Aventro Certified Pre-Owned Cars — Inspected, Assured, Trusted.
+--- c7
+Path: Aventro Motors Pvt. Ltd. > Aventro 380+ Checkpoints: The Gold Standard in Assurance
+Text: All Aventro Certified Pre-Owned Cars go through a rigorous inspection and reconditioning process at our state-of-the-art service centers. Our checklist covers every detail, including:
+--- c8
+Path: Aventro Motors Pvt. Ltd. > All Aventro Certified Cars Come With:
+Text: - Comprehensive Multi-Point Inspection Report
+- 6-12 Months Warranty (options available)
+- 72-Point Refurbishment (minimum standard)
+- 100% Genuine Parts Guaranteed
+- Verified Service History
+- Hassle-Free Transfer and Documentation
+- Roadside Assistance Options
+- Finance & Insurance Assistance
+- Exclusive deals on Custom Accessories
+--- c9
+Path: Aventro Motors Pvt. Ltd. > Buy with Confidence
+Text: Visit our website or nearest Aventro dealership for current certified pre-owned inventory and ongoing offers.
+
+======================================================================
+QUESTION q0853: How do I enroll in the Velvera Plus plan?
+EXPECTED PASSAGES:
+  [P1] - **Eligible Devices**: All new Velvera smartphones, tablets, watches, and audio products purchased from authorized sales channels.
+- **Enrollment Window**: Within 120 days of original purchase date.
+- **Plan Transfer**: Coverage transfers automatically if device ownership changes via Velvera’s official transfer portal.
+- **Coverage Start**: Begins on the date of original device purchase.
+- **Proof of Purchase**: Required at time of service request.
+CHUNKS TO JUDGE (9):
+--- c1
+Path: Corporate Booking Plan — Customizability Documentation > Contact & Next Steps
+Text: For full schedule of plan benefits and options, log in to the Velvera Enterprise Portal (https://enterprise.velvera.com).
+--- c2
+Path: Velvera Plus — Extended Protection & Accidental Damage Plan > Eligibility & Enrollment
+Text: - Eligible Devices: All new Velvera smartphones, tablets, watches, and audio products purchased from authorized sales channels.
+- Enrollment Window: Within 120 days of original purchase date.
+- Plan Transfer: Coverage transfers automatically if device ownership changes via Velvera’s official transfer portal.
+- Coverage Start: Begins on the date of original device purchase.
+- Proof of Purchase: Required at time of service request.
+--- c3
+Path: Velvera Build Your Own Product Plan — Configure Your Custom Device > Example Customization Configurations > 4. Outdoor Endurance Set
+Text: - Attribute: Series | Configuration: Velvera Core Plus
+- Attribute: Model | Configuration: Velvera Core Plus 256GB
+- Attribute: Display | Configuration: 6.8" FHD+
+- Attribute: Processor | Configuration: Snapdragon 720G
+- Attribute: Storage / RAM | Configuration: 256GB / 8GB
+- Attribute: Camera System | Configuration: 50MP+12MP Dual
+- Attribute: Color | Configuration: Midnight Black
+- Attribute: Battery | Configuration: 6500mAh
+- Attribute: Special Features | Configuration: 65W Fast Charging, Extra Long Battery
+- Attribute: Operating System | Configuration: VelveraOS Lite
+- Attribute: Accessories | Configuration: Rugged Case, SuperSafe Battery, Wireless Dock
+- Attribute: Warranty | Configuration: 2 Years Extended
+- Attribute: Total Price (INR) | Configuration: ₹41,297 (Device + selected accessories)
+--- c4
+Path: Corporate Booking Plan — Customizability Documentation
+Text: Velvera Corporate Booking Plan — Scalable, Secure, Personalized.
+--- c5
+Path: Do's &  Don’ts — Velvera Usage Guide > DO's
+Text: - Register Your Product
+  - Register your Velvera device on the Velvera Care App (https://velvera.com/care-app) within 30 days to activate extended warranty benefits.
+- Use Certified Accessories
+  - Always use Velvera-certified chargers, cables, and cases to maintain optimal device performance and ensure safety.
+- Update Regularly
+  - Keep your device updated with the latest VelveraOS releases and security patches to benefit from new features and critical fixes.
+- Back Up Your Data
+  - Use Velvera Cloud or local backup options to safely store contacts, media, and documents.
+- Clean Responsibly
+  - Clean your device using microfiber cloths and non-abrasive cleaning agents. Ensure ports remain dry and lint-free.
+- Use Privacy Features
+  - Explore and customize your VelveraOS Privacy Dashboard for complete control over permissions and tracking.
+- Utilize Velvera Trade-in & Recycling
+  - When upgrading, recycle your old device through Velvera’s TakeBack+ program to earn green credits and reduce e-waste.
+- Contact Authorized Support
+  - Always reach out to Velvera-authorized service centers or customer support for diagnostics, repairs, or technical issues.
+--- c6
+Path: Velvera Plus — Extended Protection & Accidental Damage Plan > Velvera Plus Service Plan Benefits
+Text: - Coverage Area: Coverage Period | Standard Warranty: 1 Year | Velvera Plus Plan: Up to 3 Years
+- Coverage Area: Parts & Labor | Standard Warranty: Included | Velvera Plus Plan: Included
+- Coverage Area: Accidental Damage (Drops, Spills) | Standard Warranty: Not Covered | Velvera Plus Plan: Included (limits apply)
+- Coverage Area: Battery Replacement | Standard Warranty: 1 time/12 months | Velvera Plus Plan: Up to 2 times/plan
+- Coverage Area: Express Replacement Service | Standard Warranty: Not Included | Velvera Plus Plan: Included
+- Coverage Area: Free Shipping (Repairs) | Standard Warranty: Not Included | Velvera Plus Plan: Included (2/yr)
+- Coverage Area: 24x7 Priority Support | Standard Warranty: Not Included | Velvera Plus Plan: Included
+- Coverage Area: International Service Assistance | Standard Warranty: Not Included | Velvera Plus Plan: Included
+--- c7
+Path: Velvera Plus — Extended Protection & Accidental Damage Plan > Contact Velvera Plus
+Text: Full plan terms, exclusions, and privacy practices available at velvera.com/plus
+--- c8
+Path: Velvera Plus — Extended Protection & Accidental Damage Plan > Contact Velvera Plus
+Text: - Coverage Queries & Claims: plus.support@velvera.com
+- Sales & Enrollment: plus@velvera.com
+- Live Chat: Velvera.com/support
+--- c9
+Path: Velvera Plus — Extended Protection & Accidental Damage Plan
+Text: Velvera Plus is our premium, optional paid service plan designed to safeguard your Velvera product investment. Extend your warranty, gain accidental damage protection, and experience prioritized support—ensuring peace of mind and seamless service, year after year.
+
+======================================================================
+QUESTION q0571: What are the available fuel types for the Aventro Pulse Hatchback?
+EXPECTED PASSAGES:
+  [P1] Aventro Pulse Hatchback is available in Petrol, Diesel, Electric, and Hybrid options.
+CHUNKS TO JUDGE (11):
+--- c1
+Path: Aventro Pulse Hatchback > Why Pulse?
+Text: - Eco-Friendly options: Choose from Petrol, Diesel, Electric, or Hybrid
+- Safety tech: ADAS Level 1/2 on higher trims
+- Premium features: Segment-leading infotainment and comfort in ZX
+--- c2
+Path: Aventro Pulse Hatchback > Feature Highlights > ZX Variant (From ZX for All Fuel Types)
+Text: - 11-inch Infotainment System with Harman Premium Audio
+- ADAS Level 2 (adds Adaptive Cruise, Lane Keep Assist, Traffic Sign Recognition)
+- 360-Degree Surround View Camera
+- Leather Upholstery
+- Alloy Wheels
+- Wireless Smartphone Connectivity
+--- c3
+Path: Aventro Motors Pvt. Ltd. > Aventro Car Models – Variants & Pricing > 8. Pulse (Hatchback)
+Text: - Variant: Petrol | Trim: Base | Price (Lakh): 5.5
+- Variant: Petrol | Trim: X | Price (Lakh): 6.0
+- Variant: Petrol | Trim: ZX | Price (Lakh): 6.5
+- Variant: Diesel | Trim: Base | Price (Lakh): 7.5
+- Variant: Diesel | Trim: X | Price (Lakh): 8.0
+- Variant: Diesel | Trim: ZX | Price (Lakh): 8.5
+- Variant: Electric | Trim: Base | Price (Lakh): 12.5
+- Variant: Electric | Trim: X | Price (Lakh): 13.0
+- Variant: Electric | Trim: ZX | Price (Lakh): 13.5
+- Variant: Hybrid | Trim: Base | Price (Lakh): 9.0
+- Variant: Hybrid | Trim: X | Price (Lakh): 9.5
+- Variant: Hybrid | Trim: ZX | Price (Lakh): 10.0
+--- c4
+Path: Aventro Pulse Hatchback
+Text: Your City Drive, Accelerated With Aventro Pulse!
+--- c5
+Path: Aventro Motors Pvt. Ltd. > Bolt Sedan
+Text: Aventro Bolt Sedan is a premium mid-size sedan from Aventro Motors, designed for comfort, performance, and innovation. It is available in four fuel types—Petrol, Diesel, Electric, and Hybrid—each offered in three trims: Base, X, and ZX.
+--- c6
+Path: Aventro Motors Pvt. Ltd. > Aventro Car Models – Variants & Pricing
+Text: Aventro Motors offers a wide range of 20 models, each available in multiple variants (Petrol, Diesel, Electric, Hybrid) and trims (Base, X, ZX).
+--- c7
+Path: Aventro Pulse Hatchback > Variant & Price List
+Text: - Variant: Pulse Petrol | Fuel Type: Petrol | Trim: Base | Price (Lakh): 5.5 | Key Features: 7" Touchscreen, 2 Airbags, Manual AC, Rear Parking Sensors
+- Variant: Pulse Petrol | Fuel Type: Petrol | Trim: X | Price (Lakh): 6.0 | Key Features: 11" Infotainment, ADAS L1, Reverse Camera, Auto AC
+- Variant: Pulse Petrol | Fuel Type: Petrol | Trim: ZX | Price (Lakh): 6.5 | Key Features: 11" Harman System, 360° Camera, ADAS L2, Leather Seats, Alloys
+- Variant: Pulse Diesel | Fuel Type: Diesel | Trim: Base | Price (Lakh): 7.5 | Key Features: 7" Touchscreen, 2 Airbags, Manual AC, Rear Sensors
+- Variant: Pulse Diesel | Fuel Type: Diesel | Trim: X | Price (Lakh): 8.0 | Key Features: 11" Infotainment, ADAS L1, Reverse Camera
+- Variant: Pulse Diesel | Fuel Type: Diesel | Trim: ZX | Price (Lakh): 8.5 | Key Features: 11" Harman System, 360° Camera, ADAS L2, Leather Seats
+- Variant: Pulse Electric | Fuel Type: Electric | Trim: Base | Price (Lakh): 12.5 | Key Features: 7" Touchscreen, Fast Charging Port
+- Variant: Pulse Electric | Fuel Type: Electric | Trim: X | Price (Lakh): 13.0 | Key Features: 11" Infotainment, ADAS L1, Fast Charging, Hill Start Assist
+- Variant: Pulse Electric | Fuel Type: Electric | Trim: ZX | Price (Lakh): 13.5 | Key Features: 11" Harman System, 360° Camera, ADAS L2, Leather Seats
+- Variant: Pulse Hybrid | Fuel Type: Hybrid | Trim: Base | Price (Lakh): 9.0 | Key Features: 7" Touchscreen, Manual AC, Dual Airbags
+- Variant: Pulse Hybrid | Fuel Type: Hybrid | Trim: X | Price (Lakh): 9.5 | Key Features: 11" Infotainment, ADAS L1, Auto AC
+- Variant: Pulse Hybrid | Fuel Type: Hybrid | Trim: ZX | Price (Lakh): 10.0 | Key Features: 11" Harman System, 360° Camera, ADAS L2, Leather Seats
+--- c8
+Path: Aventro Pulse Hatchback > Key Specifications
+Text: - Body Type: Hatchback
+- Seating Capacity: 5
+- Boot Space: 270L (approx.)
+- Safety Features: Dual airbags, ABS with EBD, Reverse Parking Sensors (on all variants)
+- Infotainment: Upto 11-inch touchscreen (on X & ZX)
+- Advanced Driver Assistance: ADAS from X variant onwards
+- Available in: Petrol, Diesel, Electric, Hybrid
+--- c9
+Path: Aventro Pulse Hatchback > Overview
+Text: Aventro Pulse Hatchback is the perfect blend of peppy performance, efficiency, and feature-rich technology, making it an ideal city companion. With striking looks and a youthful personality, Pulse is as versatile as your everyday needs.
+--- c10
+Path: Aventro Spark Hatchback > Variants & Pricing
+Text: - Variant: Base | Fuel Type: Petrol | Price (Lakh, Ex-Showroom): 4.9 | Major Features: Standard Infotainment, Manual AC, Dual Airbags, Central Locking
+- Variant: X | Fuel Type: Petrol | Price (Lakh, Ex-Showroom): 5.4 | Major Features: 11-inch Infotainment, ADAS Level 1, Automatic Climate, Alloy Wheels, Reverse Parking Camera
+- Variant: ZX | Fuel Type: Petrol | Price (Lakh, Ex-Showroom): 5.9 | Major Features: 11-inch Infotainment, Harman System, 360° Camera, ADAS Level 2, Leather Seats, LED Lights
+- Variant: Base | Fuel Type: Diesel | Price (Lakh, Ex-Showroom): 6.9 | Major Features: Standard Infotainment, Manual AC, Dual Airbags, Central Locking
+- Variant: X | Fuel Type: Diesel | Price (Lakh, Ex-Showroom): 7.4 | Major Features: 11-inch Infotainment, ADAS Level 1, Automatic Climate, Alloy Wheels, Reverse Parking Camera
+- Variant: ZX | Fuel Type: Diesel | Price (Lakh, Ex-Showroom): 7.9 | Major Features: 11-inch Infotainment, Harman System, 360° Camera, ADAS Level 2, Leather Seats, LED Lights
+- Variant: Base | Fuel Type: Electric | Price (Lakh, Ex-Showroom): 11.9 | Major Features: Standard Infotainment, E-ABS, Regenerative Brakes, Dual Airbags
+- Variant: X | Fuel Type: Electric | Price (Lakh, Ex-Showroom): 12.4 | Major Features: 11-inch Infotainment, ADAS Level 1, Automatic Climate, Alloy Wheels, Fast Charging
+- Variant: ZX | Fuel Type: Electric | Price (Lakh, Ex-Showroom): 12.9 | Major Features: 11-inch Infotainment, Harman System, 360° Camera, ADAS Level 2, Leather Seats, Fast Charging, LED Lights
+- Variant: Base | Fuel Type: Hybrid | Price (Lakh, Ex-Showroom): 8.4 | Major Features: Standard Infotainment, Dual Airbags, Central Locking
+- Variant: X | Fuel Type: Hybrid | Price (Lakh, Ex-Showroom): 8.9 | Major Features: 11-inch Infotainment, ADAS Level 1, Automatic Climate, Alloy Wheels
+- Variant: ZX | Fuel Type: Hybrid | Price (Lakh, Ex-Showroom): 9.4 | Major Features: 11-inch Infotainment, Harman System, 360° Camera, ADAS Level 2, Leather Seats, LED Lights
+--- c11
+Path: Aventro Motors Pvt. Ltd. > Available Variants & Prices
+Text: - Fuel Type: Petrol | Trim: Base | Notable Features: Touchscreen infotainment, ABS, Airbags, Fabric seats | Ex-Showroom Price (Lakh ₹): 8.2
+- Fuel Type: Petrol | Trim: X | Notable Features: 11-inch Infotainment, ADAS Level 1, Enhanced Styling, Fabric seats | Ex-Showroom Price (Lakh ₹): 8.7
+- Fuel Type: Petrol | Trim: ZX | Notable Features: 360° Camera, 11-inch Infotainment, Harmon Audio, ADAS Level 2, Leather seats, Sunroof | Ex-Showroom Price (Lakh ₹): 9.2
+- Fuel Type: Diesel | Trim: Base | Notable Features: Same as Petrol Base, Diesel engine | Ex-Showroom Price (Lakh ₹): 10.2
+- Fuel Type: Diesel | Trim: X | Notable Features: Same as Petrol X, Diesel engine | Ex-Showroom Price (Lakh ₹): 10.7
+- Fuel Type: Diesel | Trim: ZX | Notable Features: Same as Petrol ZX, Diesel engine | Ex-Showroom Price (Lakh ₹): 11.2
+- Fuel Type: Electric | Trim: Base | Notable Features: Standard features, EV powertrain, Fast charging support | Ex-Showroom Price (Lakh ₹): 15.2
+- Fuel Type: Electric | Trim: X | Notable Features: 11-inch Infotainment, ADAS Level 1, EV powertrain | Ex-Showroom Price (Lakh ₹): 15.7
+- Fuel Type: Electric | Trim: ZX | Notable Features: All ZX features, Electric powertrain, Fast charging, Harmon audio | Ex-Showroom Price (Lakh ₹): 16.2
+- Fuel Type: Hybrid | Trim: Base | Notable Features: Standard features, Hybrid tech, high efficiency | Ex-Showroom Price (Lakh ₹): 11.7
+- Fuel Type: Hybrid | Trim: X | Notable Features: 11-inch Infotainment, ADAS Level 1, Hybrid tech | Ex-Showroom Price (Lakh ₹): 12.2
+- Fuel Type: Hybrid | Trim: ZX | Notable Features: All ZX features, Hybrid tech, Harmon audio | Ex-Showroom Price (Lakh ₹): 12.7
+
+======================================================================
+QUESTION q0456: Why might Cendara University emphasize diversity and inclusion?
+EXPECTED PASSAGES:
+  [P1] Diversity is integral to our academic mission.
+  [P2] The Mosaic Initiative advances equity for underrepresented groups in faculty and student recruitment.
+  [P3] Monthly “Voices Forum” discussions and annual Diversity Symposium.
+CHUNKS TO JUDGE (7):
+--- c1
+Path: Cendara University Student Handbook > Diversity & Inclusion
+Text: Cendara University is committed to building a welcoming and equitable community. The Office of Diversity, Equity, & Inclusion (ODEI) leads campus-wide efforts in:
+- Bias incident reporting and response
+- Support for affinity groups (LGBTQ+, cultural groups, first-generation students)
+- Workshops on cultural competence and allyship
+- Scholarships and mentoring for underrepresented students
+--- c2
+Path: Cendara University Employee Handbook > Company Culture
+Text: Thank you for being a part of Cendara University’s vibrant academic community!
+--- c3
+Path: Cendara University Diversity and Inclusion Statement > Message from the President
+Text: “At Cendara University, diversity and inclusion are not supplementary—they are central to our mission. We celebrate the vibrancy that difference brings and hold ourselves accountable for creating the conditions in which every student, faculty member, and staff colleague may flourish. Our progress is ongoing, and our commitment, unwavering.”
+— President Marisol Ortega
+--- c4
+Path: Cendara University Alumni Directory
+Text: Building Connections. Celebrating Success. Enhancing Cendara Pride.
+--- c5
+Path: Cendara University Diversity and Inclusion Statement > Commitment to Equity
+Text: Cendara University is steadfast in its dedication to nurturing an academic community where equity, access, and belonging are woven into the fabric of campus life. Our commitment goes beyond compliance; it is an enduring pledge to champion fairness, confront barriers to opportunity, and assure that every community member is empowered to thrive.
+--- c6
+Path: Cendara University Diversity and Inclusion Statement > Inclusive Campus Culture Initiatives
+Text: Cendara University believes that true inclusion is a collective endeavor requiring intention, creativity, and accountability. Our comprehensive strategy includes:
+--- c7
+Path: Cendara University Diversity and Inclusion Statement > Commitment to Equity
+Text: From its inception, Cendara University has viewed diversity as integral to academic excellence and institutional vitality. The adoption of the Inclusivity Pact in 1985 solidified our role as a leader among regional universities in fostering equity. The Pact mandates ongoing evaluation and action in the following areas:
+- Equitable recruitment, retention, and advancement of students, faculty, and staff from underrepresented groups.
+- Active identification and removal of institutional barriers.
+- Comprehensive support systems to enable personal and academic achievement for all.
+- Transparent and inclusive policy development that reflects a range of perspectives.
+
+======================================================================
+QUESTION q0512: Is cruise control available in all variants of the Aventro Edge Sedan?
+EXPECTED PASSAGES:
+  [P1] Yes, cruise control is listed as a feature in the Aventro Edge Sedan. The detailed list of features includes cruise control, which suggests its availability across all variants.
+CHUNKS TO JUDGE (12):
+--- c1
+Path: Aventro Edge Sedan > Available Engine Options
+Text: - Petrol: 1.5L Turbo, 120 HP
+- Diesel: 1.6L Turbo, 115 HP
+- Electric: 55kWh Battery, 380 km ARAI Range*
+- Hybrid: 1.5L Petrol + 48V Mild Hybrid System
+--- c2
+Path: Aventro Edge Sedan > Variant Key Feature Highlights > Edge ZX Model
+Text: - 360-degree Camera
+- 11-inch Touchscreen Infotainment with Harman Premium Audio
+- ADAS Level 2 (Advanced: Adaptive Cruise, Lane Change Assist, Traffic Sign Recognition)
+- Leather Seats
+- Ambient Interior Lighting
+--- c3
+Path: Adjusting the Seat Positions in Aventro Motors Vehicles
+Text: Drive safe, drive smart with Aventro!
+--- c4
+Path: Aventro Edge Sedan > Variants & Pricing
+Text: - Variant: Edge Sedan Petrol Base | Engine Type: Petrol | Price (Lakh ₹): 9.8 | Key Features: 8-inch Infotainment, ABS, Dual Airbags, LED DRL
+- Variant: Edge Sedan Petrol X | Engine Type: Petrol | Price (Lakh ₹): 10.3 | Key Features: 11-inch Infotainment System, ADAS Level 1, Rear Camera, Wireless Charging
+- Variant: Edge Sedan Petrol ZX | Engine Type: Petrol | Price (Lakh ₹): 10.8 | Key Features: 360 Camera, 11-inch Infotainment (Harman Audio), ADAS Level 2, Leather Seats, Premium Alloys, Ambient Lighting
+- Variant: Edge Sedan Diesel Base | Engine Type: Diesel | Price (Lakh ₹): 13.8 | Key Features: (Features as per Petrol Base)
+- Variant: Edge Sedan Diesel X | Engine Type: Diesel | Price (Lakh ₹): 14.3 | Key Features: (Features as per Petrol X)
+- Variant: Edge Sedan Diesel ZX | Engine Type: Diesel | Price (Lakh ₹): 14.8 | Key Features: (Features as per Petrol ZX)
+- Variant: Edge Sedan Electric Base | Engine Type: Electric | Price (Lakh ₹): 16.8 | Key Features: (Features as per Petrol Base, Fast Charging Support, EV Range 380km*)
+- Variant: Edge Sedan Electric X | Engine Type: Electric | Price (Lakh ₹): 17.3 | Key Features: (Features as per Petrol X, Fast Charging Support)
+- Variant: Edge Sedan Electric ZX | Engine Type: Electric | Price (Lakh ₹): 17.8 | Key Features: (Features as per Petrol ZX, Fast Charging Support)
+- Variant: Edge Sedan Hybrid Base | Engine Type: Hybrid | Price (Lakh ₹): 13.3 | Key Features: (Features as per Petrol Base)
+- Variant: Edge Sedan Hybrid X | Engine Type: Hybrid | Price (Lakh ₹): 13.8 | Key Features: (Features as per Petrol X)
+- Variant: Edge Sedan Hybrid ZX | Engine Type: Hybrid | Price (Lakh ₹): 14.3 | Key Features: (Features as per Petrol ZX)
+--- c5
+Path: Traction Control > Traction Control in Aventro Motors Cars
+Text: Most modern vehicles, including Aventro Motors models across Hatchback, Sedan, and SUV variants, are equipped with traction control as standard or optional, especially in ZX or higher trim levels. This is part of Aventro's commitment to vehicle safety and performance under varied driving conditions.
+--- c6
+Path: Aventro Motors Pvt. Ltd. > Buy with Confidence
+Text: Find your dream pre-owned Aventro model — hatchback, sedan, SUV, electric, hybrid & more — with nationwide service support at over 20+ major cities.
+--- c7
+Path: Aventro Edge Sedan > Features
+Text: - LED DRLs & Headlamps
+- Projector headlamps (from X variant upwards)
+- Cruise Control
+- Wireless Charging (from X variant)
+- Automatic Climate Control (all variants)
+- Rear AC Vent
+- Push Button Start
+- Keyless Entry
+- Rear Parking Sensors (all variants)
+- Electrically Adjustable ORVMs
+- Fast charging (Electric variant)
+--- c8
+Path: Aventro Motors Pvt. Ltd. > Variants & Feature Highlights > Zoom SUV X
+Text: - Upgrade Highlights:
+  - 11-inch Infotainment System
+  - ADAS Level 1 (Advanced Driver Assistance System)
+  - Cruise Control
+  - Automatic Climate Control
+  - Alloy Wheels
+  - Steering-mounted controls
+--- c9
+Path: Aventro Edge Sedan > Overview
+Text: The Aventro Edge Sedan is a sophisticated blend of contemporary design, innovative technology, and reliable performance. Aimed at customers who value comfort, safety, and modern features, the Edge comes in a variety of engine options, packed with advanced connectivity and safety features for city and highway use alike.
+--- c10
+Path: Aventro Edge Sedan > Variant Key Feature Highlights > Edge X Model
+Text: - 11-inch Touchscreen Infotainment System
+- ADAS Level 1 (Advanced Driver Assistance: Lane Keep Assist, Collision Warning, Automatic Emergency Braking)
+- Wireless Charging
+- Rear-view Camera
+--- c11
+Path: Aventro Prime Sedan > Overview
+Text: The Aventro Prime is an advanced sedan that blends style, comfort, and technology for the discerning modern driver. Designed for those who seek luxury and performance, the Prime boasts a sleek aerodynamic profile, a spacious interior, and state-of-the-art features across its variants. The Prime is available in four efficient powertrains: Petrol, Diesel, Electric, and Hybrid.
+--- c12
+Path: Aventro Edge Sedan > Specifications
+Text: - Class: Sedan
+- Seating Capacity: 5
+- Boot Space: 480 L
+- Transmission: 6-Speed Manual / Automatic (Depending on variant)
+- Airbags: Dual front (Standard), up to 6 in higher variants
+- ABS & EBD: Standard across all variants
+- Wheel Options: 16-inch Alloy Wheels (Standard)
+- Fuel Options: Petrol, Diesel, Electric, Hybrid
+- Dimensions:
+  - Length: 4,650 mm
+  - Width: 1,780 mm
+  - Height: 1,470 mm
+  - Wheelbase: 2,700 mm
+
+======================================================================
+QUESTION q0103: How can I contact the branch in Gulshan, Dhaka?
+EXPECTED PASSAGES:
+  [P1] | Branch Address | IFSC Code | Contact Number |
+|----------------------------------------------|----------------|-------------------|
+| 152 Gulshan Avenue, Gulshan-2, Dhaka-1212 | ZXIN0011202 | +880-2-9850057 |
+CHUNKS TO JUDGE (10):
+--- c1
+Path: ZX Bank Bangladesh Branch Network > Khulna Region
+Text: - Branch Address: 14 KDA Avenue, Khulna-9100 | IFSC Code: ZXIN0011401 | Contact Number: +880-41-720105
+- Branch Address: 79 Sher-e-Bangla Road, Khalishpur, Khulna | IFSC Code: ZXIN0011402 | Contact Number: +880-41-789601
+- Branch Address: 18 Babu Khan Road, Daulatpur, Khulna-9202 | IFSC Code: ZXIN0011403 | Contact Number: +880-41-783054
+--- c2
+Path: ZX Bank Bangladesh Branch Network
+Text: ZX Bank maintains a robust presence in Bangladesh, facilitating financial inclusion and growth through a network of strategically located branches. With a total of 18 branches distributed across major regions—Dhaka, Chittagong, Khulna, Rajshahi, and Sylhet—the bank ensures accessible banking services for individuals and businesses alike. Each branch offers comprehensive banking facilities, from retail and corporate banking to digital onboarding and remittance support.
+--- c3
+Path: ZX Bank Ltd. – Branch Network in Delhi > North Delhi Branches
+Text: - Branch Address: 12, Model Town Main Road, Model Town, Delhi-110009 | IFSC Code: ZXIN0000101 | Contact Number: 011-41234560
+- Branch Address: F-53, Shastri Nagar Market, Delhi-110052 | IFSC Code: ZXIN0000102 | Contact Number: 011-41234561
+- Branch Address: A-67, Kamla Nagar, Near Metro Station, Delhi-110007 | IFSC Code: ZXIN0000103 | Contact Number: 011-41234562
+- Branch Address: B-2/19, Ashok Vihar Phase 2, Delhi-110052 | IFSC Code: ZXIN0000104 | Contact Number: 011-41234563
+- Branch Address: 75B, Kingsway Camp, GTB Nagar, Delhi-110009 | IFSC Code: ZXIN0000105 | Contact Number: 011-41234564
+- Branch Address: 43/6, Punjabi Basti, Subzi Mandi, Delhi-110007 | IFSC Code: ZXIN0000106 | Contact Number: 011-41234565
+- Branch Address: C-116, Pratap Bagh, Rana Pratap Bagh, Delhi-110007 | IFSC Code: ZXIN0000107 | Contact Number: 011-41234566
+- Branch Address: 88/5, Mukherjee Nagar, Delhi-110009 | IFSC Code: ZXIN0000108 | Contact Number: 011-41234567
+- Branch Address: A-3, Wazirabad Road, Timarpur, Delhi-110054 | IFSC Code: ZXIN0000109 | Contact Number: 011-41234568
+- Branch Address: 17/32, Azadpur Commercial Complex, Delhi-110033 | IFSC Code: ZXIN0000110 | Contact Number: 011-41234569
+--- c4
+Path: ZX Bank Ltd. – Visakhapatnam Branch Network > East Visakhapatnam
+Text: - Branch Address: 38-44-7, Near Jagadamba Centre, Dwarakanagar | IFSC Code: ZXIN0001300 | Contact Number: 0891-2592300
+--- c5
+Path: ZX Bank Branches in Nagpur > Central Nagpur
+Text: - Branch Address: 104, Dharampeth Extension, Near Law College Road | IFSC Code: ZXIN0000361 | Contact Number: 0712-2534110
+--- c6
+Path: ZX Bank Bangladesh Branch Network > Rajshahi Region
+Text: - Branch Address: 221 Saheb Bazar, Rajshahi-6000 | IFSC Code: ZXIN0011501 | Contact Number: +880-721-775591
+- Branch Address: 50 Nowhata Road, Rajpara, Rajshahi-6100 | IFSC Code: ZXIN0011502 | Contact Number: +880-721-761300
+- Branch Address: 12 New Market Area, Rajshahi-6203 | IFSC Code: ZXIN0011503 | Contact Number: +880-721-781252
+--- c7
+Path: ZX Bank Bangladesh Branch Network > Sylhet Region
+Text: - Branch Address: 44 Zindabazar, Sylhet-3100 | IFSC Code: ZXIN0011601 | Contact Number: +880-821-721648
+- Branch Address: 23 Ambarkhana, Sylhet-3100 | IFSC Code: ZXIN0011602 | Contact Number: +880-821-761957
+- Branch Address: 5 Subid Bazar Road, Sylhet-3110 | IFSC Code: ZXIN0011603 | Contact Number: +880-821-789020
+--- c8
+Path: ZX Bank Ltd. – Branch Network in Delhi > Central Delhi Branches
+Text: - Branch Address: 78, Connaught Place, Outer Circle, Delhi-110001 | IFSC Code: ZXIN0000141 | Contact Number: 011-45234560
+- Branch Address: 50, Barakhamba Road, Delhi-110001 | IFSC Code: ZXIN0000142 | Contact Number: 011-45234561
+- Branch Address: 36, Karol Bagh Ajmal Khan Road, Delhi-110005 | IFSC Code: ZXIN0000143 | Contact Number: 011-45234562
+- Branch Address: 29, Darya Ganj, Near Golcha Cinema, Delhi-110002 | IFSC Code: ZXIN0000144 | Contact Number: 011-45234563
+- Branch Address: 15, Connaught Circus, Delhi-110001 | IFSC Code: ZXIN0000145 | Contact Number: 011-45234564
+- Branch Address: 101, Paharganj Main Bazaar, Delhi-110055 | IFSC Code: ZXIN0000146 | Contact Number: 011-45234565
+- Branch Address: 22, ITO Central Business District, Delhi-110002 | IFSC Code: ZXIN0000147 | Contact Number: 011-45234566
+- Branch Address: 33/3, Mandi House, Copernicus Marg, Delhi-110001 | IFSC Code: ZXIN0000148 | Contact Number: 011-45234567
+- Branch Address: 64, Rajendra Place, Block-B, Delhi-110008 | IFSC Code: ZXIN0000149 | Contact Number: 011-45234568
+- Branch Address: 159, Chandni Chowk, Delhi-110006 | IFSC Code: ZXIN0000150 | Contact Number: 011-45234569
+--- c9
+Path: ZX Bank – Bangladesh ATM Locations
+Text: ZX Bank provides convenient banking access across Bangladesh through its growing ATM network. Below is a list of our ATM locations and addresses:
+- No.: 1 | City: Dhaka | Address: Plot 12, Gulshan Avenue, Gulshan-2, Dhaka-1212
+- No.: 2 | City: Dhaka | Address: 101 Motijheel Commercial Area, Dhaka-1000
+- No.: 3 | City: Chattogram | Address: 33 Agrabad C/A, Chattogram-4100
+- No.: 4 | City: Sylhet | Address: 15 Zindabazar, Sylhet-3100
+- No.: 5 | City: Khulna | Address: 55 Upper Jessore Road, Khulna-9100
+- No.: 6 | City: Rajshahi | Address: 8 Boalia, Rajshahi-6000
+- No.: 7 | City: Barisal | Address: 21 Sadar Road, Barisal-8200
+- No.: 8 | City: Rangpur | Address: 40 Station Road, Rangpur-5400
+- No.: 9 | City: Mymensingh | Address: 73 Kachijhuli, Mymensingh-2200
+- No.: 10 | City: Cumilla | Address: 92 Kandirpar, Cumilla-3500
+- No.: 11 | City: Narayanganj | Address: 7 Tanbazar, Narayanganj-1400
+- No.: 12 | City: Gazipur | Address: 65 Joydebpur, Gazipur-1700
+- No.: 13 | City: Bogura | Address: 20 Sherpur Road, Bogura-5800
+- No.: 14 | City: Jessore | Address: 13 Monihar More, Jessore-7400
+- No.: 15 | City: Savar | Address: 44 Thana Road, Savar, Dhaka-1340
+- No.: 16 | City: Sirajganj | Address: 77 Station Road, Sirajganj-6700
+- No.: 17 | City: Tangail | Address: 11 Pouroshova Road, Tangail-1900
+- No.: 18 | City: Pabna | Address: 29 Hazi Ahmed Road, Pabna-6600
+Need Help?
+Locate your nearest ATM with the ZX Bank Asia App (#) or visit www.zxbank.asia (http://www.zxbank.asia)
+--- c10
+Path: ZX Bank Bangladesh Branch Network > Dhaka Region
+Text: - Branch Address: 21 Motijheel Commercial Area, Dhaka-1000 | IFSC Code: ZXIN0011201 | Contact Number: +880-2-8834001
+- Branch Address: 152 Gulshan Avenue, Gulshan-2, Dhaka-1212 | IFSC Code: ZXIN0011202 | Contact Number: +880-2-9850057
+- Branch Address: 77 Dhanmondi Road 27, Dhanmondi, Dhaka-1209 | IFSC Code: ZXIN0011203 | Contact Number: +880-2-9142335
+- Branch Address: 10 Mirpur Road, Shyamoli, Dhaka-1207 | IFSC Code: ZXIN0011204 | Contact Number: +880-2-9130467
+- Branch Address: 5 Banani Road 11, Banani, Dhaka-1213 | IFSC Code: ZXIN0011205 | Contact Number: +880-2-9872251
+
+======================================================================
+QUESTION q0638: How does Aventro Motors' ownership compare to other automotive companies?
+EXPECTED PASSAGES:
+  [P1] The company remains privately held by the founding group, with a minority stake held by a consortium of green-tech investors since 2020.
+CHUNKS TO JUDGE (12):
+--- c1
+Path: Sell Your Car in 3 Easy Steps | Aventro Motors Pvt. Ltd.
+Text: Thinking of upgrading your drive? Sell your car easily with Aventro Motors!
+--- c2
+Path: Careers at Aventro Motors Pvt. Ltd.
+Text: Welcome to Aventro Motors Pvt. Ltd., a pioneer in the Indian automotive industry! We’re committed to innovation, quality, and driving the future of mobility. Join our passionate team and take the next step in your career.
+--- c3
+Path: Aventro Motors Pvt. Ltd. > Key Ownership & Leadership
+Text: - Founder & CEO: Amit Bansal
+  - Visionary entrepreneur and engineer; previously worked at global automotive majors.
+- Co-Founder & CTO: Priya Mehra
+  - Holds a PhD in Automotive Engineering, driving technological advancement and R&D.
+- Head of Operations: Rakesh Singh
+- Chief Financial Officer: Sunita Rao
+--- c4
+Path: Aventro Motors Pvt. Ltd. > Growth Journey (Year-wise Highlights)
+Text: - Year: 2011 | Milestone: Company Founded in Gurugram, Haryana | Annual Employees: 10 | Notable Milestone: R&D setup
+- Year: 2013 | Milestone: Launched Aventro Aero (Petrol & Diesel) | Annual Employees: 100 | Notable Milestone: First model released
+- Year: 2015 | Milestone: Inaugurated manufacturing plant in Haryana | Annual Employees: 300 | Notable Milestone: Factory operational
+- Year: 2017 | Milestone: Rolled out Electric & Hybrid Variants | Annual Employees: 500 | Notable Milestone: Entered EVs/Hybrids
+- Year: 2019 | Milestone: 10th dealership opened; 1,000th car on road | Annual Employees: 1200 | Notable Milestone: Market expansion
+- Year: 2020 | Milestone: Green-tech investor funding | Annual Employees: 1500 | Notable Milestone: EV development boost
+- Year: 2021 | Milestone: Launched advanced infotainment & connected car features | Annual Employees: 1700 | Notable Milestone: Digital innovation
+- Year: 2023 | Milestone: 20+ service centers across India; launched "Aventro Zen" | Annual Employees: 2000 | Notable Milestone: National footprint
+- Year: 2024 | Milestone: Crossed 50,000 cumulative vehicle sales | Annual Employees: 2100 | Notable Milestone: Sales milestone
+--- c5
+Path: Aventro Motors Pvt. Ltd. > Company History
+Text: Despite industry headwinds, Aventro Motors achieved consistent growth. By 2023, it had opened over 20 service centers across major Indian cities, diversified its product portfolio to 20 models, and launched digital initiatives for customer engagement and after-sales service. The company prides itself on fostering a culture of innovation and customer-centricity.
+--- c6
+Path: Aventro Motors Pvt. Ltd. > Key Ownership & Leadership
+Text: The company remains privately held by the founding group, with a minority stake held by a consortium of green-tech investors since 2020.
+--- c7
+Path: Aventro Motors Pvt. Ltd. > Company Overview
+Text: Aventro Motors Pvt. Ltd. is one of India's rapidly growing automobile manufacturers, renowned for its innovation in both conventional and alternative powertrain technologies. The company offers a comprehensive lineup of passenger cars that includes petrol, diesel, electric, and hybrid variants.
+--- c8
+Path: Aventro Motors: How to Change a Tyre
+Text: Drive safe with Aventro Motors!
+--- c9
+Path: Best Ways to Use Your Car AC in All Seasons
+Text: For Aventro Motors Car Owners
+--- c10
+Path: Aventro Motors Pvt. Ltd. - Awards & Recognitions > Overview
+Text: Aventro Motors Pvt. Ltd. has been recognized for its excellence in research, innovation, customer satisfaction, and commitment to sustainability within the automotive industry. The company’s state-of-the-art vehicles and services have earned several prestigious awards and industry recognitions.
+--- c11
+Path: Best Ways to Use Your headlamps Based on Road, Traffic, and Climate
+Text: Drive safe and see farther, with Aventro Motors!
+--- c12
+Path: Aventro Motors Pvt. Ltd. > Company History
+Text: Aventro Motors was founded in 2011 in Gurugram, Haryana, with a vision to redefine the automotive landscape in India by offering a perfect blend of technology, affordability, and sustainability. Starting with a compact team of automobile enthusiasts, Aventro made its market debut in 2013 with the launch of the Aventro Aero.
+
+======================================================================
+QUESTION q0839: How can I customize a Velvera device to suit my needs?
+EXPECTED PASSAGES:
+  [P1] Empowering you to design the Velvera device that fits your needs and style. Choose your preferred hardware, finish, storage, and exclusive add-ons for the perfect Velvera experience.
+CHUNKS TO JUDGE (11):
+--- c1
+Path: Velvera Build Your Own Product Plan — Configure Your Custom Device
+Text: Empowering you to design the Velvera device that fits your needs and style. Choose your preferred hardware, finish, storage, and exclusive add-ons for the perfect Velvera experience.
+--- c2
+Path: Velvera Technologies > Corporate Booking Plan — Frequently Asked Questions > Can I customize device configurations for different departments?
+Text: Yes, configurations (apps, settings, asset tags) can be department or region-specific, managed via the booking portal or through your Account Manager.
+--- c3
+Path: Corporate Booking Plan — Customizability Documentation
+Text: Velvera Corporate Booking Plan — Scalable, Secure, Personalized.
+--- c4
+Path: Velvera Build Your Own Product Plan — Configure Your Custom Device > Example Customization Configurations > 7. Fitness First Wearable Superpack
+Text: - Attribute: Series | Configuration: Velvera Watch Premium
+- Attribute: Model | Configuration: Velvera Watch Premium 49mm
+- Attribute: Display | Configuration: 2.1" Sapphire AMOLED
+- Attribute: Health Features | Configuration: ECG, SpO2, Stress, GPS, Diving Mode
+- Attribute: Battery Life | Configuration: 10 days
+- Attribute: Connectivity | Configuration: Satellite + LTE
+- Attribute: Color | Configuration: Ocean Blue
+- Attribute: Accessories | Configuration: Extra Strap (Gold), Wireless Dock
+- Attribute: Warranty | Configuration: 3 Years Premium
+- Attribute: Total Price (INR) | Configuration: ₹56,999 (Device + selected accessories)
+--- c5
+Path: Velvera Build Your Own Product Plan — Configure Your Custom Device > Device Customization Options
+Text: - Attribute: Series | Available Choices: Velvera One, Velvera One Pro, Velvera One Ultra, Velvera Edge, Velvera Edge Pro, Velvera Nexus, Velvera Core, Velvera Start
+- Attribute: Display | Available Choices: 6.1" OLED (Edge), 6.5" AMOLED 120Hz (One), 6.7" AMOLED HDR10+ (One Pro), 6.9" LTPO 2.0 144Hz (Ultra), 6.6"/6.8" HDR10 OLED (Nexus)
+- Attribute: Processor | Available Choices: Octa-core V5 Chip, V5+ AI-Tuned SoC, NeuralCore X/X+, Snapdragon 695, Snapdragon 720G, Helio G85
+- Attribute: Storage | Available Choices: 64GB, 128GB, 256GB, 512GB, 1TB, 2TB
+- Attribute: RAM | Available Choices: 3GB, 4GB, 6GB, 8GB, 12GB, 16GB, 20GB
+- Attribute: Camera System | Available Choices: 13MP Single, 16MP Dual, 50MP+12MP Dual AI, 64MP Triple + Macro, Quad Camera + Periscope Zoom
+- Attribute: Colors | Available Choices: Titanium Gray, Deep Ocean Blue, Rose Gold, Midnight Black, Cloud Gray, Sage Green, Arctic White, Coral Pink, Classic Black, Pearl White, Sky Blue, Forest Green
+- Attribute: Battery | Available Choices: 4000mAh, 4400mAh, 4500mAh, 4600mAh, 5000mAh, 6000mAh, 6500mAh
+- Attribute: Special Features | Available Choices: Fast Charging, Wireless Charging, AI Studio, On-device Transcription, Multi-language Translation, Diving Mode (Watch), IP69K
+- Attribute: Operating System | Available Choices: VelveraOS, VelveraOS Lite
+- Attribute: Accessories | Available Choices: Leather Case, Clear Case, Rugged Case, Screen Protector, Velvera Pencil, Velvera Keyboard, 65W GaN Charger, Wireless Dock, SuperSafe Battery, Stand Pro
+- Attribute: Warranty | Available Choices: 1 Year Standard, 2 Years Extended, 3 Years Premium
+--- c6
+Path: Velvera Pad Series — Usage Guide
+Text: For detailed manuals, accessories, and support:
+Visit www.velvera.com/support (https://www.velvera.com/support)
+Velvera — Powering your creativity, wherever you go.
+--- c7
+Path: Corporate Booking Plan — Customizability Documentation > Customizability Options > 1. Product Selection Flexibility
+Text: - Mix and match any combination of smartphones, tablets, watches, and accessories.
+- Support for model-specific or color-specific bookings (e.g., 75 × Velvera One Ultra 1TB in Titanium Gray, 120 × Edge Pro 256GB in Sage Green).
+- Option to include ecosystem bundles—e.g., pairing Velvera Pad Pro units with Pencil/Keyboard add-ons.
+--- c8
+Path: Velvera Build Your Own Product Plan — Configure Your Custom Device > Notes
+Text: - All customized plans are eligible for free shipping and priority technical support.
+- Devices are delivered pre-configured and fully functional, with user-selected accessories included in the package.
+- Each configuration undergoes comprehensive quality control and performance tuning prior to shipment.
+--- c9
+Path: Availability & Purchase Options > Payment & Financing Options
+Text: Velvera offers flexible payment solutions designed for affordability and accessibility.
+--- c10
+Path: Do's &  Don’ts — Velvera Usage Guide > DO's
+Text: - Register Your Product
+  - Register your Velvera device on the Velvera Care App (https://velvera.com/care-app) within 30 days to activate extended warranty benefits.
+- Use Certified Accessories
+  - Always use Velvera-certified chargers, cables, and cases to maintain optimal device performance and ensure safety.
+- Update Regularly
+  - Keep your device updated with the latest VelveraOS releases and security patches to benefit from new features and critical fixes.
+- Back Up Your Data
+  - Use Velvera Cloud or local backup options to safely store contacts, media, and documents.
+- Clean Responsibly
+  - Clean your device using microfiber cloths and non-abrasive cleaning agents. Ensure ports remain dry and lint-free.
+- Use Privacy Features
+  - Explore and customize your VelveraOS Privacy Dashboard for complete control over permissions and tracking.
+- Utilize Velvera Trade-in & Recycling
+  - When upgrading, recycle your old device through Velvera’s TakeBack+ program to earn green credits and reduce e-waste.
+- Contact Authorized Support
+  - Always reach out to Velvera-authorized service centers or customer support for diagnostics, repairs, or technical issues.
+--- c11
+Path: Velvera Watch Series — Usage Guide > Daily Operations > Notifications
+Text: - Receive calls, messages, emails, and app alerts instantly.
+- Swipe down to open Notification Center.
+- Tap to reply (preset replies on Android, voice input on iOS/Android).
+- Customize notification preferences within the Velvera App.
+
+======================================================================
+QUESTION q0536: What should I do if the fuel knob in an Aventro car is stuck?
+EXPECTED PASSAGES:
+  [P1] If the knob is stuck, double-check that the release mechanism is fully engaged.
+  [P2] Referring to the owner's manual or contacting an Aventro Service Center can provide additional guidance if issues persist.
+CHUNKS TO JUDGE (7):
+--- c1
+Path: Adjusting the Steering Wheel > Troubleshooting
+Text: - Stuck Lever: Check for obstructions under/around the lever or consult your nearest Aventro Service Center.
+- Loose Wheel: Ensure the lever is locked; if the wheel remains loose, have it inspected by a professional.
+--- c2
+Path: How to Open the Fuel Knob in Aventro Cars
+Text: Opening the fuel knob (fuel cap) on your Aventro vehicle is a simple process. Follow these steps to ensure safe and easy access when you need to refuel:
+--- c3
+Path: How to Open the Fuel Knob in Aventro Cars > Additional Tips
+Text: - If the Fuel Lid Doesn’t Open: Ensure the car is unlocked; some models require all doors to be unlocked before the lever works.
+- Never Force the Cap: If the knob is stuck, double-check that the release mechanism is fully engaged.
+- Electric & Hybrid Models: Always check specific instructions in the owner's manual for high-voltage safety precautions.
+Note: If you have difficulty finding the lever or opening the cap, refer to your car’s owner's manual or contact your nearest Aventro Service Center.
+--- c4
+Path: How to Start Your Aventro Car > A. Petrol & Diesel Models > With Push-Button Start
+Text: 1. Ensure Key Fob is Inside the Car:
+  - The key fob should be in your pocket or bag within the vehicle.
+2. Press the Start/Stop Button:
+  - Press and hold the brake pedal.
+  - Press the "Start/Stop" button. The engine will start.
+--- c5
+Path: How to Open the Fuel Knob in Aventro Cars > Steps to Open the Fuel Knob
+Text: 1. Park & Switch Off the Engine
+  - Ensure your car is completely stopped and the engine is turned off.
+  - Engage the parking brake for safety.
+2. Locate the Fuel Knob Release Lever
+  - The fuel knob release lever is typically found:
+    - On the driver’s side floor, near the seat or door.
+    - In some models, it may be on the dashboard or central console.
+3. Pull the Release Lever
+  - Pull up or push the lever labelled with a fuel pump icon.
+  - You may hear a click indicating the fuel lid has been released.
+4. Exit the Car
+  - Step out of the vehicle and go to the side where the fuel lid (fuel door) is located.
+5. Open the Fuel Lid
+  - Gently open the fuel lid.
+  - You’ll now see the fuel knob (fuel cap).
+6. Turn and Remove the Fuel Knob
+  - Twist the fuel knob (cap) anti-clockwise to unscrew it.
+  - Remove the cap and place it in a secure slot (usually on the lid itself or hold it carefully).
+7. Refuel Safely
+  - Proceed with refueling as needed.
+8. After Refueling
+  - Screw the fuel knob (cap) back on clockwise until you hear a click (to ensure it’s sealed).
+  - Close the fuel lid securely.
+--- c6
+Path: Best Ways to Use Your Car AC in All Seasons
+Text: For Aventro Motors Car Owners
+--- c7
+Path: How to Open the Door When the Car Key Remote Battery is Dead > Additional Notes
+Text: - Alarm: Some cars may trigger the alarm when opened manually. Don’t worry—once inside, place the key fob near the start/ignition button (if using push start) or insert it into the ignition to recognize the key and disarm the alarm.
+- Replace Remote Battery: As soon as possible, replace the battery in your key remote to restore full functionality.
+- For help, visit your nearest Aventro Service Center (#service-center-locations) or call Aventro Motors at +91 124 1234567.
+
+======================================================================
+QUESTION q0404: How does MGMT 112 differ from MGMT 203 in terms of content and prerequisites?
+EXPECTED PASSAGES:
+  [P1] MGMT 112: Organizational Behavior explores psychological and sociological principles underlying individual and group behavior in organizations, with topics including motivation, leadership styles, and team dynamics. Prerequisite: MGMT 101.
+  [P2] MGMT 203: Human Resource Management examines key HR functions like recruitment, selection, and performance appraisal, addressing challenges in managing a diverse workforce. Prerequisite: MGMT 101.
+CHUNKS TO JUDGE (9):
+--- c1
+Path: Course Catalog 2024–2025 > Undergraduate Courses (B.B.A.) > MGMT 272: Strategic Management
+Text: - Credits: 3
+- Description:
+  - Integrative study of strategy formulation and implementation in business organizations. Covers environmental analysis, competitive advantage, and strategic decision-making.
+- Prerequisites: MGMT 101, MGMT 217
+--- c2
+Path: Course Catalog 2024–2025 > Undergraduate Courses (B.B.A.) > MGMT 203: Human Resource Management
+Text: - Credits: 3
+- Description:
+  - Examines the key functions of HR including recruitment, selection, training, performance appraisal, and legal considerations. Addresses current challenges in managing a diverse workforce.
+- Prerequisites: MGMT 101
+--- c3
+Path: Course Catalog 2024–2025 > Undergraduate Courses (B.B.A.) > MGMT 217: Operations Management
+Text: - Credits: 3
+- Description:
+  - Covers critical concepts in production and service operations, process analysis, quality management, inventory systems, and operations strategy.
+- Prerequisites: MGMT 101, STAT 105 (Introduction to Statistics)
+--- c4
+Path: Course Catalog 2024–2025 > Undergraduate Courses (B.B.A.) > MGMT 280: International Business Management
+Text: - Credits: 3
+- Description:
+  - Overview of challenges and strategies in managing internationally. Topics include global trade, cross-cultural management, international finance, and multinational structures.
+- Prerequisites: MGMT 101, ECON 110 (Principles of Economics)
+--- c5
+Path: Course Catalog 2024–2025 > Undergraduate Courses (B.B.A.) > MGMT 112: Organizational Behavior
+Text: - Credits: 3
+- Description:
+  - Explores the psychological and sociological principles underlying individual and group behavior in organizations. Topics include motivation, leadership styles, team dynamics, and conflict resolution.
+- Prerequisites: MGMT 101
+--- c6
+Path: Course Catalog 2024–2025 > Graduate Courses (M.B.A.) > MGMT 524: Strategic Human Resources
+Text: - Credits: 3
+- Description:
+  - Focuses on aligning human resource strategies with organizational goals. Special emphasis on talent management, organizational development, and labor relations.
+- Prerequisites: MGMT 501
+--- c7
+Path: Cendara University > Year 2 Courses > NURS 212: Pharmacology I
+Text: - Description:
+  - Covers fundamental pharmacological principles, drug classifications, and medication administration safety for entry-level nurses.
+- Prerequisites: NURS 112
+- Credit Hours: 3
+--- c8
+Path: Course Catalog 2024–2025 > Graduate Courses (M.B.A.) > MGMT 535: Project and Operations Management
+Text: - Credits: 3
+- Description:
+  - Applies advanced methods to project management, process improvement, lean operations, and supply chain integration.
+- Prerequisites: MGMT 501
+--- c9
+Path: Cendara University > Undergraduate Program — B.Sc. in Computer Science > Electives by Track > CS441: Machine Learning
+Text: - Description:
+  - Principles and algorithms in machine learning. Covers supervised and unsupervised learning, neural networks, feature selection, model evaluation, and practical applications.
+- Prerequisites: CS355, CS205
+- Credit Hours: 3
+
+======================================================================
+QUESTION q0510: What are the key features of the Aventro Edge Sedan?
+EXPECTED PASSAGES:
+  [P1] The Aventro Edge Sedan is a sophisticated blend of contemporary design, innovative technology, and reliable performance. It includes advanced connectivity and safety features suitable for both city and highway use.
+  [P2] Key features include LED DRLs & Headlamps, projector headlamps, cruise control, wireless charging, automatic climate control, rear AC vent, push button start, keyless entry, rear parking sensors, and electrically adjustable ORVMs. Fast charging is available in the electric variant.
+CHUNKS TO JUDGE (10):
+--- c1
+Path: Aventro Edge Sedan > Variant Key Feature Highlights > Edge X Model
+Text: - 11-inch Touchscreen Infotainment System
+- ADAS Level 1 (Advanced Driver Assistance: Lane Keep Assist, Collision Warning, Automatic Emergency Braking)
+- Wireless Charging
+- Rear-view Camera
+--- c2
+Path: Aventro Edge Sedan > Overview
+Text: The Aventro Edge Sedan is a sophisticated blend of contemporary design, innovative technology, and reliable performance. Aimed at customers who value comfort, safety, and modern features, the Edge comes in a variety of engine options, packed with advanced connectivity and safety features for city and highway use alike.
+--- c3
+Path: Aventro Edge Sedan > Variant Key Feature Highlights > Edge ZX Model
+Text: - 360-degree Camera
+- 11-inch Touchscreen Infotainment with Harman Premium Audio
+- ADAS Level 2 (Advanced: Adaptive Cruise, Lane Change Assist, Traffic Sign Recognition)
+- Leather Seats
+- Ambient Interior Lighting
+--- c4
+Path: Aventro Motors Pvt. Ltd. > Why Choose Bolt Sedan?
+Text: Aventro Bolt Sedan is designed for buyers seeking a blend of performance, advanced technology, comfort, and safety—all at an accessible price point.
+--- c5
+Path: Aventro Edge Sedan > Variants & Pricing
+Text: - Variant: Edge Sedan Petrol Base | Engine Type: Petrol | Price (Lakh ₹): 9.8 | Key Features: 8-inch Infotainment, ABS, Dual Airbags, LED DRL
+- Variant: Edge Sedan Petrol X | Engine Type: Petrol | Price (Lakh ₹): 10.3 | Key Features: 11-inch Infotainment System, ADAS Level 1, Rear Camera, Wireless Charging
+- Variant: Edge Sedan Petrol ZX | Engine Type: Petrol | Price (Lakh ₹): 10.8 | Key Features: 360 Camera, 11-inch Infotainment (Harman Audio), ADAS Level 2, Leather Seats, Premium Alloys, Ambient Lighting
+- Variant: Edge Sedan Diesel Base | Engine Type: Diesel | Price (Lakh ₹): 13.8 | Key Features: (Features as per Petrol Base)
+- Variant: Edge Sedan Diesel X | Engine Type: Diesel | Price (Lakh ₹): 14.3 | Key Features: (Features as per Petrol X)
+- Variant: Edge Sedan Diesel ZX | Engine Type: Diesel | Price (Lakh ₹): 14.8 | Key Features: (Features as per Petrol ZX)
+- Variant: Edge Sedan Electric Base | Engine Type: Electric | Price (Lakh ₹): 16.8 | Key Features: (Features as per Petrol Base, Fast Charging Support, EV Range 380km*)
+- Variant: Edge Sedan Electric X | Engine Type: Electric | Price (Lakh ₹): 17.3 | Key Features: (Features as per Petrol X, Fast Charging Support)
+- Variant: Edge Sedan Electric ZX | Engine Type: Electric | Price (Lakh ₹): 17.8 | Key Features: (Features as per Petrol ZX, Fast Charging Support)
+- Variant: Edge Sedan Hybrid Base | Engine Type: Hybrid | Price (Lakh ₹): 13.3 | Key Features: (Features as per Petrol Base)
+- Variant: Edge Sedan Hybrid X | Engine Type: Hybrid | Price (Lakh ₹): 13.8 | Key Features: (Features as per Petrol X)
+- Variant: Edge Sedan Hybrid ZX | Engine Type: Hybrid | Price (Lakh ₹): 14.3 | Key Features: (Features as per Petrol ZX)
+--- c6
+Path: Aventro Swift Sedan
+Text: Experience the next level of comfort, technology, and safety with the Aventro Swift Sedan!
+--- c7
+Path: Aventro Prime Sedan > Overview
+Text: The Aventro Prime is an advanced sedan that blends style, comfort, and technology for the discerning modern driver. Designed for those who seek luxury and performance, the Prime boasts a sleek aerodynamic profile, a spacious interior, and state-of-the-art features across its variants. The Prime is available in four efficient powertrains: Petrol, Diesel, Electric, and Hybrid.
+--- c8
+Path: Aventro Edge Sedan > Features
+Text: - LED DRLs & Headlamps
+- Projector headlamps (from X variant upwards)
+- Cruise Control
+- Wireless Charging (from X variant)
+- Automatic Climate Control (all variants)
+- Rear AC Vent
+- Push Button Start
+- Keyless Entry
+- Rear Parking Sensors (all variants)
+- Electrically Adjustable ORVMs
+- Fast charging (Electric variant)
+--- c9
+Path: Aventro Motors Pvt. Ltd. > Bolt Sedan
+Text: Aventro Bolt Sedan is a premium mid-size sedan from Aventro Motors, designed for comfort, performance, and innovation. It is available in four fuel types—Petrol, Diesel, Electric, and Hybrid—each offered in three trims: Base, X, and ZX.
+--- c10
+Path: Aventro Edge Sedan > Specifications
+Text: - Class: Sedan
+- Seating Capacity: 5
+- Boot Space: 480 L
+- Transmission: 6-Speed Manual / Automatic (Depending on variant)
+- Airbags: Dual front (Standard), up to 6 in higher variants
+- ABS & EBD: Standard across all variants
+- Wheel Options: 16-inch Alloy Wheels (Standard)
+- Fuel Options: Petrol, Diesel, Electric, Hybrid
+- Dimensions:
+  - Length: 4,650 mm
+  - Width: 1,780 mm
+  - Height: 1,470 mm
+  - Wheelbase: 2,700 mm
+
+======================================================================
+QUESTION q0754: How do Velvera Buds Deluxe and Velvera Headphones Deluxe differ?
+EXPECTED PASSAGES:
+  [P1] | Model | Type | Features | Battery Life | Price (INR) | Price (USD) |
+|------------------------------|---------------|----------------------------------|--------------|-------------|-------------|
+| **Velvera Buds Deluxe** | True Wireless | Advanced ANC, Wireless Charging | 30hrs total | ₹14,999 | $179 |
+| **Velvera Headphones Deluxe** | Over-ear | Studio-grade ANC, Hi-Res Audio | 40hrs | ₹24,999 | $299 |
+CHUNKS TO JUDGE (7):
+--- c1
+Path: Velvera Audio Series — Product Specification Document > Product Models & Detailed Specifications > 4. Velvera Headphones Deluxe
+Text: - Type: Over-ear Wireless Headphones
+- Key Features:
+  - Studio-grade ANC
+  - Hi-Res Audio Certified, 40mm Titanium Drivers
+  - Foldable & Lightweight Design
+  - Plush Memory Foam Ear Cushions
+  - Ambient Sound Mode
+  - USB-C Fast Charging (10 min = 3 hrs playback)
+  - Bluetooth 5.3, Multipoint Connectivity
+- Battery Life: Up to 40 hours continuous playback
+- Wired Input: 3.5mm Audio Jack (Included Cable)
+- Microphones: 2x Beamforming mics for Voice Clarity
+- Colors Available: Classic Black, Space Grey
+- Carrying Case: Hard-shell Included
+- Price: ₹24,999 / $299
+--- c2
+Path: Velvera Audio Series — Product Specification Document > Product Models & Detailed Specifications > 2. Velvera Buds Deluxe
+Text: - Type: True Wireless Earbuds
+- Key Features:
+  - Advanced ANC with Transparency Mode
+  - Wireless Qi Charging & USB-C Fast Charging
+  - Enhanced Touch Controls (Volume, Mode Switching)
+  - Comfortable Ergonomic Fit
+  - Bluetooth 5.3, Low-Latency Mode
+  - Voice Assistant Support (Google/Siri)
+- Battery Life: Up to 7 hours per charge, 30 hours total with case
+- Water Resistance: IPX5
+- Microphones: Triple-mic Array with Noise Suppression
+- Colors Available: Midnight Blue, Pearl White
+- Ear Tips: S/M/L (Memory Foam)
+- Price: ₹14,999 / $179
+--- c3
+Path: Audio — Velvera Audio Series > Velvera Audio Models & Pricing
+Text: - Model: Velvera Buds | Type: True Wireless | Features: ANC, Spatial Audio | Battery Life: 24hrs total | Price (INR): ₹8,999 | Price (USD): $109
+- Model: Velvera Buds Deluxe | Type: True Wireless | Features: Advanced ANC, Wireless Charging | Battery Life: 30hrs total | Price (INR): ₹14,999 | Price (USD): $179
+- Model: Velvera Buds Premium | Type: True Wireless | Features: Adaptive ANC, Premium Drivers | Battery Life: 36hrs total | Price (INR): ₹19,999 | Price (USD): $239
+- Model: Velvera Headphones Deluxe | Type: Over-ear | Features: Studio-grade ANC, Hi-Res Audio | Battery Life: 40hrs | Price (INR): ₹24,999 | Price (USD): $299
+- Model: Velvera Headphones Premium | Type: Over-ear | Features: Planar Magnetic, Audiophile | Battery Life: 50hrs | Price (INR): ₹39,999 | Price (USD): $479
+--- c4
+Path: Velvera Audio Series — Usage Guide > Velvera Headphones Deluxe
+Text: Setup:
+1. Fully charge headphones with the included USB-C cable.
+2. For pairing, slide power switch up and hold for 2 seconds; LED will blink blue.
+3. Select “Velvera Headphones Deluxe” on your device.
+--- c5
+Path: Velvera Audio Series — Product Specification Document > Product Models & Detailed Specifications
+Text: - Model: Velvera Buds | Type: True Wireless | Features: Active Noise Cancellation (ANC), Spatial Audio | Battery Life: Up to 24 hrs (case included) | Price (INR): ₹8,999 | Price (USD): $109
+- Model: Velvera Buds Deluxe | Type: True Wireless | Features: Advanced ANC, Wireless Charging, Touch Controls | Battery Life: Up to 30 hrs (case included) | Price (INR): ₹14,999 | Price (USD): $179
+- Model: Velvera Buds Premium | Type: True Wireless | Features: Adaptive ANC, Premium Audio Drivers, IPX5 Water Resistance | Battery Life: Up to 36 hrs (case included) | Price (INR): ₹19,999 | Price (USD): $239
+- Model: Velvera Headphones Deluxe | Type: Over-ear | Features: Studio-grade ANC, Hi-Res Audio, 40mm Drivers, Foldable Design | Battery Life: Up to 40 hrs | Price (INR): ₹24,999 | Price (USD): $299
+- Model: Velvera Headphones Premium | Type: Over-ear | Features: Planar Magnetic Drivers, Audiophile Tuning, Premium Comfort | Battery Life: Up to 50 hrs | Price (INR): ₹39,999 | Price (USD): $479
+--- c6
+Path: Velvera Complete Product Catalog 2025 > Audio — Velvera Audio Series > Velvera Audio Models & Pricing
+Text: - Model: Velvera Buds | Type: True Wireless | Features: ANC, Spatial Audio | Battery Life: 24hrs total | Price (INR): ₹8,999 | Price (USD): $109
+- Model: Velvera Buds Deluxe | Type: True Wireless | Features: Advanced ANC, Wireless Charging | Battery Life: 30hrs total | Price (INR): ₹14,999 | Price (USD): $179
+- Model: Velvera Buds Premium | Type: True Wireless | Features: Adaptive ANC, Premium Drivers | Battery Life: 36hrs total | Price (INR): ₹19,999 | Price (USD): $239
+- Model: Velvera Headphones Deluxe | Type: Over-ear | Features: Studio-grade ANC, Hi-Res Audio | Battery Life: 40hrs | Price (INR): ₹24,999 | Price (USD): $299
+- Model: Velvera Headphones Premium | Type: Over-ear | Features: Planar Magnetic, Audiophile | Battery Life: 50hrs | Price (INR): ₹39,999 | Price (USD): $479
+--- c7
+Path: Special Edition & Anniversary Edition Models > Velvera Pad & Audio Special Edition Lineup
+Text: - Model: Velvera Pad Pro 12.9" 1TB Midnight | Edition Name: Midnight Gallery Edition | Storage/RAM: 1TB / 16GB | Unique Features: Deep matte black, Artful etching, Stylus with special tip, Exclusive digital artwork pack | Price (INR): ₹97,999 | Price (USD): $1,169
+- Model: Velvera Buds Deluxe Sakura | Edition Name: Sakura Pink Limited Edition | Storage/RAM: N/A | Unique Features: Metallic Sakura Pink, Cherry blossom case, Spring sound presets, Numbered set | Price (INR): ₹19,499 | Price (USD): $237
+
+======================================================================
+QUESTION q0134: How does the number of branches in Central Pune compare to West Pune for ZX Bank Ltd.?
+EXPECTED PASSAGES:
+  [P1] Central Pune and West Pune both have 8 branches each, including locations such as Shivaji Nagar, Deccan Gymkhana, Sadashiv Peth in Central Pune, and Aundh, Baner, Hinjawadi in West Pune.
+CHUNKS TO JUDGE (11):
+--- c1
+Path: ZX Bank Ltd. – Pune Branch Network Directory > East Pune
+Text: - Branch Address: Kharadi, EON Free Zone, Cluster D | IFSC Code: ZXIN0001401 | Contact Number: 020-3307 8801
+- Branch Address: Viman Nagar, Marvel Edge, Phoenix Market City | IFSC Code: ZXIN0001402 | Contact Number: 020-3349 5517
+- Branch Address: Wagholi, Nagar Road, Next to Lexicon School | IFSC Code: ZXIN0001403 | Contact Number: 020-3488 3202
+- Branch Address: Kalyani Nagar, Golden Nest, Lane 6 | IFSC Code: ZXIN0001404 | Contact Number: 020-3321 1087
+- Branch Address: Mundhwa, Manjari Road, Near Amanora Mall | IFSC Code: ZXIN0001405 | Contact Number: 020-3391 6655
+- Branch Address: Koregaon Park, North Main Road, Lane 5 | IFSC Code: ZXIN0001406 | Contact Number: 020-3495 7832
+- Branch Address: Yerwada, Airport Road, Near Aga Khan Palace | IFSC Code: ZXIN0001407 | Contact Number: 020-3477 0245
+- Branch Address: Chandan Nagar, Vital Plaza, Near Bank of Baroda | IFSC Code: ZXIN0001408 | Contact Number: 020-3384 7743
+--- c2
+Path: ZX Bank Branch Network in Mumbai
+Text: Mumbai, as a financial powerhouse of India, is central to ZX Bank's operations and service delivery. To ensure citywide coverage and facilitate ease of banking, ZX Bank has established a robust presence across all major regions—South, North, East, West, and Central Mumbai. With a network of 34 well-placed branches, customers can access retail, corporate, and digital banking services seamlessly from any part of the metropolis. Each branch is equipped with advanced infrastructure and knowledgeable staff, underlining ZX Bank’s commitment to accessibility, convenience, and quality banking for all Mumbaikars.
+--- c3
+Path: ZX Bank Ltd. – Ahmedabad Branch Network
+Text: Ahmedabad stands as a major financial and commercial hub in Western India, and ZX Bank Ltd. ensures robust banking accessibility throughout the city. With a strategically distributed network, ZX Bank branches serve retail, corporate, and digital banking customers across North, South, East, West, and Central Ahmedabad. The following tables list our 17 branches, making world-class banking services and seamless financial solutions easily accessible to all residents and businesses in Ahmedabad.
+--- c4
+Path: ZX Bank Ltd. – Pune Branch Network Directory
+Text: Pune, a vibrant metropolis and commercial hub of Maharashtra, is well-served by ZX Bank Ltd.'s comprehensive branch network. The bank's presence is strategically distributed across North, South, East, West, and Central Pune, ensuring convenient access to retail, SME, and digital banking solutions for individuals and businesses alike. This regional spread demonstrates ZX Bank's commitment to accessibility, customer service, and financial inclusion throughout the city. Below, you’ll find the detailed listings of 40 ZX Bank branches categorized by region, with branch addresses, IFSC codes, and contact numbers.
+--- c5
+Path: ZX Bank Branch Network in Chennai
+Text: ZX Bank Ltd. has established a robust banking network within Chennai, providing convenient access to financial services across all key regions of the city: North, South, East, West, and Central Chennai. With a widespread presence, ZX Bank branches cater to the diverse needs of personal, business, and digital banking customers, ensuring seamless service delivery and support throughout the metropolitan area. Below is a comprehensive listing of branches segregated by region, allowing you to easily locate your nearest ZX Bank branch in Chennai.
+--- c6
+Path: ZX Bank Ltd. – Pune Branch Network Directory > North Pune
+Text: - Branch Address: Pimple Saudagar, Shop 4, Kunal Icon Rd | IFSC Code: ZXIN0001201 | Contact Number: 020-3289 2101
+- Branch Address: Bhosari, Plot 54, MIDC Industrial Area | IFSC Code: ZXIN0001202 | Contact Number: 020-3298 5698
+- Branch Address: Akurdi, Sector 27, Pradhikaran | IFSC Code: ZXIN0001203 | Contact Number: 020-3467 2340
+- Branch Address: Moshi, Spine City Mall, 1st Floor | IFSC Code: ZXIN0001204 | Contact Number: 020-3351 7685
+- Branch Address: Chinchwad, Premier Plaza, Old Mumbai-Pune Road | IFSC Code: ZXIN0001205 | Contact Number: 020-3478 5673
+- Branch Address: Nigdi, Laxmi Complex, Sector 25 | IFSC Code: ZXIN0001206 | Contact Number: 020-3469 6352
+- Branch Address: Dighi, Alandi Road, Near Dighi Gaon | IFSC Code: ZXIN0001207 | Contact Number: 020-3444 8741
+- Branch Address: Vishrantwadi, Samartha Arcade, Tingre Nagar | IFSC Code: ZXIN0001208 | Contact Number: 020-3451 2089
+--- c7
+Path: ZX Bank Branches in Patna – Regional Directory
+Text: Patna, one of eastern India’s major urban centers, is well-served by the extensive branch network of ZX Bank. With a robust presence spread evenly across all major regions of the city — North, South, East, West, and Central Patna — customers benefit from convenient access to comprehensive banking facilities. The following directory enumerates ZX Bank’s 13 branches, distributed to ensure seamless service throughout Patna’s diverse neighborhoods.
+--- c8
+Path: ZX Bank Ltd. – Pune Branch Network Directory > Central Pune
+Text: - Branch Address: Shivaji Nagar, J.M. Road, Opp. Balgandharva | IFSC Code: ZXIN0001601 | Contact Number: 020-3472 1180
+- Branch Address: Deccan Gymkhana, Goodluck Chowk | IFSC Code: ZXIN0001602 | Contact Number: 020-3399 2047
+- Branch Address: Sadashiv Peth, Tilak Road, Near Grahak Peth | IFSC Code: ZXIN0001603 | Contact Number: 020-3331 4401
+- Branch Address: Swargate, Bajirao Road, Opp. Swargate Bus Depot | IFSC Code: ZXIN0001604 | Contact Number: 020-3387 5521
+- Branch Address: Shaniwar Peth, Lal Mahal Road | IFSC Code: ZXIN0001605 | Contact Number: 020-3449 2012
+- Branch Address: Erandwane, Nal Stop, Opp. Karishma Society | IFSC Code: ZXIN0001606 | Contact Number: 020-3375 9475
+- Branch Address: Model Colony, Deep Bungalow Chowk | IFSC Code: ZXIN0001607 | Contact Number: 020-3463 4528
+- Branch Address: Fergusson College Road, Gomes Heights | IFSC Code: ZXIN0001608 | Contact Number: 020-3394 6119
+--- c9
+Path: ZX Bank Branch Network in Bhopal
+Text: ZX Bank Ltd. maintains a strong presence in Bhopal, ensuring convenient access to its services for customers across the city's diverse neighbourhoods. With a carefully distributed network of eight branches throughout North, South, East, West, and Central Bhopal, customers benefit from seamless banking facilities in both residential and commercial hubs. Each branch is equipped to offer comprehensive retail, corporate, and digital banking solutions tailored to local needs.
+--- c10
+Path: ZX Bank Ltd. – Pune Branch Network Directory > West Pune
+Text: - Branch Address: Aundh, ITI Road, Opp. DAV Public School | IFSC Code: ZXIN0001501 | Contact Number: 020-3475 0051
+- Branch Address: Baner, Balewadi High Street, Block 2 | IFSC Code: ZXIN0001502 | Contact Number: 020-3347 9210
+- Branch Address: Hinjawadi, Phase 1, Blue Ridge Township | IFSC Code: ZXIN0001503 | Contact Number: 020-3489 2271
+- Branch Address: Pashan, Sutarwadi, Near Sai Chowk | IFSC Code: ZXIN0001504 | Contact Number: 020-3321 4702
+- Branch Address: Wakad, Datta Mandir Road, Vision Galleria | IFSC Code: ZXIN0001505 | Contact Number: 020-3384 8912
+- Branch Address: Bavdhan, Crystal Square, Off NDA Road | IFSC Code: ZXIN0001506 | Contact Number: 020-3451 1749
+- Branch Address: Kothrud, Paud Road, Mahatma Society | IFSC Code: ZXIN0001507 | Contact Number: 020-3348 5047
+- Branch Address: Karve Nagar, Near Suvarna Hospital | IFSC Code: ZXIN0001508 | Contact Number: 020-3461 9372
+--- c11
+Path: ZX Bank Ltd. – Pune Branch Network Directory > South Pune
+Text: - Branch Address: Kondhwa, NIBM Road, Gowtham Complex | IFSC Code: ZXIN0001301 | Contact Number: 020-3338 9412
+- Branch Address: Wanowrie, Clover Heights Shopping Centre | IFSC Code: ZXIN0001302 | Contact Number: 020-3369 5512
+- Branch Address: Camp, East Street, Near SGS Mall | IFSC Code: ZXIN0001303 | Contact Number: 020-3345 1198
+- Branch Address: Hadapsar, Solapur Road, Magarpatta Junction | IFSC Code: ZXIN0001304 | Contact Number: 020-3356 7702
+- Branch Address: Fatima Nagar, Florence Arcade | IFSC Code: ZXIN0001305 | Contact Number: 020-3309 4436
+- Branch Address: Bibvewadi, Pushpak Business Complex | IFSC Code: ZXIN0001306 | Contact Number: 020-3456 2212
+- Branch Address: Katraj, Panchami Plaza, Next to Katraj Dairy | IFSC Code: ZXIN0001307 | Contact Number: 020-3325 8745
+- Branch Address: Dhankawadi, Sinhgad Road, Near Bharati Vidyapeeth | IFSC Code: ZXIN0001308 | Contact Number: 020-3467 8905
+
+======================================================================
+QUESTION q0191: How can I find the latest locations of ZX Bank ATMs?
+EXPECTED PASSAGES:
+  [P1] *Note: Availability of ZX Bank ATMs is subject to change. Please check on the ZX Bank Asia mobile app or [www.zxbank.asia](https://www.zxbank.asia) for the latest locations.*
+CHUNKS TO JUDGE (8):
+--- c1
+Path: ZX Bank ATM Locations at Major Railway Stations and Airports
+Text: Find the nearest ZX Bank ATM using the ZX Bank Asia Mobile App (https://www.zxbank.asia) or ZX Bank ATM Locator (https://www.zxbank.asia/atm-locator).
+--- c2
+Path: ZX Bank – Bangladesh ATM Locations
+Text: ZX Bank provides convenient banking access across Bangladesh through its growing ATM network. Below is a list of our ATM locations and addresses:
+- No.: 1 | City: Dhaka | Address: Plot 12, Gulshan Avenue, Gulshan-2, Dhaka-1212
+- No.: 2 | City: Dhaka | Address: 101 Motijheel Commercial Area, Dhaka-1000
+- No.: 3 | City: Chattogram | Address: 33 Agrabad C/A, Chattogram-4100
+- No.: 4 | City: Sylhet | Address: 15 Zindabazar, Sylhet-3100
+- No.: 5 | City: Khulna | Address: 55 Upper Jessore Road, Khulna-9100
+- No.: 6 | City: Rajshahi | Address: 8 Boalia, Rajshahi-6000
+- No.: 7 | City: Barisal | Address: 21 Sadar Road, Barisal-8200
+- No.: 8 | City: Rangpur | Address: 40 Station Road, Rangpur-5400
+- No.: 9 | City: Mymensingh | Address: 73 Kachijhuli, Mymensingh-2200
+- No.: 10 | City: Cumilla | Address: 92 Kandirpar, Cumilla-3500
+- No.: 11 | City: Narayanganj | Address: 7 Tanbazar, Narayanganj-1400
+- No.: 12 | City: Gazipur | Address: 65 Joydebpur, Gazipur-1700
+- No.: 13 | City: Bogura | Address: 20 Sherpur Road, Bogura-5800
+- No.: 14 | City: Jessore | Address: 13 Monihar More, Jessore-7400
+- No.: 15 | City: Savar | Address: 44 Thana Road, Savar, Dhaka-1340
+- No.: 16 | City: Sirajganj | Address: 77 Station Road, Sirajganj-6700
+- No.: 17 | City: Tangail | Address: 11 Pouroshova Road, Tangail-1900
+- No.: 18 | City: Pabna | Address: 29 Hazi Ahmed Road, Pabna-6600
+Need Help?
+Locate your nearest ATM with the ZX Bank Asia App (#) or visit www.zxbank.asia (http://www.zxbank.asia)
+--- c3
+Path: ZX Bank ATM Locations at Major Petrol Pumps (By City)
+Text: Find the nearest ZX Bank ATM at major petrol pumps across India’s largest cities.
+--- c4
+Path: ZX Bank ATM Locations at Major Shopping Malls > Coimbatore – Tamil Nadu
+Text: - Brookefields Mall
+  - Address: 67–71, Krishnaswamy Road, RS Puram, Coimbatore, Tamil Nadu 641001
+- Prozone Mall
+  - Address: Sathy Rd, Saravanampatty, Coimbatore, Tamil Nadu 641035
+Note: Availability of ZX Bank ATMs subject to change. Please check on the ZX Bank Asia mobile app or www.zxbank.asia (https://www.zxbank.asia) for the latest locations.
+--- c5
+Path: ZX Bank: Nepal ATM Locations > Additional Locations
+Text: ZX Bank ATMs are also operational at several shopping malls, airports, hospitals, and university campuses across Nepal. For the most updated list or to find the nearest ATM, use the ZX Bank Asia Mobile App (https://www.zxbank.asia/mobile-app).
+--- c6
+Path: ZX Bank ATM Locations at Major Petrol Pumps (By City)
+Text: Data is for reference purposes only. For real-time updates, use ZX Bank Asia Mobile App or visit www.zxbank.asia (https://www.zxbank.asia).
+--- c7
+Path: ZX Bank ATM Network at Major Parks – India > Delhi – National Capital Territory
+Text: 1. Lodhi Gardens ATM
+  - Address: Gate 1, Lodhi Road, New Delhi, 110003
+2. Deer Park ATM
+  - Address: Near Main Entrance, Hauz Khas, New Delhi, 110016
+3. Nehru Park ATM
+  - Address: Vinay Marg Entry, Chanakyapuri, New Delhi, 110021
+4. Central Park ATM
+  - Address: Connaught Place, Rajiv Chowk Metro Exit 4, New Delhi, 110001
+5. Japanese Park ATM
+  - Address: Gate 2, Sector 11, Rohini, New Delhi, 110085
+6. Indraprastha Park ATM
+  - Address: Main Entry, Ring Road, Sarai Kale Khan, New Delhi, 110013
+--- c8
+Path: ZX Bank – ATM Locations in Sri Lanka > Trincomalee
+Text: - ZX Bank – Market Road ATM
+  - Address: 17 Market Road, Trincomalee
+Note: Many more ATMs are available in cities and rural towns across Sri Lanka. For the latest and exact location, please visit ZX Bank’s ATM Locator (https://www.zxbank.asia/atm-locator) or use the “ATM Finder” in the ZX Bank Asia Mobile App.
+
+======================================================================
+QUESTION q0797: What is Velvera's primary mission?
+EXPECTED PASSAGES:
+  [P1] To architect and manufacture mobile computing devices that seamlessly integrate precision engineering, minimalist design philosophy, and human-centered technology solutions, empowering users to achieve optimal productivity and connectivity without sacrificing personal privacy or environmental responsibility.
+CHUNKS TO JUDGE (13):
+--- c1
+Path: 
+Text: Velvera remains steadfast in advancing the frontiers of ethical technology, delivering award-winning products and practices that define the future of mobile innovation.
+--- c2
+Path: Velvera COMPANY OVERVIEW > BRAND IDENTITY > BRAND POSITIONING
+Text: Brand Experience: Every interaction with Velvera products and services reinforces our commitment to user empowerment, privacy protection, and sustainable innovation.
+--- c3
+Path: Velvera COMPANY OVERVIEW > PRODUCT ROADMAP OVERVIEW
+Text: - Timeline: 2025-2026 | Priority Area: Core Device Portfolio | Key Deliverables: Velvera Pro, Standard, Compact models | Strategic Impact: Market entry and brand establishment
+- Timeline: 2025-2026 | Priority Area: Ecosystem Foundation | Key Deliverables: Wireless charging, audio accessories, cloud services | Strategic Impact: Revenue diversification and user retention
+- Timeline: 2025-2026 | Priority Area: Market Expansion | Key Deliverables: European Union, Canada, Australia launch | Strategic Impact: Geographic revenue growth
+- Timeline: 2026-2028 | Priority Area: Product Diversification | Key Deliverables: Tablets, wearables, smart home devices | Strategic Impact: Portfolio expansion and market leadership
+- Timeline: 2026-2028 | Priority Area: Technology Leadership | Key Deliverables: Advanced AI processing, next-gen connectivity | Strategic Impact: Innovation positioning and IP development
+- Timeline: 2028+ | Priority Area: Industry Leadership | Key Deliverables: Premium market leadership position | Strategic Impact: Sustainable competitive advantage
+--- c4
+Path: Velvera COMPANY OVERVIEW > EXECUTIVE SUMMARY
+Text: Velvera represents a paradigm shift in mobile technology, positioning itself as the premium alternative to mass-market smartphone manufacturers. Founded on the principle that technology should enhance human potential rather than exploit it, we deliver meticulously crafted mobile devices that prioritize user agency, privacy, and sustainable innovation.
+--- c5
+Path: Availability & Purchase Options > 📞 Purchase Assistance
+Text: Velvera — Technology, Refined. Life, Elevated.
+Crafted with precision. Powered by innovation. Designed for tomorrow.
+--- c6
+Path: Velvera COMPANY OVERVIEW > COMPANY MISSION STATEMENT
+Text: Vision Statement:
+To become the globally recognized leader in ethical mobile technology, setting new industry standards for user privacy, device longevity, and sustainable manufacturing practices while maintaining uncompromising performance standards.
+--- c7
+Path: Software & Updates
+Text: Velvera — Technology, Refined. Life, Elevated.
+Crafted with precision. Powered by innovation. Designed for tomorrow.
+--- c8
+Path: Audio — Velvera Audio Series
+Text: Velvera — Technology, Refined. Life, Elevated.
+Crafted with precision. Powered by innovation. Designed for tomorrow.
+--- c9
+Path: Velvera One — Product Specifications
+Text: Velvera — Technology, Refined. Life, Elevated.
+Crafted with precision. Powered by innovation. Designed for tomorrow.
+--- c10
+Path: Velvera COMPANY OVERVIEW > COMPANY MISSION STATEMENT
+Text: Primary Mission:
+To architect and manufacture mobile computing devices that seamlessly integrate precision engineering, minimalist design philosophy, and human-centered technology solutions, empowering users to achieve optimal productivity and connectivity without sacrificing personal privacy or environmental responsibility.
+--- c11
+Path: Warranty & Service
+Text: Velvera — Technology, Refined. Life, Elevated.
+Crafted with precision. Powered by innovation. Designed for tomorrow.
+--- c12
+Path: Warranty & Service
+Text: Velvera is committed to delivering a worry-free ownership experience with transparent warranty coverage, nationwide service access, and AI-powered diagnostics. Whether you're in a metro city or a smaller town, support is always within reach.
+--- c13
+Path: Important Notes & Terms > Privacy & Data Security
+Text: Velvera is committed to safeguarding your digital rights, privacy, and data through a privacy-first design philosophy embedded in all our products and services.
+
+======================================================================
+QUESTION q0472: How does the undergraduate program differ from the graduate program at Cendara University's Department of Computer Science?
+EXPECTED PASSAGES:
+  [P1] The undergraduate program offers tracks such as Software Engineering, Artificial Intelligence, and Cybersecurity, with foundational and specialized courses designed for a bachelor's degree.
+  [P2] The graduate program focuses on advanced courses like Advanced Algorithms and Research Methods, designed for M.Sc./Ph.D. students, with a focus on in-depth studies and thesis research.
+CHUNKS TO JUDGE (12):
+--- c1
+Path: Cendara University Program Catalog > Additional Academic Opportunities
+Text: - Undergraduate Minors: Art History, Creative Writing, Environmental Policy, Global Studies, Data Science
+- Double Majors/Dual Degrees: Available in select programs with academic advising
+- Evening & Online Programs: Business, Computer Science, and Education courses available online and evenings for working professionals
+--- c2
+Path: Cendara University > Department of Nursing > B.N.S. in Nursing — Course Catalog
+Text: The Bachelor of Nursing Science (B.N.S.) program at Cendara University is designed to prepare students for registered nurse licensure and to excel in modern clinical environments. The curriculum blends rigorous academic coursework with hands-on experience in partner hospitals.
+--- c3
+Path: Cendara University > Graduate Program — M.Sc./Ph.D. in Computer Science > Core Graduate Courses > CS505: Research Methods in Computer Science
+Text: - Description:
+  - Methodologies and practices for conducting research in computer science, including literature review, research proposal, data collection and analysis, and academic writing.
+- Prerequisites: Graduate standing
+- Credit Hours: 2
+--- c4
+Path: Cendara University Employee Handbook > Company Culture
+Text: Thank you for being a part of Cendara University’s vibrant academic community!
+--- c5
+Path: Cendara University > Undergraduate Program — B.Sc. in Computer Science > Electives by Track > Artificial Intelligence
+Text: - CS441: Machine Learning
+- CS445: Natural Language Processing
+--- c6
+Path: Cendara University Entrance Exam Information > Exam Registration Process > 1. Determine Exam Eligibility
+Text: - Refer to your program page in the Online Program Catalog (https://catalog.cendara.edu) or consult with your assigned admissions counselor.
+- Check for exemption criteria (e.g., transfer of equivalent coursework, qualifying national/international test scores).
+--- c7
+Path: Contact
+Text: For more information about courses or degree requirements, please contact:
+Department of Computer Science
+Cendara University
+Email: cs-advising@cendara.edu
+Phone: +1 (845) 555-7812
+--- c8
+Path: Cendara University > Undergraduate Program — B.Sc. in Computer Science > Tracks Offered
+Text: - Software Engineering
+- Artificial Intelligence
+- Cybersecurity
+--- c9
+Path: Cendara University Entrance Exam Information > Exam Content and Format > Graduate Subject Exams
+Text: - Content and format are determined by each department; see graduate program entry in the Catalog (https://catalog.cendara.edu/graduate).
+--- c10
+Path: Cendara University > Undergraduate Program — B.Sc. in Computer Science > Course Listings > CS395: Special Topics in Computer Science
+Text: - Description:
+  - Offers in-depth study of new and emerging areas in computer science. Topics vary each semester and may include Internet of Things, Blockchain, or Advanced Web Development.
+- Prerequisites: Junior standing and instructor approval
+- Credit Hours: 3
+--- c11
+Path: Cendara University > Undergraduate Program — B.Sc. in Computer Science > Electives by Track > Software Engineering
+Text: - CS425: Advanced Software Engineering
+- CS432: DevOps and Continuous Integration
+--- c12
+Path: Cendara University > Undergraduate Program — B.Sc. in Computer Science > Course Listings > CS101: Introduction to Computer Science
+Text: - Description:
+  - An overview of the foundational concepts of computer science. Topics include algorithms, programming fundamentals, computer hardware, operating systems, and current trends in the field. Designed for students with little or no prior programming experience.
+- Prerequisites: None
+- Credit Hours: 3
+
+======================================================================
+QUESTION q0121: Why is it important to keep software up to date for online safety?
+EXPECTED PASSAGES:
+  [P1] Regularly update your operating system, apps, browsers, and antivirus programs to patch vulnerabilities.
+CHUNKS TO JUDGE (7):
+--- c1
+Path: ZX Bank – Safety Features Against Online Threats > 6. Regular Security Updates
+Text: - App Patching: Frequent updates to the ZX Bank Asia mobile app patch vulnerabilities and enhance defenses.
+- Phishing Protection: Built-in app features detect phishing links and sites, alerting users to potential threats.
+--- c2
+Path: Safety Practices to Protect Yourself from Online Threats > 10. Educate Yourself & Stay Informed
+Text: - Learn about new and emerging online threats.
+- Participate in cybersecurity awareness programs.
+Stay alert and proactive. Safe online habits protect your identity, money, and peace of mind!
+--- c3
+Path: Safety Practices to Protect Yourself from Online Threats
+Text: Staying safe online is crucial to protect your personal data, finances, and digital identity. Here are essential safety practices ("parasites" can be corrected as "practices") to follow:
+--- c4
+Path: Safety Practices to Protect Yourself from Online Threats > 9. Backup Important Data
+Text: - Regularly backup your files to a secure cloud service or external device.
+--- c5
+Path: Safety Practices to Protect Yourself from Online Threats > 4. Keep Software Up to Date
+Text: - Regularly update your operating system, apps, browsers, and antivirus programs to patch vulnerabilities.
+--- c6
+Path: Safety Practices to Protect Yourself from Online Threats > 5. Secure Your Devices
+Text: - Use a screen lock (PIN, password, or fingerprint) on smartphones and computers.
+- Install trusted antivirus and anti-malware software.
+--- c7
+Path: Velvera Watch Series — Usage Guide > Important Tips
+Text: - Software updates improve features and security—enable auto-update via the Velvera App.
+- Only use Velvera-certified chargers and accessories for safe operation.
+- Regularly back up health and fitness data to your linked account.
+
+======================================================================
+QUESTION q0344: “How do I apply for on-campus employment at Cendara University?”
+EXPECTED PASSAGES:
+  [P1] On-campus employment allows international students to work up to 20 hours per week during semesters and full-time during breaks. Opportunities include roles such as library assistant and research aide.
+  [P2] For employment, international students need to secure a job offer and can then apply for a Social Security Number (SSN).
+CHUNKS TO JUDGE (12):
+--- c1
+Path: Cendara University Affiliations & Exchange Programs > 5. How to Apply
+Text: For Faculty/Researchers:
+- Contact departmental international liaison for available placements.
+- Prepare research proposal or teaching plan.
+- Attach CV and evidence of institutional support from home university.
+--- c2
+Path: Cendara University Placement Report > Placement Process
+Text: 1. Registration: Eligible final-year students register with the Center for Career Development and submit CVs.
+2. Pre-Placement Training: Includes resume workshops, interview preparation, group discussions, and aptitude tests.
+3. Company Presentations: Employers visit campus (virtually or in-person) to describe roles and organizational culture.
+4. Application & Shortlisting: Students apply to open positions; employers shortlist candidates based on their criteria.
+5. Interviews & Assessments: Conducted on campus or offsite, followed by HR and technical interviews.
+6. Offer Rollout: Successful candidates receive offer letters; assistance provided in decision-making and negotiations.
+Note: Specialized support is provided for international students, differently abled students, and those seeking opportunities in non-traditional sectors.
+--- c3
+Path: Cendara University Enrollment Procedures > Step-by-Step Registration Process > 1. Pre-Enrollment Preparation
+Text: - Review Academic Program Requirements
+  - Access your intended degree requirements via the Online Program Catalog (https://catalog.cendara.edu) or visit your departmental academic advisor.
+- Check Key Dates
+  - Refer to the Academic Calendar for application, registration, and add/drop deadlines.
+- Meet with Your Advisor (Strongly Recommended)
+  - Schedule an appointment through the Student Portal to discuss academic planning, transfer credits, prerequisites, and individualized schedules.
+--- c4
+Path: Cendara University Affiliations & Exchange Programs > 5. How to Apply
+Text: For Cendara University Students:
+- Attend a mandatory Exchange Program Information Session (monthly, OIA Conference Room).
+- Consult with academic advisors for course and credit transfer planning.
+- Submit complete application and supporting materials (transcript, personal statement, recommendation letter) by March 1 (Fall) or October 1 (Spring).
+--- c5
+Path: Cendara University Affiliations & Exchange Programs > 5. How to Apply
+Text: For Inbound Students:
+- Must be nominated by partner institution coordinator.
+- Submit online application via Cendara University OIA Portal.
+- Provide proof of English proficiency (TOEFL iBT ≥ 80 or IELTS ≥ 6.0 unless enrolled in English-medium program).
+--- c6
+Path: Cendara University Placement Report > Career Services at Cendara
+Text: Cendara University’s Center for Career Development (CCD) provides the following services:
+- On-Campus Recruitment Drives
+- Industry Internship Programs
+- Career Counseling & Resume Workshops
+- Mock Interviews & Assessment Centers
+- Employer Networking Events
+- Alumni Mentorship Program
+- Graduate and Professional School Advising
+--- c7
+Path: Notes
+Text: - Course Rotation: Some courses are offered every semester, while others are available annually or biennially. Current schedule available on the Cendara University portal.
+- Enrollment: For prerequisites marked “departmental approval,” contact the department office at management@cendara.edu.
+- Internship and Practicum: Placement assistance is provided. Enrollment contingent on GPA and advisor recommendation.
+--- c8
+Path: Final Tips for Success
+Text: We are delighted you chose Cendara University. Welcome to your new academic home!
+--- c9
+Path: Cendara University Placement Report > Contact & Placement Policy
+Text: For more information, contact career.services@cendara.edu or visit the Center for Career Development, Student Services Building, Room 102.
+--- c10
+Path: Cendara University Employee Handbook > Company Culture
+Text: Thank you for being a part of Cendara University’s vibrant academic community!
+--- c11
+Path: Cendara University Financial Aid Guide > 5. Work-Study Employment
+Text: Cendara’s Federal and Institutional Work-Study programs provide part-time, on-campus jobs to assist students in meeting expenses.
+--- c12
+Path: Cendara University Placement Report > Overview
+Text: Cendara University is committed to bridging academic excellence with meaningful career opportunities for its graduates. Our robust campus placement program leverages strong industry connections, comprehensive career services, and dedicated faculty mentorship to ensure that students from all academic backgrounds transition successfully into the workforce, further study, or entrepreneurial ventures.
+
+======================================================================
+QUESTION q0180: Is there a ZX Bank branch in Bagmati Province?
+EXPECTED PASSAGES:
+  [P1] Bagmati Province
+1. New Road, Kathmandu | IFSC Code: ZXIN0003001 | Contact Number: +977-1-4256011
+2. Lagankhel Chowk, Lalitpur | IFSC Code: ZXIN0003002 | Contact Number: +977-1-5531033
+3. Banepa Main Road, Kavre | IFSC Code: ZXIN0003003 | Contact Number: +977-11-661748
+4. Hetauda Bazar, Makwanpur | IFSC Code: ZXIN0003004 | Contact Number: +977-57-520848
+CHUNKS TO JUDGE (12):
+--- c1
+Path: How to Convert Your Salary Account to a Savings Account at ZX Bank
+Text: ZX Bank Ltd. | Your trusted banking partner in South Asia
+--- c2
+Path: ZX Bank Branch Network in Nepal > Province No. 1
+Text: - Branch Address: 1. Biratnagar Main Road, Biratnagar-9 | IFSC Code: ZXIN0001001 | Contact Number: +977-21-570001
+- Branch Address: 2. Mechi Highway, Birtamode-3 | IFSC Code: ZXIN0001002 | Contact Number: +977-23-530776
+- Branch Address: 3. Damak Bazaar, Damak-5, Jhapa | IFSC Code: ZXIN0001003 | Contact Number: +977-23-582334
+- Branch Address: 4. Koshi Rajmarg, Itahari-2, Sunsari | IFSC Code: ZXIN0001004 | Contact Number: +977-25-586211
+--- c3
+Path: Fast Cross-Border Payments with ZX Bank > Ready to Get Started?
+Text: Experience the power of effortless cross-border banking in South Asia with ZX Bank!
+--- c4
+Path: ZX Bank Branch Network in Nepal > Lumbini Province
+Text: - Branch Address: 1. Traffic Chowk, Butwal | IFSC Code: ZXIN0005001 | Contact Number: +977-71-537153
+- Branch Address: 2. Nepalgunj Road, Kohalpur, Banke | IFSC Code: ZXIN0005002 | Contact Number: +977-81-520211
+- Branch Address: 3. Siddharthanagar-8, Bhairahawa | IFSC Code: ZXIN0005003 | Contact Number: +977-71-525115
+- Branch Address: 4. Ghorahi Buspark, Dang | IFSC Code: ZXIN0005004 | Contact Number: +977-82-562323
+--- c5
+Path: ZX Bank Branch Network in Nepal
+Text: ZX Bank has established a robust and customer-focused branch network across Nepal, ensuring that both urban and semi-urban populations have easy access to modern banking services. With a strategic focus on digital onboarding, remittance corridors, and personalized service, ZX Bank's 20 branches are thoughtfully distributed across key provinces. This broad presence enables efficient banking experiences, remittances, and financial inclusion in all major regions of the country.
+--- c6
+Path: ZX Bank Ltd. – Bangalore Branch Network
+Text: ZX Bank is committed to providing comprehensive and accessible financial services across Bangalore, one of India’s most dynamic metropolitan cities. With a robust branch network distributed throughout North, South, East, West, and Central Bangalore, customers enjoy seamless banking solutions close to their neighborhoods. The branches are strategically located to cater to residential, commercial, and emerging tech districts, ensuring a convenient banking experience for every customer.
+--- c7
+Path: ZX Bank Branch Network in Nepal > Gandaki Province
+Text: - Branch Address: 1. Chipledhunga, Pokhara-9 | IFSC Code: ZXIN0004001 | Contact Number: +977-61-534620
+- Branch Address: 2. Prithvi Chowk, Pokhara-13 | IFSC Code: ZXIN0004002 | Contact Number: +977-61-574125
+- Branch Address: 3. Baglung Bazar, Baglung | IFSC Code: ZXIN0004003 | Contact Number: +977-68-520430
+- Branch Address: 4. Besisahar Road, Lamjung | IFSC Code: ZXIN0004004 | Contact Number: +977-66-520223
+--- c8
+Path: ZX Bank Branch Network in Bhopal
+Text: ZX Bank Ltd. maintains a strong presence in Bhopal, ensuring convenient access to its services for customers across the city's diverse neighbourhoods. With a carefully distributed network of eight branches throughout North, South, East, West, and Central Bhopal, customers benefit from seamless banking facilities in both residential and commercial hubs. Each branch is equipped to offer comprehensive retail, corporate, and digital banking solutions tailored to local needs.
+--- c9
+Path: ZX Bank Branch Network in Nepal > Bagmati Province
+Text: - Branch Address: 1. New Road, Kathmandu | IFSC Code: ZXIN0003001 | Contact Number: +977-1-4256011
+- Branch Address: 2. Lagankhel Chowk, Lalitpur | IFSC Code: ZXIN0003002 | Contact Number: +977-1-5531033
+- Branch Address: 3. Banepa Main Road, Kavre | IFSC Code: ZXIN0003003 | Contact Number: +977-11-661748
+- Branch Address: 4. Hetauda Bazar, Makwanpur | IFSC Code: ZXIN0003004 | Contact Number: +977-57-520848
+--- c10
+Path: ZX Bank – Bangladesh ATM Locations
+Text: ZX Bank provides convenient banking access across Bangladesh through its growing ATM network. Below is a list of our ATM locations and addresses:
+- No.: 1 | City: Dhaka | Address: Plot 12, Gulshan Avenue, Gulshan-2, Dhaka-1212
+- No.: 2 | City: Dhaka | Address: 101 Motijheel Commercial Area, Dhaka-1000
+- No.: 3 | City: Chattogram | Address: 33 Agrabad C/A, Chattogram-4100
+- No.: 4 | City: Sylhet | Address: 15 Zindabazar, Sylhet-3100
+- No.: 5 | City: Khulna | Address: 55 Upper Jessore Road, Khulna-9100
+- No.: 6 | City: Rajshahi | Address: 8 Boalia, Rajshahi-6000
+- No.: 7 | City: Barisal | Address: 21 Sadar Road, Barisal-8200
+- No.: 8 | City: Rangpur | Address: 40 Station Road, Rangpur-5400
+- No.: 9 | City: Mymensingh | Address: 73 Kachijhuli, Mymensingh-2200
+- No.: 10 | City: Cumilla | Address: 92 Kandirpar, Cumilla-3500
+- No.: 11 | City: Narayanganj | Address: 7 Tanbazar, Narayanganj-1400
+- No.: 12 | City: Gazipur | Address: 65 Joydebpur, Gazipur-1700
+- No.: 13 | City: Bogura | Address: 20 Sherpur Road, Bogura-5800
+- No.: 14 | City: Jessore | Address: 13 Monihar More, Jessore-7400
+- No.: 15 | City: Savar | Address: 44 Thana Road, Savar, Dhaka-1340
+- No.: 16 | City: Sirajganj | Address: 77 Station Road, Sirajganj-6700
+- No.: 17 | City: Tangail | Address: 11 Pouroshova Road, Tangail-1900
+- No.: 18 | City: Pabna | Address: 29 Hazi Ahmed Road, Pabna-6600
+Need Help?
+Locate your nearest ATM with the ZX Bank Asia App (#) or visit www.zxbank.asia (http://www.zxbank.asia)
+--- c11
+Path: ZX Bank Bangladesh Branch Network
+Text: ZX Bank maintains a robust presence in Bangladesh, facilitating financial inclusion and growth through a network of strategically located branches. With a total of 18 branches distributed across major regions—Dhaka, Chittagong, Khulna, Rajshahi, and Sylhet—the bank ensures accessible banking services for individuals and businesses alike. Each branch offers comprehensive banking facilities, from retail and corporate banking to digital onboarding and remittance support.
+--- c12
+Path: ZX Bank Branch Network in Nepal > Madhesh Province
+Text: - Branch Address: 1. Janakpur Road, Janakpur-4 | IFSC Code: ZXIN0002001 | Contact Number: +977-41-528992
+- Branch Address: 2. Birgunj Chhapkaiya, Birgunj Metropolitan | IFSC Code: ZXIN0002002 | Contact Number: +977-51-533315
+- Branch Address: 3. Gaur Chowk, Rautahat | IFSC Code: ZXIN0002003 | Contact Number: +977-55-520705
+- Branch Address: 4. Malangwa Main Bazaar, Sarlahi | IFSC Code: ZXIN0002004 | Contact Number: +977-46-520321
+
+======================================================================
+QUESTION q0414: How can an employee apply for conference funding at Cendara University?
+EXPECTED PASSAGES:
+  [P1] To apply for conference funding, employees must complete the Conference Funding Application form and submit it to the Office of Academic Affairs at least eight weeks prior to the event, including a conference agenda, statement of purpose, and estimated budget. Applications are reviewed monthly by the Professional Development Committee.
+CHUNKS TO JUDGE (10):
+--- c1
+Path: Cendara University Financial Aid Guide
+Text: Academic Year 2024–2025
+The Office of Financial Assistance is dedicated to making a Cendara University education accessible and affordable. Cendara offers a range of scholarships, grants, loans, and work-study opportunities to help offset educational expenses outlined in the annual fee structure. This guide details available aid programs and provides step-by-step application instructions.
+--- c2
+Path: Cendara University Financial Aid Guide > 3. Grants
+Text: - Grant Name: Cendara Access Grant | Eligibility: Undergrad (full-time); based on demonstrated financial need | Value per Year: $2,000–$8,000 | Application: FAFSA or CSS Profile
+- Grant Name: Federal Pell Grant | Eligibility: U.S. citizens/permanent residents; demonstrated high need | Value per Year: Up to $7,395 | Application: FAFSA
+- Grant Name: State Opportunity Grant | Eligibility: Indiana residents (full-time undergrad/grad); need-based | Value per Year: $1,200–$4,500 | Application: FAFSA
+- Grant Name: Graduate Tuition Grant | Eligibility: Graduate students (limited selection) | Value per Year: $2,500–$5,000 | Application: FAFSA or separate app
+--- c3
+Path: Cendara University Affiliations & Exchange Programs > 5. How to Apply
+Text: For Cendara University Students:
+- Attend a mandatory Exchange Program Information Session (monthly, OIA Conference Room).
+- Consult with academic advisors for course and credit transfer planning.
+- Submit complete application and supporting materials (transcript, personal statement, recommendation letter) by March 1 (Fall) or October 1 (Spring).
+--- c4
+Path: Cendara University Employee Handbook > Company Culture
+Text: Thank you for being a part of Cendara University’s vibrant academic community!
+--- c5
+Path: Cendara University > Professional Development Policy > 4. Conference Attendance > 4.1 Eligibility
+Text: - All academic and administrative staff are eligible to apply for funding to attend professional conferences, symposia, or workshops relevant to their roles or departmental objectives.
+- Each employee may receive funding for up to two (2) conferences per academic year, subject to budget limitations.
+--- c6
+Path: Cendara University > Professional Development Policy > 4. Conference Attendance > 4.2 Application Process
+Text: - Submission: Complete the Conference Funding Application form and submit it to the Office of Academic Affairs at least eight weeks prior to the event.
+- Supporting Documents: Applications should include a conference agenda, statement of purpose, and estimated budget.
+- Approval: Applications are reviewed monthly by the Professional Development Committee; decisions are communicated within 14 business days.
+--- c7
+Path: Cendara University Financial Aid Guide > 7. Additional Financial Support Resources
+Text: - Outside Scholarships: Students encouraged to apply for external awards (employers, civic groups, national competitions).
+- Payment Plans: Flexible semester installment plans available via the Bursar’s Office.
+- Emergency Assistance Fund: One-time support for unforeseen crises; contact deanofstudents@cendara.edu.
+--- c8
+Path: Cendara University Financial Aid Guide > 6. Application Procedures > Step 2: Complete Applications
+Text: - Aid Type: Federal Aid (U.S.) | Required Application(s): FAFSA | Link / Submission Method: https://studentaid.gov (https://studentaid.gov) (School Code: 036469)
+- Aid Type: Need-Based Aid (Intl) | Required Application(s): CSS Profile | Link / Submission Method: https://cssprofile.collegeboard.org (https://cssprofile.collegeboard.org)
+- Aid Type: University Scholarships | Required Application(s): Cendara Scholarship Portal | Link / Submission Method: scholarships.cendara.edu/apply (https://scholarships.cendara.edu/apply)
+- Aid Type: Indiana State Grants | Required Application(s): FAFSA (by April 15) | Link / Submission Method: Same as above
+- Aid Type: Graduate Department Awards | Required Application(s): Dept. Application | Link / Submission Method: Contact department directly
+--- c9
+Path: Cendara University > Professional Development Policy > 4. Conference Attendance > 4.4 Reporting Requirement
+Text: - Upon return, attendees are required to submit a brief report summarizing key learnings and potential applications at Cendara University.
+- Attendees are encouraged to present a summary session or workshop within their department.
+--- c10
+Path: Cendara University Employee Handbook > Benefits Overview > 3.4 Professional Development
+Text: - Annual stipend of $800 for conferences, workshops, or continuing education.
+- Tuition reimbursement for approved coursework at Cendara or partner institutions (up to 50% tuition).
+- Access to on-campus seminars and leadership training.
+
+======================================================================
+QUESTION q0641: Is Aventro Motors led by its founders?
+EXPECTED PASSAGES:
+  [P1] The company remains privately held by the founding group, with a minority stake held by a consortium of green-tech investors since 2020.
+CHUNKS TO JUDGE (9):
+--- c1
+Path: Aventro Motors Pvt. Ltd. > Key Ownership & Leadership
+Text: - Founder & CEO: Amit Bansal
+  - Visionary entrepreneur and engineer; previously worked at global automotive majors.
+- Co-Founder & CTO: Priya Mehra
+  - Holds a PhD in Automotive Engineering, driving technological advancement and R&D.
+- Head of Operations: Rakesh Singh
+- Chief Financial Officer: Sunita Rao
+--- c2
+Path: Adjusting the Seat Positions in Aventro Motors Vehicles
+Text: Drive safe, drive smart with Aventro!
+--- c3
+Path: Best Ways to Use Your headlamps Based on Road, Traffic, and Climate
+Text: Drive safe and see farther, with Aventro Motors!
+--- c4
+Path: Aventro Motors: How to Change a Tyre
+Text: Drive safe with Aventro Motors!
+--- c5
+Path: Aventro Motors Pvt. Ltd. > Growth Journey (Year-wise Highlights)
+Text: - Year: 2011 | Milestone: Company Founded in Gurugram, Haryana | Annual Employees: 10 | Notable Milestone: R&D setup
+- Year: 2013 | Milestone: Launched Aventro Aero (Petrol & Diesel) | Annual Employees: 100 | Notable Milestone: First model released
+- Year: 2015 | Milestone: Inaugurated manufacturing plant in Haryana | Annual Employees: 300 | Notable Milestone: Factory operational
+- Year: 2017 | Milestone: Rolled out Electric & Hybrid Variants | Annual Employees: 500 | Notable Milestone: Entered EVs/Hybrids
+- Year: 2019 | Milestone: 10th dealership opened; 1,000th car on road | Annual Employees: 1200 | Notable Milestone: Market expansion
+- Year: 2020 | Milestone: Green-tech investor funding | Annual Employees: 1500 | Notable Milestone: EV development boost
+- Year: 2021 | Milestone: Launched advanced infotainment & connected car features | Annual Employees: 1700 | Notable Milestone: Digital innovation
+- Year: 2023 | Milestone: 20+ service centers across India; launched "Aventro Zen" | Annual Employees: 2000 | Notable Milestone: National footprint
+- Year: 2024 | Milestone: Crossed 50,000 cumulative vehicle sales | Annual Employees: 2100 | Notable Milestone: Sales milestone
+--- c6
+Path: Aventro Motors Pvt. Ltd. > Company Overview
+Text: Aventro Motors Pvt. Ltd. is one of India's rapidly growing automobile manufacturers, renowned for its innovation in both conventional and alternative powertrain technologies. The company offers a comprehensive lineup of passenger cars that includes petrol, diesel, electric, and hybrid variants.
+--- c7
+Path: Careers at Aventro Motors Pvt. Ltd.
+Text: Welcome to Aventro Motors Pvt. Ltd., a pioneer in the Indian automotive industry! We’re committed to innovation, quality, and driving the future of mobility. Join our passionate team and take the next step in your career.
+--- c8
+Path: Aventro Motors Pvt. Ltd. > Company History
+Text: Aventro Motors was founded in 2011 in Gurugram, Haryana, with a vision to redefine the automotive landscape in India by offering a perfect blend of technology, affordability, and sustainability. Starting with a compact team of automobile enthusiasts, Aventro made its market debut in 2013 with the launch of the Aventro Aero.
+--- c9
+Path: Aventro Motors Pvt. Ltd. > Key Ownership & Leadership
+Text: The company remains privately held by the founding group, with a minority stake held by a consortium of green-tech investors since 2020.
+

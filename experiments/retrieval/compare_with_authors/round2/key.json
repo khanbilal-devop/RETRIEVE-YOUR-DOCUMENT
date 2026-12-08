@@ -1,0 +1,7032 @@
+{
+ "questions": {
+  "q0656": {
+   "company": "Aventro Motors",
+   "question": "How do I set my car AC to defog quickly during the monsoon?",
+   "expected_passages": 1,
+   "chunks": {
+    "c1": "authors: Best Ways to Use Your Car AC.md",
+    "c2": "authors: Best Ways to Use Your Car AC.md",
+    "c3": "ours: 3e2033e6cce646fefe04bdda8b8fecf39c75fa33950dc7e1cf1797e23c5a3204_7",
+    "c4": "authors: Best Ways to Use Your Car AC.md",
+    "c5": "ours: 3e2033e6cce646fefe04bdda8b8fecf39c75fa33950dc7e1cf1797e23c5a3204_2",
+    "c6": "authors: Best Ways to Use Your Car AC.md",
+    "c7": "authors: Best Ways to Use Your Car AC.md",
+    "c8": "authors: Best Ways to Use Your Car AC.md",
+    "c9": "authors: Best Ways to Use Your Car AC.md",
+    "c10": "authors: Best Ways to Use Your Car AC.md"
+   },
+   "top5": {
+    "authors, normal chunks": [
+     "c9",
+     "c10",
+     "c1",
+     "c6",
+     "c2"
+    ],
+    "authors, fewer-token chunks": [
+     "c8",
+     "c8",
+     "c7",
+     "c7",
+     "c4"
+    ]
+   },
+   "copy_of_higher": {
+    "authors, normal chunks": [
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "authors, fewer-token chunks": [
+     false,
+     true,
+     false,
+     true,
+     false
+    ]
+   },
+   "gpt41_relevant": {
+    "authors, normal chunks": [
+     true,
+     true,
+     false,
+     false,
+     false
+    ],
+    "authors, fewer-token chunks": [
+     true,
+     true,
+     true,
+     true,
+     false
+    ]
+   },
+   "anchors": {
+    "c3": "c7",
+    "c5": "c3"
+   }
+  },
+  "q0117": {
+   "company": "ZX Bank",
+   "question": "What are the minimum balance requirements for different ZX Bank account types?",
+   "expected_passages": 1,
+   "chunks": {
+    "c1": "authors: Current Account Overview.md",
+    "c2": "ours: 90b1b29fbe5faa35932a59afaa14fa0d02454f08e030d329dbb2d259e0a69f72_6",
+    "c3": "authors: Savings Account Overview.md",
+    "c4": "ours: 686d6e8ddf0603e7d0d43c240665041bd7518b96c2df005da1601473c4bac161_2",
+    "c5": "authors: Salary Saving Account.md",
+    "c6": "authors: Current Account Overview.md",
+    "c7": "authors: Savings Account Overview.md",
+    "c8": "authors: Current Account Overview.md",
+    "c9": "authors: Salary Saving Account.md"
+   },
+   "top5": {
+    "authors, normal chunks": [
+     "c3",
+     "c8",
+     "c5",
+     "c1",
+     "c9"
+    ],
+    "authors, fewer-token chunks": [
+     "c7",
+     "c7",
+     "c7",
+     "c6",
+     "c6"
+    ]
+   },
+   "copy_of_higher": {
+    "authors, normal chunks": [
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "authors, fewer-token chunks": [
+     false,
+     true,
+     true,
+     false,
+     true
+    ]
+   },
+   "gpt41_relevant": {
+    "authors, normal chunks": [
+     true,
+     false,
+     false,
+     false,
+     false
+    ],
+    "authors, fewer-token chunks": [
+     true,
+     true,
+     true,
+     false,
+     false
+    ]
+   },
+   "anchors": {
+    "c2": "c4",
+    "c4": "c9"
+   }
+  },
+  "q0160": {
+   "company": "ZX Bank",
+   "question": "How is ZX Bank's branch network distributed in Kolkata?",
+   "expected_passages": 1,
+   "chunks": {
+    "c1": "ours: 96c21abcfe965fb16f34f96a2e0c9ed10952cac783218e5b03ad39a3a0ed372a_1",
+    "c2": "authors: Branches in Kolkata.md",
+    "c3": "authors: Branches in Kolkata.md",
+    "c4": "authors: Branches in Kolkata.md",
+    "c5": "authors: Bangalore Branch Network.md",
+    "c6": "authors: Branches in Kolkata.md",
+    "c7": "authors: Bangladesh Branch Network.md",
+    "c8": "authors: Branches in Kolkata.md",
+    "c9": "ours: 96c21abcfe965fb16f34f96a2e0c9ed10952cac783218e5b03ad39a3a0ed372a_2"
+   },
+   "top5": {
+    "authors, normal chunks": [
+     "c3",
+     "c7",
+     "c5",
+     "c8",
+     "c4"
+    ],
+    "authors, fewer-token chunks": [
+     "c6",
+     "c6",
+     "c6",
+     "c2",
+     "c2"
+    ]
+   },
+   "copy_of_higher": {
+    "authors, normal chunks": [
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "authors, fewer-token chunks": [
+     false,
+     true,
+     true,
+     false,
+     true
+    ]
+   },
+   "gpt41_relevant": {
+    "authors, normal chunks": [
+     true,
+     false,
+     false,
+     true,
+     true
+    ],
+    "authors, fewer-token chunks": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ]
+   },
+   "anchors": {
+    "c1": "c4",
+    "c9": "c3"
+   }
+  },
+  "q0442": {
+   "company": "Cendara University",
+   "question": "Why is Cendara University recognized internationally?",
+   "expected_passages": 2,
+   "chunks": {
+    "c1": "authors: research_overview.md",
+    "c2": "authors: student_exchange_program.md",
+    "c3": "authors: accreditation_status.md",
+    "c4": "authors: accreditation_status.md",
+    "c5": "authors: research_overview.md",
+    "c6": "authors: accreditation_status.md",
+    "c7": "ours: 391c386ca363f117acc2b90ec1d67b17cc8d221d2f19e51c0e957dc865f4d85d_1",
+    "c8": "ours: 57f634d13d877250637a81f64fe71b338f342fbe3149fff643994df5296c80bf_8",
+    "c9": "authors: university_overview.md"
+   },
+   "top5": {
+    "authors, normal chunks": [
+     "c4",
+     "c1",
+     "c9",
+     "c3",
+     "c2"
+    ],
+    "authors, fewer-token chunks": [
+     "c6",
+     "c6",
+     "c6",
+     "c6",
+     "c5"
+    ]
+   },
+   "copy_of_higher": {
+    "authors, normal chunks": [
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "authors, fewer-token chunks": [
+     false,
+     true,
+     true,
+     true,
+     false
+    ]
+   },
+   "gpt41_relevant": {
+    "authors, normal chunks": [
+     true,
+     false,
+     true,
+     true,
+     false
+    ],
+    "authors, fewer-token chunks": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ]
+   },
+   "anchors": {
+    "c8": "c6",
+    "c7": "c5"
+   }
+  },
+  "q0144": {
+   "company": "ZX Bank",
+   "question": "Is ZX Bank compliant with international financial regulations?",
+   "expected_passages": 1,
+   "chunks": {
+    "c1": "authors: About ZX Bank Ltd.md",
+    "c2": "ours: 472bb80a7bcfff8bc26e4181588f303e1a151413ebe19795099a27778131d67a_2",
+    "c3": "ours: f9451eded52e55a57a157eb376a1b40beebcf46d56f6c59a611412abe199aafa_1",
+    "c4": "authors: Cross-Border Payments.md",
+    "c5": "authors: Cross-Border Payments.md",
+    "c6": "authors: Cross-Border Payments.md",
+    "c7": "authors: Safety Features.md",
+    "c8": "authors: Bangalore Branch Network.md",
+    "c9": "authors: About ZX Bank Ltd.md"
+   },
+   "top5": {
+    "authors, normal chunks": [
+     "c4",
+     "c8",
+     "c7",
+     "c6",
+     "c9"
+    ],
+    "authors, fewer-token chunks": [
+     "c5",
+     "c5",
+     "c5",
+     "c1",
+     "c1"
+    ]
+   },
+   "copy_of_higher": {
+    "authors, normal chunks": [
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "authors, fewer-token chunks": [
+     false,
+     true,
+     true,
+     false,
+     true
+    ]
+   },
+   "gpt41_relevant": {
+    "authors, normal chunks": [
+     true,
+     false,
+     false,
+     false,
+     false
+    ],
+    "authors, fewer-token chunks": [
+     true,
+     true,
+     true,
+     false,
+     false
+    ]
+   },
+   "anchors": {
+    "c2": "c1",
+    "c3": "c6"
+   }
+  },
+  "q0488": {
+   "company": "Cendara University",
+   "question": "Can you describe the academic structure of Cendara University?",
+   "expected_passages": 1,
+   "chunks": {
+    "c1": "authors: campus_overview.md",
+    "c2": "authors: program_catalog.md",
+    "c3": "ours: 89082e3dd3f82ccc005b8ecee73b64c9e0e3e52f10d1fc25a322f99539be2d55_1",
+    "c4": "authors: program_catalog.md",
+    "c5": "authors: campus_overview.md",
+    "c6": "authors: university_overview.md",
+    "c7": "authors: student_handbook.md",
+    "c8": "authors: campus_overview.md",
+    "c9": "ours: 391c386ca363f117acc2b90ec1d67b17cc8d221d2f19e51c0e957dc865f4d85d_1"
+   },
+   "top5": {
+    "authors, normal chunks": [
+     "c7",
+     "c5",
+     "c2",
+     "c6",
+     "c4"
+    ],
+    "authors, fewer-token chunks": [
+     "c1",
+     "c1",
+     "c1",
+     "c1",
+     "c8"
+    ]
+   },
+   "copy_of_higher": {
+    "authors, normal chunks": [
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "authors, fewer-token chunks": [
+     false,
+     true,
+     true,
+     true,
+     false
+    ]
+   },
+   "gpt41_relevant": {
+    "authors, normal chunks": [
+     false,
+     false,
+     true,
+     false,
+     true
+    ],
+    "authors, fewer-token chunks": [
+     false,
+     false,
+     false,
+     false,
+     true
+    ]
+   },
+   "anchors": {
+    "c3": "c8",
+    "c9": "c2"
+   }
+  },
+  "q0583": {
+   "company": "Aventro Motors",
+   "question": "What should I do if my Aventro Motors vehicle shows a Battery Warning Light?",
+   "expected_passages": 1,
+   "chunks": {
+    "c1": "authors: How to Start Your Aventro Car.md",
+    "c2": "authors: Best Ways to Use Your headlamps.md",
+    "c3": "authors: How to Open the Door When the Car Key Remote Battery is Dead.md",
+    "c4": "ours: ef467f488697a6897cc8dc3ff005f0cd5f3cdbead741628c940589398b964211_7",
+    "c5": "authors: How to Handle Engine Wont Start Issue.md",
+    "c6": "authors: Instrument Cluster Warning Alerts.md",
+    "c7": "authors: Aventro  Connectivity.md",
+    "c8": "authors: Instrument Cluster Warning Alerts.md",
+    "c9": "ours: 3a8effa9233a272d2c41be42f4f36a59bd692c762ef132a732882661b3f0a9e5_23",
+    "c10": "authors: How to Start Your Aventro Car.md"
+   },
+   "top5": {
+    "authors, normal chunks": [
+     "c8",
+     "c10",
+     "c2",
+     "c3",
+     "c7"
+    ],
+    "authors, fewer-token chunks": [
+     "c6",
+     "c6",
+     "c1",
+     "c1",
+     "c5"
+    ]
+   },
+   "copy_of_higher": {
+    "authors, normal chunks": [
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "authors, fewer-token chunks": [
+     false,
+     true,
+     false,
+     true,
+     false
+    ]
+   },
+   "gpt41_relevant": {
+    "authors, normal chunks": [
+     true,
+     false,
+     false,
+     false,
+     false
+    ],
+    "authors, fewer-token chunks": [
+     false,
+     false,
+     false,
+     false,
+     true
+    ]
+   },
+   "anchors": {
+    "c9": "c7",
+    "c4": "c9"
+   }
+  },
+  "q0875": {
+   "company": "Velvera Technologies",
+   "question": "How does charging the Velvera Pencil differ from the Velvera Stand Pro?",
+   "expected_passages": 2,
+   "chunks": {
+    "c1": "authors: productivity_tools_usage_guide.md",
+    "c2": "authors: productivity_tools_usage_guide.md",
+    "c3": "ours: 51fe6c869b8d747ff1ffdd702ea1b90f25591a4dad113b725509912c8ee3e521_1",
+    "c4": "authors: accessories.md",
+    "c5": "authors: accessories.md",
+    "c6": "authors: velvera_pad.md",
+    "c7": "authors: productivity_tools_usage_guide.md",
+    "c8": "authors: accessories.md",
+    "c9": "authors: productivity_tools_usage_guide.md",
+    "c10": "authors: tablet_usage_guide.md",
+    "c11": "ours: 2d830ae23b2ceacced00e68612a1e88570451dc0a538b5a1dcbd1bef8979f127_18",
+    "c12": "authors: tablet_usage_guide.md"
+   },
+   "top5": {
+    "authors, normal chunks": [
+     "c12",
+     "c2",
+     "c1",
+     "c6",
+     "c8"
+    ],
+    "authors, fewer-token chunks": [
+     "c10",
+     "c4",
+     "c7",
+     "c5",
+     "c9"
+    ]
+   },
+   "copy_of_higher": {
+    "authors, normal chunks": [
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "authors, fewer-token chunks": [
+     false,
+     false,
+     false,
+     false,
+     false
+    ]
+   },
+   "gpt41_relevant": {
+    "authors, normal chunks": [
+     false,
+     true,
+     true,
+     false,
+     true
+    ],
+    "authors, fewer-token chunks": [
+     false,
+     false,
+     true,
+     false,
+     true
+    ]
+   },
+   "anchors": {
+    "c3": "c4",
+    "c11": "c2"
+   }
+  },
+  "q0027": {
+   "company": "ZX Bank",
+   "question": "How many branches does ZX Bank have in Central Bangalore?",
+   "expected_passages": 1,
+   "chunks": {
+    "c1": "authors: Bangalore Branch Network.md",
+    "c2": "authors: Bangalore Branch Network.md",
+    "c3": "authors: Bangalore Branch Network.md",
+    "c4": "authors: Bangalore Branch Network.md",
+    "c5": "authors: Bangalore Branch Network.md",
+    "c6": "ours: 83eb2be9d08c8d8e64476e634c441276bfa2aa7b7298687413723cbe60665386_1",
+    "c7": "authors: Bangalore Branch Network.md",
+    "c8": "authors: Bangalore Branch Network.md",
+    "c9": "ours: 83eb2be9d08c8d8e64476e634c441276bfa2aa7b7298687413723cbe60665386_6"
+   },
+   "top5": {
+    "authors, normal chunks": [
+     "c5",
+     "c7",
+     "c3",
+     "c4",
+     "c8"
+    ],
+    "authors, fewer-token chunks": [
+     "c1",
+     "c1",
+     "c1",
+     "c2",
+     "c2"
+    ]
+   },
+   "copy_of_higher": {
+    "authors, normal chunks": [
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "authors, fewer-token chunks": [
+     false,
+     true,
+     true,
+     false,
+     true
+    ]
+   },
+   "gpt41_relevant": {
+    "authors, normal chunks": [
+     false,
+     true,
+     false,
+     false,
+     false
+    ],
+    "authors, fewer-token chunks": [
+     true,
+     true,
+     true,
+     false,
+     false
+    ]
+   },
+   "anchors": {
+    "c9": "c5",
+    "c6": "c4"
+   }
+  },
+  "q0419": {
+   "company": "Cendara University",
+   "question": "“How can students enroll in upper-level finance courses?”",
+   "expected_passages": 2,
+   "chunks": {
+    "c1": "authors: enrollment_process.md",
+    "c2": "ours: 6bd8ec7183ee0407dee579078b609dfea17f3ef31420c3235cfc8de2a0a0d4ab_22",
+    "c3": "authors: financial_aid.md",
+    "c4": "ours: da484ed3eee270e1ae51958db7a79a0017aea45cfb553c17b5a8be2fbf6aa185_18",
+    "c5": "authors: enrollment_process.md",
+    "c6": "authors: dept_of_Finance_Catalog.md",
+    "c7": "authors: dept_of_Finance_Catalog.md",
+    "c8": "authors: fee_structure.md",
+    "c9": "authors: dept_of_Management_Catalog.md"
+   },
+   "top5": {
+    "authors, normal chunks": [
+     "c7",
+     "c3",
+     "c5",
+     "c8",
+     "c1"
+    ],
+    "authors, fewer-token chunks": [
+     "c9",
+     "c9",
+     "c9",
+     "c9",
+     "c6"
+    ]
+   },
+   "copy_of_higher": {
+    "authors, normal chunks": [
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "authors, fewer-token chunks": [
+     false,
+     true,
+     true,
+     true,
+     false
+    ]
+   },
+   "gpt41_relevant": {
+    "authors, normal chunks": [
+     true,
+     false,
+     true,
+     false,
+     true
+    ],
+    "authors, fewer-token chunks": [
+     false,
+     false,
+     false,
+     false,
+     true
+    ]
+   },
+   "anchors": {
+    "c4": "c5",
+    "c2": "c10"
+   }
+  },
+  "q0652": {
+   "company": "Aventro Motors",
+   "question": "What is the Aventro Prime Sedan?",
+   "expected_passages": 1,
+   "chunks": {
+    "c1": "ours: 48de092ede86750b9de770b292ce4b019a9a14eb600a22f6ead8e951df0335dc_2",
+    "c2": "authors: Aventro Prime Sedan.md",
+    "c3": "authors: Aventro Prime Sedan.md",
+    "c4": "authors: Aventro Bolt Sedan.md",
+    "c5": "authors: Aventro Prime Sedan.md",
+    "c6": "authors: Aventro Prime Sedan.md",
+    "c7": "ours: ffa3b84589ad4365594b007c708a87a5cf4b393c4b00003087e15055abfec280_10",
+    "c8": "authors: Aventro Prime Sedan.md",
+    "c9": "authors: Aventro Prime Sedan.md",
+    "c10": "authors: Aventro Prime Sedan.md"
+   },
+   "top5": {
+    "authors, normal chunks": [
+     "c2",
+     "c5",
+     "c10",
+     "c4",
+     "c9"
+    ],
+    "authors, fewer-token chunks": [
+     "c3",
+     "c3",
+     "c8",
+     "c8",
+     "c6"
+    ]
+   },
+   "copy_of_higher": {
+    "authors, normal chunks": [
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "authors, fewer-token chunks": [
+     false,
+     true,
+     false,
+     true,
+     false
+    ]
+   },
+   "gpt41_relevant": {
+    "authors, normal chunks": [
+     true,
+     false,
+     true,
+     false,
+     true
+    ],
+    "authors, fewer-token chunks": [
+     true,
+     true,
+     false,
+     false,
+     true
+    ]
+   },
+   "anchors": {
+    "c1": "c4",
+    "c7": "c6"
+   }
+  },
+  "q0079": {
+   "company": "ZX Bank",
+   "question": "Why is Digha Beach included in the Kolkata list of ATMs?",
+   "expected_passages": 1,
+   "chunks": {
+    "c1": "authors: Beach Road ATMs List (Major Indian Cities).md",
+    "c2": "ours: bfcf54f898ff3ce94e6ed539e10fa77fc875f6e79da161608289d505a1939c0e_5",
+    "c3": "ours: 8ad3640b803639aba0d14d81369e5cabcc5557f096ac5bceb5366fa9ae4bfcdf_7",
+    "c4": "authors: ATMs at Famous Restaurants.md",
+    "c5": "authors: Beach Road ATMs List (Major Indian Cities).md",
+    "c6": "authors: ATMs at Railway Stations and Airports.md",
+    "c7": "authors: ATMs at Famous Restaurants.md",
+    "c8": "authors: ZX Bank ATMs at Major Bus Stands (India).md",
+    "c9": "authors: ZX Bank ATM Network at Major Parks – India.md"
+   },
+   "top5": {
+    "authors, normal chunks": [
+     "c1",
+     "c6",
+     "c9",
+     "c4",
+     "c8"
+    ],
+    "authors, fewer-token chunks": [
+     "c5",
+     "c5",
+     "c5",
+     "c7",
+     "c7"
+    ]
+   },
+   "copy_of_higher": {
+    "authors, normal chunks": [
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "authors, fewer-token chunks": [
+     false,
+     true,
+     true,
+     false,
+     true
+    ]
+   },
+   "gpt41_relevant": {
+    "authors, normal chunks": [
+     true,
+     false,
+     false,
+     false,
+     false
+    ],
+    "authors, fewer-token chunks": [
+     true,
+     true,
+     true,
+     false,
+     false
+    ]
+   },
+   "anchors": {
+    "c2": "c1",
+    "c3": "c7"
+   }
+  },
+  "q0426": {
+   "company": "Cendara University",
+   "question": "Why might the Environmental Action Network partner with local non-profits for tree planting and river restoration?",
+   "expected_passages": 1,
+   "chunks": {
+    "c1": "ours: 3518b5e2d815d13c938419376ec3164d24cbef8754ca8d14bc27adc25adae3ff_26",
+    "c2": "authors: student_exchange_program.md",
+    "c3": "authors: campus_overview.md",
+    "c4": "authors: student_exchange_program.md",
+    "c5": "authors: alumni_directory.md",
+    "c6": "ours: d65a45c8be18833b9e127e5c1264e24ab69ceb4a1e36510e8858503dd294049a_5",
+    "c7": "authors: student_exchange_program.md",
+    "c8": "authors: environmental_policy.md",
+    "c9": "authors: cocurricular_acitivities.md"
+   },
+   "top5": {
+    "authors, normal chunks": [
+     "c2",
+     "c3",
+     "c5",
+     "c8",
+     "c7"
+    ],
+    "authors, fewer-token chunks": [
+     "c9",
+     "c9",
+     "c9",
+     "c9",
+     "c4"
+    ]
+   },
+   "copy_of_higher": {
+    "authors, normal chunks": [
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "authors, fewer-token chunks": [
+     false,
+     true,
+     true,
+     true,
+     false
+    ]
+   },
+   "gpt41_relevant": {
+    "authors, normal chunks": [
+     true,
+     false,
+     false,
+     true,
+     false
+    ],
+    "authors, fewer-token chunks": [
+     true,
+     true,
+     true,
+     true,
+     false
+    ]
+   },
+   "anchors": {
+    "c6": "c9",
+    "c1": "c1"
+   }
+  },
+  "q0858": {
+   "company": "Velvera Technologies",
+   "question": "What are the store locations available for Velvera in Hyderabad?",
+   "expected_passages": 1,
+   "chunks": {
+    "c1": "authors: store_locations.md",
+    "c2": "authors: store_locations.md",
+    "c3": "ours: 40758f825a484416d9c7b7daa661aff43a1133b801b526f1fdc6966118ef97fb_1",
+    "c4": "authors: store_locations.md",
+    "c5": "authors: ATM Locations at Major Movie Theaters.md",
+    "c6": "ours: 28ff8ea1b7262051976084fd4a61dac2b8902fbb15406fc81176b21dd9183ca6_9",
+    "c7": "authors: store_locations.md",
+    "c8": "authors: purchasing.md",
+    "c9": "authors: purchasing.md",
+    "c10": "authors: purchasing.md",
+    "c11": "authors: ATM Locations at Major Movie Theaters.md"
+   },
+   "top5": {
+    "authors, normal chunks": [
+     "c7",
+     "c8",
+     "c1",
+     "c11",
+     "c10"
+    ],
+    "authors, fewer-token chunks": [
+     "c2",
+     "c9",
+     "c4",
+     "c5",
+     "c5"
+    ]
+   },
+   "copy_of_higher": {
+    "authors, normal chunks": [
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "authors, fewer-token chunks": [
+     false,
+     false,
+     false,
+     false,
+     true
+    ]
+   },
+   "gpt41_relevant": {
+    "authors, normal chunks": [
+     false,
+     true,
+     false,
+     false,
+     false
+    ],
+    "authors, fewer-token chunks": [
+     false,
+     true,
+     false,
+     false,
+     false
+    ]
+   },
+   "anchors": {
+    "c3": "c8",
+    "c6": "c11"
+   }
+  },
+  "q0124": {
+   "company": "ZX Bank",
+   "question": "Why might ZX Bank have chosen these locations for their ATMs in Bhutan?",
+   "expected_passages": 1,
+   "chunks": {
+    "c1": "authors: Bank ATMs in Bhutan.md",
+    "c2": "ours: 8ffa1ac89c57f2e2f6550b56e2a61eb9834b1071cba5551969ba951ca6ce0569_1",
+    "c3": "authors: Bangladesh ATM Locations.md",
+    "c4": "authors: About ZX Bank Ltd.md",
+    "c5": "ours: c6cc1fe5d3c4115e583ee0dfd143df860df84989d69552b2d761df2740c6c8f7_1",
+    "c6": "authors: Bank ATMs in Bhutan.md",
+    "c7": "authors: Bank ATMs in Bhutan.md",
+    "c8": "authors: Bangladesh ATM Locations.md",
+    "c9": "authors: ATMs at Railway Stations and Airports.md"
+   },
+   "top5": {
+    "authors, normal chunks": [
+     "c7",
+     "c3",
+     "c1",
+     "c4",
+     "c9"
+    ],
+    "authors, fewer-token chunks": [
+     "c6",
+     "c6",
+     "c6",
+     "c8",
+     "c8"
+    ]
+   },
+   "copy_of_higher": {
+    "authors, normal chunks": [
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "authors, fewer-token chunks": [
+     false,
+     true,
+     true,
+     false,
+     true
+    ]
+   },
+   "gpt41_relevant": {
+    "authors, normal chunks": [
+     true,
+     false,
+     true,
+     true,
+     false
+    ],
+    "authors, fewer-token chunks": [
+     true,
+     true,
+     true,
+     false,
+     false
+    ]
+   },
+   "anchors": {
+    "c5": "c2",
+    "c2": "c7"
+   }
+  },
+  "q0065": {
+   "company": "ZX Bank",
+   "question": "Why might ZX Bank have chosen to place an ATM in Gulshan, Dhaka?",
+   "expected_passages": 1,
+   "chunks": {
+    "c1": "authors: Bank ATMs in Bhutan.md",
+    "c2": "authors: ZX Bank ATMs at Major Bus Stands (India).md",
+    "c3": "authors: ATMs at Railway Stations and Airports.md",
+    "c4": "authors: Bangladesh ATM Locations.md",
+    "c5": "authors: ZX Bank ATM Network at Major Parks – India.md",
+    "c6": "authors: ZX Bank ATM Network at Major Parks – India.md",
+    "c7": "ours: 8ffa1ac89c57f2e2f6550b56e2a61eb9834b1071cba5551969ba951ca6ce0569_1",
+    "c8": "authors: Bangladesh ATM Locations.md",
+    "c9": "ours: bf03cffc4db323796b6c451fb5dcdbb0a441962ccf05b20e10e78b5bd18787b8_10"
+   },
+   "top5": {
+    "authors, normal chunks": [
+     "c4",
+     "c6",
+     "c3",
+     "c2",
+     "c1"
+    ],
+    "authors, fewer-token chunks": [
+     "c8",
+     "c8",
+     "c8",
+     "c5",
+     "c5"
+    ]
+   },
+   "copy_of_higher": {
+    "authors, normal chunks": [
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "authors, fewer-token chunks": [
+     false,
+     true,
+     true,
+     false,
+     true
+    ]
+   },
+   "gpt41_relevant": {
+    "authors, normal chunks": [
+     true,
+     false,
+     false,
+     false,
+     false
+    ],
+    "authors, fewer-token chunks": [
+     true,
+     true,
+     true,
+     false,
+     false
+    ]
+   },
+   "anchors": {
+    "c7": "c12",
+    "c9": "c5"
+   }
+  },
+  "q0416": {
+   "company": "Cendara University",
+   "question": "Why does Cendara University prioritize leadership development?",
+   "expected_passages": 1,
+   "chunks": {
+    "c1": "authors: cocurricular_acitivities.md",
+    "c2": "authors: professional_development_policy.md",
+    "c3": "ours: f5d5ff066debc39e97a774ea2bb6bd09d31a8c1704254cc558da61ec1ebe39af_4",
+    "c4": "ours: 505bfc18854fbebc3470bbabf3270259fe056906a252976b9969f0acd7fef267_12",
+    "c5": "authors: university_overview.md",
+    "c6": "authors: university_overview.md",
+    "c7": "authors: university_overview.md",
+    "c8": "authors: university_overview.md",
+    "c9": "authors: university_overview.md"
+   },
+   "top5": {
+    "authors, normal chunks": [
+     "c6",
+     "c5",
+     "c8",
+     "c1",
+     "c2"
+    ],
+    "authors, fewer-token chunks": [
+     "c7",
+     "c7",
+     "c7",
+     "c7",
+     "c9"
+    ]
+   },
+   "copy_of_higher": {
+    "authors, normal chunks": [
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "authors, fewer-token chunks": [
+     false,
+     true,
+     true,
+     true,
+     false
+    ]
+   },
+   "gpt41_relevant": {
+    "authors, normal chunks": [
+     false,
+     true,
+     false,
+     false,
+     true
+    ],
+    "authors, fewer-token chunks": [
+     false,
+     false,
+     false,
+     false,
+     false
+    ]
+   },
+   "anchors": {
+    "c3": "c2",
+    "c4": "c11"
+   }
+  },
+  "q0760": {
+   "company": "Velvera Technologies",
+   "question": "Why is it important to keep my Velvera device updated?",
+   "expected_passages": 1,
+   "chunks": {
+    "c1": "ours: 93b0e852c490e5c24d058b837d22de1c4d54dc04c180458e49daf4441900e3eb_27",
+    "c2": "authors: usage_guide.md",
+    "c3": "ours: 8b0c78baa321eeed3bfe117f61e47f507c1ac9efdd7f4ce1bb590601fe9d8c74_2",
+    "c4": "authors: watch_usage_guide.md",
+    "c5": "authors: software_upgrade_policy.md",
+    "c6": "authors: watch_usage_guide.md",
+    "c7": "authors: software_upgrade_policy.md",
+    "c8": "authors: phone_usage_guide.md",
+    "c9": "authors: phone_usage_guide.md",
+    "c10": "authors: software_upgrade_policy.md",
+    "c11": "authors: usage_guide.md",
+    "c12": "authors: software_upgrade_policy.md"
+   },
+   "top5": {
+    "authors, normal chunks": [
+     "c4",
+     "c10",
+     "c12",
+     "c9",
+     "c11"
+    ],
+    "authors, fewer-token chunks": [
+     "c6",
+     "c5",
+     "c8",
+     "c2",
+     "c7"
+    ]
+   },
+   "copy_of_higher": {
+    "authors, normal chunks": [
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "authors, fewer-token chunks": [
+     false,
+     false,
+     false,
+     false,
+     false
+    ]
+   },
+   "gpt41_relevant": {
+    "authors, normal chunks": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "authors, fewer-token chunks": [
+     true,
+     true,
+     true,
+     true,
+     false
+    ]
+   },
+   "anchors": {
+    "c3": "c1",
+    "c1": "c7"
+   }
+  },
+  "q0591": {
+   "company": "Aventro Motors",
+   "question": "What are the benefits of adjusting the steering wheel?",
+   "expected_passages": 2,
+   "chunks": {
+    "c1": "authors: Adjusting the Seat Positions.md",
+    "c2": "authors: Adjusting the Steering Wheel.md",
+    "c3": "ours: f4a3259b1b6e5564af2c15176ddd113992cb915e6c0379acc45686f8087fc595_10",
+    "c4": "authors: Adjusting the Steering Wheel.md",
+    "c5": "authors: Adjusting the Steering Wheel.md",
+    "c6": "authors: Adjusting the Steering Wheel.md",
+    "c7": "authors: Adjusting the Steering Wheel.md",
+    "c8": "ours: f4a3259b1b6e5564af2c15176ddd113992cb915e6c0379acc45686f8087fc595_1",
+    "c9": "authors: Adjusting the Steering Wheel.md",
+    "c10": "authors: Adjusting the Steering Wheel.md"
+   },
+   "top5": {
+    "authors, normal chunks": [
+     "c6",
+     "c4",
+     "c9",
+     "c7",
+     "c1"
+    ],
+    "authors, fewer-token chunks": [
+     "c2",
+     "c2",
+     "c5",
+     "c5",
+     "c10"
+    ]
+   },
+   "copy_of_higher": {
+    "authors, normal chunks": [
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "authors, fewer-token chunks": [
+     false,
+     true,
+     false,
+     true,
+     false
+    ]
+   },
+   "gpt41_relevant": {
+    "authors, normal chunks": [
+     true,
+     false,
+     false,
+     true,
+     false
+    ],
+    "authors, fewer-token chunks": [
+     true,
+     true,
+     true,
+     true,
+     false
+    ]
+   },
+   "anchors": {
+    "c8": "c5",
+    "c3": "c7"
+   }
+  },
+  "q0849": {
+   "company": "Velvera Technologies",
+   "question": "Why might a user prefer the Velvera Edge Pro over the standard Velvera Edge?",
+   "expected_passages": 1,
+   "chunks": {
+    "c1": "authors: velvera_edge.md",
+    "c2": "authors: phone_catalog.md",
+    "c3": "authors: phone_catalog.md",
+    "c4": "ours: 9cc4ae7ebd2507efeaaf98cb2745b5465f1e2940c0a6d0da8829b70a48e199ce_7",
+    "c5": "authors: velvera_one_pro.md",
+    "c6": "authors: velvera_edge.md",
+    "c7": "authors: velvera_edge.md",
+    "c8": "authors: velvera_edge.md",
+    "c9": "authors: velvra_expanded_catalog.md",
+    "c10": "ours: cbfffad16c485de442323ff8f8792caf8072fae4aca3a9982cf98ec4b759eab7_6",
+    "c11": "authors: velvra_expanded_catalog.md",
+    "c12": "authors: velvera_edge.md"
+   },
+   "top5": {
+    "authors, normal chunks": [
+     "c2",
+     "c8",
+     "c12",
+     "c9",
+     "c5"
+    ],
+    "authors, fewer-token chunks": [
+     "c6",
+     "c1",
+     "c11",
+     "c3",
+     "c7"
+    ]
+   },
+   "copy_of_higher": {
+    "authors, normal chunks": [
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "authors, fewer-token chunks": [
+     false,
+     false,
+     false,
+     false,
+     false
+    ]
+   },
+   "gpt41_relevant": {
+    "authors, normal chunks": [
+     true,
+     true,
+     true,
+     true,
+     false
+    ],
+    "authors, fewer-token chunks": [
+     true,
+     true,
+     false,
+     false,
+     false
+    ]
+   },
+   "anchors": {
+    "c10": "c2",
+    "c4": "c5"
+   }
+  },
+  "q0635": {
+   "company": "Aventro Motors",
+   "question": "Why are Traction Control systems important for vehicle safety?",
+   "expected_passages": 1,
+   "chunks": {
+    "c1": "authors: Traction Control.md",
+    "c2": "ours: e31b3d659c800eb7c53e938a95f65a19943863e3f0c64444b1dc86ad69e57630_4",
+    "c3": "authors: Traction Control.md",
+    "c4": "authors: Traction Control.md",
+    "c5": "authors: Traction Control.md",
+    "c6": "authors: Traction Control.md",
+    "c7": "authors: Traction Control.md",
+    "c8": "authors: Traction Control.md",
+    "c9": "authors: Traction Control.md",
+    "c10": "ours: e31b3d659c800eb7c53e938a95f65a19943863e3f0c64444b1dc86ad69e57630_2"
+   },
+   "top5": {
+    "authors, normal chunks": [
+     "c8",
+     "c6",
+     "c4",
+     "c5",
+     "c1"
+    ],
+    "authors, fewer-token chunks": [
+     "c3",
+     "c3",
+     "c7",
+     "c7",
+     "c9"
+    ]
+   },
+   "copy_of_higher": {
+    "authors, normal chunks": [
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "authors, fewer-token chunks": [
+     false,
+     true,
+     false,
+     true,
+     false
+    ]
+   },
+   "gpt41_relevant": {
+    "authors, normal chunks": [
+     true,
+     true,
+     true,
+     false,
+     true
+    ],
+    "authors, fewer-token chunks": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ]
+   },
+   "anchors": {
+    "c2": "c6",
+    "c10": "c5"
+   }
+  },
+  "q0161": {
+   "company": "ZX Bank",
+   "question": "How does the branch coverage in North Kolkata differ from Central Kolkata?",
+   "expected_passages": 1,
+   "chunks": {
+    "c1": "authors: Branches in Kolkata.md",
+    "c2": "ours: 96c21abcfe965fb16f34f96a2e0c9ed10952cac783218e5b03ad39a3a0ed372a_2",
+    "c3": "authors: Branches in Kolkata.md",
+    "c4": "authors: Branches in Kolkata.md",
+    "c5": "authors: Branches in Kolkata.md",
+    "c6": "authors: Branches in Kolkata.md",
+    "c7": "ours: 96c21abcfe965fb16f34f96a2e0c9ed10952cac783218e5b03ad39a3a0ed372a_5",
+    "c8": "authors: Branches in Kolkata.md",
+    "c9": "authors: Branches in Kolkata.md"
+   },
+   "top5": {
+    "authors, normal chunks": [
+     "c6",
+     "c3",
+     "c9",
+     "c8",
+     "c1"
+    ],
+    "authors, fewer-token chunks": [
+     "c4",
+     "c4",
+     "c4",
+     "c5",
+     "c5"
+    ]
+   },
+   "copy_of_higher": {
+    "authors, normal chunks": [
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "authors, fewer-token chunks": [
+     false,
+     true,
+     true,
+     false,
+     true
+    ]
+   },
+   "gpt41_relevant": {
+    "authors, normal chunks": [
+     false,
+     true,
+     true,
+     false,
+     false
+    ],
+    "authors, fewer-token chunks": [
+     true,
+     true,
+     true,
+     false,
+     false
+    ]
+   },
+   "anchors": {
+    "c2": "c5",
+    "c7": "c2"
+   }
+  },
+  "q0414": {
+   "company": "Cendara University",
+   "question": "How can an employee apply for conference funding at Cendara University?",
+   "expected_passages": 1,
+   "chunks": {
+    "c1": "authors: student_exchange_program.md",
+    "c2": "authors: professional_development_policy.md",
+    "c3": "ours: 1158493607749ece6c7f192fe2420c8d4d036bf6660881607f5a194c519925ce_26",
+    "c4": "authors: professional_development_policy.md",
+    "c5": "authors: financial_aid.md",
+    "c6": "authors: employee_handbook.md",
+    "c7": "authors: financial_aid.md",
+    "c8": "ours: f5d5ff066debc39e97a774ea2bb6bd09d31a8c1704254cc558da61ec1ebe39af_7",
+    "c9": "authors: employee_handbook.md"
+   },
+   "top5": {
+    "authors, normal chunks": [
+     "c2",
+     "c6",
+     "c7",
+     "c1",
+     "c4"
+    ],
+    "authors, fewer-token chunks": [
+     "c5",
+     "c5",
+     "c5",
+     "c5",
+     "c9"
+    ]
+   },
+   "copy_of_higher": {
+    "authors, normal chunks": [
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "authors, fewer-token chunks": [
+     false,
+     true,
+     true,
+     true,
+     false
+    ]
+   },
+   "gpt41_relevant": {
+    "authors, normal chunks": [
+     true,
+     false,
+     false,
+     false,
+     false
+    ],
+    "authors, fewer-token chunks": [
+     false,
+     false,
+     false,
+     false,
+     false
+    ]
+   },
+   "anchors": {
+    "c8": "c6",
+    "c3": "c7"
+   }
+  },
+  "q0641": {
+   "company": "Aventro Motors",
+   "question": "Is Aventro Motors led by its founders?",
+   "expected_passages": 1,
+   "chunks": {
+    "c1": "authors: About Aventro Motors.md",
+    "c2": "authors: About Aventro Motors.md",
+    "c3": "authors: About Aventro Motors.md",
+    "c4": "authors: About Aventro Motors.md",
+    "c5": "ours: 5d8991226a460ce4bc199986ecf30fa32029669b0a5f7f988f0644cd6c20878c_13",
+    "c6": "authors: About Aventro Motors.md",
+    "c7": "authors: Careers.md",
+    "c8": "authors: About Aventro Motors.md",
+    "c9": "ours: 96a87c7b6f6ea8663614bf67df4ea1bf1238e5e5c41f013ac5fe4e8393cbf474_6",
+    "c10": "authors: About Aventro Motors.md"
+   },
+   "top5": {
+    "authors, normal chunks": [
+     "c3",
+     "c8",
+     "c10",
+     "c4",
+     "c7"
+    ],
+    "authors, fewer-token chunks": [
+     "c2",
+     "c2",
+     "c1",
+     "c1",
+     "c6"
+    ]
+   },
+   "copy_of_higher": {
+    "authors, normal chunks": [
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "authors, fewer-token chunks": [
+     false,
+     true,
+     false,
+     true,
+     false
+    ]
+   },
+   "gpt41_relevant": {
+    "authors, normal chunks": [
+     true,
+     false,
+     true,
+     false,
+     false
+    ],
+    "authors, fewer-token chunks": [
+     true,
+     true,
+     false,
+     false,
+     true
+    ]
+   },
+   "anchors": {
+    "c9": "c9",
+    "c5": "c3"
+   }
+  },
+  "q0764": {
+   "company": "Velvera Technologies",
+   "question": "What types of services are offered at the Delhi service center?",
+   "expected_passages": 1,
+   "chunks": {
+    "c1": "authors: servicing_details.md",
+    "c2": "authors: Parts-5.md",
+    "c3": "authors: Aventro Service Center Locations.md",
+    "c4": "ours: 9b3104acf68606008d28b94023008c3850512c544cbb25e337fa0e777391314a_1",
+    "c5": "ours: eafdb4ce66adde7e8056ab0af80efc423b4a4167fd9e33c17fb29982601a2a99_16",
+    "c6": "authors: Aventro Prime Sedan.md",
+    "c7": "authors: servicing_details.md",
+    "c8": "authors: velevra_start.md",
+    "c9": "authors: Aventro Service Center Locations.md",
+    "c10": "authors:  Aventro Motors- How to Change a Tyre.md"
+   },
+   "top5": {
+    "authors, normal chunks": [
+     "c3",
+     "c1",
+     "c8",
+     "c10",
+     "c2"
+    ],
+    "authors, fewer-token chunks": [
+     "c9",
+     "c9",
+     "c7",
+     "c6",
+     "c6"
+    ]
+   },
+   "copy_of_higher": {
+    "authors, normal chunks": [
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "authors, fewer-token chunks": [
+     false,
+     true,
+     false,
+     false,
+     true
+    ]
+   },
+   "gpt41_relevant": {
+    "authors, normal chunks": [
+     false,
+     true,
+     false,
+     false,
+     false
+    ],
+    "authors, fewer-token chunks": [
+     false,
+     false,
+     true,
+     false,
+     false
+    ]
+   },
+   "anchors": {
+    "c4": "c7",
+    "c5": "c1"
+   }
+  },
+  "q0037": {
+   "company": "ZX Bank",
+   "question": "How can I convert my salary account to a savings account at ZX Bank?",
+   "expected_passages": 6,
+   "chunks": {
+    "c1": "authors: Savings Account to a Salary Account.md",
+    "c2": "authors: Salary Account to a Savings Account.md",
+    "c3": "authors: Salary Account to a Savings Account.md",
+    "c4": "authors: Salary Account to a Savings Account.md",
+    "c5": "authors: Salary Account to a Savings Account.md",
+    "c6": "authors: Salary Account to a Savings Account.md",
+    "c7": "authors: Salary Account to a Savings Account.md",
+    "c8": "ours: 686d6e8ddf0603e7d0d43c240665041bd7518b96c2df005da1601473c4bac161_6",
+    "c9": "ours: db095abcb044747f55bfd7585d4ba1a1b06f8c1317fc00f546c78d136106c04e_3"
+   },
+   "top5": {
+    "authors, normal chunks": [
+     "c6",
+     "c4",
+     "c5",
+     "c7",
+     "c1"
+    ],
+    "authors, fewer-token chunks": [
+     "c2",
+     "c2",
+     "c2",
+     "c3",
+     "c3"
+    ]
+   },
+   "copy_of_higher": {
+    "authors, normal chunks": [
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "authors, fewer-token chunks": [
+     false,
+     true,
+     true,
+     false,
+     true
+    ]
+   },
+   "gpt41_relevant": {
+    "authors, normal chunks": [
+     true,
+     true,
+     true,
+     true,
+     false
+    ],
+    "authors, fewer-token chunks": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ]
+   },
+   "anchors": {
+    "c9": "c5",
+    "c8": "c8"
+   }
+  },
+  "q0412": {
+   "company": "Cendara University",
+   "question": "What is the academic year for the courses listed in the Department of Chemistry?",
+   "expected_passages": 1,
+   "chunks": {
+    "c1": "ours: edddcd0cb34b215e25588b4ab769f0add0e7e7374185ad1dfb7669f13d53f3ce_7",
+    "c2": "authors: dept_of_Chemistry_Catalog.md",
+    "c3": "authors: dept_of_Chemistry_Catalog.md",
+    "c4": "authors: program_catalog.md",
+    "c5": "authors: dept_of_Chemistry_Catalog.md",
+    "c6": "ours: de1e52320cd26ae6b28a102b03d19c418c3dabbbb7874430a687d915247708fe_22",
+    "c7": "authors: dept_of_Chemistry_Catalog.md",
+    "c8": "authors: program_catalog.md",
+    "c9": "authors: dept_of_Chemistry_Catalog.md"
+   },
+   "top5": {
+    "authors, normal chunks": [
+     "c2",
+     "c3",
+     "c5",
+     "c7",
+     "c4"
+    ],
+    "authors, fewer-token chunks": [
+     "c8",
+     "c8",
+     "c8",
+     "c8",
+     "c9"
+    ]
+   },
+   "copy_of_higher": {
+    "authors, normal chunks": [
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "authors, fewer-token chunks": [
+     false,
+     true,
+     true,
+     true,
+     false
+    ]
+   },
+   "gpt41_relevant": {
+    "authors, normal chunks": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "authors, fewer-token chunks": [
+     false,
+     false,
+     false,
+     false,
+     false
+    ]
+   },
+   "anchors": {
+    "c1": "c1",
+    "c6": "c10"
+   }
+  },
+  "q0863": {
+   "company": "Velvera Technologies",
+   "question": "What devices are included in the Family Connect Pack?",
+   "expected_passages": 1,
+   "chunks": {
+    "c1": "authors: velvera_core.md",
+    "c2": "authors: tablet_usage_guide.md",
+    "c3": "authors: velvera_core.md",
+    "c4": "authors: corporate_booking.md",
+    "c5": "authors: velvera_watch.md",
+    "c6": "authors: corporate_booking.md",
+    "c7": "authors: tablet_usage_guide.md",
+    "c8": "ours: 1ed4634dc0488aaa30c2b9c0931922c82d2fa9d8cdc556c8037412d8de866a31_1",
+    "c9": "authors: Current Account Overview.md",
+    "c10": "authors: corporate_booking.md",
+    "c11": "ours: 0aefba6ba56064717b789faf346e26d091a62c454bdecfe215908f832e95eb0e_26",
+    "c12": "authors: promotional_offers.md"
+   },
+   "top5": {
+    "authors, normal chunks": [
+     "c2",
+     "c12",
+     "c1",
+     "c4",
+     "c6"
+    ],
+    "authors, fewer-token chunks": [
+     "c7",
+     "c3",
+     "c10",
+     "c5",
+     "c9"
+    ]
+   },
+   "copy_of_higher": {
+    "authors, normal chunks": [
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "authors, fewer-token chunks": [
+     false,
+     false,
+     false,
+     false,
+     false
+    ]
+   },
+   "gpt41_relevant": {
+    "authors, normal chunks": [
+     false,
+     true,
+     false,
+     false,
+     false
+    ],
+    "authors, fewer-token chunks": [
+     false,
+     false,
+     false,
+     false,
+     false
+    ]
+   },
+   "anchors": {
+    "c8": "c3",
+    "c11": "c6"
+   }
+  },
+  "q0538": {
+   "company": "Aventro Motors",
+   "question": "What documents are required to sell a car to Aventro Motors?",
+   "expected_passages": 1,
+   "chunks": {
+    "c1": "authors: loans.md",
+    "c2": "authors: Sell Your Car in 3 Easy Steps.md",
+    "c3": "authors: Sell Your Car in 3 Easy Steps.md",
+    "c4": "authors: Sell Your Car in 3 Easy Steps.md",
+    "c5": "authors: Sell Your Car in 3 Easy Steps.md",
+    "c6": "ours: ffa3b84589ad4365594b007c708a87a5cf4b393c4b00003087e15055abfec280_10",
+    "c7": "authors: loans.md",
+    "c8": "ours: e4e6815a7e6ab3b8a09d6268b67a0fa8e508ac398c190e476a197e98036d677a_6",
+    "c9": "authors: Sell Your Car in 3 Easy Steps.md",
+    "c10": "authors: Sell Your Car in 3 Easy Steps.md"
+   },
+   "top5": {
+    "authors, normal chunks": [
+     "c3",
+     "c2",
+     "c10",
+     "c7",
+     "c9"
+    ],
+    "authors, fewer-token chunks": [
+     "c5",
+     "c5",
+     "c4",
+     "c4",
+     "c1"
+    ]
+   },
+   "copy_of_higher": {
+    "authors, normal chunks": [
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "authors, fewer-token chunks": [
+     false,
+     true,
+     false,
+     true,
+     false
+    ]
+   },
+   "gpt41_relevant": {
+    "authors, normal chunks": [
+     true,
+     false,
+     false,
+     false,
+     true
+    ],
+    "authors, fewer-token chunks": [
+     true,
+     true,
+     false,
+     false,
+     false
+    ]
+   },
+   "anchors": {
+    "c8": "c8",
+    "c6": "c9"
+   }
+  },
+  "q0398": {
+   "company": "Cendara University",
+   "question": "What is Cendara University's fee structure for 2024–2025?",
+   "expected_passages": 2,
+   "chunks": {
+    "c1": "authors: fee_structure.md",
+    "c2": "authors: academic_calendar.md",
+    "c3": "ours: e3014496c3a4f419e33081057df7726cc7ed7b4cff0bdb236ef6806c85ab8938_23",
+    "c4": "authors: academic_calendar.md",
+    "c5": "authors: fee_structure.md",
+    "c6": "authors: fee_structure.md",
+    "c7": "ours: 9b1b9fd0eb254da508dc85a677da0ed15e109f5bfe281671c7b71e51a730a54e_5",
+    "c8": "authors: fee_structure.md",
+    "c9": "authors: academic_calendar.md"
+   },
+   "top5": {
+    "authors, normal chunks": [
+     "c4",
+     "c2",
+     "c5",
+     "c6",
+     "c1"
+    ],
+    "authors, fewer-token chunks": [
+     "c9",
+     "c9",
+     "c9",
+     "c9",
+     "c8"
+    ]
+   },
+   "copy_of_higher": {
+    "authors, normal chunks": [
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "authors, fewer-token chunks": [
+     false,
+     true,
+     true,
+     true,
+     false
+    ]
+   },
+   "gpt41_relevant": {
+    "authors, normal chunks": [
+     false,
+     false,
+     true,
+     true,
+     true
+    ],
+    "authors, fewer-token chunks": [
+     false,
+     false,
+     false,
+     false,
+     true
+    ]
+   },
+   "anchors": {
+    "c7": "c8",
+    "c3": "c3"
+   }
+  },
+  "q0347": {
+   "company": "Cendara University",
+   "question": "“Is health insurance mandatory for international students at Cendara University?”",
+   "expected_passages": 2,
+   "chunks": {
+    "c1": "ours: 3518b5e2d815d13c938419376ec3164d24cbef8754ca8d14bc27adc25adae3ff_28",
+    "c2": "authors: international_student_guide.md",
+    "c3": "ours: e3014496c3a4f419e33081057df7726cc7ed7b4cff0bdb236ef6806c85ab8938_23",
+    "c4": "authors: international_student_guide.md",
+    "c5": "authors: entrance_exxam_guidelines.md",
+    "c6": "authors: employee_handbook.md",
+    "c7": "authors: international_student_guide.md",
+    "c8": "authors: international_student_guide.md",
+    "c9": "authors: international_student_guide.md"
+   },
+   "top5": {
+    "authors, normal chunks": [
+     "c8",
+     "c4",
+     "c2",
+     "c5",
+     "c6"
+    ],
+    "authors, fewer-token chunks": [
+     "c9",
+     "c9",
+     "c9",
+     "c9",
+     "c7"
+    ]
+   },
+   "copy_of_higher": {
+    "authors, normal chunks": [
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "authors, fewer-token chunks": [
+     false,
+     true,
+     true,
+     true,
+     false
+    ]
+   },
+   "gpt41_relevant": {
+    "authors, normal chunks": [
+     true,
+     false,
+     true,
+     false,
+     false
+    ],
+    "authors, fewer-token chunks": [
+     true,
+     true,
+     true,
+     true,
+     false
+    ]
+   },
+   "anchors": {
+    "c3": "c7",
+    "c1": "c1"
+   }
+  },
+  "q0331": {
+   "company": "Cendara University",
+   "question": "Why does Cendara University encourage participation in regional alumni chapters?",
+   "expected_passages": 1,
+   "chunks": {
+    "c1": "authors: alumni_directory.md",
+    "c2": "authors: alumni_directory.md",
+    "c3": "ours: b3f3fb47152029c689ce4de34ff5d2a9574f47223d24a58c42a784ee38c128da_9",
+    "c4": "authors: student_handbook.md",
+    "c5": "authors: international_student_guide.md",
+    "c6": "authors: alumni_directory.md",
+    "c7": "authors: university_overview.md",
+    "c8": "authors: alumni_directory.md",
+    "c9": "ours: d65a45c8be18833b9e127e5c1264e24ab69ceb4a1e36510e8858503dd294049a_9"
+   },
+   "top5": {
+    "authors, normal chunks": [
+     "c2",
+     "c7",
+     "c8",
+     "c4",
+     "c6"
+    ],
+    "authors, fewer-token chunks": [
+     "c1",
+     "c1",
+     "c1",
+     "c1",
+     "c5"
+    ]
+   },
+   "copy_of_higher": {
+    "authors, normal chunks": [
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "authors, fewer-token chunks": [
+     false,
+     true,
+     true,
+     true,
+     false
+    ]
+   },
+   "gpt41_relevant": {
+    "authors, normal chunks": [
+     true,
+     false,
+     false,
+     false,
+     true
+    ],
+    "authors, fewer-token chunks": [
+     true,
+     true,
+     true,
+     true,
+     false
+    ]
+   },
+   "anchors": {
+    "c3": "c2",
+    "c9": "c3"
+   }
+  },
+  "q0450": {
+   "company": "Cendara University",
+   "question": "What is the structure for the B.Sc. in Public Health program at Cendara University?",
+   "expected_passages": 2,
+   "chunks": {
+    "c1": "authors: accreditation_status.md",
+    "c2": "ours: 87589336d689ec7f66c52dd4c6de516c1f18333a24f4fd0ef4858d8b64b2e3e4_12",
+    "c3": "authors: dept_of_Nursing_Catalog.md",
+    "c4": "ours: 87589336d689ec7f66c52dd4c6de516c1f18333a24f4fd0ef4858d8b64b2e3e4_8",
+    "c5": "authors: dept_of_Public_Health.md",
+    "c6": "authors: dept_of_Public_Health.md",
+    "c7": "authors: dept_of_Public_Health.md",
+    "c8": "authors: program_catalog.md",
+    "c9": "authors: program_catalog.md"
+   },
+   "top5": {
+    "authors, normal chunks": [
+     "c6",
+     "c9",
+     "c3",
+     "c5",
+     "c7"
+    ],
+    "authors, fewer-token chunks": [
+     "c8",
+     "c8",
+     "c8",
+     "c8",
+     "c1"
+    ]
+   },
+   "copy_of_higher": {
+    "authors, normal chunks": [
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "authors, fewer-token chunks": [
+     false,
+     true,
+     true,
+     true,
+     false
+    ]
+   },
+   "gpt41_relevant": {
+    "authors, normal chunks": [
+     true,
+     true,
+     false,
+     false,
+     false
+    ],
+    "authors, fewer-token chunks": [
+     true,
+     true,
+     true,
+     true,
+     false
+    ]
+   },
+   "anchors": {
+    "c4": "c3",
+    "c2": "c1"
+   }
+  },
+  "q0389": {
+   "company": "Cendara University",
+   "question": "How do I register for the entrance exam at Cendara University?",
+   "expected_passages": 1,
+   "chunks": {
+    "c1": "authors: entrance_exxam_guidelines.md",
+    "c2": "authors: entrance_exxam_guidelines.md",
+    "c3": "ours: b22bcbc26e98673a7abfc86f21e75064273d8761a3df9c4530356cfd6fb4ed6b_14",
+    "c4": "authors: enrollment_process.md",
+    "c5": "authors: placement_report.md",
+    "c6": "authors: entrance_exxam_guidelines.md",
+    "c7": "authors: enrollment_process.md",
+    "c8": "authors: entrance_exxam_guidelines.md",
+    "c9": "ours: a3ba805dc27ceff2214383b70b1c0a959d547dbddef8e112a8af44cabeda5274_5"
+   },
+   "top5": {
+    "authors, normal chunks": [
+     "c2",
+     "c7",
+     "c1",
+     "c6",
+     "c5"
+    ],
+    "authors, fewer-token chunks": [
+     "c8",
+     "c8",
+     "c8",
+     "c8",
+     "c4"
+    ]
+   },
+   "copy_of_higher": {
+    "authors, normal chunks": [
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "authors, fewer-token chunks": [
+     false,
+     true,
+     true,
+     true,
+     false
+    ]
+   },
+   "gpt41_relevant": {
+    "authors, normal chunks": [
+     true,
+     false,
+     false,
+     false,
+     false
+    ],
+    "authors, fewer-token chunks": [
+     true,
+     true,
+     true,
+     true,
+     false
+    ]
+   },
+   "anchors": {
+    "c9": "c4",
+    "c3": "c1"
+   }
+  },
+  "q0141": {
+   "company": "ZX Bank",
+   "question": "How does ZX Bank's payment service differ from traditional banks in South Asia?",
+   "expected_passages": 2,
+   "chunks": {
+    "c1": "ours: db095abcb044747f55bfd7585d4ba1a1b06f8c1317fc00f546c78d136106c04e_10",
+    "c2": "ours: 472bb80a7bcfff8bc26e4181588f303e1a151413ebe19795099a27778131d67a_2",
+    "c3": "authors: Cross-Border Payments.md",
+    "c4": "authors: Cross-Border Payments.md",
+    "c5": "authors: Cross-Border Payments.md",
+    "c6": "authors: Cross-Border Payments.md",
+    "c7": "authors: About ZX Bank Ltd.md",
+    "c8": "authors: Cross-Border Payments.md",
+    "c9": "authors: Cross-Border Payments.md"
+   },
+   "top5": {
+    "authors, normal chunks": [
+     "c8",
+     "c9",
+     "c3",
+     "c7",
+     "c5"
+    ],
+    "authors, fewer-token chunks": [
+     "c6",
+     "c6",
+     "c6",
+     "c4",
+     "c4"
+    ]
+   },
+   "copy_of_higher": {
+    "authors, normal chunks": [
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "authors, fewer-token chunks": [
+     false,
+     true,
+     true,
+     false,
+     true
+    ]
+   },
+   "gpt41_relevant": {
+    "authors, normal chunks": [
+     true,
+     false,
+     true,
+     false,
+     false
+    ],
+    "authors, fewer-token chunks": [
+     false,
+     false,
+     false,
+     true,
+     true
+    ]
+   },
+   "anchors": {
+    "c2": "c9",
+    "c1": "c8"
+   }
+  },
+  "q0184": {
+   "company": "ZX Bank",
+   "question": "What should I do if I see continuing charges after closing my ZX Bank Credit Card?",
+   "expected_passages": 1,
+   "chunks": {
+    "c1": "authors: ZX Bank Credit Card Help.md",
+    "c2": "authors: ZX Bank Credit Card Help.md",
+    "c3": "authors: ZX Bank Credit Card Help.md",
+    "c4": "authors: Account Close Guide.md",
+    "c5": "authors: Account Close Guide.md",
+    "c6": "authors: ZX Bank Asia Mobile App Guide.md",
+    "c7": "ours: 1806d3ae717f89a6c2a326d74d09f2081313797ffca7a9206be3b940e08db06f_9",
+    "c8": "ours: 1806d3ae717f89a6c2a326d74d09f2081313797ffca7a9206be3b940e08db06f_12",
+    "c9": "authors: ZX Bank Credit Card Help.md"
+   },
+   "top5": {
+    "authors, normal chunks": [
+     "c3",
+     "c1",
+     "c5",
+     "c6",
+     "c4"
+    ],
+    "authors, fewer-token chunks": [
+     "c2",
+     "c2",
+     "c2",
+     "c9",
+     "c9"
+    ]
+   },
+   "copy_of_higher": {
+    "authors, normal chunks": [
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "authors, fewer-token chunks": [
+     false,
+     true,
+     true,
+     false,
+     true
+    ]
+   },
+   "gpt41_relevant": {
+    "authors, normal chunks": [
+     true,
+     false,
+     false,
+     false,
+     false
+    ],
+    "authors, fewer-token chunks": [
+     true,
+     true,
+     true,
+     false,
+     false
+    ]
+   },
+   "anchors": {
+    "c8": "c8",
+    "c7": "c5"
+   }
+  },
+  "q0467": {
+   "company": "Cendara University",
+   "question": "What is the course BIOL 101 about?",
+   "expected_passages": 1,
+   "chunks": {
+    "c1": "authors: dept_of_Biology_Catalog.md",
+    "c2": "authors: dept_of_Biology_Catalog.md",
+    "c3": "authors: dept_of_Biology_Catalog.md",
+    "c4": "authors: dept_of_Biology_Catalog.md",
+    "c5": "authors: dept_of_Biology_Catalog.md",
+    "c6": "authors: dept_of_Biology_Catalog.md",
+    "c7": "ours: e508f9540cc025db812c7360f6703f4d14192653be298a10c2ec01474ac9e32b_1",
+    "c8": "authors: dept_of_Biology_Catalog.md",
+    "c9": "ours: e508f9540cc025db812c7360f6703f4d14192653be298a10c2ec01474ac9e32b_22"
+   },
+   "top5": {
+    "authors, normal chunks": [
+     "c2",
+     "c5",
+     "c3",
+     "c1",
+     "c4"
+    ],
+    "authors, fewer-token chunks": [
+     "c6",
+     "c6",
+     "c6",
+     "c6",
+     "c8"
+    ]
+   },
+   "copy_of_higher": {
+    "authors, normal chunks": [
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "authors, fewer-token chunks": [
+     false,
+     true,
+     true,
+     true,
+     false
+    ]
+   },
+   "gpt41_relevant": {
+    "authors, normal chunks": [
+     true,
+     false,
+     false,
+     false,
+     false
+    ],
+    "authors, fewer-token chunks": [
+     true,
+     true,
+     true,
+     true,
+     false
+    ]
+   },
+   "anchors": {
+    "c7": "c5",
+    "c9": "c7"
+   }
+  },
+  "q0832": {
+   "company": "Velvera Technologies",
+   "question": "Can add-ons be purchased after the initial order at Velvera Technologies?",
+   "expected_passages": 1,
+   "chunks": {
+    "c1": "authors: servicing_details.md",
+    "c2": "authors: velvera_plus.md",
+    "c3": "authors: corporate_booking_faqs.md",
+    "c4": "authors: purchasing.md",
+    "c5": "authors: corporate_booking_faqs.md",
+    "c6": "authors: purchasing.md",
+    "c7": "authors: corporate_booking_faqs.md",
+    "c8": "authors: corporate_booking_faqs.md",
+    "c9": "ours: f1f7873db67cce3d39d36a27a9eed4fc20f055b0d44a076add00225ca6d033de_15",
+    "c10": "ours: d702bc9f2185c2490e3db90dac4b63b57e92206f4d6a33037ec53640005b8dd3_3",
+    "c11": "authors: build_your_own.md",
+    "c12": "authors: velvera_plus.md"
+   },
+   "top5": {
+    "authors, normal chunks": [
+     "c7",
+     "c3",
+     "c1",
+     "c2",
+     "c6"
+    ],
+    "authors, fewer-token chunks": [
+     "c5",
+     "c8",
+     "c11",
+     "c4",
+     "c12"
+    ]
+   },
+   "copy_of_higher": {
+    "authors, normal chunks": [
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "authors, fewer-token chunks": [
+     false,
+     false,
+     false,
+     false,
+     false
+    ]
+   },
+   "gpt41_relevant": {
+    "authors, normal chunks": [
+     true,
+     false,
+     false,
+     false,
+     false
+    ],
+    "authors, fewer-token chunks": [
+     true,
+     false,
+     false,
+     false,
+     false
+    ]
+   },
+   "anchors": {
+    "c10": "c12",
+    "c9": "c6"
+   }
+  },
+  "q0140": {
+   "company": "ZX Bank",
+   "question": "How does ZX Bank’s presence in Indore differ between the Palasia and Sudama Nagar regions?",
+   "expected_passages": 2,
+   "chunks": {
+    "c1": "ours: 1bbf591bbec515d3a98e91f2589df51ae7cce74280d3585b3481f3d452279ffc_15",
+    "c2": "authors: Branch Network in Indore.md",
+    "c3": "authors: Branch Network in Indore.md",
+    "c4": "ours: 9b3220a3b1ca9b2d60e840e9c6e83dbaf7fcf9ebee4d9f9d9249b8badbeb34be_4",
+    "c5": "authors: Branch Network in Indore.md",
+    "c6": "authors: Branch Network in Indore.md",
+    "c7": "authors: Branch Network in Indore.md",
+    "c8": "authors: Branch Network in Indore.md",
+    "c9": "authors: Branch Network in Indore.md"
+   },
+   "top5": {
+    "authors, normal chunks": [
+     "c6",
+     "c8",
+     "c5",
+     "c3",
+     "c7"
+    ],
+    "authors, fewer-token chunks": [
+     "c2",
+     "c2",
+     "c2",
+     "c9",
+     "c9"
+    ]
+   },
+   "copy_of_higher": {
+    "authors, normal chunks": [
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "authors, fewer-token chunks": [
+     false,
+     true,
+     true,
+     false,
+     true
+    ]
+   },
+   "gpt41_relevant": {
+    "authors, normal chunks": [
+     true,
+     true,
+     false,
+     false,
+     false
+    ],
+    "authors, fewer-token chunks": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ]
+   },
+   "anchors": {
+    "c4": "c10",
+    "c1": "c3"
+   }
+  },
+  "q0181": {
+   "company": "ZX Bank",
+   "question": "How does the branch network of ZX Bank in Lumbini Province compare to that in Gandaki Province?",
+   "expected_passages": 2,
+   "chunks": {
+    "c1": "authors: Branch Network in Nepal.md",
+    "c2": "authors: Branch Network in Nepal.md",
+    "c3": "ours: 0c98a9c23187d951d7ffa72359776da2b03fd8fd8da2a8a8dfb24ed1a8003acb_4",
+    "c4": "authors: Branch Network in Nepal.md",
+    "c5": "authors: Branch Network in Nepal.md",
+    "c6": "authors: Sri Lanka Branch Network.md",
+    "c7": "authors: Branch Network in Nepal.md",
+    "c8": "ours: 0c98a9c23187d951d7ffa72359776da2b03fd8fd8da2a8a8dfb24ed1a8003acb_6",
+    "c9": "authors: Branch Network in Nepal.md"
+   },
+   "top5": {
+    "authors, normal chunks": [
+     "c5",
+     "c4",
+     "c7",
+     "c9",
+     "c6"
+    ],
+    "authors, fewer-token chunks": [
+     "c2",
+     "c2",
+     "c2",
+     "c1",
+     "c1"
+    ]
+   },
+   "copy_of_higher": {
+    "authors, normal chunks": [
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "authors, fewer-token chunks": [
+     false,
+     true,
+     true,
+     false,
+     true
+    ]
+   },
+   "gpt41_relevant": {
+    "authors, normal chunks": [
+     true,
+     true,
+     false,
+     false,
+     false
+    ],
+    "authors, fewer-token chunks": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ]
+   },
+   "anchors": {
+    "c8": "c3",
+    "c3": "c5"
+   }
+  },
+  "q0421": {
+   "company": "Cendara University",
+   "question": "“Why might FINA 480 be considered a vital course for finance majors?”",
+   "expected_passages": 2,
+   "chunks": {
+    "c1": "ours: da484ed3eee270e1ae51958db7a79a0017aea45cfb553c17b5a8be2fbf6aa185_16",
+    "c2": "authors: dept_of_Finance_Catalog.md",
+    "c3": "authors: dept_of_Economics_Catalog.md",
+    "c4": "ours: da484ed3eee270e1ae51958db7a79a0017aea45cfb553c17b5a8be2fbf6aa185_4",
+    "c5": "authors: dept_of_Economics_Catalog.md",
+    "c6": "authors: dept_of_Finance_Catalog.md",
+    "c7": "authors: dept_of_Philosophy_catalog.md",
+    "c8": "authors: dept_of_Finance_Catalog.md",
+    "c9": "authors: dept_of_Management_Catalog.md"
+   },
+   "top5": {
+    "authors, normal chunks": [
+     "c8",
+     "c3",
+     "c5",
+     "c7",
+     "c9"
+    ],
+    "authors, fewer-token chunks": [
+     "c2",
+     "c2",
+     "c2",
+     "c2",
+     "c6"
+    ]
+   },
+   "copy_of_higher": {
+    "authors, normal chunks": [
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "authors, fewer-token chunks": [
+     false,
+     true,
+     true,
+     true,
+     false
+    ]
+   },
+   "gpt41_relevant": {
+    "authors, normal chunks": [
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "authors, fewer-token chunks": [
+     true,
+     true,
+     true,
+     true,
+     false
+    ]
+   },
+   "anchors": {
+    "c1": "c6",
+    "c4": "c9"
+   }
+  },
+  "q0884": {
+   "company": "Velvera Technologies",
+   "question": "Why is it important for Velvera to have a dedicated investor communication channel?",
+   "expected_passages": 2,
+   "chunks": {
+    "c1": "authors: velevra_company.md",
+    "c2": "authors: contact_info.md",
+    "c3": "authors: velevra_company.md",
+    "c4": "ours: 4909bf1fbb1decb5099147396358290472c79e1350defc7b6af41492b04fcea3_6",
+    "c5": "authors: velevra_company.md",
+    "c6": "authors: velevra_company.md",
+    "c7": "authors: terms_and_conditions.md",
+    "c8": "authors: contact_info.md",
+    "c9": "ours: e2d069cc7af9ba049c76d7a2a41f3e10e90eb25e6bc9dbcf3ca0d708fb39fbd5_6",
+    "c10": "authors: velevra_company.md",
+    "c11": "authors: velevra_company.md",
+    "c12": "authors: velevra_company.md"
+   },
+   "top5": {
+    "authors, normal chunks": [
+     "c3",
+     "c2",
+     "c10",
+     "c6",
+     "c7"
+    ],
+    "authors, fewer-token chunks": [
+     "c8",
+     "c12",
+     "c1",
+     "c5",
+     "c11"
+    ]
+   },
+   "copy_of_higher": {
+    "authors, normal chunks": [
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "authors, fewer-token chunks": [
+     false,
+     false,
+     false,
+     false,
+     false
+    ]
+   },
+   "gpt41_relevant": {
+    "authors, normal chunks": [
+     false,
+     true,
+     false,
+     false,
+     false
+    ],
+    "authors, fewer-token chunks": [
+     true,
+     false,
+     false,
+     false,
+     false
+    ]
+   },
+   "anchors": {
+    "c4": "c4",
+    "c9": "c8"
+   }
+  },
+  "q0860": {
+   "company": "Velvera Technologies",
+   "question": "How can I contact the Velvera store in New Delhi?",
+   "expected_passages": 1,
+   "chunks": {
+    "c1": "authors: servicing_details.md",
+    "c2": "authors: purchasing.md",
+    "c3": "authors: store_locations.md",
+    "c4": "ours: 4909bf1fbb1decb5099147396358290472c79e1350defc7b6af41492b04fcea3_3",
+    "c5": "authors: store_locations.md",
+    "c6": "authors: purchasing.md",
+    "c7": "authors: store_locations.md",
+    "c8": "authors: velvera_watch.md",
+    "c9": "authors: contact_info.md",
+    "c10": "authors: store_locations.md",
+    "c11": "ours: 40758f825a484416d9c7b7daa661aff43a1133b801b526f1fdc6966118ef97fb_1",
+    "c12": "authors: purchasing.md"
+   },
+   "top5": {
+    "authors, normal chunks": [
+     "c3",
+     "c6",
+     "c10",
+     "c2",
+     "c8"
+    ],
+    "authors, fewer-token chunks": [
+     "c5",
+     "c12",
+     "c1",
+     "c7",
+     "c9"
+    ]
+   },
+   "copy_of_higher": {
+    "authors, normal chunks": [
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "authors, fewer-token chunks": [
+     false,
+     false,
+     false,
+     false,
+     false
+    ]
+   },
+   "gpt41_relevant": {
+    "authors, normal chunks": [
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "authors, fewer-token chunks": [
+     false,
+     false,
+     false,
+     false,
+     false
+    ]
+   },
+   "anchors": {
+    "c11": "c1",
+    "c4": "c9"
+   }
+  },
+  "q0660": {
+   "company": "Aventro Motors",
+   "question": "What is the process for ensuring the quality of Aventro Certified Pre-Owned Cars?",
+   "expected_passages": 2,
+   "chunks": {
+    "c1": "authors: Pre-Owned Certified Cars.md",
+    "c2": "authors: Pre-Owned Certified Cars.md",
+    "c3": "ours: edad991ac7d6a9e169473fc543006e6935e11d89e000b4182e3d6ba81d3fd27c_15",
+    "c4": "authors: Pre-Owned Certified Cars.md",
+    "c5": "authors: Sell Your Car in 3 Easy Steps.md",
+    "c6": "authors: Pre-Owned Certified Cars.md",
+    "c7": "ours: edad991ac7d6a9e169473fc543006e6935e11d89e000b4182e3d6ba81d3fd27c_2",
+    "c8": "authors: Pre-Owned Certified Cars.md",
+    "c9": "authors: Pre-Owned Certified Cars.md",
+    "c10": "authors: Pre-Owned Certified Cars.md"
+   },
+   "top5": {
+    "authors, normal chunks": [
+     "c8",
+     "c9",
+     "c1",
+     "c10",
+     "c5"
+    ],
+    "authors, fewer-token chunks": [
+     "c6",
+     "c6",
+     "c4",
+     "c4",
+     "c2"
+    ]
+   },
+   "copy_of_higher": {
+    "authors, normal chunks": [
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "authors, fewer-token chunks": [
+     false,
+     true,
+     false,
+     true,
+     false
+    ]
+   },
+   "gpt41_relevant": {
+    "authors, normal chunks": [
+     true,
+     true,
+     false,
+     false,
+     false
+    ],
+    "authors, fewer-token chunks": [
+     true,
+     true,
+     false,
+     false,
+     true
+    ]
+   },
+   "anchors": {
+    "c7": "c7",
+    "c3": "c6"
+   }
+  },
+  "q0853": {
+   "company": "Velvera Technologies",
+   "question": "How do I enroll in the Velvera Plus plan?",
+   "expected_passages": 1,
+   "chunks": {
+    "c1": "ours: a82e8dd25aea78c04f424e8facbdce811c5cc03376de05329cbb72dbd8fd7f0f_5",
+    "c2": "authors: velvera_plus.md",
+    "c3": "authors: velvera_plus.md",
+    "c4": "authors: velvera_plus.md",
+    "c5": "ours: c79fbad6d0ae64a338a0f4f1978f15d849acd764a679cd52082f728956910d98_6",
+    "c6": "authors: usage_guide.md",
+    "c7": "authors: velvera_plus.md",
+    "c8": "authors: velvera_plus.md",
+    "c9": "authors: corporate_booking.md",
+    "c10": "authors: velvera_plus.md",
+    "c11": "authors: velvera_plus.md",
+    "c12": "authors: velvera_plus.md"
+   },
+   "top5": {
+    "authors, normal chunks": [
+     "c11",
+     "c12",
+     "c9",
+     "c7",
+     "c2"
+    ],
+    "authors, fewer-token chunks": [
+     "c4",
+     "c8",
+     "c3",
+     "c10",
+     "c6"
+    ]
+   },
+   "copy_of_higher": {
+    "authors, normal chunks": [
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "authors, fewer-token chunks": [
+     false,
+     false,
+     false,
+     false,
+     false
+    ]
+   },
+   "gpt41_relevant": {
+    "authors, normal chunks": [
+     true,
+     false,
+     false,
+     false,
+     false
+    ],
+    "authors, fewer-token chunks": [
+     true,
+     false,
+     false,
+     false,
+     false
+    ]
+   },
+   "anchors": {
+    "c1": "c2",
+    "c5": "c3"
+   }
+  },
+  "q0571": {
+   "company": "Aventro Motors",
+   "question": "What are the available fuel types for the Aventro Pulse Hatchback?",
+   "expected_passages": 1,
+   "chunks": {
+    "c1": "ours: 0e13739019e628ad0e86472b02d950a359011a472e20788bd64a582deaf6875f_2",
+    "c2": "ours: 0e13739019e628ad0e86472b02d950a359011a472e20788bd64a582deaf6875f_10",
+    "c3": "authors: Aventro Motors Variants & Pricing.md",
+    "c4": "authors: Aventro Pulse Hatchback.md",
+    "c5": "authors: Aventro Pulse Hatchback.md",
+    "c6": "authors: Aventro Pulse Hatchback.md",
+    "c7": "authors: Aventro Motors Variants & Pricing.md",
+    "c8": "authors: Aventro Pulse Hatchback.md",
+    "c9": "authors: Aventro Pulse Hatchback.md",
+    "c10": "authors: Aventro Pulse Hatchback.md"
+   },
+   "top5": {
+    "authors, normal chunks": [
+     "c10",
+     "c8",
+     "c7",
+     "c6",
+     "c9"
+    ],
+    "authors, fewer-token chunks": [
+     "c5",
+     "c5",
+     "c3",
+     "c3",
+     "c4"
+    ]
+   },
+   "copy_of_higher": {
+    "authors, normal chunks": [
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "authors, fewer-token chunks": [
+     false,
+     true,
+     false,
+     true,
+     false
+    ]
+   },
+   "gpt41_relevant": {
+    "authors, normal chunks": [
+     true,
+     true,
+     true,
+     true,
+     false
+    ],
+    "authors, fewer-token chunks": [
+     false,
+     false,
+     true,
+     true,
+     true
+    ]
+   },
+   "anchors": {
+    "c2": "c3",
+    "c1": "c6"
+   }
+  },
+  "q0456": {
+   "company": "Cendara University",
+   "question": "Why might Cendara University emphasize diversity and inclusion?",
+   "expected_passages": 3,
+   "chunks": {
+    "c1": "authors: diversity_and_inclusion.md",
+    "c2": "authors: diversity_and_inclusion.md",
+    "c3": "ours: 505bfc18854fbebc3470bbabf3270259fe056906a252976b9969f0acd7fef267_2",
+    "c4": "authors: diversity_and_inclusion.md",
+    "c5": "authors: diversity_and_inclusion.md",
+    "c6": "ours: 505bfc18854fbebc3470bbabf3270259fe056906a252976b9969f0acd7fef267_7",
+    "c7": "authors: diversity_and_inclusion.md",
+    "c8": "authors: diversity_and_inclusion.md",
+    "c9": "authors: diversity_and_inclusion.md"
+   },
+   "top5": {
+    "authors, normal chunks": [
+     "c4",
+     "c5",
+     "c2",
+     "c1",
+     "c9"
+    ],
+    "authors, fewer-token chunks": [
+     "c7",
+     "c7",
+     "c7",
+     "c7",
+     "c8"
+    ]
+   },
+   "copy_of_higher": {
+    "authors, normal chunks": [
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "authors, fewer-token chunks": [
+     false,
+     true,
+     true,
+     true,
+     false
+    ]
+   },
+   "gpt41_relevant": {
+    "authors, normal chunks": [
+     false,
+     true,
+     true,
+     false,
+     false
+    ],
+    "authors, fewer-token chunks": [
+     true,
+     true,
+     true,
+     true,
+     false
+    ]
+   },
+   "anchors": {
+    "c3": "c7",
+    "c6": "c6"
+   }
+  },
+  "q0512": {
+   "company": "Aventro Motors",
+   "question": "Is cruise control available in all variants of the Aventro Edge Sedan?",
+   "expected_passages": 1,
+   "chunks": {
+    "c1": "authors: Aventro Edge Sedan.md",
+    "c2": "ours: 5c84b7d04fe2668ca5c4b29c9d9cc9919f1fb18c3b0e123b61bea421dec04b1b_1",
+    "c3": "authors: Aventro Edge Sedan.md",
+    "c4": "ours: 5c84b7d04fe2668ca5c4b29c9d9cc9919f1fb18c3b0e123b61bea421dec04b1b_3",
+    "c5": "authors: Aventro Edge Sedan.md",
+    "c6": "authors: Aventro Edge Sedan.md",
+    "c7": "authors: Aventro Edge Sedan.md",
+    "c8": "authors: Aventro Edge Sedan.md",
+    "c9": "authors: Aventro Edge Sedan.md",
+    "c10": "authors: Aventro Edge Sedan.md"
+   },
+   "top5": {
+    "authors, normal chunks": [
+     "c5",
+     "c6",
+     "c9",
+     "c7",
+     "c3"
+    ],
+    "authors, fewer-token chunks": [
+     "c1",
+     "c1",
+     "c10",
+     "c10",
+     "c8"
+    ]
+   },
+   "copy_of_higher": {
+    "authors, normal chunks": [
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "authors, fewer-token chunks": [
+     false,
+     true,
+     false,
+     true,
+     false
+    ]
+   },
+   "gpt41_relevant": {
+    "authors, normal chunks": [
+     false,
+     true,
+     true,
+     false,
+     false
+    ],
+    "authors, fewer-token chunks": [
+     false,
+     false,
+     true,
+     true,
+     true
+    ]
+   },
+   "anchors": {
+    "c4": "c7",
+    "c2": "c9"
+   }
+  },
+  "q0103": {
+   "company": "ZX Bank",
+   "question": "How can I contact the branch in Gulshan, Dhaka?",
+   "expected_passages": 1,
+   "chunks": {
+    "c1": "authors: Bangladesh Branch Network.md",
+    "c2": "authors: Bangladesh Branch Network.md",
+    "c3": "ours: c9b2b3118bd5530c9688848a74cacc3b6a4f2ab569eb702f0a87b7a0a329c506_2",
+    "c4": "authors: Bangladesh Branch Network.md",
+    "c5": "authors: Bangladesh Branch Network.md",
+    "c6": "authors: Bangladesh Branch Network.md",
+    "c7": "ours: 846d16eaedeb1ce50da9378ee588e19cb70aeded4f533de63d4f4f5ed89d2a27_6",
+    "c8": "authors: Bangladesh Branch Network.md",
+    "c9": "authors: Bangladesh Branch Network.md"
+   },
+   "top5": {
+    "authors, normal chunks": [
+     "c2",
+     "c4",
+     "c8",
+     "c9",
+     "c5"
+    ],
+    "authors, fewer-token chunks": [
+     "c6",
+     "c6",
+     "c6",
+     "c1",
+     "c1"
+    ]
+   },
+   "copy_of_higher": {
+    "authors, normal chunks": [
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "authors, fewer-token chunks": [
+     false,
+     true,
+     true,
+     false,
+     true
+    ]
+   },
+   "gpt41_relevant": {
+    "authors, normal chunks": [
+     true,
+     false,
+     false,
+     false,
+     false
+    ],
+    "authors, fewer-token chunks": [
+     true,
+     true,
+     true,
+     false,
+     false
+    ]
+   },
+   "anchors": {
+    "c3": "c10",
+    "c7": "c5"
+   }
+  },
+  "q0638": {
+   "company": "Aventro Motors",
+   "question": "How does Aventro Motors' ownership compare to other automotive companies?",
+   "expected_passages": 1,
+   "chunks": {
+    "c1": "authors: Traction Control.md",
+    "c2": "ours: 96a87c7b6f6ea8663614bf67df4ea1bf1238e5e5c41f013ac5fe4e8393cbf474_4",
+    "c3": "authors: About Aventro Motors.md",
+    "c4": "authors: Careers.md",
+    "c5": "authors: About Aventro Motors.md",
+    "c6": "authors: About Aventro Motors.md",
+    "c7": "authors: About Aventro Motors.md",
+    "c8": "authors: About Aventro Motors.md",
+    "c9": "authors: About Aventro Motors.md",
+    "c10": "ours: 96a87c7b6f6ea8663614bf67df4ea1bf1238e5e5c41f013ac5fe4e8393cbf474_6"
+   },
+   "top5": {
+    "authors, normal chunks": [
+     "c5",
+     "c8",
+     "c6",
+     "c1",
+     "c4"
+    ],
+    "authors, fewer-token chunks": [
+     "c9",
+     "c9",
+     "c3",
+     "c3",
+     "c7"
+    ]
+   },
+   "copy_of_higher": {
+    "authors, normal chunks": [
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "authors, fewer-token chunks": [
+     false,
+     true,
+     false,
+     true,
+     false
+    ]
+   },
+   "gpt41_relevant": {
+    "authors, normal chunks": [
+     true,
+     false,
+     false,
+     false,
+     false
+    ],
+    "authors, fewer-token chunks": [
+     true,
+     true,
+     false,
+     false,
+     false
+    ]
+   },
+   "anchors": {
+    "c10": "c6",
+    "c2": "c5"
+   }
+  },
+  "q0839": {
+   "company": "Velvera Technologies",
+   "question": "How can I customize a Velvera device to suit my needs?",
+   "expected_passages": 1,
+   "chunks": {
+    "c1": "authors: corporate_booking_faqs.md",
+    "c2": "authors: watch_usage_guide.md",
+    "c3": "authors: corporate_booking_faqs.md",
+    "c4": "authors: build_your_own.md",
+    "c5": "ours: c79fbad6d0ae64a338a0f4f1978f15d849acd764a679cd52082f728956910d98_13",
+    "c6": "authors: build_your_own.md",
+    "c7": "authors: corporate_booking_faqs.md",
+    "c8": "authors: build_your_own.md",
+    "c9": "ours: c79fbad6d0ae64a338a0f4f1978f15d849acd764a679cd52082f728956910d98_1",
+    "c10": "authors: watch_usage_guide.md",
+    "c11": "authors: build_your_own.md",
+    "c12": "authors: build_your_own.md"
+   },
+   "top5": {
+    "authors, normal chunks": [
+     "c4",
+     "c3",
+     "c6",
+     "c12",
+     "c10"
+    ],
+    "authors, fewer-token chunks": [
+     "c11",
+     "c1",
+     "c8",
+     "c7",
+     "c2"
+    ]
+   },
+   "copy_of_higher": {
+    "authors, normal chunks": [
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "authors, fewer-token chunks": [
+     false,
+     false,
+     false,
+     false,
+     false
+    ]
+   },
+   "gpt41_relevant": {
+    "authors, normal chunks": [
+     true,
+     false,
+     true,
+     true,
+     false
+    ],
+    "authors, fewer-token chunks": [
+     true,
+     false,
+     true,
+     false,
+     false
+    ]
+   },
+   "anchors": {
+    "c9": "c1",
+    "c5": "c8"
+   }
+  },
+  "q0536": {
+   "company": "Aventro Motors",
+   "question": "What should I do if the fuel knob in an Aventro car is stuck?",
+   "expected_passages": 2,
+   "chunks": {
+    "c1": "ours: 94c83248d81e71b6fb95d0dd8038257db0f28d6f8ca650822cece214a03161fe_3",
+    "c2": "ours: 3e2033e6cce646fefe04bdda8b8fecf39c75fa33950dc7e1cf1797e23c5a3204_1",
+    "c3": "authors: How to Open the Fuel Knob in Aventro Cars.md",
+    "c4": "authors: How to Start Your Aventro Car.md",
+    "c5": "authors: How to Open the Door When the Car Key Remote Battery is Dead.md",
+    "c6": "authors: How to Open the Fuel Knob in Aventro Cars.md",
+    "c7": "authors: How to Handle Engine Wont Start Issue.md",
+    "c8": "authors: How to Open the Fuel Knob in Aventro Cars.md",
+    "c9": "authors: How to Open the Fuel Knob in Aventro Cars.md",
+    "c10": "authors: Adjusting the Seat Positions.md"
+   },
+   "top5": {
+    "authors, normal chunks": [
+     "c3",
+     "c6",
+     "c4",
+     "c10",
+     "c5"
+    ],
+    "authors, fewer-token chunks": [
+     "c8",
+     "c8",
+     "c9",
+     "c9",
+     "c7"
+    ]
+   },
+   "copy_of_higher": {
+    "authors, normal chunks": [
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "authors, fewer-token chunks": [
+     false,
+     true,
+     false,
+     true,
+     false
+    ]
+   },
+   "gpt41_relevant": {
+    "authors, normal chunks": [
+     true,
+     false,
+     false,
+     false,
+     true
+    ],
+    "authors, fewer-token chunks": [
+     false,
+     false,
+     true,
+     true,
+     false
+    ]
+   },
+   "anchors": {
+    "c1": "c3",
+    "c2": "c6"
+   }
+  },
+  "q0404": {
+   "company": "Cendara University",
+   "question": "How does MGMT 112 differ from MGMT 203 in terms of content and prerequisites?",
+   "expected_passages": 2,
+   "chunks": {
+    "c1": "authors: dept_of_English_and_Comp_Litreature_Catalog.md",
+    "c2": "authors: dept_of_Mechanical_Catalog.md",
+    "c3": "ours: 6bd8ec7183ee0407dee579078b609dfea17f3ef31420c3235cfc8de2a0a0d4ab_7",
+    "c4": "authors: dept_of_Management_Catalog.md",
+    "c5": "authors: dept_of_Management_Catalog.md",
+    "c6": "authors: dept_of_Management_Catalog.md",
+    "c7": "authors: dept_of_Management_Catalog.md",
+    "c8": "ours: 6bd8ec7183ee0407dee579078b609dfea17f3ef31420c3235cfc8de2a0a0d4ab_6",
+    "c9": "authors: dept_of_Nursing_Catalog.md"
+   },
+   "top5": {
+    "authors, normal chunks": [
+     "c7",
+     "c6",
+     "c2",
+     "c9",
+     "c1"
+    ],
+    "authors, fewer-token chunks": [
+     "c4",
+     "c4",
+     "c4",
+     "c4",
+     "c5"
+    ]
+   },
+   "copy_of_higher": {
+    "authors, normal chunks": [
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "authors, fewer-token chunks": [
+     false,
+     true,
+     true,
+     true,
+     false
+    ]
+   },
+   "gpt41_relevant": {
+    "authors, normal chunks": [
+     true,
+     false,
+     false,
+     false,
+     false
+    ],
+    "authors, fewer-token chunks": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ]
+   },
+   "anchors": {
+    "c8": "c2",
+    "c3": "c3"
+   }
+  },
+  "q0510": {
+   "company": "Aventro Motors",
+   "question": "What are the key features of the Aventro Edge Sedan?",
+   "expected_passages": 2,
+   "chunks": {
+    "c1": "authors: Aventro Edge Sedan.md",
+    "c2": "ours: 5c84b7d04fe2668ca5c4b29c9d9cc9919f1fb18c3b0e123b61bea421dec04b1b_6",
+    "c3": "authors: Aventro Edge Sedan.md",
+    "c4": "authors: Aventro Edge Sedan.md",
+    "c5": "authors: Aventro Edge Sedan.md",
+    "c6": "authors: Aventro Edge Sedan.md",
+    "c7": "authors: Aventro Edge Sedan.md",
+    "c8": "authors: Aventro Edge Sedan.md",
+    "c9": "ours: 5c84b7d04fe2668ca5c4b29c9d9cc9919f1fb18c3b0e123b61bea421dec04b1b_1",
+    "c10": "authors: Aventro Edge Sedan.md"
+   },
+   "top5": {
+    "authors, normal chunks": [
+     "c7",
+     "c10",
+     "c3",
+     "c5",
+     "c8"
+    ],
+    "authors, fewer-token chunks": [
+     "c6",
+     "c6",
+     "c1",
+     "c1",
+     "c4"
+    ]
+   },
+   "copy_of_higher": {
+    "authors, normal chunks": [
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "authors, fewer-token chunks": [
+     false,
+     true,
+     false,
+     true,
+     false
+    ]
+   },
+   "gpt41_relevant": {
+    "authors, normal chunks": [
+     true,
+     false,
+     true,
+     false,
+     true
+    ],
+    "authors, fewer-token chunks": [
+     true,
+     true,
+     false,
+     false,
+     true
+    ]
+   },
+   "anchors": {
+    "c9": "c2",
+    "c2": "c1"
+   }
+  },
+  "q0754": {
+   "company": "Velvera Technologies",
+   "question": "How do Velvera Buds Deluxe and Velvera Headphones Deluxe differ?",
+   "expected_passages": 1,
+   "chunks": {
+    "c1": "authors: velvera_audio.md",
+    "c2": "authors: velvera_audio.md",
+    "c3": "authors: velvera_audio.md",
+    "c4": "authors: audio_catalog.md",
+    "c5": "authors: velvera_audio.md",
+    "c6": "authors: velvera_audio.md",
+    "c7": "ours: eb81c439b2af364315944f6078bb301be2695da82388bcb2ab88dac6d79ae9b7_2",
+    "c8": "authors: velvera_audio.md",
+    "c9": "authors: velvra_expanded_catalog.md",
+    "c10": "authors: velvera_audio.md",
+    "c11": "authors: audio_catalog.md",
+    "c12": "ours: 93b0e852c490e5c24d058b837d22de1c4d54dc04c180458e49daf4441900e3eb_17"
+   },
+   "top5": {
+    "authors, normal chunks": [
+     "c4",
+     "c3",
+     "c2",
+     "c6",
+     "c8"
+    ],
+    "authors, fewer-token chunks": [
+     "c1",
+     "c11",
+     "c10",
+     "c9",
+     "c5"
+    ]
+   },
+   "copy_of_higher": {
+    "authors, normal chunks": [
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "authors, fewer-token chunks": [
+     false,
+     false,
+     false,
+     false,
+     false
+    ]
+   },
+   "gpt41_relevant": {
+    "authors, normal chunks": [
+     true,
+     true,
+     true,
+     true,
+     false
+    ],
+    "authors, fewer-token chunks": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ]
+   },
+   "anchors": {
+    "c7": "c3",
+    "c12": "c4"
+   }
+  },
+  "q0134": {
+   "company": "ZX Bank",
+   "question": "How does the number of branches in Central Pune compare to West Pune for ZX Bank Ltd.?",
+   "expected_passages": 1,
+   "chunks": {
+    "c1": "authors: Pune Branch Network.md",
+    "c2": "authors: Pune Branch Network.md",
+    "c3": "authors: Pune Branch Network.md",
+    "c4": "authors: Pune Branch Network.md",
+    "c5": "authors: Pune Branch Network.md",
+    "c6": "authors: Pune Branch Network.md",
+    "c7": "ours: 93a669aa8da5e773e7bd48d2c03de1c8695b5a8123104f1c3e4c8f2eda289515_5",
+    "c8": "authors: Pune Branch Network.md",
+    "c9": "ours: 93a669aa8da5e773e7bd48d2c03de1c8695b5a8123104f1c3e4c8f2eda289515_1"
+   },
+   "top5": {
+    "authors, normal chunks": [
+     "c8",
+     "c1",
+     "c2",
+     "c3",
+     "c6"
+    ],
+    "authors, fewer-token chunks": [
+     "c5",
+     "c5",
+     "c5",
+     "c4",
+     "c4"
+    ]
+   },
+   "copy_of_higher": {
+    "authors, normal chunks": [
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "authors, fewer-token chunks": [
+     false,
+     true,
+     true,
+     false,
+     true
+    ]
+   },
+   "gpt41_relevant": {
+    "authors, normal chunks": [
+     false,
+     true,
+     true,
+     false,
+     false
+    ],
+    "authors, fewer-token chunks": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ]
+   },
+   "anchors": {
+    "c7": "c10",
+    "c9": "c4"
+   }
+  },
+  "q0191": {
+   "company": "ZX Bank",
+   "question": "How can I find the latest locations of ZX Bank ATMs?",
+   "expected_passages": 1,
+   "chunks": {
+    "c1": "authors: ATM Locations at Major Shopping Malls.md",
+    "c2": "authors: Bangladesh ATM Locations.md",
+    "c3": "ours: e77dbc5c7c16dcc67f0b0175c443363029b74b14317c23c86910f3f4fdf2da17_11",
+    "c4": "authors: ATMs at Railway Stations and Airports.md",
+    "c5": "authors: Nepal ATM Locations.md",
+    "c6": "ours: 82d21add18edd82de118b6ef08939ee1992f9841d028f635fd0a6cec21039f3b_2",
+    "c7": "authors: ATM Locations at Major Shopping Malls.md",
+    "c8": "authors: ATMs at Railway Stations and Airports.md",
+    "c9": "authors: ATM Locations at Major Hospitals.md"
+   },
+   "top5": {
+    "authors, normal chunks": [
+     "c2",
+     "c1",
+     "c9",
+     "c4",
+     "c5"
+    ],
+    "authors, fewer-token chunks": [
+     "c7",
+     "c7",
+     "c7",
+     "c8",
+     "c8"
+    ]
+   },
+   "copy_of_higher": {
+    "authors, normal chunks": [
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "authors, fewer-token chunks": [
+     false,
+     true,
+     true,
+     false,
+     true
+    ]
+   },
+   "gpt41_relevant": {
+    "authors, normal chunks": [
+     false,
+     true,
+     true,
+     true,
+     true
+    ],
+    "authors, fewer-token chunks": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ]
+   },
+   "anchors": {
+    "c3": "c8",
+    "c6": "c7"
+   }
+  },
+  "q0797": {
+   "company": "Velvera Technologies",
+   "question": "What is Velvera's primary mission?",
+   "expected_passages": 1,
+   "chunks": {
+    "c1": "authors: velvra_expanded_catalog.md",
+    "c2": "authors: velevra_company.md",
+    "c3": "authors: velevra_company.md",
+    "c4": "authors: velevra_company.md",
+    "c5": "ours: b5892fb7a59ad8541cd94da650598984c5ee1f31b31c76558c63a7d7494fbc04_9",
+    "c6": "authors: terms_and_conditions.md",
+    "c7": "authors: velevra_company.md",
+    "c8": "authors: velevra_company.md",
+    "c9": "authors: velevra_company.md",
+    "c10": "authors: velevra_company.md",
+    "c11": "authors: velevra_company.md",
+    "c12": "ours: e2d069cc7af9ba049c76d7a2a41f3e10e90eb25e6bc9dbcf3ca0d708fb39fbd5_4"
+   },
+   "top5": {
+    "authors, normal chunks": [
+     "c3",
+     "c8",
+     "c6",
+     "c11",
+     "c4"
+    ],
+    "authors, fewer-token chunks": [
+     "c7",
+     "c9",
+     "c2",
+     "c10",
+     "c1"
+    ]
+   },
+   "copy_of_higher": {
+    "authors, normal chunks": [
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "authors, fewer-token chunks": [
+     false,
+     false,
+     false,
+     false,
+     false
+    ]
+   },
+   "gpt41_relevant": {
+    "authors, normal chunks": [
+     true,
+     true,
+     true,
+     false,
+     true
+    ],
+    "authors, fewer-token chunks": [
+     true,
+     true,
+     false,
+     true,
+     false
+    ]
+   },
+   "anchors": {
+    "c12": "c10",
+    "c5": "c7"
+   }
+  },
+  "q0472": {
+   "company": "Cendara University",
+   "question": "How does the undergraduate program differ from the graduate program at Cendara University's Department of Computer Science?",
+   "expected_passages": 2,
+   "chunks": {
+    "c1": "ours: bd540d924f83389eb0bc900057ded92578d917d4b1753665777783ee3438af7a_33",
+    "c2": "authors: dept_of_Computer_Science_Catalog.md",
+    "c3": "authors: program_catalog.md",
+    "c4": "ours: bd540d924f83389eb0bc900057ded92578d917d4b1753665777783ee3438af7a_24",
+    "c5": "authors: program_catalog.md",
+    "c6": "authors: dept_of_Computer_Science_Catalog.md",
+    "c7": "authors: dept_of_Computer_Science_Catalog.md",
+    "c8": "authors: program_catalog.md",
+    "c9": "authors: dept_of_Computer_Science_Catalog.md"
+   },
+   "top5": {
+    "authors, normal chunks": [
+     "c2",
+     "c6",
+     "c5",
+     "c9",
+     "c7"
+    ],
+    "authors, fewer-token chunks": [
+     "c3",
+     "c3",
+     "c3",
+     "c3",
+     "c8"
+    ]
+   },
+   "copy_of_higher": {
+    "authors, normal chunks": [
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "authors, fewer-token chunks": [
+     false,
+     true,
+     true,
+     true,
+     false
+    ]
+   },
+   "gpt41_relevant": {
+    "authors, normal chunks": [
+     true,
+     true,
+     true,
+     false,
+     true
+    ],
+    "authors, fewer-token chunks": [
+     true,
+     true,
+     true,
+     true,
+     false
+    ]
+   },
+   "anchors": {
+    "c4": "c3",
+    "c1": "c7"
+   }
+  },
+  "q0121": {
+   "company": "ZX Bank",
+   "question": "Why is it important to keep software up to date for online safety?",
+   "expected_passages": 1,
+   "chunks": {
+    "c1": "authors: software_upgrade_policy.md",
+    "c2": "ours: 187c745ba4e33ad3594d9056b10103dab03661b8acaebff79b70641d569d4d75_18",
+    "c3": "ours: 012fa534ee147057cfa868139b4fab05f2c8ef3595ded12c3dcea73ad4098caa_5",
+    "c4": "authors: watch_usage_guide.md",
+    "c5": "authors: Safety Features.md",
+    "c6": "authors: Safety Practices to Protect Yourself.md",
+    "c7": "authors: Safety Features.md",
+    "c8": "authors: software_upgrade_policy.md",
+    "c9": "authors: Safety Practices to Protect Yourself.md"
+   },
+   "top5": {
+    "authors, normal chunks": [
+     "c6",
+     "c7",
+     "c1",
+     "c4",
+     "c8"
+    ],
+    "authors, fewer-token chunks": [
+     "c9",
+     "c9",
+     "c9",
+     "c5",
+     "c5"
+    ]
+   },
+   "copy_of_higher": {
+    "authors, normal chunks": [
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "authors, fewer-token chunks": [
+     false,
+     true,
+     true,
+     false,
+     true
+    ]
+   },
+   "gpt41_relevant": {
+    "authors, normal chunks": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "authors, fewer-token chunks": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ]
+   },
+   "anchors": {
+    "c3": "c5",
+    "c2": "c7"
+   }
+  },
+  "q0344": {
+   "company": "Cendara University",
+   "question": "“How do I apply for on-campus employment at Cendara University?”",
+   "expected_passages": 2,
+   "chunks": {
+    "c1": "ours: d654f387f5edd4c0cb7acb5c97e5df581dcbcd6fd9e9f1d8ddd8b3c473dd900f_1",
+    "c2": "authors: placement_report.md",
+    "c3": "authors: student_exchange_program.md",
+    "c4": "authors: financial_aid.md",
+    "c5": "ours: b22bcbc26e98673a7abfc86f21e75064273d8761a3df9c4530356cfd6fb4ed6b_2",
+    "c6": "authors: student_exchange_program.md",
+    "c7": "authors: placement_report.md",
+    "c8": "authors: enrollment_process.md",
+    "c9": "authors: placement_report.md"
+   },
+   "top5": {
+    "authors, normal chunks": [
+     "c2",
+     "c6",
+     "c8",
+     "c9",
+     "c4"
+    ],
+    "authors, fewer-token chunks": [
+     "c7",
+     "c7",
+     "c7",
+     "c7",
+     "c3"
+    ]
+   },
+   "copy_of_higher": {
+    "authors, normal chunks": [
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "authors, fewer-token chunks": [
+     false,
+     true,
+     true,
+     true,
+     false
+    ]
+   },
+   "gpt41_relevant": {
+    "authors, normal chunks": [
+     false,
+     false,
+     false,
+     false,
+     true
+    ],
+    "authors, fewer-token chunks": [
+     false,
+     false,
+     false,
+     false,
+     false
+    ]
+   },
+   "anchors": {
+    "c1": "c12",
+    "c5": "c3"
+   }
+  },
+  "q0180": {
+   "company": "ZX Bank",
+   "question": "Is there a ZX Bank branch in Bagmati Province?",
+   "expected_passages": 1,
+   "chunks": {
+    "c1": "authors: Branch Network in Nepal.md",
+    "c2": "ours: c9b2b3118bd5530c9688848a74cacc3b6a4f2ab569eb702f0a87b7a0a329c506_1",
+    "c3": "authors: Branch Network in Nepal.md",
+    "c4": "authors: Branch Network in Nepal.md",
+    "c5": "authors: Branch Network in Nepal.md",
+    "c6": "ours: 0c98a9c23187d951d7ffa72359776da2b03fd8fd8da2a8a8dfb24ed1a8003acb_4",
+    "c7": "authors: Branch Network in Nepal.md",
+    "c8": "authors: Branch Network in Nepal.md",
+    "c9": "authors: Branch Network in Nepal.md"
+   },
+   "top5": {
+    "authors, normal chunks": [
+     "c3",
+     "c8",
+     "c4",
+     "c7",
+     "c1"
+    ],
+    "authors, fewer-token chunks": [
+     "c5",
+     "c5",
+     "c5",
+     "c9",
+     "c9"
+    ]
+   },
+   "copy_of_higher": {
+    "authors, normal chunks": [
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "authors, fewer-token chunks": [
+     false,
+     true,
+     true,
+     false,
+     true
+    ]
+   },
+   "gpt41_relevant": {
+    "authors, normal chunks": [
+     true,
+     false,
+     false,
+     false,
+     false
+    ],
+    "authors, fewer-token chunks": [
+     true,
+     true,
+     true,
+     false,
+     false
+    ]
+   },
+   "anchors": {
+    "c6": "c9",
+    "c2": "c11"
+   }
+  },
+  "q0399": {
+   "company": "Cendara University",
+   "question": "How does the tuition for undergraduate vs. graduate programs at Cendara University differ?",
+   "expected_passages": 2,
+   "chunks": {
+    "c1": "authors: fee_structure.md",
+    "c2": "ours: 9b1b9fd0eb254da508dc85a677da0ed15e109f5bfe281671c7b71e51a730a54e_1",
+    "c3": "ours: 9b1b9fd0eb254da508dc85a677da0ed15e109f5bfe281671c7b71e51a730a54e_2",
+    "c4": "authors: fee_structure.md",
+    "c5": "authors: fee_structure.md",
+    "c6": "authors: fee_structure.md",
+    "c7": "authors: fee_structure.md",
+    "c8": "authors: fee_structure.md",
+    "c9": "authors: fee_structure.md"
+   },
+   "top5": {
+    "authors, normal chunks": [
+     "c5",
+     "c8",
+     "c9",
+     "c6",
+     "c7"
+    ],
+    "authors, fewer-token chunks": [
+     "c4",
+     "c4",
+     "c4",
+     "c4",
+     "c1"
+    ]
+   },
+   "copy_of_higher": {
+    "authors, normal chunks": [
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "authors, fewer-token chunks": [
+     false,
+     true,
+     true,
+     true,
+     false
+    ]
+   },
+   "gpt41_relevant": {
+    "authors, normal chunks": [
+     true,
+     false,
+     false,
+     true,
+     false
+    ],
+    "authors, fewer-token chunks": [
+     true,
+     true,
+     true,
+     true,
+     false
+    ]
+   },
+   "anchors": {
+    "c3": "c1",
+    "c2": "c8"
+   }
+  },
+  "q0669": {
+   "company": "Aventro Motors",
+   "question": "How does the Aventro Swift Sedan compare to other sedans on the market?",
+   "expected_passages": 1,
+   "chunks": {
+    "c1": "authors: Aventro Swift Sedan.md",
+    "c2": "authors: Aventro Swift Sedan.md",
+    "c3": "authors: Aventro Swift Sedan.md",
+    "c4": "authors: Aventro Swift Sedan.md",
+    "c5": "authors: Aventro Swift Sedan.md",
+    "c6": "ours: d9cc12be28e8420d84006005c1bef7ffb4323df2451dea14695ad1618815957e_1",
+    "c7": "authors: Aventro Swift Sedan.md",
+    "c8": "authors: Aventro Swift Sedan.md",
+    "c9": "authors: Aventro Swift Sedan.md",
+    "c10": "ours: d9cc12be28e8420d84006005c1bef7ffb4323df2451dea14695ad1618815957e_5"
+   },
+   "top5": {
+    "authors, normal chunks": [
+     "c2",
+     "c1",
+     "c7",
+     "c5",
+     "c9"
+    ],
+    "authors, fewer-token chunks": [
+     "c3",
+     "c3",
+     "c4",
+     "c4",
+     "c8"
+    ]
+   },
+   "copy_of_higher": {
+    "authors, normal chunks": [
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "authors, fewer-token chunks": [
+     false,
+     true,
+     false,
+     true,
+     false
+    ]
+   },
+   "gpt41_relevant": {
+    "authors, normal chunks": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "authors, fewer-token chunks": [
+     false,
+     false,
+     true,
+     true,
+     true
+    ]
+   },
+   "anchors": {
+    "c6": "c2",
+    "c10": "c9"
+   }
+  },
+  "q0617": {
+   "company": "Aventro Motors",
+   "question": "What are the engine options for the Aventro Grand SUV?",
+   "expected_passages": 1,
+   "chunks": {
+    "c1": "authors: Aventro Grand SUV.md",
+    "c2": "ours: c51bf4f1e0bbb34ed007a9e217447a8054c80b41bd81a3525511ef3b1305db36_3",
+    "c3": "authors: Aventro Grand SUV.md",
+    "c4": "authors: Aventro Storm SUV.md",
+    "c5": "authors: Aventro Grand SUV.md",
+    "c6": "authors: Aventro Grand SUV.md",
+    "c7": "authors: Aventro Grand SUV.md",
+    "c8": "ours: ffa3b84589ad4365594b007c708a87a5cf4b393c4b00003087e15055abfec280_10",
+    "c9": "authors: Aventro Grand SUV.md",
+    "c10": "authors: Aventro Glory SUV.md"
+   },
+   "top5": {
+    "authors, normal chunks": [
+     "c3",
+     "c1",
+     "c9",
+     "c4",
+     "c10"
+    ],
+    "authors, fewer-token chunks": [
+     "c5",
+     "c5",
+     "c7",
+     "c7",
+     "c6"
+    ]
+   },
+   "copy_of_higher": {
+    "authors, normal chunks": [
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "authors, fewer-token chunks": [
+     false,
+     true,
+     false,
+     true,
+     false
+    ]
+   },
+   "gpt41_relevant": {
+    "authors, normal chunks": [
+     true,
+     true,
+     true,
+     false,
+     false
+    ],
+    "authors, fewer-token chunks": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ]
+   },
+   "anchors": {
+    "c2": "c8",
+    "c8": "c1"
+   }
+  },
+  "q0498": {
+   "company": "Cendara University",
+   "question": "What are the work-study opportunities at Cendara University?",
+   "expected_passages": 2,
+   "chunks": {
+    "c1": "authors: financial_aid.md",
+    "c2": "authors: financial_aid.md",
+    "c3": "authors: student_exchange_program.md",
+    "c4": "authors: placement_report.md",
+    "c5": "authors: placement_report.md",
+    "c6": "ours: e3014496c3a4f419e33081057df7726cc7ed7b4cff0bdb236ef6806c85ab8938_27",
+    "c7": "ours: 1158493607749ece6c7f192fe2420c8d4d036bf6660881607f5a194c519925ce_16",
+    "c8": "authors: student_handbook.md",
+    "c9": "authors: employee_handbook.md"
+   },
+   "top5": {
+    "authors, normal chunks": [
+     "c8",
+     "c2",
+     "c5",
+     "c3",
+     "c9"
+    ],
+    "authors, fewer-token chunks": [
+     "c4",
+     "c4",
+     "c4",
+     "c4",
+     "c1"
+    ]
+   },
+   "copy_of_higher": {
+    "authors, normal chunks": [
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "authors, fewer-token chunks": [
+     false,
+     true,
+     true,
+     true,
+     false
+    ]
+   },
+   "gpt41_relevant": {
+    "authors, normal chunks": [
+     false,
+     true,
+     false,
+     false,
+     false
+    ],
+    "authors, fewer-token chunks": [
+     false,
+     false,
+     false,
+     false,
+     true
+    ]
+   },
+   "anchors": {
+    "c7": "c3",
+    "c6": "c5"
+   }
+  },
+  "q0172": {
+   "company": "ZX Bank",
+   "question": "How does the number of branches of ZX Bank differ between North and South Patna?",
+   "expected_passages": 1,
+   "chunks": {
+    "c1": "authors: Bank Branches in Patna.md",
+    "c2": "authors: Bank Branches in Patna.md",
+    "c3": "authors: Bank Branches in Patna.md",
+    "c4": "authors: Bank Branches in Patna.md",
+    "c5": "authors: Bank Branches in Patna.md",
+    "c6": "ours: b29455c27a636a5d111ca70258586843da681ab060cd7b3734fcf80bdbdf6cb8_1",
+    "c7": "authors: Bank Branches in Patna.md",
+    "c8": "authors: Bank Branches in Patna.md",
+    "c9": "ours: df478694f98fe746b457bbd1c1963e6260b55ad6cb224bb6d5773f6bd0cb5e7c_3"
+   },
+   "top5": {
+    "authors, normal chunks": [
+     "c4",
+     "c5",
+     "c3",
+     "c2",
+     "c7"
+    ],
+    "authors, fewer-token chunks": [
+     "c1",
+     "c1",
+     "c1",
+     "c8",
+     "c8"
+    ]
+   },
+   "copy_of_higher": {
+    "authors, normal chunks": [
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "authors, fewer-token chunks": [
+     false,
+     true,
+     true,
+     false,
+     true
+    ]
+   },
+   "gpt41_relevant": {
+    "authors, normal chunks": [
+     false,
+     true,
+     true,
+     false,
+     false
+    ],
+    "authors, fewer-token chunks": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ]
+   },
+   "anchors": {
+    "c9": "c5",
+    "c6": "c9"
+   }
+  },
+  "q0378": {
+   "company": "Cendara University",
+   "question": "When do varsity tryouts begin at Cendara University?",
+   "expected_passages": 1,
+   "chunks": {
+    "c1": "authors: university_overview.md",
+    "c2": "authors: sports_programs.md",
+    "c3": "ours: 04d194642959cd5718fa8086f2cc3d9cca0f38cc29b93cbd244094383fb5169a_11",
+    "c4": "authors: international_student_guide.md",
+    "c5": "ours: 2b276915682be79d4050f6dc5f85f814c2727e50044ff73bb1a1ceb0bc104030_15",
+    "c6": "authors: international_student_guide.md",
+    "c7": "authors: student_handbook.md",
+    "c8": "authors: sports_programs.md",
+    "c9": "authors: sports_programs.md"
+   },
+   "top5": {
+    "authors, normal chunks": [
+     "c2",
+     "c6",
+     "c7",
+     "c8",
+     "c1"
+    ],
+    "authors, fewer-token chunks": [
+     "c9",
+     "c9",
+     "c9",
+     "c9",
+     "c4"
+    ]
+   },
+   "copy_of_higher": {
+    "authors, normal chunks": [
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "authors, fewer-token chunks": [
+     false,
+     true,
+     true,
+     true,
+     false
+    ]
+   },
+   "gpt41_relevant": {
+    "authors, normal chunks": [
+     true,
+     false,
+     false,
+     false,
+     false
+    ],
+    "authors, fewer-token chunks": [
+     true,
+     true,
+     true,
+     true,
+     false
+    ]
+   },
+   "anchors": {
+    "c5": "c9",
+    "c3": "c12"
+   }
+  },
+  "q0824": {
+   "company": "Velvera Technologies",
+   "question": "What are the unique features of Velvera's Special & Anniversary Edition smartphones?",
+   "expected_passages": 1,
+   "chunks": {
+    "c1": "ours: 41ea221d4def724a1dccaacf489bf8e61f43ad1c344c464d0695326da2b1a223_2",
+    "c2": "ours: 41ea221d4def724a1dccaacf489bf8e61f43ad1c344c464d0695326da2b1a223_3",
+    "c3": "authors: special_editions.md",
+    "c4": "authors: special_editions.md",
+    "c5": "authors: special_editions.md",
+    "c6": "authors: special_editions.md",
+    "c7": "authors: special_editions.md",
+    "c8": "authors: special_editions.md",
+    "c9": "authors: special_editions.md",
+    "c10": "authors: velvera_one_ultra.md",
+    "c11": "authors: special_editions.md",
+    "c12": "authors: special_editions.md"
+   },
+   "top5": {
+    "authors, normal chunks": [
+     "c12",
+     "c8",
+     "c4",
+     "c9",
+     "c3"
+    ],
+    "authors, fewer-token chunks": [
+     "c7",
+     "c5",
+     "c6",
+     "c11",
+     "c10"
+    ]
+   },
+   "copy_of_higher": {
+    "authors, normal chunks": [
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "authors, fewer-token chunks": [
+     false,
+     false,
+     false,
+     false,
+     false
+    ]
+   },
+   "gpt41_relevant": {
+    "authors, normal chunks": [
+     true,
+     true,
+     true,
+     false,
+     true
+    ],
+    "authors, fewer-token chunks": [
+     true,
+     true,
+     true,
+     false,
+     false
+    ]
+   },
+   "anchors": {
+    "c1": "c3",
+    "c2": "c7"
+   }
+  },
+  "q0663": {
+   "company": "Aventro Motors",
+   "question": "How can I purchase a pre-owned car from Aventro Motors?",
+   "expected_passages": 2,
+   "chunks": {
+    "c1": "authors: Pre-Owned Certified Cars.md",
+    "c2": "authors: loans.md",
+    "c3": "authors: Pre-Owned Certified Cars.md",
+    "c4": "ours: 38080bb832baab4bc36583a2a9ef332db62c34d676cc4e1da3f600776aeeeda3_3",
+    "c5": "authors: Sell Your Car in 3 Easy Steps.md",
+    "c6": "authors: Pre-Owned Certified Cars.md",
+    "c7": "authors: Sell Your Car in 3 Easy Steps.md",
+    "c8": "authors: Sell Your Car in 3 Easy Steps.md",
+    "c9": "authors: Sell Your Car in 3 Easy Steps.md",
+    "c10": "ours: edad991ac7d6a9e169473fc543006e6935e11d89e000b4182e3d6ba81d3fd27c_13"
+   },
+   "top5": {
+    "authors, normal chunks": [
+     "c3",
+     "c6",
+     "c9",
+     "c8",
+     "c2"
+    ],
+    "authors, fewer-token chunks": [
+     "c1",
+     "c1",
+     "c5",
+     "c5",
+     "c7"
+    ]
+   },
+   "copy_of_higher": {
+    "authors, normal chunks": [
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "authors, fewer-token chunks": [
+     false,
+     true,
+     false,
+     true,
+     false
+    ]
+   },
+   "gpt41_relevant": {
+    "authors, normal chunks": [
+     true,
+     false,
+     true,
+     false,
+     false
+    ],
+    "authors, fewer-token chunks": [
+     true,
+     true,
+     false,
+     false,
+     false
+    ]
+   },
+   "anchors": {
+    "c10": "c8",
+    "c4": "c9"
+   }
+  },
+  "q0173": {
+   "company": "ZX Bank",
+   "question": "Why might ZX Bank have chosen to distribute its branches evenly across Patna?",
+   "expected_passages": 1,
+   "chunks": {
+    "c1": "ours: 846d16eaedeb1ce50da9378ee588e19cb70aeded4f533de63d4f4f5ed89d2a27_1",
+    "c2": "authors: Bangalore Branch Network.md",
+    "c3": "authors: Bangladesh Branch Network.md",
+    "c4": "authors: Branches in Nagpur.md",
+    "c5": "authors: Branch Network in Nepal.md",
+    "c6": "authors: Bank Branches in Patna.md",
+    "c7": "authors: Branches in Kolkata.md",
+    "c8": "ours: df478694f98fe746b457bbd1c1963e6260b55ad6cb224bb6d5773f6bd0cb5e7c_1",
+    "c9": "authors: Bank Branches in Patna.md"
+   },
+   "top5": {
+    "authors, normal chunks": [
+     "c6",
+     "c3",
+     "c7",
+     "c5",
+     "c2"
+    ],
+    "authors, fewer-token chunks": [
+     "c9",
+     "c9",
+     "c9",
+     "c4",
+     "c4"
+    ]
+   },
+   "copy_of_higher": {
+    "authors, normal chunks": [
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "authors, fewer-token chunks": [
+     false,
+     true,
+     true,
+     false,
+     true
+    ]
+   },
+   "gpt41_relevant": {
+    "authors, normal chunks": [
+     true,
+     false,
+     false,
+     false,
+     false
+    ],
+    "authors, fewer-token chunks": [
+     false,
+     false,
+     false,
+     false,
+     false
+    ]
+   },
+   "anchors": {
+    "c8": "c3",
+    "c1": "c2"
+   }
+  },
+  "q0540": {
+   "company": "Aventro Motors",
+   "question": "How long does the Aventro car selling process take?",
+   "expected_passages": 1,
+   "chunks": {
+    "c1": "authors: Sell Your Car in 3 Easy Steps.md",
+    "c2": "ours: eafdb4ce66adde7e8056ab0af80efc423b4a4167fd9e33c17fb29982601a2a99_18",
+    "c3": "authors: About Aventro Motors.md",
+    "c4": "authors: Sell Your Car in 3 Easy Steps.md",
+    "c5": "authors: Sell Your Car in 3 Easy Steps.md",
+    "c6": "authors: Sell Your Car in 3 Easy Steps.md",
+    "c7": "ours: e4e6815a7e6ab3b8a09d6268b67a0fa8e508ac398c190e476a197e98036d677a_10",
+    "c8": "authors: Sell Your Car in 3 Easy Steps.md",
+    "c9": "authors: Sell Your Car in 3 Easy Steps.md",
+    "c10": "authors: Sell Your Car in 3 Easy Steps.md"
+   },
+   "top5": {
+    "authors, normal chunks": [
+     "c1",
+     "c6",
+     "c5",
+     "c4",
+     "c3"
+    ],
+    "authors, fewer-token chunks": [
+     "c9",
+     "c9",
+     "c10",
+     "c10",
+     "c8"
+    ]
+   },
+   "copy_of_higher": {
+    "authors, normal chunks": [
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "authors, fewer-token chunks": [
+     false,
+     true,
+     false,
+     true,
+     false
+    ]
+   },
+   "gpt41_relevant": {
+    "authors, normal chunks": [
+     true,
+     true,
+     false,
+     false,
+     false
+    ],
+    "authors, fewer-token chunks": [
+     true,
+     true,
+     true,
+     true,
+     false
+    ]
+   },
+   "anchors": {
+    "c7": "c9",
+    "c2": "c5"
+   }
+  },
+  "q0862": {
+   "company": "Velvera Technologies",
+   "question": "How does the Creator Pro Pack differ from the Ultimate Power Kit?",
+   "expected_passages": 1,
+   "chunks": {
+    "c1": "authors: velvera_one_pro.md",
+    "c2": "authors: special_editions.md",
+    "c3": "authors: special_editions.md",
+    "c4": "authors: Current Account Overview.md",
+    "c5": "ours: 41ea221d4def724a1dccaacf489bf8e61f43ad1c344c464d0695326da2b1a223_2",
+    "c6": "authors: tablet_usage_guide.md",
+    "c7": "authors: promotional_offers.md",
+    "c8": "authors: velvera_one_pro.md",
+    "c9": "ours: 1ed4634dc0488aaa30c2b9c0931922c82d2fa9d8cdc556c8037412d8de866a31_1",
+    "c10": "authors: velvera_core.md",
+    "c11": "authors: build_your_own.md",
+    "c12": "authors: tablet_usage_guide.md"
+   },
+   "top5": {
+    "authors, normal chunks": [
+     "c7",
+     "c8",
+     "c6",
+     "c3",
+     "c10"
+    ],
+    "authors, fewer-token chunks": [
+     "c12",
+     "c11",
+     "c2",
+     "c1",
+     "c4"
+    ]
+   },
+   "copy_of_higher": {
+    "authors, normal chunks": [
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "authors, fewer-token chunks": [
+     false,
+     false,
+     false,
+     false,
+     false
+    ]
+   },
+   "gpt41_relevant": {
+    "authors, normal chunks": [
+     true,
+     false,
+     false,
+     false,
+     false
+    ],
+    "authors, fewer-token chunks": [
+     false,
+     true,
+     false,
+     true,
+     false
+    ]
+   },
+   "anchors": {
+    "c9": "c7",
+    "c5": "c5"
+   }
+  },
+  "q0462": {
+   "company": "Cendara University",
+   "question": "“How does Cendara University’s exchange program with Humboldt School of Technology differ from its program with Victoria State University?”",
+   "expected_passages": 1,
+   "chunks": {
+    "c1": "authors: student_exchange_program.md",
+    "c2": "authors: student_exchange_program.md",
+    "c3": "authors: student_exchange_program.md",
+    "c4": "authors: student_exchange_program.md",
+    "c5": "authors: student_exchange_program.md",
+    "c6": "ours: 04d194642959cd5718fa8086f2cc3d9cca0f38cc29b93cbd244094383fb5169a_8",
+    "c7": "ours: 04d194642959cd5718fa8086f2cc3d9cca0f38cc29b93cbd244094383fb5169a_5",
+    "c8": "authors: student_exchange_program.md",
+    "c9": "authors: program_catalog.md"
+   },
+   "top5": {
+    "authors, normal chunks": [
+     "c4",
+     "c8",
+     "c5",
+     "c3",
+     "c9"
+    ],
+    "authors, fewer-token chunks": [
+     "c2",
+     "c2",
+     "c2",
+     "c2",
+     "c1"
+    ]
+   },
+   "copy_of_higher": {
+    "authors, normal chunks": [
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "authors, fewer-token chunks": [
+     false,
+     true,
+     true,
+     true,
+     false
+    ]
+   },
+   "gpt41_relevant": {
+    "authors, normal chunks": [
+     true,
+     true,
+     false,
+     true,
+     true
+    ],
+    "authors, fewer-token chunks": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ]
+   },
+   "anchors": {
+    "c7": "c2",
+    "c6": "c5"
+   }
+  },
+  "q0833": {
+   "company": "Velvera Technologies",
+   "question": "What services does Velvera offer for its products?",
+   "expected_passages": 2,
+   "chunks": {
+    "c1": "authors: warranty_and_service.md",
+    "c2": "authors: warranty_and_service.md",
+    "c3": "authors: velevra_start.md",
+    "c4": "authors: velvera_one.md",
+    "c5": "authors: velevra_company.md",
+    "c6": "ours: 0e2d63faae0a6e0cbfc818fdbc473e0a6bce5514e2226cfeee6f1b8533fa2ca4_5",
+    "c7": "authors: velevra_start.md",
+    "c8": "authors: purchasing.md",
+    "c9": "authors: servicing_details.md",
+    "c10": "ours: a82e8dd25aea78c04f424e8facbdce811c5cc03376de05329cbb72dbd8fd7f0f_1",
+    "c11": "authors: purchasing.md",
+    "c12": "authors: velvera_one.md"
+   },
+   "top5": {
+    "authors, normal chunks": [
+     "c9",
+     "c2",
+     "c12",
+     "c8",
+     "c3"
+    ],
+    "authors, fewer-token chunks": [
+     "c1",
+     "c4",
+     "c11",
+     "c7",
+     "c5"
+    ]
+   },
+   "copy_of_higher": {
+    "authors, normal chunks": [
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "authors, fewer-token chunks": [
+     false,
+     false,
+     false,
+     false,
+     false
+    ]
+   },
+   "gpt41_relevant": {
+    "authors, normal chunks": [
+     true,
+     true,
+     false,
+     false,
+     true
+    ],
+    "authors, fewer-token chunks": [
+     true,
+     false,
+     false,
+     true,
+     true
+    ]
+   },
+   "anchors": {
+    "c6": "c8",
+    "c10": "c5"
+   }
+  },
+  "q0872": {
+   "company": "Velvera Technologies",
+   "question": "What are the safety precautions for using the Velvera Pencil?",
+   "expected_passages": 1,
+   "chunks": {
+    "c1": "authors: tablet_usage_guide.md",
+    "c2": "authors: accessories.md",
+    "c3": "authors: tablet_usage_guide.md",
+    "c4": "ours: 51fe6c869b8d747ff1ffdd702ea1b90f25591a4dad113b725509912c8ee3e521_1",
+    "c5": "authors: productivity_tools_usage_guide.md",
+    "c6": "authors: tablet_usage_guide.md",
+    "c7": "ours: 5ee8554d9b5fb33ace9a91202f0d9cb964584ba6942d8dde2ea83e671afe89dd_7",
+    "c8": "authors: productivity_tools_usage_guide.md",
+    "c9": "authors: velvera_pad.md",
+    "c10": "authors: productivity_tools_usage_guide.md",
+    "c11": "authors: accessories.md",
+    "c12": "authors: productivity_tools_usage_guide.md"
+   },
+   "top5": {
+    "authors, normal chunks": [
+     "c5",
+     "c2",
+     "c12",
+     "c1",
+     "c9"
+    ],
+    "authors, fewer-token chunks": [
+     "c8",
+     "c11",
+     "c10",
+     "c6",
+     "c3"
+    ]
+   },
+   "copy_of_higher": {
+    "authors, normal chunks": [
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "authors, fewer-token chunks": [
+     false,
+     false,
+     false,
+     false,
+     false
+    ]
+   },
+   "gpt41_relevant": {
+    "authors, normal chunks": [
+     false,
+     false,
+     true,
+     false,
+     false
+    ],
+    "authors, fewer-token chunks": [
+     false,
+     false,
+     true,
+     false,
+     false
+    ]
+   },
+   "anchors": {
+    "c4": "c12",
+    "c7": "c4"
+   }
+  },
+  "q0196": {
+   "company": "ZX Bank",
+   "question": "How can I contact the branch located in North Kanpur on GT Road?",
+   "expected_passages": 1,
+   "chunks": {
+    "c1": "ours: 599b8cace461cbd84113c78750bd10dbb19b4200ed167bce5f411243eaf2a76d_2",
+    "c2": "authors: Kanpur Branch Network.md",
+    "c3": "authors: Kanpur Branch Network.md",
+    "c4": "authors: Kanpur Branch Network.md",
+    "c5": "authors: Kanpur Branch Network.md",
+    "c6": "authors: Kanpur Branch Network.md",
+    "c7": "authors: Kanpur Branch Network.md",
+    "c8": "authors: Kanpur Branch Network.md",
+    "c9": "ours: 599b8cace461cbd84113c78750bd10dbb19b4200ed167bce5f411243eaf2a76d_6"
+   },
+   "top5": {
+    "authors, normal chunks": [
+     "c7",
+     "c2",
+     "c4",
+     "c8",
+     "c5"
+    ],
+    "authors, fewer-token chunks": [
+     "c3",
+     "c3",
+     "c3",
+     "c6",
+     "c6"
+    ]
+   },
+   "copy_of_higher": {
+    "authors, normal chunks": [
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "authors, fewer-token chunks": [
+     false,
+     true,
+     true,
+     false,
+     true
+    ]
+   },
+   "gpt41_relevant": {
+    "authors, normal chunks": [
+     true,
+     false,
+     false,
+     false,
+     false
+    ],
+    "authors, fewer-token chunks": [
+     true,
+     true,
+     true,
+     false,
+     false
+    ]
+   },
+   "anchors": {
+    "c1": "c4",
+    "c9": "c3"
+   }
+  },
+  "q0905": {
+   "company": "Velvera Technologies",
+   "question": "How does Velvera's achievement in privacy compare to its sustainability efforts?",
+   "expected_passages": 1,
+   "chunks": {
+    "c1": "ours: e2d069cc7af9ba049c76d7a2a41f3e10e90eb25e6bc9dbcf3ca0d708fb39fbd5_40",
+    "c2": "authors: awards_and_recognition.md",
+    "c3": "authors: awards_and_recognition.md",
+    "c4": "authors: velevra_company.md",
+    "c5": "authors: velevra_company.md",
+    "c6": "authors: terms_and_conditions.md",
+    "c7": "authors: terms_and_conditions.md",
+    "c8": "ours: 87e91083023e08d3e9204bb31fceb292f3fef71709c5f577c1806c86badd86e3_5",
+    "c9": "authors: awards_and_recognition.md",
+    "c10": "authors: awards_and_recognition.md",
+    "c11": "authors: velevra_company.md",
+    "c12": "authors: velevra_company.md"
+   },
+   "top5": {
+    "authors, normal chunks": [
+     "c7",
+     "c2",
+     "c12",
+     "c3",
+     "c5"
+    ],
+    "authors, fewer-token chunks": [
+     "c4",
+     "c11",
+     "c10",
+     "c9",
+     "c6"
+    ]
+   },
+   "copy_of_higher": {
+    "authors, normal chunks": [
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "authors, fewer-token chunks": [
+     false,
+     false,
+     false,
+     false,
+     false
+    ]
+   },
+   "gpt41_relevant": {
+    "authors, normal chunks": [
+     false,
+     false,
+     false,
+     true,
+     false
+    ],
+    "authors, fewer-token chunks": [
+     true,
+     false,
+     false,
+     true,
+     false
+    ]
+   },
+   "anchors": {
+    "c8": "c5",
+    "c1": "c10"
+   }
+  },
+  "q0856": {
+   "company": "Velvera Technologies",
+   "question": "What steps should I follow to make a claim under Velvera Plus?",
+   "expected_passages": 1,
+   "chunks": {
+    "c1": "ours: a82e8dd25aea78c04f424e8facbdce811c5cc03376de05329cbb72dbd8fd7f0f_10",
+    "c2": "authors: velvera_plus.md",
+    "c3": "authors: velvera_plus.md",
+    "c4": "authors: usage_guide.md",
+    "c5": "authors: usage_guide.md",
+    "c6": "authors: velvera_plus.md",
+    "c7": "authors: servicing_details.md",
+    "c8": "authors: velvera_plus.md",
+    "c9": "ours: a82e8dd25aea78c04f424e8facbdce811c5cc03376de05329cbb72dbd8fd7f0f_6",
+    "c10": "authors: velvera_plus.md",
+    "c11": "authors: velvera_plus.md",
+    "c12": "authors: velvera_plus.md"
+   },
+   "top5": {
+    "authors, normal chunks": [
+     "c3",
+     "c2",
+     "c10",
+     "c7",
+     "c4"
+    ],
+    "authors, fewer-token chunks": [
+     "c8",
+     "c12",
+     "c6",
+     "c5",
+     "c11"
+    ]
+   },
+   "copy_of_higher": {
+    "authors, normal chunks": [
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "authors, fewer-token chunks": [
+     false,
+     false,
+     false,
+     false,
+     false
+    ]
+   },
+   "gpt41_relevant": {
+    "authors, normal chunks": [
+     true,
+     false,
+     false,
+     false,
+     false
+    ],
+    "authors, fewer-token chunks": [
+     true,
+     false,
+     true,
+     false,
+     true
+    ]
+   },
+   "anchors": {
+    "c9": "c3",
+    "c1": "c6"
+   }
+  },
+  "q0530": {
+   "company": "Aventro Motors",
+   "question": "How can I book a test drive for the Aventro Storm SUV?",
+   "expected_passages": 1,
+   "chunks": {
+    "c1": "authors: Test Drive at Your Doorstep.md",
+    "c2": "authors: Aventro Prime Sedan.md",
+    "c3": "authors: Aventro Storm SUV.md",
+    "c4": "ours: e4e6815a7e6ab3b8a09d6268b67a0fa8e508ac398c190e476a197e98036d677a_11",
+    "c5": "ours: 7b9907fe7a19283e4478e95c649921c36c812bee218696be241eaf126cf24e59_9",
+    "c6": "authors: Aventro Storm SUV.md",
+    "c7": "authors: Test Drive at Your Doorstep.md",
+    "c8": "authors: Aventro Storm SUV.md",
+    "c9": "authors: Aventro Storm SUV.md",
+    "c10": "authors: Test Drive at Your Doorstep.md"
+   },
+   "top5": {
+    "authors, normal chunks": [
+     "c3",
+     "c6",
+     "c10",
+     "c8",
+     "c1"
+    ],
+    "authors, fewer-token chunks": [
+     "c7",
+     "c7",
+     "c9",
+     "c9",
+     "c2"
+    ]
+   },
+   "copy_of_higher": {
+    "authors, normal chunks": [
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "authors, fewer-token chunks": [
+     false,
+     true,
+     false,
+     true,
+     false
+    ]
+   },
+   "gpt41_relevant": {
+    "authors, normal chunks": [
+     true,
+     false,
+     true,
+     false,
+     true
+    ],
+    "authors, fewer-token chunks": [
+     true,
+     true,
+     false,
+     false,
+     true
+    ]
+   },
+   "anchors": {
+    "c5": "c9",
+    "c4": "c3"
+   }
+  },
+  "q0500": {
+   "company": "Cendara University",
+   "question": "What awards did Cendara University receive for sustainability and inclusion in 2023?",
+   "expected_passages": 1,
+   "chunks": {
+    "c1": "ours: d016debd9c443d160997b6ab8684099b73dc2b45497f9eb4c6116a45cc84074f_3",
+    "c2": "authors: research_overview.md",
+    "c3": "authors: research_overview.md",
+    "c4": "authors: campus_overview.md",
+    "c5": "authors: awards_and_recognition.md",
+    "c6": "authors: research_overview.md",
+    "c7": "authors: research_overview.md",
+    "c8": "ours: d016debd9c443d160997b6ab8684099b73dc2b45497f9eb4c6116a45cc84074f_5",
+    "c9": "authors: awards_and_recognition.md"
+   },
+   "top5": {
+    "authors, normal chunks": [
+     "c5",
+     "c6",
+     "c2",
+     "c4",
+     "c3"
+    ],
+    "authors, fewer-token chunks": [
+     "c9",
+     "c9",
+     "c9",
+     "c9",
+     "c7"
+    ]
+   },
+   "copy_of_higher": {
+    "authors, normal chunks": [
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "authors, fewer-token chunks": [
+     false,
+     true,
+     true,
+     true,
+     false
+    ]
+   },
+   "gpt41_relevant": {
+    "authors, normal chunks": [
+     true,
+     false,
+     false,
+     false,
+     false
+    ],
+    "authors, fewer-token chunks": [
+     true,
+     true,
+     true,
+     true,
+     false
+    ]
+   },
+   "anchors": {
+    "c8": "c8",
+    "c1": "c1"
+   }
+  },
+  "q0865": {
+   "company": "Velvera Technologies",
+   "question": "Is a 1TB device included in the AI Productivity Suite?",
+   "expected_passages": 1,
+   "chunks": {
+    "c1": "authors: corporate_booking.md",
+    "c2": "ours: 41ea221d4def724a1dccaacf489bf8e61f43ad1c344c464d0695326da2b1a223_2",
+    "c3": "authors: velvera_nexus.md",
+    "c4": "authors: corporate_booking.md",
+    "c5": "ours: 1ed4634dc0488aaa30c2b9c0931922c82d2fa9d8cdc556c8037412d8de866a31_1",
+    "c6": "authors: phone_catalog.md",
+    "c7": "authors: promotional_offers.md",
+    "c8": "authors: velvra_expanded_catalog.md",
+    "c9": "authors: build_your_own.md",
+    "c10": "authors: build_your_own.md",
+    "c11": "authors: build_your_own.md",
+    "c12": "authors: velvra_expanded_catalog.md"
+   },
+   "top5": {
+    "authors, normal chunks": [
+     "c7",
+     "c11",
+     "c8",
+     "c4",
+     "c6"
+    ],
+    "authors, fewer-token chunks": [
+     "c10",
+     "c12",
+     "c1",
+     "c3",
+     "c9"
+    ]
+   },
+   "copy_of_higher": {
+    "authors, normal chunks": [
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "authors, fewer-token chunks": [
+     false,
+     false,
+     false,
+     false,
+     false
+    ]
+   },
+   "gpt41_relevant": {
+    "authors, normal chunks": [
+     true,
+     false,
+     false,
+     false,
+     false
+    ],
+    "authors, fewer-token chunks": [
+     true,
+     true,
+     false,
+     true,
+     false
+    ]
+   },
+   "anchors": {
+    "c5": "c2",
+    "c2": "c3"
+   }
+  },
+  "q0059": {
+   "company": "ZX Bank",
+   "question": "Why does ZX Bank offer special schemes for women-led agri ventures?",
+   "expected_passages": 1,
+   "chunks": {
+    "c1": "ours: a57dd6f84a830e7ba13811ad8af2c8141656831be3058a639d8a4d1fb3e378a9_2",
+    "c2": "authors: ZX Bank Agriculture Loan.md",
+    "c3": "authors: Awards & Recognitions.md",
+    "c4": "ours: e9ea717017681de158e339ef4c086a1ad693d21a4a3f47a55997f985a9e251aa_11",
+    "c5": "authors: ZX Bank Agriculture Loan.md",
+    "c6": "authors: ZX Bank Agriculture Loan.md"
+   },
+   "top5": {
+    "authors, normal chunks": [
+     "c2",
+     "c2",
+     "c3",
+     "c6",
+     "c6"
+    ],
+    "authors, fewer-token chunks": [
+     "c5",
+     "c5",
+     "c5",
+     "c5",
+     "c5"
+    ]
+   },
+   "copy_of_higher": {
+    "authors, normal chunks": [
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "authors, fewer-token chunks": [
+     false,
+     false,
+     true,
+     true,
+     true
+    ]
+   },
+   "gpt41_relevant": {
+    "authors, normal chunks": [
+     true,
+     true,
+     false,
+     false,
+     false
+    ],
+    "authors, fewer-token chunks": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ]
+   },
+   "anchors": {
+    "c1": "c8",
+    "c4": "c3"
+   }
+  },
+  "q0361": {
+   "company": "Cendara University",
+   "question": "Is there a dedicated research center for digital humanities at Cendara University?",
+   "expected_passages": 1,
+   "chunks": {
+    "c1": "ours: a8319da059d3bf10b62995ef736771b426badc02e469d654857d601322779a5d_5",
+    "c2": "authors: research_overview.md",
+    "c3": "authors: research_overview.md",
+    "c4": "authors: student_handbook.md",
+    "c5": "authors: research_overview.md",
+    "c6": "authors: student_handbook.md",
+    "c7": "authors: research_overview.md",
+    "c8": "authors: research_overview.md",
+    "c9": "ours: d65a45c8be18833b9e127e5c1264e24ab69ceb4a1e36510e8858503dd294049a_8"
+   },
+   "top5": {
+    "authors, normal chunks": [
+     "c2",
+     "c3",
+     "c7",
+     "c4",
+     "c8"
+    ],
+    "authors, fewer-token chunks": [
+     "c6",
+     "c6",
+     "c6",
+     "c6",
+     "c5"
+    ]
+   },
+   "copy_of_higher": {
+    "authors, normal chunks": [
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "authors, fewer-token chunks": [
+     false,
+     true,
+     true,
+     true,
+     false
+    ]
+   },
+   "gpt41_relevant": {
+    "authors, normal chunks": [
+     true,
+     false,
+     true,
+     false,
+     false
+    ],
+    "authors, fewer-token chunks": [
+     false,
+     false,
+     false,
+     false,
+     false
+    ]
+   },
+   "anchors": {
+    "c1": "c10",
+    "c9": "c8"
+   }
+  },
+  "q0013": {
+   "company": "ZX Bank",
+   "question": "What are the different ways to apply for a cheque book at ZX Bank?",
+   "expected_passages": 1,
+   "chunks": {
+    "c1": "ours: 00555dbc3183e44d5eb8e32b2cf715e166ac22261a884024970cc87a3b4591c6_2",
+    "c2": "authors: ZX Bank – Business Loans.md",
+    "c3": "authors: Apply for a Cheque Book.md",
+    "c4": "ours: 00555dbc3183e44d5eb8e32b2cf715e166ac22261a884024970cc87a3b4591c6_1",
+    "c5": "authors: Savings Account Overview.md",
+    "c6": "authors: Apply for a Cheque Book.md",
+    "c7": "authors: Apply for a Cheque Book.md",
+    "c8": "authors: ZX Bank Asia Mobile App Guide.md",
+    "c9": "authors: Apply for a Cheque Book.md"
+   },
+   "top5": {
+    "authors, normal chunks": [
+     "c7",
+     "c6",
+     "c8",
+     "c5",
+     "c2"
+    ],
+    "authors, fewer-token chunks": [
+     "c9",
+     "c9",
+     "c9",
+     "c3",
+     "c3"
+    ]
+   },
+   "copy_of_higher": {
+    "authors, normal chunks": [
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "authors, fewer-token chunks": [
+     false,
+     true,
+     true,
+     false,
+     true
+    ]
+   },
+   "gpt41_relevant": {
+    "authors, normal chunks": [
+     true,
+     false,
+     true,
+     false,
+     false
+    ],
+    "authors, fewer-token chunks": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ]
+   },
+   "anchors": {
+    "c1": "c3",
+    "c4": "c5"
+   }
+  },
+  "q0667": {
+   "company": "Aventro Motors",
+   "question": "How do I use the hands-free option to open the boot?",
+   "expected_passages": 1,
+   "chunks": {
+    "c1": "authors: Opening and Closing the Boot.md",
+    "c2": "authors: Opening and Closing the Boot.md",
+    "c3": "authors: How to Start Your Aventro Car.md",
+    "c4": "authors: Opening and Closing the Boot.md",
+    "c5": "ours: c2804f265ab0ee355b6a6f9f7c053bfd7b8758603f48443a861d3a056a1213e1_4",
+    "c6": "authors: Opening and Closing the Boot.md",
+    "c7": "authors: Opening and Closing the Boot.md",
+    "c8": "ours: c2804f265ab0ee355b6a6f9f7c053bfd7b8758603f48443a861d3a056a1213e1_5",
+    "c9": "authors: Opening and Closing the Boot.md",
+    "c10": "authors: Opening and Closing the Boot.md"
+   },
+   "top5": {
+    "authors, normal chunks": [
+     "c9",
+     "c2",
+     "c6",
+     "c7",
+     "c1"
+    ],
+    "authors, fewer-token chunks": [
+     "c10",
+     "c10",
+     "c4",
+     "c4",
+     "c3"
+    ]
+   },
+   "copy_of_higher": {
+    "authors, normal chunks": [
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "authors, fewer-token chunks": [
+     false,
+     true,
+     false,
+     true,
+     false
+    ]
+   },
+   "gpt41_relevant": {
+    "authors, normal chunks": [
+     true,
+     false,
+     false,
+     false,
+     false
+    ],
+    "authors, fewer-token chunks": [
+     true,
+     true,
+     false,
+     false,
+     false
+    ]
+   },
+   "anchors": {
+    "c8": "c4",
+    "c5": "c3"
+   }
+  },
+  "q0535": {
+   "company": "Aventro Motors",
+   "question": "Does the fuel knob release lever in Aventro cars come with a fuel pump icon?",
+   "expected_passages": 2,
+   "chunks": {
+    "c1": "authors: How to Open the Fuel Knob in Aventro Cars.md",
+    "c2": "authors: How to Start Your Aventro Car.md",
+    "c3": "ours: 94c83248d81e71b6fb95d0dd8038257db0f28d6f8ca650822cece214a03161fe_2",
+    "c4": "authors: How to Start Your Aventro Car.md",
+    "c5": "authors: How to Open the Fuel Knob in Aventro Cars.md",
+    "c6": "authors: Opening and Closing the Boot.md",
+    "c7": "authors: Aventro Motors Variants & Pricing.md",
+    "c8": "authors: How to Open the Fuel Knob in Aventro Cars.md",
+    "c9": "ours: 96a87c7b6f6ea8663614bf67df4ea1bf1238e5e5c41f013ac5fe4e8393cbf474_1",
+    "c10": "authors: How to Open the Fuel Knob in Aventro Cars.md"
+   },
+   "top5": {
+    "authors, normal chunks": [
+     "c8",
+     "c10",
+     "c6",
+     "c2",
+     "c7"
+    ],
+    "authors, fewer-token chunks": [
+     "c1",
+     "c1",
+     "c5",
+     "c5",
+     "c4"
+    ]
+   },
+   "copy_of_higher": {
+    "authors, normal chunks": [
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "authors, fewer-token chunks": [
+     false,
+     true,
+     false,
+     true,
+     false
+    ]
+   },
+   "gpt41_relevant": {
+    "authors, normal chunks": [
+     true,
+     false,
+     false,
+     false,
+     false
+    ],
+    "authors, fewer-token chunks": [
+     true,
+     true,
+     false,
+     false,
+     false
+    ]
+   },
+   "anchors": {
+    "c3": "c4",
+    "c9": "c1"
+   }
+  },
+  "q0622": {
+   "company": "Aventro Motors",
+   "question": "Why is it essential to consult Aventro Service Centers before installing third-party accessories?",
+   "expected_passages": 2,
+   "chunks": {
+    "c1": "ours: bc21c4a5c68757d0d7944f99672d1ea312dc7e3511269d425cefe731b9f06c6b_9",
+    "c2": "authors: Do and Donts About 3rd Party.md",
+    "c3": "authors: Best Ways to Use Your Car AC.md",
+    "c4": "authors: Do and Donts About 3rd Party.md",
+    "c5": "authors: Do and Donts About 3rd Party.md",
+    "c6": "authors: Do and Donts About 3rd Party.md",
+    "c7": "authors: Do and Donts About 3rd Party.md",
+    "c8": "authors: Aventro  Connectivity.md",
+    "c9": "ours: bc21c4a5c68757d0d7944f99672d1ea312dc7e3511269d425cefe731b9f06c6b_2",
+    "c10": "authors: Do and Donts About 3rd Party.md"
+   },
+   "top5": {
+    "authors, normal chunks": [
+     "c2",
+     "c5",
+     "c4",
+     "c8",
+     "c3"
+    ],
+    "authors, fewer-token chunks": [
+     "c10",
+     "c10",
+     "c6",
+     "c6",
+     "c7"
+    ]
+   },
+   "copy_of_higher": {
+    "authors, normal chunks": [
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "authors, fewer-token chunks": [
+     false,
+     true,
+     false,
+     true,
+     false
+    ]
+   },
+   "gpt41_relevant": {
+    "authors, normal chunks": [
+     true,
+     true,
+     true,
+     false,
+     false
+    ],
+    "authors, fewer-token chunks": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ]
+   },
+   "anchors": {
+    "c1": "c2",
+    "c9": "c1"
+   }
+  },
+  "q0878": {
+   "company": "Velvera Technologies",
+   "question": "Does the Velvera One Ultra support reverse wireless charging?",
+   "expected_passages": 1,
+   "chunks": {
+    "c1": "authors: velvera_one_ultra.md",
+    "c2": "ours: 2c3da21576168e45038f06ab0697fa9533ded4402f0eb3404bd5c6064a4ef390_8",
+    "c3": "authors: velvera_one.md",
+    "c4": "authors: velvera_one_ultra.md",
+    "c5": "authors: usage_guide_chargers.md",
+    "c6": "authors: velvera_one_pro.md",
+    "c7": "authors: velvera_one.md",
+    "c8": "authors: velvera_one_ultra.md",
+    "c9": "authors: velvera_one_pro.md",
+    "c10": "authors: velvera_one_ultra.md",
+    "c11": "ours: 7607e0f21ff3a4df63363c8cce62746edbe4c1d341fcd8561c46a464d60127c9_8",
+    "c12": "authors: usage_guide_chargers.md"
+   },
+   "top5": {
+    "authors, normal chunks": [
+     "c1",
+     "c5",
+     "c8",
+     "c9",
+     "c7"
+    ],
+    "authors, fewer-token chunks": [
+     "c4",
+     "c12",
+     "c6",
+     "c3",
+     "c10"
+    ]
+   },
+   "copy_of_higher": {
+    "authors, normal chunks": [
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "authors, fewer-token chunks": [
+     false,
+     false,
+     false,
+     false,
+     false
+    ]
+   },
+   "gpt41_relevant": {
+    "authors, normal chunks": [
+     true,
+     false,
+     false,
+     false,
+     false
+    ],
+    "authors, fewer-token chunks": [
+     true,
+     false,
+     false,
+     false,
+     false
+    ]
+   },
+   "anchors": {
+    "c2": "c1",
+    "c11": "c8"
+   }
+  },
+  "q0405": {
+   "company": "Cendara University",
+   "question": "What are the prerequisites for the M.B.A. course MGMT 512: Executive Leadership?",
+   "expected_passages": 1,
+   "chunks": {
+    "c1": "authors: dept_of_Economics_Catalog.md",
+    "c2": "authors: dept_of_Management_Catalog.md",
+    "c3": "ours: 6bd8ec7183ee0407dee579078b609dfea17f3ef31420c3235cfc8de2a0a0d4ab_3",
+    "c4": "ours: 6bd8ec7183ee0407dee579078b609dfea17f3ef31420c3235cfc8de2a0a0d4ab_13",
+    "c5": "authors: dept_of_Curriclumn_Catalog.md",
+    "c6": "authors: dept_of_Management_Catalog.md",
+    "c7": "authors: dept_of_Management_Catalog.md",
+    "c8": "authors: dept_of_Management_Catalog.md",
+    "c9": "authors: dept_of_Mechanical_Catalog.md"
+   },
+   "top5": {
+    "authors, normal chunks": [
+     "c7",
+     "c6",
+     "c9",
+     "c1",
+     "c5"
+    ],
+    "authors, fewer-token chunks": [
+     "c2",
+     "c2",
+     "c2",
+     "c2",
+     "c8"
+    ]
+   },
+   "copy_of_higher": {
+    "authors, normal chunks": [
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "authors, fewer-token chunks": [
+     false,
+     true,
+     true,
+     true,
+     false
+    ]
+   },
+   "gpt41_relevant": {
+    "authors, normal chunks": [
+     true,
+     false,
+     false,
+     false,
+     false
+    ],
+    "authors, fewer-token chunks": [
+     true,
+     true,
+     true,
+     true,
+     false
+    ]
+   },
+   "anchors": {
+    "c4": "c3",
+    "c3": "c9"
+   }
+  },
+  "q0567": {
+   "company": "Aventro Motors",
+   "question": "How do I connect my smartwatch to my Aventro vehicle?",
+   "expected_passages": 1,
+   "chunks": {
+    "c1": "authors: Aventro  Connectivity.md",
+    "c2": "ours: aa55861122cb2a4252d807e11e1af86e582bff57a61dd3a0742ee1466bad934d_5",
+    "c3": "authors: Aventro  Connectivity.md",
+    "c4": "authors: Aventro  Connectivity.md",
+    "c5": "authors: Aventro  Connectivity.md",
+    "c6": "authors: Aventro  Connectivity.md",
+    "c7": "authors: Aventro  Connectivity.md",
+    "c8": "authors: Aventro  Connectivity.md",
+    "c9": "ours: aa55861122cb2a4252d807e11e1af86e582bff57a61dd3a0742ee1466bad934d_17",
+    "c10": "authors: Aventro  Connectivity.md"
+   },
+   "top5": {
+    "authors, normal chunks": [
+     "c3",
+     "c6",
+     "c5",
+     "c8",
+     "c4"
+    ],
+    "authors, fewer-token chunks": [
+     "c7",
+     "c7",
+     "c10",
+     "c10",
+     "c1"
+    ]
+   },
+   "copy_of_higher": {
+    "authors, normal chunks": [
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "authors, fewer-token chunks": [
+     false,
+     true,
+     false,
+     true,
+     false
+    ]
+   },
+   "gpt41_relevant": {
+    "authors, normal chunks": [
+     true,
+     false,
+     true,
+     false,
+     false
+    ],
+    "authors, fewer-token chunks": [
+     true,
+     true,
+     false,
+     false,
+     false
+    ]
+   },
+   "anchors": {
+    "c2": "c5",
+    "c9": "c4"
+   }
+  },
+  "q0788": {
+   "company": "Velvera Technologies",
+   "question": "When will the official support end for the One and Core Series?",
+   "expected_passages": 1,
+   "chunks": {
+    "c1": "authors: build_your_own.md",
+    "c2": "ours: b5892fb7a59ad8541cd94da650598984c5ee1f31b31c76558c63a7d7494fbc04_4",
+    "c3": "authors: velvera_one_pro.md",
+    "c4": "authors: velvera_nexus.md",
+    "c5": "authors: software_upgrade_policy.md",
+    "c6": "authors: build_your_own.md",
+    "c7": "authors: software_upgrade_policy.md",
+    "c8": "ours: b5892fb7a59ad8541cd94da650598984c5ee1f31b31c76558c63a7d7494fbc04_2",
+    "c9": "authors: software_upgrade_policy.md",
+    "c10": "authors: software_upgrade_policy.md",
+    "c11": "authors: velvera_one_pro.md",
+    "c12": "authors: velvera_nexus.md"
+   },
+   "top5": {
+    "authors, normal chunks": [
+     "c9",
+     "c5",
+     "c3",
+     "c6",
+     "c12"
+    ],
+    "authors, fewer-token chunks": [
+     "c7",
+     "c10",
+     "c11",
+     "c4",
+     "c1"
+    ]
+   },
+   "copy_of_higher": {
+    "authors, normal chunks": [
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "authors, fewer-token chunks": [
+     false,
+     false,
+     false,
+     false,
+     false
+    ]
+   },
+   "gpt41_relevant": {
+    "authors, normal chunks": [
+     true,
+     false,
+     true,
+     false,
+     false
+    ],
+    "authors, fewer-token chunks": [
+     true,
+     false,
+     true,
+     false,
+     false
+    ]
+   },
+   "anchors": {
+    "c2": "c1",
+    "c8": "c4"
+   }
+  },
+  "q0625": {
+   "company": "Aventro Motors",
+   "question": "Where is the Aventro Service Center located in Mumbai?",
+   "expected_passages": 1,
+   "chunks": {
+    "c1": "authors: Aventro Prime Sedan.md",
+    "c2": "authors:  Aventro Motors- How to Change a Tyre.md",
+    "c3": "authors: Aventro Service Center Locations.md",
+    "c4": "authors: Sell Your Car in 3 Easy Steps.md",
+    "c5": "ours: 11ed190ca3fd2d8bf37ab0ce5f97f254a41f72a76263397f2db0f79cdef78d21_2",
+    "c6": "authors: Aventro Service Center Locations.md",
+    "c7": "authors: Sell Your Car in 3 Easy Steps.md",
+    "c8": "authors: Aventro Service Center Locations.md",
+    "c9": "ours: 8542fca7088bda1fb6ba33fcfdeb1e7894476bc8a3a2009847d4615811817402_10",
+    "c10": "authors:  Aventro Motors- How to Change a Tyre.md"
+   },
+   "top5": {
+    "authors, normal chunks": [
+     "c8",
+     "c2",
+     "c7",
+     "c1",
+     "c3"
+    ],
+    "authors, fewer-token chunks": [
+     "c6",
+     "c6",
+     "c10",
+     "c10",
+     "c4"
+    ]
+   },
+   "copy_of_higher": {
+    "authors, normal chunks": [
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "authors, fewer-token chunks": [
+     false,
+     true,
+     false,
+     true,
+     false
+    ]
+   },
+   "gpt41_relevant": {
+    "authors, normal chunks": [
+     true,
+     true,
+     false,
+     true,
+     false
+    ],
+    "authors, fewer-token chunks": [
+     true,
+     true,
+     true,
+     true,
+     false
+    ]
+   },
+   "anchors": {
+    "c5": "c2",
+    "c9": "c3"
+   }
+  },
+  "q0650": {
+   "company": "Aventro Motors",
+   "question": "How does ABS differ in effectiveness on wet roads compared to loose gravel?",
+   "expected_passages": 1,
+   "chunks": {
+    "c1": "authors: What is ABS.md",
+    "c2": "authors: What is ABS.md",
+    "c3": "ours: 8f66a76f73d43cdbab34502dfd7e32fbe7ce8c66ddd32a8144e581ce218463e8_9",
+    "c4": "authors: What is ABS.md",
+    "c5": "authors: What is ABS.md",
+    "c6": "authors: What is ABS.md",
+    "c7": "authors: What is ABS.md",
+    "c8": "authors: What is ABS.md",
+    "c9": "ours: 8f66a76f73d43cdbab34502dfd7e32fbe7ce8c66ddd32a8144e581ce218463e8_10",
+    "c10": "authors: What is ABS.md"
+   },
+   "top5": {
+    "authors, normal chunks": [
+     "c8",
+     "c4",
+     "c1",
+     "c2",
+     "c5"
+    ],
+    "authors, fewer-token chunks": [
+     "c7",
+     "c7",
+     "c10",
+     "c10",
+     "c6"
+    ]
+   },
+   "copy_of_higher": {
+    "authors, normal chunks": [
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "authors, fewer-token chunks": [
+     false,
+     true,
+     false,
+     true,
+     false
+    ]
+   },
+   "gpt41_relevant": {
+    "authors, normal chunks": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "authors, fewer-token chunks": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ]
+   },
+   "anchors": {
+    "c9": "c3",
+    "c3": "c6"
+   }
+  },
+  "q0737": {
+   "company": "Velvera Technologies",
+   "question": "How do I initiate a corporate booking with Velvera?",
+   "expected_passages": 1,
+   "chunks": {
+    "c1": "authors: corporate_booking.md",
+    "c2": "authors: corporate_booking_faqs.md",
+    "c3": "authors: warranty_and_service.md",
+    "c4": "ours: bb4ef6ba1f03469b4f5706333639436b1a861d341b46b4cc09a43e8372ecfdf6_15",
+    "c5": "authors: corporate_booking.md",
+    "c6": "authors: contact_info.md",
+    "c7": "authors: purchasing.md",
+    "c8": "authors: servicing_details.md",
+    "c9": "ours: bb4ef6ba1f03469b4f5706333639436b1a861d341b46b4cc09a43e8372ecfdf6_14",
+    "c10": "authors: corporate_booking.md",
+    "c11": "authors: corporate_booking.md",
+    "c12": "authors: warranty_and_service.md"
+   },
+   "top5": {
+    "authors, normal chunks": [
+     "c5",
+     "c8",
+     "c11",
+     "c10",
+     "c3"
+    ],
+    "authors, fewer-token chunks": [
+     "c1",
+     "c7",
+     "c6",
+     "c12",
+     "c2"
+    ]
+   },
+   "copy_of_higher": {
+    "authors, normal chunks": [
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "authors, fewer-token chunks": [
+     false,
+     false,
+     false,
+     false,
+     false
+    ]
+   },
+   "gpt41_relevant": {
+    "authors, normal chunks": [
+     true,
+     false,
+     false,
+     false,
+     false
+    ],
+    "authors, fewer-token chunks": [
+     true,
+     false,
+     false,
+     false,
+     false
+    ]
+   },
+   "anchors": {
+    "c9": "c7",
+    "c4": "c5"
+   }
+  },
+  "q0032": {
+   "company": "ZX Bank",
+   "question": "When did ZX Bank Ltd. establish its branch in Colombo, Western Province?",
+   "expected_passages": 1,
+   "chunks": {
+    "c1": "authors: Sri Lanka Branch Network.md",
+    "c2": "authors: Sri Lanka Branch Network.md",
+    "c3": "ours: 5fb1ce268e1ef0cb3fc52d3907b028421d1cd178ee48681f9cde4744e9c7288c_2",
+    "c4": "authors: ATM Locations in Sri Lanka.md",
+    "c5": "authors: Network in Coimbatore.md",
+    "c6": "authors: ATM Locations in Sri Lanka.md",
+    "c7": "ours: e77dbc5c7c16dcc67f0b0175c443363029b74b14317c23c86910f3f4fdf2da17_2",
+    "c8": "authors: About ZX Bank Ltd.md",
+    "c9": "authors: Sri Lanka Branch Network.md"
+   },
+   "top5": {
+    "authors, normal chunks": [
+     "c2",
+     "c9",
+     "c6",
+     "c5",
+     "c8"
+    ],
+    "authors, fewer-token chunks": [
+     "c1",
+     "c1",
+     "c1",
+     "c4",
+     "c4"
+    ]
+   },
+   "copy_of_higher": {
+    "authors, normal chunks": [
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "authors, fewer-token chunks": [
+     false,
+     true,
+     true,
+     false,
+     true
+    ]
+   },
+   "gpt41_relevant": {
+    "authors, normal chunks": [
+     true,
+     false,
+     false,
+     false,
+     false
+    ],
+    "authors, fewer-token chunks": [
+     true,
+     true,
+     true,
+     false,
+     false
+    ]
+   },
+   "anchors": {
+    "c3": "c1",
+    "c7": "c2"
+   }
+  },
+  "q0838": {
+   "company": "Velvera Technologies",
+   "question": "“How does Velvera One differ from Velvera Edge?”",
+   "expected_passages": 1,
+   "chunks": {
+    "c1": "authors: velvra_expanded_catalog.md",
+    "c2": "authors: phone_usage_guide.md",
+    "c3": "authors: velvera_edge.md",
+    "c4": "authors: velvera_edge.md",
+    "c5": "authors: velvera_one.md",
+    "c6": "authors: build_your_own.md",
+    "c7": "ours: cbfffad16c485de442323ff8f8792caf8072fae4aca3a9982cf98ec4b759eab7_3",
+    "c8": "authors: phone_usage_guide.md",
+    "c9": "authors: velvera_edge.md",
+    "c10": "authors: build_your_own.md",
+    "c11": "authors: velvra_expanded_catalog.md",
+    "c12": "ours: c79fbad6d0ae64a338a0f4f1978f15d849acd764a679cd52082f728956910d98_2"
+   },
+   "top5": {
+    "authors, normal chunks": [
+     "c10",
+     "c9",
+     "c2",
+     "c1",
+     "c3"
+    ],
+    "authors, fewer-token chunks": [
+     "c6",
+     "c8",
+     "c4",
+     "c5",
+     "c11"
+    ]
+   },
+   "copy_of_higher": {
+    "authors, normal chunks": [
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "authors, fewer-token chunks": [
+     false,
+     false,
+     false,
+     false,
+     false
+    ]
+   },
+   "gpt41_relevant": {
+    "authors, normal chunks": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "authors, fewer-token chunks": [
+     true,
+     true,
+     true,
+     false,
+     true
+    ]
+   },
+   "anchors": {
+    "c12": "c5",
+    "c7": "c1"
+   }
+  },
+  "q0675": {
+   "company": "Aventro Motors",
+   "question": "Why does Aventro Motors offer different discount rates to corporate and government entities?",
+   "expected_passages": 3,
+   "chunks": {
+    "c1": "authors: Parts-4.md",
+    "c2": "authors: Discounts.md",
+    "c3": "authors: Discounts.md",
+    "c4": "authors: Discounts.md",
+    "c5": "authors: Discounts.md",
+    "c6": "authors: Parts-4.md",
+    "c7": "ours: 43231c144f75569e46642b210c2388051f9f6f68c448d168cdeb532238f7c30a_1",
+    "c8": "ours: 43231c144f75569e46642b210c2388051f9f6f68c448d168cdeb532238f7c30a_6",
+    "c9": "authors: Parts-6.md",
+    "c10": "authors: Discounts.md"
+   },
+   "top5": {
+    "authors, normal chunks": [
+     "c3",
+     "c5",
+     "c4",
+     "c6",
+     "c9"
+    ],
+    "authors, fewer-token chunks": [
+     "c10",
+     "c10",
+     "c2",
+     "c2",
+     "c1"
+    ]
+   },
+   "copy_of_higher": {
+    "authors, normal chunks": [
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "authors, fewer-token chunks": [
+     false,
+     true,
+     false,
+     true,
+     false
+    ]
+   },
+   "gpt41_relevant": {
+    "authors, normal chunks": [
+     true,
+     true,
+     false,
+     false,
+     false
+    ],
+    "authors, fewer-token chunks": [
+     false,
+     false,
+     false,
+     false,
+     false
+    ]
+   },
+   "anchors": {
+    "c8": "c3",
+    "c7": "c4"
+   }
+  },
+  "q0880": {
+   "company": "Velvera Technologies",
+   "question": "For how long does Velvera guarantee software and security updates for the Velvera One Ultra?",
+   "expected_passages": 1,
+   "chunks": {
+    "c1": "authors: velvera_one.md",
+    "c2": "authors: velvera_one_pro.md",
+    "c3": "authors: velvera_one.md",
+    "c4": "authors: software_upgrade_policy.md",
+    "c5": "authors: build_your_own.md",
+    "c6": "ours: 2c3da21576168e45038f06ab0697fa9533ded4402f0eb3404bd5c6064a4ef390_10",
+    "c7": "authors: velvera_one_pro.md",
+    "c8": "authors: velvera_one_ultra.md",
+    "c9": "authors: phone_usage_guide.md",
+    "c10": "authors: software_upgrade_policy.md",
+    "c11": "ours: c79fbad6d0ae64a338a0f4f1978f15d849acd764a679cd52082f728956910d98_11",
+    "c12": "authors: velvera_one_ultra.md"
+   },
+   "top5": {
+    "authors, normal chunks": [
+     "c8",
+     "c2",
+     "c4",
+     "c3",
+     "c9"
+    ],
+    "authors, fewer-token chunks": [
+     "c12",
+     "c7",
+     "c1",
+     "c10",
+     "c5"
+    ]
+   },
+   "copy_of_higher": {
+    "authors, normal chunks": [
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "authors, fewer-token chunks": [
+     false,
+     false,
+     false,
+     false,
+     false
+    ]
+   },
+   "gpt41_relevant": {
+    "authors, normal chunks": [
+     true,
+     false,
+     true,
+     false,
+     true
+    ],
+    "authors, fewer-token chunks": [
+     true,
+     false,
+     false,
+     true,
+     false
+    ]
+   },
+   "anchors": {
+    "c6": "c8",
+    "c11": "c9"
+   }
+  },
+  "q0110": {
+   "company": "ZX Bank",
+   "question": "What services does ZX Bank provide at bus stands?",
+   "expected_passages": 1,
+   "chunks": {
+    "c1": "ours: 8ad3640b803639aba0d14d81369e5cabcc5557f096ac5bceb5366fa9ae4bfcdf_5",
+    "c2": "authors: ZX Bank ATMs at Major Bus Stands (India).md",
+    "c3": "authors: ZX Bank ATMs at Major Bus Stands (India).md",
+    "c4": "authors: ATMs at Railway Stations and Airports.md",
+    "c5": "authors: ZX Bank ATMs at Major Bus Stands (India).md",
+    "c6": "ours: 8ad3640b803639aba0d14d81369e5cabcc5557f096ac5bceb5366fa9ae4bfcdf_1",
+    "c7": "authors: ZX Bank ATMs at Major Bus Stands (India).md",
+    "c8": "authors: ZX Bank ATMs at Major Bus Stands (India).md",
+    "c9": "authors: ZX Bank ATMs at Major Bus Stands (India).md"
+   },
+   "top5": {
+    "authors, normal chunks": [
+     "c3",
+     "c9",
+     "c2",
+     "c4",
+     "c5"
+    ],
+    "authors, fewer-token chunks": [
+     "c7",
+     "c7",
+     "c7",
+     "c8",
+     "c8"
+    ]
+   },
+   "copy_of_higher": {
+    "authors, normal chunks": [
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "authors, fewer-token chunks": [
+     false,
+     true,
+     true,
+     false,
+     true
+    ]
+   },
+   "gpt41_relevant": {
+    "authors, normal chunks": [
+     true,
+     true,
+     true,
+     false,
+     true
+    ],
+    "authors, fewer-token chunks": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ]
+   },
+   "anchors": {
+    "c6": "c11",
+    "c1": "c10"
+   }
+  }
+ },
+ "batches": [
+  [
+   "q0656",
+   "q0117",
+   "q0160",
+   "q0442",
+   "q0144",
+   "q0488",
+   "q0583",
+   "q0875",
+   "q0027",
+   "q0419",
+   "q0652",
+   "q0079",
+   "q0426",
+   "q0858",
+   "q0124",
+   "q0065",
+   "q0416",
+   "q0760",
+   "q0591",
+   "q0849",
+   "q0635",
+   "q0161"
+  ],
+  [
+   "q0414",
+   "q0641",
+   "q0764",
+   "q0037",
+   "q0412",
+   "q0863",
+   "q0538",
+   "q0398",
+   "q0347",
+   "q0331",
+   "q0450",
+   "q0389",
+   "q0141",
+   "q0184",
+   "q0467",
+   "q0832",
+   "q0140",
+   "q0181",
+   "q0421",
+   "q0884",
+   "q0656",
+   "q0117"
+  ],
+  [
+   "q0860",
+   "q0660",
+   "q0853",
+   "q0571",
+   "q0456",
+   "q0512",
+   "q0103",
+   "q0638",
+   "q0839",
+   "q0536",
+   "q0404",
+   "q0510",
+   "q0754",
+   "q0134",
+   "q0191",
+   "q0797",
+   "q0472",
+   "q0121",
+   "q0344",
+   "q0180",
+   "q0414",
+   "q0641"
+  ],
+  [
+   "q0399",
+   "q0669",
+   "q0617",
+   "q0498",
+   "q0172",
+   "q0378",
+   "q0824",
+   "q0663",
+   "q0173",
+   "q0540",
+   "q0862",
+   "q0462",
+   "q0833",
+   "q0872",
+   "q0196",
+   "q0905",
+   "q0856",
+   "q0530",
+   "q0500",
+   "q0865",
+   "q0860",
+   "q0660"
+  ],
+  [
+   "q0635",
+   "q0161",
+   "q0059",
+   "q0361",
+   "q0013",
+   "q0667",
+   "q0535",
+   "q0622",
+   "q0878",
+   "q0405",
+   "q0567",
+   "q0788",
+   "q0625",
+   "q0650",
+   "q0737",
+   "q0032",
+   "q0838",
+   "q0675",
+   "q0880",
+   "q0110",
+   "q0399",
+   "q0669"
+  ]
+ ],
+ "judged_twice": [
+  "q0656",
+  "q0117",
+  "q0414",
+  "q0641",
+  "q0860",
+  "q0660",
+  "q0399",
+  "q0669",
+  "q0635",
+  "q0161"
+ ]
+}

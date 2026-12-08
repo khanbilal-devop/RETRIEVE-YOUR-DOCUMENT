@@ -1,0 +1,1449 @@
+JUDGE BATCH 4: 22 questions
+
+======================================================================
+QUESTION q0399: How does the tuition for undergraduate vs. graduate programs at Cendara University differ?
+EXPECTED PASSAGES:
+  [P1] For undergraduate programs like Bachelor of Arts/Science/Engineering, the annual tuition ranges from $24,000 to $29,000. In contrast, graduate programs such as Master of Arts/Science/Engineering have lower annual tuition, ranging from $13,500 to $18,200.
+  [P2] Graduate certificate programs are priced differently, with annual costs between $9,800 and $12,500 per certificate. These differences highlight a generally lower tuition rate for graduate studies compared to undergraduate programs.
+CHUNKS TO JUDGE (10):
+--- c1
+Path: Cendara University Undergraduate and Graduate Fee Structure > 1. Tuition
+Text: Tuition varies by degree level and academic program. The following ranges represent annual full-time enrollment (24–30 credits undergraduate, 18–24 credits graduate):
+- Program/Degree: Bachelor of Arts/Science/Engineering | Tuition Range (Per Year): $24,000 – $29,000
+- Program/Degree: Bachelor of Business Administration/Nursing | Tuition Range (Per Year): $26,000 – $32,000
+- Program/Degree: Bachelor of Education | Tuition Range (Per Year): $23,500 – $26,500
+- Program/Degree: Master of Arts/Science/Engineering | Tuition Range (Per Year): $13,500 – $18,200
+- Program/Degree: Master of Business Administration/Public Health | Tuition Range (Per Year): $17,800 – $21,400
+- Program/Degree: Doctor of Philosophy (Ph.D.) | Tuition Range (Per Year): $16,500 – $23,000
+- Program/Degree: Graduate Certificate Programs | Tuition Range (Per Year): $9,800 – $12,500 (per certificate)
+--- c2
+Path: Cendara University Undergraduate and Graduate Fee Structure > 1. Tuition
+Text: - Part-Time Tuition: Calculated per credit hour, typically $900 – $1,200/credit (undergraduate); $1,050 – $1,500/credit (graduate)
+- International students: Add $2,000 – $5,000 annually for certain programs
+--- c3
+Path: Cendara University Undergraduate and Graduate Fee Structure > 3. Room (Housing)
+Text: Cendara University offers several on-campus residence options. Costs vary by building, room type, and amenities.
+--- c4
+Path: Cendara University Diversity and Inclusion Statement > Demographic Information > Student Demographics
+Text: - : Total Students | Undergraduate: 3,211 | Graduate: 842 | Total Enrollment: 4,053
+- Demographic Category: Women | Undergraduate: 1,735 (54%) | Graduate: 512 (61%) | Overall %: 2,247 (55%)
+- Demographic Category: Men | Undergraduate: 1,447 (45%) | Graduate: 324 (39%) | Overall %: 1,771 (44%)
+- Demographic Category: Nonbinary/Other | Undergraduate: 29 (1%) | Graduate: 6 (0.7%) | Overall %: 35 (0.9%)
+- Demographic Category: International | Undergraduate: 270 (8%) | Graduate: 119 (14%) | Overall %: 389 (9.6%)
+- Demographic Category: African American/Black | Undergraduate: 346 (11%) | Graduate: 77 (9%) | Overall %: 423 (10%)
+- Demographic Category: Asian/Asian American | Undergraduate: 448 (14%) | Graduate: 145 (17%) | Overall %: 593 (15%)
+- Demographic Category: Hispanic/Latinx | Undergraduate: 478 (15%) | Graduate: 61 (7%) | Overall %: 539 (13%)
+- Demographic Category: White | Undergraduate: 1,539 (48%) | Graduate: 475 (56%) | Overall %: 2,014 (50%)
+- Demographic Category: Multiracial/Other | Undergraduate: 184 (6%) | Graduate: 66 (8%) | Overall %: 250 (6%)
+- Demographic Category: First-Generation College Students | Undergraduate: 995 (31%) | Graduate: 168 (20%) | Overall %: 1,163 (29%)
+--- c5
+Path: Cendara University Employee Handbook > Benefits Overview > 3.4 Professional Development
+Text: - Annual stipend of $800 for conferences, workshops, or continuing education.
+- Tuition reimbursement for approved coursework at Cendara or partner institutions (up to 50% tuition).
+- Access to on-campus seminars and leadership training.
+--- c6
+Path: Cendara University Undergraduate and Graduate Fee Structure > 3. Room (Housing)
+Text: - Housing Option: Traditional Double | Annual Range: $5,400 – $6,800 | Notes: Shared room, communal bathroom
+- Housing Option: Single (Private) | Annual Range: $7,200 – $9,100 | Notes: Private room, shared facilities
+- Housing Option: Suite-Style (2–4 students) | Annual Range: $8,600 – $10,400 | Notes: Shared suite, en-suite bathroom
+- Housing Option: Apartment (Upperclass/Grad only) | Annual Range: $9,800 – $12,250 | Notes: Kitchen, living room, private BR
+--- c7
+Path: Cendara University Entrance Exam Information > Exam Content and Format > Graduate Subject Exams
+Text: - Content and format are determined by each department; see graduate program entry in the Catalog (https://catalog.cendara.edu/graduate).
+--- c8
+Path: Cendara University Undergraduate and Graduate Fee Structure
+Text: Cendara University is committed to providing a transparent overview of the expected costs associated with enrollment. The fee ranges outlined below are for the academic year 2024–2025 and apply to both domestic and international students. Actual charges may vary based on chosen program, housing selection, dining preference, and individual course loads.
+--- c9
+Path: Cendara University Financial Aid Guide > 2. Scholarships > 2.3 Departmental & Donor Scholarships
+Text: Each department manages additional awards (ranging: $1,000–$6,000/year), often tied to academic major, talent, or declared area of interest.
+Visit scholarships.cendara.edu/departments (https://scholarships.cendara.edu/departments) for details and application instructions.
+--- c10
+Path: Cendara University Undergraduate and Graduate Fee Structure > 5. Additional/Estimated Expenses
+Text: - Expense Category: Books & Materials | Range (Annual): $950 – $1,400 | Description: Varies by discipline and course load
+- Expense Category: Course/Lab Fees | Range (Annual): $120 – $650 | Description: Charged for select courses (labs, art studios, etc.)
+- Expense Category: Transportation | Range (Annual): $650 – $1,200 | Description: Local bus pass, occasional travel, parking if applicable
+- Expense Category: Personal/Miscellaneous | Range (Annual): $1,300 – $2,100 | Description: Clothing, laundry, personal care, entertainment
+- Expense Category: Health Insurance | Range (Annual): $1,750 – $3,150 | Description: Required for those without comparable coverage
+- Expense Category: Study Abroad Fees | Range (Annual): $1,800 – $6,900 | Description: For approved global education program participants
+- Expense Category: Graduation Fee | Range (Annual): $90 – $200 | Description: Assessed in final semester
+
+======================================================================
+QUESTION q0669: How does the Aventro Swift Sedan compare to other sedans on the market?
+EXPECTED PASSAGES:
+  [P1] Aventro Swift Sedan is an elegant and performance-driven sedan designed for Indian roads. With a blend of advanced safety, modern features, and fuel-efficient technology, the Swift promises comfort, technology, and style. Available in Petrol, Diesel, Electric, and Hybrid variants.
+CHUNKS TO JUDGE (9):
+--- c1
+Path: Aventro Swift Sedan > Notable Features
+Text: - Safety: Dual airbags, ABS with EBD, Rear parking sensors, ESC
+- Technology: 11-inch touchscreen entertainment (X & ZX), Android Auto/Apple CarPlay
+- ADAS: Level 1 (X), Level 2 (ZX)
+- Entertainment: Harman Audio System (ZX)
+- Convenience: Push-button start, Keyless entry
+- Comfort: Automatic climate control, Leather seats (ZX only)
+- Camera: 360º camera (ZX only)
+- Wheels: 16" dual-tone alloy wheels (X & ZX)
+- Lighting: LED headlamps and DRLs
+--- c2
+Path: Aventro Swift Sedan > Overview
+Text: Aventro Swift Sedan is an elegant and performance-driven sedan designed for Indian roads. With a blend of advanced safety, modern features, and fuel-efficient technology, the Swift promises comfort, technology, and style. Available in Petrol, Diesel, Electric, and Hybrid variants.
+--- c3
+Path: Aventro Swift Sedan
+Text: Experience the next level of comfort, technology, and safety with the Aventro Swift Sedan!
+--- c4
+Path: Aventro Swift Sedan > Key Specifications
+Text: - Body Type: Sedan
+- Seating Capacity: 5
+- Transmission: Manual / Automatic (depending on variant)
+- Infotainment System: Up to 11-inch touchscreen
+- ADAS: Level 1 and Level 2 (on higher trims)
+- Audio: Up to Harman sound system
+- Upholstery: Premium leather seats (on ZX)
+--- c5
+Path: Aventro Motors Pvt. Ltd. > Why Choose Bolt Sedan?
+Text: Aventro Bolt Sedan is designed for buyers seeking a blend of performance, advanced technology, comfort, and safety—all at an accessible price point.
+--- c6
+Path: Aventro Prime Sedan > Overview
+Text: The Aventro Prime is an advanced sedan that blends style, comfort, and technology for the discerning modern driver. Designed for those who seek luxury and performance, the Prime boasts a sleek aerodynamic profile, a spacious interior, and state-of-the-art features across its variants. The Prime is available in four efficient powertrains: Petrol, Diesel, Electric, and Hybrid.
+--- c7
+Path: Aventro Motors Pvt. Ltd. > Aventro Car Models – Variants & Pricing > 5. Swift (Sedan)
+Text: - Variant: Petrol | Trim: Base | Price (Lakh): 7.6
+- Variant: Petrol | Trim: X | Price (Lakh): 8.1
+- Variant: Petrol | Trim: ZX | Price (Lakh): 8.6
+- Variant: Diesel | Trim: Base | Price (Lakh): 11.6
+- Variant: Diesel | Trim: X | Price (Lakh): 12.1
+- Variant: Diesel | Trim: ZX | Price (Lakh): 12.6
+- Variant: Electric | Trim: Base | Price (Lakh): 14.6
+- Variant: Electric | Trim: X | Price (Lakh): 15.1
+- Variant: Electric | Trim: ZX | Price (Lakh): 15.6
+- Variant: Hybrid | Trim: Base | Price (Lakh): 11.1
+- Variant: Hybrid | Trim: X | Price (Lakh): 11.6
+- Variant: Hybrid | Trim: ZX | Price (Lakh): 12.1
+--- c8
+Path: Aventro Motors Pvt. Ltd. > Bolt Sedan
+Text: Aventro Bolt Sedan is a premium mid-size sedan from Aventro Motors, designed for comfort, performance, and innovation. It is available in four fuel types—Petrol, Diesel, Electric, and Hybrid—each offered in three trims: Base, X, and ZX.
+--- c9
+Path: Aventro Swift Sedan > Swift Sedan Variants & Prices
+Text: - Variant: Petrol | Trim: Base | Price (Lakh ₹): 7.6 | Highlighted Features: Standard safety & comfort features
+- Variant:  | Trim: X | Price (Lakh ₹): 8.1 | Highlighted Features: 11-inch infotainment, ADAS Level 1
+- Variant:  | Trim: ZX | Price (Lakh ₹): 8.6 | Highlighted Features: 11-inch + Harman Audio, 360º camera, ADAS Level 2, Leather seats
+- Variant: Diesel | Trim: Base | Price (Lakh ₹): 11.6 | Highlighted Features: Standard safety & comfort features
+- Variant:  | Trim: X | Price (Lakh ₹): 12.1 | Highlighted Features: 11-inch infotainment, ADAS Level 1
+- Variant:  | Trim: ZX | Price (Lakh ₹): 12.6 | Highlighted Features: 11-inch + Harman Audio, 360º camera, ADAS Level 2, Leather seats
+- Variant: Electric | Trim: Base | Price (Lakh ₹): 14.6 | Highlighted Features: Standard EV features, fast charging
+- Variant:  | Trim: X | Price (Lakh ₹): 15.1 | Highlighted Features: 11-inch infotainment, ADAS Level 1
+- Variant:  | Trim: ZX | Price (Lakh ₹): 15.6 | Highlighted Features: 11-inch + Harman Audio, 360º camera, ADAS Level 2, Leather seats
+- Variant: Hybrid | Trim: Base | Price (Lakh ₹): 11.1 | Highlighted Features: Standard hybrid features
+- Variant:  | Trim: X | Price (Lakh ₹): 11.6 | Highlighted Features: 11-inch infotainment, ADAS Level 1
+- Variant:  | Trim: ZX | Price (Lakh ₹): 12.1 | Highlighted Features: 11-inch + Harman Audio, 360º camera, ADAS Level 2, Leather seats
+
+======================================================================
+QUESTION q0617: What are the engine options for the Aventro Grand SUV?
+EXPECTED PASSAGES:
+  [P1] The Aventro Grand SUV offers different powertrain options: Petrol with a 2.0L Turbocharged engine and 6-Speed AT, Diesel with a 2.2L Turbo Diesel engine and 8-Speed AT, Electric with an 85 kWh battery (approx. 480 km range), and a Hybrid with a Turbo Petrol and Electric Motor.
+CHUNKS TO JUDGE (10):
+--- c1
+Path: Adjusting the Seat Positions in Aventro Motors Vehicles
+Text: Drive safe, drive smart with Aventro!
+--- c2
+Path: Aventro Motors Pvt. Ltd. > Aventro Car Models – Variants & Pricing
+Text: Aventro Motors offers a wide range of 20 models, each available in multiple variants (Petrol, Diesel, Electric, Hybrid) and trims (Base, X, ZX).
+--- c3
+Path: Aventro Motors Pvt. Ltd. > Model Overview: Zoom SUV > About Zoom SUV
+Text: The Aventro Zoom is a versatile and robust SUV, perfect for families and adventure-lovers alike. It offers a dynamic blend of performance, comfort, and next-generation technology, making it a top contender in its segment. Zoom is available in four powertrains—Petrol, Diesel, Electric, and Hybrid—with three trim levels each: Base, X, and ZX.
+--- c4
+Path: Aventro Motors Pvt. Ltd. > Model Focus: Aventro Storm SUV > Key Specifications
+Text: - Specification: Engine Options | Details: Petrol, Diesel, Hybrid, Electric
+- Specification: Max Power | Details: 130–210 HP (depending on variant)
+- Specification: Drive Type | Details: 2WD / 4WD options
+- Specification: Safety | Details: 6 Airbags, ABS, ESP, HSA, ADAS*
+- Specification: Infotainment | Details: Up to 11-inch Touchscreen
+- Specification: Comfort | Details: Leather Seats (ZX), Rear AC, Auto Climate
+- Specification: Connectivity | Details: Android Auto, Apple CarPlay, Navigation
+- Specification: Wheels | Details: 17”–18” Alloy Wheels
+- Specification: Others | Details: Panoramic Sunroof (X & ZX), Keyless Entry, Push Button Start
+*ADAS: Advanced Driver Assistance Systems; Features vary by variant
+--- c5
+Path: Aventro Motors Pvt. Ltd. > Model Focus: Aventro Storm SUV > Overview
+Text: Body Type: SUV
+Seating Capacity: 5
+Available Engine Types: Petrol, Diesel, Electric, Hybrid
+Transmission: Automatic & Manual (depending on variant)
+--- c6
+Path: Aventro Grand SUV > Notable Features (Trim-wise) > Base Trim (All Fuel Types)
+Text: - Projector Headlamps
+- Dual Zone Automatic Climate Control
+- Rear Parking Sensors and Camera
+- 8-inch Touchscreen Display
+- Cruise Control
+- Standard Safety & Airbags (6 airbags)
+--- c7
+Path: Aventro Motors Pvt. Ltd. > Powertrain Options
+Text: - Petrol Engine: Responsive and efficient for city and highway drives.
+- Diesel Engine: High-torque performer for long-distance cruising.
+- Electric Variant: Zero emission, fast charging, and long range for the sustainable commuter.
+- Hybrid Variant: Intelligent fuel efficiency blending petrol and electric power.
+--- c8
+Path: Aventro Grand SUV > Variants & Prices
+Text: - Variant: Grand SUV Petrol | Engine Type: Petrol | Trim: Base | Price (Lakh INR): 16.5 | Key Features: 2.0L Turbo, Standard Features
+- Variant:  | Engine Type:  | Trim: X | Price (Lakh INR): 17.0 | Key Features: 11" Infotainment, ADAS Level 1
+- Variant:  | Engine Type:  | Trim: ZX | Price (Lakh INR): 17.5 | Key Features: 360 Camera, Harman 11" System, ADAS L2, Leather Seats
+- Variant: Grand SUV Diesel | Engine Type: Diesel | Trim: Base | Price (Lakh INR): 22.0 | Key Features: 2.2L Turbo Diesel, Standard Features
+- Variant:  | Engine Type:  | Trim: X | Price (Lakh INR): 22.5 | Key Features: 11" Infotainment, ADAS Level 1
+- Variant:  | Engine Type:  | Trim: ZX | Price (Lakh INR): 23.0 | Key Features: 360 Camera, Harman 11" System, ADAS L2, Leather Seats
+- Variant: Grand SUV Electric | Engine Type: Electric | Trim: Base | Price (Lakh INR): 23.5 | Key Features: 85 kWh Battery, Standard EV features
+- Variant:  | Engine Type:  | Trim: X | Price (Lakh INR): 24.0 | Key Features: 11" Infotainment, ADAS Level 1
+- Variant:  | Engine Type:  | Trim: ZX | Price (Lakh INR): Coming Soon | Key Features: 360 Camera, Harman 11" System, ADAS L2, Leather Seats
+- Variant: Grand SUV Hybrid | Engine Type: Hybrid | Trim: Base | Price (Lakh INR): TBA | Key Features: Hybrid Powertrain, Standard Features
+- Variant:  | Engine Type:  | Trim: X | Price (Lakh INR): TBA | Key Features: 11" Infotainment, ADAS Level 1
+- Variant:  | Engine Type:  | Trim: ZX | Price (Lakh INR): TBA | Key Features: 360 Camera, Harman 11" System, ADAS L2, Leather Seats
+--- c9
+Path: Aventro Grand SUV > Core Specifications
+Text: - Dimensions:
+  - Length: ~4850mm
+  - Width: ~1950mm
+  - Height: ~1810mm
+  - Wheelbase: ~2850mm
+- Seating: 7-seater
+- Boot Space: Up to 700 Litres
+- Powertrain Options:
+  - Petrol: 2.0L Turbocharged, 6-Speed AT
+  - Diesel: 2.2L Turbo Diesel, 8-Speed AT
+  - Electric: 85 kWh Battery (Range: approx. 480 km*)
+  - Hybrid: Turbo Petrol + Electric Motor (Combined output TBA)
+--- c10
+Path: Aventro Grand SUV > Quick Overview
+Text: The Aventro Grand SUV is the flagship, full-size SUV offering from Aventro Motors, combining power, technology, and sophistication. Available in Petrol, Diesel, Electric, and Hybrid, the Grand SUV is designed for families and enthusiasts who seek space, comfort, safety, and the latest automotive features.
+
+======================================================================
+QUESTION q0498: What are the work-study opportunities at Cendara University?
+EXPECTED PASSAGES:
+  [P1] Cendara’s Federal and Institutional Work-Study programs provide part-time, on-campus jobs to assist students in meeting expenses. Typical positions include library assistant, lab tech, campus events, dining hall, and research aide.
+  [P2] The hourly pay ranges from $12 to $18, depending on the undergraduate or graduate status, with a maximum of 15 hours per week during terms.
+CHUNKS TO JUDGE (11):
+--- c1
+Path: Cendara University Affiliations & Exchange Programs > 3. Faculty & Researcher Exchange
+Text: Faculty and research staff at Cendara University have access to:
+- Sabbatical Placement: Up to 2 semesters at Université de la Loire (Humanities Faculty) or Humboldt School of Technology (STEM departments).
+- Research Collaboration Grants: Joint funding with partner institutions for bi-annual themed workshops and collaborative research, e.g., the Royal Institute of Social Sciences' annual Urban Studies Colloquium.
+- Teaching Fellowships: Visiting faculty positions at East Asia University Consortium with curriculum development roles and teaching assignments.
+--- c2
+Path: Final Tips for Success
+Text: We are delighted you chose Cendara University. Welcome to your new academic home!
+--- c3
+Path: Cendara University Financial Aid Guide > 5. Work-Study Employment
+Text: Cendara’s Federal and Institutional Work-Study programs provide part-time, on-campus jobs to assist students in meeting expenses.
+--- c4
+Path: Cendara University Employee Handbook > Company Culture
+Text: Thank you for being a part of Cendara University’s vibrant academic community!
+--- c5
+Path: Cendara University International Student Guide > 6. Working in the U.S. > On-Campus Employment
+Text: - Up to 20 hours per week during semesters; full-time during breaks.
+- Opportunities include library assistant, research aide, dining services, and campus events.
+--- c6
+Path: Cendara University Placement Report > Overview
+Text: Cendara University is committed to bridging academic excellence with meaningful career opportunities for its graduates. Our robust campus placement program leverages strong industry connections, comprehensive career services, and dedicated faculty mentorship to ensure that students from all academic backgrounds transition successfully into the workforce, further study, or entrepreneurial ventures.
+--- c7
+Path: Cendara University Financial Aid Guide
+Text: Empowering your future, today — Cendara University Financial Assistance
+--- c8
+Path: Cendara University Student Handbook > Campus Overview
+Text: Cendara University is located in the thriving city of Larkspur, blending urban energy with the serenity of a landscaped, modern campus. Founded in 1927, Cendara is home to over 8,000 undergraduate and graduate students. Our campus includes:
+- Arches Academic Complex: Home to the Faculty of Sciences and lecture halls.
+- Silverleaf Library: Centrally located with extensive study spaces and digital resources.
+- Aspen Residence Hall: A state-of-the-art dormitory for first-year students.
+- Willows Student Center: Hub for student organizations and recreational activities.
+- Cendara Athletics Pavilion: Fitness center, swimming pool, and courts.
+--- c9
+Path: Cendara University Financial Aid Guide
+Text: Academic Year 2024–2025
+The Office of Financial Assistance is dedicated to making a Cendara University education accessible and affordable. Cendara offers a range of scholarships, grants, loans, and work-study opportunities to help offset educational expenses outlined in the annual fee structure. This guide details available aid programs and provides step-by-step application instructions.
+--- c10
+Path: Cendara University Placement Report > Career Services at Cendara
+Text: Cendara University’s Center for Career Development (CCD) provides the following services:
+- On-Campus Recruitment Drives
+- Industry Internship Programs
+- Career Counseling & Resume Workshops
+- Mock Interviews & Assessment Centers
+- Employer Networking Events
+- Alumni Mentorship Program
+- Graduate and Professional School Advising
+--- c11
+Path: Cendara University Financial Aid Guide > 5. Work-Study Employment
+Text: - Typical positions: Library assistant, lab tech, campus events, dining hall, research aide
+- Hourly pay: $12 – $15 (undergraduate), $14 – $18 (graduate)
+- Maximum hours: 15/week during terms
+
+======================================================================
+QUESTION q0172: How does the number of branches of ZX Bank differ between North and South Patna?
+EXPECTED PASSAGES:
+  [P1] In North Patna, ZX Bank has three branches located at Arya Samaj Road, Gandhi Nagar, and Rajeev Nagar. Similarly, in South Patna, there are also three branches located at Bailey Road, Anisabad, and Phulwari Sharif.
+CHUNKS TO JUDGE (11):
+--- c1
+Path: ZX Bank Branches in Patna – Regional Directory > East Patna
+Text: - Branch Address: Agamkuan, East Bypass Road | IFSC Code: ZXIN0001301 | Contact Number: 0612-2681354
+- Branch Address: Kumhrar, Bhootnath Road | IFSC Code: ZXIN0001302 | Contact Number: 0612-2682139
+--- c2
+Path: ZX Bank Branches in Patna – Regional Directory > North Patna
+Text: - Branch Address: Arya Samaj Road, Digha Ghat | IFSC Code: ZXIN0001101 | Contact Number: 0612-2301452
+- Branch Address: Gandhi Nagar, Kankarbagh Main Road | IFSC Code: ZXIN0001102 | Contact Number: 0612-2302363
+- Branch Address: Rajeev Nagar, Ashiana-Digha Road | IFSC Code: ZXIN0001103 | Contact Number: 0612-2302899
+--- c3
+Path: ZX Bank Branch Network in Bhopal
+Text: ZX Bank Ltd. maintains a strong presence in Bhopal, ensuring convenient access to its services for customers across the city's diverse neighbourhoods. With a carefully distributed network of eight branches throughout North, South, East, West, and Central Bhopal, customers benefit from seamless banking facilities in both residential and commercial hubs. Each branch is equipped to offer comprehensive retail, corporate, and digital banking solutions tailored to local needs.
+--- c4
+Path: ZX Bank Branch Network in Mumbai
+Text: Mumbai, as a financial powerhouse of India, is central to ZX Bank's operations and service delivery. To ensure citywide coverage and facilitate ease of banking, ZX Bank has established a robust presence across all major regions—South, North, East, West, and Central Mumbai. With a network of 34 well-placed branches, customers can access retail, corporate, and digital banking services seamlessly from any part of the metropolis. Each branch is equipped with advanced infrastructure and knowledgeable staff, underlining ZX Bank’s commitment to accessibility, convenience, and quality banking for all Mumbaikars.
+--- c5
+Path: ZX Bank Branches in Patna – Regional Directory > South Patna
+Text: - Branch Address: Bailey Road, Near Patna High Court | IFSC Code: ZXIN0001201 | Contact Number: 0612-2548301
+- Branch Address: Anisabad, South Canal Road | IFSC Code: ZXIN0001202 | Contact Number: 0612-2551230
+- Branch Address: Phulwari Sharif, AIIMS Road | IFSC Code: ZXIN0001203 | Contact Number: 0612-2558902
+--- c6
+Path: ZX Bank Branches in Patna – Regional Directory
+Text: Patna, one of eastern India’s major urban centers, is well-served by the extensive branch network of ZX Bank. With a robust presence spread evenly across all major regions of the city — North, South, East, West, and Central Patna — customers benefit from convenient access to comprehensive banking facilities. The following directory enumerates ZX Bank’s 13 branches, distributed to ensure seamless service throughout Patna’s diverse neighborhoods.
+--- c7
+Path: ZX Bank Branch Network in Nepal
+Text: ZX Bank has established a robust and customer-focused branch network across Nepal, ensuring that both urban and semi-urban populations have easy access to modern banking services. With a strategic focus on digital onboarding, remittance corridors, and personalized service, ZX Bank's 20 branches are thoughtfully distributed across key provinces. This broad presence enables efficient banking experiences, remittances, and financial inclusion in all major regions of the country.
+--- c8
+Path: ZX Bank Branches in Patna – Regional Directory > West Patna
+Text: - Branch Address: Danapur Cantt, Saguna More | IFSC Code: ZXIN0001401 | Contact Number: 0612-2249012
+- Branch Address: Khagaul Road, Shivpuri | IFSC Code: ZXIN0001402 | Contact Number: 0612-2247436
+- Branch Address: Raja Bazaar, Bailey Road | IFSC Code: ZXIN0001403 | Contact Number: 0612-2241183
+--- c9
+Path: ZX Bank Branch Network in Ludhiana
+Text: ZX Bank Ltd. strengthens financial inclusion and ease of banking access in Ludhiana, one of Punjab’s largest commercial hubs, through its well-distributed branch network. With 13 strategically located branches, the bank caters to both residential and commercial customers across North, South, East, West, and Central Ludhiana. These branches are equipped to provide comprehensive banking services, supporting retail customers, SMEs, and urban households alike.
+--- c10
+Path: ZX Bank Bangladesh Branch Network
+Text: ZX Bank maintains a robust presence in Bangladesh, facilitating financial inclusion and growth through a network of strategically located branches. With a total of 18 branches distributed across major regions—Dhaka, Chittagong, Khulna, Rajshahi, and Sylhet—the bank ensures accessible banking services for individuals and businesses alike. Each branch offers comprehensive banking facilities, from retail and corporate banking to digital onboarding and remittance support.
+--- c11
+Path: ZX Bank Ltd. – Pune Branch Network Directory
+Text: Pune, a vibrant metropolis and commercial hub of Maharashtra, is well-served by ZX Bank Ltd.'s comprehensive branch network. The bank's presence is strategically distributed across North, South, East, West, and Central Pune, ensuring convenient access to retail, SME, and digital banking solutions for individuals and businesses alike. This regional spread demonstrates ZX Bank's commitment to accessibility, customer service, and financial inclusion throughout the city. Below, you’ll find the detailed listings of 40 ZX Bank branches categorized by region, with branch addresses, IFSC codes, and contact numbers.
+
+======================================================================
+QUESTION q0378: When do varsity tryouts begin at Cendara University?
+EXPECTED PASSAGES:
+  [P1] ## How to Get Involved
+
+- **Varsity Tryouts**: Begin the last week of August; applications open June 15 each year on the Athletics Department website.
+CHUNKS TO JUDGE (12):
+--- c1
+Path: Cendara University Sports Overview > Intramural Sports > Seasonal Intramural Leagues
+Text: All intramural finals are celebrated during the Cendara Sports Festival in April.
+--- c2
+Path: Cendara University Employee Handbook > Company Culture
+Text: Thank you for being a part of Cendara University’s vibrant academic community!
+--- c3
+Path: Cendara University Academic Calendar 2024–2025 > Fall Semester 2024
+Text: - Date: July 15 – August 11, 2024 | Event: Online Course Registration
+- Date: August 19, 2024 | Event: Residence Halls Open
+- Date: August 22, 2024 | Event: New Student Orientation Begins
+- Date: August 26, 2024 | Event: First Day of Classes
+- Date: September 2, 2024 | Event: Last Day to Add/Drop Courses
+- Date: September 23, 2024 | Event: Census Date (Official Enrollment Confirmation)
+- Date: October 11 – 13, 2024 | Event: Midterm Break (No Classes)
+- Date: October 17, 2024 | Event: Midterm Grades Due
+- Date: November 4, 2024 | Event: Spring 2025 Registration Opens
+- Date: November 21, 2024 | Event: Last Day to Withdraw from a Course
+- Date: November 28 – 29, 2024 | Event: Thanksgiving Holiday (University Closed)
+- Date: December 6, 2024 | Event: Last Day of Classes
+- Date: December 9 – 13, 2024 | Event: Final Examinations
+- Date: December 13, 2024 | Event: End of Fall Semester / Residence Halls Close (5:00 PM)
+- Date: December 20, 2024 | Event: Final Grades Due (Faculty Submission Deadline)
+--- c4
+Path: Cendara University Sports Overview > Intramural Sports > Seasonal Intramural Leagues
+Text: - Flag Football (Fall)
+  - Eight teams; games on Sundays at 2:00pm
+  - Fall 2023 Champions: "The Cendara Chargers"
+- 3-on-3 Basketball (Winter)
+  - Twelve teams; games held weeknights at Harvell Arena
+- Indoor Volleyball (Winter/Spring)
+  - Ten teams; open registration in January
+- Softball (Spring)
+  - Sixteen teams; games at Greenwood Park
+- Table Tennis Tournament (Spring)
+  - Singles and doubles brackets; April each year
+--- c5
+Path: Cendara University International Student Guide > 3. Academic Expectations and Support > Important Dates (Fall 2024)
+Text: - Classes Begin: August 21
+- Last Day to Add/Drop: August 30
+- Midterm Exams: October 14–18
+- Thanksgiving Break: November 27–December 1
+- Final Exams: December 10–17
+--- c6
+Path: Cendara University Student Handbook > Campus Life > Campus Events
+Text: Signature campus events include:
+- Welcome Week: Social, academic, and orientation activities for all new students, August 28 – September 2.
+- Spring Carnival: April 21–23 — music, food trucks, inflatables, and art showcases.
+- Research Expo: November 3 — student research presentations and guest speakers.
+- Cultural Night: March 10 — celebrating campus diversity with performance and cuisine.
+--- c7
+Path: Cendara University Sports Overview > Athlete Recognition and Scholarships
+Text: Cendara University annually celebrates student-athlete achievements at the Spring Sports Banquet.
+--- c8
+Path: Cendara University Co-Curricular and Extra-Curricular Activities > Student Clubs and Organizations > 10. Performing Arts Society
+Text: - President: Zoe Calderon (zoe.calderon@cendara.edu)
+- Faculty Advisor: Prof. Gregor De Lacy
+- Founded: 1990
+- Description: Brings together students interested in theatre, dance, and music. Produces one major stage production and multiple student showcases each semester.
+- Current Production: “A Midsummer Night’s Dream” (Opening Night: March 22, 2024).
+--- c9
+Path: Cendara University Sports Overview > How to Get Involved
+Text: - Varsity Tryouts: Begin the last week of August; applications open June 15 each year on the Athletics Department website.
+- Intramural Registration: Announced prior to each season; open to all enrolled students and staff; teams can be formed by residence halls, departments, or individually.
+- Sports Club Memberships: Join by attending the annual Activities Fair (September) or emailing club officers directly.
+--- c10
+Path: Founding History & Milestones > Key Milestones > 1956: Founding & Inaugural Class
+Text: - Cendara College opens its doors to students in August.
+- First academic programs offered in Humanities, Natural Sciences, and Teacher Education.
+--- c11
+Path: Cendara University Academic Calendar 2024–2025 > Spring Semester 2025
+Text: - Date: January 6, 2025 | Event: Residence Halls Reopen
+- Date: January 7, 2025 | Event: New Student Orientation (Spring Entrants)
+- Date: January 8, 2025 | Event: First Day of Classes
+- Date: January 15, 2025 | Event: Last Day to Add/Drop Courses
+- Date: January 17, 2025 | Event: Last Day to Apply for Spring 2025 Graduation
+- Date: February 3, 2025 | Event: Census Date (Official Enrollment Confirmation)
+- Date: February 17, 2025 | Event: President's Day (University Closed)
+- Date: March 17 – 21, 2025 | Event: Spring Break (No Classes, University Offices Open March 17–19)
+- Date: March 27, 2025 | Event: Midterm Grades Due
+- Date: April 11, 2025 | Event: Summer & Fall 2025 Registration Opens
+- Date: April 17, 2025 | Event: Last Day to Withdraw from a Course
+- Date: April 24, 2025 | Event: Undergraduate Research Symposium
+- Date: April 30, 2025 | Event: Last Day of Classes
+- Date: May 2 – 7, 2025 | Event: Final Examinations
+- Date: May 8, 2025 | Event: Spring Semester Ends / Residence Halls Close (12:00 PM)
+- Date: May 14, 2025 | Event: Final Grades Due (Faculty Submission Deadline)
+- Date: May 17, 2025 | Event: Spring Commencement Ceremony
+--- c12
+Path: Cendara University Affiliations & Exchange Programs > 5. How to Apply
+Text: For Cendara University Students:
+- Attend a mandatory Exchange Program Information Session (monthly, OIA Conference Room).
+- Consult with academic advisors for course and credit transfer planning.
+- Submit complete application and supporting materials (transcript, personal statement, recommendation letter) by March 1 (Fall) or October 1 (Spring).
+
+======================================================================
+QUESTION q0824: What are the unique features of Velvera's Special & Anniversary Edition smartphones?
+EXPECTED PASSAGES:
+  [P1] Velvera Special & Anniversary Edition smartphones offer unique features such as a Blue titanium frame, Meteorite Black back, engraved serial numbers, and custom themes for the Astral Special Edition. The 10th Anniversary Collector’s Edition has an Aurora Gold finish and comes with a signed certificate and commemorative UI accents. The Alpine Limited Edition has a Matte Alpine White finish and frosted alloy sides, while the Aurora Prism Special Edition features an Iridescent glass back and AI-tuned sound pack. The Eco+ Plant-a-Tree Edition includes a Forest Green textured finish with a biodegradable case.
+CHUNKS TO JUDGE (7):
+--- c1
+Path: Special Edition & Anniversary Edition Models > Exclusive Bundles & Accessories
+Text: - Bundle Name: Velvera One Collector Set | Included Products: Velvera One Ultra Astral Edition + Leather Case + 65W GaN Charger + Certificate | Unique Items: Numbered display stand, Commemorative book | Price (INR): ₹1,24,999 | Price (USD): $1,509
+- Bundle Name: Velvera Anniversary Experience Box | Included Products: Velvera One Pro Anniversary Edition + Buds Sakura + Watch Heritage | Unique Items: Custom gift wrap, Thank you letter signed by CEO | Price (INR): ₹1,39,999 | Price (USD): $1,689
+--- c2
+Path: Special Edition & Anniversary Edition Models > Exclusive Bundles & Accessories > Key Details
+Text: - Special & Anniversary Editions are produced in limited runs, individually numbered, and authenticated with certificates of origin.
+- All special models feature edition-exclusive themes, wallpapers, and packaging.
+- Premium after-sales support included for Special Edition holders.
+- Availability: Select online channels and flagship Velvera retail lounges.
+--- c3
+Path: Special Edition & Anniversary Edition Models > Velvera Special & Anniversary Edition Smartphones
+Text: - Model: Velvera One Ultra 1TB Astral Edition | Edition Name: Astral Special Edition (2025) | Display: 6.9" LTPO 2.0, 144Hz | Storage/RAM: 1TB / 16GB | Unique Features: Blue titanium frame, Meteorite Black back, Engraved serial, Custom theme, Numbered units | Price (INR): ₹1,09,999 | Price (USD): $1,319
+- Model: Velvera One Pro 512GB Aurora Gold | Edition Name: 10th Anniversary Collector’s Edition | Display: 6.7" AMOLED HDR10+ | Storage/RAM: 512GB / 12GB | Unique Features: Aurora Gold finish, Commemorative box, Signed certificate, Anniversary UI accents | Price (INR): ₹87,999 | Price (USD): $1,059
+- Model: Velvera Edge Pro 256GB Alpine White | Edition Name: Alpine Limited Edition | Display: 6.1" OLED | Storage/RAM: 256GB / 12GB | Unique Features: Matte Alpine White, Frosted alloy sides, Exclusive wallpapers, Etched edition number | Price (INR): ₹63,999 | Price (USD): $769
+- Model: Velvera Nexus 1 Pro 1TB Iridescent | Edition Name: Aurora Prism Special Edition | Display: 6.8" HDR10+ LTPO | Storage/RAM: 1TB / 16GB | Unique Features: Iridescent glass back, AI-tuned sound pack, Aurora UI package, Limited to 600 units | Price (INR): ₹99,999 | Price (USD): $1,199
+- Model: Velvera Core Max 256GB Forest Green | Edition Name: Eco+ Plant-a-Tree Edition | Display: 6.7" FHD+ | Storage/RAM: 256GB / 6GB | Unique Features: Forest Green textured finish, Biodegradable case included, Tree planted per unit | Price (INR): ₹34,999 | Price (USD): $429
+--- c4
+Path: Special Edition & Anniversary Edition Models
+Text: To celebrate milestones and offer unique collector’s pieces, Velvera unveils a curated line of Special and Anniversary Edition products. These exclusive models combine technological excellence with commemorative artistry, distinctive finishes, and bundled exclusives.
+--- c5
+Path: Velvera One Ultra — Product Specifications > Overview
+Text: The Velvera One Ultra represents the pinnacle of Velvera’s smartphone innovation. With cutting-edge LTPO display technology, elite-level cameras with periscope zoom, and a rugged yet refined design, it is purpose-built for creators, professionals, and enthusiasts who demand the very best.
+--- c6
+Path: Special Edition & Anniversary Edition Models > Velvera Pad & Audio Special Edition Lineup
+Text: - Model: Velvera Pad Pro 12.9" 1TB Midnight | Edition Name: Midnight Gallery Edition | Storage/RAM: 1TB / 16GB | Unique Features: Deep matte black, Artful etching, Stylus with special tip, Exclusive digital artwork pack | Price (INR): ₹97,999 | Price (USD): $1,169
+- Model: Velvera Buds Deluxe Sakura | Edition Name: Sakura Pink Limited Edition | Storage/RAM: N/A | Unique Features: Metallic Sakura Pink, Cherry blossom case, Spring sound presets, Numbered set | Price (INR): ₹19,499 | Price (USD): $237
+--- c7
+Path: Special Edition & Anniversary Edition Models > Velvera Special & Collector Watch Editions
+Text: - Model: Velvera Watch Deluxe 46mm Heritage | Edition Name: Heritage Edition | Display: 1.9" LTPO AMOLED | Health Features: ECG, SpO2, Stress, GPS | Unique Features: Classic brown leather band, Blue domed crown, Numbered caseback, Heritage interface | Price (INR): ₹44,999 | Price (USD): $545
+- Model: Velvera Watch Premium 49mm Mariner | Edition Name: Mariner Anniversary Edition | Display: 2.1" Sapphire AMOLED | Health Features: All Pro features + Diving mode | Unique Features: Deep Blue ceramic, Brass bezel, Engraved anniversary logo, Exclusive tide faces | Price (INR): ₹69,999 | Price (USD): $849
+
+======================================================================
+QUESTION q0663: How can I purchase a pre-owned car from Aventro Motors?
+EXPECTED PASSAGES:
+  [P1] Find your dream pre-owned Aventro model — hatchback, sedan, SUV, electric, hybrid & more — with nationwide service support at over 20+ major cities.
+  [P2] Visit the Aventro website or nearest dealership for current certified pre-owned inventory and ongoing offers. Further contact details and options for hassle-free transfer and documentation are available.
+CHUNKS TO JUDGE (9):
+--- c1
+Path: Sell Your Car in 3 Easy Steps | Aventro Motors Pvt. Ltd. > Why Sell Your Car with Aventro?
+Text: - Hassle-Free Process: Quick, transparent, and convenient.
+- Best Value Guarantee: Get the most competitive price for your vehicle.
+- Pan-India Coverage: 20+ service locations nationwide for inspections & support.
+--- c2
+Path: Aventro Motors Pvt. Ltd. > Buy with Confidence
+Text: Visit our website or nearest Aventro dealership for current certified pre-owned inventory and ongoing offers.
+--- c3
+Path: Sell Your Car in 3 Easy Steps | Aventro Motors Pvt. Ltd.
+Text: Thinking of upgrading your drive? Sell your car easily with Aventro Motors!
+--- c4
+Path: Aventro Motors Pvt. Ltd. > Pre-Owned Certified Cars > Why Choose Aventro Certified Pre-Owned Cars?
+Text: When you choose a pre-owned car from Aventro Motors, you're not just buying a car, you're investing in peace of mind. Each Aventro Certified Pre-Owned vehicle undergoes an exhaustive 380+ Check Points Inspection by our trained experts, ensuring you receive the best in safety, reliability, and comfort.
+--- c5
+Path: Sell Your Car in 3 Easy Steps | Aventro Motors Pvt. Ltd. > 🚗 Sell Your Car in 3 Easy Steps > 1. Book a Free Car Inspection
+Text: - Contact us online, via phone, or email to schedule a free inspection at your nearest Aventro Service Center.
+- Our expert team will evaluate your car based on its condition, make, model, year, and mileage.
+- No obligation to sell after the evaluation!
+Book Now:
+Phone: +91 124 1234567
+Email: info@aventromotors.com (mailto:info@aventromotors.com)
+--- c6
+Path: Best Ways to Use Your Car AC in All Seasons
+Text: For Aventro Motors Car Owners
+--- c7
+Path: Aventro Motors Pvt. Ltd. > Buy with Confidence > Contact Us
+Text: Aventro Motors Pvt. Ltd.
+Aventro Tower, Sector 18, Gurugram, Haryana 122018, India
+📞 +91 124 1234567
+✉️ info@aventromotors.com
+Aventro Certified Pre-Owned Cars — Inspected, Assured, Trusted.
+--- c8
+Path: Aventro Motors Pvt. Ltd. > Buy with Confidence
+Text: Find your dream pre-owned Aventro model — hatchback, sedan, SUV, electric, hybrid & more — with nationwide service support at over 20+ major cities.
+--- c9
+Path: Loan Options for Aventro Motors Vehicles > Easy Car Loan Process
+Text: 1. Select Your Car
+  - Choose your favorite Aventro Motors model and variant at our showroom or website.
+2. Apply for Loan
+  - Fill in a simple online/offline loan application form at the dealership or on our website.
+  - Provide basic documents (ID, address proof, income proof, bank statement).
+3. Choose Loan Partner
+  - Our finance advisors help you pick the best bank/offer as per your eligibility & preferences.
+4. Quick Approval
+  - Get instant/within 24-hour approval for eligible candidates.
+5. Loan Disbursement
+  - Bank credits the loan amount directly to Aventro Motors for seamless vehicle delivery.
+6. Drive Away
+  - Take delivery of your new Aventro Motors car!
+
+======================================================================
+QUESTION q0173: Why might ZX Bank have chosen to distribute its branches evenly across Patna?
+EXPECTED PASSAGES:
+  [P1] ZX Bank’s even distribution across Patna ensures comprehensive access to banking facilities for all major regions — North, South, East, West, and Central. This strategic placement caters to the diverse neighborhoods and urban centers, enhancing customer convenience and service coverage.
+CHUNKS TO JUDGE (8):
+--- c1
+Path: ZX Bank Branch Network in Indore
+Text: Indore, as a commercial and educational hub in Central India, benefits from an extensive banking infrastructure designed to ensure convenient access and seamless financial services for its residents. ZX Bank has established a robust presence in the city, distributing its branches strategically across prominent regions such as Rau, Vijay Nagar, Palasia, Annapurna, and Sudama Nagar. This network supports personal, corporate, and digital banking needs for both individuals and businesses throughout Indore.
+--- c2
+Path: ZX Bank Branches in Nagpur
+Text: Nagpur stands as a key urban and commercial hub in central India, and ZX Bank has strategically established its branch network across the city to support individuals, businesses, and digital-first banking. Customers in Nagpur benefit from well-distributed access to financial services, with branches spanning all cardinal regions—North, South, East, West, and Central Nagpur—ensuring convenience, extended reach, and seamless banking for all residents.
+--- c3
+Path: ZX Bank Branches in Patna – Regional Directory
+Text: Patna, one of eastern India’s major urban centers, is well-served by the extensive branch network of ZX Bank. With a robust presence spread evenly across all major regions of the city — North, South, East, West, and Central Patna — customers benefit from convenient access to comprehensive banking facilities. The following directory enumerates ZX Bank’s 13 branches, distributed to ensure seamless service throughout Patna’s diverse neighborhoods.
+--- c4
+Path: ZX Bank Branch Network in Nepal
+Text: ZX Bank has established a robust and customer-focused branch network across Nepal, ensuring that both urban and semi-urban populations have easy access to modern banking services. With a strategic focus on digital onboarding, remittance corridors, and personalized service, ZX Bank's 20 branches are thoughtfully distributed across key provinces. This broad presence enables efficient banking experiences, remittances, and financial inclusion in all major regions of the country.
+--- c5
+Path: ZX Bank Branches in Patna – Regional Directory > North Patna
+Text: - Branch Address: Arya Samaj Road, Digha Ghat | IFSC Code: ZXIN0001101 | Contact Number: 0612-2301452
+- Branch Address: Gandhi Nagar, Kankarbagh Main Road | IFSC Code: ZXIN0001102 | Contact Number: 0612-2302363
+- Branch Address: Rajeev Nagar, Ashiana-Digha Road | IFSC Code: ZXIN0001103 | Contact Number: 0612-2302899
+--- c6
+Path: ZX Bank Branches in Kolkata
+Text: Kolkata, the cultural and financial hub of Eastern India, enjoys robust banking infrastructure supported by ZX Bank’s expanding network. To serve the diverse needs of individuals and businesses, ZX Bank has strategically distributed its branches across the city’s major regions—North, South, East, West, and Central Kolkata. This facilitates convenient access to retail, digital, and corporate banking services for residents, business owners, and visitors throughout the metropolitan area.
+--- c7
+Path: ZX Bank Bangladesh Branch Network
+Text: ZX Bank maintains a robust presence in Bangladesh, facilitating financial inclusion and growth through a network of strategically located branches. With a total of 18 branches distributed across major regions—Dhaka, Chittagong, Khulna, Rajshahi, and Sylhet—the bank ensures accessible banking services for individuals and businesses alike. Each branch offers comprehensive banking facilities, from retail and corporate banking to digital onboarding and remittance support.
+--- c8
+Path: ZX Bank Ltd. – Visakhapatnam Branch Network
+Text: ZX Bank Ltd. maintains a robust footprint in Visakhapatnam, ensuring accessible and modern banking solutions for residents across the city’s diverse regions. With a focus on customer-centric service and digital integration, the bank’s strategically located branches provide retail, corporate, and digital banking services to meet the financial needs of individuals and businesses alike. The distribution of branches guarantees convenient access in all major areas, fostering financial inclusion and economic growth within Visakhapatnam.
+
+======================================================================
+QUESTION q0540: How long does the Aventro car selling process take?
+EXPECTED PASSAGES:
+  [P1] From inspection to payment, the sale process with Aventro can be completed within the same day.
+CHUNKS TO JUDGE (11):
+--- c1
+Path: Sell Your Car in 3 Easy Steps | Aventro Motors Pvt. Ltd.
+Text: Thinking of upgrading your drive? Sell your car easily with Aventro Motors!
+--- c2
+Path: Adjusting the Seat Positions in Aventro Motors Vehicles
+Text: Drive safe, drive smart with Aventro!
+--- c3
+Path: Sell Your Car in 3 Easy Steps | Aventro Motors Pvt. Ltd. > 🚗 Sell Your Car in 3 Easy Steps > 2. Get Your Best Offer
+Text: - Receive a fair and instant offer based on the latest market value.
+- Transparent pricing with no hidden charges.
+- You get the best value, whether your car is a Hatchback, Sedan, or SUV.
+--- c4
+Path: Sell Your Car in 3 Easy Steps | Aventro Motors Pvt. Ltd. > 🚗 Sell Your Car in 3 Easy Steps > 1. Book a Free Car Inspection
+Text: - Contact us online, via phone, or email to schedule a free inspection at your nearest Aventro Service Center.
+- Our expert team will evaluate your car based on its condition, make, model, year, and mileage.
+- No obligation to sell after the evaluation!
+Book Now:
+Phone: +91 124 1234567
+Email: info@aventromotors.com (mailto:info@aventromotors.com)
+--- c5
+Path: Aventro Motors: How to Change a Tyre
+Text: Drive safe with Aventro Motors!
+--- c6
+Path: Aventro Motors Pvt. Ltd.
+Text: Note:
+- All prices are indicative average industry rates (2024) and may vary depending on model, city, and taxes.
+- For exact part/model-specific pricing, contact your nearest Aventro dealership or service center.
+--- c7
+Path: Sell Your Car in 3 Easy Steps | Aventro Motors Pvt. Ltd. > 🚗 Sell Your Car in 3 Easy Steps > 3. Sell & Get Paid Instantly
+Text: - Accept the offer and complete minimal paperwork.
+- We handle the RC transfer and documentation.
+- Receive payment instantly via your preferred mode.
+- Option for pick-up or drop-off at your chosen Aventro Service Center.
+--- c8
+Path: Best Ways to Use Your Car AC in All Seasons
+Text: For Aventro Motors Car Owners
+--- c9
+Path: Sell Your Car in 3 Easy Steps | Aventro Motors Pvt. Ltd. > Frequently Asked Questions
+Text: Q: How long does the sale process take?
+From inspection to payment, the process can be completed within the same day!
+--- c10
+Path: Sell Your Car in 3 Easy Steps | Aventro Motors Pvt. Ltd. > Why Sell Your Car with Aventro?
+Text: - Hassle-Free Process: Quick, transparent, and convenient.
+- Best Value Guarantee: Get the most competitive price for your vehicle.
+- Pan-India Coverage: 20+ service locations nationwide for inspections & support.
+--- c11
+Path: Loan Options for Aventro Motors Vehicles > Easy Car Loan Process
+Text: 1. Select Your Car
+  - Choose your favorite Aventro Motors model and variant at our showroom or website.
+2. Apply for Loan
+  - Fill in a simple online/offline loan application form at the dealership or on our website.
+  - Provide basic documents (ID, address proof, income proof, bank statement).
+3. Choose Loan Partner
+  - Our finance advisors help you pick the best bank/offer as per your eligibility & preferences.
+4. Quick Approval
+  - Get instant/within 24-hour approval for eligible candidates.
+5. Loan Disbursement
+  - Bank credits the loan amount directly to Aventro Motors for seamless vehicle delivery.
+6. Drive Away
+  - Take delivery of your new Aventro Motors car!
+
+======================================================================
+QUESTION q0862: How does the Creator Pro Pack differ from the Ultimate Power Kit?
+EXPECTED PASSAGES:
+  [P1] | Bundle Name | Included Devices | Add-ons Included | Total Value | Bundle Price (INR) | You Save |
+|----------------------------|--------------------------------------|------------------------------------------|-------------|-------------------|----------|
+| **Creator Pro Pack** | Velvera One Pro 512GB + Velvera Pad Pro 256GB | Smart Stylus, Keyboard, Magnetic Pad | ₹1,37,998 | ₹1,19,999 | ₹17,999 |
+| **Ultimate Power Kit** | Velvera One Ultra 1TB + Velvera Watch Pro | Wireless Dock, Premium Case, Buds Pro | ₹1,48,998 | ₹1,29,999 | ₹18,999 |
+CHUNKS TO JUDGE (12):
+--- c1
+Path: Velvera Build Your Own Product Plan — Configure Your Custom Device > Example Customization Configurations > 1. Power User Creator Bundle
+Text: - Attribute: Series | Configuration: Velvera One Pro
+- Attribute: Model | Configuration: Velvera One Pro 512GB
+- Attribute: Display | Configuration: 6.7" AMOLED HDR10+
+- Attribute: Processor | Configuration: Octa-core Velvera V7
+- Attribute: Storage / RAM | Configuration: 512GB / 12GB
+- Attribute: Camera System | Configuration: Triple Lens + Macro (64MP)
+- Attribute: Color | Configuration: Titanium Gray
+- Attribute: Battery | Configuration: 5000mAh
+- Attribute: Special Features | Configuration: Local AI Engine, 50W Wireless Charging, AI Studio
+- Attribute: Operating System | Configuration: VelveraOS
+- Attribute: Accessories | Configuration: Leather Case, Wireless Dock, Screen Protector
+- Attribute: Warranty | Configuration: 2 Years Extended
+- Attribute: Total Price (INR) | Configuration: ₹72,296 (Device + selected accessories)
+--- c2
+Path: Aventro Motors Pvt. Ltd. > Parts List with Industry Standard Prices
+Text: - S.No: 1 | Part Name: Engine Assembly | Unit Price (INR): 85,000 | Notes: Complete engine, varies with model & fuel type
+- S.No: 2 | Part Name: Battery Pack | Unit Price (INR): 1,20,000 | Notes: High voltage for EVs/Hybrids; Lead-acid ~6,000
+- S.No: 3 | Part Name: Transmission | Unit Price (INR): 70,000 | Notes: Automatic costlier than manual
+- S.No: 4 | Part Name: Brake Pads | Unit Price (INR): 2,500 | Notes: Per set of 4 pads
+- S.No: 5 | Part Name: Suspension System | Unit Price (INR): 18,000 | Notes: Complete kit, front/rear only ~8,000
+- S.No: 6 | Part Name: Air Filter | Unit Price (INR): 600 | Notes: 
+- S.No: 7 | Part Name: Oil Filter | Unit Price (INR): 350 | Notes: 
+- S.No: 8 | Part Name: Fuel Injector | Unit Price (INR): 3,500 | Notes: Each
+- S.No: 9 | Part Name: Spark Plug | Unit Price (INR): 500 | Notes: Each
+- S.No: 10 | Part Name: Alloy Wheels | Unit Price (INR): 8,000 | Notes: Per wheel
+- S.No: 11 | Part Name: Headlamps | Unit Price (INR): 3,200 | Notes: Per piece, LED variant adds cost
+- S.No: 12 | Part Name: Tail Lamps | Unit Price (INR): 2,400 | Notes: Per piece
+- S.No: 13 | Part Name: Windshield Wipers | Unit Price (INR): 650 | Notes: Per set
+- S.No: 14 | Part Name: Dashboard Display | Unit Price (INR): 12,500 | Notes: Touchscreen variant higher (~18,000)
+- S.No: 15 | Part Name: Infotainment System | Unit Price (INR): 25,000 | Notes: 
+- S.No: 16 | Part Name: AC Compressor | Unit Price (INR): 14,000 | Notes: 
+- S.No: 17 | Part Name: Shock Absorber | Unit Price (INR): 4,000 | Notes: Per piece
+- S.No: 18 | Part Name: Radiator | Unit Price (INR): 7,500 | Notes: 
+- S.No: 19 | Part Name: Alternator | Unit Price (INR): 9,500 | Notes: 
+- S.No: 20 | Part Name: Bumper | Unit Price (INR): 6,000 | Notes: Front/rear, unpainted
+- S.No: 21 | Part Name: Seats | Unit Price (INR): 5,500 | Notes: Per seat, upholstery extra
+- S.No: 22 | Part Name: Door Locks | Unit Price (INR): 1,200 | Notes: Each
+- S.No: 23 | Part Name: Exhaust System | Unit Price (INR): 7,200 | Notes: Complete
+- S.No: 24 | Part Name: Steering Column | Unit Price (INR): 8,700 | Notes: 
+- S.No: 25 | Part Name: Side Mirrors | Unit Price (INR): 2,000 | Notes: Per piece, electronic adjustment adds cost
+--- c3
+Path: Velvera Build Your Own Product Plan — Configure Your Custom Device > Example Customization Configurations > 6. Creative Professional Tablet Workstation
+Text: - Attribute: Series | Configuration: Velvera Pad Pro
+- Attribute: Model | Configuration: Velvera Pad Pro 12.9" 512GB
+- Attribute: Display | Configuration: 12.9" OLED
+- Attribute: Processor | Configuration: Snapdragon 8+ Gen 1
+- Attribute: Storage / RAM | Configuration: 512GB / 12GB
+- Attribute: Features | Configuration: Wi-Fi + 5G, Quad Speakers, Multi-Window Support
+- Attribute: Color | Configuration: Arctic White
+- Attribute: Accessories | Configuration: Velvera Pencil, Velvera Keyboard, Stand Pro
+- Attribute: Warranty | Configuration: 2 Years Extended
+- Attribute: Total Price (INR) | Configuration: ₹99,996 (Device + selected accessories)
+--- c4
+Path: Velvera Pad Series — Usage Guide > Getting Started > 1. Unboxing and Setup
+Text: - Included in the Box: Velvera Pad, 33W/45W USB-C power adapter, USB-C cable, Quick Start Guide, SIM ejector tool (Pro models only)
+- Optional Accessories: Velvera Pencil, Velvera Keyboard
+--- c5
+Path: Special Edition & Anniversary Edition Models > Velvera Special & Anniversary Edition Smartphones
+Text: - Model: Velvera One Ultra 1TB Astral Edition | Edition Name: Astral Special Edition (2025) | Display: 6.9" LTPO 2.0, 144Hz | Storage/RAM: 1TB / 16GB | Unique Features: Blue titanium frame, Meteorite Black back, Engraved serial, Custom theme, Numbered units | Price (INR): ₹1,09,999 | Price (USD): $1,319
+- Model: Velvera One Pro 512GB Aurora Gold | Edition Name: 10th Anniversary Collector’s Edition | Display: 6.7" AMOLED HDR10+ | Storage/RAM: 512GB / 12GB | Unique Features: Aurora Gold finish, Commemorative box, Signed certificate, Anniversary UI accents | Price (INR): ₹87,999 | Price (USD): $1,059
+- Model: Velvera Edge Pro 256GB Alpine White | Edition Name: Alpine Limited Edition | Display: 6.1" OLED | Storage/RAM: 256GB / 12GB | Unique Features: Matte Alpine White, Frosted alloy sides, Exclusive wallpapers, Etched edition number | Price (INR): ₹63,999 | Price (USD): $769
+- Model: Velvera Nexus 1 Pro 1TB Iridescent | Edition Name: Aurora Prism Special Edition | Display: 6.8" HDR10+ LTPO | Storage/RAM: 1TB / 16GB | Unique Features: Iridescent glass back, AI-tuned sound pack, Aurora UI package, Limited to 600 units | Price (INR): ₹99,999 | Price (USD): $1,199
+- Model: Velvera Core Max 256GB Forest Green | Edition Name: Eco+ Plant-a-Tree Edition | Display: 6.7" FHD+ | Storage/RAM: 256GB / 6GB | Unique Features: Forest Green textured finish, Biodegradable case included, Tree planted per unit | Price (INR): ₹34,999 | Price (USD): $429
+--- c6
+Path: Velvera Plus — Extended Protection & Accidental Damage Plan > Plan Pricing by Product Category
+Text: - Device Type: Flagship & Pro Phones | Coverage Duration: 2 Years | Price (INR): ₹7,999 | Price (USD): $95 | Key Notes: Includes accident protection, battery
+- Device Type: Flagship & Pro Phones | Coverage Duration: 3 Years | Price (INR): ₹11,999 | Price (USD): $145 | Key Notes: 
+- Device Type: Compact Series Phones | Coverage Duration: 2 Years | Price (INR): ₹6,499 | Price (USD): $78 | Key Notes: 
+- Device Type: Compact Series Phones | Coverage Duration: 3 Years | Price (INR): ₹9,499 | Price (USD): $115 | Key Notes: 
+- Device Type: AI-Centric Phones (Nexus) | Coverage Duration: 2 Years | Price (INR): ₹8,499 | Price (USD): $102 | Key Notes: 
+- Device Type: AI-Centric Phones (Nexus) | Coverage Duration: 3 Years | Price (INR): ₹12,499 | Price (USD): $151 | Key Notes: 
+- Device Type: Reliable & Budget Phones | Coverage Duration: 2 Years | Price (INR): ₹4,499 | Price (USD): $54 | Key Notes: Available for Core, Start series only
+- Device Type: Reliable & Budget Phones | Coverage Duration: 3 Years | Price (INR): ₹6,499 | Price (USD): $78 | Key Notes: 
+- Device Type: Velvera Pad (Tablets) | Coverage Duration: 2 Years | Price (INR): ₹7,499 | Price (USD): $91 | Key Notes: Also covers Velvera Pencil & Keyboard
+- Device Type: Velvera Pad (Tablets) | Coverage Duration: 3 Years | Price (INR): ₹10,999 | Price (USD): $133 | Key Notes: 
+- Device Type: Velvera Watch (Wearables) | Coverage Duration: 2 Years | Price (INR): ₹3,299 | Price (USD): $40 | Key Notes: 
+- Device Type: Velvera Watch (Wearables) | Coverage Duration: 3 Years | Price (INR): ₹4,799 | Price (USD): $58 | Key Notes: 
+- Device Type: Velvera Audio Products | Coverage Duration: 2 Years | Price (INR): ₹2,199 | Price (USD): $27 | Key Notes: 
+- Device Type: Velvera Audio Products | Coverage Duration: 3 Years | Price (INR): ₹3,099 | Price (USD): $37 | Key Notes: 
+--- c7
+Path: Bundle Offers & Packages > Premium Bundles
+Text: - Bundle Name: Creator Pro Pack | Included Devices: Velvera One Pro 512GB + Velvera Pad Pro 256GB | Add-ons Included: Smart Stylus, Keyboard, Magnetic Pad | Total Value: ₹1,37,998 | Bundle Price (INR): ₹1,19,999 | You Save: ₹17,999
+- Bundle Name: Ultimate Power Kit | Included Devices: Velvera One Ultra 1TB + Velvera Watch Pro | Add-ons Included: Wireless Dock, Premium Case, Buds Pro | Total Value: ₹1,48,998 | Bundle Price (INR): ₹1,29,999 | You Save: ₹18,999
+- Bundle Name: AI Productivity Suite | Included Devices: Velvera Nexus 1 Pro 1TB + Velvera Pad 11" | Add-ons Included: Velvera Studio Pro, Cloud Storage | Total Value: ₹1,24,998 | Bundle Price (INR): ₹1,09,999 | You Save: ₹14,999
+- Bundle Name: Family Connect Pack | Included Devices: 2x Velvera Core Max 256GB + 2x Velvera Watch SE | Add-ons Included: Family Cloud Plan, 4 Cases | Total Value: ₹1,05,996 | Bundle Price (INR): ₹89,999 | You Save: ₹15,997
+--- c8
+Path: ZX Bank Ltd. – Current Account Overview > ZX Current Account Welcome Kit > What’s in the Kit?
+Text: - Premium Travel Bag – Stylish, durable, perfect for professionals on the move.
+- Universal Travel Adapter (4 Plugs, 150 Countries) – Compatible for global business trips.
+- Personalised Debit Card
+- Starter Cheque Book
+- Instant NetBanking & Mobile App Access
+- Exclusive Health Insurance:
+  - Coverage amount: ₹10,00,000 (Ten Lakh)
+  - Cashless hospitalization at partner hospitals.
+  - Covers accidental, medical emergencies and daily benefits.
+--- c9
+Path: Velvera Smartphone Usage Guide > Camera and Photography
+Text: - Flagship / Ultra: Pro mode, Night mode, Portrait, RAW capture, periscope super-zoom (Ultra).
+- Edge/Core/Start: HDR, Panorama, filters, and beauty tools.
+- Quick Snapshot: Double-press the power button to open the camera instantly.
+--- c10
+Path: Velvera One Pro — Product Specifications > Overview
+Text: The Velvera One Pro pushes the flagship experience further with a larger HDR10+ display, a triple-lens + macro camera system, and higher RAM configurations. Built for creators, professionals, and performance seekers, it delivers unmatched productivity and visual brilliance.
+--- c11
+Path: Velvera Core — Product Specifications > Packaging & Accessories
+Text: - Box Contents: Device, 18-30W Power Adapter (model dependent), USB-C cable, SIM ejector, Basic TPU clear case, Quick Start Guide, Warranty Card
+--- c12
+Path: Velvera Build Your Own Product Plan — Configure Your Custom Device > Example Customization Configurations > 10. Everyday Business Pro Kit
+Text: - Attribute: Series | Configuration: Velvera Edge
+- Attribute: Model | Configuration: Velvera Edge 256GB
+- Attribute: Display | Configuration: 6.1" OLED
+- Attribute: Processor | Configuration: Octa-core V5 Chip
+- Attribute: Storage / RAM | Configuration: 256GB / 8GB
+- Attribute: Camera System | Configuration: Dual AI Cameras (50MP+12MP)
+- Attribute: Color | Configuration: Cloud Gray
+- Attribute: Battery | Configuration: 4400mAh
+- Attribute: Special Features | Configuration: 65W Fast Charging, Biometric Login, IP69K
+- Attribute: Operating System | Configuration: VelveraOS
+- Attribute: Accessories | Configuration: Leather Case, 65W GaN Charger, Stand Pro, Screen Protector
+- Attribute: Warranty | Configuration: 3 Years Premium
+- Attribute: Total Price (INR) | Configuration: ₹57,496 (Device + selected accessories)
+
+======================================================================
+QUESTION q0462: “How does Cendara University’s exchange program with Humboldt School of Technology differ from its program with Victoria State University?”
+EXPECTED PASSAGES:
+  [P1] | Partner Institution | Type of Collaboration |
+|---------------------|-----------------------|
+| Humboldt School | Student & Faculty Exchange |
+| Victoria State | Semester Abroad, Joint Research Funds |
+
+Cendara has an exchange focused on engineering at Humboldt and a semester abroad with marine biology at Victoria State.
+CHUNKS TO JUDGE (10):
+--- c1
+Path: Cendara University Affiliations & Exchange Programs > 2. Student Exchange Programs > B. Inbound Exchange Opportunities
+Text: Cendara University welcomes over 70 exchange students annually from partner institutions. The following services are provided:
+- Pre-arrival orientation
+- Dedicated exchange student housing in Sterling Residence Hall
+- Academic advising and language support
+- Peer mentorship and local culture introduction
+--- c2
+Path: Cendara University Affiliations & Exchange Programs > 2. Student Exchange Programs > A. Outbound Exchange Programs > Semester & Year-Long Exchanges
+Text: - Eligibility: Fully enrolled undergraduate or graduate students, minimum GPA 3.0, language proficiency as required by host.
+- Destinations (2024/25 academic year):
+  - Humboldt School of Technology, Berlin (Engineering)
+  - Royal Institute of Social Sciences, London (Political Science & Sociology)
+  - Université de la Loire, Tours (French Studies, Philosophy)
+  - Victoria State University, Melbourne (Environmental Sciences, Marine Biology)
+--- c3
+Path: Final Tips for Success
+Text: We are delighted you chose Cendara University. Welcome to your new academic home!
+--- c4
+Path: Cendara University Affiliations & Exchange Programs > 1. International University Partnerships > A. Active Affiliations
+Text: - Partner Institution: Humboldt School of Technology | Country: Germany | Type of Collaboration: Student & Faculty Exchange | Year Initiated: 2014 | Key Areas: Engineering, Informatics
+- Partner Institution: Royal Institute of Social Sciences | Country: United Kingdom | Type of Collaboration: Research Consortium, Joint Seminars | Year Initiated: 2017 | Key Areas: Sociology, Public Policy
+- Partner Institution: East Asia University Consortium | Country: Japan, S. Korea | Type of Collaboration: Dual Degree Programs, Summer Schools | Year Initiated: 2016 | Key Areas: Language, Business
+- Partner Institution: Pontifica Universidad del Sur | Country: Chile | Type of Collaboration: Short-term Study Abroad, Joint Grants | Year Initiated: 2019 | Key Areas: Environmental Science
+- Partner Institution: Université de la Loire | Country: France | Type of Collaboration: Sabbatical Exchange, Workshops | Year Initiated: 2013 | Key Areas: Humanities, Linguistics
+- Partner Institution: Victoria State University | Country: Australia | Type of Collaboration: Semester Abroad, Joint Research Funds | Year Initiated: 2015 | Key Areas: Marine Biology
+--- c5
+Path: Cendara University Affiliations & Exchange Programs > 3. Faculty & Researcher Exchange
+Text: Faculty and research staff at Cendara University have access to:
+- Sabbatical Placement: Up to 2 semesters at Université de la Loire (Humanities Faculty) or Humboldt School of Technology (STEM departments).
+- Research Collaboration Grants: Joint funding with partner institutions for bi-annual themed workshops and collaborative research, e.g., the Royal Institute of Social Sciences' annual Urban Studies Colloquium.
+- Teaching Fellowships: Visiting faculty positions at East Asia University Consortium with curriculum development roles and teaching assignments.
+--- c6
+Path: Cendara University Affiliations & Exchange Programs > 1. International University Partnerships
+Text: Cendara University maintains robust institutional affiliations with leading universities and educational organizations around the world. These partnerships facilitate academic collaboration, research initiatives, faculty exchanges, and student mobility.
+--- c7
+Path: Cendara University Affiliations & Exchange Programs > 4. Visiting Scholars Program
+Text: 2023–2024 Recent Visiting Scholars:
+- Name: Dr. Hanae Sakamoto | Home Institution: East Asia University, Japan | Field: Linguistics | Duration: Mar–Aug 2023 | Cendara Host Department: Department of Modern Languages
+- Name: Prof. Rohan Nambiar | Home Institution: Victoria State University | Field: Marine Ecology | Duration: Jan–Jun 2024 | Cendara Host Department: School of Environmental Studies
+- Name: Dr. Inés Villalobos | Home Institution: Pontifica Universidad del Sur | Field: Urban Sociology | Duration: Aug–Dec 2023 | Cendara Host Department: Department of Sociology
+--- c8
+Path: Cendara University Affiliations & Exchange Programs > 4. Visiting Scholars Program
+Text: The Visiting Scholars Program offers short-term residencies (2–12 months) for faculty and postdoctoral researchers affiliated with partner universities.
+--- c9
+Path: Cendara University Employee Handbook > Company Culture
+Text: Thank you for being a part of Cendara University’s vibrant academic community!
+--- c10
+Path: Cendara University Academic Programs Summary > Specialized Programs
+Text: - Honors College: Interdisciplinary honors curriculum for high-achieving undergraduates across all schools.
+- Sustainable Technology Initiative: Focused track within Engineering on renewable energy and sustainable infrastructure.
+- International Business Concentration: Specialized track within B.B.A. and M.B.A. integrating global business studies.
+- Undergraduate Research Scholars Program: Mentoring and research funding for undergraduates in STEM fields.
+- Global Education Exchange: Semester-abroad and dual-degree programs with partner institutions in Europe and Asia.
+- Teacher Residency Program: A year-long mentored teaching placement for M.Ed. students in area schools.
+- Health Informatics Certification: Post-baccalaureate certificate offered through Health Sciences.
+- Environmental Policy Minor: Interdisciplinary minor drawing on Environmental Engineering, Political Science, and Economics.
+
+======================================================================
+QUESTION q0833: What services does Velvera offer for its products?
+EXPECTED PASSAGES:
+  [P1] Velvera is committed to delivering a worry-free ownership experience with transparent warranty coverage, nationwide service access, and AI-powered diagnostics. Whether you're in a metro city or a smaller town, support is always within reach.
+  [P2] Velvera ensures nationwide accessibility and rapid repairs, backed by professional diagnostics and genuine parts. Their service network includes over 400 service centers, doorstep service in 200+ cities, and an Express Repair Program for same-day repairs on eligible issues.
+CHUNKS TO JUDGE (11):
+--- c1
+Path: Bundle Offers & Packages > Student & Young Professional Offers
+Text: Velvera — Technology, Refined. Life, Elevated.
+Crafted with precision. Powered by innovation. Designed for tomorrow.
+--- c2
+Path: Availability & Purchase Options > Payment & Financing Options
+Text: Velvera offers flexible payment solutions designed for affordability and accessibility.
+--- c3
+Path: Warranty & Service > Service Network > Authorized Service Centers
+Text: - 400+ service centers across 29 states and union territories
+- ISO-certified facilities with trained Velvera technicians
+- Average walk-in service wait time: <30 minutes
+--- c4
+Path: Warranty & Service
+Text: Velvera is committed to delivering a worry-free ownership experience with transparent warranty coverage, nationwide service access, and AI-powered diagnostics. Whether you're in a metro city or a smaller town, support is always within reach.
+--- c5
+Path: Velvera Plus — Extended Protection & Accidental Damage Plan
+Text: Velvera Plus is our premium, optional paid service plan designed to safeguard your Velvera product investment. Extend your warranty, gain accidental damage protection, and experience prioritized support—ensuring peace of mind and seamless service, year after year.
+--- c6
+Path: Servicing Details
+Text: Service Process Overview:
+- Service booking: Initiate via Velvera App, website, or by contacting the nearest service center.
+- Diagnosis: Certified engineers assess reported issues, typically within 24 hours of product receipt.
+- Quote & Approval: Estimate shared for any non-warranty services or accidental damage; repairs begin post-approval.
+- Status Tracking: Transparent updates through app, SMS, and email notifications.
+- Delivery & Feedback: Products can be collected in person or delivered to the customer’s address upon request.
+--- c7
+Path: Velvera COMPANY OVERVIEW > BRAND IDENTITY > BRAND POSITIONING
+Text: Brand Experience: Every interaction with Velvera products and services reinforces our commitment to user empowerment, privacy protection, and sustainable innovation.
+--- c8
+Path: Warranty & Service > Service Network
+Text: Velvera ensures nationwide accessibility and rapid repairs, backed by professional diagnostics and genuine parts.
+--- c9
+Path: Velvera Technologies > Corporate Booking Plan — Frequently Asked Questions > What reporting options are available?
+Text: Velvera — Technology, Refined. Life, Elevated.
+Crafted with precision. Powered by innovation. Designed for tomorrow.
+--- c10
+Path: Availability & Purchase Options > 📞 Purchase Assistance
+Text: Velvera — Technology, Refined. Life, Elevated.
+Crafted with precision. Powered by innovation. Designed for tomorrow.
+--- c11
+Path: Warranty & Service
+Text: Velvera — Technology, Refined. Life, Elevated.
+Crafted with precision. Powered by innovation. Designed for tomorrow.
+
+======================================================================
+QUESTION q0872: What are the safety precautions for using the Velvera Pencil?
+EXPECTED PASSAGES:
+  [P1] Store with magnetic cap, away from liquids. Avoid dropping to protect sensitivity.
+CHUNKS TO JUDGE (12):
+--- c1
+Path: Velvera Pad Series — Usage Guide > Accessory Usage
+Text: - Velvera Pencil: Attach magnetically to edge for charging and pairing; use for drawing or note-taking.
+- Velvera Keyboard: Align to connection pins; adjusts to multiple angles, integrated trackpad supports gestures.
+--- c2
+Path: Velvera Charging Solutions — Usage Guide > Velvera 65W GaN Charger
+Text: - Intended Use: Fast charging for all Velvera devices and compatible ultrabooks, phones, and tablets.
+- Setup Overview: Plug into wall outlet (100–240V). Select cable type (USB-C for 65W, USB-A for legacy devices). Connect to device for optimal charging speed.
+- Safety Instructions: Use only in dry environments; do not cover during use. For best safety, avoid overloading outlets or adapters.
+- Common Issues & Solutions:
+  - Device not charging: Try a different cable/port, ensure charger is securely plugged in.
+  - Overheating: Unplug and allow to cool down before reuse.
+- Maintenance & Care: Wipe with dry cloth, avoid moisture. Fold plug after use for portability.
+- FAQ:
+  - Q: Can I charge non-Velvera devices?
+    - A: Yes, if they support PD 3.0 or QC 4.0.
+  - Q: Can I use it during travel?
+    - A: Yes, it supports worldwide voltage.
+--- c3
+Path: Velvera Pad Series — Usage Guide > Care & Maintenance
+Text: - Use soft, lint-free cloth to clean display.
+- Avoid exposure to liquids, extreme heat, or direct sunlight.
+- Store and charge tablet at room temperature when not in use.
+--- c4
+Path: Velvera Pad Series — Usage Guide > Everyday Usage > 5. Stylus Functions (Velvera Pencil)
+Text: - Function: Pair & Charge | How-To: Snap Pencil to tablet edge (magnetic/wireless charging, Pro only) | Model Support: All models
+- Function: Notes & Drawing | How-To: Open Notes or any drawing app, begin writing or sketching | Model Support: All models
+- Function: Quick Annotate | How-To: Double tap Pencil (customizable in settings) | Model Support: All models
+- Function: Pressure Sensitivity | How-To: 4096 levels (gradual shading, precision lines) | Model Support: All models
+- Function: Tilt Support | How-To: Supports artistic shading and edge effects | Model Support: All models
+--- c5
+Path: Do's &  Don’ts — Velvera Usage Guide > DO's
+Text: - Register Your Product
+  - Register your Velvera device on the Velvera Care App (https://velvera.com/care-app) within 30 days to activate extended warranty benefits.
+- Use Certified Accessories
+  - Always use Velvera-certified chargers, cables, and cases to maintain optimal device performance and ensure safety.
+- Update Regularly
+  - Keep your device updated with the latest VelveraOS releases and security patches to benefit from new features and critical fixes.
+- Back Up Your Data
+  - Use Velvera Cloud or local backup options to safely store contacts, media, and documents.
+- Clean Responsibly
+  - Clean your device using microfiber cloths and non-abrasive cleaning agents. Ensure ports remain dry and lint-free.
+- Use Privacy Features
+  - Explore and customize your VelveraOS Privacy Dashboard for complete control over permissions and tracking.
+- Utilize Velvera Trade-in & Recycling
+  - When upgrading, recycle your old device through Velvera’s TakeBack+ program to earn green credits and reduce e-waste.
+- Contact Authorized Support
+  - Always reach out to Velvera-authorized service centers or customer support for diagnostics, repairs, or technical issues.
+--- c6
+Path: Do's &  Don’ts — Velvera Usage Guide
+Text: A quick guide to help you get the best out of your Velvera products, while ensuring long-term reliability, safety, and compliance with warranty and privacy policies.
+--- c7
+Path: Velvera Product Specification Catalog > Accessories & Add-ons > Productivity Tools > Velvera Pencil
+Text: - Compatibility: Velvera Pad Series (all tablets)
+- Features:
+  - 4096 levels of pressure sensitivity
+  - Tilt and palm rejection support
+  - Wireless charging via Velvera Pad magnetic dock
+  - One-tap tool switching
+- Battery Life: Up to 12 hours (1-hour full charge)
+- Tip: Replaceable, spare tip included
+- Weight: 13g
+- Material: Aluminum Alloy
+- Price: ₹8,999 / $109
+--- c8
+Path: Do's &  Don’ts — Velvera Usage Guide > DON’Ts
+Text: - Don’t Use Third-Party Fast Chargers
+  - Avoid using non-certified high-wattage chargers. This may void your warranty and cause internal damage.
+- Don’t Jailbreak or Root Devices
+  - Modifying VelveraOS disables key security features and invalidates all warranty and Care+ protection plans.
+- Don’t Ignore Overheating or Swelling
+  - Discontinue use and immediately contact support if you notice battery swelling, overheating, or performance drops.
+- Don’t Install Unverified Apps
+  - Use only trusted sources (Velvera Store, Google Play) to avoid security risks and data compromise.
+- Don’t Expose to Water Beyond Rated Depth
+  - Even with IP68/IP69K ratings, avoid prolonged water submersion, especially in salt water or soapy environments.
+- Don’t Disassemble Your Device
+  - DIY repairs or tampering with internals will void your warranty and may cause further damage.
+- Don’t Delay Warranty Claims
+  - Initiate warranty claims promptly. Devices showing signs of neglect or post-damage usage may be rejected.
+- Don’t Share Your Velvera ID Credentials
+  - Your Velvera ID gives access to cloud services, backups, and AI features — keep it secure and enable 2FA.
+--- c9
+Path: Velvera Tablets Catalog 2025 > Tablet Series — Velvera Pad > Velvera Pad Models & Pricing
+Text: Compatible with Velvera Pencil and Velvera Keyboard (sold separately)
+Velvera — Technology, Refined. Life, Elevated.
+Crafted with precision. Powered by innovation. Designed for tomorrow.
+--- c10
+Path: Velvera Productivity Tools — Usage Guide > Velvera Keyboard
+Text: - Getting Started: Align magnetic connector with Pad edge; attaches securely when contact is made.
+- Tips for Effective Use: Adjust keyboard backlighting for ambient lighting. Enable touchpad gestures in settings for multi-touch support.
+- Charging & Maintenance: Clean with a dry, lint-free cloth. Avoid exposure to excessive moisture or dust.
+- Safety & Care: Detach before storing tablet in tight sleeves. Do not press keys aggressively.
+- Troubleshooting: Keyboard unrecognized? Detach and reattach. Clean pogo pins with a dry cloth if needed.
+--- c11
+Path: Velvera Pad Series — Product Specification Document > Accessories (Sold Separately)
+Text: - Velvera Pencil: Wireless charging, 4096 pressure sensitivity, tilt detection
+- Velvera Keyboard: Magnetic attachment, full-size layout, trackpad, adjustable stand
+--- c12
+Path: Velvera Productivity Tools — Usage Guide > Velvera Pencil
+Text: - Getting Started: Attach to your Velvera Pad’s magnetic side dock to pair instantly. No additional app setup is required.
+- Tips for Effective Use: Use light hand pressure for precise control. Double-tap near the tip to switch between pen and eraser in supported apps.
+- Charging & Maintenance: Charge fully on the Pad’s dock (recharges in 1 hour). Replace tip as needed—keep spare tip handy in the box.
+- Safety & Care: Store with magnetic cap, away from liquids. Avoid dropping to protect sensitivity.
+- Troubleshooting: If not connecting, reattach to dock to reset pairing. Ensure latest Pad software is installed.
+
+======================================================================
+QUESTION q0196: How can I contact the branch located in North Kanpur on GT Road?
+EXPECTED PASSAGES:
+  [P1] The GT Road, Rawatpur branch in North Kanpur has the IFSC Code ZXIN0001002 and can be reached at the contact number 0512-2450055.
+CHUNKS TO JUDGE (6):
+--- c1
+Path: ZX Bank Ltd. – Kanpur Branch Network Overview > West Kanpur
+Text: - Branch Address: 201 Swaroop Nagar, West Kanpur-208002 | IFSC Code: ZXIN0004001 | Contact Number: 0512-2550198
+- Branch Address: 88 Chakeri Road, West Kanpur-208014 | IFSC Code: ZXIN0004002 | Contact Number: 0512-2678110
+- Branch Address: 45 Juhi Safeda, West Kanpur-208014 | IFSC Code: ZXIN0004003 | Contact Number: 0512-2652151
+- Branch Address: 19 Naubasta, West Kanpur-208021 | IFSC Code: ZXIN0004004 | Contact Number: 0512-2569172
+- Branch Address: 8B Vishnupuri, West Kanpur-208002 | IFSC Code: ZXIN0004005 | Contact Number: 0512-2589112
+--- c2
+Path: ZX Bank Ltd. – Kanpur Branch Network Overview > East Kanpur
+Text: - Branch Address: 112 Vikas Nagar, East Kanpur-208024 | IFSC Code: ZXIN0003001 | Contact Number: 0512-2581199
+- Branch Address: 302 Fazalganj, East Kanpur-208012 | IFSC Code: ZXIN0003002 | Contact Number: 0512-2289440
+- Branch Address: 6C Jajmau Cantt Road, Kanpur-208010 | IFSC Code: ZXIN0003003 | Contact Number: 0512-2467888
+- Branch Address: 54 Jarauli Phase 2, East Kanpur-208027 | IFSC Code: ZXIN0003004 | Contact Number: 0512-2609147
+--- c3
+Path: ZX Bank Ltd. – Kanpur Branch Network Overview > Central Kanpur
+Text: - Branch Address: 1 Civil Lines, Central Kanpur-208001 | IFSC Code: ZXIN0005001 | Contact Number: 0512-2301868
+- Branch Address: 38 Mall Road, Central Kanpur-208004 | IFSC Code: ZXIN0005002 | Contact Number: 0512-2340192
+- Branch Address: 13 Nayaganj, Central Kanpur-208001 | IFSC Code: ZXIN0005003 | Contact Number: 0512-2365928
+- Branch Address: 24 Birhana Road, Central Kanpur-208001 | IFSC Code: ZXIN0005004 | Contact Number: 0512-2381411
+--- c4
+Path: ZX Bank Ltd. – Kanpur Branch Network Overview > North Kanpur
+Text: - Branch Address: 101 Arya Nagar, North Kanpur-208002 | IFSC Code: ZXIN0001001 | Contact Number: 0512-2401101
+- Branch Address: 35 GT Road, Rawatpur, Kanpur-208019 | IFSC Code: ZXIN0001002 | Contact Number: 0512-2450055
+- Branch Address: 15 Govind Nagar, North Kanpur-208006 | IFSC Code: ZXIN0001003 | Contact Number: 0512-2452345
+- Branch Address: B-22 Kalyanpur, North Kanpur-208017 | IFSC Code: ZXIN0001004 | Contact Number: 0512-2321456
+- Branch Address: 7C Shastri Nagar, North Kanpur-208005 | IFSC Code: ZXIN0001005 | Contact Number: 0512-2558877
+--- c5
+Path: ZX Bank Ltd. – Kanpur Branch Network Overview > South Kanpur
+Text: - Branch Address: 401 Kidwai Nagar, South Kanpur-208011 | IFSC Code: ZXIN0002001 | Contact Number: 0512-2540944
+- Branch Address: 17/8 Barra Main Road, South Kanpur-208027 | IFSC Code: ZXIN0002002 | Contact Number: 0512-2697483
+- Branch Address: LIG-405, Yashoda Nagar, Kanpur-208011 | IFSC Code: ZXIN0002003 | Contact Number: 0512-2550023
+- Branch Address: 172 Krishna Nagar, South Kanpur-208007 | IFSC Code: ZXIN0002004 | Contact Number: 0512-2534166
+- Branch Address: 9A Ratanlal Nagar, South Kanpur-208022 | IFSC Code: ZXIN0002005 | Contact Number: 0512-2658765
+--- c6
+Path: ZX Bank Ltd. – Kanpur Branch Network Overview
+Text: ZX Bank Ltd. maintains a robust and accessible network across Kanpur, ensuring quality banking services are readily available to residents in every part of the city. The bank's strategic presence spans North, South, East, West, and Central Kanpur, providing retail and corporate services as well as convenient digital banking touchpoints. With well-distributed branches, Kanpur citizens benefit from modern banking infrastructure, financial advisory, and customer support in their localities.
+
+======================================================================
+QUESTION q0905: How does Velvera's achievement in privacy compare to its sustainability efforts?
+EXPECTED PASSAGES:
+  [P1] Velvera's privacy achievements are recognized with the Privacy Innovation Award by the European Data Protection Authority for world-class device encryption and privacy in 2024, while its sustainability efforts earned it the Best Green Consumer Electronics Brand from GreenTech World Awards in 2025 and the Gold Certification by EcoVadis for being in the top 5% globally for sustainability.
+CHUNKS TO JUDGE (10):
+--- c1
+Path: Velvera COMPANY OVERVIEW > ORGANIZATIONAL STRUCTURE > EXECUTIVE LEADERSHIP
+Text: Our leadership team combines deep technology expertise with strong commitments to privacy, sustainability, and user empowerment. The Chief Executive Officer provides strategic vision and stakeholder relations while maintaining our company culture. The Chief Technology Officer oversees product development and technical architecture, ensuring innovation leadership. The Chief Privacy Officer manages data protection and regulatory compliance, while the Chief Sustainability Officer drives environmental impact and supply chain ethics initiatives.
+--- c2
+Path: Software & Updates > Update Timeline
+Text: Velvera ensures long-term device viability through a clear and transparent software lifecycle policy.
+--- c3
+Path: Velvera COMPANY OVERVIEW > EXECUTIVE SUMMARY
+Text: Velvera represents a paradigm shift in mobile technology, positioning itself as the premium alternative to mass-market smartphone manufacturers. Founded on the principle that technology should enhance human potential rather than exploit it, we deliver meticulously crafted mobile devices that prioritize user agency, privacy, and sustainable innovation.
+--- c4
+Path: 
+Text: Velvera remains steadfast in advancing the frontiers of ethical technology, delivering award-winning products and practices that define the future of mobile innovation.
+--- c5
+Path: Award Highlights
+Text: Privacy Innovation Award – European Data Protection Authority (2024)
+Commending Velvera for industry-first hardware-based encryption and privacy protocols, setting a new benchmark for consumer device security in the EU.
+--- c6
+Path: Environmental Commitment
+Text: At Velvera, sustainability is not an afterthought — it's part of our design philosophy. From ethical sourcing to green logistics, every step is optimized to minimize environmental impact without compromising performance or innovation.
+--- c7
+Path: 
+Text: - Award / Recognition: Red Dot Product Design Award – Winner | Organization: Red Dot GmbH & Co. KG | Year: 2025 | Recognized Product/Category: Velvera One Pro | Description: Honored for exceptional product design harmonizing ergonomics, aesthetics, and sustainability. | Country: Germany
+- Award / Recognition: Global 100 Most Ethical Companies | Organization: Ethisphere Institute | Year: 2025 | Recognized Product/Category: Corporate Ethics & Responsibility | Description: Awarded for transparent supply chain, fair labor, and industry-leading privacy standards. | Country: USA
+- Award / Recognition: Privacy Innovation Award – Mobile | Organization: European Data Protection Authority | Year: 2024 | Recognized Product/Category: Hardware-level Privacy & Security | Description: Recognized for world-class device encryption and hardware-embedded privacy on all Velvera devices. | Country: EU
+- Award / Recognition: Best Green Consumer Electronics Brand | Organization: GreenTech World Awards | Year: 2025 | Recognized Product/Category: Sustainability & Circular Economy | Description: Cited for carbon-neutral manufacturing, recyclable packaging, and take-back/e-waste programs. | Country: UK
+- Award / Recognition: IF Design Award – Communication Technology | Organization: International Forum Design (iF) | Year: 2025 | Recognized Product/Category: Velvera Nexus 1 Pro | Description: Honored for minimalist interface and seamless AI integration enhancing productivity and accessibility. | Country: Germany
+- Award / Recognition: Mobile Security Leadership Award | Organization: Frost & Sullivan | Year: 2024 | Recognized Product/Category: Enterprise Mobile Security | Description: Awarded for pioneering secure boot architecture and device management for enterprise clients. | Country: USA
+- Award / Recognition: Gold Certification – EcoVadis | Organization: EcoVadis SAS | Year: 2025 | Recognized Product/Category: Environmental, Social, Governance | Description: Scored in the top 5% globally for sustainability and ethical business practices. | Country: France
+- Award / Recognition: Editor’s Choice – Best Premium Smartphone | Organization: TechRadar Global Awards | Year: 2025 | Recognized Product/Category: Velvera One Ultra | Description: Selected for build quality, software longevity, and privacy-first features amid fierce competition. | Country: UK/Global
+- Award / Recognition: Outstanding Contribution to Circular Tech | Organization: Sustainable Tech Foundation | Year: 2025 | Recognized Product/Category: Device Longevity & Material Recovery | Description: Recognized for achieving 90%+ recyclable materials across all product lines. | Country: Switzerland
+- Award / Recognition: Top Startup Employer – Consumer Technology | Organization: LinkedIn / Digital India Chamber | Year: 2024 | Recognized Product/Category: Corporate Culture & Employee Growth | Description: Named for progressive workplace policies, upskilling, and strong employee retention rates. | Country: India
+--- c8
+Path: Velvera COMPANY OVERVIEW > CORE VALUES FRAMEWORK
+Text: - Core Value: SIMPLICITY | Philosophy: Complexity is the enemy of usability. Every interface element, software feature, and hardware component must serve a clear purpose in enhancing user experience. | Key Implementation Areas: Zero bloatware, clean Android experience, intuitive navigation, streamlined settings
+- Core Value: PERFORMANCE | Philosophy: Hardware and software must function as a unified system, optimized for sustained performance across all use cases. | Key Implementation Areas: Custom silicon partnerships, thermal management, optimized memory architecture, graphics processing
+- Core Value: PRIVACY FIRST | Philosophy: User data sovereignty is non-negotiable. Privacy protection must be embedded at the hardware level, not added as an afterthought. | Key Implementation Areas: Dedicated security chip, local AI processing, granular permissions, no advertising partnerships
+- Core Value: LONGEVITY | Philosophy: Devices should remain functional, secure, and relevant for extended periods, reducing electronic waste and maximizing user investment value. | Key Implementation Areas: Five-year software support, modular hardware design, battery optimization, comprehensive repair support
+- Core Value: SUSTAINABILITY | Philosophy: Environmental responsibility must be integrated into every aspect of product development, manufacturing, and distribution. | Key Implementation Areas: Conflict-free sourcing, recyclable packaging, carbon-neutral logistics, take-back programs
+--- c9
+Path: Important Notes & Terms > Privacy & Data Security
+Text: Velvera is committed to safeguarding your digital rights, privacy, and data through a privacy-first design philosophy embedded in all our products and services.
+--- c10
+Path: Velvera COMPANY OVERVIEW > BRAND IDENTITY > BRAND POSITIONING
+Text: Brand Experience: Every interaction with Velvera products and services reinforces our commitment to user empowerment, privacy protection, and sustainable innovation.
+
+======================================================================
+QUESTION q0856: What steps should I follow to make a claim under Velvera Plus?
+EXPECTED PASSAGES:
+  [P1] 1. **Contact Support:** Reach out via toll-free support, email, or in-app Service tab.
+2. **Remote Troubleshooting:** Velvera agents diagnose the issue.
+3. **Pickup & Service:** For damages or hardware issues, Velvera arranges pickup (where available); most repairs completed within 3–5 business days.
+4. **Express Replacement:** For major faults or urgent needs, eligible customers receive a replacement device in advance.
+5. **Claim Limitation:** Maximum of 2 accidental damage claims per year; unlimited hardware defect claims during coverage.
+CHUNKS TO JUDGE (10):
+--- c1
+Path: Do's &  Don’ts — Velvera Usage Guide > DO's
+Text: - Register Your Product
+  - Register your Velvera device on the Velvera Care App (https://velvera.com/care-app) within 30 days to activate extended warranty benefits.
+- Use Certified Accessories
+  - Always use Velvera-certified chargers, cables, and cases to maintain optimal device performance and ensure safety.
+- Update Regularly
+  - Keep your device updated with the latest VelveraOS releases and security patches to benefit from new features and critical fixes.
+- Back Up Your Data
+  - Use Velvera Cloud or local backup options to safely store contacts, media, and documents.
+- Clean Responsibly
+  - Clean your device using microfiber cloths and non-abrasive cleaning agents. Ensure ports remain dry and lint-free.
+- Use Privacy Features
+  - Explore and customize your VelveraOS Privacy Dashboard for complete control over permissions and tracking.
+- Utilize Velvera Trade-in & Recycling
+  - When upgrading, recycle your old device through Velvera’s TakeBack+ program to earn green credits and reduce e-waste.
+- Contact Authorized Support
+  - Always reach out to Velvera-authorized service centers or customer support for diagnostics, repairs, or technical issues.
+--- c2
+Path: Velvera Plus — Extended Protection & Accidental Damage Plan > Contact Velvera Plus
+Text: Full plan terms, exclusions, and privacy practices available at velvera.com/plus
+--- c3
+Path: Velvera Plus — Extended Protection & Accidental Damage Plan > Claim Process
+Text: 1. Contact Support: Reach out via toll-free support, email, or in-app Service tab.
+2. Remote Troubleshooting: Velvera agents diagnose the issue.
+3. Pickup & Service: For damages or hardware issues, Velvera arranges pickup (where available); most repairs completed within 3–5 business days.
+4. Express Replacement: For major faults or urgent needs, eligible customers receive a replacement device in advance.
+5. Claim Limitation: Maximum of 2 accidental damage claims per year; unlimited hardware defect claims during coverage.
+--- c4
+Path: Velvera Plus — Extended Protection & Accidental Damage Plan
+Text: Velvera Plus is our premium, optional paid service plan designed to safeguard your Velvera product investment. Extend your warranty, gain accidental damage protection, and experience prioritized support—ensuring peace of mind and seamless service, year after year.
+--- c5
+Path: Velvera Plus — Extended Protection & Accidental Damage Plan > Contact Velvera Plus
+Text: - Coverage Queries & Claims: plus.support@velvera.com
+- Sales & Enrollment: plus@velvera.com
+- Live Chat: Velvera.com/support
+--- c6
+Path: Velvera Plus — Extended Protection & Accidental Damage Plan
+Text: Velvera Plus — Smart protection. Total peace of mind.
+--- c7
+Path: Velvera Watch Series — Usage Guide > Setting Up Your Velvera Watch
+Text: 1. Power On
+- Press and hold the side button until the Velvera logo appears.
+--- c8
+Path: Velvera Plus — Extended Protection & Accidental Damage Plan > Eligibility & Enrollment
+Text: - Eligible Devices: All new Velvera smartphones, tablets, watches, and audio products purchased from authorized sales channels.
+- Enrollment Window: Within 120 days of original purchase date.
+- Plan Transfer: Coverage transfers automatically if device ownership changes via Velvera’s official transfer portal.
+- Coverage Start: Begins on the date of original device purchase.
+- Proof of Purchase: Required at time of service request.
+--- c9
+Path: Servicing Details
+Text: Service Process Overview:
+- Service booking: Initiate via Velvera App, website, or by contacting the nearest service center.
+- Diagnosis: Certified engineers assess reported issues, typically within 24 hours of product receipt.
+- Quote & Approval: Estimate shared for any non-warranty services or accidental damage; repairs begin post-approval.
+- Status Tracking: Transparent updates through app, SMS, and email notifications.
+- Delivery & Feedback: Products can be collected in person or delivered to the customer’s address upon request.
+--- c10
+Path: Velvera Plus — Extended Protection & Accidental Damage Plan > What’s Included
+Text: - Extended Warranty: Adds 1 or 2 years (total up to 3 years) device warranty, including all manufacturing defects.
+- Accidental Damage Protection: Covers screen, body, and internal hardware repairs due to accidental drops, liquid spills, electrical surges, and more (2 claims per year, deductible applies).
+- Battery Coverage: Free replacement for performance degradation (max 2 batteries during coverage).
+- Express Replacement Service: Receive a replacement device before returning the original for eligible issues.
+- Priority Support: 24x7 hotline and live chat access with expert technicians.
+- International Service: Coverage honored at authorized Velvera service points globally.
+- Free Shipping for Repairs: Doorstep pickup and delivery for service requests (up to 2 times per year).
+
+======================================================================
+QUESTION q0530: How can I book a test drive for the Aventro Storm SUV?
+EXPECTED PASSAGES:
+  [P1] Book a test drive today at your nearest Aventro dealership or service center. You can contact Aventro Motors by phone at +91 124 1234567 or email at info@aventromotors.com for bookings and more information.
+CHUNKS TO JUDGE (9):
+--- c1
+Path: Request a Test Drive at Your Doorstep > Book a Test Drive
+Text: Fill in the form below or contact us directly:
+- Phone: +91 124 1234567
+- Email: info@aventromotors.com (mailto:info@aventromotors.com)
+--- c2
+Path: Aventro Grand SUV > Notes
+Text: - Prices are ex-showroom, Delhi.
+- EV and Hybrid prices/features subject to availability and future updates.
+- Range and figures are manufacturer estimates.
+For more details or to book a test drive, contact your nearest Aventro dealership (mailto:info@aventromotors.com) or locate a service center (#service-center-locations).
+--- c3
+Path: Sell Your Car in 3 Easy Steps | Aventro Motors Pvt. Ltd. > Frequently Asked Questions > Ready to Sell?
+Text: Contact us today and experience the Aventro difference.
+--- c4
+Path: Aventro Prime Sedan > To Book a Test Drive or for More Details:
+Text: Contact: +91 124 1234567
+Email: info@aventromotors.com
+Website: www.aventromotors.com (http://www.aventromotors.com)
+--- c5
+Path: Aventro Motors Pvt. Ltd.
+Text: To book a test drive or for more information, contact your nearest Aventro dealership or visit aventromotors.com (http://aventromotors.com).
+--- c6
+Path: Aventro Motors Pvt. Ltd. > Contact & Test Drive
+Text: - Visit Aventro Motors Website (mailto:info@aventromotors.com) or call us at +91 124 1234567 to book a test drive.
+- Find your nearest service center for more info on sales and aftersales – locations across all major Indian cities.
+--- c7
+Path: Aventro Motors Pvt. Ltd. > Model Focus: Aventro Storm SUV > Overview
+Text: The Aventro Storm is a premium SUV designed for modern adventurers and families, blending robust performance, advanced safety, elegant design, and cutting-edge technology. Whether city driving or off-the-grid journeys, the Storm SUV ensures comfort, safety, and excitement.
+--- c8
+Path: Aventro Swift Sedan > Contact & Test Drive
+Text: For bookings or a test drive, contact your nearest Aventro dealership or service center.
+--- c9
+Path: Aventro Motors Pvt. Ltd. > Storm Variants & Pricing > Contact & Test Drive
+Text: Book a test drive today at your nearest Aventro dealership or service center!
+For bookings and more information:
+📞 +91 124 1234567
+✉️ info@aventromotors.com
+
+======================================================================
+QUESTION q0500: What awards did Cendara University receive for sustainability and inclusion in 2023?
+EXPECTED PASSAGES:
+  [P1] Cendara University received the Innovative Campus Sustainability Program Award from the Green Futures Alliance for the “Solar Steps” energy overhaul, and the Excellence in Diversity and Inclusion (Gold Level) from the National Association for Inclusive Education for the “Bridge Horizons” initiative.
+CHUNKS TO JUDGE (10):
+--- c1
+Path: Cendara University > Awards and Recognition > 2023–2024 University Honors > Staff Service Recognition
+Text: Recipient: Mr. James O. Felix
+Department: Facilities & Operations
+Years of Service: 25
+Presented on: December 10, 2023
+Citation:
+Mr. Felix’s long-standing dedication has been vital to campus safety and sustainability initiatives. His efforts have contributed to Cendara attaining a regional Green Campus certification.
+--- c2
+Path: Cendara University Employee Handbook > Company Culture
+Text: Thank you for being a part of Cendara University’s vibrant academic community!
+--- c3
+Path: Cendara University Diversity and Inclusion Statement > Demographic Information
+Text: Cendara University’s diverse population is evidence of sustained outreach, support, and engagement efforts. The following data represent a snapshot of our campus community for the 2023–2024 academic year.
+--- c4
+Path: Cendara University Research Overview > Research Culture and Support
+Text: Cendara University cultivates research through:
+- Annual Research Week (April): Showcases student and faculty projects, hosts public lectures, and sponsors the “Cendara Prize for Undergraduate Research.”
+- Competitive internal research grants and mentoring for junior faculty.
+- Graduate Research Fellowships (41 awarded in 2023–24).
+- Active support from the Office of Research and Innovation, including workshops on grant writing, ethics, and public engagement.
+--- c5
+Path: Cendara University > Awards and Recognition > Faculty Recognition (2023–2024)
+Text: - Name: Dr. Mikhail Valenko | Department: Urban Studies | Award: Urban Planning Impact Fellow | Organization: Nat. Planning Inst. | Date: January 2024
+- Name: Prof. Rita Chen | Department: Theater Arts | Award: Outstanding Creative Educator | Organization: State Arts Council | Date: October 2023
+- Name: Dr. Sarah Oluwatunji | Department: Biology | Award: Life Sciences Research Advancement Medal | Organization: BioSociety North | Date: March 2024
+--- c6
+Path: Cendara University Research Overview > Scholarly Achievements > Recent Highlights (2022–2024):
+Text: - Dr. Haruto Sakamoto awarded the 2023 Lendera Prize in Neuroscience for breakthrough Alzheimer’s research.
+- Urban Resilience Initiative (CII) awarded silver in the American Planning Association’s 2024 Innovation Awards.
+- Dr. Maya Lin named to the National Academy of Engineering, 2024 cohort.
+- Prof. Yasmin Daoud’s book Narrating the Nation selected as a finalist for the 2023 Griffin Literary Award.
+- Center for Sustainable Futures led Cendara to rank #9 in the 2023 Green Campuses Index.
+- Santoro Digital Humanities Lab’s “Mapping Lost Languages” recognized as a 2023 Digital Heritage Project of Distinction by the Digital Humanities Council.
+- Dr. Emily Shong elected President of the Lendera State Psychological Association.
+- Dr. Anika Mbogo appointed to the National Science Foundation’s Renewable Energy Advisory Panel, 2023-26.
+- Patents Awarded:
+  - Rapid Saliva-Based COVID-19 Test Kit (CIBR, 2022)
+  - Microgrid Control Algorithm for Distributed Solar Arrays (2023)
+  - Augmented Reality Fieldwork Platform for Education (Digital Humanities, 2023)
+--- c7
+Path: Cendara University Diversity and Inclusion Statement > Message from the President
+Text: “At Cendara University, diversity and inclusion are not supplementary—they are central to our mission. We celebrate the vibrancy that difference brings and hold ourselves accountable for creating the conditions in which every student, faculty member, and staff colleague may flourish. Our progress is ongoing, and our commitment, unwavering.”
+— President Marisol Ortega
+--- c8
+Path: Cendara University > Awards and Recognition > 2023 Institutional Achievements
+Text: - Top Regional University Award
+  - Granted by the Eastern Academic Review Board for outstanding academic innovation and student satisfaction.
+- Excellence in Diversity and Inclusion (Gold Level)
+  - Awarded by the National Association for Inclusive Education (NAIE) for Cendara’s “Bridge Horizons” initiative, boosting underrepresented groups in STEM by 35%.
+- Innovative Campus Sustainability Program Award
+  - Recognized by the Green Futures Alliance for the comprehensive “Solar Steps” campus energy overhaul, including solar canopy installations and electric fleet conversion.
+--- c9
+Path: Cendara University > Awards and Recognition > Community & Partner Recognition
+Text: - Civic Engagement Leadership Certification
+  - Presented by Meridian City Council to Cendara University for sustained community service programming and voter engagement workshops, February 2024.
+- Industry Innovation Award
+  - Awarded jointly by Cendara Technology Consortium and InfoStream Corp. for the “STEM to Success” internship pipeline, March 2024.
+--- c10
+Path: Cendara University Research Overview > Notable Recent Events
+Text: - 2023: Inaugural Cendara Interdisciplinary Research Symposium attracted 400+ participants, including representatives from academia, industry, and government.
+- 2024: Launch of the “Global Health Futures Lecture Series” by CGS, featuring Nobel laureate Dr. Maria Sosa.
+- 2023: “Innovation in Action” Hackathon at CII—teams developed solutions addressing urban heat islands, accessible public transit, and disaster recovery communications.
+
+======================================================================
+QUESTION q0865: Is a 1TB device included in the AI Productivity Suite?
+EXPECTED PASSAGES:
+  [P1] | Bundle Name | Included Devices | Add-ons Included | Total Value | Bundle Price (INR) | You Save |
+|----------------------------|--------------------------------------|------------------------------------------|-------------|-------------------|----------|
+| **AI Productivity Suite** | Velvera Nexus 1 Pro 1TB + Velvera Pad 11" | Velvera Studio Pro, Cloud Storage | ₹1,24,998 | ₹1,09,999 | ₹14,999 |
+CHUNKS TO JUDGE (7):
+--- c1
+Path: Corporate Booking Plan — Customizability Documentation > Customizability Options > 1. Product Selection Flexibility
+Text: Example:
+A corporate customer books 350 devices:
+- 200 × Velvera One Pro 256GB (Deep Ocean Blue)
+- 90 × Velvera Pad Pro 12.9" 256GB (with Velvera Keyboard & Pencil)
+- 60 × Velvera Watch Deluxe 46mm (Silver)
+--- c2
+Path: Bundle Offers & Packages > Premium Bundles
+Text: - Bundle Name: Creator Pro Pack | Included Devices: Velvera One Pro 512GB + Velvera Pad Pro 256GB | Add-ons Included: Smart Stylus, Keyboard, Magnetic Pad | Total Value: ₹1,37,998 | Bundle Price (INR): ₹1,19,999 | You Save: ₹17,999
+- Bundle Name: Ultimate Power Kit | Included Devices: Velvera One Ultra 1TB + Velvera Watch Pro | Add-ons Included: Wireless Dock, Premium Case, Buds Pro | Total Value: ₹1,48,998 | Bundle Price (INR): ₹1,29,999 | You Save: ₹18,999
+- Bundle Name: AI Productivity Suite | Included Devices: Velvera Nexus 1 Pro 1TB + Velvera Pad 11" | Add-ons Included: Velvera Studio Pro, Cloud Storage | Total Value: ₹1,24,998 | Bundle Price (INR): ₹1,09,999 | You Save: ₹14,999
+- Bundle Name: Family Connect Pack | Included Devices: 2x Velvera Core Max 256GB + 2x Velvera Watch SE | Add-ons Included: Family Cloud Plan, 4 Cases | Total Value: ₹1,05,996 | Bundle Price (INR): ₹89,999 | You Save: ₹15,997
+--- c3
+Path: Special Edition & Anniversary Edition Models > Velvera Special & Anniversary Edition Smartphones
+Text: - Model: Velvera One Ultra 1TB Astral Edition | Edition Name: Astral Special Edition (2025) | Display: 6.9" LTPO 2.0, 144Hz | Storage/RAM: 1TB / 16GB | Unique Features: Blue titanium frame, Meteorite Black back, Engraved serial, Custom theme, Numbered units | Price (INR): ₹1,09,999 | Price (USD): $1,319
+- Model: Velvera One Pro 512GB Aurora Gold | Edition Name: 10th Anniversary Collector’s Edition | Display: 6.7" AMOLED HDR10+ | Storage/RAM: 512GB / 12GB | Unique Features: Aurora Gold finish, Commemorative box, Signed certificate, Anniversary UI accents | Price (INR): ₹87,999 | Price (USD): $1,059
+- Model: Velvera Edge Pro 256GB Alpine White | Edition Name: Alpine Limited Edition | Display: 6.1" OLED | Storage/RAM: 256GB / 12GB | Unique Features: Matte Alpine White, Frosted alloy sides, Exclusive wallpapers, Etched edition number | Price (INR): ₹63,999 | Price (USD): $769
+- Model: Velvera Nexus 1 Pro 1TB Iridescent | Edition Name: Aurora Prism Special Edition | Display: 6.8" HDR10+ LTPO | Storage/RAM: 1TB / 16GB | Unique Features: Iridescent glass back, AI-tuned sound pack, Aurora UI package, Limited to 600 units | Price (INR): ₹99,999 | Price (USD): $1,199
+- Model: Velvera Core Max 256GB Forest Green | Edition Name: Eco+ Plant-a-Tree Edition | Display: 6.7" FHD+ | Storage/RAM: 256GB / 6GB | Unique Features: Forest Green textured finish, Biodegradable case included, Tree planted per unit | Price (INR): ₹34,999 | Price (USD): $429
+--- c4
+Path: Velvera Complete Product Catalog 2025 > AI-Centric Series — Velvera Nexus > Velvera Nexus Models & Pricing
+Text: - Model: Velvera Nexus 1 256GB | Neural Engine: NeuralCore X | Display: 6.6" HDR10 OLED | Storage/RAM: 256GB / 12GB | AI Features Included: On-device transcription, Auto-summary, Smart Edit | Price (INR): ₹59,999 | Price (USD): $719
+- Model: Velvera Nexus 1 512GB | Neural Engine: NeuralCore X | Display: 6.6" HDR10 OLED | Storage/RAM: 512GB / 12GB | AI Features Included: On-device transcription, Auto-summary, Smart Edit | Price (INR): ₹67,999 | Price (USD): $819
+- Model: Velvera Nexus 1 Pro 512GB | Neural Engine: NeuralCore X+ | Display: 6.8" HDR10+ LTPO | Storage/RAM: 512GB / 16GB | AI Features Included: Adds multi-language translation and code inference | Price (INR): ₹74,999 | Price (USD): $899
+- Model: Velvera Nexus 1 Pro 1TB | Neural Engine: NeuralCore X+ | Display: 6.8" HDR10+ LTPO | Storage/RAM: 1TB / 16GB | AI Features Included: Adds multi-language translation and code inference | Price (INR): ₹86,999 | Price (USD): $1,049
+--- c5
+Path: Velvera Nexus 1 Series — Specifications
+Text: The Velvera Nexus 1 Series is built for creators, developers, and productivity-first users. Featuring AI-first architecture powered by Velvera NeuralCore, this series delivers real-time offline intelligence, immersive visuals, and Velvera Studio — a complete AI productivity suite — preinstalled on every device.
+--- c6
+Path: Velvera Phones Catalog 2025 > AI-Centric Series — Velvera Nexus > Velvera Nexus Models & Pricing
+Text: - Model: Velvera Nexus 1 256GB | Neural Engine: NeuralCore X | Display: 6.6" HDR10 OLED | Storage/RAM: 256GB / 12GB | AI Features Included: On-device transcription, Auto-summary, Smart Edit | Price (INR): ₹59,999 | Price (USD): $719
+- Model: Velvera Nexus 1 512GB | Neural Engine: NeuralCore X | Display: 6.6" HDR10 OLED | Storage/RAM: 512GB / 12GB | AI Features Included: On-device transcription, Auto-summary, Smart Edit | Price (INR): ₹67,999 | Price (USD): $819
+- Model: Velvera Nexus 1 Pro 512GB | Neural Engine: NeuralCore X+ | Display: 6.8" HDR10+ LTPO | Storage/RAM: 512GB / 16GB | AI Features Included: Adds multi-language translation and code inference | Price (INR): ₹74,999 | Price (USD): $899
+- Model: Velvera Nexus 1 Pro 1TB | Neural Engine: NeuralCore X+ | Display: 6.8" HDR10+ LTPO | Storage/RAM: 1TB / 16GB | AI Features Included: Adds multi-language translation and code inference | Price (INR): ₹86,999 | Price (USD): $1,049
+--- c7
+Path: Velvera Build Your Own Product Plan — Configure Your Custom Device > Example Customization Configurations > 3. AI Productivity Enthusiast
+Text: - Attribute: Series | Configuration: Velvera Nexus
+- Attribute: Model | Configuration: Velvera Nexus 1 Pro 1TB
+- Attribute: Display | Configuration: 6.8" HDR10+ LTPO
+- Attribute: Processor | Configuration: NeuralCore X+
+- Attribute: Storage / RAM | Configuration: 1TB / 16GB
+- Attribute: Camera System | Configuration: Triple Lens + Macro (64MP), AI Smart Capture
+- Attribute: Color | Configuration: Deep Ocean Blue
+- Attribute: Battery | Configuration: 5000mAh
+- Attribute: Special Features | Configuration: Multi-language Translation, Code Inference, AI Studio
+- Attribute: Operating System | Configuration: VelveraOS
+- Attribute: Accessories | Configuration: Leather Case, Screen Protector, 100W Desktop Hub
+- Attribute: Warranty | Configuration: 3 Years Premium
+- Attribute: Total Price (INR) | Configuration: ₹97,996 (Device + selected accessories)
+
+======================================================================
+QUESTION q0860: How can I contact the Velvera store in New Delhi?
+EXPECTED PASSAGES:
+  [P1] You can contact the Velvera City Centre Delhi store by calling 011-49300618. Alternatively, you can email Isha Rastogi at cp.delhi@velvera.com. The store is located at F-12, Connaught Place, New Delhi 110001, and operates daily from 10 AM to 8:30 PM.
+CHUNKS TO JUDGE (10):
+--- c1
+Path: Velvera Store Locations
+Text: - Store ID: VL-001 | Store Name: Velvera Experience Center | City: Bengaluru | State/UT: Karnataka | Address: 12 MG Road, Trinity Circle, Bengaluru 560001 | Contact Number: 080-46620013 | Opening Hours: 10 AM - 8 PM, Mon-Sun | Manager Name: Shreya Narayan | Email: mgroad.blr@velvera.com
+- Store ID: VL-002 | Store Name: Velvera Store Mumbai Central | City: Mumbai | State/UT: Maharashtra | Address: 401, Skyhigh Mall, Tardeo, Mumbai 400034 | Contact Number: 022-35012142 | Opening Hours: 10:30 AM - 9 PM, Daily | Manager Name: Pranav Shetty | Email: mum.central@velvera.com
+- Store ID: VL-003 | Store Name: Velvera Signature Hyderabad | City: Hyderabad | State/UT: Telangana | Address: Plot 15, Jubilee Hills, Road No. 36, Hyderabad 500033 | Contact Number: 040-78932216 | Opening Hours: 11 AM - 8 PM, Mon-Sun | Manager Name: Mehul Iyer | Email: jubilee.hyd@velvera.com
+- Store ID: VL-004 | Store Name: Velvera City Centre Delhi | City: New Delhi | State/UT: Delhi | Address: F-12, Connaught Place, New Delhi 110001 | Contact Number: 011-49300618 | Opening Hours: 10 AM - 8:30 PM, Daily | Manager Name: Isha Rastogi | Email: cp.delhi@velvera.com
+- Store ID: VL-005 | Store Name: Velvera Mall of Kochi | City: Kochi | State/UT: Kerala | Address: Unit 108, Lulu Mall, Edappally, Kochi 682024 | Contact Number: 0484-6729021 | Opening Hours: 10 AM - 9 PM, All Days | Manager Name: Thomas Mathew | Email: lulumall.kochi@velvera.com
+- Store ID: VL-006 | Store Name: Velvera Galaxy Ahmedabad | City: Ahmedabad | State/UT: Gujarat | Address: 3rd Floor, Galaxy Highstreet, Prahlad Nagar, Ahmedabad 380015 | Contact Number: 079-65500411 | Opening Hours: 11 AM - 8 PM, Mon-Sun | Manager Name: Vidhi Soni | Email: gal.ahmedabad@velvera.com
+- Store ID: VL-007 | Store Name: Velvera Salt Lake City | City: Kolkata | State/UT: West Bengal | Address: Plot 221, Sector V, Salt Lake City, Kolkata 700091 | Contact Number: 033-41290238 | Opening Hours: 10:30 AM - 8:30 PM, Daily | Manager Name: Rajdeep Banerjee | Email: slc.kolkata@velvera.com
+- Store ID: VL-008 | Store Name: Velvera GVK One | City: Hyderabad | State/UT: Telangana | Address: S-09, GVK One Mall, Road 1, Banjara Hills, Hyderabad 500034 | Contact Number: 040-67824681 | Opening Hours: 10:30 AM - 9 PM, Daily | Manager Name: Smriti Desai | Email: gvkone.hyd@velvera.com
+- Store ID: VL-009 | Store Name: Velvera Sector 29 | City: Gurugram | State/UT: Haryana | Address: Shop 19, Leisure Valley Road, Sector 29, Gurugram 122001 | Contact Number: 0124-4256701 | Opening Hours: 11 AM - 8 PM, Mon-Sun | Manager Name: Harshad Kapoor | Email: sector29.ggn@velvera.com
+- Store ID: VL-010 | Store Name: Velvera Trillium Chandigarh | City: Chandigarh | State/UT: Chandigarh | Address: Unit 2A, Trillium Mall, Industrial Area Phase 1, Chandigarh 160002 | Contact Number: 0172-2990345 | Opening Hours: 10 AM - 8 PM, Daily | Manager Name: Amanjeet Kaur | Email: trillium.chd@velvera.com
+--- c2
+Path: Velvera Authorized Service Centers
+Text: - Center ID: VC-0472 | Service Center Name: Akshara Tech Solutions | City: Pune | State/UT: Maharashtra | Address: B-82, Suyash Park, Baner, Pune 411045 | Contact Number: 020-45100899 | Certified Since: 2019 | Lead Technician: Manas Kulkarni | Email: akshara.pune@velvera.com | Facility Type: ISO 9001:2015 | Walk-in Wait Time: 18 min
+- Center ID: VC-0551 | Service Center Name: Spectra Service Hub | City: Lucknow | State/UT: Uttar Pradesh | Address: 4/489, Vishal Khand, Gomti Nagar, Lucknow 226010 | Contact Number: 0522-4031286 | Certified Since: 2020 | Lead Technician: Priya Tandon | Email: spectra.lko@velvera.com | Facility Type: ISO 9001:2015 | Walk-in Wait Time: 25 min
+- Center ID: VC-0168 | Service Center Name: South India Care Center | City: Chennai | State/UT: Tamil Nadu | Address: 17/3, Kodambakkam High Rd, Nungambakkam, Chennai 600034 | Contact Number: 044-26952101 | Certified Since: 2018 | Lead Technician: Arvind N | Email: sicc.chennai@velvera.com | Facility Type: ISO 9001:2015 | Walk-in Wait Time: 24 min
+- Center ID: VC-0799 | Service Center Name: NewEdge Service Solutions | City: Jaipur | State/UT: Rajasthan | Address: C-59, Malviya Industrial Area, Jaipur 302017 | Contact Number: 0141-2766732 | Certified Since: 2021 | Lead Technician: Shaan Mathur | Email: newedge.jpr@velvera.com | Facility Type: ISO 9001:2015 | Walk-in Wait Time: 16 min
+- Center ID: VC-0242 | Service Center Name: Velocity Mobile Care | City: Surat | State/UT: Gujarat | Address: G-102, VR Mall, Dumas Road, Surat 395007 | Contact Number: 0261-4021711 | Certified Since: 2020 | Lead Technician: Keval Dholakia | Email: velocity.surat@velvera.com | Facility Type: ISO 9001:2015 | Walk-in Wait Time: 29 min
+- Center ID: VC-0331 | Service Center Name: Aries Service Point | City: Indore | State/UT: Madhya Pradesh | Address: 89B, Greater Brijeshwari, Indore 452016 | Contact Number: 0731-2999225 | Certified Since: 2019 | Lead Technician: Rashmi Shukla | Email: aries.indore@velvera.com | Facility Type: ISO 9001:2015 | Walk-in Wait Time: 15 min
+- Center ID: VC-0672 | Service Center Name: Zenith Smart Services | City: Bhubaneshwar | State/UT: Odisha | Address: 64/7, Jaydev Vihar, Bhubaneshwar 751013 | Contact Number: 0674-3029346 | Certified Since: 2021 | Lead Technician: Subrat Mishra | Email: zenith.bbsr@velvera.com | Facility Type: ISO 9001:2015 | Walk-in Wait Time: 23 min
+- Center ID: VC-0603 | Service Center Name: Maxtron Device Care | City: Chandigarh | State/UT: Chandigarh | Address: Plot 41, Industrial Area Phase 2, Chandigarh 160002 | Contact Number: 0172-2995123 | Certified Since: 2019 | Lead Technician: Avneet Saini | Email: maxtron.chd@velvera.com | Facility Type: ISO 9001:2015 | Walk-in Wait Time: 19 min
+- Center ID: VC-0827 | Service Center Name: Riverstone Service Solutions | City: Kochi | State/UT: Kerala | Address: 54, Sarovaram BioPark, Kakkanad, Kochi 682037 | Contact Number: 0484-3560033 | Certified Since: 2022 | Lead Technician: Athira Sebastian | Email: riverstone.kochi@velvera.com | Facility Type: ISO 9001:2015 | Walk-in Wait Time: 22 min
+- Center ID: VC-0104 | Service Center Name: Nexus Authorised Support | City: Noida | State/UT: Uttar Pradesh | Address: D-22, Sector 10, Noida 201301 | Contact Number: 0120-6679014 | Certified Since: 2018 | Lead Technician: Parth Marwah | Email: nexus.noida@velvera.com | Facility Type: ISO 9001:2015 | Walk-in Wait Time: 28 min
+--- c3
+Path: Velvera Watch Series — Product Specification Document > Contact
+Text: For sales inquiries or after-sales support, please visit [company website] or call 1-800-VELVERA.
+--- c4
+Path: Availability & Purchase Options > 📞 Purchase Assistance
+Text: Need help choosing the right Velvera device?
+- Live Chat: 9 AM – 10 PM IST on Velvera.com (https://velvera.com)
+- Phone Support: 1800-123-VELVERA (toll-free)
+- WhatsApp: Message us at +91 91234 56789
+--- c5
+Path: Contact Information
+Text: Velvera — Technology, Refined. Life, Elevated.
+Crafted with precision. Powered by innovation. Designed for tomorrow.
+--- c6
+Path: Corporate Booking Plan — Customizability Documentation > Contact & Next Steps
+Text: To initiate a corporate booking or request a demonstration:
+- Corporate Sales Desk: corpbusiness@velvera.com
+- Phone (Business Support): +91-22-4800-7541
+- Dedicated Account Manager Assignment within 48 hours of inquiry receipt
+--- c7
+Path: Availability & Purchase Options > Where to Buy
+Text: - Official Website:
+  - Purchase directly from Velvera.com (https://Velvera.com) and enjoy exclusive online-only deals, custom configurations, and early access to new releases.
+- Retail Partners:
+  - Available across 2,500+ authorized stores in India including Croma, Reliance Digital, Vijay Sales, and select Apple Premium Resellers.
+- Flagship Experience Centers:
+  - Try before you buy at our premium showrooms in:
+  - Mumbai – Phoenix Palladium, Lower Parel
+  - Delhi – Select Citywalk, Saket
+  - Bangalore – UB City
+  - Chennai – Express Avenue
+  - Hyderabad – Jubilee Hills
+  - Pune – Phoenix Market City
+  - Kolkata – South City Mall
+- Express Delivery:
+  - Same-Day: Available in 45 major metro cities including Mumbai, Delhi, Bengaluru, and Hyderabad.
+  - Next-Day: Delivered in 120+ tier-2 and tier-3 cities with real-time tracking.
+--- c8
+Path: Velvera Audio Series — Product Specification Document > Contact Information
+Text: For more details, bulk orders, or technical support,  call: 1800-123-VELVERA
+--- c9
+Path: Contact Information > Business & Enterprise
+Text: - B2B & Partnerships: business@velvera.com (mailto:business@velvera.com)
+  - For distribution, retail, fleet device programs, and bulk purchase inquiries.
+--- c10
+Path: Contact Information > Customer Support
+Text: - Toll-Free Helpline: 1800-Velvera-1 (1800-8358372)
+  - Available Monday to Saturday, 9 AM – 9 PM IST
+- Technical Assistance: support@velvera.com (mailto:support@velvera.com)
+  - For queries related to setup, troubleshooting, warranty, and device updates.
+
+======================================================================
+QUESTION q0660: What is the process for ensuring the quality of Aventro Certified Pre-Owned Cars?
+EXPECTED PASSAGES:
+  [P1] When you choose a pre-owned car from Aventro Motors, you're not just buying a car, you're investing in peace of mind. Each Aventro Certified Pre-Owned vehicle undergoes an exhaustive **380+ Check Points Inspection** by our trained experts, ensuring you receive the best in safety, reliability, and comfort.
+  [P2] All Aventro Certified Pre-Owned Cars go through a rigorous inspection and reconditioning process at our state-of-the-art service centers. Our checklist covers every detail, including various categories like Engine & Transmission, Battery & Electrical Systems, Suspension & Brakes, and more.
+CHUNKS TO JUDGE (9):
+--- c1
+Path: Aventro Motors Pvt. Ltd. > Pre-Owned Certified Cars > Why Choose Aventro Certified Pre-Owned Cars?
+Text: When you choose a pre-owned car from Aventro Motors, you're not just buying a car, you're investing in peace of mind. Each Aventro Certified Pre-Owned vehicle undergoes an exhaustive 380+ Check Points Inspection by our trained experts, ensuring you receive the best in safety, reliability, and comfort.
+--- c2
+Path: Aventro Motors Pvt. Ltd. > Buy with Confidence
+Text: Find your dream pre-owned Aventro model — hatchback, sedan, SUV, electric, hybrid & more — with nationwide service support at over 20+ major cities.
+--- c3
+Path: Aventro Motors Pvt. Ltd. > Aventro 380+ Checkpoints: The Gold Standard in Assurance > 4. Exterior & Interior Body (70+ Checks)
+Text: - Paint and body surface integrity
+- Bumper, bonnet, roof, door panels
+- Grade of scratch/ dent (if any)
+- Side mirrors, door locks, wiper operation
+- Alloy wheels, tyre tread, spare tyre, jack
+- Windshield, window glasses, water ingress
+--- c4
+Path: Adjusting the Seat Positions in Aventro Motors Vehicles
+Text: Drive safe, drive smart with Aventro!
+--- c5
+Path: Best Ways to Use Your Car AC in All Seasons
+Text: For Aventro Motors Car Owners
+--- c6
+Path: Aventro Motors Pvt. Ltd. > Buy with Confidence > Contact Us
+Text: Aventro Motors Pvt. Ltd.
+Aventro Tower, Sector 18, Gurugram, Haryana 122018, India
+📞 +91 124 1234567
+✉️ info@aventromotors.com
+Aventro Certified Pre-Owned Cars — Inspected, Assured, Trusted.
+--- c7
+Path: Aventro Motors Pvt. Ltd. > Aventro 380+ Checkpoints: The Gold Standard in Assurance
+Text: All Aventro Certified Pre-Owned Cars go through a rigorous inspection and reconditioning process at our state-of-the-art service centers. Our checklist covers every detail, including:
+--- c8
+Path: Aventro Motors Pvt. Ltd. > All Aventro Certified Cars Come With:
+Text: - Comprehensive Multi-Point Inspection Report
+- 6-12 Months Warranty (options available)
+- 72-Point Refurbishment (minimum standard)
+- 100% Genuine Parts Guaranteed
+- Verified Service History
+- Hassle-Free Transfer and Documentation
+- Roadside Assistance Options
+- Finance & Insurance Assistance
+- Exclusive deals on Custom Accessories
+--- c9
+Path: Aventro Motors Pvt. Ltd. > Buy with Confidence
+Text: Visit our website or nearest Aventro dealership for current certified pre-owned inventory and ongoing offers.
+

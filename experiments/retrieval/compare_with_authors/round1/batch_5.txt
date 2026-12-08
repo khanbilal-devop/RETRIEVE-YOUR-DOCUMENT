@@ -1,0 +1,1468 @@
+JUDGE BATCH 5: 22 questions
+
+======================================================================
+QUESTION q0635: Why are Traction Control systems important for vehicle safety?
+EXPECTED PASSAGES:
+  [P1] - **Improved Safety:** Helps maintain control during acceleration on wet, icy, or loose surfaces.
+- **Reduced Wheel Spin:** Minimizes tire wear and prevents excessive wheel spin.
+- **Enhanced Stability:** Works in tandem with ABS and ESC for overall vehicle stability.
+CHUNKS TO JUDGE (10):
+--- c1
+Path: Traction Control > Frequently Asked Questions > Does traction control replace winter tires?
+Text: No, traction control assists traction, but does not substitute proper tire selection for icy or snowy conditions.
+--- c2
+Path: Traction Control > When Does Traction Control Activate?
+Text: - Accelerating quickly on wet, icy, sandy, or gravelly surfaces.
+- When one or more wheels begin to slip or lose contact with the road.
+- During sharp turns, especially in low-traction conditions.
+--- c3
+Path: What is ABS (Anti-lock Braking System) and How Does It Work? > Conclusion
+Text: Anti-lock Braking System (ABS) is a critical automotive safety technology that saves lives by helping drivers maintain control of their vehicles in emergency situations. By understanding how ABS works, drivers can maximize its benefits and contribute to safer roads.
+--- c4
+Path: Traction Control > Key Components
+Text: - Wheel Speed Sensors: Monitor the rotational speed of each wheel.
+- ECU (Electronic Control Unit): Processes sensor data and manages interventions.
+- Braking Mechanism: Engages individual brakes as needed.
+- Throttle Control (in advanced systems): Modulates engine power.
+--- c5
+Path: Traction Control > How Does Traction Control Work?
+Text: Traction control systems are usually integrated with a car's anti-lock braking system (ABS) and electronic stability control (ESC). The basic operation involves:
+1. Sensors detect when a wheel is spinning faster than others (indicating loss of traction).
+2. Electronic Control Unit (ECU) receives data from sensors and determines the appropriate intervention.
+3. Intervention:
+  - Braking: The system applies brakes to the slipping wheel(s).
+  - Engine Control: The ECU may reduce engine power or throttle input to minimize wheel spin.
+--- c6
+Path: Traction Control > Benefits of Traction Control
+Text: - Improved Safety: Helps maintain control during acceleration on wet, icy, or loose surfaces.
+- Reduced Wheel Spin: Minimizes tire wear and prevents excessive wheel spin.
+- Enhanced Stability: Works in tandem with ABS and ESC for overall vehicle stability.
+--- c7
+Path: Adjusting the Steering Wheel
+Text: Drive safely and comfortably!
+--- c8
+Path: Traction Control > Limitations of Traction Control
+Text: - Cannot increase tire traction: Only manages existing traction without creating more.
+- Limited usefulness on all surfaces: May not be as effective on extremely slippery or uneven terrains.
+- Not a substitute for safe driving practices: Drivers should still use caution in poor conditions.
+--- c9
+Path: Traction Control > Traction Control in Aventro Motors Cars
+Text: Most modern vehicles, including Aventro Motors models across Hatchback, Sedan, and SUV variants, are equipped with traction control as standard or optional, especially in ZX or higher trim levels. This is part of Aventro's commitment to vehicle safety and performance under varied driving conditions.
+--- c10
+Path: Traction Control > What is Traction Control?
+Text: Traction Control is a vehicle safety feature designed to prevent the loss of traction (grip) of the driven road wheels, which can occur during acceleration. By detecting when one or more wheels are slipping, the system automatically applies the brakes or reduces engine power to maintain optimal grip, especially on slippery surfaces.
+
+======================================================================
+QUESTION q0161: How does the branch coverage in North Kolkata differ from Central Kolkata?
+EXPECTED PASSAGES:
+  [P1] North Kolkata
+
+| Branch Address | IFSC Code | Contact Number |
+|------------------------------------------------------|----------------|--------------------|
+| 17A, APC Road, Manicktala, Kolkata 700009 | ZXIN0002001 | 033-2451 1201 |
+| 56/2, B.T. Road, Baranagar, Kolkata 700090 | ZXIN0002002 | 033-2565 4490 |
+| 12, Bidhan Sarani, Shyambazar, Kolkata 700004 | ZXIN0002003 | 033-2337 7210 |
+| 129, Raja Dinendra St, Belgachia, Kolkata 700037 | ZXIN0002004 | 033-2557 4043 |
+
+Central Kolkata
+
+| Branch Address | IFSC Code | Contact Number |
+|------------------------------------------------------|----------------|--------------------|
+| 15, Park Street, Kolkata 700016 | ZXIN0002401 | 033-2228 4571 |
+| 3, Chowringhee Road, Esplanade, Kolkata 700013 | ZXIN0002402 | 033-2217 3649 |
+| 35, Lenin Sarani, Dharmatala, Kolkata 700013 | ZXIN0002403 | 033-2252 3542 |
+CHUNKS TO JUDGE (8):
+--- c1
+Path: ZX Bank Branches in Kolkata > Central Kolkata
+Text: - Branch Address: 15, Park Street, Kolkata 700016 | IFSC Code: ZXIN0002401 | Contact Number: 033-2228 4571
+- Branch Address: 3, Chowringhee Road, Esplanade, Kolkata 700013 | IFSC Code: ZXIN0002402 | Contact Number: 033-2217 3649
+- Branch Address: 35, Lenin Sarani, Dharmatala, Kolkata 700013 | IFSC Code: ZXIN0002403 | Contact Number: 033-2252 3542
+--- c2
+Path: ZX Bank Branches in Kolkata > West Kolkata
+Text: - Branch Address: 6/2, Sarat Bose Road, Behala, Kolkata 700034 | IFSC Code: ZXIN0002301 | Contact Number: 033-2468 5924
+- Branch Address: 43, Andul Road, Howrah Maidan, Howrah 711102 | IFSC Code: ZXIN0002302 | Contact Number: 033-2641 7882
+- Branch Address: 112, James Long Sarani, Barisha, Kolkata 700008 | IFSC Code: ZXIN0002303 | Contact Number: 033-2407 3813
+--- c3
+Path: ZX Bank ATM Locations at Major Shopping Malls > Kolkata – West Bengal
+Text: - South City Mall
+  - Address: 375 Prince Anwar Shah Road, South City Complex, Kolkata, West Bengal 700068
+- Quest Mall
+  - Address: 33 Syed Amir Ali Ave, Ballygunge, Kolkata, West Bengal 700017
+- City Centre Salt Lake
+  - Address: DC Block, Sector 1, Salt Lake City, Kolkata, West Bengal 700064
+--- c4
+Path: ZX Bank Branches in Kolkata
+Text: Kolkata, the cultural and financial hub of Eastern India, enjoys robust banking infrastructure supported by ZX Bank’s expanding network. To serve the diverse needs of individuals and businesses, ZX Bank has strategically distributed its branches across the city’s major regions—North, South, East, West, and Central Kolkata. This facilitates convenient access to retail, digital, and corporate banking services for residents, business owners, and visitors throughout the metropolitan area.
+--- c5
+Path: ZX Bank Branches in Kolkata > North Kolkata
+Text: - Branch Address: 17A, APC Road, Manicktala, Kolkata 700009 | IFSC Code: ZXIN0002001 | Contact Number: 033-2451 1201
+- Branch Address: 56/2, B.T. Road, Baranagar, Kolkata 700090 | IFSC Code: ZXIN0002002 | Contact Number: 033-2565 4490
+- Branch Address: 12, Bidhan Sarani, Shyambazar, Kolkata 700004 | IFSC Code: ZXIN0002003 | Contact Number: 033-2337 7210
+- Branch Address: 129, Raja Dinendra St, Belgachia, Kolkata 700037 | IFSC Code: ZXIN0002004 | Contact Number: 033-2557 4043
+--- c6
+Path: ZX Bank Branches in Kolkata > East Kolkata
+Text: - Branch Address: 88, Salt Lake, Sector II, Kolkata 700091 | IFSC Code: ZXIN0002201 | Contact Number: 033-2358 4463
+- Branch Address: 50, EM Bypass, Anandapur, Kolkata 700107 | IFSC Code: ZXIN0002202 | Contact Number: 033-2443 9805
+- Branch Address: 12, VIP Road, Kestopur, Kolkata 700102 | IFSC Code: ZXIN0002203 | Contact Number: 033-2574 0025
+--- c7
+Path: Servicing Details
+Text: - Service Center Location: Bengaluru – Koramangala | Coverage Area: Karnataka | Contact Number: 080-4633-1278 | Service Types: Smartphones, Tablets, Audio | Average Turnaround Time: 3-5 business days | Walk-in Availability: Yes | Home Pickup Support: Yes | Language Support: English, Kannada
+- Service Center Location: Mumbai – Andheri East | Coverage Area: Maharashtra | Contact Number: 022-4947-2302 | Service Types: Smartphones, Accessories | Average Turnaround Time: 2-4 business days | Walk-in Availability: Yes | Home Pickup Support: Yes | Language Support: English, Marathi
+- Service Center Location: Delhi – Karol Bagh | Coverage Area: NCR, Haryana, UP | Contact Number: 011-2391-8830 | Service Types: All Categories | Average Turnaround Time: 3-7 business days | Walk-in Availability: Yes | Home Pickup Support: Yes | Language Support: English, Hindi
+- Service Center Location: Hyderabad – Banjara Hills | Coverage Area: Telangana, Andhra | Contact Number: 040-3571-9940 | Service Types: Smartwatches, Tablets | Average Turnaround Time: 2-3 business days | Walk-in Availability: Yes | Home Pickup Support: Yes | Language Support: English, Telugu
+- Service Center Location: Chennai – T.Nagar | Coverage Area: Tamil Nadu | Contact Number: 044-4017-7725 | Service Types: Smartphones, Audio | Average Turnaround Time: 3-5 business days | Walk-in Availability: Yes | Home Pickup Support: Yes | Language Support: English, Tamil
+- Service Center Location: Kolkata – Salt Lake | Coverage Area: West Bengal, Odisha | Contact Number: 033-6814-7699 | Service Types: All Categories | Average Turnaround Time: 3-6 business days | Walk-in Availability: Yes | Home Pickup Support: Yes | Language Support: English, Bengali
+- Service Center Location: Pune – Shivajinagar | Coverage Area: Maharashtra | Contact Number: 020-6170-4433 | Service Types: Smartwatches, Tablets | Average Turnaround Time: 2-4 business days | Walk-in Availability: Yes | Home Pickup Support: Yes | Language Support: English, Marathi
+- Service Center Location: Jaipur – C-Scheme | Coverage Area: Rajasthan | Contact Number: 0141-7156-950 | Service Types: Smartphones, Audio | Average Turnaround Time: 3-5 business days | Walk-in Availability: Yes | Home Pickup Support: Yes | Language Support: English, Hindi
+- Service Center Location: Ahmedabad – Navrangpura | Coverage Area: Gujarat | Contact Number: 079-4891-8452 | Service Types: Tablets, Audio, Accessories | Average Turnaround Time: 2-4 business days | Walk-in Availability: Yes | Home Pickup Support: Yes | Language Support: English, Gujarati
+- Service Center Location: Kochi – MG Road | Coverage Area: Kerala | Contact Number: 0484-409-2216 | Service Types: Smartphones, Accessories | Average Turnaround Time: 2-5 business days | Walk-in Availability: Yes | Home Pickup Support: Yes | Language Support: English, Malayalam
+--- c8
+Path: ZX Bank Branches in Kolkata > South Kolkata
+Text: - Branch Address: 3/4, Gariahat Road, Ballygunge, Kolkata 700019 | IFSC Code: ZXIN0002101 | Contact Number: 033-2460 0150
+- Branch Address: 184, Rashbehari Ave, Tollygunge, Kolkata 700033 | IFSC Code: ZXIN0002102 | Contact Number: 033-2414 6075
+- Branch Address: 78, Prince Anwar Shah Rd, Jadavpur, Kolkata 700045 | IFSC Code: ZXIN0002103 | Contact Number: 033-2413 8192
+- Branch Address: 33, NSC Bose Road, Netaji Nagar, Kolkata 700040 | IFSC Code: ZXIN0002104 | Contact Number: 033-2425 8041
+
+======================================================================
+QUESTION q0059: Why does ZX Bank offer special schemes for women-led agri ventures?
+EXPECTED PASSAGES:
+  [P1] ZX Bank provides an extra 1% interest rate discount for women-led agri ventures. This initiative aims to promote inclusivity and empower women farmers by making financial resources more accessible, thereby supporting women-led agricultural activities and rural development.
+CHUNKS TO JUDGE (9):
+--- c1
+Path: ZX Bank – Business Loans > Why Choose ZX Bank for Business Loans?
+Text: - Pan-South Asia Presence: Access loan solutions in India, Sri Lanka, Bangladesh, Bhutan, and Nepal.
+- Fast Approvals: Streamlined e-KYC and digital application process.
+- Customized Solutions: Products tailored for SMEs, corporates, exporters, and women-led businesses.
+- Flexible Repayment: Options designed to match your cash flow cycles.
+- Digital Banking: Manage your loan through the ZX Bank Asia app or NetBanking.
+--- c2
+Path: ZX Bank Agriculture Loan > ZX Bank Supporting Rural Dreams
+Text: - Partnering with local agri-input suppliers and markets for seamless credit
+- Exclusive SMS alerts, agri-weather tips, and crop advisory with every loan
+--- c3
+Path: ZX Bank – Business Loans > Empower Your Business With ZX Bank
+Text: From startups to established corporates, ZX Bank is your partner for responsible, rapid, and robust business financing across India, Sri Lanka, Bangladesh, Bhutan, and Nepal.
+Ready to grow? Apply Now (https://www.zxbank.asia/business)
+--- c4
+Path: ZX Bank Agriculture Loan
+Text: ZX Bank offers specialized Agriculture Loans to empower farmers and agribusinesses across South Asia. Designed to support crop production, equipment purchase, irrigation solutions, dairy, and allied activities, our Agriculture Loan aims to fuel rural prosperity with flexible terms and low interest rates.
+--- c5
+Path: ZX Bank Ltd. — Awards & Recognitions > 5. Best Women’s Banking Initiative – South Asia (2023)
+Text: Awarded by: Women in Banking & Finance Network
+Highlight: Recognized for specialized micro-loan programs and financial empowerment projects for women-led enterprises.
+--- c6
+Path: ZX Bank Agriculture Loan
+Text: Apply today and let ZX Bank help you grow!
+Learn More & Apply Online (https://www.zxbank.asia/agri-loans)
+--- c7
+Path: ZX Bank Ltd. > CSR & ESG Focus
+Text: - Green Finance Projects
+  - Partnering with Bhutan hydropower & Nepal solar ventures
+- Financial Literacy Campaigns
+  - Grassroots programs in rural India & Bangladesh
+- Women Empowerment Loans
+  - Micro-loans for women-led businesses across South Asia
+ZX Bank – Shaping tomorrow’s banking across South Asia 🌏
+--- c8
+Path: ZX Bank Agriculture Loan > Key Features
+Text: - Flexible Loan Amounts: From ₹25,000 up to ₹50 lakhs (or local equivalent)
+- Attractive Interest Rates: Competitive and affordable for farmers
+- Flexible Repayment: Seasonal EMI or bullet repayment options
+- Quick Disbursement: Fast-tracked application & approval process
+- No Prepayment Penalty: Repay early at no additional cost
+- Collateral Options: Available as secured or partially secured loans
+- Special Women Farmer Schemes: Extra 1% interest rate discount for women-led agri ventures
+--- c9
+Path: ZX Bank – Business Loans
+Text: ZX Bank supports entrepreneurs, small businesses, and corporates across South Asia with a comprehensive suite of Business Loans designed for growth, innovation, and resilience.
+
+======================================================================
+QUESTION q0361: Is there a dedicated research center for digital humanities at Cendara University?
+EXPECTED PASSAGES:
+  [P1] Santoro Digital Humanities Lab
+Founded: 2016 
+Director: Dr. Elliott Voss 
+Purpose: Integration of digital tools and computational analysis into humanities research. Highlights include projects like Mapping Lost Languages and Interactive Digital Oral Histories.
+CHUNKS TO JUDGE (12):
+--- c1
+Path: Cendara University Research Overview
+Text: Cendara University is recognized for its dynamic research environment, promoting innovation, collaboration, and societal impact across diverse fields. The university maintains a portfolio of vibrant research centers, robust funding partnerships, prolific faculty scholarship, and a tradition of distinguished achievements.
+--- c2
+Path: Cendara University Research Overview > Research Funding Sources > Private Foundations & Industry
+Text: - Mellon Foundation: Digital humanities innovation ($1.8M)
+- Gardner Health Trust: Biomedical device research ($2.4M)
+- Lanton Pharmaceuticals, Inc.: Joint neuropharmacology research agreements ($3.2M)
+- EcoPower Solutions: Industry partnership for campus microgrid testbed ($1.1M)
+--- c3
+Path: Cendara University > Graduate Program — M.Sc./Ph.D. in Computer Science > Graduate Electives > CS580: Special Topics in Computer Science
+Text: - Description:
+  - Rotating advanced topics across emerging areas such as quantum computing, advanced machine learning, or ethical AI.
+- Prerequisites: As announced per topic
+- Credit Hours: 3
+--- c4
+Path: Cendara University Student Handbook > Campus Overview
+Text: Cendara University is located in the thriving city of Larkspur, blending urban energy with the serenity of a landscaped, modern campus. Founded in 1927, Cendara is home to over 8,000 undergraduate and graduate students. Our campus includes:
+- Arches Academic Complex: Home to the Faculty of Sciences and lecture halls.
+- Silverleaf Library: Centrally located with extensive study spaces and digital resources.
+- Aspen Residence Hall: A state-of-the-art dormitory for first-year students.
+- Willows Student Center: Hub for student organizations and recreational activities.
+- Cendara Athletics Pavilion: Fitness center, swimming pool, and courts.
+--- c5
+Path: Cendara University > Graduate Courses (M.A./Ph.D. in History) > HIST 545: Digital History and Public Engagement
+Text: Credit Hours: 3
+Description:
+This course introduces digital tools for historical research and public presentation, including GIS mapping, digital exhibition design, and social media outreach. Students develop and present collaborative digital projects.
+Prerequisites: HIST 511
+--- c6
+Path: Cendara University Placement Report > Specialized and International Placements
+Text: - International Placements: Graduates have joined firms in Canada, Germany, Singapore, and the UK, including Intelus AG (Berlin), NovaDesign (Singapore), and Cedarwell Analytics (Toronto).
+- Startups & Entrepreneurship: Cendara LaunchPad supported 14 new ventures among the graduating batch, spanning EdTech, HealthTech, and Green Energy.
+- Fellowships: Recent recipients of the Fulbright and Rhodes scholarships among graduating humanities majors.
+--- c7
+Path: Cendara University Research Overview
+Text: Cendara University’s research enterprise is propelled by a culture of curiosity, diversity, and community-focused innovation. As it continues to expand its research footprint, the university remains steadfast in its goal: translating knowledge into real-world impact for the 21st century and beyond.
+--- c8
+Path: Cendara University Co-Curricular and Extra-Curricular Activities > Student Clubs and Organizations > 7. Women in Technology Society
+Text: - President: Simran Narang (simran.narang@cendara.edu)
+- Faculty Advisor: Dr. Gillian Wright
+- Founded: 2017
+- Description: Focused on empowering women in STEM fields by offering mentorship programs, guest speaker series, and career networking events.
+- Signature Program: “CodeHer” coding bootcamp for high school girls.
+--- c9
+Path: Cendara University Research Overview > Major Research Centers > Center for Interdisciplinary Innovation (CII)
+Text: Established: 2023
+Director: Dr. Lucia Benton
+Mission: Fostering entrepreneurship and cross-disciplinary solutions to challenges such as climate change, urban development, and digital transformation.
+Current Projects:
+- Urban Resilience Initiative (collaborative project with the City of Riverdale)
+- Adaptive Learning Technologies in Higher Education
+- Community-Based Clean Water Solutions
+--- c10
+Path: Cendara University Research Overview > Major Research Centers > Santoro Digital Humanities Lab
+Text: Founded: 2016
+Director: Dr. Elliott Voss
+Purpose: Integration of digital tools and computational analysis into humanities research
+Highlights:
+- Mapping Lost Languages Project (funded by Mellon Foundation)
+- Interactive Digital Oral Histories initiative
+- Curation of Virtual Reality Literature Exhibits
+--- c11
+Path: Cendara University Student Handbook > Student Resources > Technology Support
+Text: - IT Help Desk: helpdesk@cendara.edu, (473) 555-0197
+- Services:
+  - Free campus Wi-Fi (use login: studentID@cendara.edu)
+  - Computer labs in Academic Complex and Library
+  - Software downloads (Microsoft 365, Matlab, Adobe Creative Suite)
+  - 24/7 emergency tech support
+--- c12
+Path: Cendara University Employee Handbook > Company Culture
+Text: Thank you for being a part of Cendara University’s vibrant academic community!
+
+======================================================================
+QUESTION q0013: What are the different ways to apply for a cheque book at ZX Bank?
+EXPECTED PASSAGES:
+  [P1] Applying for a cheque book from ZX Bank is simple and can be done through multiple convenient channels: Mobile App, NetBanking, At Branch, ZX Bank ATM, and Customer Care. 
+1. **Mobile App:** Log in, navigate to Services, tap Cheque Book Request, select account, confirm details, and submit.
+2. **NetBanking:** Log in, go to Services > Cheque Book Request, select account, verify address, and submit.
+3. **At Branch:** Visit branch, fill out form, submit with ID, collect receipt.
+4. **ATM:** Insert card, enter PIN, go to Services, select account, confirm request.
+5. **Customer Care:** Call helpline, verify details, place request, note reference number.
+CHUNKS TO JUDGE (6):
+--- c1
+Path: How to Apply for a Cheque Book at ZX Bank > 2. Through NetBanking
+Text: 1. Log in to ZX Bank NetBanking (https://www.zxbank.asia).
+2. Go to Services > Cheque Book Request.
+3. Select your account and number of leaves required.
+4. Verify your address and submit the request.
+5. Track status online under Request History.
+--- c2
+Path: How to Apply for a Cheque Book at ZX Bank > 4. Via ZX Bank ATM
+Text: 1. Insert your ZX Bank debit card and enter your PIN.
+2. Go to Services > Cheque Book Request.
+3. Select account and number of leaves.
+4. Confirm the request to complete the process.
+--- c3
+Path: How to Apply for a Cheque Book at ZX Bank > 1. Via ZX Bank Mobile App
+Text: 1. Login: Open the ZX Bank Asia app and log in using your credentials or biometric authentication.
+2. Navigate: Go to Services or Request Services on the home menu.
+3. Select: Tap on Cheque Book Request.
+4. Choose Account: Select the account for which you need the cheque book.
+5. Confirm Details: Enter delivery address (if different from registered address).
+6. Submit: Review and submit your request.
+  - You’ll receive a confirmation SMS/email with the estimated delivery time.
+--- c4
+Path: ZX Bank Asia Mobile App Guide > 6. Other Popular Services
+Text: - Request Cheque Book: Accounts → Services → Request Cheque Book
+- Update Contact Details: Profile → Edit → Authenticate with OTP
+- Mini Statements: Account → View Mini Statement
+- Locate Branch/ATM: Find ZX Bank locations in all supported countries
+- Notifications: Get real-time alerts for all transactions and offers
+--- c5
+Path: How to Apply for a Cheque Book at ZX Bank
+Text: Applying for a cheque book from ZX Bank is simple and can be done through multiple convenient channels. Follow the steps below to request your new cheque book.
+--- c6
+Path: How to Apply for a Cheque Book at ZX Bank > 3. At Branch
+Text: 1. Visit your nearest ZX Bank branch.
+2. Fill out the Cheque Book Request Form at the counter.
+3. Submit it to the bank officer along with valid ID, if required.
+4. Collect acknowledgment receipt with expected dispatch date.
+
+======================================================================
+QUESTION q0667: How do I use the hands-free option to open the boot?
+EXPECTED PASSAGES:
+  [P1] With the key fob in your possession, stand behind the boot and make a gentle kicking motion under the center of the rear bumper (sensor area). Wait for a few seconds; the boot will unlatch automatically. Lift to open.
+CHUNKS TO JUDGE (5):
+--- c1
+Path: Opening and Closing the Boot > Opening the Boot > 2. Remote Key Fob
+Text: - Press and hold the boot release button on your vehicle’s remote key fob.
+- The boot will unlock and, on some models, may open slightly for you to lift.
+--- c2
+Path: Opening and Closing the Boot > Opening the Boot > 1. Manual Release (Lever/Button)
+Text: - Locate the boot release lever or button inside the vehicle.
+  - Usually found near the driver’s seat or on the driver’s side door panel.
+- Pull the lever or press the button.
+  - You’ll hear a click indicating the boot is unlocked.
+- Go to the rear of the vehicle and lift the boot lid upwards to open.
+--- c3
+Path: Opening and Closing the Boot > Opening the Boot > 3. Exterior Button or Handle
+Text: - With the vehicle unlocked, press the soft-touch button or lift the handle located just above the number plate or under the boot lid.
+- Lift the boot gently to open.
+--- c4
+Path: Opening and Closing the Boot > Opening the Boot > 4. Hands-Free Option (If Equipped)
+Text: - With the key fob in your possession, stand behind the boot and make a gentle kicking motion under the center of the rear bumper (sensor area).
+- Wait for a few seconds; the boot will unlatch automatically. Lift to open.
+--- c5
+Path: Opening and Closing the Boot > Closing the Boot > 1. Manual Closing
+Text: - Grip the inner handle or any designated area on the inside of the boot lid.
+- Pull the boot lid down smoothly and press gently until you hear it latch.
+
+======================================================================
+QUESTION q0535: Does the fuel knob release lever in Aventro cars come with a fuel pump icon?
+EXPECTED PASSAGES:
+  [P1] The fuel knob release lever is typically found with a **fuel pump icon**.
+  [P2] The presence of a fuel pump icon helps users easily identify the lever.
+CHUNKS TO JUDGE (10):
+--- c1
+Path: Aventro Motors Pvt. Ltd. > Company Overview
+Text: Aventro Motors Pvt. Ltd. is one of India's rapidly growing automobile manufacturers, renowned for its innovation in both conventional and alternative powertrain technologies. The company offers a comprehensive lineup of passenger cars that includes petrol, diesel, electric, and hybrid variants.
+--- c2
+Path: How to Open the Door When the Car Key Remote Battery is Dead > Step-by-Step Instructions > 1. Locate the Physical Key
+Text: - Most Aventro car key fobs have a hidden physical key.
+- Look for a release button or switch on your remote.
+- Slide or press the release to pull out the mechanical key from the remote.
+--- c3
+Path: How to Open the Fuel Knob in Aventro Cars
+Text: Opening the fuel knob (fuel cap) on your Aventro vehicle is a simple process. Follow these steps to ensure safe and easy access when you need to refuel:
+--- c4
+Path: How to Open the Fuel Knob in Aventro Cars > Steps to Open the Fuel Knob
+Text: 1. Park & Switch Off the Engine
+  - Ensure your car is completely stopped and the engine is turned off.
+  - Engage the parking brake for safety.
+2. Locate the Fuel Knob Release Lever
+  - The fuel knob release lever is typically found:
+    - On the driver’s side floor, near the seat or door.
+    - In some models, it may be on the dashboard or central console.
+3. Pull the Release Lever
+  - Pull up or push the lever labelled with a fuel pump icon.
+  - You may hear a click indicating the fuel lid has been released.
+4. Exit the Car
+  - Step out of the vehicle and go to the side where the fuel lid (fuel door) is located.
+5. Open the Fuel Lid
+  - Gently open the fuel lid.
+  - You’ll now see the fuel knob (fuel cap).
+6. Turn and Remove the Fuel Knob
+  - Twist the fuel knob (cap) anti-clockwise to unscrew it.
+  - Remove the cap and place it in a secure slot (usually on the lid itself or hold it carefully).
+7. Refuel Safely
+  - Proceed with refueling as needed.
+8. After Refueling
+  - Screw the fuel knob (cap) back on clockwise until you hear a click (to ensure it’s sealed).
+  - Close the fuel lid securely.
+--- c5
+Path: Aventro Motors Pvt. Ltd. > Popular Features
+Text: - 470L Boot Space
+- LED headlamps & tail lamps
+- Alloy wheels (from X)
+- Keyless entry and push-button start
+- Rear AC vents
+- Multiple airbags (Front, Side)
+- Tyre Pressure Monitoring System (ZX)
+- Wireless charging (ZX)
+--- c6
+Path: Aventro Motors: How to Change a Tyre
+Text: Drive safe with Aventro Motors!
+--- c7
+Path: How to Open the Hood of an Aventro Vehicle > Steps to Open the Hood
+Text: 1. Park the Car Safely
+  - Ensure your car is parked on a level surface.
+  - Turn off the engine and engage the parking brake.
+2. Locate the Hood Release Lever
+  - The hood release lever is usually located under the dashboard, to the right or left of the driver’s seat (near the footwell).
+  - Look for a lever with a hood icon (it may show a car with an open hood).
+3. Pull the Hood Release Lever
+  - Pull the lever firmly. You should hear a slight click as the hood pops up a little.
+4. Move to the Front of the Car
+  - Go to the front of the vehicle.
+  - The hood will now be slightly raised.
+5. Find the Secondary Latch
+  - Slide your hand under the center front edge of the hood.
+  - Feel for the secondary latch (usually a small lever or tab).
+  - Push or slide the latch to one side to release the hood completely.
+6. Lift the Hood
+  - Lift the hood open.
+  - (Some models may have hydraulic struts; if not, locate the prop rod and secure the hood in the open position.)
+7. Secure the Hood
+  - If your model uses a prop rod:
+    - Find the prop rod and insert it into the designated slot on the underside of the hood.
+  - For hoods with hydraulic struts, the hood will stay open automatically.
+--- c8
+Path: How to Start Your Aventro Car > A. Petrol & Diesel Models > With Push-Button Start
+Text: 1. Ensure Key Fob is Inside the Car:
+  - The key fob should be in your pocket or bag within the vehicle.
+2. Press the Start/Stop Button:
+  - Press and hold the brake pedal.
+  - Press the "Start/Stop" button. The engine will start.
+--- c9
+Path: Best Ways to Use Your Car AC in All Seasons
+Text: For Aventro Motors Car Owners
+--- c10
+Path: How to Open the Fuel Knob in Aventro Cars > Additional Tips
+Text: - If the Fuel Lid Doesn’t Open: Ensure the car is unlocked; some models require all doors to be unlocked before the lever works.
+- Never Force the Cap: If the knob is stuck, double-check that the release mechanism is fully engaged.
+- Electric & Hybrid Models: Always check specific instructions in the owner's manual for high-voltage safety precautions.
+Note: If you have difficulty finding the lever or opening the cap, refer to your car’s owner's manual or contact your nearest Aventro Service Center.
+
+======================================================================
+QUESTION q0622: Why is it essential to consult Aventro Service Centers before installing third-party accessories?
+EXPECTED PASSAGES:
+  [P1] Consult Aventro Authorized Service: Get their approval for high-voltage or safety-critical electrical changes (e.g., battery packs, infotainment systems).
+  [P2] Consulting authorized services helps ensure compatibility and safety, preventing issues like voided warranties or interference with factory safety features.
+CHUNKS TO JUDGE (7):
+--- c1
+Path: Do's and Don'ts About 3rd Party Accessories & Electrical Accessories for Your Car > Do’s > 1. Do Research Thoroughly
+Text: - Always check the compatibility of the accessory with your specific Aventro model and variant.
+- Look for genuine reviews and ratings from other users and professionals.
+--- c2
+Path: Do's and Don'ts About 3rd Party Accessories & Electrical Accessories for Your Car > Don’ts > 1. Don’t Compromise Vehicle Warranty
+Text: - Installing uncertified or incompatible accessories can void your company warranty—consult Aventro first!
+- Never bypass or disable factory safety features (like airbags, sensors, anti-theft systems).
+--- c3
+Path: Do's and Don'ts About 3rd Party Accessories & Electrical Accessories for Your Car > Do’s > 3. Do Consult Aventro Authorized Service
+Text: - Before installation, consult your nearest Aventro Service Center or authorized dealer for advice.
+- Get their approval for high-voltage or safety-critical electrical changes (e.g., battery packs, infotainment systems).
+--- c4
+Path: When to Seek Professional Help
+Text: Visit your nearest Aventro Service Center for expert AC service and diagnostics.
+--- c5
+Path: Do's and Don'ts About 3rd Party Accessories & Electrical Accessories for Your Car
+Text: Always prioritize safety, reliability, and warranty protection when considering third-party accessories for your vehicle. For any doubts, reach out to your nearest Aventro Service Center.
+--- c6
+Path: Do's and Don'ts About 3rd Party Accessories & Electrical Accessories for Your Car > Do’s > 4. Do Verify Warranty Implications
+Text: - Ask specifically about warranty impact: certified installations at Aventro Service Centers are less likely to void your warranty.
+--- c7
+Path: Do's and Don'ts About 3rd Party Accessories & Electrical Accessories for Your Car
+Text: When it comes to enhancing your Aventro vehicle with aftermarket or third-party accessories, especially electrical ones, it’s critical to protect your investment, warranty, and safety. Here’s a comprehensive guide outlining the essential do’s and don’ts.
+
+======================================================================
+QUESTION q0878: Does the Velvera One Ultra support reverse wireless charging?
+EXPECTED PASSAGES:
+  [P1] The Velvera One Ultra supports reverse wireless charging at 15W. It also includes 50W fast wireless charging (Qi 2.0 certified) and 65W Velvera HyperCharge for wired charging, which can charge the phone from 0–100% in approximately 36 minutes.
+CHUNKS TO JUDGE (9):
+--- c1
+Path: Velvera One Ultra — Product Specifications > Battery & Charging
+Text: - Battery Capacity: 5400mAh high-density Li-Po
+- Wired Charging: 65W Velvera HyperCharge (USB-C PD 3.1)
+- Wireless Charging: 50W Fast Wireless (Qi 2.0 certified)
+- Reverse Wireless Charging: 15W
+- Charging Time: 0–100% in ~36 minutes (wired)
+--- c2
+Path: Velvera One Ultra — Product Specifications > Special Features
+Text: - Adaptive 144Hz LTPO display with HDR10+ and 1800 nits brightness
+- Quad-lens camera system with 100x digital zoom & 8K HDR+ recording
+- Corning Gorilla Glass Victus 2 on both sides for elite durability
+- Aerospace-grade frame with IP68 + IP69K + MIL-STD-810H rating
+- Flagship-tier storage and memory (up to 2TB / 20GB RAM)
+- Reverse wireless charging and 50W wireless fast charge
+- AI-first design with local, privacy-respecting intelligence
+- USB 4.0 port with display out and ultra-fast data transfer
+- Long-term software commitment (4+5 years)
+--- c3
+Path: Velvera Charging Solutions — Usage Guide > Velvera SuperSafe Battery
+Text: - Intended Use: Portable charging for Velvera phones with MagSafe alignment and pass-through charging.
+- Setup Overview: Snap battery firmly to phone rear; MagSafe aligns automatically. Press power button to begin wireless charging or connect USB-C for wired charging.
+- Safety Instructions: Do not expose to extreme temperatures. Avoid contact with water. Use monitored charging stations when traveling.
+- Common Issues & Solutions:
+  - No wireless charging: Realign to MagSafe area and ensure battery is charged.
+  - Won’t turn on: Recharge via USB-C for at least 30 minutes.
+- Maintenance & Care: Store at 50% charge if unused long-term. Wipe with microfiber cloth.
+- FAQ:
+  - Q: Can I see the remaining battery?
+    - A: Yes, check the LED indicators on the side.
+  - Q: Will it charge other phones?
+    - A: Yes, if they support Qi. MagSafe alignment is exclusive to Velvera One Series.
+--- c4
+Path: Velvera Smartphone Usage Guide > Charging and Battery Care
+Text: - Fast Charging: Use the included 65W charger (One series and up) or the provided adapter for your model. Some models support up to 50W wireless charging.
+- Battery Tips: For longer lifespan, avoid letting the battery drop below 10% or charging constantly to 100%.
+- Power Saving: Enable battery saver mode in VelveraOS settings.
+--- c5
+Path: Velvera Charging Solutions — Usage Guide > Velvera 65W GaN Charger
+Text: - Intended Use: Fast charging for all Velvera devices and compatible ultrabooks, phones, and tablets.
+- Setup Overview: Plug into wall outlet (100–240V). Select cable type (USB-C for 65W, USB-A for legacy devices). Connect to device for optimal charging speed.
+- Safety Instructions: Use only in dry environments; do not cover during use. For best safety, avoid overloading outlets or adapters.
+- Common Issues & Solutions:
+  - Device not charging: Try a different cable/port, ensure charger is securely plugged in.
+  - Overheating: Unplug and allow to cool down before reuse.
+- Maintenance & Care: Wipe with dry cloth, avoid moisture. Fold plug after use for portability.
+- FAQ:
+  - Q: Can I charge non-Velvera devices?
+    - A: Yes, if they support PD 3.0 or QC 4.0.
+  - Q: Can I use it during travel?
+    - A: Yes, it supports worldwide voltage.
+--- c6
+Path: Velvera Complete Product Catalog 2025 > Accessories & Add-ons > Charging Solutions
+Text: - Product: Velvera 65W GaN Charger | Compatibility: All Velvera Devices | Features: Fast Charging, Compact | Price (INR): ₹3,499 | Price (USD): $42
+- Product: Velvera 100W Desktop Hub | Compatibility: Laptops + Phones | Features: 4-Port, Wireless Pad | Price (INR): ₹7,999 | Price (USD): $96
+- Product: Velvera Wireless Dock | Compatibility: Phones + Watch + Buds | Features: 3-in-1 Charging Station | Price (INR): ₹8,999 | Price (USD): $109
+- Product: Velvera SuperSafe Battery | Compatibility: One Series | Features: 5000mAh, Magnetic Mount | Price (INR): ₹4,999 | Price (USD): $59
+--- c7
+Path: Velvera One Ultra — Product Specifications > Connectivity
+Text: - 5G Bands: Global (Sub-6GHz and mmWave) with SA/NSA
+- SIM Slots: Dual Nano-SIM + eSIM support
+- Wi-Fi: Wi-Fi 7 (802.11be, tri-band)
+- Bluetooth: v5.4 with LE Audio, aptX Lossless
+- USB: USB-C 4.0 (40Gbps, DisplayPort Alt Mode)
+- NFC: Yes (full payment support)
+- GPS: L1+L5 Dual-band GNSS (A-GPS, GLONASS, Galileo, QZSS, BeiDou)
+- UWB: Yes (Ultra-Wideband for spatial tracking & secure sharing)
+--- c8
+Path: Velvera One — Product Specifications > Battery & Charging
+Text: - Battery Capacity: 5000mAh (non-removable)
+- Wired Charging: 65W Fast Charging (0–100% in 38 minutes)
+- Wireless Charging: 50W Qi-compatible
+- Reverse Wireless Charging: 15W
+--- c9
+Path: Velvera One Pro — Product Specifications > Battery & Charging
+Text: - Battery Capacity: 5100mAh (non-removable)
+- Wired Charging: 65W Fast Charging (0–100% in ~35 minutes)
+- Wireless Charging: 50W Qi-compatible
+- Reverse Wireless Charging: 15W
+
+======================================================================
+QUESTION q0405: What are the prerequisites for the M.B.A. course MGMT 512: Executive Leadership?
+EXPECTED PASSAGES:
+  [P1] MGMT 512: Executive Leadership has the prerequisite of MGMT 501: Advanced Management Theory, which involves an in-depth analysis of classical and contemporary management theories.
+CHUNKS TO JUDGE (12):
+--- c1
+Path: Course Catalog 2024–2025 > Undergraduate Courses (B.B.A.) > MGMT 272: Strategic Management
+Text: - Credits: 3
+- Description:
+  - Integrative study of strategy formulation and implementation in business organizations. Covers environmental analysis, competitive advantage, and strategic decision-making.
+- Prerequisites: MGMT 101, MGMT 217
+--- c2
+Path: Course Catalog 2024–2025 > Graduate Courses (M.B.A.) > MGMT 524: Strategic Human Resources
+Text: - Credits: 3
+- Description:
+  - Focuses on aligning human resource strategies with organizational goals. Special emphasis on talent management, organizational development, and labor relations.
+- Prerequisites: MGMT 501
+--- c3
+Path: Course Catalog 2024–2025 > Graduate Courses (M.B.A.) > MGMT 501: Advanced Management Theory
+Text: - Credits: 3
+- Description:
+  - An in-depth analysis of classical and contemporary management theories, with a critical approach to their application in modern organizational settings.
+- Prerequisites: Graduate standing
+--- c4
+Path: Course Catalog 2024–2025 > Graduate Courses (M.B.A.) > MGMT 598: Special Topics in Management
+Text: - Credits: 1–3 (variable)
+- Description:
+  - Selected advanced topics in management offered on a rotating basis. Recent topics include sustainable business models, digital transformation, and agile organizations.
+- Prerequisites: As announced per offering
+--- c5
+Path: Cendara University Course Catalog > Graduate Courses > Master of Education (M.Ed.) in Curriculum & Instruction > EDCI 6207: Leadership in Curriculum & Instruction
+Text: - Description:
+  - Training in instructional leadership, including supervision, mentoring, and professional development for teachers.
+- Prerequisites: EDCI 5203
+- Credit Hours: 3
+--- c6
+Path: Course Catalog 2024–2025 > Undergraduate Courses (B.B.A.) > MGMT 112: Organizational Behavior
+Text: - Credits: 3
+- Description:
+  - Explores the psychological and sociological principles underlying individual and group behavior in organizations. Topics include motivation, leadership styles, team dynamics, and conflict resolution.
+- Prerequisites: MGMT 101
+--- c7
+Path: Course Catalog 2024–2025 > Graduate Courses (M.B.A.) > MGMT 599: Capstone Management Project
+Text: - Credits: 4
+- Description:
+  - Culminating project synthesizing knowledge from the MBA program. Students develop and present a comprehensive business case or strategic plan for a real or hypothetical organization.
+- Prerequisites: Completion of core MBA courses, departmental approval
+--- c8
+Path: Course Catalog 2024–2025 > Graduate Courses (M.B.A.) > MGMT 535: Project and Operations Management
+Text: - Credits: 3
+- Description:
+  - Applies advanced methods to project management, process improvement, lean operations, and supply chain integration.
+- Prerequisites: MGMT 501
+--- c9
+Path: Course Catalog 2024–2025 > Undergraduate Courses (B.B.A.) > MGMT 101: Principles of Management
+Text: - Credits: 3
+- Description:
+  - An introduction to the fundamentals of management, including planning, organizing, leading, and controlling within organizations. Emphasis is placed on the evolution of management thought, ethical frameworks, and decision-making processes.
+- Prerequisites: None
+--- c10
+Path: Course Catalog 2024–2025 > Graduate Courses (M.B.A.) > MGMT 512: Executive Leadership
+Text: - Credits: 3
+- Description:
+  - Examines leadership frameworks and practices at the executive level. Emphasizes strategic visioning, change management, and ethical leadership in global contexts.
+- Prerequisites: MGMT 501
+--- c11
+Path: Course Catalog 2024–2025 > Undergraduate Courses (B.B.A.) > MGMT 124: Business Communications
+Text: - Credits: 2
+- Description:
+  - Focuses on effective business writing, verbal communication, and presentation skills necessary for managerial success. Includes practical exercises and group projects.
+- Prerequisites: None
+--- c12
+Path: Course Catalog 2024–2025 > Graduate Courses (M.B.A.) > MGMT 558: Management Consulting Practicum
+Text: - Credits: 4
+- Description:
+  - Real-world consulting project with partner organizations. Students work in teams to analyze client issues, develop recommendations, and present solutions.
+- Prerequisites: MGMT 535, departmental approval
+
+======================================================================
+QUESTION q0567: How do I connect my smartwatch to my Aventro vehicle?
+EXPECTED PASSAGES:
+  [P1] Smartwatch connectivity allows you to interact with select vehicle functions directly from your smartwatch. Compatible smartwatches include Apple Watch, Android Wear OS Watches, and Samsung Galaxy Watches. 
+1. Download the Aventro Connect app from Google Play Store or Apple App Store.
+2. Create or log into your Aventro account.
+3. Pair your smartwatch with your smartphone via Bluetooth.
+4. On your watch, install the Aventro Connect app.
+5. Sign in with your Aventro account or grant permissions.
+6. On your smartphone’s Aventro Connect app, go to Settings > Device Connections > Add Smartwatch and follow instructions to link.
+CHUNKS TO JUDGE (10):
+--- c1
+Path: Aventro Motors Guide: Connecting Smartwatch Connectivity, Works with Alexa, and CarPlay > 2. Works with Alexa > Steps to Connect
+Text: 1. On your smartphone, open the Amazon Alexa app.
+2. Tap the menu and select Skills & Games.
+3. Search for Aventro Motors (Aventro Connect Skill).
+4. Tap Enable.
+5. Log in with your Aventro Connect account to link it.
+6. Grant requested permissions (vehicle control, location, etc.).
+--- c2
+Path: Aventro Motors Guide: Connecting Smartwatch Connectivity, Works with Alexa, and CarPlay
+Text: Welcome to your Aventro vehicle’s connected features guide! This document explains how to connect and use:
+- Smartwatch Connectivity
+- Works with Alexa
+- Apple CarPlay
+--- c3
+Path: Adjusting the Seat Positions in Aventro Motors Vehicles
+Text: Drive safe, drive smart with Aventro!
+--- c4
+Path: Aventro Motors Guide: Connecting Smartwatch Connectivity, Works with Alexa, and CarPlay > 3. Apple CarPlay > Steps to Connect > B. Wireless CarPlay (If Supported)
+Text: 1. Enable both Bluetooth and Wi-Fi on your iPhone.
+2. On the car’s infotainment display, go to Settings > Apple CarPlay > Pair New Device.
+3. On your iPhone, go to Settings > General > CarPlay and select your Aventro car.
+4. Follow on-screen instructions to pair wirelessly.
+--- c5
+Path: Aventro Motors Guide: Connecting Smartwatch Connectivity, Works with Alexa, and CarPlay > 1. Smartwatch Connectivity > Steps to Connect > A. Install the Aventro Connect App
+Text: 1. On your smartphone, download the Aventro Connect app from Google Play Store or Apple App Store.
+2. Create or log into your Aventro account.
+--- c6
+Path: Aventro Motors Guide: Connecting Smartwatch Connectivity, Works with Alexa, and CarPlay > 1. Smartwatch Connectivity > Steps to Connect > Troubleshooting
+Text: - Make sure Bluetooth is enabled on both watch and phone.
+- Both devices must be within range.
+- Both devices must have an internet connection.
+--- c7
+Path: Aventro Motors Guide: Connecting Smartwatch Connectivity, Works with Alexa, and CarPlay
+Text: Enjoy your connected Aventro driving experience!
+--- c8
+Path: Aventro Motors Guide: Connecting Smartwatch Connectivity, Works with Alexa, and CarPlay > 1. Smartwatch Connectivity > Steps to Connect > B. Pair Your Smartwatch
+Text: 1. Ensure your smartwatch is paired with your smartphone via Bluetooth and both are connected to the Internet.
+2. On your watch, open the relevant app store (Apple Watch App Store, Google Play for Wear OS, or Galaxy Store).
+3. Search for Aventro Connect and install it.
+4. Open the app on your smartwatch. You may be prompted to sign in with your Aventro account or grant permissions.
+5. On your smartphone’s Aventro Connect app, go to Settings > Device Connections > Add Smartwatch.
+6. Follow on-screen instructions to authorize and link the smartwatch.
+--- c9
+Path: Aventro Motors Guide: Connecting Smartwatch Connectivity, Works with Alexa, and CarPlay > 1. Smartwatch Connectivity > Steps to Connect > C. Using Smartwatch Features
+Text: - Lock/Unlock: Tap the respective button in the app.
+- Remote Start: Press and hold the remote start icon in the app.
+- Find My Car: View your vehicle’s last parked location.
+--- c10
+Path: Aventro Motors: How to Change a Tyre
+Text: Drive safe with Aventro Motors!
+
+======================================================================
+QUESTION q0788: When will the official support end for the One and Core Series?
+EXPECTED PASSAGES:
+  [P1] | Series | Major OS Updates | Security Patches | End of Official Support |
+|-----------------|------------------|------------------|--------------------------|
+| **One Series** | 4 Years | 5 Years | December 2030 |
+| **Core Series** | 2 Years | 3 Years | August 2028 |
+CHUNKS TO JUDGE (7):
+--- c1
+Path: Software & Updates > Update Timeline
+Text: - Series: One Series | Major OS Updates: 4 Years | Security Patches: 5 Years | End of Official Support: December 2030
+- Series: Edge Series | Major OS Updates: 3 Years | Security Patches: 4 Years | End of Official Support: October 2029
+- Series: Nexus Series | Major OS Updates: 4 Years | Security Patches: 5 Years | End of Official Support: December 2030
+- Series: Core Series | Major OS Updates: 2 Years | Security Patches: 3 Years | End of Official Support: August 2028
+- Series: Start Series | Major OS Updates: 1 Year | Security Patches: 2 Years | End of Official Support: March 2027
+--- c2
+Path: Velvera Build Your Own Product Plan — Configure Your Custom Device > Device Customization Options
+Text: - Attribute: Series | Available Choices: Velvera One, Velvera One Pro, Velvera One Ultra, Velvera Edge, Velvera Edge Pro, Velvera Nexus, Velvera Core, Velvera Start
+- Attribute: Display | Available Choices: 6.1" OLED (Edge), 6.5" AMOLED 120Hz (One), 6.7" AMOLED HDR10+ (One Pro), 6.9" LTPO 2.0 144Hz (Ultra), 6.6"/6.8" HDR10 OLED (Nexus)
+- Attribute: Processor | Available Choices: Octa-core V5 Chip, V5+ AI-Tuned SoC, NeuralCore X/X+, Snapdragon 695, Snapdragon 720G, Helio G85
+- Attribute: Storage | Available Choices: 64GB, 128GB, 256GB, 512GB, 1TB, 2TB
+- Attribute: RAM | Available Choices: 3GB, 4GB, 6GB, 8GB, 12GB, 16GB, 20GB
+- Attribute: Camera System | Available Choices: 13MP Single, 16MP Dual, 50MP+12MP Dual AI, 64MP Triple + Macro, Quad Camera + Periscope Zoom
+- Attribute: Colors | Available Choices: Titanium Gray, Deep Ocean Blue, Rose Gold, Midnight Black, Cloud Gray, Sage Green, Arctic White, Coral Pink, Classic Black, Pearl White, Sky Blue, Forest Green
+- Attribute: Battery | Available Choices: 4000mAh, 4400mAh, 4500mAh, 4600mAh, 5000mAh, 6000mAh, 6500mAh
+- Attribute: Special Features | Available Choices: Fast Charging, Wireless Charging, AI Studio, On-device Transcription, Multi-language Translation, Diving Mode (Watch), IP69K
+- Attribute: Operating System | Available Choices: VelveraOS, VelveraOS Lite
+- Attribute: Accessories | Available Choices: Leather Case, Clear Case, Rugged Case, Screen Protector, Velvera Pencil, Velvera Keyboard, 65W GaN Charger, Wireless Dock, SuperSafe Battery, Stand Pro
+- Attribute: Warranty | Available Choices: 1 Year Standard, 2 Years Extended, 3 Years Premium
+--- c3
+Path: Software & Updates > Upgrade Recommendations
+Text: - For Power Users: Stick with One or Nexus series to enjoy full feature continuity through OS 7, 8, and beyond.
+- For Budget Users: Core and Start Series still get essential security updates and performance enhancements for peace of mind.
+- For Developers & Early Adopters: Nexus series gets Beta Access to future VelveraOS versions through the Velvera Labs Program.
+--- c4
+Path: Software & Updates > VelveraOS Features by Series
+Text: - Feature: VelveraOS Version | One Series: 6.0 | Edge Series: 6.0 | Nexus Series: 6.0 AI | Core Series: 6.0 Lite | Start Series: 6.0 Go
+- Feature: AI Assistant | One Series: Advanced | Edge Series: Standard | Nexus Series: Premium | Core Series: Basic | Start Series: No
+- Feature: Gaming Mode | One Series: Pro | Edge Series: Standard | Nexus Series: Pro | Core Series: Basic | Start Series: No
+- Feature: Desktop Mode | One Series: ✅ | Edge Series: ✅ | Nexus Series: ✅ | Core Series: ❌ | Start Series: ❌
+- Feature: Multi-Window Multitask | One Series: Advanced | Edge Series: Standard | Nexus Series: Advanced | Core Series: Basic | Start Series: No
+- Feature: Privacy Dashboard | One Series: ✅ | Edge Series: ✅ | Nexus Series: ✅ | Core Series: ✅ | Start Series: ✅
+- Feature: Live Translate | One Series: Yes | Edge Series: Yes | Nexus Series: Yes (AI-enhanced) | Core Series: No | Start Series: No
+- Feature: Velvera Studio (AI Suite) | One Series: Included | Edge Series: Optional | Nexus Series: Pre-installed | Core Series: Not Supported | Start Series: Not Supported
+--- c5
+Path: Velvera One Pro — Product Specifications > Software & Updates
+Text: - Operating System: VelveraOS 2.0 (based on Android 14)
+- OS Updates: 4 years (guaranteed)
+- Security Updates: 5 years (guaranteed)
+- AI Features:
+  - Offline AI Assistant
+  - Real-time Transcription
+  - Smart Document Scanning
+  - AI Photo Enhancement
+  - Multilingual Translation
+--- c6
+Path: Velvera Plus — Extended Protection & Accidental Damage Plan > Plan Pricing by Product Category
+Text: - Device Type: Flagship & Pro Phones | Coverage Duration: 2 Years | Price (INR): ₹7,999 | Price (USD): $95 | Key Notes: Includes accident protection, battery
+- Device Type: Flagship & Pro Phones | Coverage Duration: 3 Years | Price (INR): ₹11,999 | Price (USD): $145 | Key Notes: 
+- Device Type: Compact Series Phones | Coverage Duration: 2 Years | Price (INR): ₹6,499 | Price (USD): $78 | Key Notes: 
+- Device Type: Compact Series Phones | Coverage Duration: 3 Years | Price (INR): ₹9,499 | Price (USD): $115 | Key Notes: 
+- Device Type: AI-Centric Phones (Nexus) | Coverage Duration: 2 Years | Price (INR): ₹8,499 | Price (USD): $102 | Key Notes: 
+- Device Type: AI-Centric Phones (Nexus) | Coverage Duration: 3 Years | Price (INR): ₹12,499 | Price (USD): $151 | Key Notes: 
+- Device Type: Reliable & Budget Phones | Coverage Duration: 2 Years | Price (INR): ₹4,499 | Price (USD): $54 | Key Notes: Available for Core, Start series only
+- Device Type: Reliable & Budget Phones | Coverage Duration: 3 Years | Price (INR): ₹6,499 | Price (USD): $78 | Key Notes: 
+- Device Type: Velvera Pad (Tablets) | Coverage Duration: 2 Years | Price (INR): ₹7,499 | Price (USD): $91 | Key Notes: Also covers Velvera Pencil & Keyboard
+- Device Type: Velvera Pad (Tablets) | Coverage Duration: 3 Years | Price (INR): ₹10,999 | Price (USD): $133 | Key Notes: 
+- Device Type: Velvera Watch (Wearables) | Coverage Duration: 2 Years | Price (INR): ₹3,299 | Price (USD): $40 | Key Notes: 
+- Device Type: Velvera Watch (Wearables) | Coverage Duration: 3 Years | Price (INR): ₹4,799 | Price (USD): $58 | Key Notes: 
+- Device Type: Velvera Audio Products | Coverage Duration: 2 Years | Price (INR): ₹2,199 | Price (USD): $27 | Key Notes: 
+- Device Type: Velvera Audio Products | Coverage Duration: 3 Years | Price (INR): ₹3,099 | Price (USD): $37 | Key Notes: 
+--- c7
+Path: Velvera One — Product Specifications > Software & Updates
+Text: - Operating System: VelveraOS 2.0 (based on Android 14)
+- OS Updates: 4 years (guaranteed)
+- Security Updates: 5 years (guaranteed)
+- AI Features:
+  - Offline AI Assistant
+  - AI Summarization
+  - Smart Camera Suggestions
+  - On-device Translation
+
+======================================================================
+QUESTION q0625: Where is the Aventro Service Center located in Mumbai?
+EXPECTED PASSAGES:
+  [P1] Aventro Service Center, Mumbai - Location: Andheri East, Mumbai, Maharashtra
+CHUNKS TO JUDGE (10):
+--- c1
+Path: Sell Your Car in 3 Easy Steps | Aventro Motors Pvt. Ltd. > 📍 Find Your Nearest Aventro Service Center
+Text: Located across major Indian cities including Mumbai, Delhi, Bengaluru, Chennai, Hyderabad, Pune, and more!
+See All Locations › (#)
+--- c2
+Path: Aventro Motors Pvt. Ltd. – Service Center Locations > 1. Aventro Service Center, Mumbai
+Text: - Location: Andheri East, Mumbai, Maharashtra
+- Contact: +91 22 40020021
+- Working Hours: Mon-Sat: 9:00 AM – 7:00 PM
+--- c3
+Path: Aventro Motors Pvt. Ltd.
+Text: Contact & Service
+Aventro Motors Pvt. Ltd.
+Aventro Tower, Sector 18, Gurgaon, Haryana - 122018, India
+Contact: +91 124 1234567
+Email: info@aventromotors.com
+Find a Service Center Near You → (#)
+--- c4
+Path: Adjusting the Seat Positions in Aventro Motors Vehicles
+Text: Drive safe, drive smart with Aventro!
+--- c5
+Path: Aventro Pulse Hatchback > For Test Drive or Enquiry
+Text: Mail: info@aventromotors.com
+Call: +91 124 1234567
+Or visit your nearest Aventro Service Center (Mumbai, Delhi, Bengaluru, Chennai, Hyderabad, Pune, Kolkata, and more...)
+--- c6
+Path: Aventro Motors: How to Change a Tyre > Find Service Centers
+Text: - Mumbai: Andheri East
+- Delhi: Okhla Industrial Area, Phase II
+- Bengaluru: Electronic City
+- Chennai: Guindy Industrial Estate
+- Hyderabad: Banjara Hills
+- Pune: Wakad
+- Kolkata: Salt Lake, Sector V
+- Ahmedabad: Vastrapur
+- Jaipur: Mansarovar
+- ... and many more across India!
+--- c7
+Path: Aventro Motors Pvt. Ltd. – Service Center Locations > 6. Aventro Service Center, Pune
+Text: - Location: Wakad, Pune, Maharashtra
+- Contact: +91 20 61233014
+- Working Hours: Mon-Sat: 9:00 AM – 7:00 PM
+--- c8
+Path: Aventro Motors Pvt. Ltd. – Service Center Locations > 8. Aventro Service Center, Ahmedabad
+Text: - Location: Vastrapur, Ahmedabad, Gujarat
+- Contact: +91 79 55670090
+- Working Hours: Mon-Sat: 9:00 AM – 7:00 PM
+--- c9
+Path: Aventro Prime Sedan > Visit a Service Center Near You
+Text: Find your nearest Aventro Service Center for service, support, or a test drive!
+Example:
+- Aventro Service Center, Gurugram: Sector 50, Gurugram, Haryana
+- Aventro Service Center, Mumbai: Andheri East, Mumbai, Maharashtra
+--- c10
+Path: Aventro Motors Pvt. Ltd. – Service Center Locations > 20. Aventro Service Center, Visakhapatnam
+Text: - Location: Dwaraka Nagar, Visakhapatnam, Andhra Pradesh
+- Contact: +91 891 2713945
+- Working Hours: Mon-Sat: 9:00 AM – 7:00 PM
+For assistance or appointment bookings, contact your nearest Aventro Service Center or email us at: info@aventromotors.com (mailto:info@aventromotors.com)
+
+======================================================================
+QUESTION q0650: How does ABS differ in effectiveness on wet roads compared to loose gravel?
+EXPECTED PASSAGES:
+  [P1] ABS is more effective on wet roads where it reduces stopping distances and enhances steering control. However, on loose gravel or snow, ABS may not decrease stopping distances as effectively because locked wheels can build up material in front of the tires, aiding in stopping. ABS is not a substitute for safe driving practices.
+CHUNKS TO JUDGE (6):
+--- c1
+Path: Traction Control > Benefits of Traction Control
+Text: - Improved Safety: Helps maintain control during acceleration on wet, icy, or loose surfaces.
+- Reduced Wheel Spin: Minimizes tire wear and prevents excessive wheel spin.
+- Enhanced Stability: Works in tandem with ABS and ESC for overall vehicle stability.
+--- c2
+Path: What is ABS (Anti-lock Braking System) and How Does It Work? > Introduction
+Text: ABS stands for Anti-lock Braking System. It is a vital safety feature in modern vehicles, designed to prevent the wheels from locking up during emergency braking situations. By maintaining tractive contact with the road surface, ABS enhances vehicle control and reduces stopping distances on both wet and dry surfaces.
+--- c3
+Path: What is ABS (Anti-lock Braking System) and How Does It Work? > Common Misconceptions
+Text: - ABS does not decrease stopping distance in all conditions, especially on loose gravel or snow where locked wheels can help build up material in front of the tires.
+- ABS is not a substitute for safe driving or maintaining a safe following distance.
+--- c4
+Path: What is ABS (Anti-lock Braking System) and How Does It Work? > Advantages of ABS
+Text: - Improved Steering Control: Allows the driver to steer around obstacles while braking hard.
+- Shorter Stopping Distance: Especially on slippery or wet roads, ABS can reduce stopping distances.
+- Reduced Tire Wear: Prevents flat-spotting of tires due to skidding.
+--- c5
+Path: What is ABS (Anti-lock Braking System) and How Does It Work? > How Does ABS Work? > Brake Release and Reapplication
+Text: - By releasing and then reapplying the brakes repeatedly in quick succession, ABS prevents the wheels from locking up.
+- The driver can continue to steer effectively even during heavy braking.
+--- c6
+Path: What is ABS (Anti-lock Braking System) and How Does It Work? > When is ABS Most Useful?
+Text: - Wet or icy roads
+- Gravel or loose road surfaces
+- Emergency stops requiring both braking and steering maneuvers
+
+======================================================================
+QUESTION q0737: How do I initiate a corporate booking with Velvera?
+EXPECTED PASSAGES:
+  [P1] To initiate a corporate booking, contact Velvera's Corporate Sales Desk at corpbusiness@velvera.com or call +91-22-4800-7541. A Dedicated Account Manager will be assigned within 48 hours of inquiry receipt.
+CHUNKS TO JUDGE (8):
+--- c1
+Path: Corporate Booking Plan — Customizability Documentation > Customizability Options > 1. Product Selection Flexibility
+Text: Example:
+A corporate customer books 350 devices:
+- 200 × Velvera One Pro 256GB (Deep Ocean Blue)
+- 90 × Velvera Pad Pro 12.9" 256GB (with Velvera Keyboard & Pencil)
+- 60 × Velvera Watch Deluxe 46mm (Silver)
+--- c2
+Path: Availability & Purchase Options > Payment & Financing Options > Corporate & Enterprise Deals
+Text: - Custom pricing for orders of 10+ units.
+- Priority support, centralized billing, and volume-based discounts.
+- Get in touch at enterprise@velvera.com.
+--- c3
+Path: Servicing Details
+Text: Service Process Overview:
+- Service booking: Initiate via Velvera App, website, or by contacting the nearest service center.
+- Diagnosis: Certified engineers assess reported issues, typically within 24 hours of product receipt.
+- Quote & Approval: Estimate shared for any non-warranty services or accidental damage; repairs begin post-approval.
+- Status Tracking: Transparent updates through app, SMS, and email notifications.
+- Delivery & Feedback: Products can be collected in person or delivered to the customer’s address upon request.
+--- c4
+Path: Velvera Build Your Own Product Plan — Configure Your Custom Device > Notes
+Text: For personalized business orders or fleet solutions, please contact business@Velvera.com.
+For all end-user support, please reach out to support@Velvera.com.
+--- c5
+Path: Corporate Booking Plan — Customizability Documentation > Contact & Next Steps
+Text: For full schedule of plan benefits and options, log in to the Velvera Enterprise Portal (https://enterprise.velvera.com).
+--- c6
+Path: Corporate Booking Plan — Customizability Documentation
+Text: Velvera Corporate Booking Plan — Scalable, Secure, Personalized.
+--- c7
+Path: Corporate Booking Plan — Customizability Documentation > Contact & Next Steps
+Text: To initiate a corporate booking or request a demonstration:
+- Corporate Sales Desk: corpbusiness@velvera.com
+- Phone (Business Support): +91-22-4800-7541
+- Dedicated Account Manager Assignment within 48 hours of inquiry receipt
+--- c8
+Path: Corporate Booking Plan — Customizability Documentation
+Text: Velvera offers a flexible, enterprise-ready Corporate Booking Plan designed for organizations seeking tailored procurement, deployment, and management of Velvera products at scale. The plan emphasizes customizability, volume-based benefits, and dedicated support to align with diverse corporate needs.
+
+======================================================================
+QUESTION q0032: When did ZX Bank Ltd. establish its branch in Colombo, Western Province?
+EXPECTED PASSAGES:
+  [P1] The specific establishment date of each branch isn't provided. However, ZX Bank Ltd. has a presence in Colombo, Western Province, with the branch located at 123 Galle Road, Colombo 03.
+CHUNKS TO JUDGE (11):
+--- c1
+Path: ZX Bank Ltd. – Sri Lanka Branch Network > Western Province
+Text: - Branch Address: 123 Galle Road, Colombo 03 | IFSC Code: ZXINLK0001 | Contact Number: 011-2345123
+- Branch Address: 49 Negombo Road, Wattala | IFSC Code: ZXINLK0002 | Contact Number: 011-2987645
+- Branch Address: No. 15 Main Street, Nugegoda | IFSC Code: ZXINLK0003 | Contact Number: 011-4823597
+- Branch Address: 20 Hospital Road, Dehiwala | IFSC Code: ZXINLK0004 | Contact Number: 011-2721087
+- Branch Address: 181 High Level Road, Maharagama | IFSC Code: ZXINLK0005 | Contact Number: 011-5702158
+- Branch Address: 212 Kandy Road, Kelaniya | IFSC Code: ZXINLK0006 | Contact Number: 011-4975236
+- Branch Address: 77 Beach Road, Moratuwa | IFSC Code: ZXINLK0007 | Contact Number: 011-4389552
+- Branch Address: 8 Old Road, Ratmalana | IFSC Code: ZXINLK0008 | Contact Number: 011-2653815
+--- c2
+Path: ZX Bank – ATM Locations in Sri Lanka > Colombo
+Text: - ZX Bank – Main Branch ATM
+  - Address: 100 Galle Road, Colombo 03, Colombo District
+- ZX Bank – Borella Branch ATM
+  - Address: 45 Baseline Road, Borella, Colombo 08
+- ZX Bank – Pettah ATM
+  - Address: 77 Main Street, Pettah, Colombo 11
+--- c3
+Path: ZX Bank – Business Loans > Empower Your Business With ZX Bank
+Text: From startups to established corporates, ZX Bank is your partner for responsible, rapid, and robust business financing across India, Sri Lanka, Bangladesh, Bhutan, and Nepal.
+Ready to grow? Apply Now (https://www.zxbank.asia/business)
+--- c4
+Path: ZX Bank Branches in Kolkata
+Text: Kolkata, the cultural and financial hub of Eastern India, enjoys robust banking infrastructure supported by ZX Bank’s expanding network. To serve the diverse needs of individuals and businesses, ZX Bank has strategically distributed its branches across the city’s major regions—North, South, East, West, and Central Kolkata. This facilitates convenient access to retail, digital, and corporate banking services for residents, business owners, and visitors throughout the metropolitan area.
+--- c5
+Path: ZX Bank Ltd.
+Text: Headquarters: Mumbai, Maharashtra, India
+Founded: 1998
+Bank Type: Private Sector, Commercial Banking
+SWIFT Code: ZXININBB
+IFSC Example: ZXIN0000123
+Website: www.zxbank.asia (https://www.zxbank.asia)
+--- c6
+Path: Fast Cross-Border Payments with ZX Bank > Ready to Get Started?
+Text: Experience the power of effortless cross-border banking in South Asia with ZX Bank!
+--- c7
+Path: ZX Bank – ATM Locations in Sri Lanka
+Text: ZX Bank Ltd. – Banking made easy, wherever you are in Sri Lanka!
+--- c8
+Path: How to Convert Your Salary Account to a Savings Account at ZX Bank
+Text: ZX Bank Ltd. | Your trusted banking partner in South Asia
+--- c9
+Path: ZX Bank Ltd. – Branch Network in Coimbatore
+Text: Coimbatore, known for its thriving industrial sector and vibrant urban communities, is served by a robust banking network from ZX Bank Ltd. The bank ensures comprehensive financial access through a well-planned distribution of branches across all major regions of the city. Customers can access full-service banking—ranging from personal finance to digital transactions—at conveniently located branches in North, South, East, West, and Central Coimbatore.
+--- c10
+Path: ZX Bank Ltd. – Sri Lanka Branch Network
+Text: ZX Bank Ltd. has established a robust presence in Sri Lanka with a strategically distributed network of 32 branches spanning all major provinces. This extensive coverage ensures that customers across Sri Lanka have convenient access to a wide range of banking services, from retail and SME banking to remittances and digital solutions. Each branch is equipped to support both individuals and businesses, furthering financial inclusion nation-wide.
+--- c11
+Path: ZX Bank Ltd. – Bangalore Branch Network
+Text: ZX Bank is committed to providing comprehensive and accessible financial services across Bangalore, one of India’s most dynamic metropolitan cities. With a robust branch network distributed throughout North, South, East, West, and Central Bangalore, customers enjoy seamless banking solutions close to their neighborhoods. The branches are strategically located to cater to residential, commercial, and emerging tech districts, ensuring a convenient banking experience for every customer.
+
+======================================================================
+QUESTION q0838: “How does Velvera One differ from Velvera Edge?”
+EXPECTED PASSAGES:
+  [P1] | **Series** | Velvera One, Velvera Edge |
+| **Display** | 6.5" AMOLED 120Hz (One), 6.1" OLED (Edge) |
+| **Processor** | Snapdragon 695 (One), Octa-core V5 Chip (Edge) |
+| **Camera System** | Dual AI Cameras for both One and Edge, but specifics may vary |
+| **Color** | Various options including Titanium Gray for One and Cloud Gray for Edge |
+| **Battery** | 4500mAh (One), 4400mAh (Edge) |
+CHUNKS TO JUDGE (8):
+--- c1
+Path: Velvera Edge Series — Product Specification > Velvera Edge (128GB / 256GB) > Common Features
+Text: - Display: 6.1-inch OLED, 2400x1080 pixels, 120Hz refresh rate, HDR10+
+- Processor: Octa-core Velvera V5 Chip (4x2.8GHz + 4x1.9GHz)
+- GPU: Mali V530 Advanced
+- Operating System: VelveraOS 14 (Android 14 based)
+- Rear Cameras:
+  - 50MP f/1.8 Wide
+  - 12MP f/2.2 Ultra-wide (120° FOV)
+- Front Camera: 16MP f/2.0
+- Battery: 4400mAh Li-Ion (non-removable)
+- Charging: 33W Fast Charging (wired); 15W wireless charging
+- Biometrics: Under-display fingerprint, Face Unlock
+- SIM: Dual Nano SIM, eSIM support
+- Audio: Stereo speakers, Dolby Atmos, No 3.5mm jack
+- Build: Aluminum frame, Gorilla Glass 7 front & rear, IP68 water/dust resistant
+- Connectivity: 5G SA/NSA, Wi-Fi 6, Bluetooth 5.3, NFC, USB-C 3.1
+- Dimensions: 145.6 x 68.9 x 7.89 mm
+- Weight: 162g
+- Other: Haptic feedback engine, Linear vibration motor
+--- c2
+Path: Velvera Smartphone Usage Guide > Understanding Your Model > Compact Series ― Velvera Edge
+Text: - Compact Yet Powerful: 6.1" OLED screens, Octa-core V5 or V5+ processors.
+- Battery Life: 4400–4600mAh for all-day use.
+- Colors: Cloud Gray, Midnight Ocean, Sage Green, Coral Pink, Arctic White.
+- Best Use: Daily carry, one-hand operation, portability.
+--- c3
+Path: Velvera Nexus 1 Series — Specifications > What’s in the Box
+Text: - Velvera Nexus 1 / Nexus 1 Pro device
+- 65W / 80W Fast Charger (model-dependent)
+- USB-C to USB-C cable
+- Protective Case (clear)
+- SIM Ejector Tool
+- Quick Start Guide
+For users focused on compact power, see the Velvera Edge Series. For flagship all-rounders, refer to the Velvera One Series and Ultra Series.
+--- c4
+Path: Velvera One — Product Specifications > Overview
+Text: The Velvera One is part of Velvera's Flagship Series, offering premium materials, durable build, and long-term software support. Designed for users seeking high performance and refined aesthetics, it delivers a future-ready experience with storage options suited for all needs.
+--- c5
+Path: Velvera Build Your Own Product Plan — Configure Your Custom Device > Device Customization Options
+Text: - Attribute: Series | Available Choices: Velvera One, Velvera One Pro, Velvera One Ultra, Velvera Edge, Velvera Edge Pro, Velvera Nexus, Velvera Core, Velvera Start
+- Attribute: Display | Available Choices: 6.1" OLED (Edge), 6.5" AMOLED 120Hz (One), 6.7" AMOLED HDR10+ (One Pro), 6.9" LTPO 2.0 144Hz (Ultra), 6.6"/6.8" HDR10 OLED (Nexus)
+- Attribute: Processor | Available Choices: Octa-core V5 Chip, V5+ AI-Tuned SoC, NeuralCore X/X+, Snapdragon 695, Snapdragon 720G, Helio G85
+- Attribute: Storage | Available Choices: 64GB, 128GB, 256GB, 512GB, 1TB, 2TB
+- Attribute: RAM | Available Choices: 3GB, 4GB, 6GB, 8GB, 12GB, 16GB, 20GB
+- Attribute: Camera System | Available Choices: 13MP Single, 16MP Dual, 50MP+12MP Dual AI, 64MP Triple + Macro, Quad Camera + Periscope Zoom
+- Attribute: Colors | Available Choices: Titanium Gray, Deep Ocean Blue, Rose Gold, Midnight Black, Cloud Gray, Sage Green, Arctic White, Coral Pink, Classic Black, Pearl White, Sky Blue, Forest Green
+- Attribute: Battery | Available Choices: 4000mAh, 4400mAh, 4500mAh, 4600mAh, 5000mAh, 6000mAh, 6500mAh
+- Attribute: Special Features | Available Choices: Fast Charging, Wireless Charging, AI Studio, On-device Transcription, Multi-language Translation, Diving Mode (Watch), IP69K
+- Attribute: Operating System | Available Choices: VelveraOS, VelveraOS Lite
+- Attribute: Accessories | Available Choices: Leather Case, Clear Case, Rugged Case, Screen Protector, Velvera Pencil, Velvera Keyboard, 65W GaN Charger, Wireless Dock, SuperSafe Battery, Stand Pro
+- Attribute: Warranty | Available Choices: 1 Year Standard, 2 Years Extended, 3 Years Premium
+--- c6
+Path: Special Edition & Anniversary Edition Models > Velvera Special & Anniversary Edition Smartphones
+Text: - Model: Velvera One Ultra 1TB Astral Edition | Edition Name: Astral Special Edition (2025) | Display: 6.9" LTPO 2.0, 144Hz | Storage/RAM: 1TB / 16GB | Unique Features: Blue titanium frame, Meteorite Black back, Engraved serial, Custom theme, Numbered units | Price (INR): ₹1,09,999 | Price (USD): $1,319
+- Model: Velvera One Pro 512GB Aurora Gold | Edition Name: 10th Anniversary Collector’s Edition | Display: 6.7" AMOLED HDR10+ | Storage/RAM: 512GB / 12GB | Unique Features: Aurora Gold finish, Commemorative box, Signed certificate, Anniversary UI accents | Price (INR): ₹87,999 | Price (USD): $1,059
+- Model: Velvera Edge Pro 256GB Alpine White | Edition Name: Alpine Limited Edition | Display: 6.1" OLED | Storage/RAM: 256GB / 12GB | Unique Features: Matte Alpine White, Frosted alloy sides, Exclusive wallpapers, Etched edition number | Price (INR): ₹63,999 | Price (USD): $769
+- Model: Velvera Nexus 1 Pro 1TB Iridescent | Edition Name: Aurora Prism Special Edition | Display: 6.8" HDR10+ LTPO | Storage/RAM: 1TB / 16GB | Unique Features: Iridescent glass back, AI-tuned sound pack, Aurora UI package, Limited to 600 units | Price (INR): ₹99,999 | Price (USD): $1,199
+- Model: Velvera Core Max 256GB Forest Green | Edition Name: Eco+ Plant-a-Tree Edition | Display: 6.7" FHD+ | Storage/RAM: 256GB / 6GB | Unique Features: Forest Green textured finish, Biodegradable case included, Tree planted per unit | Price (INR): ₹34,999 | Price (USD): $429
+--- c7
+Path: Velvera Phones Catalog 2025 > Flagship Series — Velvera One
+Text: The Velvera One series represents the pinnacle of performance and craftsmanship. Built with advanced materials, tuned for efficiency, and supported for years.
+--- c8
+Path: Software & Updates > VelveraOS Features by Series
+Text: - Feature: VelveraOS Version | One Series: 6.0 | Edge Series: 6.0 | Nexus Series: 6.0 AI | Core Series: 6.0 Lite | Start Series: 6.0 Go
+- Feature: AI Assistant | One Series: Advanced | Edge Series: Standard | Nexus Series: Premium | Core Series: Basic | Start Series: No
+- Feature: Gaming Mode | One Series: Pro | Edge Series: Standard | Nexus Series: Pro | Core Series: Basic | Start Series: No
+- Feature: Desktop Mode | One Series: ✅ | Edge Series: ✅ | Nexus Series: ✅ | Core Series: ❌ | Start Series: ❌
+- Feature: Multi-Window Multitask | One Series: Advanced | Edge Series: Standard | Nexus Series: Advanced | Core Series: Basic | Start Series: No
+- Feature: Privacy Dashboard | One Series: ✅ | Edge Series: ✅ | Nexus Series: ✅ | Core Series: ✅ | Start Series: ✅
+- Feature: Live Translate | One Series: Yes | Edge Series: Yes | Nexus Series: Yes (AI-enhanced) | Core Series: No | Start Series: No
+- Feature: Velvera Studio (AI Suite) | One Series: Included | Edge Series: Optional | Nexus Series: Pre-installed | Core Series: Not Supported | Start Series: Not Supported
+
+======================================================================
+QUESTION q0675: Why does Aventro Motors offer different discount rates to corporate and government entities?
+EXPECTED PASSAGES:
+  [P1] Corporate discounts range from 2% to 5% for general purchases and 5% to 8% for fleet purchases, while government discounts give 3% to 7% for direct orders, with additional perks for defense personnel.
+  [P2] This differentiation may be due to the larger volume of vehicles often purchased by government entities and the potential for long-term partnerships, as well as specific needs like fleet priority and quick delivery.
+  [P3] The variance in discount rates reflects the strategic importance of fostering strong relationships with both corporate and government sectors to enhance market penetration and brand loyalty.
+CHUNKS TO JUDGE (9):
+--- c1
+Path: Aventro Motors Pvt. Ltd.
+Text: Note:
+- All prices are indicative average industry rates (2024) and may vary depending on model, city, and taxes.
+- For exact part/model-specific pricing, contact your nearest Aventro dealership or service center.
+--- c2
+Path: Sell Your Car in 3 Easy Steps | Aventro Motors Pvt. Ltd.
+Text: Thinking of upgrading your drive? Sell your car easily with Aventro Motors!
+--- c3
+Path: Aventro Motors Pvt. Ltd. > 2. Government Discounts > Discount Structure
+Text: - Direct Government Order:
+  - 3% - 7% off on ex-showroom price.
+- Public Sector Employees:
+  - 2% - 5% off on ex-showroom price (on submission of valid official ID).
+- Defence/Police/Paramilitary Personnel:
+  - Additional ₹10,000 - ₹20,000 benefit (model-specific).
+--- c4
+Path: Aventro Motors Pvt. Ltd. > 1. Corporate Discounts > Eligibility
+Text: - Available to employees of approved corporate entities/partners possessing a valid company ID.
+- Bulk purchase schemes for corporate fleet requirements; eligibility as per agreement/MOU.
+--- c5
+Path: Aventro Motors Pvt. Ltd. > 1. Corporate Discounts > Terms & Conditions
+Text: - Corporate discounts cannot be clubbed with some seasonal offers, promotional rebates, or exchange bonuses.
+- Discount amount and benefits at discretion of Aventro Motors Pvt. Ltd. and can vary by region/dealership.
+- GST & other statutory levies payable on discounted price.
+--- c6
+Path: Aventro Motors Pvt. Ltd. > 2. Government Discounts > Eligibility
+Text: - Applicable to Central/State Government organizations, PSUs, Public Sector Banks, Municipal Corporations, and accredited government officials.
+- Available for both official and personal purchases (subject to organization’s rules).
+--- c7
+Path: Aventro Motors Pvt. Ltd. > 2. Government Discounts > Terms & Conditions
+Text: - Discounts subject to availability of models/variants and as per prevailing policy.
+- Not valid for resale prior to 1 year from delivery (especially for institutional sales).
+- Cannot be combined with some private exchange/finance offers.
+- Final discretion rests with Aventro Motors Pvt. Ltd.
+--- c8
+Path: Aventro Motors Pvt. Ltd. > 2. Government Discounts
+Text: For updated discount slabs and eligibility, contact Aventro Motors corporate sales team:
+- Email: info@aventromotors.com
+- Corporate & Govt Sales Desk: +91 124 1234567
+Note: All discounts are subject to periodic revision and may change without prior notice. Ask your nearest dealer for prevailing offers.
+--- c9
+Path: Aventro Motors Pvt. Ltd. > 1. Corporate Discounts > Discount Structure
+Text: - General Corporate Discount:
+  - 2% - 5% off on ex-showroom price (varying by model, quantity, and corporate tie-up).
+- Fleet Purchase Discount:
+  - 5% - 8% off for purchase of 5+ vehicles in a single order.
+- Additional Benefits:
+  - Free 1st year maintenance package.
+  - Complimentary accessories kit on select models.
+  - Priority delivery slots.
+
+======================================================================
+QUESTION q0880: For how long does Velvera guarantee software and security updates for the Velvera One Ultra?
+EXPECTED PASSAGES:
+  [P1] Velvera guarantees 4 years of operating system updates and 5 years of security updates for the Velvera One Ultra. This long-term commitment ensures that users will have access to the latest features and security enhancements, making it a reliable choice for the future.
+CHUNKS TO JUDGE (9):
+--- c1
+Path: Velvera One Pro — Product Specifications > Software & Updates
+Text: - Operating System: VelveraOS 2.0 (based on Android 14)
+- OS Updates: 4 years (guaranteed)
+- Security Updates: 5 years (guaranteed)
+- AI Features:
+  - Offline AI Assistant
+  - Real-time Transcription
+  - Smart Document Scanning
+  - AI Photo Enhancement
+  - Multilingual Translation
+--- c2
+Path: Software & Updates > Update Timeline
+Text: Velvera ensures long-term device viability through a clear and transparent software lifecycle policy.
+--- c3
+Path: Velvera Audio Series — Product Specification Document > Common Specifications
+Text: - Warranty: 1 Year Limited Warranty (all models)
+- Customer Support: 24/7 Online and Phone Support
+- Companion App: Velvera Audio (iOS & Android)
+- Firmware Updates: Supported (via App)
+--- c4
+Path: Velvera Smartphone Usage Guide > Key Features and Settings
+Text: - OS & Updates
+  - All models receive 4 years OS upgrades and 5 years security updates (Core and up).
+- Security
+  - Biometric unlock: Face and fingerprint recognition available on most models.
+  - App Lock and Private Space can be enabled in Security Settings.
+- Customizing
+  - Change wallpapers, themes, and display refresh rate in Display Settings.
+  - Choose battery and performance modes from the Battery menu.
+- AI Tools (Nexus and flagship models)
+  - Activate Smart Assistant, live transcription, translation, and auto-summary from the AI Hub app.
+--- c5
+Path: Velvera One — Product Specifications > Software & Updates
+Text: - Operating System: VelveraOS 2.0 (based on Android 14)
+- OS Updates: 4 years (guaranteed)
+- Security Updates: 5 years (guaranteed)
+- AI Features:
+  - Offline AI Assistant
+  - AI Summarization
+  - Smart Camera Suggestions
+  - On-device Translation
+--- c6
+Path: Warranty & Service > Warranty Coverage
+Text: - Product Category: Smartphones | Standard Warranty: 24 Months | Extended Warranty Options: Up to 4 Years (₹1,999–₹4,999) | Accidental Damage Protection: Velvera Care+ (₹2,999–₹7,999)
+- Product Category: Tablets | Standard Warranty: 24 Months | Extended Warranty Options: Up to 3 Years (₹1,499–₹3,999) | Accidental Damage Protection: Velvera Care+ (₹3,999–₹5,999)
+- Product Category: Smartwatches | Standard Warranty: 24 Months | Extended Warranty Options: Up to 3 Years (₹1,299–₹2,999) | Accidental Damage Protection: Velvera Care+ (₹1,999–₹3,999)
+- Product Category: Audio Products | Standard Warranty: 12 Months | Extended Warranty Options: Up to 2 Years (₹499–₹1,499) | Accidental Damage Protection: Velvera Care+ (₹999–₹2,999)
+- Product Category: Accessories | Standard Warranty: 12 Months | Extended Warranty Options: 2 Years (₹399–₹899) | Accidental Damage Protection: Not Available
+All products registered via the Velvera App within 30 days of purchase get an extra 3 months warranty.
+--- c7
+Path: Velvera Plus — Extended Protection & Accidental Damage Plan > What’s Included
+Text: - Extended Warranty: Adds 1 or 2 years (total up to 3 years) device warranty, including all manufacturing defects.
+- Accidental Damage Protection: Covers screen, body, and internal hardware repairs due to accidental drops, liquid spills, electrical surges, and more (2 claims per year, deductible applies).
+- Battery Coverage: Free replacement for performance degradation (max 2 batteries during coverage).
+- Express Replacement Service: Receive a replacement device before returning the original for eligible issues.
+- Priority Support: 24x7 hotline and live chat access with expert technicians.
+- International Service: Coverage honored at authorized Velvera service points globally.
+- Free Shipping for Repairs: Doorstep pickup and delivery for service requests (up to 2 times per year).
+--- c8
+Path: Velvera One Ultra — Product Specifications > Software & Updates
+Text: - Operating System: VelveraOS 2.0 (based on Android 14)
+- OS Updates: 4 years guaranteed
+- Security Updates: 5 years guaranteed
+- AI Features:
+  - Offline AI Assistant with context memory
+  - On-device generative summarization
+  - AI-enhanced camera post-processing
+  - Multimodal voice control
+  - Document scanner + translator (offline)
+--- c9
+Path: Velvera Build Your Own Product Plan — Configure Your Custom Device > Example Customization Configurations > 9. Audiophile Signature Bundle
+Text: - Attribute: Series | Configuration: Velvera One Ultra
+- Attribute: Model | Configuration: Velvera One Ultra 1TB
+- Attribute: Display | Configuration: 6.9" LTPO 2.0, 144Hz
+- Attribute: Processor | Configuration: Octa-core Velvera V9
+- Attribute: Storage / RAM | Configuration: 1TB / 16GB
+- Attribute: Camera System | Configuration: Quad Camera + Periscope Zoom
+- Attribute: Color | Configuration: Rose Gold
+- Attribute: Battery | Configuration: 5000mAh
+- Attribute: Special Features | Configuration: Adaptive ANC Audio Output, 50W Wireless Charging
+- Attribute: Operating System | Configuration: VelveraOS
+- Attribute: Accessories | Configuration: Velvera Headphones Premium, Leather Case, SuperSafe Battery
+- Attribute: Warranty | Configuration: 2 Years Extended
+- Attribute: Total Price (INR) | Configuration: ₹1,41,997 (Device + selected accessories)
+
+======================================================================
+QUESTION q0110: What services does ZX Bank provide at bus stands?
+EXPECTED PASSAGES:
+  [P1] ZX Bank ensures easy cash access for commuters by providing ATM services at major bus stands across various cities in India.
+CHUNKS TO JUDGE (12):
+--- c1
+Path: ZX Bank ATMs at Major Bus Stands (India) > Surat – Gujarat
+Text: 1. Surat Central ST Bus Stand ATM
+  - Address: Sardar Vallabhbhai Patel Market, Surat, 395003
+2. Adajan Bus Stand ATM
+  - Address: Adajan Patia Road, Adajan, Surat, 395009
+3. Udhna Bus Stand ATM
+  - Address: Udhna Main Road, Surat, 394210
+4. Varachha Bus Stand ATM
+  - Address: Varachha Main Road, Surat, 395006
+5. Ring Road Bus Stand ATM
+  - Address: Textile Market, Ring Road, Surat, 395002
+6. Athwa Gate Bus Stand ATM
+  - Address: Athwa Gate, Surat, 395001
+--- c2
+Path: ZX Bank ATMs at Major Bus Stands (India) > Pune – Maharashtra
+Text: 1. Swargate Bus Stand ATM
+  - Address: Swargate ST Stand, Satara Road, Pune, 411042
+2. Shivajinagar Bus Stand ATM
+  - Address: Shivajinagar, Pune, 411005
+3. Deccan Bus Stop ATM
+  - Address: J.M. Road, Deccan Gymkhana, Pune, 411004
+4. Pimpri Chinchwad Bus Stand ATM
+  - Address: Nigdi Bus Stand, Pimpri-Chinchwad, Pune, 411044
+5. Kothrud Depot Bus Stand ATM
+  - Address: Kothrud Stand, Paud Road, Pune, 411038
+6. Hadapsar Gadital Bus Stand ATM
+  - Address: Pune-Solapur Rd, Hadapsar, Pune, 411028
+--- c3
+Path: ZX Bank ATMs at Major Bus Stands (India) > Mumbai – Maharashtra
+Text: 1. Mumbai Central Bus Depot ATM
+  - Address: Mumbai Central Bus Stand, Dr. Anandrao Nair Rd, Mumbai, 400008
+2. Dadar TT Bus Stand ATM
+  - Address: Dadar TT Circle, Dadar East, Mumbai, 400014
+3. Borivali Bus Stand ATM
+  - Address: Borivali (W) ST Bus Depot, S.V. Road, Borivali, Mumbai, 400092
+4. Kurla Nehru Nagar Bus Stand ATM
+  - Address: Nehru Nagar, Kurla East, Mumbai, 400024
+5. Chembur Diamond Garden Bus Depot ATM
+  - Address: Diamond Garden Bus Stand, Chembur East, Mumbai, 400071
+6. Andheri East Bus Stand ATM
+  - Address: Andheri Kurla Road, Andheri East, Mumbai, 400069
+--- c4
+Path: ZX Bank ATMs at Major Bus Stands (India) > Bhopal – Madhya Pradesh
+Text: 1. ISBT Bhopal Bus Stand ATM
+  - Address: Kushabhau Thakre Bus Stand, ISBT, Habibganj, Bhopal, 462016
+2. Nadra Bus Stand ATM
+  - Address: Nadra Bus Stand, Hamidia Road, Bhopal, 462001
+3. Board Office Square Bus Stand ATM
+  - Address: Board Office Chouraha, MP Nagar, Bhopal, 462011
+4. Halalpur Bus Stand ATM
+  - Address: Halalpur Bus Stand, Bhopal, 462037
+5. Berasia Bus Stand ATM
+  - Address: Berasia Road, Bhopal, 463106
+6. Misrod Bus Stand ATM
+  - Address: Misrod, Hoshangabad Road, Bhopal, 462026
+--- c5
+Path: Fast Cross-Border Payments with ZX Bank > Ready to Get Started?
+Text: Experience the power of effortless cross-border banking in South Asia with ZX Bank!
+--- c6
+Path: ZX Bank Bike Loan > ## Need Help?
+Text: Chat with Zia, our AI assistant, on the mobile app
+or
+Email: customercare@zxbank.asia
+Helpline: 1800-123-ZXZX (toll-free)
+ZX Bank – Making Mobility Dreams Come True.
+--- c7
+Path: ZX Bank ATMs at Major Bus Stands (India) > Bangalore (Bengaluru) – Karnataka
+Text: 1. Kempegowda Majestic Bus Station ATM
+  - Address: Majestic, Near KSRTC Bus Stand, Bangalore, 560009
+2. Shanthinagar Bus Stand ATM
+  - Address: BMTC Bus Stand, Shanthinagar, Bangalore, 560027
+3. Mysore Road Satellite Bus Station ATM
+  - Address: Mysore Road Satellite Bus Stop, Bangalore, 560026
+4. Peenya Bus Depot ATM
+  - Address: Peenya Industrial Area, Near KSRTC Bus Stand, Bangalore, 560058
+5. Yeshwantpur Bus Stand ATM
+  - Address: Yeshwantpur Bus Stand, Tumkur Road, Bangalore, 560022
+6. Banashankari TTMC Bus Stand ATM
+  - Address: Banashankari Bus Terminal, Kanakapura Road, Bangalore, 560085
+--- c8
+Path: ZX Bank ATMs at Major Bus Stands (India) > Coimbatore – Tamil Nadu
+Text: 1. Gandhipuram Bus Stand ATM
+  - Address: Gandhipuram Central Bus Stand, Coimbatore, 641012
+2. Ukkadam Bus Stand ATM
+  - Address: Ukkadam Bus Stand, Coimbatore, 641001
+3. Singanallur Bus Stand ATM
+  - Address: Trichy Road, Singanallur, Coimbatore, 641005
+4. Saibaba Colony Bus Depot ATM
+  - Address: Saibaba Colony, Coimbatore, 641011
+5. Sitra Bus Stand ATM
+  - Address: Avinashi Road, Airport Area, Coimbatore, 641014
+6. Ondipudur Bus Stand ATM
+  - Address: Ondipudur, Coimbatore, 641016
+--- c9
+Path: ZX Bank ATM Locations at Major Railway Stations and Airports > 20. Coimbatore, Tamil Nadu
+Text: - Railway Stations:
+  - Coimbatore Junction (CBE)
+- Airports:
+  - Coimbatore International Airport
+All ZX Bank ATMs at these locations support: Cash Withdrawal, Balance Enquiry, Mini Statements, Fund Transfer (card-to-card), Fast Pay, and Recharge Services. Many ATMs have 24x7 security and multi-language interface.
+--- c10
+Path: ZX Bank ATMs at Major Bus Stands (India) > Hyderabad – Telangana
+Text: 1. Mahatma Gandhi Bus Station (MGBS) ATM
+  - Address: MGBS, Gowliguda, Hyderabad, 500012
+2. Jubilee Bus Stand ATM
+  - Address: Jubilee Bus Stand, Secunderabad, Hyderabad, 500003
+3. Ameerpet Old Bus Stop ATM
+  - Address: Ameerpet Main Road, Hyderabad, 500016
+4. Mehdipatnam Bus Stand ATM
+  - Address: Mehdipatnam Ring Road, Hyderabad, 500028
+5. Dilsukhnagar Bus Stand ATM
+  - Address: Dilsukhnagar, Hyderabad, 500060
+6. Kukatpally Bus Stand ATM
+  - Address: Kukatpally, Near JNTU College, Hyderabad, 500072
+--- c11
+Path: ZX Bank ATMs at Major Bus Stands (India)
+Text: ZX Bank ensures easy cash access for commuters by providing ATM services at major bus stands across the following cities:
+--- c12
+Path: ZX Bank – Bill Payments & Auto Debit Feature > How To Get Started
+Text: Experience seamless bill payments – simplify your financial life with ZX Bank!
+
+======================================================================
+QUESTION q0399: How does the tuition for undergraduate vs. graduate programs at Cendara University differ?
+EXPECTED PASSAGES:
+  [P1] For undergraduate programs like Bachelor of Arts/Science/Engineering, the annual tuition ranges from $24,000 to $29,000. In contrast, graduate programs such as Master of Arts/Science/Engineering have lower annual tuition, ranging from $13,500 to $18,200.
+  [P2] Graduate certificate programs are priced differently, with annual costs between $9,800 and $12,500 per certificate. These differences highlight a generally lower tuition rate for graduate studies compared to undergraduate programs.
+CHUNKS TO JUDGE (10):
+--- c1
+Path: Cendara University Undergraduate and Graduate Fee Structure > 1. Tuition
+Text: Tuition varies by degree level and academic program. The following ranges represent annual full-time enrollment (24–30 credits undergraduate, 18–24 credits graduate):
+- Program/Degree: Bachelor of Arts/Science/Engineering | Tuition Range (Per Year): $24,000 – $29,000
+- Program/Degree: Bachelor of Business Administration/Nursing | Tuition Range (Per Year): $26,000 – $32,000
+- Program/Degree: Bachelor of Education | Tuition Range (Per Year): $23,500 – $26,500
+- Program/Degree: Master of Arts/Science/Engineering | Tuition Range (Per Year): $13,500 – $18,200
+- Program/Degree: Master of Business Administration/Public Health | Tuition Range (Per Year): $17,800 – $21,400
+- Program/Degree: Doctor of Philosophy (Ph.D.) | Tuition Range (Per Year): $16,500 – $23,000
+- Program/Degree: Graduate Certificate Programs | Tuition Range (Per Year): $9,800 – $12,500 (per certificate)
+--- c2
+Path: Cendara University Undergraduate and Graduate Fee Structure > 1. Tuition
+Text: - Part-Time Tuition: Calculated per credit hour, typically $900 – $1,200/credit (undergraduate); $1,050 – $1,500/credit (graduate)
+- International students: Add $2,000 – $5,000 annually for certain programs
+--- c3
+Path: Cendara University Undergraduate and Graduate Fee Structure > 3. Room (Housing)
+Text: Cendara University offers several on-campus residence options. Costs vary by building, room type, and amenities.
+--- c4
+Path: Cendara University Diversity and Inclusion Statement > Demographic Information > Student Demographics
+Text: - : Total Students | Undergraduate: 3,211 | Graduate: 842 | Total Enrollment: 4,053
+- Demographic Category: Women | Undergraduate: 1,735 (54%) | Graduate: 512 (61%) | Overall %: 2,247 (55%)
+- Demographic Category: Men | Undergraduate: 1,447 (45%) | Graduate: 324 (39%) | Overall %: 1,771 (44%)
+- Demographic Category: Nonbinary/Other | Undergraduate: 29 (1%) | Graduate: 6 (0.7%) | Overall %: 35 (0.9%)
+- Demographic Category: International | Undergraduate: 270 (8%) | Graduate: 119 (14%) | Overall %: 389 (9.6%)
+- Demographic Category: African American/Black | Undergraduate: 346 (11%) | Graduate: 77 (9%) | Overall %: 423 (10%)
+- Demographic Category: Asian/Asian American | Undergraduate: 448 (14%) | Graduate: 145 (17%) | Overall %: 593 (15%)
+- Demographic Category: Hispanic/Latinx | Undergraduate: 478 (15%) | Graduate: 61 (7%) | Overall %: 539 (13%)
+- Demographic Category: White | Undergraduate: 1,539 (48%) | Graduate: 475 (56%) | Overall %: 2,014 (50%)
+- Demographic Category: Multiracial/Other | Undergraduate: 184 (6%) | Graduate: 66 (8%) | Overall %: 250 (6%)
+- Demographic Category: First-Generation College Students | Undergraduate: 995 (31%) | Graduate: 168 (20%) | Overall %: 1,163 (29%)
+--- c5
+Path: Cendara University Employee Handbook > Benefits Overview > 3.4 Professional Development
+Text: - Annual stipend of $800 for conferences, workshops, or continuing education.
+- Tuition reimbursement for approved coursework at Cendara or partner institutions (up to 50% tuition).
+- Access to on-campus seminars and leadership training.
+--- c6
+Path: Cendara University Undergraduate and Graduate Fee Structure > 3. Room (Housing)
+Text: - Housing Option: Traditional Double | Annual Range: $5,400 – $6,800 | Notes: Shared room, communal bathroom
+- Housing Option: Single (Private) | Annual Range: $7,200 – $9,100 | Notes: Private room, shared facilities
+- Housing Option: Suite-Style (2–4 students) | Annual Range: $8,600 – $10,400 | Notes: Shared suite, en-suite bathroom
+- Housing Option: Apartment (Upperclass/Grad only) | Annual Range: $9,800 – $12,250 | Notes: Kitchen, living room, private BR
+--- c7
+Path: Cendara University Entrance Exam Information > Exam Content and Format > Graduate Subject Exams
+Text: - Content and format are determined by each department; see graduate program entry in the Catalog (https://catalog.cendara.edu/graduate).
+--- c8
+Path: Cendara University Undergraduate and Graduate Fee Structure
+Text: Cendara University is committed to providing a transparent overview of the expected costs associated with enrollment. The fee ranges outlined below are for the academic year 2024–2025 and apply to both domestic and international students. Actual charges may vary based on chosen program, housing selection, dining preference, and individual course loads.
+--- c9
+Path: Cendara University Financial Aid Guide > 2. Scholarships > 2.3 Departmental & Donor Scholarships
+Text: Each department manages additional awards (ranging: $1,000–$6,000/year), often tied to academic major, talent, or declared area of interest.
+Visit scholarships.cendara.edu/departments (https://scholarships.cendara.edu/departments) for details and application instructions.
+--- c10
+Path: Cendara University Undergraduate and Graduate Fee Structure > 5. Additional/Estimated Expenses
+Text: - Expense Category: Books & Materials | Range (Annual): $950 – $1,400 | Description: Varies by discipline and course load
+- Expense Category: Course/Lab Fees | Range (Annual): $120 – $650 | Description: Charged for select courses (labs, art studios, etc.)
+- Expense Category: Transportation | Range (Annual): $650 – $1,200 | Description: Local bus pass, occasional travel, parking if applicable
+- Expense Category: Personal/Miscellaneous | Range (Annual): $1,300 – $2,100 | Description: Clothing, laundry, personal care, entertainment
+- Expense Category: Health Insurance | Range (Annual): $1,750 – $3,150 | Description: Required for those without comparable coverage
+- Expense Category: Study Abroad Fees | Range (Annual): $1,800 – $6,900 | Description: For approved global education program participants
+- Expense Category: Graduation Fee | Range (Annual): $90 – $200 | Description: Assessed in final semester
+
+======================================================================
+QUESTION q0669: How does the Aventro Swift Sedan compare to other sedans on the market?
+EXPECTED PASSAGES:
+  [P1] Aventro Swift Sedan is an elegant and performance-driven sedan designed for Indian roads. With a blend of advanced safety, modern features, and fuel-efficient technology, the Swift promises comfort, technology, and style. Available in Petrol, Diesel, Electric, and Hybrid variants.
+CHUNKS TO JUDGE (9):
+--- c1
+Path: Aventro Swift Sedan > Notable Features
+Text: - Safety: Dual airbags, ABS with EBD, Rear parking sensors, ESC
+- Technology: 11-inch touchscreen entertainment (X & ZX), Android Auto/Apple CarPlay
+- ADAS: Level 1 (X), Level 2 (ZX)
+- Entertainment: Harman Audio System (ZX)
+- Convenience: Push-button start, Keyless entry
+- Comfort: Automatic climate control, Leather seats (ZX only)
+- Camera: 360º camera (ZX only)
+- Wheels: 16" dual-tone alloy wheels (X & ZX)
+- Lighting: LED headlamps and DRLs
+--- c2
+Path: Aventro Swift Sedan > Overview
+Text: Aventro Swift Sedan is an elegant and performance-driven sedan designed for Indian roads. With a blend of advanced safety, modern features, and fuel-efficient technology, the Swift promises comfort, technology, and style. Available in Petrol, Diesel, Electric, and Hybrid variants.
+--- c3
+Path: Aventro Swift Sedan
+Text: Experience the next level of comfort, technology, and safety with the Aventro Swift Sedan!
+--- c4
+Path: Aventro Swift Sedan > Key Specifications
+Text: - Body Type: Sedan
+- Seating Capacity: 5
+- Transmission: Manual / Automatic (depending on variant)
+- Infotainment System: Up to 11-inch touchscreen
+- ADAS: Level 1 and Level 2 (on higher trims)
+- Audio: Up to Harman sound system
+- Upholstery: Premium leather seats (on ZX)
+--- c5
+Path: Aventro Motors Pvt. Ltd. > Why Choose Bolt Sedan?
+Text: Aventro Bolt Sedan is designed for buyers seeking a blend of performance, advanced technology, comfort, and safety—all at an accessible price point.
+--- c6
+Path: Aventro Prime Sedan > Overview
+Text: The Aventro Prime is an advanced sedan that blends style, comfort, and technology for the discerning modern driver. Designed for those who seek luxury and performance, the Prime boasts a sleek aerodynamic profile, a spacious interior, and state-of-the-art features across its variants. The Prime is available in four efficient powertrains: Petrol, Diesel, Electric, and Hybrid.
+--- c7
+Path: Aventro Motors Pvt. Ltd. > Aventro Car Models – Variants & Pricing > 5. Swift (Sedan)
+Text: - Variant: Petrol | Trim: Base | Price (Lakh): 7.6
+- Variant: Petrol | Trim: X | Price (Lakh): 8.1
+- Variant: Petrol | Trim: ZX | Price (Lakh): 8.6
+- Variant: Diesel | Trim: Base | Price (Lakh): 11.6
+- Variant: Diesel | Trim: X | Price (Lakh): 12.1
+- Variant: Diesel | Trim: ZX | Price (Lakh): 12.6
+- Variant: Electric | Trim: Base | Price (Lakh): 14.6
+- Variant: Electric | Trim: X | Price (Lakh): 15.1
+- Variant: Electric | Trim: ZX | Price (Lakh): 15.6
+- Variant: Hybrid | Trim: Base | Price (Lakh): 11.1
+- Variant: Hybrid | Trim: X | Price (Lakh): 11.6
+- Variant: Hybrid | Trim: ZX | Price (Lakh): 12.1
+--- c8
+Path: Aventro Motors Pvt. Ltd. > Bolt Sedan
+Text: Aventro Bolt Sedan is a premium mid-size sedan from Aventro Motors, designed for comfort, performance, and innovation. It is available in four fuel types—Petrol, Diesel, Electric, and Hybrid—each offered in three trims: Base, X, and ZX.
+--- c9
+Path: Aventro Swift Sedan > Swift Sedan Variants & Prices
+Text: - Variant: Petrol | Trim: Base | Price (Lakh ₹): 7.6 | Highlighted Features: Standard safety & comfort features
+- Variant:  | Trim: X | Price (Lakh ₹): 8.1 | Highlighted Features: 11-inch infotainment, ADAS Level 1
+- Variant:  | Trim: ZX | Price (Lakh ₹): 8.6 | Highlighted Features: 11-inch + Harman Audio, 360º camera, ADAS Level 2, Leather seats
+- Variant: Diesel | Trim: Base | Price (Lakh ₹): 11.6 | Highlighted Features: Standard safety & comfort features
+- Variant:  | Trim: X | Price (Lakh ₹): 12.1 | Highlighted Features: 11-inch infotainment, ADAS Level 1
+- Variant:  | Trim: ZX | Price (Lakh ₹): 12.6 | Highlighted Features: 11-inch + Harman Audio, 360º camera, ADAS Level 2, Leather seats
+- Variant: Electric | Trim: Base | Price (Lakh ₹): 14.6 | Highlighted Features: Standard EV features, fast charging
+- Variant:  | Trim: X | Price (Lakh ₹): 15.1 | Highlighted Features: 11-inch infotainment, ADAS Level 1
+- Variant:  | Trim: ZX | Price (Lakh ₹): 15.6 | Highlighted Features: 11-inch + Harman Audio, 360º camera, ADAS Level 2, Leather seats
+- Variant: Hybrid | Trim: Base | Price (Lakh ₹): 11.1 | Highlighted Features: Standard hybrid features
+- Variant:  | Trim: X | Price (Lakh ₹): 11.6 | Highlighted Features: 11-inch infotainment, ADAS Level 1
+- Variant:  | Trim: ZX | Price (Lakh ₹): 12.1 | Highlighted Features: 11-inch + Harman Audio, 360º camera, ADAS Level 2, Leather seats
+
