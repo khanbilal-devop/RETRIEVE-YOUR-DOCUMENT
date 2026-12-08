@@ -21,7 +21,7 @@ NAME = COLLECTION + "_filtered"  # name of this run (the old unfiltered file sta
 TOP_K = 5                        # how many chunks to keep for each question
 CHROMA_HOST = "localhost"
 CHROMA_PORT = 8000
-QUESTIONS_FILE = Path("data/dataset/datasets/Dataset categories - queries_01122025.csv")
+QUESTIONS_FILE = Path("data/dataset/datasets/evaluation_queries.csv")
 OUT_FILE = Path("data/retrieval/company_filter") / (NAME + "_top5.json")
 
 # The question file and the chunks spell one company differently.
