@@ -22,6 +22,6 @@ Rules:
 Write your labels to this file:
 `{LABELS}`
 
-Exact shape: {"q0008": {"P1": "full", "P2": "part", "P3": "none"}, "q0010": {...}, ...} — every question in the batch, and every passage id of that question, each with "full", "part" or "none". Then check the file parses with: python3 -m json.tool {LABELS} > /dev/null
+Exact shape: {"q0008": {"P1": "full", "P2": "part", "P3": "none"}, "q0010": {...}, ...} — every question in the batch, and every expected passage shown for that question (a question may show only some of its passages; label only those), each with "full", "part" or "none". Then check the file parses with: python3 -m json.tool {LABELS} > /dev/null
 
 Reply with one line only: number of questions judged, number of passages judged, and how many were full, part, none.

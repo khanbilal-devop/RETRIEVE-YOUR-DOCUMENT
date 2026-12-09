@@ -1,0 +1,30 @@
+problems: 0
+questions labelled: 1071 of 1071
+overall: {'complete': '799 (74.6%)', 'partial': '203 (19.0%)', 'missing': '69 (6.4%)'}
+repeat check: none (dropped to save tokens)
+passages: {'full': '1030 (76.1%)', 'part': '176 (13.0%)', 'none': '148 (10.9%)'}
+
+by company:   n   complete  partial  missing
+  ZX Bank                 323     83.3%     9.3%     7.4%
+  Aventro Motors          221     68.8%    25.8%     5.4%
+  Cendara University      186     72.0%    20.4%     7.5%
+  Velvera Technologies    177     70.6%    25.4%     4.0%
+  Cloudway 24             164     72.6%    20.1%     7.3%
+
+by question type:   n   complete  partial  missing
+  Procedural              248     76.2%    18.5%     5.2%
+  Descriptive             190     75.3%    17.4%     7.4%
+  Comparative             185     70.3%    25.9%     3.8%
+  Analytical              158     62.0%    31.6%     6.3%
+  Boolean                 155     87.7%     7.1%     5.2%
+  Open-Ended              100     75.0%    15.0%    10.0%
+  Temporal                 31     77.4%     0.0%    22.6%
+  Supporting                1    100.0%     0.0%     0.0%
+  Eligibility Inquiry       1    100.0%     0.0%     0.0%
+  Eligibility               1    100.0%     0.0%     0.0%
+  Safety                    1    100.0%     0.0%     0.0%
+
+by number of supporting facts (1, 2, 3+):   n   complete  partial  missing
+                       1  836     80.7%    12.8%     6.5%
+                       2  204     53.9%    38.7%     7.4%
+                       3   31     45.2%    54.8%     0.0%

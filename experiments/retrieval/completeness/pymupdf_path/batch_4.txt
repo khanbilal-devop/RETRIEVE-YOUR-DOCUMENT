@@ -1,0 +1,1035 @@
+JUDGE BATCH 4: 30 questions
+
+QUESTION q0125: How does the number of ZX Bank ATMs in Thimphu compare to those in Paro?
+EXPECTED PASSAGES:
+  [P1] (file: Bank ATMs in Bhutan.md) In Thimphu, ZX Bank has ATMs at Thimphu Main Branch and City Center Mall. In Paro, there are ATMs at Paro Town Branch and Paro Airport ATM. Thus, Thimphu has two ATMs, and Paro also has two ATMs.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: ZX Bank | Document: bank atms in bhutan | Section: ZX Bank ATMs in Bhutan
+- City Location/Branch: Thimphu Thimphu Main Branch | Address: 12 Chorten Lam, Norzin, Thimphu 11001
+- City Location/Branch: Thimphu City Center Mall | Address: 2nd Floor, Norzin Lam, Thimphu
+- City Location/Branch: Paro Paro Town Branch | Address: 11001 Main Street, Tshongdue, Paro 12001
+- City Location/Branch: Punakha Punakha Dzong Area | Address: Punakha-Trongsa Hwy, Punakha
+- City Location/Branch: Phuentsholing Phuentsholing Gate | Address: 13001 Bank Road, Opp. Main Gate,
+- City Location/Branch: Branch Phuentsholing Royal Market Square | Address: Phuentsholing 33/2 Shopping Ctr, Phuentsholing
+- City Location/Branch: ATM | Address: 21001
+- City Location/Branch: Wangdue Wangdue Branch | Address: Lobesa Bypass, Wangdue Phodrang
+- City Location/Branch: Bumthang Bumthang Township | Address: 14001 Cheokhor, Jakar, Bumthang 32001
+- City Location/Branch: Branch Samdrup Samdrup Jongkhar | Address: Dungsam Lam, Samdrup Jongkhar
+- City Location/Branch: Jongkhar Branch | Address: 42001
+- City Location/Branch: Trongsa Trongsa Shopping Complex | Address: Main Bazaar Rd, Trongsa 16001
+- City Location/Branch: Trashigang Trashigang Main Branch | Address: Khangkhu Complex, Trashigang 42001
+- City Location/Branch: Mongar Mongar Bazaar Branch | Address: Mongar Lower Market, Mongar
+- City Location/Branch: Gelephu Gelephu Central Branch | Address: 43001 Pelrithang Area, Gelephu 15001
+- City Location/Branch: Paro Paro Airport ATM | Address: Terminal Building, Paro Intl.
+- City Location/Branch: Haa Haa Town Point | Address: Airport Haa Dzong Area, Haa 13001
+--- [2] Company: ZX Bank | Document: about zx bank ltd | Section: ZX Bank Ltd. > Branch & ATM Network
+- Country: India | Branches: 560+ | ATMs: 1,200+
+- Country: Sri Lanka | Branches: 32 | ATMs: 40
+- Country: Bangladesh | Branches: 18 | ATMs: 30
+- Country: Bhutan | Branches: 8 | ATMs: 15
+- Country: Nepal | Branches: 20 | ATMs: 35
+--- [3] Company: ZX Bank | Document: atm locations at major hospitals | Section: ZX Bank ATM Locations at Major Hospitals > Coimbatore, Tamil Nadu
+- Kovai Medical Center and Hospital (KMCH) Avinashi Road, Coimbatore, Tamil Nadu 641014
+- PSG Hospitals Peelamedu, Coimbatore, Tamil Nadu 641004
+Note: Availability and locations of ATMs may change. Please check the ZX Bank Asia Branch & ATM Locator for latest information.
+--- [4] Company: ZX Bank | Document: atms at railway stations and airports | Section: ZX Bank ATM Locations at Major Railway Stations and Airports > 20. Coimbatore, Tamil Nadu
+- Railway Stations:
+  - Coimbatore Junction (CBE)
+- Airports:
+  - Coimbatore International Airport
+All ZX Bank ATMs at these locations support: Cash Withdrawal, Balance Enquiry, Mini Statements, Fund Transfer (card-to-card), Fast Pay, and Recharge Services. Many ATMs have 24x7 security and multi-language interface.
+--- [5] Company: ZX Bank | Document: bangladesh atm locations | Section: ZX Bank – Bangladesh ATM Locations
+ZX Bank provides convenient banking access across Bangladesh through its growing ATM network. Below is a list of our ATM locations and addresses:
+- No.: 1 | City: Dhaka | Address: Plot 12, Gulshan Avenue, Gulshan-2, Dhaka-1212
+- No.: 2 | City: Dhaka | Address: 101 Motijheel Commercial Area, Dhaka-1000
+- No.: 3 | City: Chattogram | Address: 33 Agrabad C/A, Chattogram-4100
+- No.: 4 | City: Sylhet | Address: 15 Zindabazar, Sylhet-3100
+- No.: 5 | City: Khulna | Address: 55 Upper Jessore Road, Khulna-9100
+- No.: 6 | City: Rajshahi | Address: 8 Boalia, Rajshahi-6000
+- No.: 7 | City: Barisal | Address: 21 Sadar Road, Barisal-8200
+- No.: 8 | City: Rangpur | Address: 40 Station Road, Rangpur-5400
+- No.: 9 | City: Mymensingh | Address: 73 Kachijhuli, Mymensingh-2200
+- No.: 10 | City: Cumilla | Address: 92 Kandirpar, Cumilla-3500
+- No.: 11 | City: Narayanganj | Address: 7 Tanbazar, Narayanganj-1400
+- No.: 12 | City: Gazipur | Address: 65 Joydebpur, Gazipur-1700
+- No.: 13 | City: Bogura | Address: 20 Sherpur Road, Bogura-5800
+- No.: 14 | City: Jessore | Address: 13 Monihar More, Jessore-7400
+- No.: 15 | City: Savar | Address: 44 Thana Road, Savar, Dhaka-1340
+- No.: 16 | City: Sirajganj | Address: 77 Station Road, Sirajganj-6700
+- No.: 17 | City: Tangail | Address: 11 Pouroshova Road, Tangail-1900
+- No.: 18 | City: Pabna | Address: 29 Hazi Ahmed Road, Pabna-6600
+
+======================================================================
+QUESTION q0151: How many branches does ZX Bank have in North Surat?
+EXPECTED PASSAGES:
+  [P1] (file: Surat Branch Network.md) | Branch Address | IFSC Code | Contact Number |
+|--------------------------------------------------------|----------------|--------------------|
+| Shop 12-14, North Plaza, Adajan Road, Adajan | ZXIN0001011 | 0261-2980111 |
+| 2nd Floor, Vrundavan Complex, Pal Gam, North Surat | ZXIN0001012 | 0261-2980222 |
+| G-6, Golden Arcade, L.P. Savani Road, Surat | ZXIN0001013 | 0261-2980333 |
+| F-5, Shree Hallmark, Nana Varachha Main Road | ZXIN0001014 | 0261-2980444 |
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: ZX Bank | Document: surat branch network | Section: ZX Bank Surat Branch Network
+ZX Bank Ltd. is committed to delivering accessible and reliable banking services across Surat, one of Gujarat’s fastest-growing urban centers. With a robust network spanning the city’s North, South, East, West, and Central regions, ZX Bank ensures that individuals and businesses can conveniently access modern financial solutions close to home. Each branch offers a full suite of retail, corporate, and digital services—supported by experienced staff and state-of-the-art banking infrastructure.
+--- [2] Company: ZX Bank | Document: surat branch network | Section: ZX Bank Surat Branch Network > North Surat
+- Branch Address: Shop 12-14, North Plaza, Adajan Road, | IFSC Code: ZXIN0001011 | Contact Number: 0261-2980111
+- Branch Address: Adajan 2nd Floor, Vrundavan Complex, Pal Gam, | IFSC Code: ZXIN0001012 | Contact Number: 0261-2980222
+- Branch Address: North Surat G-6, Golden Arcade, L.P. Savani Road, | IFSC Code: ZXIN0001013 | Contact Number: 0261-2980333
+- Branch Address: Surat F-5, Shree Hallmark, Nana Varachha Main | IFSC Code: ZXIN0001014 | Contact Number: 0261-2980444
+- Branch Address: Road | IFSC Code:  | Contact Number: 
+--- [3] Company: ZX Bank | Document: surat branch network | Section: ZX Bank Surat Branch Network > Central Surat
+- Branch Address: 1st Floor, Sagar Building, Chowk Bazar | IFSC Code: ZXIN0005011 | Contact Number: 0261-2310111
+- Branch Address: Shop 7, Surya Towers, Ring Road, Near | IFSC Code: ZXIN0005012 | Contact Number: 0261-2310222
+- Branch Address: Textiles Market F-3, Sukhsagar Complex, Nanpura | IFSC Code: ZXIN0005013 | Contact Number: 0261-2310333
+- Branch Address: Ground Floor, Mehul Nagar, Railway Station Area | IFSC Code: ZXIN0005014 | Contact Number: 0261-2310444
+--- [4] Company: ZX Bank | Document: surat branch network | Section: ZX Bank Surat Branch Network > East Surat
+- Branch Address: Ground Floor, Maneckji Sheri, Katargam | IFSC Code: ZXIN0003011 | Contact Number: 0261-2400111
+- Branch Address: Shop 6, Siddhi Mall, Varachha Road, East | IFSC Code: ZXIN0003012 | Contact Number: 0261-2400222
+- Branch Address: Surat F-9, Satkar Shopping Centre, Puna Gam | IFSC Code: ZXIN0003013 | Contact Number: 0261-2400333
+- Branch Address: F-12, Ambika Complex, Ved Road | IFSC Code: ZXIN0003014 | Contact Number: 0261-2400444
+--- [5] Company: ZX Bank | Document: surat branch network | Section: ZX Bank Surat Branch Network > West Surat
+- Branch Address: Shop 21, Raj Residency, Ghod Dod Road | IFSC Code: ZXIN0004011 | Contact Number: 0261-2210111
+- Branch Address: Shop 101, Suryadaya Complex, Vesu Main | IFSC Code: ZXIN0004012 | Contact Number: 0261-2210222
+- Branch Address: Road FF-10, Crystal Arcade, Piplod | IFSC Code: ZXIN0004013 | Contact Number: 0261-2210333
+
+======================================================================
+QUESTION q0148: Is collateral required for personal loans at ZX Bank Ltd.?
+EXPECTED PASSAGES:
+  [P1] (file: Personal Loan.md) Features & Benefits: Zero Collateral: No need for security or guarantor.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: ZX Bank | Document: personal loan information | Section: ZX Bank Ltd. – Personal Loan Information
+ZX Bank Ltd. offers flexible Personal Loans designed to meet your financial needs—whether it’s for weddings, education, travel, medical emergencies, or personal projects—with competitive rates and simple documentation.
+--- [2] Company: ZX Bank | Document: personal loan | Section: ZX Bank Ltd. – Personal Loan Information
+ZX Bank Ltd. offers flexible Personal Loans designed to meet your financial needs—whether it’s for weddings, education, travel, medical emergencies, or personal projects—with competitive rates and simple documentation.
+--- [3] Company: ZX Bank | Document: personal loan information | Section: ZX Bank Ltd. – Personal Loan Information > Documentation Required > For Self-Employed Individuals:
+- Completed Application Form
+- Photo Identity & Address Proof
+- Last 2 years’ Income Tax Returns
+- Business Continuity Proof (Trade license, GST certificate, etc.)
+- Last 6 months’ Bank Statements
+- PAN Card (for Indian applicants)
+--- [4] Company: ZX Bank | Document: personal loan | Section: ZX Bank Ltd. – Personal Loan Information > Documentation Required > For Self-Employed Individuals:
+- Completed Application Form
+- Photo Identity & Address Proof
+- Last 2 years’ Income Tax Returns
+- Business Continuity Proof (Trade license, GST certificate, etc.)
+- Last 6 months’ Bank Statements
+- PAN Card (for Indian applicants)
+--- [5] Company: ZX Bank | Document: personal loan information | Section: ZX Bank Ltd. – Personal Loan Information > Features & Benefits
+- Loan Amount: Up to ₹30,00,000 (INR) or equivalent in local currency
+- Flexible Tenure: 12 to 60 months
+- Quick Approval: Instant eligibility check & digital application
+- Zero Collateral: No need for security or guarantor
+- Part-Payment & Foreclosure: Convenient repayment options
+
+======================================================================
+QUESTION q0166: How do I start using ASK Zia on WhatsApp?
+EXPECTED PASSAGES:
+  [P1] (file: ASK Zia – Your 24:7 Banking Assistant.md) To use ASK Zia on WhatsApp, save the official number +91-XXX-XXX-XXXX, send "Hello Zia," and follow the prompts to access banking features.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: ZX Bank | Document: ask zia - your 24:7 banking assistant | Section: ASK Zia – Your 24/7 Banking Assistant > ASK Zia on WhatsApp
+- Easy Onboarding: Start a chat by saving our official number and saying “Hello Zia!”
+- Quick Banking Tasks: Balance checks, mini statements, fund transfers, bill payments—all from your WhatsApp chat.
+- Bill Reminders & Alerts: Receive timely reminders and transaction notifications.
+- Personal Financial Insights: Zia summarizes spending and gives savings tips.
+- Language Support: Interact in English, Hindi, Sinhala, Bengali, and Nepali.
+--- [2] Company: ZX Bank | Document: ask zia - your 24:7 banking assistant | Section: ASK Zia – Your 24/7 Banking Assistant > How to Use > On WhatsApp
+1. Save our official WhatsApp number: +91-XXX-XXX-XXXX
+2. Send a message: Hello Zia
+3. Follow prompts to access banking features.
+--- [3] Company: ZX Bank | Document: ask zia - your 24:7 banking assistant | Section: ASK Zia – Your 24/7 Banking Assistant
+Meet ASK Zia, ZX Bank’s intelligent AI-powered chatbot, designed to make your banking experience seamless, simple, and secure. Now available on both our website and WhatsApp!
+--- [4] Company: ZX Bank | Document: ask zia - your 24:7 banking assistant | Section: ASK Zia – Your 24/7 Banking Assistant > How to Use > On Website
+1. Look for the Zia chat icon on www.zxbank.asia.
+2. Start typing your question – Zia responds instantly!
+--- [5] Company: ZX Bank | Document: ask zia - your 24:7 banking assistant | Section: ASK Zia – Your 24/7 Banking Assistant > Safe & Private
+ASK Zia uses end-to-end encryption, secure authentication, and never asks for sensitive data like your PIN or passwords.
+
+======================================================================
+QUESTION q0167: What makes ASK Zia a secure banking assistant?
+EXPECTED PASSAGES:
+  [P1] (file: ASK Zia – Your 24:7 Banking Assistant.md) ASK Zia features end-to-end encryption, secure authentication, and never asks for sensitive data like PINs or passwords, ensuring compliance with ZX Bank’s privacy and security policies.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: ZX Bank | Document: ask zia - your 24:7 banking assistant | Section: ASK Zia – Your 24/7 Banking Assistant
+Meet ASK Zia, ZX Bank’s intelligent AI-powered chatbot, designed to make your banking experience seamless, simple, and secure. Now available on both our website and WhatsApp!
+--- [2] Company: ZX Bank | Document: ask zia - your 24:7 banking assistant | Section: ASK Zia – Your 24/7 Banking Assistant > Safe & Private
+ASK Zia uses end-to-end encryption, secure authentication, and never asks for sensitive data like your PIN or passwords.
+--- [3] Company: ZX Bank | Document: ask zia - your 24:7 banking assistant | Section: ASK Zia – Your 24/7 Banking Assistant > ASK Zia on Website
+- Instant Answers: Get real-time responses to your banking queries.
+- Smart Assistance: From locating branches and ATMs to product information (accounts, loans, credit cards, etc.).
+- Secure Service Requests: Request statements, check balances, or block lost cards—directly from your browser.
+- Product Comparisons: Let Zia guide you to the right savings account, loan, or card.
+- 24/7 Availability: Zia is always online, ready to help whenever you visit www.zxbank.asia.
+--- [4] Company: ZX Bank | Document: ask zia - your 24:7 banking assistant | Section: ASK Zia – Your 24/7 Banking Assistant > Why Ask Zia?
+- No queues, no waiting.
+- Simple answers for complex questions.
+- Personalized, friendly, and multilingual support.
+- Works anytime, anywhere in South Asia.
+Have a question? Just ASK Zia!
+--- [5] Company: ZX Bank | Document: ask zia - your 24:7 banking assistant | Section: ASK Zia – Your 24/7 Banking Assistant > Safe & Private
+All actions performed via Zia comply with ZX Bank’s privacy and security policies.
+
+======================================================================
+QUESTION q0145: Why does ZX Bank Ltd. offer personal loans without collateral?
+EXPECTED PASSAGES:
+  [P2] (file: Personal Loan.md) Features & Benefits: Zero Collateral: No need for security or guarantor means ZX Bank Ltd. aims to make loans accessible, reducing the barrier to entry for borrowers who may not have assets to pledge.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: ZX Bank | Document: personal loan information | Section: ZX Bank Ltd. – Personal Loan Information
+ZX Bank Ltd. offers flexible Personal Loans designed to meet your financial needs—whether it’s for weddings, education, travel, medical emergencies, or personal projects—with competitive rates and simple documentation.
+--- [2] Company: ZX Bank | Document: personal loan | Section: ZX Bank Ltd. – Personal Loan Information
+ZX Bank Ltd. offers flexible Personal Loans designed to meet your financial needs—whether it’s for weddings, education, travel, medical emergencies, or personal projects—with competitive rates and simple documentation.
+--- [3] Company: ZX Bank | Document: personal loan information | Section: ZX Bank Ltd. – Personal Loan Information > Features & Benefits
+- Loan Amount: Up to ₹30,00,000 (INR) or equivalent in local currency
+- Flexible Tenure: 12 to 60 months
+- Quick Approval: Instant eligibility check & digital application
+- Zero Collateral: No need for security or guarantor
+- Part-Payment & Foreclosure: Convenient repayment options
+--- [4] Company: ZX Bank | Document: personal loan | Section: ZX Bank Ltd. – Personal Loan Information > Features & Benefits
+- Loan Amount: Up to ₹30,00,000 (INR) or equivalent in local currency
+- Flexible Tenure: 12 to 60 months
+- Quick Approval: Instant eligibility check & digital application
+- Zero Collateral: No need for security or guarantor
+- Part-Payment & Foreclosure: Convenient repayment options
+--- [5] Company: ZX Bank | Document: zx bank gold loan | Section: ZX Bank Gold Loan
+ZX Bank offers flexible Gold Loans, providing customers with quick access to funds using their gold jewelry as collateral. Our Gold Loan products are designed for individuals seeking instant liquidity for business needs, emergencies, education, or any personal requirement.
+
+======================================================================
+QUESTION q0138: How can I contact the ZX Bank branch in Rau, Indore?
+EXPECTED PASSAGES:
+  [P1] (file: Branch Network in Indore.md) | Branch Address | IFSC Code | Contact Number |
+|---------------------------------------------|----------------|------------------|
+| 101 Main Road, Near IT Park, Rau, Indore | ZXIN0002101 | 0731-6023101 |
+| Shop 12, Sai Market, AB Road, Rau, Indore | ZXIN0002102 | 0731-6023192 |
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: ZX Bank | Document: branch network in indore | Section: ZX Bank Branch Network in Indore > Rau Region
+- Branch Address: 101 Main Road, Near IT Park, Rau, | IFSC Code: ZXIN0002101 | Contact Number: 0731-6023101
+- Branch Address: Indore Shop 12, Sai Market, AB Road, Rau, | IFSC Code: ZXIN0002102 | Contact Number: 0731-6023192
+- Branch Address: Indore | IFSC Code:  | Contact Number: 
+--- [2] Company: ZX Bank | Document: branch network in indore | Section: ZX Bank Branch Network in Indore > Annapurna Region
+- Branch Address: 10 Annapurna Main Road, Annapurna | IFSC Code: ZXIN0002402 | Contact Number: 0731-6028152
+- Branch Address: Nagar, Indore | IFSC Code:  | Contact Number: 
+--- [3] Company: ZX Bank | Document: branch network in indore | Section: ZX Bank Branch Network in Indore > Palasia Region
+- Branch Address: 14 Silver Arc Plaza, New Palasia, Indore | IFSC Code: ZXIN0002301 | Contact Number: 0731-6029081
+- Branch Address: 303, Laxmi Tower, Near ICICI Bank, Old | IFSC Code: ZXIN0002307 | Contact Number: 0731-6029170
+- Branch Address: Palasia, Indore | IFSC Code:  | Contact Number: 
+--- [4] Company: ZX Bank | Document: branch network in indore | Section: ZX Bank Branch Network in Indore > Vijay Nagar Region
+- Branch Address: GF-2, Malhar Mega Mall, Vijay Nagar, | IFSC Code: ZXIN0002201 | Contact Number: 0731-6027221
+- Branch Address: Indore 78/A, Scheme No. 54, Close to C21 Mall, | IFSC Code: ZXIN0002203 | Contact Number: 0731-6027233
+- Branch Address: Vijay Nagar, Indore | IFSC Code:  | Contact Number: 
+--- [5] Company: ZX Bank | Document: branch network in indore | Section: ZX Bank Branch Network in Indore > Sudama Nagar Region
+- Branch Address: 89, Sector D, Near Bus Stand, Sudama | IFSC Code: ZXIN0002506 | Contact Number: 0731-6029820
+- Branch Address: Nagar, Indore | IFSC Code:  | Contact Number: 
+
+======================================================================
+QUESTION q0127: What are the ZX Bank ATM locations in Chennai?
+EXPECTED PASSAGES:
+  [P1] (file: ATMs at Major Colleges & Universities.md) ## Chennai, Tamil Nadu
+- **Indian Institute of Technology Madras (IITM)**
+ - Address: Near Himalaya Mess, IIT Madras, Chennai, TN 600036
+
+- **Loyola College**
+ - Address: Main Gate, Sterling Road, Nungambakkam, Chennai, TN 600034
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: ZX Bank | Document: zx bank atm network at major parks - india | Section: ZX Bank ATM Network at Major Parks – India > Chennai – Tamil Nadu
+1. Semmozhi Poonga ATM
+  - Address: Cathedral Road Entrance, Teynampet, Chennai, 600086
+2. Guindy National Park ATM
+  - Address: Near Main Gate, Rangeguindy, Chennai, 600022
+3. Anna Nagar Tower Park ATM
+  - Address: Park Entry, 2nd Ave, Anna Nagar, Chennai, 600040
+4. Natesan Park ATM
+  - Address: North Boag Road, T. Nagar, Chennai, 600017
+5. Tholkappia Poonga (Adyar Eco Park) ATM
+  - Address: Greenways Road Entry, Raja Annamalai Puram, Chennai, 600028
+6. Chetpet EcoPark ATM
+  - Address: Main Entry, Chetpet, Chennai, 600031
+--- [2] Company: ZX Bank | Document: atm locations at major hospitals | Section: ZX Bank ATM Locations at Major Hospitals > Chennai, Tamil Nadu
+- Apollo Hospitals Greams Road 21, Greams Lane, Off Greams Road, Chennai, Tamil Nadu 600006
+- Government General Hospital EVR Periyar Salai, Park Town, Chennai, Tamil Nadu 600003
+--- [3] Company: ZX Bank | Document: beach road atms list (major indian cities) | Section: ZX Bank – Beach Road ATMs List (Major Indian Cities) > Chennai – Tamil Nadu
+1. ZX Bank ATM – Marina Beach (Near Gandhi Statue)
+  - Kamarajar Salai, Triplicane, Chennai, Tamil Nadu 600005
+2. ZX Bank ATM – Elliot’s Beach (Besant Nagar)
+  - Elliot’s Promenade, Besant Nagar, Chennai, Tamil Nadu 600090
+3. ZX Bank ATM – Thiruvanmiyur Beach
+  - Thiruvanmiyur Beach Road, Thiruvanmiyur, Chennai, Tamil Nadu 600041
+4. ZX Bank ATM – Neelankarai Beach
+  - East Coast Road, Neelankarai, Chennai, Tamil Nadu 600115
+5. ZX Bank ATM – Palavakkam Beach
+  - SH 49, Palavakkam Beach Road, Chennai, Tamil Nadu 600041
+6. ZX Bank ATM – Santhome Beach
+  - Santhome High Road, Santhome, Chennai, Tamil Nadu 600004
+7. ZX Bank ATM – Kovalam Beach (Chennai Suburb)
+  - Kovalam Beach Road, Kovalam, Chennai, Tamil Nadu 603112
+--- [4] Company: ZX Bank | Document: atm locations at major shopping malls | Section: ZX Bank ATM Locations at Major Shopping Malls > Chennai – Tamil Nadu
+- Express Avenue Mall
+  - Address: Express Estate, Royapettah, Chennai, Tamil Nadu 600002
+- Phoenix MarketCity
+  - Address: 142, Velachery Main Road, Velachery, Chennai, Tamil Nadu
+--- [5] Company: ZX Bank | Document: atm locations at major shopping malls | Section: ZX Bank ATM Locations at Major Shopping Malls > Chennai – Tamil Nadu
+600042
+- Spencer Plaza
+  - Address: 768, Anna Salai, Chennai, Tamil Nadu 600002
+
+======================================================================
+QUESTION q0124: Why might ZX Bank have chosen these locations for their ATMs in Bhutan?
+EXPECTED PASSAGES:
+  [P1] (file: Bank ATMs in Bhutan.md) ZX Bank offers convenient access to its digital banking services in Bhutan through a network of ATM locations. The locations include key areas like Thimphu Main Branch, City Center Mall, Paro Airport, and other strategic places across Bhutan, suggesting a focus on high-traffic or significant commercial and residential areas.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: ZX Bank | Document: bank atms in bhutan | Section: ZX Bank ATMs in Bhutan
+ZX Bank offers convenient access to its digital banking services in Bhutan through a network of ATM locations. Below are the details of our available ATMs across the country (dummy addresses for representative purposes).
+--- [2] Company: ZX Bank | Document: bank atms in bhutan | Section: ZX Bank ATMs in Bhutan
+- City Location/Branch: Thimphu Thimphu Main Branch | Address: 12 Chorten Lam, Norzin, Thimphu 11001
+- City Location/Branch: Thimphu City Center Mall | Address: 2nd Floor, Norzin Lam, Thimphu
+- City Location/Branch: Paro Paro Town Branch | Address: 11001 Main Street, Tshongdue, Paro 12001
+- City Location/Branch: Punakha Punakha Dzong Area | Address: Punakha-Trongsa Hwy, Punakha
+- City Location/Branch: Phuentsholing Phuentsholing Gate | Address: 13001 Bank Road, Opp. Main Gate,
+- City Location/Branch: Branch Phuentsholing Royal Market Square | Address: Phuentsholing 33/2 Shopping Ctr, Phuentsholing
+- City Location/Branch: ATM | Address: 21001
+- City Location/Branch: Wangdue Wangdue Branch | Address: Lobesa Bypass, Wangdue Phodrang
+- City Location/Branch: Bumthang Bumthang Township | Address: 14001 Cheokhor, Jakar, Bumthang 32001
+- City Location/Branch: Branch Samdrup Samdrup Jongkhar | Address: Dungsam Lam, Samdrup Jongkhar
+- City Location/Branch: Jongkhar Branch | Address: 42001
+- City Location/Branch: Trongsa Trongsa Shopping Complex | Address: Main Bazaar Rd, Trongsa 16001
+- City Location/Branch: Trashigang Trashigang Main Branch | Address: Khangkhu Complex, Trashigang 42001
+- City Location/Branch: Mongar Mongar Bazaar Branch | Address: Mongar Lower Market, Mongar
+- City Location/Branch: Gelephu Gelephu Central Branch | Address: 43001 Pelrithang Area, Gelephu 15001
+- City Location/Branch: Paro Paro Airport ATM | Address: Terminal Building, Paro Intl.
+- City Location/Branch: Haa Haa Town Point | Address: Airport Haa Dzong Area, Haa 13001
+--- [3] Company: ZX Bank | Document: bangladesh atm locations | Section: ZX Bank – Bangladesh ATM Locations
+ZX Bank provides convenient banking access across Bangladesh through its growing ATM network. Below is a list of our ATM locations and addresses:
+- No.: 1 | City: Dhaka | Address: Plot 12, Gulshan Avenue, Gulshan-2, Dhaka-1212
+- No.: 2 | City: Dhaka | Address: 101 Motijheel Commercial Area, Dhaka-1000
+- No.: 3 | City: Chattogram | Address: 33 Agrabad C/A, Chattogram-4100
+- No.: 4 | City: Sylhet | Address: 15 Zindabazar, Sylhet-3100
+- No.: 5 | City: Khulna | Address: 55 Upper Jessore Road, Khulna-9100
+- No.: 6 | City: Rajshahi | Address: 8 Boalia, Rajshahi-6000
+- No.: 7 | City: Barisal | Address: 21 Sadar Road, Barisal-8200
+- No.: 8 | City: Rangpur | Address: 40 Station Road, Rangpur-5400
+- No.: 9 | City: Mymensingh | Address: 73 Kachijhuli, Mymensingh-2200
+- No.: 10 | City: Cumilla | Address: 92 Kandirpar, Cumilla-3500
+- No.: 11 | City: Narayanganj | Address: 7 Tanbazar, Narayanganj-1400
+- No.: 12 | City: Gazipur | Address: 65 Joydebpur, Gazipur-1700
+- No.: 13 | City: Bogura | Address: 20 Sherpur Road, Bogura-5800
+- No.: 14 | City: Jessore | Address: 13 Monihar More, Jessore-7400
+- No.: 15 | City: Savar | Address: 44 Thana Road, Savar, Dhaka-1340
+- No.: 16 | City: Sirajganj | Address: 77 Station Road, Sirajganj-6700
+- No.: 17 | City: Tangail | Address: 11 Pouroshova Road, Tangail-1900
+- No.: 18 | City: Pabna | Address: 29 Hazi Ahmed Road, Pabna-6600
+--- [4] Company: ZX Bank | Document: bank atms in bhutan | Section: ZX Bank ATMs in Bhutan
+Total ZX Bank ATMs in Bhutan: 15
+All ZX Bank ATMs offer: - 24/7 cash withdrawal - Balance inquiry - Mini-
+--- [5] Company: ZX Bank | Document: branch network in bhutan | Section: ZX Bank – Branch Network in Bhutan
+ZX Bank Ltd. has established a robust and accessible banking infrastructure across Bhutan, supporting both urban and semi-urban communities. The branch network ensures that customers in key regions — Thimphu, Paro, Punakha, Phuentsholing, and Gelephu — have convenient access to retail banking, digital services, and remittance facilities. Below, find region-wise details of branch locations, IFSC codes, and contact numbers to assist customers in connecting with our local banking offices.
+
+======================================================================
+QUESTION q0135: How can I find the contact number for the ZX Bank branch in Viman Nagar?
+EXPECTED PASSAGES:
+  [P1] (file: Pune Branch Network.md) You can find the contact number for the Viman Nagar branch of ZX Bank in the East Pune section of their branch directory: 020-3349 5517.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: ZX Bank | Document: branch network in indore | Section: ZX Bank Branch Network in Indore > Vijay Nagar Region
+- Branch Address: GF-2, Malhar Mega Mall, Vijay Nagar, | IFSC Code: ZXIN0002201 | Contact Number: 0731-6027221
+- Branch Address: Indore 78/A, Scheme No. 54, Close to C21 Mall, | IFSC Code: ZXIN0002203 | Contact Number: 0731-6027233
+- Branch Address: Vijay Nagar, Indore | IFSC Code:  | Contact Number: 
+--- [2] Company: ZX Bank | Document: branch network in indore | Section: ZX Bank Branch Network in Indore > Sudama Nagar Region
+- Branch Address: 89, Sector D, Near Bus Stand, Sudama | IFSC Code: ZXIN0002506 | Contact Number: 0731-6029820
+- Branch Address: Nagar, Indore | IFSC Code:  | Contact Number: 
+--- [3] Company: ZX Bank | Document: visakhapatnam branch network | Section: ZX Bank Ltd. – Visakhapatnam Branch Network > East Visakhapatnam
+- Branch Address: 38-44-7, Near Jagadamba Centre, | IFSC Code: ZXIN0001300 | Contact Number: 0891-2592300
+- Branch Address: Dwarakanagar | IFSC Code:  | Contact Number: 
+--- [4] Company: ZX Bank | Document: visakhapatnam branch network | Section: ZX Bank Ltd. – Visakhapatnam Branch Network > South Visakhapatnam
+- Branch Address: 5-72-1, Gajuwaka Junction, Opp. RTC Complex | IFSC Code: ZXIN0001200 | Contact Number: 0891-2563342
+- Branch Address: Door No. 101, Kurmannapalem Main Road | IFSC Code: ZXIN0001201 | Contact Number: 0891-2578846
+--- [5] Company: ZX Bank | Document: visakhapatnam branch network | Section: ZX Bank Ltd. – Visakhapatnam Branch Network > Central Visakhapatnam
+- Branch Address: Door No. 17-1-23, Siripuram Junction, Main | IFSC Code: ZXIN0001500 | Contact Number: 0891-2730114
+- Branch Address: Road | IFSC Code:  | Contact Number: 
+- Branch Address: 4th Floor, RK Beach Towers, Beach Road | IFSC Code: ZXIN0001501 | Contact Number: 0891-2568871
+
+======================================================================
+QUESTION q0168: How is ASK Zia different on the website versus WhatsApp?
+EXPECTED PASSAGES:
+  [P1] (file: ASK Zia – Your 24:7 Banking Assistant.md) On the website, ASK Zia provides Instant Answers, Product Comparisons, and Secure Service Requests. On WhatsApp, it offers Quick Banking Tasks, Bill Reminders & Alerts, and Personal Financial Insights.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: ZX Bank | Document: ask zia - your 24:7 banking assistant | Section: ASK Zia – Your 24/7 Banking Assistant
+Meet ASK Zia, ZX Bank’s intelligent AI-powered chatbot, designed to make your banking experience seamless, simple, and secure. Now available on both our website and WhatsApp!
+--- [2] Company: ZX Bank | Document: ask zia - your 24:7 banking assistant | Section: ASK Zia – Your 24/7 Banking Assistant > ASK Zia on WhatsApp
+- Easy Onboarding: Start a chat by saving our official number and saying “Hello Zia!”
+- Quick Banking Tasks: Balance checks, mini statements, fund transfers, bill payments—all from your WhatsApp chat.
+- Bill Reminders & Alerts: Receive timely reminders and transaction notifications.
+- Personal Financial Insights: Zia summarizes spending and gives savings tips.
+- Language Support: Interact in English, Hindi, Sinhala, Bengali, and Nepali.
+--- [3] Company: ZX Bank | Document: ask zia - your 24:7 banking assistant | Section: ASK Zia – Your 24/7 Banking Assistant > Safe & Private
+ASK Zia uses end-to-end encryption, secure authentication, and never asks for sensitive data like your PIN or passwords.
+--- [4] Company: ZX Bank | Document: ask zia - your 24:7 banking assistant | Section: ASK Zia – Your 24/7 Banking Assistant > How to Use > On WhatsApp
+1. Save our official WhatsApp number: +91-XXX-XXX-XXXX
+2. Send a message: Hello Zia
+3. Follow prompts to access banking features.
+--- [5] Company: ZX Bank | Document: ask zia - your 24:7 banking assistant | Section: ASK Zia – Your 24/7 Banking Assistant > Why Ask Zia?
+- No queues, no waiting.
+- Simple answers for complex questions.
+- Personalized, friendly, and multilingual support.
+- Works anytime, anywhere in South Asia.
+Have a question? Just ASK Zia!
+
+======================================================================
+QUESTION q0147: What are the interest rates for personal loans for salaried versus self-employed individuals in India?
+EXPECTED PASSAGES:
+  [P1] (file: Personal Loan.md) Interest Rate: 
+| Customer Category | Interest Rate (per annum) |
+|----------------------------------|:----------------------------------------:|
+| Salaried (India, Sri Lanka) | 11.75% – 17.99% |
+| Self-Employed (India, Sri Lanka) | 13.25% – 19.99% |
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: ZX Bank | Document: personal loan information | Section: ZX Bank Ltd. – Personal Loan Information > Interest Rate
+- Customer Category: Salaried (India, Sri Lanka) Self-Employed (India, Sri Lanka) | Interest Rate (per annum): 11.75% – 17.99% 13.25% – 19.99%
+- Customer Category: Bangladesh, Bhutan, Nepal | Interest Rate (per annum): 13.50% – 21.00%*
+--- [2] Company: ZX Bank | Document: personal loan | Section: ZX Bank Ltd. – Personal Loan Information > Interest Rate
+- Customer Category: Salaried (India, Sri Lanka) Self-Employed (India, Sri Lanka) | Interest Rate (per annum): 11.75% – 17.99% 13.25% – 19.99%
+- Customer Category: Bangladesh, Bhutan, Nepal | Interest Rate (per annum): 13.50% – 21.00%*
+--- [3] Company: ZX Bank | Document: zx bank bike loan | Section: ZX Bank Bike Loan > ## Eligibility
+- Age: 21–60 years
+- Salaried/Self-employed individuals & business owners
+- Minimum Income: ₹8,000/month (varies by region)
+- CIBIL Score: Above 650 preferred
+--- [4] Company: ZX Bank | Document: zx bank house loan | Section: ZX Bank House Loan > Key Features
+- Feature: Eligible Applicants | Details: Salaried, Self-employed, NRIs
+- Feature: Loan Amount | Details: ₹ 5 lakhs – ₹ 10 crores
+- Feature: Tenure | Details: Up to 30 years
+- Feature: Processing Fee | Details: Starting at 0.25%* of loan amount
+- Feature: Interest Type | Details: Fixed / Floating
+- Feature: Top-up Loans Balance Transfer | Details: Available Easy switch from other banks
+--- [5] Company: ZX Bank | Document: zx bank car loan | Section: ZX Bank Car Loan > Eligibility
+- Salaried individuals: Age 21–60 | Minimum monthly income: ₹20,000 (varies by region)
+- Self-employed/professionals: Age 21–65 | Minimum business vintage: 2 years
+
+======================================================================
+QUESTION q0134: How does the number of branches in Central Pune compare to West Pune for ZX Bank Ltd.?
+EXPECTED PASSAGES:
+  [P1] (file: Pune Branch Network.md) Central Pune and West Pune both have 8 branches each, including locations such as Shivaji Nagar, Deccan Gymkhana, Sadashiv Peth in Central Pune, and Aundh, Baner, Hinjawadi in West Pune.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: ZX Bank | Document: pune branch network | Section: ZX Bank Ltd. – Pune Branch Network Directory
+Pune, a vibrant metropolis and commercial hub of Maharashtra, is well-served by ZX Bank Ltd.’s comprehensive branch network. The bank’s presence is strategically distributed across North, South, East, West, and Central Pune, ensuring convenient access to retail, SME, and digital banking solutions for individuals and businesses alike. This regional spread demonstrates ZX Bank’s commitment to accessibility, customer service, and financial inclusion throughout the city. Below, you’ll find the detailed listings of 40 ZX Bank branches categorized by region, with branch addresses, IFSC codes, and contact numbers.
+--- [2] Company: ZX Bank | Document: pune branch network | Section: ZX Bank Ltd. – Pune Branch Network Directory > Central Pune
+- Branch Address: Shivaji Nagar, J.M. Road, Opp. | IFSC Code: ZXIN0001601 | Contact Number: 020-3472 1180
+- Branch Address: Balgandharva Deccan Gymkhana, Goodluck Chowk | IFSC Code: ZXIN0001602 | Contact Number: 020-3399 2047
+- Branch Address: Sadashiv Peth, Tilak Road, Near Grahak | IFSC Code: ZXIN0001603 | Contact Number: 020-3331 4401
+- Branch Address: Peth Swargate, Bajirao Road, Opp. Swargate | IFSC Code: ZXIN0001604 | Contact Number: 020-3387 5521
+- Branch Address: Bus Depot Shaniwar Peth, Lal Mahal Road | IFSC Code: ZXIN0001605 | Contact Number: 020-3449 2012
+- Branch Address: Erandwane, Nal Stop, Opp. Karishma | IFSC Code: ZXIN0001606 | Contact Number: 020-3375 9475
+- Branch Address: Society Model Colony, Deep Bungalow Chowk | IFSC Code: ZXIN0001607 | Contact Number: 020-3463 4528
+- Branch Address: Fergusson College Road, Gomes Heights | IFSC Code: ZXIN0001608 | Contact Number: 020-3394 6119
+--- [3] Company: ZX Bank | Document: pune branch network | Section: ZX Bank Ltd. – Pune Branch Network Directory > West Pune
+- Branch Address: Aundh, ITI Road, Opp. DAV Public | IFSC Code: ZXIN0001501 | Contact Number: 020-3475 0051
+- Branch Address: School Baner, Balewadi High Street, Block 2 | IFSC Code: ZXIN0001502 | Contact Number: 020-3347 9210
+- Branch Address: Hinjawadi, Phase 1, Blue Ridge Township | IFSC Code: ZXIN0001503 | Contact Number: 020-3489 2271
+- Branch Address: Pashan, Sutarwadi, Near Sai Chowk | IFSC Code: ZXIN0001504 | Contact Number: 020-3321 4702
+- Branch Address: Wakad, Datta Mandir Road, Vision | IFSC Code: ZXIN0001505 | Contact Number: 020-3384 8912
+- Branch Address: Galleria Bavdhan, Crystal Square, Off NDA Road | IFSC Code: ZXIN0001506 | Contact Number: 020-3451 1749
+- Branch Address: Kothrud, Paud Road, Mahatma Society | IFSC Code: ZXIN0001507 | Contact Number: 020-3348 5047
+- Branch Address: Karve Nagar, Near Suvarna Hospital | IFSC Code: ZXIN0001508 | Contact Number: 020-3461 9372
+--- [4] Company: ZX Bank | Document: pune branch network | Section: ZX Bank Ltd. – Pune Branch Network Directory > South Pune
+- Branch Address: Kondhwa, NIBM Road, Gowtham | IFSC Code: ZXIN0001301 | Contact Number: 020-3338 9412
+- Branch Address: Complex Wanowrie, Clover Heights Shopping | IFSC Code: ZXIN0001302 | Contact Number: 020-3369 5512
+- Branch Address: Centre Camp, East Street, Near SGS Mall | IFSC Code: ZXIN0001303 | Contact Number: 020-3345 1198
+- Branch Address: Hadapsar, Solapur Road, Magarpatta | IFSC Code: ZXIN0001304 | Contact Number: 020-3356 7702
+- Branch Address: Junction Fatima Nagar, Florence Arcade | IFSC Code: ZXIN0001305 | Contact Number: 020-3309 4436
+- Branch Address: Bibvewadi, Pushpak Business Complex | IFSC Code: ZXIN0001306 | Contact Number: 020-3456 2212
+- Branch Address: Katraj, Panchami Plaza, Next to Katraj | IFSC Code: ZXIN0001307 | Contact Number: 020-3325 8745
+- Branch Address: Dairy | IFSC Code:  | Contact Number: 
+- Branch Address: Dhankawadi, Sinhgad Road, Near Bharati | IFSC Code: ZXIN0001308 | Contact Number: 020-3467 8905
+- Branch Address: Vidyapeeth | IFSC Code:  | Contact Number: 
+--- [5] Company: ZX Bank | Document: pune branch network | Section: ZX Bank Ltd. – Pune Branch Network Directory > North Pune
+- Branch Address: Pimple Saudagar, Shop 4, Kunal Icon Rd | IFSC Code: ZXIN0001201 | Contact Number: 020-3289 2101
+- Branch Address: Bhosari, Plot 54, MIDC Industrial Area | IFSC Code: ZXIN0001202 | Contact Number: 020-3298 5698
+- Branch Address: Akurdi, Sector 27, Pradhikaran | IFSC Code: ZXIN0001203 | Contact Number: 020-3467 2340
+- Branch Address: Moshi, Spine City Mall, 1st Floor | IFSC Code: ZXIN0001204 | Contact Number: 020-3351 7685
+- Branch Address: Chinchwad, Premier Plaza, Old | IFSC Code: ZXIN0001205 | Contact Number: 020-3478 5673
+- Branch Address: Mumbai-Pune Road Nigdi, Laxmi Complex, Sector 25 | IFSC Code: ZXIN0001206 | Contact Number: 020-3469 6352
+- Branch Address: Dighi, Alandi Road, Near Dighi Gaon | IFSC Code: ZXIN0001207 | Contact Number: 020-3444 8741
+- Branch Address: Vishrantwadi, Samartha Arcade, Tingre | IFSC Code: ZXIN0001208 | Contact Number: 020-3451 2089
+- Branch Address: Nagar | IFSC Code:  | Contact Number: 
+
+======================================================================
+QUESTION q0128: How many ZX Bank ATMs are there in Bangalore compared to Hyderabad?
+EXPECTED PASSAGES:
+  [P1] (file: ATMs at Major Colleges & Universities.md) ## Bangalore (Bengaluru), Karnataka
+- **Indian Institute of Science (IISc)**
+ - Address: Near Main Canteen, IISc Campus, Malleshwaram, Bangalore, KA 560012
+
+- **Christ University**
+ - Address: Main Entrance Gate, Hosur Road, Bangalore, KA 560029
+  [P2] (file: ATMs at Major Colleges & Universities.md) ## Hyderabad, Telangana
+- **Indian Institute of Technology (IIT Hyderabad)**
+ - Address: Hostel Block, Kandi, Sangareddy, Hyderabad, TS 502285
+
+- **Osmania University**
+ - Address: Arts College Road, Osmania University Campus, Hyderabad, TS 500007
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: ZX Bank | Document: zx bank atm network at major parks - india | Section: ZX Bank ATM Network at Major Parks – India > Bangalore (Bengaluru) – Karnataka
+1. Cubbon Park ATM
+  - Address: Opp. Vijay Residency, Kasturba Road Entrance, Bengaluru, 560001
+2. Lalbagh Botanical Garden ATM
+  - Address: West Gate, Doddamavalli, Lalbagh Road, Bengaluru, 560004
+3. JP Park ATM
+  - Address: Near Playground, Mathikere, Bengaluru, 560054
+4. Bannerghatta Biological Park ATM
+  - Address: Zoo Entrance, Bannerghatta Road, Bengaluru, 560083
+5. Freedom Park ATM
+  - Address: G.T. Roadside, Seshadri Rd, Gandhi Nagar, Bengaluru, 560009
+6. Bugle Rock Park ATM
+  - Address: Main Entry, N.R. Colony, Basavanagudi, Bengaluru, 560004
+--- [2] Company: ZX Bank | Document: zx bank atm network at major parks - india | Section: ZX Bank ATM Network at Major Parks – India > Hyderabad – Telangana
+1. Indira Park ATM
+  - Address: Main Entrance, Lower Tank Bund Road, Domalguda, Hyderabad, 500029
+2. KBR National Park ATM
+  - Address: Gate 3, Jubilee Hills, Hyderabad, 500034
+3. Lumbini Park ATM
+  - Address: NTR Marg, Hussain Sagar, Hyderabad, 500063
+4. Sanjeevaiah Park ATM
+  - Address: Necklace Road Entry, Hyderabad, 500080
+5. NTR Gardens ATM
+  - Address: Main Entry, NTR Marg, Central Zone, Hyderabad, 500063
+6. Mir Alam Tank Park ATM
+  - Address: Entrance Gate, Bahadurpura, Hyderabad, 500064
+--- [3] Company: ZX Bank | Document: zx bank atms at major bus stands (india) | Section: ZX Bank ATMs at Major Bus Stands (India) > Bangalore (Bengaluru) – Karnataka
+1. Kempegowda Majestic Bus Station ATM
+  - Address: Majestic, Near KSRTC Bus Stand, Bangalore, 560009
+2. Shanthinagar Bus Stand ATM
+  - Address: BMTC Bus Stand, Shanthinagar, Bangalore, 560027
+3. Mysore Road Satellite Bus Station ATM
+  - Address: Mysore Road Satellite Bus Stop, Bangalore, 560026
+4. Peenya Bus Depot ATM
+  - Address: Peenya Industrial Area, Near KSRTC Bus Stand, Bangalore, 560058
+5. Yeshwantpur Bus Stand ATM
+  - Address: Yeshwantpur Bus Stand, Tumkur Road, Bangalore, 560022
+6. Banashankari TTMC Bus Stand ATM
+  - Address: Banashankari Bus Terminal, Kanakapura Road, Bangalore, 560085
+--- [4] Company: ZX Bank | Document: atm locations at major shopping malls | Section: ZX Bank ATM Locations at Major Shopping Malls > Hyderabad – Telangana
+gana 500072
+- GVK One Mall
+  - Address: Rd Number 1, Banjara Hills, Hyderabad, Telangana 500034
+- Inorbit Mall
+  - Address: APIIC Software Layout, Mindspace, Madhapur, Hyderabad, Telangana 500081
+--- [5] Company: ZX Bank | Document: zx bank atms at major bus stands (india) | Section: ZX Bank ATMs at Major Bus Stands (India) > Hyderabad – Telangana
+1. Mahatma Gandhi Bus Station (MGBS) ATM
+  - Address: MGBS, Gowliguda, Hyderabad, 500012
+2. Jubilee Bus Stand ATM
+  - Address: Jubilee Bus Stand, Secunderabad, Hyderabad, 500003
+3. Ameerpet Old Bus Stop ATM
+  - Address: Ameerpet Main Road, Hyderabad, 500016
+4. Mehdipatnam Bus Stand ATM
+  - Address: Mehdipatnam Ring Road, Hyderabad, 500028
+5. Dilsukhnagar Bus Stand ATM
+  - Address: Dilsukhnagar, Hyderabad, 500060
+6. Kukatpally Bus Stand ATM
+  - Address: Kukatpally, Near JNTU College, Hyderabad, 500072
+
+======================================================================
+QUESTION q0163: Does ZX Bank have a branch in Howrah?
+EXPECTED PASSAGES:
+  [P1] (file: Branches in Kolkata.md) West Kolkata
+
+| Branch Address | IFSC Code | Contact Number |
+|------------------------------------------------------|----------------|--------------------|
+| 43, Andul Road, Howrah Maidan, Howrah 711102 | ZXIN0002302 | 033-2641 7882 |
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: ZX Bank | Document: hyderabad branch network | Section: ZX Bank: Hyderabad Branch Network
+ZX Bank boasts a robust and strategically distributed branch network throughout Hyderabad, catering to the city’s diverse and growing population. With convenient locations across North, South, East, West, and Central Hyderabad, customers can access a full suite of banking services close to home or work. Each branch is equipped to serve retail, business, and digital banking needs, reinforcing ZX Bank’s commitment to customer access and financial inclusion within this urban hub.
+--- [2] Company: ZX Bank | Document: branches in kolkata | Section: ZX Bank Branches in Kolkata > West Kolkata
+- Branch Address: 6/2, Sarat Bose Road, Behala, Kolkata | IFSC Code: ZXIN0002301 | Contact Number: 033-2468 5924
+- Branch Address: 700034 43, Andul Road, Howrah Maidan, Howrah | IFSC Code: ZXIN0002302 | Contact Number: 033-2641 7882
+- Branch Address: 711102 112, James Long Sarani, Barisha, Kolkata | IFSC Code: ZXIN0002303 | Contact Number: 033-2407 3813
+- Branch Address: 700008 | IFSC Code:  | Contact Number: 
+--- [3] Company: ZX Bank | Document: atms at railway stations and airports | Section: ZX Bank ATM Locations at Major Railway Stations and Airports > 6. Kolkata, West Bengal
+- Railway Stations:
+  - Howrah Junction (HWH)
+  - Sealdah (SDAH)
+  - Kolkata Railway Station (KOAA)
+- Airports:
+  - Netaji Subhas Chandra Bose International Airport
+--- [4] Company: ZX Bank | Document: hyderabad branch network | Section: ZX Bank: Hyderabad Branch Network > Central Hyderabad Branches
+- Branch Address: Banjara Hills Road No. 1, 500034 | IFSC Code: ZXIN0001241 | Contact Number: 040-45671241
+- Branch Address: Begumpet Sardar Patel Road, 500016 | IFSC Code: ZXIN0001242 | Contact Number: 040-45671242
+- Branch Address: Abids Main Road, Abids, 500001 | IFSC Code: ZXIN0001243 | Contact Number: 040-45671243
+- Branch Address: Himayat Nagar Main Street, 500029 | IFSC Code: ZXIN0001244 | Contact Number: 040-45671244
+- Branch Address: Somajiguda Circle, Somajiguda, 500082 | IFSC Code: ZXIN0001245 | Contact Number: 040-45671245
+- Branch Address: Nampally Station Road, Nampally, 500001 | IFSC Code: ZXIN0001246 | Contact Number: 040-45671246
+- Branch Address: Basheerbagh X Roads, Basheerbagh, 500029 | IFSC Code: ZXIN0001247 | Contact Number: 040-45671247
+--- [5] Company: ZX Bank | Document: hyderabad branch network | Section: ZX Bank: Hyderabad Branch Network > West Hyderabad Branches
+- Branch Address: Gachibowli Financial District, 500032 | IFSC Code: ZXIN0001231 | Contact Number: 040-45671231
+- Branch Address: Madhapur Kavuri Hills, 500081 | IFSC Code: ZXIN0001232 | Contact Number: 040-45671232
+- Branch Address: Miyapur Main Road, Miyapur, 500049 | IFSC Code: ZXIN0001233 | Contact Number: 040-45671233
+- Branch Address: Kondapur Botanical Gardens Road, 500084 | IFSC Code: ZXIN0001234 | Contact Number: 040-45671234
+- Branch Address: Bharat Nagar, Moosapet, 500018 | IFSC Code: ZXIN0001235 | Contact Number: 040-45671235
+- Branch Address: Chanda Nagar, Serilingampally, 500050 | IFSC Code: ZXIN0001236 | Contact Number: 040-45671236
+
+======================================================================
+QUESTION q0152: How does the branch network of ZX Bank in West Surat compare to South Surat?
+EXPECTED PASSAGES:
+  [P1] (file: Surat Branch Network.md) West Surat branches: 
+- Shop 21, Raj Residency, Ghod Dod Road 
+- Shop 101, Suryadaya Complex, Vesu Main Road 
+- FF-10, Crystal Arcade, Piplod
+
+South Surat branches: 
+- Shop 3-5, Shubham Plaza, Udhna Main Road, Udhna 
+- 1st Floor, Aryaman Mall, Godadara Road 
+- Plot 22, Shiv Nagar Society, Bhestan
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: ZX Bank | Document: surat branch network | Section: ZX Bank Surat Branch Network
+ZX Bank Ltd. is committed to delivering accessible and reliable banking services across Surat, one of Gujarat’s fastest-growing urban centers. With a robust network spanning the city’s North, South, East, West, and Central regions, ZX Bank ensures that individuals and businesses can conveniently access modern financial solutions close to home. Each branch offers a full suite of retail, corporate, and digital services—supported by experienced staff and state-of-the-art banking infrastructure.
+--- [2] Company: ZX Bank | Document: surat branch network | Section: ZX Bank Surat Branch Network > Central Surat
+- Branch Address: 1st Floor, Sagar Building, Chowk Bazar | IFSC Code: ZXIN0005011 | Contact Number: 0261-2310111
+- Branch Address: Shop 7, Surya Towers, Ring Road, Near | IFSC Code: ZXIN0005012 | Contact Number: 0261-2310222
+- Branch Address: Textiles Market F-3, Sukhsagar Complex, Nanpura | IFSC Code: ZXIN0005013 | Contact Number: 0261-2310333
+- Branch Address: Ground Floor, Mehul Nagar, Railway Station Area | IFSC Code: ZXIN0005014 | Contact Number: 0261-2310444
+--- [3] Company: ZX Bank | Document: surat branch network | Section: ZX Bank Surat Branch Network > South Surat
+- Branch Address: Shop 3-5, Shubham Plaza, Udhna Main | IFSC Code: ZXIN0002011 | Contact Number: 0261-2550111
+- Branch Address: Road, Udhna 1st Floor, Aryaman Mall, Godadara Road, | IFSC Code: ZXIN0002012 | Contact Number: 0261-2550222
+- Branch Address: South Surat Plot 22, Shiv Nagar Society, Bhestan | IFSC Code: ZXIN0002013 | Contact Number: 0261-2550333
+--- [4] Company: ZX Bank | Document: surat branch network | Section: ZX Bank Surat Branch Network > West Surat
+- Branch Address: Shop 21, Raj Residency, Ghod Dod Road | IFSC Code: ZXIN0004011 | Contact Number: 0261-2210111
+- Branch Address: Shop 101, Suryadaya Complex, Vesu Main | IFSC Code: ZXIN0004012 | Contact Number: 0261-2210222
+- Branch Address: Road FF-10, Crystal Arcade, Piplod | IFSC Code: ZXIN0004013 | Contact Number: 0261-2210333
+--- [5] Company: ZX Bank | Document: surat branch network | Section: ZX Bank Surat Branch Network > East Surat
+- Branch Address: Ground Floor, Maneckji Sheri, Katargam | IFSC Code: ZXIN0003011 | Contact Number: 0261-2400111
+- Branch Address: Shop 6, Siddhi Mall, Varachha Road, East | IFSC Code: ZXIN0003012 | Contact Number: 0261-2400222
+- Branch Address: Surat F-9, Satkar Shopping Centre, Puna Gam | IFSC Code: ZXIN0003013 | Contact Number: 0261-2400333
+- Branch Address: F-12, Ambika Complex, Ved Road | IFSC Code: ZXIN0003014 | Contact Number: 0261-2400444
+
+======================================================================
+QUESTION q0146: How can I apply for a personal loan from ZX Bank Ltd.?
+EXPECTED PASSAGES:
+  [P1] (file: Personal Loan.md) How to Apply: 
+1. **Visit:** Any ZX Bank branch in your country
+2. **Online:** Through [ZX Bank Asia Mobile App](https://www.zxbank.asia/app) or [NetBanking](https://www.zxbank.asia/netbanking)
+3. **Call:** 24x7 Customer Care or use AI Assistant "Zia" on the app
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: ZX Bank | Document: personal loan information | Section: ZX Bank Ltd. – Personal Loan Information > How to Apply
+1. Visit: Any ZX Bank branch in your country
+2. Online: Through ZX Bank Asia Mobile App or NetBanking
+3. Call: 24x7 Customer Care or use AI Assistant “Zia” on the app
+--- [2] Company: ZX Bank | Document: personal loan | Section: ZX Bank Ltd. – Personal Loan Information > How to Apply
+1. Visit: Any ZX Bank branch in your country
+2. Online: Through ZX Bank Asia Mobile App or NetBanking
+3. Call: 24x7 Customer Care or use AI Assistant “Zia” on the app
+--- [3] Company: ZX Bank | Document: personal loan information | Section: ZX Bank Ltd. – Personal Loan Information > How to Apply
+For more details, visit www.zxbank.asia/personal-loan
+Note: Interest rates, documentation and product features are subject to change as per regulatory guidelines and at the discretion of ZX Bank Ltd.
+--- [4] Company: ZX Bank | Document: personal loan | Section: ZX Bank Ltd. – Personal Loan Information > How to Apply
+For more details, visit www.zxbank.asia/personal-loan
+Note: Interest rates, documentation and product features are subject to change as per regulatory guidelines and at the discretion of ZX Bank Ltd.
+--- [5] Company: ZX Bank | Document: zx bank - business loans | Section: ZX Bank – Business Loans > How to Apply?
+1. Visit: Any ZX Bank branch in your country, or apply online via ZX Bank Asia App.
+2. Eligibility: The following may apply—
+  - Proprietorships, Partnerships, Private/Public Limited Companies, Start-ups, Women Entrepreneurs
+  - Meets bank’s KYC and credit criteria
+3. Documents: Easy digital submission:
+  - Business proof, Financial statements, KYC documents, Project report (if applicable)
+4. Approval & Disbursal: Fast-track approval with door-step service for eligible applicants.
+5. Manage: Track disbursal, EMI, and statements with the ZX Bank Asia app.
+
+======================================================================
+QUESTION q0162: How can I contact the ZX Bank branch located in Salt Lake, East Kolkata?
+EXPECTED PASSAGES:
+  [P1] (file: Branches in Kolkata.md) East Kolkata
+
+| Branch Address | IFSC Code | Contact Number |
+|------------------------------------------------------|----------------|--------------------|
+| 88, Salt Lake, Sector II, Kolkata 700091 | ZXIN0002201 | 033-2358 4463 |
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: ZX Bank | Document: branches in kolkata | Section: ZX Bank Branches in Kolkata > East Kolkata
+- Branch Address: 88, Salt Lake, Sector II, Kolkata 700091 | IFSC Code: ZXIN0002201 | Contact Number: 033-2358 4463
+- Branch Address: 50, EM Bypass, Anandapur, Kolkata | IFSC Code: ZXIN0002202 | Contact Number: 033-2443 9805
+- Branch Address: 700107 | IFSC Code:  | Contact Number: 
+- Branch Address: 12, VIP Road, Kestopur, Kolkata 700102 | IFSC Code: ZXIN0002203 | Contact Number: 033-2574 0025
+--- [2] Company: ZX Bank | Document: atm locations at major shopping malls | Section: ZX Bank ATM Locations at Major Shopping Malls > Kolkata – West Bengal
+700017
+- City Centre Salt Lake
+  - Address: DC Block, Sector 1, Salt Lake City, Kolkata, West Bengal
+700064
+--- [3] Company: ZX Bank | Document: branches in kolkata | Section: ZX Bank Branches in Kolkata > South Kolkata
+- Branch Address: 3/4, Gariahat Road, Ballygunge, Kolkata | IFSC Code: ZXIN0002101 | Contact Number: 033-2460 0150
+- Branch Address: 700019 184, Rashbehari Ave, Tollygunge, Kolkata | IFSC Code: ZXIN0002102 | Contact Number: 033-2414 6075
+- Branch Address: 700033 78, Prince Anwar Shah Rd, Jadavpur, | IFSC Code: ZXIN0002103 | Contact Number: 033-2413 8192
+- Branch Address: Kolkata 700045 33, NSC Bose Road, Netaji Nagar, Kolkata | IFSC Code: ZXIN0002104 | Contact Number: 033-2425 8041
+- Branch Address: 700040 | IFSC Code:  | Contact Number: 
+--- [4] Company: ZX Bank | Document: branches in kolkata | Section: ZX Bank Branches in Kolkata > West Kolkata
+- Branch Address: 6/2, Sarat Bose Road, Behala, Kolkata | IFSC Code: ZXIN0002301 | Contact Number: 033-2468 5924
+- Branch Address: 700034 43, Andul Road, Howrah Maidan, Howrah | IFSC Code: ZXIN0002302 | Contact Number: 033-2641 7882
+- Branch Address: 711102 112, James Long Sarani, Barisha, Kolkata | IFSC Code: ZXIN0002303 | Contact Number: 033-2407 3813
+- Branch Address: 700008 | IFSC Code:  | Contact Number: 
+--- [5] Company: ZX Bank | Document: branches in kolkata | Section: ZX Bank Branches in Kolkata > North Kolkata
+- Branch Address: 17A, APC Road, Manicktala, Kolkata | IFSC Code: ZXIN0002001 | Contact Number: 033-2451 1201
+- Branch Address: 700009 56/2, B.T. Road, Baranagar, Kolkata | IFSC Code: ZXIN0002002 | Contact Number: 033-2565 4490
+- Branch Address: 700090 12, Bidhan Sarani, Shyambazar, Kolkata | IFSC Code: ZXIN0002003 | Contact Number: 033-2337 7210
+- Branch Address: 700004 129, Raja Dinendra St, Belgachia, Kolkata | IFSC Code: ZXIN0002004 | Contact Number: 033-2557 4043
+- Branch Address: 700037 | IFSC Code:  | Contact Number: 
+
+======================================================================
+QUESTION q0169: Why might customers prefer ASK Zia for banking assistance?
+EXPECTED PASSAGES:
+  [P1] (file: ASK Zia – Your 24:7 Banking Assistant.md) Customers might prefer ASK Zia due to its personalized, friendly support, multilingual communication, availability anytime, and the convenience of handling banking tasks without queues or waits.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: ZX Bank | Document: ask zia - your 24:7 banking assistant | Section: ASK Zia – Your 24/7 Banking Assistant > Why Ask Zia?
+- No queues, no waiting.
+- Simple answers for complex questions.
+- Personalized, friendly, and multilingual support.
+- Works anytime, anywhere in South Asia.
+Have a question? Just ASK Zia!
+--- [2] Company: ZX Bank | Document: ask zia - your 24:7 banking assistant | Section: ASK Zia – Your 24/7 Banking Assistant
+Meet ASK Zia, ZX Bank’s intelligent AI-powered chatbot, designed to make your banking experience seamless, simple, and secure. Now available on both our website and WhatsApp!
+--- [3] Company: ZX Bank | Document: ask zia - your 24:7 banking assistant | Section: ASK Zia – Your 24/7 Banking Assistant > ASK Zia on Website
+- Instant Answers: Get real-time responses to your banking queries.
+- Smart Assistance: From locating branches and ATMs to product information (accounts, loans, credit cards, etc.).
+- Secure Service Requests: Request statements, check balances, or block lost cards—directly from your browser.
+- Product Comparisons: Let Zia guide you to the right savings account, loan, or card.
+- 24/7 Availability: Zia is always online, ready to help whenever you visit www.zxbank.asia.
+--- [4] Company: ZX Bank | Document: ask zia - your 24:7 banking assistant | Section: ASK Zia – Your 24/7 Banking Assistant > Safe & Private
+ASK Zia uses end-to-end encryption, secure authentication, and never asks for sensitive data like your PIN or passwords.
+--- [5] Company: ZX Bank | Document: ask zia - your 24:7 banking assistant | Section: ASK Zia – Your 24/7 Banking Assistant > ASK Zia on WhatsApp
+- Easy Onboarding: Start a chat by saving our official number and saying “Hello Zia!”
+- Quick Banking Tasks: Balance checks, mini statements, fund transfers, bill payments—all from your WhatsApp chat.
+- Bill Reminders & Alerts: Receive timely reminders and transaction notifications.
+- Personal Financial Insights: Zia summarizes spending and gives savings tips.
+- Language Support: Interact in English, Hindi, Sinhala, Bengali, and Nepali.
+
+======================================================================
+QUESTION q0154: When were the most recent ZX Bank branches opened in Central Surat?
+EXPECTED PASSAGES:
+  [P1] (file: Surat Branch Network.md) The markdown does not specify the opening dates of the branches. However, the addresses of the Central Surat branches are provided: 
+- 1st Floor, Sagar Building, Chowk Bazar 
+- Shop 7, Surya Towers, Ring Road 
+- F-3, Sukhsagar Complex, Nanpura 
+- Ground Floor, Mehul Nagar, Railway Station Area
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: ZX Bank | Document: surat branch network | Section: ZX Bank Surat Branch Network > Central Surat
+- Branch Address: 1st Floor, Sagar Building, Chowk Bazar | IFSC Code: ZXIN0005011 | Contact Number: 0261-2310111
+- Branch Address: Shop 7, Surya Towers, Ring Road, Near | IFSC Code: ZXIN0005012 | Contact Number: 0261-2310222
+- Branch Address: Textiles Market F-3, Sukhsagar Complex, Nanpura | IFSC Code: ZXIN0005013 | Contact Number: 0261-2310333
+- Branch Address: Ground Floor, Mehul Nagar, Railway Station Area | IFSC Code: ZXIN0005014 | Contact Number: 0261-2310444
+--- [2] Company: ZX Bank | Document: surat branch network | Section: ZX Bank Surat Branch Network
+ZX Bank Ltd. is committed to delivering accessible and reliable banking services across Surat, one of Gujarat’s fastest-growing urban centers. With a robust network spanning the city’s North, South, East, West, and Central regions, ZX Bank ensures that individuals and businesses can conveniently access modern financial solutions close to home. Each branch offers a full suite of retail, corporate, and digital services—supported by experienced staff and state-of-the-art banking infrastructure.
+--- [3] Company: ZX Bank | Document: surat branch network | Section: ZX Bank Surat Branch Network > North Surat
+- Branch Address: Shop 12-14, North Plaza, Adajan Road, | IFSC Code: ZXIN0001011 | Contact Number: 0261-2980111
+- Branch Address: Adajan 2nd Floor, Vrundavan Complex, Pal Gam, | IFSC Code: ZXIN0001012 | Contact Number: 0261-2980222
+- Branch Address: North Surat G-6, Golden Arcade, L.P. Savani Road, | IFSC Code: ZXIN0001013 | Contact Number: 0261-2980333
+- Branch Address: Surat F-5, Shree Hallmark, Nana Varachha Main | IFSC Code: ZXIN0001014 | Contact Number: 0261-2980444
+- Branch Address: Road | IFSC Code:  | Contact Number: 
+--- [4] Company: ZX Bank | Document: surat branch network | Section: ZX Bank Surat Branch Network > East Surat
+- Branch Address: Ground Floor, Maneckji Sheri, Katargam | IFSC Code: ZXIN0003011 | Contact Number: 0261-2400111
+- Branch Address: Shop 6, Siddhi Mall, Varachha Road, East | IFSC Code: ZXIN0003012 | Contact Number: 0261-2400222
+- Branch Address: Surat F-9, Satkar Shopping Centre, Puna Gam | IFSC Code: ZXIN0003013 | Contact Number: 0261-2400333
+- Branch Address: F-12, Ambika Complex, Ved Road | IFSC Code: ZXIN0003014 | Contact Number: 0261-2400444
+--- [5] Company: ZX Bank | Document: surat branch network | Section: ZX Bank Surat Branch Network > South Surat
+- Branch Address: Shop 3-5, Shubham Plaza, Udhna Main | IFSC Code: ZXIN0002011 | Contact Number: 0261-2550111
+- Branch Address: Road, Udhna 1st Floor, Aryaman Mall, Godadara Road, | IFSC Code: ZXIN0002012 | Contact Number: 0261-2550222
+- Branch Address: South Surat Plot 22, Shiv Nagar Society, Bhestan | IFSC Code: ZXIN0002013 | Contact Number: 0261-2550333
+
+======================================================================
+QUESTION q0136: When was the branch network directory for ZX Bank updated?
+EXPECTED PASSAGES:
+  [P1] (file: Pune Branch Network.md) The markdown does not provide a specific date for when the directory was last updated. It simply presents the current branch listing.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: ZX Bank | Document: bangalore branch network | Section: ZX Bank Ltd. – Bangalore Branch Network
+ZX Bank is committed to providing comprehensive and accessible financial services across Bangalore, one of India’s most dynamic metropolitan cities. With a robust branch network distributed throughout North, South, East, West, and Central Bangalore, customers enjoy seamless banking solutions close to their neighborhoods. The branches are strategically located to cater to residential, commercial, and emerging tech districts, ensuring a convenient banking experience for every customer.
+--- [2] Company: ZX Bank | Document: branch network in delhi | Section: ZX Bank Ltd. – Branch Network in Delhi
+ZX Bank Ltd. is committed to providing seamless and accessible banking services across Delhi, ensuring customer convenience through a robust network of physical branches. Serving the vibrant capital city, ZX Bank branches are strategically distributed across North, South, East, West, and Central Delhi. With a focus on customer-centric operations, each branch delivers the full suite of retail, corporate, and digital banking services, supported by modern infrastructure and a dedicated team.
+--- [3] Company: ZX Bank | Document: hyderabad branch network | Section: ZX Bank: Hyderabad Branch Network
+ZX Bank boasts a robust and strategically distributed branch network throughout Hyderabad, catering to the city’s diverse and growing population. With convenient locations across North, South, East, West, and Central Hyderabad, customers can access a full suite of banking services close to home or work. Each branch is equipped to serve retail, business, and digital banking needs, reinforcing ZX Bank’s commitment to customer access and financial inclusion within this urban hub.
+--- [4] Company: ZX Bank | Document: bangladesh branch network | Section: ZX Bank Bangladesh Branch Network
+ZX Bank maintains a robust presence in Bangladesh, facilitating financial inclusion and growth through a network of strategically located branches. With a total of 18 branches distributed across major regions—Dhaka, Chittagong, Khulna, Rajshahi, and Sylhet—the bank ensures accessible banking services for individuals and businesses alike. Each branch offers comprehensive banking facilities, from retail and corporate banking to digital onboarding and remittance support.
+--- [5] Company: ZX Bank | Document: branch network in delhi | Section: ZX Bank Ltd. – Branch Network in Delhi > East Delhi Branches
+- Branch Address: D-56, Preet Vihar, Delhi-110092 | IFSC Code: ZXIN0000121 | Contact Number: 011-43234560
+- Branch Address: Plot 35, Mayur Vihar Phase 1, Pocket 1, | IFSC Code: ZXIN0000122 | Contact Number: 011-43234561
+- Branch Address: Delhi-110091 | IFSC Code:  | Contact Number: 
+- Branch Address: 101, Laxmi Nagar Main Market, | IFSC Code: ZXIN0000123 | Contact Number: 011-43234562
+- Branch Address: Delhi-110092 C-21, Anand Vihar, Delhi-110092 | IFSC Code: ZXIN0000124 | Contact Number: 011-43234563
+- Branch Address: Shop 114, Krishna Nagar, Delhi-110051 | IFSC Code: ZXIN0000125 | Contact Number: 011-43234564
+- Branch Address: B-33, Vivek Vihar, Delhi-110095 | IFSC Code: ZXIN0000126 | Contact Number: 011-43234565
+- Branch Address: A-6/12, Karkardooma, Delhi-110092 | IFSC Code: ZXIN0000127 | Contact Number: 011-43234566
+- Branch Address: 67, Shahdara Main Road, Delhi-110032 | IFSC Code: ZXIN0000128 | Contact Number: 011-43234567
+- Branch Address: C-101, Jhilmil Colony, Delhi-110095 | IFSC Code: ZXIN0000129 | Contact Number: 011-43234568
+- Branch Address: 76, Patparganj, I.P. Extension, Delhi-110092 | IFSC Code: ZXIN0000130 | Contact Number: 011-43234569
+
+======================================================================
+QUESTION q0143: What benefits does ZX Bank offer for students studying abroad?
+EXPECTED PASSAGES:
+  [P2] (file: Cross-Border Payments.md) ZX Bank provides multi-currency support, enabling students to get the best value and offers digital access for convenience.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: ZX Bank | Document: cross-border payments | Section: Fast Cross-Border Payments with ZX Bank > Empowering Families & Businesses
+- NRI and Migrant Workers: Quick, low-fee remittances to support loved ones back home.
+- SMEs and Traders: Reliable, rapid settlements for imports, exports, and vendor payments.
+- Students Abroad: Hassle-free tuition or living expense payments to Nepal, Bhutan, Sri Lanka, or India.
+--- [2] Company: ZX Bank | Document: zx bank credit card | Section: ZX Bank Credit Card Options > 4. ZX Student Credit Card > Features
+- Low credit limit: ₹20,000 (flexible for students)
+- No annual fee for first 2 years
+- 1% cashback on online purchases
+- Bill reminders & study abroad offers
+--- [3] Company: ZX Bank | Document: zx bank credit card | Section: ZX Bank Credit Card Options > 4. ZX Student Credit Card
+Best For: College & university students (India, Sri Lanka, Nepal only)
+--- [4] Company: ZX Bank | Document: cross-border payments | Section: Fast Cross-Border Payments with ZX Bank > Ready to Get Started?
+Experience the power of effortless cross-border banking in South Asia with ZX Bank!
+--- [5] Company: ZX Bank | Document: zx bank credit card | Section: ZX Bank Credit Card Options > 1. ZX Platinum Credit Card > Features
+- Complimentary airport lounge access (India & South Asia)
+- 3X reward points on international spends
+- Travel insurance coverage up to ₹50 lakh
+- Fuel surcharge waiver at all pumps
+- Dedicated 24x7 concierge service
+
+======================================================================
+QUESTION q0158: Why might ZX Bank choose to locate ATMs in major movie theaters?
+EXPECTED PASSAGES:
+  [P1] (file: ATM Locations at Major Movie Theaters.md) Movie theaters attract high foot traffic, providing visibility and convenience for transactions. Additionally, moviegoers may require cash for concessions, parking, and other expenses, increasing the likelihood of ATM use.
+  [P2] (file: ATM Locations at Major Movie Theaters.md) This strategic placement can enhance brand presence and customer convenience, aligning with locations of leisure and spending.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: ZX Bank | Document: atms at famous restaurants | Section: ZX Bank: ATMs at Famous Restaurants (India’s Major Cities)
+Below is a list of ZX Bank ATMs conveniently located at or near popular, hightraffic restaurants in each major city. This list is ideal for travelers, foodies, and city-dwellers who love to dine out and need quick banking and cash withdrawal access. Each location includes the restaurant name and full address. (Note: Addresses are examples for demonstration.)
+--- [2] Company: ZX Bank | Document: atms at railway stations and airports | Section: ZX Bank ATM Locations at Major Railway Stations and Airports > 20. Coimbatore, Tamil Nadu
+- Railway Stations:
+  - Coimbatore Junction (CBE)
+- Airports:
+  - Coimbatore International Airport
+All ZX Bank ATMs at these locations support: Cash Withdrawal, Balance Enquiry, Mini Statements, Fund Transfer (card-to-card), Fast Pay, and Recharge Services. Many ATMs have 24x7 security and multi-language interface.
+--- [3] Company: ZX Bank | Document: atms at railway stations and airports | Section: ZX Bank ATM Locations at Major Railway Stations and Airports
+ZX Bank Ltd. provides 24x7 ATM access at the busiest travel hubs across India for your convenience. Here’s a list of our ATM presence at leading railway stations and airports in top cities:
+--- [4] Company: ZX Bank | Document: atms at major colleges & universities | Section: ZX Bank ATMs at Major Colleges & Universities (City-Wise)
+Below is a suggested list of prominent ZX Bank ATM locations installed at major universities and colleges in key Indian cities. Each entry gives institution name and ATM address. (Note: Sample addresses provided. Please verify onsite for actual machine placement.)
+--- [5] Company: ZX Bank | Document: atm locations at major shopping malls | Section: ZX Bank ATM Locations at Major Shopping Malls
+Below is a list of major shopping malls in select Indian cities where ZX Bank ATMs are available for customer convenience.
+
+======================================================================
+QUESTION q0126: How can I find more information or updates about ZX Bank services in Bhutan?
+EXPECTED PASSAGES:
+  [P1] (file: Bank ATMs in Bhutan.md) For a full list of services and the latest updates, visit: [www.zxbank.asia](https://www.zxbank.asia)
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: ZX Bank | Document: branch network in bhutan | Section: ZX Bank – Branch Network in Bhutan
+ZX Bank Ltd. has established a robust and accessible banking infrastructure across Bhutan, supporting both urban and semi-urban communities. The branch network ensures that customers in key regions — Thimphu, Paro, Punakha, Phuentsholing, and Gelephu — have convenient access to retail banking, digital services, and remittance facilities. Below, find region-wise details of branch locations, IFSC codes, and contact numbers to assist customers in connecting with our local banking offices.
+--- [2] Company: ZX Bank | Document: bank atms in bhutan | Section: ZX Bank ATMs in Bhutan
+For full list of services and latest updates, visit: www.zxbank.asia
+--- [3] Company: ZX Bank | Document: bank atms in bhutan | Section: ZX Bank ATMs in Bhutan
+ZX Bank offers convenient access to its digital banking services in Bhutan through a network of ATM locations. Below are the details of our available ATMs across the country (dummy addresses for representative purposes).
+--- [4] Company: ZX Bank | Document: branch network in bhutan | Section: ZX Bank – Branch Network in Bhutan > Thimphu Region
+- Branch Address: Near Clock Tower, Norzin Lam, | IFSC Code: ZXIN000BT01 | Contact Number: +975-2-336600
+- Branch Address: Thimphu 1st Floor, City Mall, Changlam, | IFSC Code: ZXIN000BT02 | Contact Number: +975-2-338450
+- Branch Address: Thimphu | IFSC Code:  | Contact Number: 
+--- [5] Company: ZX Bank | Document: branch network in bhutan | Section: ZX Bank – Branch Network in Bhutan > Gelephu Region
+- Branch Address: Samtenling Road, Near BCCI Offci e, Gelephu | IFSC Code: ZXIN000BG01 | Contact Number: +975-6- 251885
+
+======================================================================
+QUESTION q0161: How does the branch coverage in North Kolkata differ from Central Kolkata?
+EXPECTED PASSAGES:
+  [P1] (file: Branches in Kolkata.md) North Kolkata
+
+| Branch Address | IFSC Code | Contact Number |
+|------------------------------------------------------|----------------|--------------------|
+| 17A, APC Road, Manicktala, Kolkata 700009 | ZXIN0002001 | 033-2451 1201 |
+| 56/2, B.T. Road, Baranagar, Kolkata 700090 | ZXIN0002002 | 033-2565 4490 |
+| 12, Bidhan Sarani, Shyambazar, Kolkata 700004 | ZXIN0002003 | 033-2337 7210 |
+| 129, Raja Dinendra St, Belgachia, Kolkata 700037 | ZXIN0002004 | 033-2557 4043 |
+
+Central Kolkata
+
+| Branch Address | IFSC Code | Contact Number |
+|------------------------------------------------------|----------------|--------------------|
+| 15, Park Street, Kolkata 700016 | ZXIN0002401 | 033-2228 4571 |
+| 3, Chowringhee Road, Esplanade, Kolkata 700013 | ZXIN0002402 | 033-2217 3649 |
+| 35, Lenin Sarani, Dharmatala, Kolkata 700013 | ZXIN0002403 | 033-2252 3542 |
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: ZX Bank | Document: branches in kolkata | Section: ZX Bank Branches in Kolkata > North Kolkata
+- Branch Address: 17A, APC Road, Manicktala, Kolkata | IFSC Code: ZXIN0002001 | Contact Number: 033-2451 1201
+- Branch Address: 700009 56/2, B.T. Road, Baranagar, Kolkata | IFSC Code: ZXIN0002002 | Contact Number: 033-2565 4490
+- Branch Address: 700090 12, Bidhan Sarani, Shyambazar, Kolkata | IFSC Code: ZXIN0002003 | Contact Number: 033-2337 7210
+- Branch Address: 700004 129, Raja Dinendra St, Belgachia, Kolkata | IFSC Code: ZXIN0002004 | Contact Number: 033-2557 4043
+- Branch Address: 700037 | IFSC Code:  | Contact Number: 
+--- [2] Company: ZX Bank | Document: branches in kolkata | Section: ZX Bank Branches in Kolkata
+Kolkata, the cultural and financial hub of Eastern India, enjoys robust banking infrastructure supported by ZX Bank’s expanding network. To serve the diverse needs of individuals and businesses, ZX Bank has strategically distributed its branches across the city’s major regions—North, South, East, West, and Central Kolkata. This facilitates convenient access to retail, digital, and corporate banking services for residents, business owners, and visitors throughout the metropolitan area.
+--- [3] Company: ZX Bank | Document: branches in kolkata | Section: ZX Bank Branches in Kolkata > South Kolkata
+- Branch Address: 3/4, Gariahat Road, Ballygunge, Kolkata | IFSC Code: ZXIN0002101 | Contact Number: 033-2460 0150
+- Branch Address: 700019 184, Rashbehari Ave, Tollygunge, Kolkata | IFSC Code: ZXIN0002102 | Contact Number: 033-2414 6075
+- Branch Address: 700033 78, Prince Anwar Shah Rd, Jadavpur, | IFSC Code: ZXIN0002103 | Contact Number: 033-2413 8192
+- Branch Address: Kolkata 700045 33, NSC Bose Road, Netaji Nagar, Kolkata | IFSC Code: ZXIN0002104 | Contact Number: 033-2425 8041
+- Branch Address: 700040 | IFSC Code:  | Contact Number: 
+--- [4] Company: ZX Bank | Document: branches in kolkata | Section: ZX Bank Branches in Kolkata > Central Kolkata
+- Branch Address: 15, Park Street, Kolkata 700016 | IFSC Code: ZXIN0002401 | Contact Number: 033-2228 4571
+- Branch Address: 3, Chowringhee Road, Esplanade, Kolkata | IFSC Code: ZXIN0002402 | Contact Number: 033-2217 3649
+- Branch Address: 700013 35, Lenin Sarani, Dharmatala, Kolkata | IFSC Code: ZXIN0002403 | Contact Number: 033-2252 3542
+- Branch Address: 700013 | IFSC Code:  | Contact Number: 
+--- [5] Company: ZX Bank | Document: branches in kolkata | Section: ZX Bank Branches in Kolkata > West Kolkata
+- Branch Address: 6/2, Sarat Bose Road, Behala, Kolkata | IFSC Code: ZXIN0002301 | Contact Number: 033-2468 5924
+- Branch Address: 700034 43, Andul Road, Howrah Maidan, Howrah | IFSC Code: ZXIN0002302 | Contact Number: 033-2641 7882
+- Branch Address: 711102 112, James Long Sarani, Barisha, Kolkata | IFSC Code: ZXIN0002303 | Contact Number: 033-2407 3813
+- Branch Address: 700008 | IFSC Code:  | Contact Number: 
+
+======================================================================
+QUESTION q0140: How does ZX Bank’s presence in Indore differ between the Palasia and Sudama Nagar regions?
+EXPECTED PASSAGES:
+  [P1] (file: Branch Network in Indore.md) | Branch Address | IFSC Code | Contact Number |
+|-----------------------------------------------------|----------------|------------------|
+| 14 Silver Arc Plaza, New Palasia, Indore | ZXIN0002301 | 0731-6029081 |
+| 303, Laxmi Tower, Near ICICI Bank, Old Palasia, Indore | ZXIN0002307 | 0731-6029170 |
+  [P2] (file: Branch Network in Indore.md) | Branch Address | IFSC Code | Contact Number |
+|-----------------------------------------------|----------------|------------------|
+| 89, Sector D, Near Bus Stand, Sudama Nagar, Indore | ZXIN0002506 | 0731-6029820 |
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: ZX Bank | Document: branch network in indore | Section: ZX Bank Branch Network in Indore > Palasia Region
+- Branch Address: 14 Silver Arc Plaza, New Palasia, Indore | IFSC Code: ZXIN0002301 | Contact Number: 0731-6029081
+- Branch Address: 303, Laxmi Tower, Near ICICI Bank, Old | IFSC Code: ZXIN0002307 | Contact Number: 0731-6029170
+- Branch Address: Palasia, Indore | IFSC Code:  | Contact Number: 
+--- [2] Company: ZX Bank | Document: branch network in indore | Section: ZX Bank Branch Network in Indore > Sudama Nagar Region
+- Branch Address: 89, Sector D, Near Bus Stand, Sudama | IFSC Code: ZXIN0002506 | Contact Number: 0731-6029820
+- Branch Address: Nagar, Indore | IFSC Code:  | Contact Number: 
+--- [3] Company: ZX Bank | Document: branch network in indore | Section: ZX Bank Branch Network in Indore
+Indore, as a commercial and educational hub in Central India, benefits from an extensive banking infrastructure designed to ensure convenient access and seamless financial services for its residents. ZX Bank has established a robust presence in the city, distributing its branches strategically across prominent regions such as Rau, Vijay Nagar, Palasia, Annapurna, and Sudama Nagar. This network supports personal, corporate, and digital banking needs for both individuals and businesses throughout Indore.
+--- [4] Company: ZX Bank | Document: branch network in indore | Section: ZX Bank Branch Network in Indore > Annapurna Region
+- Branch Address: 10 Annapurna Main Road, Annapurna | IFSC Code: ZXIN0002402 | Contact Number: 0731-6028152
+- Branch Address: Nagar, Indore | IFSC Code:  | Contact Number: 
+--- [5] Company: ZX Bank | Document: branch network in indore | Section: ZX Bank Branch Network in Indore > Vijay Nagar Region
+- Branch Address: GF-2, Malhar Mega Mall, Vijay Nagar, | IFSC Code: ZXIN0002201 | Contact Number: 0731-6027221
+- Branch Address: Indore 78/A, Scheme No. 54, Close to C21 Mall, | IFSC Code: ZXIN0002203 | Contact Number: 0731-6027233
+- Branch Address: Vijay Nagar, Indore | IFSC Code:  | Contact Number: 
+
+======================================================================
+QUESTION q0153: How can I contact the ZX Bank branch on Vesu Main Road?
+EXPECTED PASSAGES:
+  [P1] (file: Surat Branch Network.md) | Branch Address | IFSC Code | Contact Number |
+|-------------------------------------|-------------|----------------|
+| Shop 101, Suryadaya Complex, Vesu Main Road | ZXIN0004012 | 0261-2210222 |
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: ZX Bank | Document: network in coimbatore | Section: ZX Bank Ltd. – Branch Network in Coimbatore > East Coimbatore
+- Branch Address: 101, Avinashi Road, Peelamedu | IFSC Code: ZXIN0001441 | Contact Number: 0422-2560099
+- Branch Address: 75, Singanallur Main Road | IFSC Code: ZXIN0001442 | Contact Number: 0422-2590007
+--- [2] Company: ZX Bank | Document: bangalore branch network | Section: ZX Bank Ltd. – Bangalore Branch Network > Central Bangalore
+- Branch Address: 19, MG Road, Trinity Circle | IFSC Code: ZXIN0005201 | Contact Number: 080-41005201
+- Branch Address: 77, Lavelle Road, Richmond Town | IFSC Code: ZXIN0005202 | Contact Number: 080-41005202
+- Branch Address: No. 105, Brigade Road, Ashok Nagar | IFSC Code: ZXIN0005203 | Contact Number: 080-41005203
+- Branch Address: 8, St. Mark’s Road, Shanthala Nagar | IFSC Code: ZXIN0005204 | Contact Number: 080-41005204
+- Branch Address: 36, Cunningham Road, Vasanth Nagar | IFSC Code: ZXIN0005205 | Contact Number: 080-41005205
+- Branch Address: 40, Shivajinagar, Infantry Road | IFSC Code: ZXIN0005206 | Contact Number: 080-41005206
+--- [3] Company: ZX Bank | Document: network in chennai | Section: ZX Bank Branch Network in Chennai > West Chennai Branches
+- Branch Address: 385, Arcot Road, Vadapalani | IFSC Code: ZXIN0001401 | Contact Number: 044-23750661
+- Branch Address: 22, Koyambedu Market Road, | IFSC Code: ZXIN0001402 | Contact Number: 044-24795533
+- Branch Address: Koyambedu | IFSC Code:  | Contact Number: 
+- Branch Address: 15, Mugalivakkam Main Road, Porur | IFSC Code: ZXIN0001403 | Contact Number: 044-24866109
+- Branch Address: 170, Poonamallee High Road, | IFSC Code: ZXIN0001404 | Contact Number: 044-26274972
+- Branch Address: Kumananchavadi 14, Jawaharlal Nehru Main Road, Anna | IFSC Code: ZXIN0001405 | Contact Number: 044-26210389
+- Branch Address: Nagar 69, 100 Feet Road, Ashok Nagar | IFSC Code: ZXIN0001406 | Contact Number: 044-24718654
+- Branch Address: 120, Arcot Road, Valasaravakkam | IFSC Code: ZXIN0001407 | Contact Number: 044-24865231
+- Branch Address: 46, Avadi Main Road, Avadi | IFSC Code: ZXIN0001408 | Contact Number: 044-26551785
+--- [4] Company: ZX Bank | Document: network in coimbatore | Section: ZX Bank Ltd. – Branch Network in Coimbatore > West Coimbatore
+- Branch Address: No. 3, Thadagam Road, RS Puram | IFSC Code: ZXIN0001451 | Contact Number: 0422-2478608
+- Branch Address: 68, Marudhamalai Road, Vadavalli | IFSC Code: ZXIN0001452 | Contact Number: 0422-2427117
+- Branch Address: 11, Perur Main Road, Selvapuram | IFSC Code: ZXIN0001453 | Contact Number: 0422-2355432
+--- [5] Company: ZX Bank | Document: visakhapatnam branch network | Section: ZX Bank Ltd. – Visakhapatnam Branch Network > Central Visakhapatnam
+- Branch Address: Door No. 17-1-23, Siripuram Junction, Main | IFSC Code: ZXIN0001500 | Contact Number: 0891-2730114
+- Branch Address: Road | IFSC Code:  | Contact Number: 
+- Branch Address: 4th Floor, RK Beach Towers, Beach Road | IFSC Code: ZXIN0001501 | Contact Number: 0891-2568871
+
+======================================================================
+QUESTION q0165: What can ASK Zia assist me with on the website?
+EXPECTED PASSAGES:
+  [P1] (file: ASK Zia – Your 24:7 Banking Assistant.md) ASK Zia on Website offers: Instant Answers for banking queries, Smart Assistance for locating branches and products, Secure Service Requests for balance checks and card blocking, Product Comparisons to guide savings decisions, and 24/7 Availability.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: ZX Bank | Document: ask zia - your 24:7 banking assistant | Section: ASK Zia – Your 24/7 Banking Assistant
+Meet ASK Zia, ZX Bank’s intelligent AI-powered chatbot, designed to make your banking experience seamless, simple, and secure. Now available on both our website and WhatsApp!
+--- [2] Company: ZX Bank | Document: ask zia - your 24:7 banking assistant | Section: ASK Zia – Your 24/7 Banking Assistant > ASK Zia on Website
+- Instant Answers: Get real-time responses to your banking queries.
+- Smart Assistance: From locating branches and ATMs to product information (accounts, loans, credit cards, etc.).
+- Secure Service Requests: Request statements, check balances, or block lost cards—directly from your browser.
+- Product Comparisons: Let Zia guide you to the right savings account, loan, or card.
+- 24/7 Availability: Zia is always online, ready to help whenever you visit www.zxbank.asia.
+--- [3] Company: ZX Bank | Document: ask zia - your 24:7 banking assistant | Section: ASK Zia – Your 24/7 Banking Assistant > ASK Zia on WhatsApp
+- Easy Onboarding: Start a chat by saving our official number and saying “Hello Zia!”
+- Quick Banking Tasks: Balance checks, mini statements, fund transfers, bill payments—all from your WhatsApp chat.
+- Bill Reminders & Alerts: Receive timely reminders and transaction notifications.
+- Personal Financial Insights: Zia summarizes spending and gives savings tips.
+- Language Support: Interact in English, Hindi, Sinhala, Bengali, and Nepali.
+--- [4] Company: ZX Bank | Document: ask zia - your 24:7 banking assistant | Section: ASK Zia – Your 24/7 Banking Assistant > Why Ask Zia?
+- No queues, no waiting.
+- Simple answers for complex questions.
+- Personalized, friendly, and multilingual support.
+- Works anytime, anywhere in South Asia.
+Have a question? Just ASK Zia!
+--- [5] Company: ZX Bank | Document: ask zia - your 24:7 banking assistant | Section: ASK Zia – Your 24/7 Banking Assistant > How to Use > On Website
+1. Look for the Zia chat icon on www.zxbank.asia.
+2. Start typing your question – Zia responds instantly!
+
+======================================================================
+QUESTION q0123: Which services are available at ZX Bank ATMs in Bhutan?
+EXPECTED PASSAGES:
+  [P1] (file: Bank ATMs in Bhutan.md) All ZX Bank ATMs offer: 24/7 cash withdrawal, balance inquiry, mini-statement printing, and cardless QR withdrawals supported by the ZX Bank Asia app.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: ZX Bank | Document: bank atms in bhutan | Section: ZX Bank ATMs in Bhutan
+ZX Bank offers convenient access to its digital banking services in Bhutan through a network of ATM locations. Below are the details of our available ATMs across the country (dummy addresses for representative purposes).
+--- [2] Company: ZX Bank | Document: bank atms in bhutan | Section: ZX Bank ATMs in Bhutan
+Total ZX Bank ATMs in Bhutan: 15
+All ZX Bank ATMs offer: - 24/7 cash withdrawal - Balance inquiry - Mini-
+--- [3] Company: ZX Bank | Document: bank atms in bhutan | Section: ZX Bank ATMs in Bhutan
+For full list of services and latest updates, visit: www.zxbank.asia
+--- [4] Company: ZX Bank | Document: bank atms in bhutan | Section: ZX Bank ATMs in Bhutan
+- City Location/Branch: Thimphu Thimphu Main Branch | Address: 12 Chorten Lam, Norzin, Thimphu 11001
+- City Location/Branch: Thimphu City Center Mall | Address: 2nd Floor, Norzin Lam, Thimphu
+- City Location/Branch: Paro Paro Town Branch | Address: 11001 Main Street, Tshongdue, Paro 12001
+- City Location/Branch: Punakha Punakha Dzong Area | Address: Punakha-Trongsa Hwy, Punakha
+- City Location/Branch: Phuentsholing Phuentsholing Gate | Address: 13001 Bank Road, Opp. Main Gate,
+- City Location/Branch: Branch Phuentsholing Royal Market Square | Address: Phuentsholing 33/2 Shopping Ctr, Phuentsholing
+- City Location/Branch: ATM | Address: 21001
+- City Location/Branch: Wangdue Wangdue Branch | Address: Lobesa Bypass, Wangdue Phodrang
+- City Location/Branch: Bumthang Bumthang Township | Address: 14001 Cheokhor, Jakar, Bumthang 32001
+- City Location/Branch: Branch Samdrup Samdrup Jongkhar | Address: Dungsam Lam, Samdrup Jongkhar
+- City Location/Branch: Jongkhar Branch | Address: 42001
+- City Location/Branch: Trongsa Trongsa Shopping Complex | Address: Main Bazaar Rd, Trongsa 16001
+- City Location/Branch: Trashigang Trashigang Main Branch | Address: Khangkhu Complex, Trashigang 42001
+- City Location/Branch: Mongar Mongar Bazaar Branch | Address: Mongar Lower Market, Mongar
+- City Location/Branch: Gelephu Gelephu Central Branch | Address: 43001 Pelrithang Area, Gelephu 15001
+- City Location/Branch: Paro Paro Airport ATM | Address: Terminal Building, Paro Intl.
+- City Location/Branch: Haa Haa Town Point | Address: Airport Haa Dzong Area, Haa 13001
+--- [5] Company: ZX Bank | Document: bank atms in bhutan | Section: ZX Bank ATMs in Bhutan
+statement printing - Cardless QR withdrawals (supported by ZX Bank Asia app)
+
+======================================================================
+QUESTION q0133: Does ZX Bank Ltd. have branches in South Pune?
+EXPECTED PASSAGES:
+  [P1] (file: Pune Branch Network.md) Yes, ZX Bank Ltd. has several branches in South Pune, including locations in Kondhwa, Wanowrie, Camp, Hadapsar, Fatima Nagar, Bibvewadi, Katraj, and Dhankawadi.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: ZX Bank | Document: pune branch network | Section: ZX Bank Ltd. – Pune Branch Network Directory > South Pune
+- Branch Address: Kondhwa, NIBM Road, Gowtham | IFSC Code: ZXIN0001301 | Contact Number: 020-3338 9412
+- Branch Address: Complex Wanowrie, Clover Heights Shopping | IFSC Code: ZXIN0001302 | Contact Number: 020-3369 5512
+- Branch Address: Centre Camp, East Street, Near SGS Mall | IFSC Code: ZXIN0001303 | Contact Number: 020-3345 1198
+- Branch Address: Hadapsar, Solapur Road, Magarpatta | IFSC Code: ZXIN0001304 | Contact Number: 020-3356 7702
+- Branch Address: Junction Fatima Nagar, Florence Arcade | IFSC Code: ZXIN0001305 | Contact Number: 020-3309 4436
+- Branch Address: Bibvewadi, Pushpak Business Complex | IFSC Code: ZXIN0001306 | Contact Number: 020-3456 2212
+- Branch Address: Katraj, Panchami Plaza, Next to Katraj | IFSC Code: ZXIN0001307 | Contact Number: 020-3325 8745
+- Branch Address: Dairy | IFSC Code:  | Contact Number: 
+- Branch Address: Dhankawadi, Sinhgad Road, Near Bharati | IFSC Code: ZXIN0001308 | Contact Number: 020-3467 8905
+- Branch Address: Vidyapeeth | IFSC Code:  | Contact Number: 
+--- [2] Company: ZX Bank | Document: pune branch network | Section: ZX Bank Ltd. – Pune Branch Network Directory
+Pune, a vibrant metropolis and commercial hub of Maharashtra, is well-served by ZX Bank Ltd.’s comprehensive branch network. The bank’s presence is strategically distributed across North, South, East, West, and Central Pune, ensuring convenient access to retail, SME, and digital banking solutions for individuals and businesses alike. This regional spread demonstrates ZX Bank’s commitment to accessibility, customer service, and financial inclusion throughout the city. Below, you’ll find the detailed listings of 40 ZX Bank branches categorized by region, with branch addresses, IFSC codes, and contact numbers.
+--- [3] Company: ZX Bank | Document: pune branch network | Section: ZX Bank Ltd. – Pune Branch Network Directory > North Pune
+- Branch Address: Pimple Saudagar, Shop 4, Kunal Icon Rd | IFSC Code: ZXIN0001201 | Contact Number: 020-3289 2101
+- Branch Address: Bhosari, Plot 54, MIDC Industrial Area | IFSC Code: ZXIN0001202 | Contact Number: 020-3298 5698
+- Branch Address: Akurdi, Sector 27, Pradhikaran | IFSC Code: ZXIN0001203 | Contact Number: 020-3467 2340
+- Branch Address: Moshi, Spine City Mall, 1st Floor | IFSC Code: ZXIN0001204 | Contact Number: 020-3351 7685
+- Branch Address: Chinchwad, Premier Plaza, Old | IFSC Code: ZXIN0001205 | Contact Number: 020-3478 5673
+- Branch Address: Mumbai-Pune Road Nigdi, Laxmi Complex, Sector 25 | IFSC Code: ZXIN0001206 | Contact Number: 020-3469 6352
+- Branch Address: Dighi, Alandi Road, Near Dighi Gaon | IFSC Code: ZXIN0001207 | Contact Number: 020-3444 8741
+- Branch Address: Vishrantwadi, Samartha Arcade, Tingre | IFSC Code: ZXIN0001208 | Contact Number: 020-3451 2089
+- Branch Address: Nagar | IFSC Code:  | Contact Number: 
+--- [4] Company: ZX Bank | Document: pune branch network | Section: ZX Bank Ltd. – Pune Branch Network Directory > West Pune
+- Branch Address: Aundh, ITI Road, Opp. DAV Public | IFSC Code: ZXIN0001501 | Contact Number: 020-3475 0051
+- Branch Address: School Baner, Balewadi High Street, Block 2 | IFSC Code: ZXIN0001502 | Contact Number: 020-3347 9210
+- Branch Address: Hinjawadi, Phase 1, Blue Ridge Township | IFSC Code: ZXIN0001503 | Contact Number: 020-3489 2271
+- Branch Address: Pashan, Sutarwadi, Near Sai Chowk | IFSC Code: ZXIN0001504 | Contact Number: 020-3321 4702
+- Branch Address: Wakad, Datta Mandir Road, Vision | IFSC Code: ZXIN0001505 | Contact Number: 020-3384 8912
+- Branch Address: Galleria Bavdhan, Crystal Square, Off NDA Road | IFSC Code: ZXIN0001506 | Contact Number: 020-3451 1749
+- Branch Address: Kothrud, Paud Road, Mahatma Society | IFSC Code: ZXIN0001507 | Contact Number: 020-3348 5047
+- Branch Address: Karve Nagar, Near Suvarna Hospital | IFSC Code: ZXIN0001508 | Contact Number: 020-3461 9372
+--- [5] Company: ZX Bank | Document: pune branch network | Section: ZX Bank Ltd. – Pune Branch Network Directory > Central Pune
+- Branch Address: Shivaji Nagar, J.M. Road, Opp. | IFSC Code: ZXIN0001601 | Contact Number: 020-3472 1180
+- Branch Address: Balgandharva Deccan Gymkhana, Goodluck Chowk | IFSC Code: ZXIN0001602 | Contact Number: 020-3399 2047
+- Branch Address: Sadashiv Peth, Tilak Road, Near Grahak | IFSC Code: ZXIN0001603 | Contact Number: 020-3331 4401
+- Branch Address: Peth Swargate, Bajirao Road, Opp. Swargate | IFSC Code: ZXIN0001604 | Contact Number: 020-3387 5521
+- Branch Address: Bus Depot Shaniwar Peth, Lal Mahal Road | IFSC Code: ZXIN0001605 | Contact Number: 020-3449 2012
+- Branch Address: Erandwane, Nal Stop, Opp. Karishma | IFSC Code: ZXIN0001606 | Contact Number: 020-3375 9475
+- Branch Address: Society Model Colony, Deep Bungalow Chowk | IFSC Code: ZXIN0001607 | Contact Number: 020-3463 4528
+- Branch Address: Fergusson College Road, Gomes Heights | IFSC Code: ZXIN0001608 | Contact Number: 020-3394 6119

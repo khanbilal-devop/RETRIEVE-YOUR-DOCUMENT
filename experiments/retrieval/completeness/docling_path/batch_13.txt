@@ -1,0 +1,881 @@
+JUDGE BATCH 13: 30 questions
+
+QUESTION q0484: How does the faculty directory of the School of Sciences differ from the School of Engineering & Technology at Cendara University?
+EXPECTED PASSAGES:
+  [P1] (file: faculty_directory.md) The School of Sciences includes the departments: Biology, Chemistry, Physics, and Mathematics and Statistics.
+  [P2] (file: faculty_directory.md) The School of Engineering & Technology includes the departments: Computer Science, Mechanical Engineering, Electrical Engineering, and Civil and Environmental Engineering.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Cendara University | Document: faculty_directory | Section: Cendara University Faculty Directory > School of Engineering & Technology > Department of Civil and Environmental Engineering
+- Prof. Yusuf Suleman Professor, Structural Engineering suleman.yusuf@cendara.edu
+- Dr. Hannah Feldman Associate Professor, Environmental Systems feldman.hannah@cendara.edu
+- Dr. Omar El-Sharif Lecturer, Transportation Engineering elsharif.omar@cendara.edu
+--- [2] Company: Cendara University | Document: faculty_directory | Section: Cendara University Faculty Directory > School of Engineering & Technology > Department of Computer Science
+- Dr. Uma Raghavan Professor & Department Chair, Machine Learning raghavan.uma@cendara.edu
+- Dr. Isaac Wong Associate Professor, Cybersecurity wong.isaac@cendara.edu
+- Prof. Elena Y. Orlov Assistant Professor, Software Engineering orlov.elena@cendara.edu
+- Dr. Mark O'Brien Senior Lecturer, Computer Systems obrien.mark@cendara.edu
+--- [3] Company: Cendara University | Document: faculty_directory | Section: Cendara University Faculty Directory > School of Education > Department of Curriculum & Instruction
+- Dr. Tess Raymond Professor & Department Chair, Curriculum Theory raymond.tess@cendara.edu
+- Dr. Peter Mensah Associate Professor, Instructional Design mensah.peter@cendara.edu
+- Prof. Danielle Hoffman Lecturer, Educational Technology hoffman.danielle@cendara.edu
+--- [4] Company: Cendara University | Document: program_catalog | Section: Cendara University Academic Programs Summary > Schools and Departments > 3. School of Engineering & Technology
+- Department of Computer Science
+- Department of Mechanical Engineering
+- Department of Electrical Engineering
+- Department of Civil and Environmental Engineering
+--- [5] Company: Cendara University | Document: faculty_directory | Section: Cendara University Faculty Directory > School of Engineering & Technology > Department of Mechanical Engineering
+- Dr. Rune Sorensen Professor, Thermodynamics & Fluid Mechanics sorensen.rune@cendara.edu
+- Dr. Priya Choudhury Associate Professor, Mechatronics choudhury.priya@cendara.edu
+- Prof. Timothy Keane Assistant Professor, Computer-Aided Design keane.timothy@cendara.edu
+
+======================================================================
+QUESTION q0506: How does NURS 221 differ from NURS 220 in the Nursing program?
+EXPECTED PASSAGES:
+  [P1] (file: dept_of_Nursing_Catalog.md) NURS 220: Medical-Surgical Nursing I focuses on common medical and surgical health problems with emphasis on assessment and intervention. NURS 221: Medical-Surgical Nursing II builds on NURS 220 by addressing complex health conditions and advanced intervention techniques.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Cendara University | Document: dept_of_nursing_catalog | Section: Cendara University > Year 2 Courses > NURS 221: Medical-Surgical Nursing II
+- Description: Builds on NURS 220 by addressing complex health conditions and advanced intervention techniques. Includes simulation and clinical rotations.
+- Prerequisites: NURS 220
+- Credit Hours: 4
+--- [2] Company: Cendara University | Document: dept_of_nursing_catalog | Section: Cendara University > Elective Courses > NURS 350: Gerontological Nursing
+- Description: Explores the unique healthcare needs and challenges in nursing older adults. Addresses chronic disease management, cognitive decline, and elder care advocacy.
+- Prerequisites: NURS 221
+- Credit Hours: 3
+--- [3] Company: Cendara University | Document: dept_of_nursing_catalog | Section: Cendara University > Year 2 Courses > NURS 220: Medical-Surgical Nursing I
+- Description: Introduces the care of adults experiencing common medical and surgical health problems. Integrates knowledge across body systems with emphasis on assessment and intervention.
+- Prerequisites: NURS 120, NURS 130
+- Credit Hours: 4
+--- [4] Company: Cendara University | Document: dept_of_nursing_catalog | Section: Cendara University > Elective Courses > NURS 360: Disaster & Emergency Nursing
+- Description: Prepares students to manage nursing care in disaster, crisis, and mass casualty situations. Focuses on triage, crisis intervention, and readiness planning.
+- Prerequisites: NURS 221
+- Credit Hours: 2
+--- [5] Company: Cendara University | Document: dept_of_nursing_catalog | Section: Cendara University > Year 4 Courses > NURS 420: Advanced Clinical Practicum
+- Description: Provides intensive clinical immersion across multiple specialties, including critical care, emergency, and surgical nursing. Students work closely with assigned preceptors in partner hospitals.
+- Prerequisites: NURS 221, completion of all previous clinical courses
+- Credit Hours: 6
+
+======================================================================
+QUESTION q0502: When was the Distinguished Alumni Achievement Award presented to Dr. Priyanka Halson?
+EXPECTED PASSAGES:
+  [P1] (file: awards_and_recognition.md) The Distinguished Alumni Achievement Award was presented to Dr. Priyanka Halson on March 15, 2024.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Cendara University | Document: awards_and_recognition | Section: Cendara University > Awards and Recognition > 2023–2024 University Honors
+Distinguished Alumni Achievement Award Recipient: Dr. Priyanka Halson (Class of 2005) Field: Medical Research Presented on: March 15, 2024 Citation: Dr. Halson, Director of Cardiology at Meridian General Hospital, has pioneered advancements in heart disease diagnostics, receiving international acclaim. Her commitment to global health advocacy exemplifies Cendara values.
+--- [2] Company: Cendara University | Document: awards_and_recognition | Section: Cendara University > Awards and Recognition > Faculty Recognition (2023–2024)
+- Name: Dr. Mikhail Valenko | Department: Urban Studies | Award: Urban Planning Impact Fellow | OrganizationDate: Nat. Planning Inst. | OrganizationDate: January 2024
+- Name: Prof. Rita Chen | Department: Theater Arts | Award: Outstanding Creative Educator | OrganizationDate: State Arts Council | OrganizationDate: October 2023
+- Name: Dr. Sarah | Department: Biology | Award: Life Sciences Research Advancement Medal | OrganizationDate: North | OrganizationDate: 2024
+- Name: Oluwatunji | Department:  | Award:  | OrganizationDate: BioSociety | OrganizationDate: March
+--- [3] Company: Cendara University | Document: research_overview | Section: Cendara University Research Overview > Scholarly Achievements > Recent Highlights (2022-2024):
+- Dr. Haruto Sakamoto awarded the 2023 Lendera Prize in Neuroscience for breakthrough Alzheimer's research.
+- Urban Resilience Initiative (CII) awarded silver in the American Planning Association's 2024 Innovation Awards.
+- Dr. Maya Lin named to the National Academy of Engineering, 2024 cohort.
+- Prof. Yasmin Daoud's book Narrating the Nation selected as a finalist for the 2023 Griffin Literary Award.
+- Center for Sustainable Futures led Cendara to rank #9 in the 2023 Green Campuses Index.
+- Santoro Digital Humanities Lab's "Mapping Lost Languages" recognized as a 2023 Digital Heritage Project of Distinction by the Digital Humanities Council.
+- Dr. Emily Shong elected President of the Lendera State Psychological Association.
+- Dr. Anika Mbogo appointed to the National Science Foundation's Renewable Energy Advisory Panel, 2023-26.
+- Patents Awarded:
+  - Rapid Saliva-Based COVID-19 Test Kit (CIBR, 2022)
+  - Microgrid Control Algorithm for Distributed Solar Arrays (2023)
+  - Augmented Reality Fieldwork Platform for Education (Digital Humanities, 2023)
+--- [4] Company: Cendara University | Document: research_overview | Section: Cendara University Research Overview > Faculty Publications and Scholarly Output > Recent Notable Publications:
+- Author(s): Dr. Maya Lin & Dr. Sunil Nair | Title: "Adaptive Solar Grid Optimization in Urban Campuses" | Journal/Publisher: Energy & Environment | Year: 2024
+- Author(s): Prof. Yasmin Daoud | Title: Narrating the Nation: Migration Memory in Modern Literature | Journal/Publisher: University of Holden Press | Year: 2023
+- Author(s): Dr. Haruto Sakamoto | Title: "Neuronal Pathways in Early Alzheimer's: A Longitudinal Study" | Journal/Publisher: Journal of Neuroscience Advances | Year: 2024
+- Author(s): Dr. Lana Okoro & team | Title: "Virtual Reality for Cultural Preservation: A Case Study" | Journal/Publisher: Digital Humanities Quarterly | Year: 2023
+- Author(s): Dr. Felix Olsen | Title: "Understanding Stem Cell Differentiation in Diabetic Models" | Journal/Publisher: Cell Regeneration | Year: 2023
+- Author(s): Prof. Marla Hayes | Title: "The Impact of Microgrid Policies on Regional Energy | Journal/Publisher: Journal of Policy Research | Year: 2023
+--- [5] Company: Cendara University | Document: sports_programs | Section: Cendara University Sports Overview > Athlete Recognition and Scholarships > 2024 Major Award Winners:
+- Athlete of the Year: Tessa Lim (Swimming)
+- Scholar-Athlete Award: David O'Connor (Tennis; GPA 3.96)
+- Spirit Award: Jalil Sandor (Soccer; Community leadership)
+- Outstanding First-year Athlete: Nina Castillo (Cross Country)
+
+======================================================================
+QUESTION q0495: When is ENGL 451: Senior Seminar in English typically taken?
+EXPECTED PASSAGES:
+  [P1] (file: dept_of_English_and_Comp_Litreature_Catalog.md) ENGL 451: Senior Seminar in English is a capstone course meant for senior English majors, indicating it is generally taken towards the end of the undergraduate program. It requires senior standing and completion of at least two 300-level ENGL courses.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Cendara University | Document: dept_of_english_and_comp_litreature_catalog | Section: Cendara University > Upper-Level Undergraduate and Graduate Courses > ENGL 451: Senior Seminar in English
+Credits: 3 Description: Capstone seminar for senior English majors. Students complete independent research projects and present their findings in a public symposium.
+--- [2] Company: Cendara University | Document: dept_of_english_and_comp_litreature_catalog | Section: Cendara University > Upper-Level Undergraduate and Graduate Courses > ENGL 451: Senior Seminar in English
+Prerequisites: Senior standing; completion of at least two 300-level ENGL courses
+--- [3] Company: Cendara University | Document: dept_of_philosophy_catalog | Section: Cendara University > Course Listings > PHIL 400: Senior Seminar
+- Credits: 3
+- Prerequisites: Senior standing in Philosophy major
+- Description: A capstone course requiring students to conduct independent research, participate in focused seminars, and defend original philosophical arguments in writing and oral presentation.
+--- [4] Company: Cendara University | Document: dept_of_public_health | Section: Cendara University > B.Sc. in Public Health > Concentration Courses > Community Health Concentration
+PH 499 - Senior Seminar in Public Health Credits: 3 Prerequisites: Senior standing, completion of core courses Description: Integrative course focusing on analysis and synthesis of public health knowledge. Students complete a significant project or research paper addressing an emerging public health issue.
+--- [5] Company: Cendara University | Document: dept_of_chemistry_catalog | Section: Cendara University Course Catalog > Undergraduate Courses (B.Sc. in Chemistry) > CHEM 495: Senior Thesis
+- Credits: 6
+- Description: Capstone research project undertaken under faculty supervision. Students conduct original research, write a formal thesis, and present their findings to the department.
+- Prerequisites: CHEM 410, Senior standing
+
+======================================================================
+QUESTION q0489: How does the School of Sciences differ from the School of Engineering & Technology at Cendara University?
+EXPECTED PASSAGES:
+  [P1] (file: program_catalog.md) The School of Sciences at Cendara University includes departments like Biology, Chemistry, Physics, and Mathematics and Statistics, focusing on pure and applied sciences. In contrast, the School of Engineering & Technology encompasses departments such as Computer Science, Mechanical Engineering, Electrical Engineering, and Civil and Environmental Engineering, focusing on applied technology and engineering disciplines.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Cendara University | Document: program_catalog | Section: Cendara University Academic Programs Summary > Schools and Departments > 3. School of Engineering & Technology
+- Department of Computer Science
+- Department of Mechanical Engineering
+- Department of Electrical Engineering
+- Department of Civil and Environmental Engineering
+--- [2] Company: Cendara University | Document: faculty_directory | Section: Cendara University Faculty Directory > School of Engineering & Technology > Department of Civil and Environmental Engineering
+- Prof. Yusuf Suleman Professor, Structural Engineering suleman.yusuf@cendara.edu
+- Dr. Hannah Feldman Associate Professor, Environmental Systems feldman.hannah@cendara.edu
+- Dr. Omar El-Sharif Lecturer, Transportation Engineering elsharif.omar@cendara.edu
+--- [3] Company: Cendara University | Document: program_catalog | Section: Cendara University Program Catalog > School of Engineering & Technology > Department of Computer Science
+B.Sc. in Computer Science Tracks: Software Engineering, Artificial Intelligence, Cybersecurity
+--- [4] Company: Cendara University | Document: program_catalog | Section: Cendara University Program Catalog > School of Engineering & Technology > Department of Mechanical Engineering
+B.Eng./M.Eng. in Mechanical Engineering Core subjects: Thermodynamics, Mechanics, CAD/CAM, Mechatronics
+--- [5] Company: Cendara University | Document: contact_information | Section: Cendara University Contact Information > College and School Contacts
+- College of Liberal Arts (781) 555-1210 | cola@cendara.edu
+- School of Engineering (781) 555-1310 | engineering@cendara.edu
+- School of Business and Economics (781) 555-1410 | business@cendara.edu
+- School of Natural Sciences (781) 555-1510 | sciences@cendara.edu
+- School of Education (781) 555-1610 | education@cendara.edu
+
+======================================================================
+QUESTION q0511: How does the Aventro Edge Sedan Electric variant compare to the Petrol variant?
+EXPECTED PASSAGES:
+  [P1] (file: Aventro Edge Sedan.md) The Electric variant offers features similar to the Petrol Base but includes fast charging support and has an EV range of 380 km. The Petrol variant comes with engine options like 1.5L Turbo with 120 HP, depending on the model, and standard features like an 8-inch infotainment system, ABS, Dual Airbags, and LED DRL.
+  [P2] (file: Aventro Edge Sedan.md) Both variants offer different price points and key features based on the customer's preference for engine type and additional technological enhancements.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Aventro Motors | Document: aventro edge sedan | Section: Aventro Edge Sedan > Variants & Pricing
+- Variant: Edge Sedan Petrol | Engine Type ₹): Petrol | Price (Lakh: 9.8 | Key Features: 8-inch Infotainment, ABS, Dual Airbags, LED DRL
+- Variant: Base Edge Sedan Petrol X | Engine Type ₹): Petrol | Price (Lakh: 10.3 | Key Features: 11-inch Infotainment System, ADAS Level 1, Rear Camera, Wireless Charging
+- Variant: Edge Sedan Petrol ZX | Engine Type ₹): Petrol | Price (Lakh: 10.8 | Key Features: 360 Camera, 11-inch Infotainment (Harman Audio), ADAS Level 2, Leather Seats, Premium Alloys, Ambient Lighting
+- Variant: Edge Sedan Diesel | Engine Type ₹): Diesel | Price (Lakh: 13.8 | Key Features: (Features as per Petrol Base)
+- Variant: Base Edge Sedan | Engine Type ₹): Diesel | Price (Lakh: 14.3 | Key Features: (Features as per Petrol X)
+- Variant: Diesel X Edge Sedan Diesel ZX | Engine Type ₹): Diesel | Price (Lakh: 14.8 | Key Features: (Features as per Petrol ZX)
+- Variant: Edge Sedan Electric Base | Engine Type ₹): Electric | Price (Lakh: 16.8 | Key Features: (Features as per Petrol Base, Fast Charging Support, EV Range 380km*)
+--- [2] Company: Aventro Motors | Document: aventro edge sedan | Section: Aventro Edge Sedan > Variants & Pricing
+- Variant: Edge Sedan Electric X | Engine Type Price (Lakh ₹): Electric 17.3 | Key Features: (Features as per Petrol X, Fast Charging Support)
+- Variant: Edge Sedan Electric | Engine Type Price (Lakh ₹): Electric 17.8 | Key Features: (Features as per Petrol ZX, Fast Charging Support)
+- Variant: ZX Edge Sedan Hybrid Base | Engine Type Price (Lakh ₹): Hybrid 13.3 | Key Features: (Features as per Petrol Base)
+- Variant: Edge Sedan Hybrid X | Engine Type Price (Lakh ₹): Hybrid 13.8 | Key Features: (Features as per Petrol X)
+- Variant: Edge Sedan Hybrid ZX | Engine Type Price (Lakh ₹): Hybrid 14.3 | Key Features: (Features as per Petrol ZX)
+--- [3] Company: Aventro Motors | Document: aventro edge sedan | Section: Aventro Edge Sedan > Available Engine Options
+- Petrol: 1.5L Turbo, 120 HP
+- Diesel: 1.6L Turbo, 115 HP
+- Electric: 55kWh Battery, 380 km ARAI Range*
+- Hybrid: 1.5L Petrol + 48V Mild Hybrid System
+--- [4] Company: Aventro Motors | Document: aventro motors variants & pricing | Section: Aventro Motors Pvt. Ltd. > Aventro Car Models – Variants & Pricing > 10. Edge (Sedan)
+- Variant: Petrol | Trim: Base | Price (Lakh): 9.8
+- Variant: Petrol | Trim: X | Price (Lakh): 10.3
+- Variant: Petrol | Trim: ZX | Price (Lakh): 10.8
+- Variant: Diesel | Trim: Base | Price (Lakh): 13.8
+- Variant: Diesel | Trim: X | Price (Lakh): 14.3
+- Variant: Diesel | Trim: ZX | Price (Lakh): 14.8
+- Variant: Electric | Trim: Base | Price (Lakh): 16.8
+- Variant: Electric | Trim: X | Price (Lakh): 17.3
+- Variant: Electric | Trim: ZX | Price (Lakh): 17.8
+- Variant: Hybrid | Trim: Base | Price (Lakh): 13.3
+- Variant: Hybrid | Trim: X | Price (Lakh): 13.8
+- Variant: Hybrid | Trim: ZX | Price (Lakh): 14.3
+--- [5] Company: Aventro Motors | Document: aventro edge sedan | Section: Aventro Edge Sedan > Features
+- LED DRLs & Headlamps
+- Projector headlamps (from X variant upwards)
+- Cruise Control
+- Wireless Charging (from X variant)
+- Automatic Climate Control (all variants)
+- Rear AC Vent
+- Push Button Start
+- Keyless Entry
+- Rear Parking Sensors (all variants)
+- Electrically Adjustable ORVMs
+- Fast charging (Electric variant)
+
+======================================================================
+QUESTION q0499: What types of loans are available for students at Cendara University?
+EXPECTED PASSAGES:
+  [P1] (file: financial_aid.md) Federal Student Loans for U.S. citizens include Direct Subsidized, Direct Unsubsidized, Grad PLUS, and Parent PLUS Loans with varying limits and interest rates. Institutional Loan Programs like Cendara Opportunity Loan and Short-term Emergency Loan are also available.
+  [P2] (file: financial_aid.md) Each loan has specific conditions, such as need-based requirements, interest rates, and credit checks, with loan counseling required for new borrowers.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Cendara University | Document: financial_aid | Section: Cendara University Financial Aid Guide > 4. Loans > 4.2 Institutional Loan Programs (Domestic & International)
+- Cendara Opportunity Loan: Up to $7,500/year (Fixed 6.25% interest, deferred repayment until 6 months post-graduation; cosigner required for international students)
+- Short-term Emergency Loan: Up to $1,200/semester (No interest, payable within 6 months)
+Note: Loan counseling is required for all new borrowers.
+--- [2] Company: Cendara University | Document: financial_aid | Section: Cendara University Financial Aid Guide > 1. Types of Financial Aid
+Cendara University offers the following forms of assistance:
+- Scholarships: Merit-based, talent-based, and need-based awards that do not require repayment.
+- Grants: Need-based aid, typically from university, state, or federal sources; no repayment required.
+- Loans: Borrowed funds that must be repaid with interest; both federal and institutional loans are available.
+- Work-Study: Part-time campus employment to earn money during the academic year.
+--- [3] Company: Cendara University | Document: financial_aid | Section: Cendara University Financial Aid Guide > 4. Loans
+Student loans are designed to help cover gaps after scholarships and grants are applied. Repayment with interest is required.
+--- [4] Company: Cendara University | Document: financial_aid | Section: Cendara University Financial Aid Guide > 4. Loans > 4.1 Federal Student Loans (U.S. citizens/permanent residents)
+- Loan: Direct Subsidized Loan | Annual Borrowing Limit: $3,500-$5,500 (undergrad) | Typical Interest Rate: 5.50% | Notes: Need-based, interest subsidized
+- Loan: Direct | Annual Borrowing Limit: $2,000-$20,500 | Typical Interest Rate: 5.50%- | Notes: Interest accrues
+- Loan: Unsubsidized Loan | Annual Borrowing Limit: (undergrad/grad) | Typical Interest Rate: 7.05% | Notes: immediately
+- Loan: Grad PLUS Loan | Annual Borrowing Limit: Cost of attendance minus aid | Typical Interest Rate: 8.05% | Notes: Credit check required
+- Loan: Parent PLUS Loan | Annual Borrowing Limit: Parent borrower for undergrads | Typical Interest Rate: 8.05% | Notes: Credit check required
+--- [5] Company: Cendara University | Document: financial_aid | Section: Cendara University Financial Aid Guide
+Academic Year 2024-2025
+The Office of Financial Assistance is dedicated to making a Cendara University education accessible and affordable. Cendara offers a range of scholarships, grants, loans, and work-study opportunities to help offset educational expenses outlined in the annual fee structure. This guide details available aid programs and provides step-by-step application instructions.
+
+======================================================================
+QUESTION q0504: How does the award received by the Cendara Debate Society differ from the award won by Elena DiLuca?
+EXPECTED PASSAGES:
+  [P1] (file: awards_and_recognition.md) The Cendara Debate Society won the Intercollegiate Ethics Bowl, triumphing over nine regional universities in March 2024. Elena DiLuca won First Place at the National Short Film Festival for her original screenplay in November 2023.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Cendara University | Document: awards_and_recognition | Section: Cendara University > Awards and Recognition > Student Achievement Highlights
+· First Place, National Short Film Festival "Reflections of Tomorrow," directed by senior media studies student Elena DiLuca, won top honors for original screenplay, November 2023.
+--- [2] Company: Cendara University | Document: cocurricular_acitivities | Section: Cendara University Co-Curricular and Extra-Curricular Activities > Student Clubs and Organizations > 1. Cendara Debate Society
+- President: Maya Farouk (maya.farouk@cendara.edu)
+- Faculty Advisor: Prof. Lionel Hsu
+- Founded: 1995
+- Description: The Debate Society provides a forum for students passionate about argumentation, rhetoric, and current affairs. Members participate in inter-university competitions and host annual debate workshops for local high schools.
+- Recent Achievement: Champions, 2023 Central Collegiate Invitational.
+--- [3] Company: Cendara University | Document: financial_aid | Section: Cendara University Financial Aid Guide > 2. Scholarships > 2.2 Competitive & Special Achievement Scholarships
+- Scholarship Name: Cendara Arts Fellowship | Who Can Apply: First-year or transfer | Value: $4,000 | Criteria: Portfolio review; visual/performing arts majors
+- Scholarship Name: Cendara STEM Scholars | Who Can Apply: First-year | Value: $8,000 | Criteria: Demonstrated excellence in STEM fields; interview required
+- Scholarship Name: Global Diversity Scholarship | Who Can Apply: Int'l & U.S. students | Value: $5,000- $10,000 | Criteria: Promoting campus diversity; essay & recommendation required
+- Scholarship Name: First- Generation Promise | Who Can Apply: First in family to attend college | Value: $3,500 | Criteria: FAFSA/CSS Profile required; preference for Pell-eligible
+- Scholarship Name: Valentina Mateo Leadership Award | Who Can Apply: All under- graduates | Value: $2,000 | Criteria: Outstanding leadership/service during prior studies
+--- [4] Company: Cendara University | Document: awards_and_recognition | Section: Cendara University > Awards and Recognition > Faculty Recognition (2023–2024)
+- Name: Dr. Mikhail Valenko | Department: Urban Studies | Award: Urban Planning Impact Fellow | OrganizationDate: Nat. Planning Inst. | OrganizationDate: January 2024
+- Name: Prof. Rita Chen | Department: Theater Arts | Award: Outstanding Creative Educator | OrganizationDate: State Arts Council | OrganizationDate: October 2023
+- Name: Dr. Sarah | Department: Biology | Award: Life Sciences Research Advancement Medal | OrganizationDate: North | OrganizationDate: 2024
+- Name: Oluwatunji | Department:  | Award:  | OrganizationDate: BioSociety | OrganizationDate: March
+--- [5] Company: Cendara University | Document: awards_and_recognition | Section: Cendara University > Awards and Recognition > Student Achievement Highlights
+- Intercollegiate Ethics Bowl Champions The Cendara Debate Society triumphed in the Northeast Intercollegiate Ethics Bowl, defeating nine regional universities, March 2024.
+
+======================================================================
+QUESTION q0490: Why might a student choose to pursue a B.A. in Psychology at Cendara University?
+EXPECTED PASSAGES:
+  [P1] (file: program_catalog.md) A student might choose a B.A. in Psychology at Cendara University due to the diverse areas of study offered, such as Clinical, Developmental, Cognitive, and Social Psychology. The program is likely appealing for its comprehensive curriculum and opportunities for advanced study and research, including M.Sc. and Ph.D. tracks.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Cendara University | Document: dept_of_philosophy_catalog | Section: Cendara University > Overview
+The Department of Philosophy at Cendara University offers a rich curriculum for B.A. and M.A. students, emphasizing rigorous analysis in logic, ethics, epistemology, and the history of philosophy. Our program is designed to prepare students for graduate study, teaching, or careers requiring critical thought, communication, and ethical reasoning.
+--- [2] Company: Cendara University | Document: international_student_guide | Section: Final Tips for Success
+We are delighted you chose Cendara University. Welcome to your new academic home!
+--- [3] Company: Cendara University | Document: university_overview | Section: Founding History & Milestones > Looking Forward
+Cendara University continually adapts to serve current and future generations. With an alumni network over 46,000 strong and a vibrant, diverse student body, the university remains true to its founding spirit: inspiring minds and transforming lives through education.
+--- [4] Company: Cendara University | Document: program_catalog | Section: Cendara University Academic Programs Summary > Degrees Offered
+- Degree: Bachelor of Arts (B.A.) Bachelor of Science (B.Sc.) Bachelor of Engineering (B.Eng.) Bachelor of Business Administration (B.B.A.) Bachelor of Education (B.Ed.) Bachelor of Nursing Science (B.N.S.) Master of Arts (M.A.) Master of Science (M.Sc.) Master of Engineering (M.Eng.) Master of Business Administration (M.B.A.) Doctor of Philosophy (Ph.D.) | Schools/Departments: English, History, Philosophy, Modern Languages, Psychology, Political Science, Sociology Biology, Chemistry, Physics, Mathematics, Computer Science, Economics, Environmental Engineering Mechanical, Electrical, Civil and Environmental Engineering Management, Finance, Marketing, Entrepreneurship Curriculum & Instruction, Special Education Nursing English, History, Modern Languages, Philosophy Biology, Chemistry, Physics, Mathematics, Computer Science, Public Health, Nutrition Mechanical, Electrical, Civil and Environmental Engineering Management, Finance, Marketing English, History, Biology, Physics, Computer Science, Psychology, Education, Business
+--- [5] Company: Cendara University | Document: student_handbook | Section: Cendara University Student Handbook > Important Contacts > Campus Overview
+Cendara University is located in the thriving city of Larkspur, blending urban energy with the serenity of a landscaped, modern campus. Founded in 1927, Cendara is home to over 8,000 undergraduate and graduate students. Our campus includes:
+- Arches Academic Complex: Home to the Faculty of Sciences and lecture halls.
+- Silverleaf Library: Centrally located with extensive study spaces and digital resources.
+- Aspen Residence Hall: A state-of-the-art dormitory for first-year students.
+- Willows Student Center: Hub for student organizations and recreational activities.
+- Cendara Athletics Pavilion: Fitness center, swimming pool, and courts.
+
+======================================================================
+QUESTION q0512: Is cruise control available in all variants of the Aventro Edge Sedan?
+EXPECTED PASSAGES:
+  [P1] (file: Aventro Edge Sedan.md) Yes, cruise control is listed as a feature in the Aventro Edge Sedan. The detailed list of features includes cruise control, which suggests its availability across all variants.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Aventro Motors | Document: aventro edge sedan | Section: Aventro Edge Sedan > Features
+- LED DRLs & Headlamps
+- Projector headlamps (from X variant upwards)
+- Cruise Control
+- Wireless Charging (from X variant)
+- Automatic Climate Control (all variants)
+- Rear AC Vent
+- Push Button Start
+- Keyless Entry
+- Rear Parking Sensors (all variants)
+- Electrically Adjustable ORVMs
+- Fast charging (Electric variant)
+--- [2] Company: Aventro Motors | Document: aventro edge sedan | Section: Aventro Edge Sedan > Variant Key Feature Highlights > Edge ZX Model
+- 360-degree Camera
+- 11-inch Touchscreen Infotainment with Harman Premium Audio
+- ADAS Level 2 (Advanced: Adaptive Cruise, Lane Change Assist, Traffic Sign Recognition)
+- Leather Seats
+- Ambient Interior Lighting
+--- [3] Company: Aventro Motors | Document: aventro edge sedan | Section: Aventro Edge Sedan > Overview
+The Aventro Edge Sedan is a sophisticated blend of contemporary design, innovative technology, and reliable performance. Aimed at customers who value comfort, safety, and modern features, the Edge comes in a variety of engine options, packed with advanced connectivity and safety features for city and highway use alike.
+--- [4] Company: Aventro Motors | Document: aventro edge sedan | Section: Aventro Edge Sedan > Variant Key Feature Highlights > Edge X Model
+- 11-inch Touchscreen Infotainment System
+- ADAS Level 1 (Advanced Driver Assistance: Lane Keep Assist, Collision Warning, Automatic Emergency Braking)
+- Wireless Charging
+- Rear-view Camera
+--- [5] Company: Aventro Motors | Document: aventro edge sedan | Section: Aventro Edge Sedan > Variants & Pricing
+- Variant: Edge Sedan Petrol | Engine Type ₹): Petrol | Price (Lakh: 9.8 | Key Features: 8-inch Infotainment, ABS, Dual Airbags, LED DRL
+- Variant: Base Edge Sedan Petrol X | Engine Type ₹): Petrol | Price (Lakh: 10.3 | Key Features: 11-inch Infotainment System, ADAS Level 1, Rear Camera, Wireless Charging
+- Variant: Edge Sedan Petrol ZX | Engine Type ₹): Petrol | Price (Lakh: 10.8 | Key Features: 360 Camera, 11-inch Infotainment (Harman Audio), ADAS Level 2, Leather Seats, Premium Alloys, Ambient Lighting
+- Variant: Edge Sedan Diesel | Engine Type ₹): Diesel | Price (Lakh: 13.8 | Key Features: (Features as per Petrol Base)
+- Variant: Base Edge Sedan | Engine Type ₹): Diesel | Price (Lakh: 14.3 | Key Features: (Features as per Petrol X)
+- Variant: Diesel X Edge Sedan Diesel ZX | Engine Type ₹): Diesel | Price (Lakh: 14.8 | Key Features: (Features as per Petrol ZX)
+- Variant: Edge Sedan Electric Base | Engine Type ₹): Electric | Price (Lakh: 16.8 | Key Features: (Features as per Petrol Base, Fast Charging Support, EV Range 380km*)
+
+======================================================================
+QUESTION q0487: What are the specialized programs offered at Cendara University?
+EXPECTED PASSAGES:
+  [P1] (file: program_catalog.md) Specialized Programs at Cendara University include the Honors College, Sustainable Technology Initiative, International Business Concentration, Undergraduate Research Scholars Program, Global Education Exchange, Teacher Residency Program, Health Informatics Certification, and Environmental Policy Minor.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Cendara University | Document: program_catalog | Section: Cendara University Academic Programs Summary > Specialized Programs
+- Honors College: Interdisciplinary honors curriculum for high-achieving undergraduates across all schools.
+- Sustainable Technology Initiative: Focused track within Engineering on renewable energy and sustainable infrastructure.
+- International Business Concentration: Specialized track within B.B.A. and M.B.A. integrating global business studies.
+- Undergraduate Research Scholars Program: Mentoring and research funding for undergraduates in STEM fields.
+- Global Education Exchange: Semester-abroad and dual-degree programs with partner institutions in Europe and Asia.
+- Teacher Residency Program: A year-long mentored teaching placement for M.Ed. students in area schools.
+- Health Informatics Certification: Post-baccalaureate certificate offered through Health Sciences.
+- Environmental Policy Minor: Interdisciplinary minor drawing on Environmental Engineering, Political Science, and Economics.
+--- [2] Company: Cendara University | Document: program_catalog | Section: Cendara University Academic Programs Summary > Overview
+Cendara University offers a comprehensive range of academic programs through its constituent schools and departments. Our commitment to fostering innovation, leadership, and critical inquiry is reflected in the diversity and rigor of our degree offerings. Below is a summary of all degrees, schools, departments, and specialized programs currently available at Cendara University.
+--- [3] Company: Cendara University | Document: dept_of_math_catalog | Section: Cendara University > Department of Mathematics and Statistics > Graduate Program
+M.Sc. in Mathematics Specializations:
+- Algebra
+- Combinatorics
+- Mathematical Modeling
+--- [4] Company: Cendara University | Document: dept_of_biology_catalog | Section: Cendara University > Concentration and Specialization Tracks > Molecular Biology (B.Sc. & Graduate)
+- Emphasizes advanced coursework in BIOL 121, BIOL 311, BIOL 501, BIOL 621
+--- [5] Company: Cendara University | Document: program_catalog | Section: Cendara University Academic Programs Summary > Degrees Offered
+- Degree: Bachelor of Arts (B.A.) Bachelor of Science (B.Sc.) Bachelor of Engineering (B.Eng.) Bachelor of Business Administration (B.B.A.) Bachelor of Education (B.Ed.) Bachelor of Nursing Science (B.N.S.) Master of Arts (M.A.) Master of Science (M.Sc.) Master of Engineering (M.Eng.) Master of Business Administration (M.B.A.) Doctor of Philosophy (Ph.D.) | Schools/Departments: English, History, Philosophy, Modern Languages, Psychology, Political Science, Sociology Biology, Chemistry, Physics, Mathematics, Computer Science, Economics, Environmental Engineering Mechanical, Electrical, Civil and Environmental Engineering Management, Finance, Marketing, Entrepreneurship Curriculum & Instruction, Special Education Nursing English, History, Modern Languages, Philosophy Biology, Chemistry, Physics, Mathematics, Computer Science, Public Health, Nutrition Mechanical, Electrical, Civil and Environmental Engineering Management, Finance, Marketing English, History, Biology, Physics, Computer Science, Psychology, Education, Business
+
+======================================================================
+QUESTION q0510: What are the key features of the Aventro Edge Sedan?
+EXPECTED PASSAGES:
+  [P1] (file: Aventro Edge Sedan.md) The Aventro Edge Sedan is a sophisticated blend of contemporary design, innovative technology, and reliable performance. It includes advanced connectivity and safety features suitable for both city and highway use.
+  [P2] (file: Aventro Edge Sedan.md) Key features include LED DRLs & Headlamps, projector headlamps, cruise control, wireless charging, automatic climate control, rear AC vent, push button start, keyless entry, rear parking sensors, and electrically adjustable ORVMs. Fast charging is available in the electric variant.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Aventro Motors | Document: aventro edge sedan | Section: Aventro Edge Sedan > Overview
+The Aventro Edge Sedan is a sophisticated blend of contemporary design, innovative technology, and reliable performance. Aimed at customers who value comfort, safety, and modern features, the Edge comes in a variety of engine options, packed with advanced connectivity and safety features for city and highway use alike.
+--- [2] Company: Aventro Motors | Document: aventro edge sedan | Section: Aventro Edge Sedan > Specifications
+- Class: Sedan
+- Seating Capacity: 5
+- Boot Space: 480 L
+- Transmission: 6-Speed Manual / Automatic (Depending on variant)
+- Airbags: Dual front (Standard), up to 6 in higher variants
+- ABS & EBD: Standard across all variants
+- Wheel Options: 16-inch Alloy Wheels (Standard)
+- Fuel Options: Petrol, Diesel, Electric, Hybrid
+- Dimensions:
+  - Length: 4,650 mm
+  - Width: 1,780 mm
+  - Height: 1,470 mm
+  - Wheelbase: 2,700 mm
+--- [3] Company: Aventro Motors | Document: aventro edge sedan | Section: Aventro Edge Sedan > Variant Key Feature Highlights > Edge ZX Model
+- 360-degree Camera
+- 11-inch Touchscreen Infotainment with Harman Premium Audio
+- ADAS Level 2 (Advanced: Adaptive Cruise, Lane Change Assist, Traffic Sign Recognition)
+- Leather Seats
+- Ambient Interior Lighting
+--- [4] Company: Aventro Motors | Document: aventro edge sedan | Section: Aventro Edge Sedan > Features
+- LED DRLs & Headlamps
+- Projector headlamps (from X variant upwards)
+- Cruise Control
+- Wireless Charging (from X variant)
+- Automatic Climate Control (all variants)
+- Rear AC Vent
+- Push Button Start
+- Keyless Entry
+- Rear Parking Sensors (all variants)
+- Electrically Adjustable ORVMs
+- Fast charging (Electric variant)
+--- [5] Company: Aventro Motors | Document: aventro edge sedan | Section: Aventro Edge Sedan > Variants & Pricing
+- Variant: Edge Sedan Petrol | Engine Type ₹): Petrol | Price (Lakh: 9.8 | Key Features: 8-inch Infotainment, ABS, Dual Airbags, LED DRL
+- Variant: Base Edge Sedan Petrol X | Engine Type ₹): Petrol | Price (Lakh: 10.3 | Key Features: 11-inch Infotainment System, ADAS Level 1, Rear Camera, Wireless Charging
+- Variant: Edge Sedan Petrol ZX | Engine Type ₹): Petrol | Price (Lakh: 10.8 | Key Features: 360 Camera, 11-inch Infotainment (Harman Audio), ADAS Level 2, Leather Seats, Premium Alloys, Ambient Lighting
+- Variant: Edge Sedan Diesel | Engine Type ₹): Diesel | Price (Lakh: 13.8 | Key Features: (Features as per Petrol Base)
+- Variant: Base Edge Sedan | Engine Type ₹): Diesel | Price (Lakh: 14.3 | Key Features: (Features as per Petrol X)
+- Variant: Diesel X Edge Sedan Diesel ZX | Engine Type ₹): Diesel | Price (Lakh: 14.8 | Key Features: (Features as per Petrol ZX)
+- Variant: Edge Sedan Electric Base | Engine Type ₹): Electric | Price (Lakh: 16.8 | Key Features: (Features as per Petrol Base, Fast Charging Support, EV Range 380km*)
+
+======================================================================
+QUESTION q0493: Is there a prerequisite for ENGL 203: British Literature I?
+EXPECTED PASSAGES:
+  [P1] (file: dept_of_English_and_Comp_Litreature_Catalog.md) Yes, ENGL 203: British Literature I requires the completion of ENGL 101 as a prerequisite.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Cendara University | Document: dept_of_english_and_comp_litreature_catalog | Section: Cendara University > Undergraduate Courses > ENGL 203: British Literature I
+Credits: 3 Description: A survey of British literature from the Anglo-Saxon period through the 18th century, including key texts by Chaucer, Shakespeare, and Milton. Attention to literary traditions, historical contexts, and cultural influence.
+Prerequisites: ENGL 101
+--- [2] Company: Cendara University | Document: dept_of_english_and_comp_litreature_catalog | Section: Cendara University > Undergraduate Courses > ENGL 204: British Literature II
+Credits: 3 Description: Continuation of ENGL 203, focusing on Romanticism, Victorian literature, and Modernism. Authors include Wordsworth, Tennyson, Woolf, and Joyce.
+Prerequisites: ENGL 101
+--- [3] Company: Cendara University | Document: dept_of_english_and_comp_litreature_catalog | Section: Cendara University > Undergraduate Courses > ENGL 101: Introduction to Literature
+Credits: 3 Description: Foundational exploration of major genres-poetry, fiction, and drama-from diverse cultures and historical periods. Emphasis on close reading, interpretive strategies, and critical discussion.
+Prerequisites: None
+--- [4] Company: Cendara University | Document: dept_of_english_and_comp_litreature_catalog | Section: Cendara University > Undergraduate Courses > ENGL 220: World Literature in Translation
+Prerequisites: None
+ENGL 251: Creative Writing Credits: 3 Description: Workshop-based introduction to writing poetry, short fiction, and creative nonfiction. Supports development of personal voice and style.
+Prerequisites: ENGL 102 or instructor permission
+--- [5] Company: Cendara University | Document: dept_of_english_and_comp_litreature_catalog | Section: Cendara University > Upper-Level Undergraduate and Graduate Courses > ENGL 301: Shakespeare
+Credits: 3 Description: Intensive analysis of selected plays and poetry by William Shakespeare. Focus on themes, language, dramatic structure, and socio-historical context.
+Prerequisites: ENGL 203
+
+======================================================================
+QUESTION q0505: What courses are offered in the first year of the B.N.S. program at Cendara University?
+EXPECTED PASSAGES:
+  [P1] (file: dept_of_Nursing_Catalog.md) The first-year courses in the B.N.S. program include: NURS 101: Foundations of Professional Nursing, NURS 111: Human Anatomy & Physiology I, NURS 112: Human Anatomy & Physiology II, NURS 120: Health Assessment, and NURS 130: Introduction to Clinical Practice.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Cendara University | Document: dept_of_nursing_catalog | Section: Cendara University > Department of Nursing > B.N.S. in Nursing — Course Catalog
+The Bachelor of Nursing Science (B.N.S.) program at Cendara University is designed to prepare students for registered nurse licensure and to excel in modern clinical environments. The curriculum blends rigorous academic coursework with hands-on experience in partner hospitals.
+--- [2] Company: Cendara University | Document: program_catalog | Section: Cendara University Academic Programs Summary > Degrees Offered
+- Degree: Bachelor of Arts (B.A.) Bachelor of Science (B.Sc.) Bachelor of Engineering (B.Eng.) Bachelor of Business Administration (B.B.A.) Bachelor of Education (B.Ed.) Bachelor of Nursing Science (B.N.S.) Master of Arts (M.A.) Master of Science (M.Sc.) Master of Engineering (M.Eng.) Master of Business Administration (M.B.A.) Doctor of Philosophy (Ph.D.) | Schools/Departments: English, History, Philosophy, Modern Languages, Psychology, Political Science, Sociology Biology, Chemistry, Physics, Mathematics, Computer Science, Economics, Environmental Engineering Mechanical, Electrical, Civil and Environmental Engineering Management, Finance, Marketing, Entrepreneurship Curriculum & Instruction, Special Education Nursing English, History, Modern Languages, Philosophy Biology, Chemistry, Physics, Mathematics, Computer Science, Public Health, Nutrition Mechanical, Electrical, Civil and Environmental Engineering Management, Finance, Marketing English, History, Biology, Physics, Computer Science, Psychology, Education, Business
+--- [3] Company: Cendara University | Document: program_catalog | Section: Cendara University Academic Programs Summary > Specialized Programs
+- Honors College: Interdisciplinary honors curriculum for high-achieving undergraduates across all schools.
+- Sustainable Technology Initiative: Focused track within Engineering on renewable energy and sustainable infrastructure.
+- International Business Concentration: Specialized track within B.B.A. and M.B.A. integrating global business studies.
+- Undergraduate Research Scholars Program: Mentoring and research funding for undergraduates in STEM fields.
+- Global Education Exchange: Semester-abroad and dual-degree programs with partner institutions in Europe and Asia.
+- Teacher Residency Program: A year-long mentored teaching placement for M.Ed. students in area schools.
+- Health Informatics Certification: Post-baccalaureate certificate offered through Health Sciences.
+- Environmental Policy Minor: Interdisciplinary minor drawing on Environmental Engineering, Political Science, and Economics.
+--- [4] Company: Cendara University | Document: program_catalog | Section: Cendara University Program Catalog > School of Health Sciences > Department of Nursing
+B.N.S. in Nursing Prepares for registered nurse licensure, clinical placements in partner hospitals
+--- [5] Company: Cendara University | Document: dept_of_nursing_catalog | Section: Cendara University > Department of Nursing > B.N.S. in Nursing — Course Catalog
+Below is a comprehensive catalog of undergraduate courses offered by the Department of Nursing. Each listing includes the course title, code, detailed description, prerequisites, and credit hours.
+
+======================================================================
+QUESTION q0503: Why was Dr. Priyanka Halson recognized with the Distinguished Alumni Achievement Award?
+EXPECTED PASSAGES:
+  [P1] (file: awards_and_recognition.md) Dr. Priyanka Halson was recognized with the Distinguished Alumni Achievement Award for pioneering advancements in heart disease diagnostics and her commitment to global health advocacy, exemplifying Cendara values.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Cendara University | Document: awards_and_recognition | Section: Cendara University > Awards and Recognition > 2023–2024 University Honors
+Distinguished Alumni Achievement Award Recipient: Dr. Priyanka Halson (Class of 2005) Field: Medical Research Presented on: March 15, 2024 Citation: Dr. Halson, Director of Cardiology at Meridian General Hospital, has pioneered advancements in heart disease diagnostics, receiving international acclaim. Her commitment to global health advocacy exemplifies Cendara values.
+--- [2] Company: Cendara University | Document: research_overview | Section: Cendara University Research Overview > Scholarly Achievements > Recent Highlights (2022-2024):
+- Dr. Haruto Sakamoto awarded the 2023 Lendera Prize in Neuroscience for breakthrough Alzheimer's research.
+- Urban Resilience Initiative (CII) awarded silver in the American Planning Association's 2024 Innovation Awards.
+- Dr. Maya Lin named to the National Academy of Engineering, 2024 cohort.
+- Prof. Yasmin Daoud's book Narrating the Nation selected as a finalist for the 2023 Griffin Literary Award.
+- Center for Sustainable Futures led Cendara to rank #9 in the 2023 Green Campuses Index.
+- Santoro Digital Humanities Lab's "Mapping Lost Languages" recognized as a 2023 Digital Heritage Project of Distinction by the Digital Humanities Council.
+- Dr. Emily Shong elected President of the Lendera State Psychological Association.
+- Dr. Anika Mbogo appointed to the National Science Foundation's Renewable Energy Advisory Panel, 2023-26.
+- Patents Awarded:
+  - Rapid Saliva-Based COVID-19 Test Kit (CIBR, 2022)
+  - Microgrid Control Algorithm for Distributed Solar Arrays (2023)
+  - Augmented Reality Fieldwork Platform for Education (Digital Humanities, 2023)
+--- [3] Company: Cendara University | Document: awards_and_recognition | Section: Cendara University > Awards and Recognition > Faculty Recognition (2023–2024)
+- Name: Dr. Mikhail Valenko | Department: Urban Studies | Award: Urban Planning Impact Fellow | OrganizationDate: Nat. Planning Inst. | OrganizationDate: January 2024
+- Name: Prof. Rita Chen | Department: Theater Arts | Award: Outstanding Creative Educator | OrganizationDate: State Arts Council | OrganizationDate: October 2023
+- Name: Dr. Sarah | Department: Biology | Award: Life Sciences Research Advancement Medal | OrganizationDate: North | OrganizationDate: 2024
+- Name: Oluwatunji | Department:  | Award:  | OrganizationDate: BioSociety | OrganizationDate: March
+--- [4] Company: Cendara University | Document: awards_and_recognition | Section: Cendara University > Awards and Recognition > 2023–2024 University Honors
+Department: Mathematics Citation: Dr. Marquez is recognized for distinguished teaching and innovative curriculum development in applied mathematics. Her engaging approach and dedication to student mentorship have significantly improved departmental outcomes.
+--- [5] Company: Cendara University | Document: placement_report | Section: Cendara University Placement Report > Alumni Success Stories
+- Rachel Matthews (B.B.A. Marketing, 2022): Now Brand Strategist at Synergia Consulting.
+- Dr. Amir Qureshi (Ph.D. Biology, 2022): Lead Research Scientist at GeneVista Labs.
+- Tariq Alvi (B.Sc. Mathematics, 2023): Data Scientist at DataWave Analytics.
+- Maria Vasquez (M.Sc. Public Health, 2023): Policy Analyst at Kinetix Health.
+
+======================================================================
+QUESTION q0485: Does Cendara University have a Department of Nursing?
+EXPECTED PASSAGES:
+  [P1] (file: faculty_directory.md) Yes, Cendara University has a Department of Nursing under the School of Health Sciences.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Cendara University | Document: dept_of_nursing_catalog | Section: Cendara University > Department of Nursing > B.N.S. in Nursing — Course Catalog
+The Bachelor of Nursing Science (B.N.S.) program at Cendara University is designed to prepare students for registered nurse licensure and to excel in modern clinical environments. The curriculum blends rigorous academic coursework with hands-on experience in partner hospitals.
+--- [2] Company: Cendara University | Document: faculty_directory | Section: Cendara University Faculty Directory > School of Health Sciences > Department of Nursing
+Professor & Department Chair, Evidence-Based Nursing
+- Dr. Eva B. Andersson andersson.eva@cendara.edu
+- Prof. Jasmine Ndlovu Associate Professor, Clinical Simulations ndlovu.jasmine@cendara.edu
+- Dr. Thomas Finlay Lecturer, Pediatric Nursing finlay.thomas@cendara.edu
+--- [3] Company: Cendara University | Document: program_catalog | Section: Cendara University Program Catalog > School of Health Sciences > Department of Nursing
+B.N.S. in Nursing Prepares for registered nurse licensure, clinical placements in partner hospitals
+--- [4] Company: Cendara University | Document: dept_of_nursing_catalog | Section: Cendara University > Department of Nursing > B.N.S. in Nursing — Course Catalog
+Below is a comprehensive catalog of undergraduate courses offered by the Department of Nursing. Each listing includes the course title, code, detailed description, prerequisites, and credit hours.
+--- [5] Company: Cendara University | Document: placement_report | Section: Cendara University Placement Report > Department-wise Placement Illustrations > Department of Nursing
+- Placement Rate: 95%
+- Top Recruiters: Silver Creek Hospital, Elmway Medical Group
+- Popular Roles: Registered Nurse, Patient Care Coordinator
+
+======================================================================
+QUESTION q0513: Why does the Aventro Edge ZX Model include a 360-degree camera and ADAS Level 2?
+EXPECTED PASSAGES:
+  [P1] (file: Aventro Edge Sedan.md) The inclusion of a 360-degree camera and ADAS Level 2 in the Edge ZX Model enhances driver assistance and safety. These features provide additional convenience and security by offering advanced technologies like Adaptive Cruise, Lane Change Assist, and Traffic Sign Recognition. This positions the ZX Model as a premium choice for customers seeking enhanced comfort and safety.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Aventro Motors | Document: aventro edge sedan | Section: Aventro Edge Sedan > Variant Key Feature Highlights > Edge ZX Model
+- 360-degree Camera
+- 11-inch Touchscreen Infotainment with Harman Premium Audio
+- ADAS Level 2 (Advanced: Adaptive Cruise, Lane Change Assist, Traffic Sign Recognition)
+- Leather Seats
+- Ambient Interior Lighting
+--- [2] Company: Aventro Motors | Document: aventrozoom suv | Section: Aventro Motors Pvt. Ltd. > Key Features & Technology
+- ADAS (Advanced Driver Assistance Systems):
+  - Level 1 (X): Lane departure warning, forward collision warning
+  - Level 2 (ZX): Lane keep assist, adaptive cruise control, emergency braking
+- Infotainment: 7-inch (Base), 11-inch (X & ZX, Harman system on ZX)
+- 360° Camera (ZX only): For effortless parking and tight situations
+- Connected Car Suite: App-based remote commands (lock/unlock, location, diagnostics)
+- Safety: Up to 6 airbags, ESC, ISOfix child seat mounts
+- Luxury: Panoramic sunroof (ZX), leather seats (ZX)
+- Comfort: Rear AC vents, large boot, spacious cabin
+--- [3] Company: Aventro Motors | Document: aventro bolt sedan | Section: Aventro Motors Pvt. Ltd. > Highlighted Features by Trim > ZX (adds over X)
+- 360° surround view camera
+- 11-inch infotainment system with Harmon premium audio
+- ADAS Level 2 (Auto Emergency Braking, Enhanced Lane Keep Assist, Adaptive Cruise)
+- Powered leather seats
+- Powered sunroof
+--- [4] Company: Aventro Motors | Document: aventro aero | Section: Aventro Aero – Model Overview > Feature Highlights by Trim > ZX Trim (Top of the Line)
+- 360-Degree Camera
+- 11-inch Infotainment System
+- Harman Premium Audio System
+- ADAS Level 2:
+  - Adaptive Cruise Control
+  - Lane Centering
+  - Automatic Emergency Braking
+- Leather Seats
+- Wireless charging
+- Ambient cabin lighting
+- Rear-seat armrest with cup holder
+--- [5] Company: Aventro Motors | Document: aventro glory suv | Section: Aventro Motors Pvt. Ltd. > Variants & Prices > Highlighted Features By Variant
+- X Model Highlights:
+  - 11-inch Advanced Touchscreen Infotainment System
+  - ADAS Level 1 (Adaptive Cruise, Lane Assist, Auto Emergency Braking)
+  - Enhanced Connectivity (Android Auto/Apple CarPlay)
+  - Rear Camera & Parking Sensors
+- ZX Model Highlights:
+  - All X features plus:
+  - 360-Degree Camera
+  - 11-inch Infotainment System with Premium Harman Audio
+  - ADAS Level 2 (Includes additional features like Traffic Jam Assist, Lane Centering, Advanced Collision Avoidance)
+  - Premium Leather Seats
+  - Ventilated Front Seats
+  - Powered Driver's Seat
+
+======================================================================
+QUESTION q0486: What might be the significance of having a diverse range of departments at Cendara University?
+EXPECTED PASSAGES:
+  [P1] (file: faculty_directory.md) Having a diverse range of departments allows Cendara University to offer a comprehensive and multidisciplinary education, catering to the varied interests and career goals of students. It facilitates interdisciplinary research and collaboration among faculty and students.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Cendara University | Document: research_overview | Section: Cendara University Research Overview
+Cendara University is recognized for its dynamic research environment, promoting innovation, collaboration, and societal impact across diverse fields. The university maintains a portfolio of vibrant research centers, robust funding partnerships, prolific faculty scholarship, and a tradition of distinguished achievements.
+--- [2] Company: Cendara University | Document: university_overview | Section: Founding History & Milestones > Looking Forward
+Cendara University continually adapts to serve current and future generations. With an alumni network over 46,000 strong and a vibrant, diverse student body, the university remains true to its founding spirit: inspiring minds and transforming lives through education.
+--- [3] Company: Cendara University | Document: program_catalog | Section: Cendara University Academic Programs Summary > Overview
+Cendara University offers a comprehensive range of academic programs through its constituent schools and departments. Our commitment to fostering innovation, leadership, and critical inquiry is reflected in the diversity and rigor of our degree offerings. Below is a summary of all degrees, schools, departments, and specialized programs currently available at Cendara University.
+--- [4] Company: Cendara University | Document: dept_of_philosophy_catalog | Section: Cendara University > Overview
+The Department of Philosophy at Cendara University offers a rich curriculum for B.A. and M.A. students, emphasizing rigorous analysis in logic, ethics, epistemology, and the history of philosophy. Our program is designed to prepare students for graduate study, teaching, or careers requiring critical thought, communication, and ethical reasoning.
+--- [5] Company: Cendara University | Document: diversity_and_inclusion | Section: Cendara University Diversity and Inclusion Statement > Message from the President
+"At Cendara University, diversity and inclusion are not supplementarythey are central to our mission. We celebrate the vibrancy that difference brings and hold ourselves accountable for creating the conditions in which every student, faculty member, and staff colleague may flourish. Our progress is ongoing, and our commitment, unwavering."
+
+======================================================================
+QUESTION q0492: How do I enroll in an Honors Thesis course?
+EXPECTED PASSAGES:
+  [P1] (file: dept_of_English_and_Comp_Litreature_Catalog.md) To enroll in ENGL 498: Honors Thesis, students need an invitation to the Honors Program and must have completed ENGL 340. The course involves individualized research and thesis writing under faculty supervision.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Cendara University | Document: dept_of_english_and_comp_litreature_catalog | Section: Cendara University > Upper-Level Undergraduate and Graduate Courses > ENGL 498: Honors Thesis
+Credits: 3 Description: Fundamentals of advanced research, bibliographical strategies, and theory application in literary study. Preparation for thesis work.
+Prerequisites: Admission to M.A. or Ph.D. program
+--- [2] Company: Cendara University | Document: dept_of_english_and_comp_litreature_catalog | Section: Cendara University > Upper-Level Undergraduate and Graduate Courses > ENGL 498: Honors Thesis
+Credits: 6 (over two semesters) Description: Individualized research and thesis writing under faculty supervision on a topic approved by the department.
+--- [3] Company: Cendara University | Document: dept_of_english_and_comp_litreature_catalog | Section: Cendara University > Upper-Level Undergraduate and Graduate Courses > ENGL 498: Honors Thesis
+Prerequisites: Invitation to Honors Program; ENGL 340
+Graduate Courses ENGL 520: Research Methods in Literary Studies
+--- [4] Company: Cendara University | Document: enrollment_process | Section: Cendara University Enrollment Procedures > Course Selection Guidance
+· Special Programs:
+- Participation in Honors College, Sustainable Technology Initiative, or international programs may have unique registration steps. Contact the relevant coordinator for details.
+--- [5] Company: Cendara University | Document: enrollment_process | Section: Cendara University Enrollment Procedures > Step-by-Step Registration Process > 4. Register for Classes
+- Access the Course Registration Portal:
+  - Log in to MyCendara and select the "Course Registration" tab.
+  - Choose the upcoming semester/term.
+- Search for Courses:
+  - Filter courses by department, course code, instructor, or meeting times.
+  - Review seat availability, prerequisites, and co-requisites displayed for each course.
+- Build Your Schedule:
+  - Add desired courses to your "Enrollment Cart."
+  - Ensure courses meet degree requirements and don't conflict in timing.
+- Enroll in Courses:
+  - Submit your enrollment cart for approval.
+  - If prerequisites/advisor approval is required, the request will be routed to the appropriate department automatically.
+  - Once approved, confirm and finalize enrollment.
+- Pay Fees and Tuition:
+  - Review your billing statement in the "Student Finances" section.
+  - Pay tuition and fees by the posted deadlines (online payment, wire transfer, or in-person).
+  - Failure to pay on time may result in deregistration.
+
+======================================================================
+QUESTION q0501: Who received the Chancellor’s Award for Excellence in Teaching in 2024?
+EXPECTED PASSAGES:
+  [P1] (file: awards_and_recognition.md) Dr. Simone L. Marquez received the Chancellor’s Award for Excellence in Teaching in 2024 for her distinguished teaching and innovative curriculum development in applied mathematics.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Cendara University | Document: awards_and_recognition | Section: Cendara University > Awards and Recognition > 2023–2024 University Honors
+Chancellor's Award for Excellence in Teaching Recipient: Dr. Simone L. Marquez Presented on: May 4, 2024
+--- [2] Company: Cendara University | Document: research_overview | Section: Cendara University Research Overview > Scholarly Achievements > Recent Highlights (2022-2024):
+- Dr. Haruto Sakamoto awarded the 2023 Lendera Prize in Neuroscience for breakthrough Alzheimer's research.
+- Urban Resilience Initiative (CII) awarded silver in the American Planning Association's 2024 Innovation Awards.
+- Dr. Maya Lin named to the National Academy of Engineering, 2024 cohort.
+- Prof. Yasmin Daoud's book Narrating the Nation selected as a finalist for the 2023 Griffin Literary Award.
+- Center for Sustainable Futures led Cendara to rank #9 in the 2023 Green Campuses Index.
+- Santoro Digital Humanities Lab's "Mapping Lost Languages" recognized as a 2023 Digital Heritage Project of Distinction by the Digital Humanities Council.
+- Dr. Emily Shong elected President of the Lendera State Psychological Association.
+- Dr. Anika Mbogo appointed to the National Science Foundation's Renewable Energy Advisory Panel, 2023-26.
+- Patents Awarded:
+  - Rapid Saliva-Based COVID-19 Test Kit (CIBR, 2022)
+  - Microgrid Control Algorithm for Distributed Solar Arrays (2023)
+  - Augmented Reality Fieldwork Platform for Education (Digital Humanities, 2023)
+--- [3] Company: Cendara University | Document: sports_programs | Section: Cendara University Sports Overview > Athlete Recognition and Scholarships > 2024 Major Award Winners:
+- Athlete of the Year: Tessa Lim (Swimming)
+- Scholar-Athlete Award: David O'Connor (Tennis; GPA 3.96)
+- Spirit Award: Jalil Sandor (Soccer; Community leadership)
+- Outstanding First-year Athlete: Nina Castillo (Cross Country)
+--- [4] Company: Cendara University | Document: awards_and_recognition | Section: Cendara University > Awards and Recognition > Faculty Recognition (2023–2024)
+- Name: Dr. Mikhail Valenko | Department: Urban Studies | Award: Urban Planning Impact Fellow | OrganizationDate: Nat. Planning Inst. | OrganizationDate: January 2024
+- Name: Prof. Rita Chen | Department: Theater Arts | Award: Outstanding Creative Educator | OrganizationDate: State Arts Council | OrganizationDate: October 2023
+- Name: Dr. Sarah | Department: Biology | Award: Life Sciences Research Advancement Medal | OrganizationDate: North | OrganizationDate: 2024
+- Name: Oluwatunji | Department:  | Award:  | OrganizationDate: BioSociety | OrganizationDate: March
+--- [5] Company: Cendara University | Document: awards_and_recognition | Section: Cendara University > Awards and Recognition > 2023–2024 University Honors
+Distinguished Alumni Achievement Award Recipient: Dr. Priyanka Halson (Class of 2005) Field: Medical Research Presented on: March 15, 2024 Citation: Dr. Halson, Director of Cardiology at Meridian General Hospital, has pioneered advancements in heart disease diagnostics, receiving international acclaim. Her commitment to global health advocacy exemplifies Cendara values.
+
+======================================================================
+QUESTION q0491: What is the 2024–2025 course catalog for the Department of English and Comparative Literature?
+EXPECTED PASSAGES:
+  [P1] (file: dept_of_English_and_Comp_Litreature_Catalog.md) The Cendara University Department of English and Comparative Literature offers a range of undergraduate and graduate courses for the 2024–2025 academic year, including foundational courses like ENGL 101: Introduction to Literature, and advanced options like ENGL 550: Critical Theory.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Cendara University | Document: dept_of_psychology_catalog | Section: Cendara University
+Department of Psychology Course Catalog 2024-2025
+--- [2] Company: Cendara University | Document: program_catalog | Section: Cendara University Program Catalog > School of Arts & Humanities > Department of English and Comparative Literature
+M.A./Ph.D. in English Advanced literary analysis, critical theory, and research methods.
+--- [3] Company: Cendara University | Document: program_catalog | Section: Cendara University Program Catalog > School of Arts & Humanities > Department of English and Comparative Literature
+B.A. in English A diverse curriculum covering literature, writing, linguistics, and media studies.
+--- [4] Company: Cendara University | Document: faculty_directory | Section: Cendara University Faculty Directory > School of Arts & Humanities > Department of English and Comparative Literature
+- Dr. Miriam Valdez Professor & Department Chair valdez.miriam@cendara.edu
+- Prof. Anthony R. Sloane Associate Professor, Renaissance Literature sloane.anthony@cendara.edu
+- Dr. Anisa Ganesha Assistant Professor, Comparative Literature ganesha.anisa@cendara.edu
+- Dr. Corrine Thuy-Bao Senior Lecturer, Media Studies & Linguistics bao.corrine@cendara.edu
+--- [5] Company: Cendara University | Document: dept_of_english_and_comp_litreature_catalog | Section: Cendara University > Upper-Level Undergraduate and Graduate Courses > ENGL 531: Seminar in Comparative Literature
+Prerequisites: Graduate standing
+ENGL 550: Critical Theory Credits: 3 Description:
+Close study of key texts in 20th and 21st-century critical theory. Topics include deconstruction, queer theory, new historicism, and more.
+Prerequisites: ENGL 340 or equivalent
+
+======================================================================
+QUESTION q0497: How do scholarships differ from grants at Cendara University?
+EXPECTED PASSAGES:
+  [P1] (file: financial_aid.md) Scholarships are merit-based, talent-based, and need-based awards that do not require repayment. They can be automatic or application-based and are available for students across various eligibility criteria.
+  [P2] (file: financial_aid.md) Grants are need-based aid, typically from university, state, or federal sources, and also do not require repayment. The eligibility and award amounts for grants depend on financial need and are reviewed annually.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Cendara University | Document: financial_aid | Section: Cendara University Financial Aid Guide > 2. Scholarships
+Cendara University proudly awards a variety of scholarships, both automatic and application-based, to exceptional students across disciplines.
+--- [2] Company: Cendara University | Document: financial_aid | Section: Cendara University Financial Aid Guide > 2. Scholarships > 2.2 Competitive & Special Achievement Scholarships
+- Scholarship Name: Cendara Arts Fellowship | Who Can Apply: First-year or transfer | Value: $4,000 | Criteria: Portfolio review; visual/performing arts majors
+- Scholarship Name: Cendara STEM Scholars | Who Can Apply: First-year | Value: $8,000 | Criteria: Demonstrated excellence in STEM fields; interview required
+- Scholarship Name: Global Diversity Scholarship | Who Can Apply: Int'l & U.S. students | Value: $5,000- $10,000 | Criteria: Promoting campus diversity; essay & recommendation required
+- Scholarship Name: First- Generation Promise | Who Can Apply: First in family to attend college | Value: $3,500 | Criteria: FAFSA/CSS Profile required; preference for Pell-eligible
+- Scholarship Name: Valentina Mateo Leadership Award | Who Can Apply: All under- graduates | Value: $2,000 | Criteria: Outstanding leadership/service during prior studies
+--- [3] Company: Cendara University | Document: financial_aid | Section: Cendara University Financial Aid Guide > 1. Types of Financial Aid
+Cendara University offers the following forms of assistance:
+- Scholarships: Merit-based, talent-based, and need-based awards that do not require repayment.
+- Grants: Need-based aid, typically from university, state, or federal sources; no repayment required.
+- Loans: Borrowed funds that must be repaid with interest; both federal and institutional loans are available.
+- Work-Study: Part-time campus employment to earn money during the academic year.
+--- [4] Company: Cendara University | Document: financial_aid | Section: Cendara University Financial Aid Guide > 3. Grants
+- Grant Name: Cendara Access Grant | Eligibility: Undergrad (full-time); based on demonstrated financial need | Value per Year: $2,000-$8,000 | Application: FAFSA or CSS Profile
+- Grant Name: Federal Pell Grant | Eligibility: U.S. citizens/permanent residents; demonstrated high need | Value per Year: Up to $7,395 | Application: FAFSA
+- Grant Name: State Opportunity Grant | Eligibility: Indiana residents (full-time undergrad/grad); need-based | Value per Year: $1,200-$4,500 | Application: FAFSA
+- Grant Name: Graduate Tuition Grant | Eligibility: Graduate students (limited selection) | Value per Year: $2,500-$5,000 | Application: FAFSA or separate app
+--- [5] Company: Cendara University | Document: financial_aid | Section: Cendara University Financial Aid Guide > 8. Frequently Asked Questions
+Q: Can I combine multiple scholarships or grants? A: Yes, but total aid may not exceed direct costs (tuition, fees, room/board). Some awards have restrictions; always check notifications.
+
+======================================================================
+QUESTION q0494: How does ENGL 212 differ from ENGL 211 in terms of content?
+EXPECTED PASSAGES:
+  [P1] (file: dept_of_English_and_Comp_Litreature_Catalog.md) ENGL 211: American Literature to 1865 focuses on major works and authors from colonization through the Civil War, while ENGL 212: American Literature Since 1865 examines representative American literary works from the late 19th century to the present, emphasizing different literary movements.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Cendara University | Document: dept_of_english_and_comp_litreature_catalog | Section: Cendara University > Undergraduate Courses > ENGL 220: World Literature in Translation
+Prerequisites: None
+ENGL 251: Creative Writing Credits: 3 Description: Workshop-based introduction to writing poetry, short fiction, and creative nonfiction. Supports development of personal voice and style.
+Prerequisites: ENGL 102 or instructor permission
+--- [2] Company: Cendara University | Document: dept_of_english_and_comp_litreature_catalog | Section: Cendara University > Undergraduate Courses > ENGL 220: World Literature in Translation
+Prerequisites: ENGL 101
+ENGL 231: Introduction to Linguistics Credits: 3 Description: Introduction to the scientific study of language, including phonetics, syntax, morphology, semantics, and language acquisition.
+--- [3] Company: Cendara University | Document: dept_of_english_and_comp_litreature_catalog | Section: Cendara University > Undergraduate Courses > ENGL 212: American Literature Since 1865
+Credits: 3 Description: A study of representative American literary works from the late 19th century to the present. Emphasizes realism, modernism, postmodernism, and contemporary trends.
+Prerequisites: ENGL 101
+--- [4] Company: Cendara University | Document: dept_of_english_and_comp_litreature_catalog | Section: Cendara University > Undergraduate Courses > ENGL 260: Literature and Film
+Credits: 3 Description: Explores the relationship between written texts and film adaptations. Comparative analysis of narrative strategies, genre conventions, and cultural contexts.
+Prerequisites: ENGL 101
+--- [5] Company: Cendara University | Document: dept_of_english_and_comp_litreature_catalog | Section: Cendara University > Upper-Level Undergraduate and Graduate Courses > ENGL 332: Advanced Grammar and Style
+Credits: 3 Description: Detailed examination of English grammar and stylistic conventions, emphasizing practical application in editing and writing.
+Prerequisites: ENGL 231
+
+======================================================================
+QUESTION q0500: What awards did Cendara University receive for sustainability and inclusion in 2023?
+EXPECTED PASSAGES:
+  [P1] (file: awards_and_recognition.md) Cendara University received the Innovative Campus Sustainability Program Award from the Green Futures Alliance for the “Solar Steps” energy overhaul, and the Excellence in Diversity and Inclusion (Gold Level) from the National Association for Inclusive Education for the “Bridge Horizons” initiative.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Cendara University | Document: awards_and_recognition | Section: Cendara University > Awards and Recognition > 2023 Institutional Achievements
+- Top Regional University Award Granted by the Eastern Academic Review Board for outstanding academic innovation and student satisfaction.
+- Excellence in Diversity and Inclusion (Gold Level) Awarded by the National Association for Inclusive Education (NAIE) for Cendara's "Bridge Horizons" initiative, boosting underrepresented groups in STEM by 35%.
+- Innovative Campus Sustainability Program Award Recognized by the Green Futures Alliance for the comprehensive "Solar Steps" campus energy overhaul, including solar canopy installations and electric fleet conversion.
+--- [2] Company: Cendara University | Document: research_overview | Section: Cendara University Research Overview > Scholarly Achievements > Recent Highlights (2022-2024):
+- Dr. Haruto Sakamoto awarded the 2023 Lendera Prize in Neuroscience for breakthrough Alzheimer's research.
+- Urban Resilience Initiative (CII) awarded silver in the American Planning Association's 2024 Innovation Awards.
+- Dr. Maya Lin named to the National Academy of Engineering, 2024 cohort.
+- Prof. Yasmin Daoud's book Narrating the Nation selected as a finalist for the 2023 Griffin Literary Award.
+- Center for Sustainable Futures led Cendara to rank #9 in the 2023 Green Campuses Index.
+- Santoro Digital Humanities Lab's "Mapping Lost Languages" recognized as a 2023 Digital Heritage Project of Distinction by the Digital Humanities Council.
+- Dr. Emily Shong elected President of the Lendera State Psychological Association.
+- Dr. Anika Mbogo appointed to the National Science Foundation's Renewable Energy Advisory Panel, 2023-26.
+- Patents Awarded:
+  - Rapid Saliva-Based COVID-19 Test Kit (CIBR, 2022)
+  - Microgrid Control Algorithm for Distributed Solar Arrays (2023)
+  - Augmented Reality Fieldwork Platform for Education (Digital Humanities, 2023)
+--- [3] Company: Cendara University | Document: research_overview | Section: Cendara University Research Overview > Notable Recent Events
+- 2023: Inaugural Cendara Interdisciplinary Research Symposium attracted 400+ participants, including representatives from academia, industry, and government.
+- 2024: Launch of the "Global Health Futures Lecture Series" by CGS, featuring Nobel laureate Dr. Maria Sosa.
+- 2023: "Innovation in Action" Hackathon at CII-teams developed solutions addressing urban heat islands, accessible public transit, and disaster recovery communications.
+--- [4] Company: Cendara University | Document: awards_and_recognition | Section: Cendara University > Awards and Recognition > 2023–2024 University Honors
+Staff Service Recognition Recipient: Mr. James O. Felix Department: Facilities & Operations Years of Service: 25 Presented on: December 10, 2023 Citation: Mr. Felix's long-standing dedication has been vital to campus safety and sustainability initiatives. His efforts have contributed to Cendara attaining a regional Green Campus certification.
+--- [5] Company: Cendara University | Document: awards_and_recognition | Section: Cendara University > Awards and Recognition > Faculty Recognition (2023–2024)
+- Name: Dr. Mikhail Valenko | Department: Urban Studies | Award: Urban Planning Impact Fellow | OrganizationDate: Nat. Planning Inst. | OrganizationDate: January 2024
+- Name: Prof. Rita Chen | Department: Theater Arts | Award: Outstanding Creative Educator | OrganizationDate: State Arts Council | OrganizationDate: October 2023
+- Name: Dr. Sarah | Department: Biology | Award: Life Sciences Research Advancement Medal | OrganizationDate: North | OrganizationDate: 2024
+- Name: Oluwatunji | Department:  | Award:  | OrganizationDate: BioSociety | OrganizationDate: March
+
+======================================================================
+QUESTION q0509: Why is the NURS 440: Capstone Seminar vital for nursing students?
+EXPECTED PASSAGES:
+  [P1] (file: dept_of_Nursing_Catalog.md) The NURS 440: Capstone Seminar integrates learning from all previous coursework and clinical experiences, preparing students for the national licensure exam (NCLEX-RN) and transition to professional practice.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Cendara University | Document: dept_of_nursing_catalog | Section: Cendara University > Year 4 Courses > NURS 440: Capstone Seminar
+- Description: Integrates learning from all previous coursework and clinical experiences. Preparation for the national licensure exam (NCLEX-RN) and transition to professional practice.
+- Prerequisites: NURS 420 (may be taken concurrently)
+- Credit Hours: 3
+--- [2] Company: Cendara University | Document: dept_of_curriclumn_catalog | Section: Cendara University Course Catalog > Undergraduate Courses > Bachelor of Education (B.Ed.) in Elementary Education > EDUC 4201: Student Teaching Seminar
+- Description: Capstone seminar to support students completing their student teaching experience. Emphasizes reflective practice, professional development, and portfolio creation.
+- Prerequisites: Completion of all prior B.Ed. coursework; approval of Department Chair
+- Credit Hours: 3
+--- [3] Company: Cendara University | Document: dept_of_public_health | Section: Cendara University > M.Sc. in Public Health > Core Graduate Courses > Capstone
+PH 590 - Thesis Research Seminar Credits: 3 Prerequisites: Completion of at least 21 credits in M.Sc. program Description: Seminar supporting design and implementation of independent research. Students present progress and receive feedback from faculty and peers.
+--- [4] Company: Cendara University | Document: dept_of_finance_catalog | Section: Cendara University Course Catalog > Department of Finance and Accounting > FINA 480: Seminar in Contemporary Financial Issues
+Description: Capstone seminar critically examining current topics and emerging trends in finance, including fintech, environmental finance, and market regulation. Includes guest speakers and case studies.
+- Prerequisites: FINA 401 or Instructor Approval
+- Credit Hours: 3
+--- [5] Company: Cendara University | Document: dept_of_english_and_comp_litreature_catalog | Section: Cendara University > Upper-Level Undergraduate and Graduate Courses > ENGL 451: Senior Seminar in English
+Credits: 3 Description: Capstone seminar for senior English majors. Students complete independent research projects and present their findings in a public symposium.
+
+======================================================================
+QUESTION q0507: What is the primary focus of the NURS 340: Community Health Nursing course?
+EXPECTED PASSAGES:
+  [P1] (file: dept_of_Nursing_Catalog.md) NURS 340: Community Health Nursing prepares students to employ health promotion and disease prevention strategies, conduct assessments, and plan interventions in community settings.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Cendara University | Document: dept_of_nursing_catalog | Section: Cendara University > Year 3 Courses > NURS 340: Community Health Nursing
+- Description: Prepares students to employ health promotion and disease prevention strategies, conduct assessments, and plan interventions in community settings.
+- Prerequisites: NURS 231
+- Credit Hours: 3
+--- [2] Company: Cendara University | Document: dept_of_nursing_catalog | Section: Cendara University > Year 3 Courses > NURS 330: Mental Health Nursing
+- Description: Focuses on therapeutic communication, psychiatric disorders, and evidence-based interventions in mental health settings.
+- Prerequisites: NURS 221
+- Credit Hours: 3
+--- [3] Company: Cendara University | Document: dept_of_nursing_catalog | Section: Cendara University > Year 3 Courses > NURS 310: Pediatric Nursing
+- Description: Covers nursing care for children and adolescents, including developmental stages, health promotion, and family-centered care.
+- Prerequisites: NURS 220
+- Credit Hours: 3
+--- [4] Company: Cendara University | Document: dept_of_nursing_catalog | Section: Cendara University > Elective Courses > NURS 350: Gerontological Nursing
+- Description: Explores the unique healthcare needs and challenges in nursing older adults. Addresses chronic disease management, cognitive decline, and elder care advocacy.
+- Prerequisites: NURS 221
+- Credit Hours: 3
+--- [5] Company: Cendara University | Document: dept_of_nursing_catalog | Section: Cendara University > Elective Courses > NURS 360: Disaster & Emergency Nursing
+- Description: Prepares students to manage nursing care in disaster, crisis, and mass casualty situations. Focuses on triage, crisis intervention, and readiness planning.
+- Prerequisites: NURS 221
+- Credit Hours: 2
+
+======================================================================
+QUESTION q0488: Can you describe the academic structure of Cendara University?
+EXPECTED PASSAGES:
+  [P1] (file: program_catalog.md) Cendara University offers a comprehensive range of programs through its various schools and departments. These include the School of Arts & Humanities, School of Sciences, School of Engineering & Technology, School of Social Sciences, School of Business, School of Education, and School of Health Sciences. Each school comprises several specialized departments.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Cendara University | Document: student_handbook | Section: Cendara University Student Handbook > Important Contacts > Campus Overview
+Cendara University is located in the thriving city of Larkspur, blending urban energy with the serenity of a landscaped, modern campus. Founded in 1927, Cendara is home to over 8,000 undergraduate and graduate students. Our campus includes:
+- Arches Academic Complex: Home to the Faculty of Sciences and lecture halls.
+- Silverleaf Library: Centrally located with extensive study spaces and digital resources.
+- Aspen Residence Hall: A state-of-the-art dormitory for first-year students.
+- Willows Student Center: Hub for student organizations and recreational activities.
+- Cendara Athletics Pavilion: Fitness center, swimming pool, and courts.
+--- [2] Company: Cendara University | Document: campus_overview | Section: Cendara University Campus Overview > Introduction
+Founded in 1972, Cendara University spans a 180-acre campus nestled on the eastern edge of Windham City. The campus combines modern innovation with a respect for natural landscapes, offering an environment conducive to academic excellence and community engagement.
+--- [3] Company: Cendara University | Document: international_student_guide | Section: Final Tips for Success
+We are delighted you chose Cendara University. Welcome to your new academic home!
+--- [4] Company: Cendara University | Document: program_catalog | Section: Cendara University Academic Programs Summary > Overview
+Cendara University offers a comprehensive range of academic programs through its constituent schools and departments. Our commitment to fostering innovation, leadership, and critical inquiry is reflected in the diversity and rigor of our degree offerings. Below is a summary of all degrees, schools, departments, and specialized programs currently available at Cendara University.
+--- [5] Company: Cendara University | Document: university_overview | Section: Founding History & Milestones > Founding
+Cendara University was established in the spring of 1956 by Dr. Franklin M. Avery, an educator and philanthropist with a vision to create a center of learning that combined academic rigor with social responsibility. Initially founded as Cendara College with just 87 students and 12 faculty members, the institution was housed in a restored municipal building on East Willow Avenue.
+
+======================================================================
+QUESTION q0496: How do I apply for financial aid at Cendara University?
+EXPECTED PASSAGES:
+  [P1] (file: financial_aid.md) To receive financial aid, applicants must complete the appropriate forms and follow these steps: Gather required documents, complete applications, submit supplemental materials, meet all deadlines, review aid offer, and maintain eligibility.
+  [P2] (file: financial_aid.md) Applicants must submit the FAFSA or CSS Profile, depending on their eligibility, through the provided links, with priority deadlines and additional department-specific requirements detailed in the guide.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Cendara University | Document: financial_aid | Section: Cendara University Financial Aid Guide > 6. Application Procedures > Step 1: Gather Required Documents
+- Aid Type: Federal Aid (U.S.) | Required Application(s): FAFSA | Link / Submission Method: https://studentaid.gov (School Code: 036469)
+- Aid Type: Need-Based Aid (Intl) | Required Application(s): CSS Profile | Link / Submission Method: https://cssprofile.collegeboard.org
+- Aid Type: University | Required Application(s): Cendara | Link / Submission Method: scholarships.cendara.edu/apply
+- Aid Type: Scholarships Indiana State Grants | Required Application(s): Scholarship Portal FAFSA (by April 15) | Link / Submission Method: Same as above
+- Aid Type: Graduate | Required Application(s): Dept. Application | Link / Submission Method: Contact department directly
+- Aid Type: Department Awards | Required Application(s):  | Link / Submission Method: 
+--- [2] Company: Cendara University | Document: financial_aid | Section: Cendara University Financial Aid Guide
+Academic Year 2024-2025
+The Office of Financial Assistance is dedicated to making a Cendara University education accessible and affordable. Cendara offers a range of scholarships, grants, loans, and work-study opportunities to help offset educational expenses outlined in the annual fee structure. This guide details available aid programs and provides step-by-step application instructions.
+--- [3] Company: Cendara University | Document: financial_aid | Section: Cendara University Financial Aid Guide > 1. Types of Financial Aid
+Cendara University offers the following forms of assistance:
+- Scholarships: Merit-based, talent-based, and need-based awards that do not require repayment.
+- Grants: Need-based aid, typically from university, state, or federal sources; no repayment required.
+- Loans: Borrowed funds that must be repaid with interest; both federal and institutional loans are available.
+- Work-Study: Part-time campus employment to earn money during the academic year.
+--- [4] Company: Cendara University | Document: financial_aid | Section: Cendara University Financial Aid Guide > 7. Additional Financial Support Resources
+- Outside Scholarships: Students encouraged to apply for external awards (employers, civic groups, national competitions).
+- Payment Plans: Flexible semester installment plans available via the Bursar's Office.
+- Emergency Assistance Fund: One-time support for unforeseen crises; contact deanofstudents@cendara.edu.
+--- [5] Company: Cendara University | Document: financial_aid | Section: Cendara University Financial Aid Guide > 3. Grants
+- Grant Name: Cendara Access Grant | Eligibility: Undergrad (full-time); based on demonstrated financial need | Value per Year: $2,000-$8,000 | Application: FAFSA or CSS Profile
+- Grant Name: Federal Pell Grant | Eligibility: U.S. citizens/permanent residents; demonstrated high need | Value per Year: Up to $7,395 | Application: FAFSA
+- Grant Name: State Opportunity Grant | Eligibility: Indiana residents (full-time undergrad/grad); need-based | Value per Year: $1,200-$4,500 | Application: FAFSA
+- Grant Name: Graduate Tuition Grant | Eligibility: Graduate students (limited selection) | Value per Year: $2,500-$5,000 | Application: FAFSA or separate app
+
+======================================================================
+QUESTION q0508: What are the prerequisites for the NURS 420: Advanced Clinical Practicum?
+EXPECTED PASSAGES:
+  [P1] (file: dept_of_Nursing_Catalog.md) The prerequisites for NURS 420 include NURS 221 and the completion of all previous clinical courses.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Cendara University | Document: dept_of_nursing_catalog | Section: Cendara University > Year 4 Courses > NURS 420: Advanced Clinical Practicum
+- Description: Provides intensive clinical immersion across multiple specialties, including critical care, emergency, and surgical nursing. Students work closely with assigned preceptors in partner hospitals.
+- Prerequisites: NURS 221, completion of all previous clinical courses
+- Credit Hours: 6
+--- [2] Company: Cendara University | Document: dept_of_nursing_catalog | Section: Cendara University > Year 4 Courses > NURS 440: Capstone Seminar
+- Description: Integrates learning from all previous coursework and clinical experiences. Preparation for the national licensure exam (NCLEX-RN) and transition to professional practice.
+- Prerequisites: NURS 420 (may be taken concurrently)
+- Credit Hours: 3
+--- [3] Company: Cendara University | Document: dept_of_nursing_catalog | Section: Cendara University > Year 2 Courses > NURS 220: Medical-Surgical Nursing I
+- Description: Introduces the care of adults experiencing common medical and surgical health problems. Integrates knowledge across body systems with emphasis on assessment and intervention.
+- Prerequisites: NURS 120, NURS 130
+- Credit Hours: 4
+--- [4] Company: Cendara University | Document: dept_of_nursing_catalog | Section: Cendara University > Year 2 Courses > NURS 221: Medical-Surgical Nursing II
+- Description: Builds on NURS 220 by addressing complex health conditions and advanced intervention techniques. Includes simulation and clinical rotations.
+- Prerequisites: NURS 220
+- Credit Hours: 4
+--- [5] Company: Cendara University | Document: dept_of_nursing_catalog | Section: Cendara University > Year 1 Courses > NURS 130: Introduction to Clinical Practice
+- Description: Provides supervised clinical experiences in a laboratory and hospital setting. Focus on basic nursing skills such as hygiene, infection control, and patient mobility.
+- Prerequisites: NURS 101, NURS 111
+- Credit Hours: 3
+
+======================================================================
+QUESTION q0498: What are the work-study opportunities at Cendara University?
+EXPECTED PASSAGES:
+  [P1] (file: financial_aid.md) Cendara’s Federal and Institutional Work-Study programs provide part-time, on-campus jobs to assist students in meeting expenses. Typical positions include library assistant, lab tech, campus events, dining hall, and research aide.
+  [P2] (file: financial_aid.md) The hourly pay ranges from $12 to $18, depending on the undergraduate or graduate status, with a maximum of 15 hours per week during terms.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Cendara University | Document: international_student_guide | Section: Final Tips for Success
+We are delighted you chose Cendara University. Welcome to your new academic home!
+--- [2] Company: Cendara University | Document: student_handbook | Section: Cendara University Student Handbook > Important Contacts > Campus Overview
+Cendara University is located in the thriving city of Larkspur, blending urban energy with the serenity of a landscaped, modern campus. Founded in 1927, Cendara is home to over 8,000 undergraduate and graduate students. Our campus includes:
+- Arches Academic Complex: Home to the Faculty of Sciences and lecture halls.
+- Silverleaf Library: Centrally located with extensive study spaces and digital resources.
+- Aspen Residence Hall: A state-of-the-art dormitory for first-year students.
+- Willows Student Center: Hub for student organizations and recreational activities.
+- Cendara Athletics Pavilion: Fitness center, swimming pool, and courts.
+--- [3] Company: Cendara University | Document: placement_report | Section: Cendara University Placement Report > Overview
+Cendara University is committed to bridging academic excellence with meaningful career opportunities for its graduates. Our robust campus placement program leverages strong industry connections, comprehensive career services, and dedicated faculty mentorship to ensure that students from all academic backgrounds transition successfully into the workforce, further study, or entrepreneurial ventures.
+--- [4] Company: Cendara University | Document: placement_report | Section: Cendara University Placement Report > Career Services at Cendara
+Cendara University's Center for Career Development (CCD) provides the following services:
+- On-Campus Recruitment Drives
+- Industry Internship Programs
+- Career Counseling & Resume Workshops
+- Mock Interviews & Assessment Centers
+- Employer Networking Events
+- Alumni Mentorship Program
+- Graduate and Professional School Advising
+--- [5] Company: Cendara University | Document: student_exchange_program | Section: Cendara University Affiliations & Exchange Programs > 3. Faculty & Researcher Exchange
+Faculty and research staff at Cendara University have access to:
+- Sabbatical Placement: Up to 2 semesters at Université de la Loire (Humanities Faculty) or Humboldt School of Technology (STEM departments).
+- Research Collaboration Grants: Joint funding with partner institutions for bi-annual themed workshops and collaborative research, e.g., the Royal Institute of Social Sciences' annual Urban Studies Colloquium.
+- Teaching Fellowships: Visiting faculty positions at East Asia University Consortium with curriculum development roles and teaching assignments.

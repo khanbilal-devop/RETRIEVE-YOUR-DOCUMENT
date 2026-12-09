@@ -1,0 +1,1054 @@
+JUDGE BATCH 18: 30 questions
+
+QUESTION q0716: Are Aventro Motors' part prices inclusive of GST?
+EXPECTED PASSAGES:
+  [P1] (file: Parts-3.md) Yes, the prices listed for Aventro Motors' parts are inclusive of GST but exclusive of installation charges.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Aventro Motors | Document: parts-3 | Section: Aventro Motors Pvt. Ltd. > Parts - Details & Prices > Notes
+- Prices are inclusive of GST, exclusive of installation charges.
+- Prices are reference only and may vary by location and model.
+- All parts are OEM grade and compatible with Aventro Motors models.
+- Prices as of June 2024 (Industry Estimates).
+--- [2] Company: Aventro Motors | Document: parts-4 | Section: Aventro Motors Pvt. Ltd. > Notes
+- Prices are in thousands of Indian Rupees (₹), exclusive of taxes and labour unless specified.
+- Actual prices at Aventro Motors authorized service centers may vary depending on city, model, and part variants.
+- For Electric Vehicles (EV), battery costs are significantly higher due to advanced technology.
+- All service estimates are approximations and subject to vehicle condition and variant.
+--- [3] Company: Aventro Motors | Document: parts-5 | Section: Aventro Motors Pvt. Ltd. > Parts List with Industry Standard Prices
+- S.No: 1 | Part Name: Engine Assembly | Unit Price (INR): 85,000 | Notes: Complete engine, varies with model & fuel type
+- S.No: 2 | Part Name: Battery Pack | Unit Price (INR): 1,20,000 | Notes: High voltage for EVs/Hybrids;
+- S.No: 3 | Part Name: Transmission | Unit Price (INR): 70,000 | Notes: Lead-acid ~6,000 Automatic costlier than manual
+- S.No: 4 | Part Name: Brake Pads | Unit Price (INR): 2,500 | Notes: Per set of 4 pads
+- S.No: 5 | Part Name: Suspension | Unit Price (INR): 18,000 | Notes: Complete kit, front/rear only ~8,000
+- S.No: 6 | Part Name: System Air Filter | Unit Price (INR): 600 | Notes: 
+- S.No: 7 | Part Name: Oil Filter | Unit Price (INR): 350 | Notes: 
+- S.No: 8 | Part Name: Fuel Injector | Unit Price (INR): 3,500 | Notes: Each
+- S.No: 9 | Part Name: Spark Plug | Unit Price (INR): 500 | Notes: Each
+- S.No: 10 | Part Name: Alloy Wheels | Unit Price (INR): 8,000 | Notes: Per wheel
+- S.No: 11 | Part Name: Headlamps | Unit Price (INR): 3,200 | Notes: Per piece, LED variant adds cost
+- S.No: 12 | Part Name: Tail Lamps | Unit Price (INR): 2,400 | Notes: Per piece
+- S.No: 13 | Part Name: Windshield Wipers | Unit Price (INR): 650 | Notes: Per set
+- S.No: 14 | Part Name: Dashboard | Unit Price (INR): 12,500 | Notes: Touchscreen variant higher
+- S.No: 15 | Part Name: Display Infotainment | Unit Price (INR): 25,000 | Notes: (~18,000)
+- S.No: 16 | Part Name: System AC Compressor | Unit Price (INR): 14,000 | Notes: 
+- S.No: 17 | Part Name: Shock Absorber | Unit Price (INR): 4,000 | Notes: Per piece
+- S.No: 18 | Part Name: Radiator | Unit Price (INR): 7,500 | Notes: 
+- S.No: 19 | Part Name: Alternator | Unit Price (INR): 9,500 | Notes: 
+- S.No: 20 | Part Name: Bumper | Unit Price (INR): 6,000 | Notes: Front/rear, unpainted
+- S.No: 21 | Part Name: Seats | Unit Price (INR): 5,500 | Notes: Per seat, upholstery extra
+- S.No: 22 | Part Name: Door Locks | Unit Price (INR): 1,200 | Notes: Each
+- S.No: 23 | Part Name: Exhaust System | Unit Price (INR): 7,200 | Notes: Complete
+- S.No: 24 | Part Name: Steering | Unit Price (INR): 8,700 | Notes: 
+- S.No: 25 | Part Name: Column Side Mirrors | Unit Price (INR): 2,000 | Notes: Per piece, electronic adjustment adds cost
+--- [4] Company: Aventro Motors | Document: parts-6 | Section: Aventro Motors Pvt. Ltd. > Parts Details and Prices (Industry Standard Estimate)
+- S.No.: 1 | Part Name: Engine Assembly | Description: Complete engine unit | Price (INR): ₹60,000 - ₹1,50,000
+- S.No.: 2 | Part Name: Battery Pack | Description: For electric/hybrid vehicles | Price (INR): ₹90,000 - ₹2,00,000
+- S.No.: 3 | Part Name: Transmission | Description: Manual/Automatic gearbox | Price (INR): ₹50,000 - ₹1,20,000
+- S.No.: 4 | Part Name: Brake Pads (Set of 4) | Description: Front & rear disc brake pads | Price (INR): ₹2,200 - ₹6,000
+- S.No.: 5 | Part Name: Suspension System | Description: Shock absorbers & struts (set) | Price (INR): ₹8,000 - ₹20,000
+- S.No.: 6 | Part Name: Air Filter | Description: Engine air filter | Price (INR): ₹400 - ₹1,000
+- S.No.: 7 | Part Name: Oil Filter | Description: Engine oil fliter | Price (INR): ₹250 - ₹700
+- S.No.: 8 | Part Name: Fuel Injector | Description: Single injector | Price (INR): ₹2,500 - ₹7,500
+- S.No.: 9 | Part Name: Spark Plug (each) | Description: Standard/iridium | Price (INR): ₹200 - ₹650
+- S.No.: 10 | Part Name: Alloy Wheels (each) | Description: 15-18 inch alloys | Price (INR): ₹6,000 - ₹18,000
+- S.No.: 11 | Part Name: Headlamps (each) | Description: Halogen/LED | Price (INR): ₹2,500 - ₹8,000
+- S.No.: 12 | Part Name: Tail Lamps (each) | Description: Halogen/LED | Price (INR): ₹1,800 - ₹4,500
+- S.No.: 13 | Part Name: Windshield Wipers (pair) | Description: Front pair | Price (INR): ₹400 - ₹1,200
+- S.No.: 14 | Part Name: Dashboard Display | Description: Complete digital unit | Price (INR): ₹8,000 - ₹35,000
+- S.No.: 15 | Part Name: Infotainment System | Description: Touchscreen unit | Price (INR): ₹10,000 - ₹40,000
+- S.No.: 16 | Part Name: AC Compressor | Description: Complete AC unit | Price (INR): ₹7,500 - ₹15,000
+- S.No.: 17 | Part Name: Shock Absorber (each) | Description: Front/Rear | Price (INR): ₹2,500 - ₹5,500
+- S.No.: 18 | Part Name: Radiator | Description: Engine radiator | Price (INR): ₹4,000 - ₹10,000
+- S.No.: 19 | Part Name: Alternator | Description: Electric generator | Price (INR): ₹5,000 - ₹18,000
+- S.No.: 20 | Part Name: Bumper (each) | Description: Front/Rear | Price (INR): ₹4,500 - ₹12,000
+- S.No.: 21 | Part Name: Seats (each) | Description: Fabric/Leather | Price (INR): ₹3,000 - ₹10,000
+- S.No.: 22 | Part Name: Door Locks (set of 4) | Description: Central/Manual | Price (INR): ₹1,000 - ₹2,500
+- S.No.: 23 | Part Name: Exhaust System | Description: Mufefl r, pipes, catalytic converter | Price (INR): ₹8,000 - ₹25,000
+- S.No.: 24 | Part Name: Steering Column | Description: Steering shaft assembly | Price (INR): ₹6,000 - ₹15,000
+- S.No.: 25 | Part Name: Side Mirrors (each) | Description: Electrically adjustable/heated | Price (INR): ₹1,200 - ₹6,000
+--- [5] Company: Aventro Motors | Document: parts-2 | Section: Aventro Motors Pvt. Ltd. > Parts List & Industry Standard Prices
+Below are typical details and industry average prices (2024) for commonly replaced automotive parts, applicable to Aventro as well as most mainstream passenger vehicles in India. Prices may vary by make/model, specification, and market.
+
+======================================================================
+QUESTION q0704: “What makes the Zoom SUV practical for family use?”
+EXPECTED PASSAGES:
+  [P1] (file: AventroZoom SUV.md) - **Boot Space:** 540 litres 
+- **Seating Capacity:** 5 
+- **Safety:** Up to 6 airbags, ESC, ISOfix child seat mounts
+- **Luxury:** Panoramic sunroof (ZX), leather seats (ZX)
+- **Comfort:** Rear AC vents, large boot, spacious cabin
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Aventro Motors | Document: aventrozoom suv | Section: Aventro Motors Pvt. Ltd. > Model Overview: Zoom SUV > About Zoom SUV
+The Aventro Zoom is a versatile and robust SUV, perfect for families and adventure-lovers alike. It offers a dynamic blend of performance, comfort, and next-generation technology, making it a top contender in its segment. Zoom is available in four powertrains—Petrol, Diesel, Electric, and Hybrid—with three trim levels each: Base, X, and ZX.
+--- [2] Company: Aventro Motors | Document: aventro storm suv | Section: Aventro Motors Pvt. Ltd. > Model Focus: Aventro Storm SUV > Overview
+The Aventro Storm is a premium SUV designed for modern adventurers and families, blending robust performance, advanced safety, elegant design, and cutting-edge technology. Whether city driving or off-the-grid journeys, the Storm SUV ensures comfort, safety, and excitement.
+--- [3] Company: Aventro Motors | Document: aventrozoom suv | Section: Aventro Motors Pvt. Ltd. > Variants & Feature Highlights > Zoom SUV ZX
+- All Features of X, plus:
+  - 11-inch Infotainment System with Harman Sound System
+  - ADAS Level 2
+  - 360° Camera
+  - Premium Leather Seats
+  - Wireless charging
+  - Panoramic Sunroof
+--- [4] Company: Aventro Motors | Document: aventrozoom suv | Section: Aventro Motors Pvt. Ltd. > Contact & Bookings
+Explore the new Zoom SUV — Unleash Performance. Embrace Technology. Drive the Future.
+--- [5] Company: Aventro Motors | Document: aventrozoom suv | Section: Aventro Motors Pvt. Ltd. > Variants & Feature Highlights > Zoom SUV Base
+- Standard 7-inch Infotainment System
+- Dual front airbags, ABS with EBD
+- Manual AC
+- Fabric seats
+- Rear parking sensors
+
+======================================================================
+QUESTION q0737: How do I initiate a corporate booking with Velvera?
+EXPECTED PASSAGES:
+  [P1] (file: corporate_booking.md) To initiate a corporate booking, contact Velvera's Corporate Sales Desk at corpbusiness@velvera.com or call +91-22-4800-7541. A Dedicated Account Manager will be assigned within 48 hours of inquiry receipt.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Velvera Technologies | Document: corporate_booking | Section: Corporate Booking Plan — Customizability Documentation > Contact & Next Steps
+To initiate a corporate booking or request a demonstration: - Corporate Sales Desk: corpbusiness@velvera.com - Phone (Business Support): +91-
+--- [2] Company: Velvera Technologies | Document: corporate_booking | Section: Corporate Booking Plan — Customizability Documentation
+Velvera offers a flexible, enterprise-ready Corporate Booking Plan designed for organizations seeking tailored procurement, deployment, and management of Velvera products at scale. The plan emphasizes customizability, volume-based benefits, and dedicated support to align with diverse corporate needs.
+--- [3] Company: Velvera Technologies | Document: corporate_booking | Section: Corporate Booking Plan — Customizability Documentation > Contact & Next Steps
+For full schedule of plan benefits and options, log in to the Velvera Enterprise Portal.
+Velvera Corporate Booking Plan — Scalable, Secure, Personalized.
+--- [4] Company: Velvera Technologies | Document: purchasing | Section: Availability & Purchase Options > Payment & Financing Options > Corporate & Enterprise Deals
+- Custom pricing for orders of 10+ units.
+- Priority support, centralized billing, and volume-based discounts.
+- Get in touch at enterprise@velvera.com.
+--- [5] Company: Velvera Technologies | Document: build_your_own | Section: Velvera Build Your Own Product Plan — Configure Your Custom Device > Notes
+For personalized business orders or fleet solutions, please contact business@Velvera.com. For all end-user support, please reach out to support@Velvera.com.
+
+======================================================================
+QUESTION q0733: Why is Velvera committed to sourcing conflict-free materials?
+EXPECTED PASSAGES:
+  [P1] (file: environmental_policy.md) All key components (tantalum, tin, tungsten, and gold) are sourced from **conflict-free and ethically audited** supply chains, aligning with Velvera's commitment to ethical sourcing and minimizing negative social impact.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Velvera Technologies | Document: environmental_policy | Section: Environmental Commitment > Sustainability Initiatives
+- Carbon Neutral Packaging All Velvera packaging is made from 100% recycled paper, printed with soy-based inks, and manufactured in carbon-neutral facilities.
+- ** Plastic-Free Experience** Zero plastic across packaging — including tapes, wraps, and trays. Instead, we use biodegradable fiber-based cushioning and compostable seals.
+- ** Trade-In & Recycling Program** Recycle your old Velvera or any brand’s device responsibly through our TakeBack+ program.
+  - Instant trade-in value at velvera.com/trade-in
+  - Certified e-waste recycling partners
+  - Earn up to ₹1,500 in green credits
+- Energy Efficiency All Velvera chargers and power adapters exceed 90% energy efficiency standards and are designed to minimize phantom power drain.
+- Conflict-Free Materials All key components (tantalum, tin, tungsten, and gold) are sourced from conflict-free and ethically audited supply chains.
+- Eco-Friendly Accessories Accessories like phone cases and watch bands made from bio-polymer, plant-based leather, and recycled ocean plastic.
+--- [2] Company: Velvera Technologies | Document: environmental_policy | Section: Environmental Commitment
+At Velvera, sustainability is not an afterthought — it’s part of our design philosophy. From ethical sourcing to green logistics, every step is optimized to minimize environmental impact without compromising performance or innovation.
+--- [3] Company: Velvera Technologies | Document: velevra_company | Section: Velvera COMPANY OVERVIEW > MARKET POSITIONING > COMPETITIVE DIFFERENTIATION
+Transparency sets Velvera apart through full disclosure of supply chain practices, manufacturing processes, and data handling policies. While industry standards maintain opacity around these practices, our commitment to transparency builds trust and enables informed purchasing decisions.
+--- [4] Company: Velvera Technologies | Document: velvera_one | Section: Velvera One — Product Specifications > Overview
+The Velvera One is part of Velvera’s Flagship Series, offering premium materials, durable build, and long-term software support. Designed for users seeking high performance and refined aesthetics, it delivers a future-ready experience with storage options suited for all needs.
+--- [5] Company: Velvera Technologies | Document: warranty_and_service | Section: Warranty & Service > For Businesses
+Velvera — Technology, Refined. Life, Elevated.
+Crafted with precision. Powered by innovation. Designed for tomorrow.
+
+======================================================================
+QUESTION q0739: How does the Custom Device Configuration feature differ from standard configurations in Velvera's Corporate Booking Plan?
+EXPECTED PASSAGES:
+  [P1] (file: corporate_booking.md) The Custom Device Configuration feature allows devices to be pre-loaded with enterprise software, security settings, and company branding, unlike standard configurations which may not include personalized settings or software tailored to corporate needs.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Velvera Technologies | Document: corporate_booking_faqs | Section: Velvera Technologies > Corporate Booking Plan — Frequently Asked Questions > Can I customize device configurations for different departments?
+Yes, configurations (apps, settings, asset tags) can be department or regionspecific, managed via the booking portal or through your Account Manager.
+--- [2] Company: Velvera Technologies | Document: corporate_booking | Section: Corporate Booking Plan — Customizability Documentation
+Velvera offers a flexible, enterprise-ready Corporate Booking Plan designed for organizations seeking tailored procurement, deployment, and management of Velvera products at scale. The plan emphasizes customizability, volume-based benefits, and dedicated support to align with diverse corporate needs.
+--- [3] Company: Velvera Technologies | Document: corporate_booking | Section: Corporate Booking Plan — Customizability Documentation > Contact & Next Steps
+For full schedule of plan benefits and options, log in to the Velvera Enterprise Portal.
+Velvera Corporate Booking Plan — Scalable, Secure, Personalized.
+--- [4] Company: Velvera Technologies | Document: build_your_own | Section: Velvera Build Your Own Product Plan — Configure Your Custom Device > Notes
+- All customized plans are eligible for free shipping and priority technical support.
+- Devices are delivered pre-configured and fully functional, with userselected accessories included in the package.
+- Each configuration undergoes comprehensive quality control and performance tuning prior to shipment.
+--- [5] Company: Velvera Technologies | Document: corporate_booking_faqs | Section: Velvera Technologies > Corporate Booking Plan — Frequently Asked Questions > Are there any minimum order quantities for customizations?
+Custom configurations (firmware, asset labeling, packaging) are available for orders starting at 25 units per model.
+
+======================================================================
+QUESTION q0742: What special features does Velvera One offer?
+EXPECTED PASSAGES:
+  [P1] (file: velvera_one.md) Special features of Velvera One include a premium aerospace-grade build and design, Corning Gorilla Glass Victus 2 on both sides, IP68 & IP69K water/dust/high-pressure resistance, fast wired and wireless charging with reverse charge, AI-driven features that work offline, and long-term software and security support.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Velvera Technologies | Document: velvera_one | Section: Velvera One — Product Specifications > Overview
+The Velvera One is part of Velvera’s Flagship Series, offering premium materials, durable build, and long-term software support. Designed for users seeking high performance and refined aesthetics, it delivers a future-ready experience with storage options suited for all needs.
+--- [2] Company: Velvera Technologies | Document: velvera_one_pro | Section: Velvera One Pro — Product Specifications > Special Features
+- Ultra-fast UFS 4.0 storage options up to 1TB
+- Flagship HDR10+ AMOLED with 144Hz refresh rate
+- Pro-grade quad-lens camera system with 8K video
+- Corning Gorilla Glass Victus 2 & aerospace-grade body
+- IP68/IP69K durability against water and pressure
+- Long-lasting 5100mAh battery with 65W wired + 50W wireless charging
+- Local AI engine for smart offline tasks
+- 4 years OS + 5 years security updates
+--- [3] Company: Velvera Technologies | Document: velvera_one_pro | Section: Velvera One Pro — Product Specifications > Overview
+The Velvera One Pro pushes the flagship experience further with a larger HDR10+ display, a triple-lens + macro camera system, and higher RAM configurations. Built for creators, professionals, and performance seekers, it delivers unmatched productivity and visual brilliance.
+--- [4] Company: Velvera Technologies | Document: velvera_one_ultra | Section: Velvera One Ultra — Product Specifications > Special Features
+- Adaptive 144Hz LTPO display with HDR10+ and 1800 nits brightness
+- Quad-lens camera system with 100x digital zoom & 8K HDR+ recording
+- Corning Gorilla Glass Victus 2 on both sides for elite durability
+- Aerospace-grade frame with IP68 + IP69K + MIL-STD-810H rating
+- Flagship-tier storage and memory (up to 2TB / 20GB RAM)
+- Reverse wireless charging and 50W wireless fast charge
+- AI-first design with local, privacy-respecting intelligence
+- USB 4.0 port with display out and ultra-fast data transfer
+- Long-term software commitment (4+5 years)
+--- [5] Company: Velvera Technologies | Document: build_your_own | Section: Velvera Build Your Own Product Plan — Configure Your Custom Device > Device Customization Options
+- Attribute: Series | Available Choices: Velvera One, Velvera One Pro, Velvera One Ultra, Velvera
+- Attribute: Display | Available Choices: Edge, Velvera Edge Pro, Velvera Nexus, Velvera Core, Velvera Start 6.1” OLED (Edge), 6.5” AMOLED 120Hz (One), 6.7”
+- Attribute: Processor | Available Choices: AMOLED HDR10+ (One Pro), 6.9” LTPO 2.0 144Hz (Ultra), 6.6”/6.8” HDR10 OLED (Nexus) Octa-core V5 Chip, V5+ AI-Tuned SoC, NeuralCore X/X+,
+- Attribute: Storage | Available Choices: Snapdragon 695, Snapdragon 720G, Helio G85 64GB, 128GB, 256GB, 512GB, 1TB, 2TB
+- Attribute: RAM | Available Choices: 3GB, 4GB, 6GB, 8GB, 12GB, 16GB, 20GB
+- Attribute: Camera | Available Choices: 13MP Single, 16MP Dual, 50MP+12MP Dual AI, 64MP Triple
+- Attribute: System | Available Choices: + Macro, Quad Camera + Periscope Zoom
+- Attribute: Colors | Available Choices: Titanium Gray, Deep Ocean Blue, Rose Gold, Midnight Black,
+- Attribute: Battery | Available Choices: Cloud Gray, Sage Green, Arctic White, Coral Pink, Classic Black, Pearl White, Sky Blue, Forest Green 4000mAh, 4400mAh, 4500mAh, 4600mAh, 5000mAh,
+- Attribute: Special | Available Choices: 6000mAh, 6500mAh Fast Charging, Wireless Charging, AI Studio, On-device
+- Attribute: Features | Available Choices: Transcription, Multi-language Translation, Diving Mode
+- Attribute: Operating | Available Choices: (Watch), IP69K VelveraOS, VelveraOS Lite
+- Attribute: System | Available Choices: 
+- Attribute: Accessories | Available Choices: Leather Case, Clear Case, Rugged Case, Screen Protector,
+- Attribute: Warranty | Available Choices: Velvera Pencil, Velvera Keyboard, 65W GaN Charger, Wireless Dock, SuperSafe Battery, Stand Pro 1 Year Standard, 2 Years Extended, 3 Years Premium
+
+======================================================================
+QUESTION q0728: Tell me about the features available in the ZX trim of Bolt Sedan.
+EXPECTED PASSAGES:
+  [P1] (file: Aventro Bolt Sedan.md) The ZX trim of the Aventro Bolt Sedan offers features like a 360° surround view camera, an 11-inch infotainment system with Harmon premium audio, ADAS Level 2, powered leather seats, and a powered sunroof.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Aventro Motors | Document: aventro bolt sedan | Section: Aventro Motors Pvt. Ltd. > Bolt Sedan
+Aventro Bolt Sedan is a premium mid-size sedan from Aventro Motors, designed for comfort, performance, and innovation. It is available in four fuel types—Petrol, Diesel, Electric, and Hybrid—each offered in three trims: Base, X, and ZX.
+--- [2] Company: Aventro Motors | Document: aventro bolt sedan | Section: Aventro Motors Pvt. Ltd. > Available Variants & Prices
+- Fuel Type Trim: Petrol Base | Notable Features: Touchscreen infotainment, ABS, Airbags, | Ex-Showroom Price (Lakh ₹): 8.2
+- Fuel Type Trim: Petrol X | Notable Features: Fabric seats 11-inch Infotainment, ADAS Level 1, Enhanced | Ex-Showroom Price (Lakh ₹): 8.7
+- Fuel Type Trim: Petrol ZX | Notable Features: Styling, Fabric seats 360° Camera, 11-inch Infotainment, Harmon | Ex-Showroom Price (Lakh ₹): 9.2
+- Fuel Type Trim: Diesel Base | Notable Features: Audio, ADAS Level 2, Leather seats, Sunroof Same as Petrol Base, Diesel engine | Ex-Showroom Price (Lakh ₹): 10.2
+- Fuel Type Trim: Diesel X | Notable Features: Same as Petrol X, Diesel engine | Ex-Showroom Price (Lakh ₹): 10.7
+- Fuel Type Trim: Diesel ZX | Notable Features: Same as Petrol ZX, Diesel engine | Ex-Showroom Price (Lakh ₹): 11.2
+- Fuel Type Trim: Electric Base | Notable Features: Standard features, EV powertrain, Fast charging support | Ex-Showroom Price (Lakh ₹): 15.2
+- Fuel Type Trim: Electric X | Notable Features: 11-inch Infotainment, ADAS Level 1, EV | Ex-Showroom Price (Lakh ₹): 15.7
+- Fuel Type Trim: Electric ZX | Notable Features: powertrain All ZX features, Electric powertrain, Fast | Ex-Showroom Price (Lakh ₹): 16.2
+- Fuel Type Trim: Hybrid Base | Notable Features: charging, Harmon audio Standard features, Hybrid tech, high efficiency | Ex-Showroom Price (Lakh ₹): 11.7
+- Fuel Type Trim: Hybrid X | Notable Features: 11-inch Infotainment, ADAS Level 1, Hybrid | Ex-Showroom Price (Lakh ₹): 12.2
+- Fuel Type Trim: Hybrid ZX | Notable Features: tech All ZX features, Hybrid tech, Harmon audio | Ex-Showroom Price (Lakh ₹): 12.7
+--- [3] Company: Aventro Motors | Document: aventro prime sedan | Section: Aventro Prime Sedan > Notable Features > ZX Trim (In addition to X)
+- 360° Surround View Camera
+- 11-inch Harman-Kardon Infotainment with Enhanced Audio
+- ADAS Level 2 Safety Suite
+- Luxurious Leather Seats
+- Powered Driver’s Seat
+--- [4] Company: Aventro Motors | Document: aventro prime sedan | Section: Aventro Prime Sedan > Features by Variant
+- Feature: Multi-function | Base:  | X:  | ZX: 
+- Feature: Steering Wheel Auto Climate Control | Base:  | X:  | ZX: 
+- Feature: LED Headlamps | Base:  | X:  | ZX: 
+- Feature: & DRLs Alloy Wheels Touch 7-inch 11-inch 11-inch (Harman-Kardon) | Base:  | X:  | ZX: 
+- Feature: Infotainment System ADAS (Advanced Driver Assist) | Base: – | X: Level 1 | ZX: Level 2
+- Feature: Rear Parking Camera | Base: 360° Camera | X:  | ZX: 
+- Feature: Premium | Base: Fabric | X: Premium | ZX: Leather Seats
+- Feature: Upholstery | Base:  | X: Fabric | ZX: 
+- Feature: Wireless | Base: – | X:  | ZX: 
+- Feature: Charging Smart Key with Push Start | Base:  | X:  | ZX: 
+--- [5] Company: Aventro Motors | Document: aventro storm suv | Section: Aventro Motors Pvt. Ltd. > Storm Variants & Pricing > Highlighted Features by Variant > ZX Variant Exclusive:
+- 11-inch Touchscreen Infotainment System (Harman Audio)
+- 360º Surround View Camera
+- ADAS Level 2: Adaptive Cruise, Lane Centering, Traffic Sign Recognition
+- Leather Seats & Premium Interior
+- Powered Driver Seat
+
+======================================================================
+QUESTION q0735: How do Velvera's Green Certifications compare to industry standards?
+EXPECTED PASSAGES:
+  [P1] (file: environmental_policy.md) Green Certifications include EPEAT Gold for tablets, Energy Star on chargers, RoHS Compliance, ISO 14001 for environmental management, and RE100 membership for sourcing 100% renewable electricity by 2027. These certifications indicate Velvera's commitment to high environmental standards and sustainable practices.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Velvera Technologies | Document: environmental_policy | Section: Environmental Commitment > Green Certifications
+- Certification: EPEAT Gold | Description: Awarded to all Velvera tablets for meeting highest
+- Certification: Energy Star | Description: environmental criteria Certifei d on all Velvera chargers, power banks, and audio devices
+- Certification: RoHS Compliant | Description: Restricts use of hazardous substances in
+- Certification: ISO 14001 | Description: manufacturing Environmental management systems certified
+- Certification: RE100 Member | Description: across all production facilities Committed to sourcing 100% renewable electricity by 2027
+--- [2] Company: Velvera Technologies | Document: velvera_core | Section: Velvera Core — Product Specifications > Certifications
+- Safety: BIS certified (India), CE compliant (EU)
+- Environmental: RoHS, box and packing >90% recyclable content
+--- [3] Company: Velvera Technologies | Document: awards_and_recognition | Section: Velvera: Awards and Recognition > Award Highlights
+Gold EcoVadis Certification (2025) Awarded to Velvera for leading environmental performance, responsible sourcing, and carbon footprint minimization—ranking in the global top tier for sustainable operations.
+--- [4] Company: Velvera Technologies | Document: environmental_policy | Section: Environmental Commitment > Green Certifications
+Did You Know? Every Velvera One unit ships with 30% less packaging volume than the previous generation — reducing shipping emissions by 18% per unit.
+--- [5] Company: Velvera Technologies | Document: velvera_core | Section: Velvera Core — Product Specifications > Certifications
+For further details, visit velvera.com/core
+Velvera — Technology, Refined. Life, Elevated.
+Crafted with precision. Powered by innovation. Designed for tomorrow.
+
+======================================================================
+QUESTION q0734: What are Velvera's future sustainability goals for 2025–2030?
+EXPECTED PASSAGES:
+  [P1] (file: environmental_policy.md) Velvera aims for Net Zero Manufacturing by 2028, plans to launch modular smartphones and tablets with user-replaceable parts by 2026, and will offer certified carbon offset programs for purchases to contribute to reforestation and clean energy projects.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Velvera Technologies | Document: environmental_policy | Section: Environmental Commitment > Future Goals (2025–2030)
+For more on our sustainability roadmap, visit: velvera.com/sustainability
+Velvera — Technology, Refined. Life, Elevated.
+Crafted with precision. Powered by innovation. Designed for tomorrow.
+--- [2] Company: Velvera Technologies | Document: velevra_company | Section: Velvera COMPANY OVERVIEW > PRODUCT ROADMAP OVERVIEW
+- Timeline: 2025-2026 | Priority Area: Core Device Portfolio | Key Deliverables: Velvera Pro, Standard, Compact models | Strategic Impact: Market entry and brand establishment
+- Timeline: 2025-2026 | Priority Area: Ecosystem Foundation | Key Deliverables: Wireless charging, audio accessories, cloud services | Strategic Impact: Revenue diversification and user retention
+- Timeline: 2025-2026 | Priority Area: Market Expansion | Key Deliverables: European Union, Canada, Australia launch | Strategic Impact: Geographic revenue growth
+- Timeline: 2026-2028 | Priority Area: Product Diversification | Key Deliverables: Tablets, wearables, smart home devices | Strategic Impact: Portfolio expansion and market leadership
+- Timeline: 2026-2028 | Priority Area: Technology Leadership | Key Deliverables: Advanced AI processing, next-gen connectivity | Strategic Impact: Innovation positioning and IP development
+- Timeline: 2028+ | Priority Area: Industry Leadership | Key Deliverables: Premium market leadership position | Strategic Impact: Sustainable competitive advantage
+--- [3] Company: Velvera Technologies | Document: velevra_company | Section: Velvera COMPANY OVERVIEW > OPERATIONAL COMMITMENTS > ENVIRONMENTAL RESPONSIBILITY
+Packaging Innovation eliminates single-use plastics in favor of biodegradable or reusable alternatives for all product protection and presentation materials. This initiative will achieve 100% plastic-free packaging by 2025.
+--- [4] Company: Velvera Technologies | Document: velevra_company | Section: Velvera COMPANY OVERVIEW > OPERATIONAL COMMITMENTS > ENVIRONMENTAL RESPONSIBILITY
+Circular Economy Integration drives our design for disassembly and material recovery approach. We maintain established partnerships for component recycling and precious metal reclamation, targeting a 95% material recovery rate by 2027.
+--- [5] Company: Velvera Technologies | Document: awards_and_recognition | Section: Velvera: Awards and Recognition > Award Highlights
+Gold EcoVadis Certification (2025) Awarded to Velvera for leading environmental performance, responsible sourcing, and carbon footprint minimization—ranking in the global top tier for sustainable operations.
+
+======================================================================
+QUESTION q0719: How does the Lane Keeping Assist System work in vehicles?
+EXPECTED PASSAGES:
+  [P3] (file: Lane Keeping Assist System.md) 3. **Warning the Driver**
+ - If the vehicle starts drifting toward a lane marking without indicating (using a turn signal), the system may give audible or visual warnings (e.g., a beep, steering wheel vibration, or dashboard alert).
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Aventro Motors | Document: lane keeping assist system | Section: Lane Keeping Assist System (LKAS): Overview & Functionality > What is Lane Keeping Assist System (LKAS)?
+Lane Keeping Assist System (LKAS) is an advanced driver assistance system (ADAS) designed to enhance road safety by helping drivers keep their vehicles within marked lane boundaries. LKAS is commonly found in modern vehicles and acts as a semi-autonomous feature, working alongside the driver to prevent unintentional lane departure.
+--- [2] Company: Aventro Motors | Document: lane keeping assist system | Section: Lane Keeping Assist System (LKAS): Overview & Functionality > Conclusion
+Lane Keeping Assist System is a valuable safety technology that helps prevent unintentional lane departures, reducing the risk of side-swipe collisions and road departure accidents. While it offers significant safety benefits, it is not an autonomous driving system—driver vigilance and control remain essential.
+--- [3] Company: Aventro Motors | Document: lane keeping assist system | Section: Lane Keeping Assist System (LKAS): Overview & Functionality > How Does Lane Keeping Assist System Work? > 1. Sensing the Lane
+- Cameras: Typically, a forward-facing camera mounted near the rear-view mirror scans the road ahead for lane markings (white/yellow lines).
+- Sensors: Some advanced systems use a combination of cameras, LIDAR, or radar to enhance accuracy in different lighting and weather conditions.
+--- [4] Company: Aventro Motors | Document: lane keeping assist system | Section: Lane Keeping Assist System (LKAS): Overview & Functionality > How Does Lane Keeping Assist System Work? > 4. Active Assistance
+- If the driver doesn’t respond to the warnings, LKAS can automatically provide gentle steering input to guide the car back toward the center of the lane.
+- Some systems may also use selective braking on one side of the vehicle to assist in correcting the course.
+--- [5] Company: Aventro Motors | Document: lane keeping assist system | Section: Lane Keeping Assist System (LKAS): Overview & Functionality > How Does Lane Keeping Assist System Work? > 2. Processing the Image
+- The camera/system detects lane boundaries by analyzing road markings in real-time.
+- On-board computers determine if the vehicle is unintentionally veering out of its lane.
+
+======================================================================
+QUESTION q0688: What are the steps to start an Aventro hybrid car?
+EXPECTED PASSAGES:
+  [P1] (file: How to Start Your Aventro Car.md) Make sure the key fob is with you inside the car, press and hold the brake pedal, then press the "Start/Stop" button. The car will start, and you should watch for the 'READY' signal on the dashboard.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Aventro Motors | Document: how to start your aventro car | Section: How to Start Your Aventro Car
+Starting your Aventro car is a simple process, but exact procedures may vary slightly depending on the model, fuel type, and technology (conventional, electric, or hybrid). Below is a general step-by-step guide for Aventro Petrol, Diesel, Hybrid, and Electric cars.
+--- [2] Company: Aventro Motors | Document: how to start your aventro car | Section: How to Start Your Aventro Car > C. Hybrid Models
+1. Key Fob Present
+  - Make sure the key fob is with you, inside the car.
+2. Press Brake Pedal
+  - Press and hold the brake pedal.
+3. Press Start Button
+  - Press the “Start/Stop” button.
+  - The car may start silently in EV mode or with a slight engine sound in engine mode. Watch for ‘READY’ signal on the dashboard.
+--- [3] Company: Aventro Motors | Document: how to start your aventro car | Section: How to Start Your Aventro Car > B. Electric Models
+1. Key Fob Present
+  - Ensure the key fob is inside the vehicle.
+2. Press Brake Pedal
+  - Firmly press and hold the brake pedal.
+3. Press Start Button
+  - Press the “Start/Stop” button. Indicator lights and systems will activate.
+4. Ready Indicator
+  - Wait for the ‘READY’ signal/light on the dashboard. The car is now ready to drive silently.
+--- [4] Company: Aventro Motors | Document: how to start your aventro car | Section: How to Start Your Aventro Car > For All Aventro Models > 1. Ensure Safety First
+- Sit in the driver’s seat and fasten your seatbelt.
+- Ensure the gear lever is in ‘P’ (Park, for automatic) or ‘N’ (Neutral, for manual).
+- Press the brake pedal (and the clutch for manual transmission).
+--- [5] Company: Aventro Motors | Document: how to start your aventro car | Section: How to Start Your Aventro Car > Additional Tips
+- For all models, ensure all warning lights turn off after starting.
+- Do not press the accelerator while starting.
+- For electric/hybrid, if ‘READY’ does not appear, try restarting.
+
+======================================================================
+QUESTION q0712: What is the process to manually unlock an Aventro car?
+EXPECTED PASSAGES:
+  [P1] (file: How to Open the Door When the Car Key Remote Battery is Dead.md) Step-by-Step Instructions:
+1. Locate the Physical Key: Most Aventro car key fobs have a hidden physical key. Look for a release button or switch on your remote.
+2. Find the Key Slot on Your Car: The physical key slot is either exposed or hidden under a cover near the driver's door handle.
+3. Insert and Turn the Key: Insert the physical key into the keyhole and turn it to unlock the door manually.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Aventro Motors | Document: how to open the hood of an aventro vehicle | Section: How to Open the Hood of an Aventro Vehicle > Steps to Open the Hood
+1. Park the Car Safely
+  - Ensure your car is parked on a level surface.
+  - Turn off the engine and engage the parking brake.
+2. Locate the Hood Release Lever
+  - The hood release lever is usually located under the dashboard, to the right or left of the driver’s seat (near the footwell).
+  - Look for a lever with a hood icon (it may show a car with an open hood).
+3. Pull the Hood Release Lever
+  - Pull the lever firmly. You should hear a slight click as the hood pops up a little.
+4. Move to the Front of the Car
+  - Go to the front of the vehicle.
+  - The hood will now be slightly raised.
+5. Find the Secondary Latch
+  - Slide your hand under the center front edge of the hood.
+  - Feel for the secondary latch (usually a small lever or tab).
+  - Push or slide the latch to one side to release the hood completely.
+6. Lift the Hood
+  - Lift the hood open.
+  - (Some models may have hydraulic struts; if not, locate the prop rod and secure the hood in the open position.)
+7. Secure the Hood
+  - If your model uses a prop rod:
+    - Find the prop rod and insert it into the designated slot on the underside of the hood.
+  - For hoods with hydraulic struts, the hood will stay open automatically.
+--- [2] Company: Aventro Motors | Document: how to start your aventro car | Section: How to Start Your Aventro Car > A. Petrol & Diesel Models > With Standard Key Ignition
+1. Insert the Key:
+  - Insert the car key into the ignition slot (usually on the right of the steering column).
+2. Turn the Key:
+  - Turn the key clockwise to the “ON” position (dashboard lights turn on).
+  - Continue turning to the “START” position. Release when the engine starts.
+--- [3] Company: Aventro Motors | Document: how to open the fuel knob in aventro cars | Section: How to Open the Fuel Knob in Aventro Cars > Steps to Open the Fuel Knob
+1. Park & Switch Off the Engine
+  - Ensure your car is completely stopped and the engine is turned off.
+  - Engage the parking brake for safety.
+2. Locate the Fuel Knob Release Lever
+  - The fuel knob release lever is typically found:
+    - On the driver’s side floor, near the seat or door.
+    - In some models, it may be on the dashboard or central console.
+3. Pull the Release Lever
+  - Pull up or push the lever labelled with a fuel pump icon.
+  - You may hear a click indicating the fuel lid has been released.
+4. Exit the Car
+  - Step out of the vehicle and go to the side where the fuel lid (fuel door) is located.
+5. Open the Fuel Lid
+  - Gently open the fuel lid.
+  - You’ll now see the fuel knob (fuel cap).
+6. Turn and Remove the Fuel Knob
+  - Twist the fuel knob (cap) anti-clockwise to unscrew it.
+  - Remove the cap and place it in a secure slot (usually on the lid itself or hold it carefully).
+7. Refuel Safely
+  - Proceed with refueling as needed.
+8. After Refueling
+  - Screw the fuel knob (cap) back on clockwise until you hear a click (to ensure it’s sealed).
+  - Close the fuel lid securely.
+--- [4] Company: Aventro Motors | Document: how to open the fuel knob in aventro cars | Section: How to Open the Fuel Knob in Aventro Cars
+Opening the fuel knob (fuel cap) on your Aventro vehicle is a simple process. Follow these steps to ensure safe and easy access when you need to refuel:
+--- [5] Company: Aventro Motors | Document: how to start your aventro car | Section: How to Start Your Aventro Car > A. Petrol & Diesel Models > With Push-Button Start
+1. Ensure Key Fob is Inside the Car:
+  - The key fob should be in your pocket or bag within the vehicle.
+2. Press the Start/Stop Button:
+  - Press and hold the brake pedal.
+  - Press the “Start/Stop” button. The engine will start.
+
+======================================================================
+QUESTION q0729: Why might a customer choose the ZX trim of the Bolt Sedan over the Base trim?
+EXPECTED PASSAGES:
+  [P1] (file: Aventro Bolt Sedan.md) The ZX trim offers enhanced features such as a 360° surround view camera, premium audio, higher-level ADAS, leather seats, and a sunroof, providing more luxury and technology compared to the Base trim, which includes standard safety and infotainment features.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Aventro Motors | Document: aventro bolt sedan | Section: Aventro Motors Pvt. Ltd. > Bolt Sedan
+Aventro Bolt Sedan is a premium mid-size sedan from Aventro Motors, designed for comfort, performance, and innovation. It is available in four fuel types—Petrol, Diesel, Electric, and Hybrid—each offered in three trims: Base, X, and ZX.
+--- [2] Company: Aventro Motors | Document: aventro bolt sedan | Section: Aventro Motors Pvt. Ltd. > Why Choose Bolt Sedan?
+- Performance: Available with best-in-segment petrol, diesel, electric, and hybrid engines.
+- Technology: State-of-the-art infotainment and safety features with ADAS.
+- Luxury: Top trims offer leather seats, premium audio, and connected technology.
+- Value: Feature-rich across all variants.
+--- [3] Company: Aventro Motors | Document: aventro bolt sedan | Section: Aventro Motors Pvt. Ltd. > Why Choose Bolt Sedan?
+Aventro Bolt Sedan is designed for buyers seeking a blend of performance, advanced technology, comfort, and safety—all at an accessible price point.
+--- [4] Company: Aventro Motors | Document: aventro motors variants & pricing | Section: Aventro Motors Pvt. Ltd. > Aventro Car Models – Variants & Pricing > 2. Bolt (Sedan)
+- Variant: Petrol | Trim: Base | Price (Lakh): 8.2
+- Variant: Petrol | Trim: X | Price (Lakh): 8.7
+- Variant: Petrol | Trim: ZX | Price (Lakh): 9.2
+- Variant: Diesel | Trim: Base | Price (Lakh): 10.2
+- Variant: Diesel | Trim: X | Price (Lakh): 10.7
+- Variant: Diesel | Trim: ZX | Price (Lakh): 11.2
+- Variant: Electric | Trim: Base | Price (Lakh): 15.2
+- Variant: Electric | Trim: X | Price (Lakh): 15.7
+- Variant: Electric | Trim: ZX | Price (Lakh): 16.2
+- Variant: Hybrid | Trim: Base | Price (Lakh): 11.7
+- Variant: Hybrid | Trim: X | Price (Lakh): 12.2
+- Variant: Hybrid | Trim: ZX | Price (Lakh): 12.7
+--- [5] Company: Aventro Motors | Document: aventro bolt sedan | Section: Aventro Motors Pvt. Ltd. > Available Variants & Prices
+- Fuel Type Trim: Petrol Base | Notable Features: Touchscreen infotainment, ABS, Airbags, | Ex-Showroom Price (Lakh ₹): 8.2
+- Fuel Type Trim: Petrol X | Notable Features: Fabric seats 11-inch Infotainment, ADAS Level 1, Enhanced | Ex-Showroom Price (Lakh ₹): 8.7
+- Fuel Type Trim: Petrol ZX | Notable Features: Styling, Fabric seats 360° Camera, 11-inch Infotainment, Harmon | Ex-Showroom Price (Lakh ₹): 9.2
+- Fuel Type Trim: Diesel Base | Notable Features: Audio, ADAS Level 2, Leather seats, Sunroof Same as Petrol Base, Diesel engine | Ex-Showroom Price (Lakh ₹): 10.2
+- Fuel Type Trim: Diesel X | Notable Features: Same as Petrol X, Diesel engine | Ex-Showroom Price (Lakh ₹): 10.7
+- Fuel Type Trim: Diesel ZX | Notable Features: Same as Petrol ZX, Diesel engine | Ex-Showroom Price (Lakh ₹): 11.2
+- Fuel Type Trim: Electric Base | Notable Features: Standard features, EV powertrain, Fast charging support | Ex-Showroom Price (Lakh ₹): 15.2
+- Fuel Type Trim: Electric X | Notable Features: 11-inch Infotainment, ADAS Level 1, EV | Ex-Showroom Price (Lakh ₹): 15.7
+- Fuel Type Trim: Electric ZX | Notable Features: powertrain All ZX features, Electric powertrain, Fast | Ex-Showroom Price (Lakh ₹): 16.2
+- Fuel Type Trim: Hybrid Base | Notable Features: charging, Harmon audio Standard features, Hybrid tech, high efficiency | Ex-Showroom Price (Lakh ₹): 11.7
+- Fuel Type Trim: Hybrid X | Notable Features: 11-inch Infotainment, ADAS Level 1, Hybrid | Ex-Showroom Price (Lakh ₹): 12.2
+- Fuel Type Trim: Hybrid ZX | Notable Features: tech All ZX features, Hybrid tech, Harmon audio | Ex-Showroom Price (Lakh ₹): 12.7
+
+======================================================================
+QUESTION q0695: How do Aventro's alloy wheels differ from other models in the market?
+EXPECTED PASSAGES:
+  [P1] (file: Parts-2.md) Alloy Wheels: Lightweight, stylish wheels improving aesthetics and sometimes performance.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Aventro Motors | Document: parts-2 | Section: Aventro Motors Pvt. Ltd. > 5. Alloy Wheels
+- Description: Lightweight, stylish wheels improving aesthetics and sometimes performance.
+- Average Market Price: ₹4,000 – ₹10,000 (per wheel; depends on size 13”–17” and design)
+- Note: Premium or OEM alloys for SUVs and sedans can cost more.
+--- [2] Company: Aventro Motors | Document: aventro glory suv | Section: Aventro Motors Pvt. Ltd. > Model Focus: Aventro Glory SUV > Key Specifications
+- Seating Capacity: 5
+- Transmission Options: 6-speed manual / 7-speed automatic (variant specific)
+- Boot Space: 505 litres
+- Infotainment: Up to 11-inch advanced touchscreen system
+- ADAS: Level 1 & 2 (consult variants)
+- Safety: 6 airbags, ABS with EBD, ESC, 360-degree camera (ZX)
+- Tyre Size: 17-inch & 18-inch alloy wheels (variant specific)
+- Upholstery: Premium fabric & leather (ZX)
+- Audio: Standard/Advanced Harman Kardon system (ZX)
+- Notable Features: Sunroof, Automatic Climate Control, Keyless Entry, Wireless Charging
+--- [3] Company: Aventro Motors | Document: aventro storm suv | Section: Aventro Motors Pvt. Ltd. > Storm Variants & Pricing
+- Variant: Base | Engine Type: Petrol | Key Features: 7-inch Infotainment, Standard Safety, Fabric Seats | Ex-Showroom Price (₹ Lakh): 14.8
+- Variant: X | Engine Type: Petrol | Key Features: 11-inch Infotainment, Panoramic Sunroof, ADAS Level 1 | Ex-Showroom Price (₹ Lakh): 15.3
+- Variant: ZX | Engine Type: Petrol | Key Features: 360º Camera, 11-inch Harman | Ex-Showroom Price (₹ Lakh): 15.8
+- Variant: Base | Engine Type: Diesel | Key Features: Infotainment, ADAS Level 2, Leather Seats 7-inch Infotainment, Standard Safety, | Ex-Showroom Price (₹ Lakh): 20.3
+- Variant: X | Engine Type: Diesel | Key Features: Fabric Seats 11-inch Infotainment, Panoramic Sunroof, ADAS Level 1 | Ex-Showroom Price (₹ Lakh): 20.8
+- Variant: ZX | Engine Type: Diesel | Key Features: 360º Camera, 11-inch Harman | Ex-Showroom Price (₹ Lakh): 21.3
+- Variant: Base | Engine Type: Electric | Key Features: Infotainment, ADAS Level 2, Leather Seats 7-inch Infotainment, Standard Safety, | Ex-Showroom Price (₹ Lakh): 21.8
+- Variant: X | Engine Type: Electric | Key Features: Fabric Seats 11-inch Infotainment, Panoramic Sunroof, ADAS Level 1 | Ex-Showroom Price (₹ Lakh): 22.3
+- Variant: ZX | Engine Type: Electric | Key Features: 360º Camera, 11-inch Harman | Ex-Showroom Price (₹ Lakh): 22.8
+- Variant: Base | Engine Type: Hybrid | Key Features: Infotainment, ADAS Level 2, Leather Seats 7-inch Infotainment, Standard Safety, | Ex-Showroom Price (₹ Lakh): 18.3
+- Variant: X | Engine Type: Hybrid | Key Features: Fabric Seats 11-inch Infotainment, Panoramic Sunroof, ADAS Level 1 | Ex-Showroom Price (₹ Lakh): 18.8
+- Variant: ZX | Engine Type: Hybrid | Key Features: 360º Camera, 11-inch Harman Infotainment, ADAS Level 2, Leather Seats | Ex-Showroom Price (₹ Lakh): 19.3
+--- [4] Company: Aventro Motors | Document: aventro spark hatchback | Section: Aventro Spark Hatchback > Special Variant Features
+warning)
+  - Automatic Climate control
+  - Alloy Wheels
+- ZX Variant:
+  - 11-inch touchscreen with Harman sound system
+  - 360° Surround View Camera
+  - ADAS Level 2 (includes lane keep assist, adaptive cruise control)
+  - Leather seats
+  - Premium LED lighting
+--- [5] Company: Aventro Motors | Document: aventro bolt sedan | Section: Aventro Motors Pvt. Ltd. > Popular Features
+- 470L Boot Space
+- LED headlamps & tail lamps
+- Alloy wheels (from X)
+- Keyless entry and push-button start
+- Rear AC vents
+- Multiple airbags (Front, Side)
+- Tyre Pressure Monitoring System (ZX)
+- Wireless charging (ZX)
+
+======================================================================
+QUESTION q0707: “How can I book a test drive for the Aventro Zoom SUV?”
+EXPECTED PASSAGES:
+  [P1] (file: AventroZoom SUV.md) For more details, visit your nearest Aventro showroom or contact us:
+
+**Aventro Motors Pvt. Ltd.** 
+Aventro Tower, Sector 18, Gurgaon, Haryana - 122018, India 
+**Contact:** +91 124 1234567 
+**Email:** info@aventromotors.com
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Aventro Motors | Document: aventrozoom suv | Section: Aventro Motors Pvt. Ltd. > Contact & Bookings
+Explore the new Zoom SUV — Unleash Performance. Embrace Technology. Drive the Future.
+--- [2] Company: Aventro Motors | Document: aventrozoom suv | Section: Aventro Motors Pvt. Ltd. > Model Overview: Zoom SUV > About Zoom SUV
+The Aventro Zoom is a versatile and robust SUV, perfect for families and adventure-lovers alike. It offers a dynamic blend of performance, comfort, and next-generation technology, making it a top contender in its segment. Zoom is available in four powertrains—Petrol, Diesel, Electric, and Hybrid—with three trim levels each: Base, X, and ZX.
+--- [3] Company: Aventro Motors | Document: test drive at your doorstep | Section: Request a Test Drive at Your Doorstep > Book a Test Drive
+Required Details: - Full Name - Mobile Number - Email Address - Preferred Model & Variant (e.g., Aventro Zoom Petrol ZX) - Preferred Date & Time -Complete Address for Test Drive - Any Special Requests/Comments
+--- [4] Company: Aventro Motors | Document: test drive at your doorstep | Section: Request a Test Drive at Your Doorstep > Book a Test Drive
+Fill in the form below or contact us directly: - Phone: +91 124 1234567 - Email: info@aventromotors.com
+--- [5] Company: Aventro Motors | Document: aventrozoom suv | Section: Aventro Motors Pvt. Ltd. > Variants & Feature Highlights > Zoom SUV Base
+- Standard 7-inch Infotainment System
+- Dual front airbags, ABS with EBD
+- Manual AC
+- Fabric seats
+- Rear parking sensors
+
+======================================================================
+QUESTION q0697: How can customers find a service center for Aventro Motors?
+EXPECTED PASSAGES:
+  [P1] (file: Parts-2.md) Contact & Service: Aventro Motors Pvt. Ltd.
+  [P2] (file: Parts-2.md) Find a Service Center Near You → (link provided)
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Aventro Motors | Document: sell your car in 3 easy steps | Section: Sell Your Car in 3 Easy Steps | Aventro Motors Pvt. Ltd. > 📍 Find Your Nearest Aventro Service Center
+Located across major Indian cities including Mumbai, Delhi, Bengaluru, Chennai, Hyderabad, Pune, and more! See All Locations ›
+--- [2] Company: Aventro Motors | Document: aventro motors- how to change a tyre | Section: Aventro Motors: How to Change a Tyre > Find Service Centers
+For full list and directions, visit Aventro Motors Website.
+Drive safe with Aventro Motors!
+--- [3] Company: Aventro Motors | Document: aventro service center locations | Section: Aventro Motors Pvt. Ltd. – Service Center Locations > 20. Aventro Service Center, Visakhapatnam
+For assistance or appointment bookings, contact your nearest Aventro Service Center or email us at: info@aventromotors.com
+--- [4] Company: Aventro Motors | Document: aventro motors- how to change a tyre | Section: Aventro Motors: How to Change a Tyre > Find Service Centers
+- Mumbai: Andheri East
+- Delhi: Okhla Industrial Area, Phase II
+- Bengaluru: Electronic City
+- Chennai: Guindy Industrial Estate
+- Hyderabad: Banjara Hills
+- Pune: Wakad
+- Kolkata: Salt Lake, Sector V
+- Ahmedabad: Vastrapur
+- Jaipur: Mansarovar
+- … and many more across India!
+--- [5] Company: Aventro Motors | Document: aventro service center locations | Section: Aventro Motors Pvt. Ltd. – Service Center Locations > 8. Aventro Service Center, Ahmedabad
+- Location: Vastrapur, Ahmedabad, Gujarat
+- Contact: +91 79 55670090
+- Working Hours: Mon-Sat: 9:00 AM – 7:00 PM
+
+======================================================================
+QUESTION q0732: How can I participate in Velvera’s Trade-In & Recycling Program?
+EXPECTED PASSAGES:
+  [P1] (file: environmental_policy.md) Recycle your old Velvera or any brand’s device responsibly through our **TakeBack+** program. You can earn up to ₹1,500 in green credits by visiting [velvera.com/trade-in](https://velvera.com/trade-in).
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Velvera Technologies | Document: environmental_policy | Section: Environmental Commitment > Sustainability Initiatives
+- Carbon Neutral Packaging All Velvera packaging is made from 100% recycled paper, printed with soy-based inks, and manufactured in carbon-neutral facilities.
+- ** Plastic-Free Experience** Zero plastic across packaging — including tapes, wraps, and trays. Instead, we use biodegradable fiber-based cushioning and compostable seals.
+- ** Trade-In & Recycling Program** Recycle your old Velvera or any brand’s device responsibly through our TakeBack+ program.
+  - Instant trade-in value at velvera.com/trade-in
+  - Certified e-waste recycling partners
+  - Earn up to ₹1,500 in green credits
+- Energy Efficiency All Velvera chargers and power adapters exceed 90% energy efficiency standards and are designed to minimize phantom power drain.
+- Conflict-Free Materials All key components (tantalum, tin, tungsten, and gold) are sourced from conflict-free and ethically audited supply chains.
+- Eco-Friendly Accessories Accessories like phone cases and watch bands made from bio-polymer, plant-based leather, and recycled ocean plastic.
+--- [2] Company: Velvera Technologies | Document: purchasing | Section: Availability & Purchase Options > Payment & Financing Options > Exchange Program
+- Get up to ₹15,000 off when exchanging your old smartphone.
+- Instant quote available via Velvera Trade-in Portal.
+- Eligible for both doorstep pickup and in-store drop-off.
+--- [3] Company: Velvera Technologies | Document: usage_guide | Section: Do’s & Don’ts — Velvera Usage Guide > DO’s
+program to earn green credits and reduce e-waste.
+- Contact Authorized Support Always reach out to Velvera-authorized service centers or customer support for diagnostics, repairs, or technical issues.
+--- [4] Company: Velvera Technologies | Document: velevra_company | Section: Velvera COMPANY OVERVIEW > OPERATIONAL COMMITMENTS > ENVIRONMENTAL RESPONSIBILITY
+Circular Economy Integration drives our design for disassembly and material recovery approach. We maintain established partnerships for component recycling and precious metal reclamation, targeting a 95% material recovery rate by 2027.
+--- [5] Company: Velvera Technologies | Document: purchasing | Section: Availability & Purchase Options > 📞 Purchase Assistance
+Velvera — Technology, Refined. Life, Elevated.
+Crafted with precision. Powered by innovation. Designed for tomorrow.
+
+======================================================================
+QUESTION q0731: What are Velvera's sustainability initiatives?
+EXPECTED PASSAGES:
+  [P2] (file: environmental_policy.md) Sustainability Initiatives include Carbon Neutral Packaging, a Plastic-Free Experience, a Trade-In & Recycling Program, Energy Efficiency, Conflict-Free Materials, and Eco-Friendly Accessories.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Velvera Technologies | Document: environmental_policy | Section: Environmental Commitment > Future Goals (2025–2030)
+For more on our sustainability roadmap, visit: velvera.com/sustainability
+Velvera — Technology, Refined. Life, Elevated.
+Crafted with precision. Powered by innovation. Designed for tomorrow.
+--- [2] Company: Velvera Technologies | Document: environmental_policy | Section: Environmental Commitment
+At Velvera, sustainability is not an afterthought — it’s part of our design philosophy. From ethical sourcing to green logistics, every step is optimized to minimize environmental impact without compromising performance or innovation.
+--- [3] Company: Velvera Technologies | Document: velevra_company | Section: Velvera COMPANY OVERVIEW > OPERATIONAL COMMITMENTS > ENVIRONMENTAL RESPONSIBILITY
+Our Carbon Neutrality Initiative encompasses comprehensive carbon offset programs covering manufacturing, shipping, and operational emissions. We maintain third-party verified carbon accounting and have committed to achieving net-zero emissions across all operations by 2026.
+--- [4] Company: Velvera Technologies | Document: environmental_policy | Section: Environmental Commitment > Sustainability Initiatives
+- Carbon Neutral Packaging All Velvera packaging is made from 100% recycled paper, printed with soy-based inks, and manufactured in carbon-neutral facilities.
+- ** Plastic-Free Experience** Zero plastic across packaging — including tapes, wraps, and trays. Instead, we use biodegradable fiber-based cushioning and compostable seals.
+- ** Trade-In & Recycling Program** Recycle your old Velvera or any brand’s device responsibly through our TakeBack+ program.
+  - Instant trade-in value at velvera.com/trade-in
+  - Certified e-waste recycling partners
+  - Earn up to ₹1,500 in green credits
+- Energy Efficiency All Velvera chargers and power adapters exceed 90% energy efficiency standards and are designed to minimize phantom power drain.
+- Conflict-Free Materials All key components (tantalum, tin, tungsten, and gold) are sourced from conflict-free and ethically audited supply chains.
+- Eco-Friendly Accessories Accessories like phone cases and watch bands made from bio-polymer, plant-based leather, and recycled ocean plastic.
+--- [5] Company: Velvera Technologies | Document: velevra_company | Section: Velvera COMPANY OVERVIEW > OPERATIONAL COMMITMENTS > ENVIRONMENTAL RESPONSIBILITY
+Packaging Innovation eliminates single-use plastics in favor of biodegradable or reusable alternatives for all product protection and presentation materials. This initiative will achieve 100% plastic-free packaging by 2025.
+
+======================================================================
+QUESTION q0740: Why might a company choose Velvera’s Corporate Booking Plan for device management?
+EXPECTED PASSAGES:
+  [P1] (file: corporate_booking.md) A company might choose Velvera’s Corporate Booking Plan for its flexibility, customizability, volume-based benefits, and dedicated support, which align with diverse corporate needs. The plan allows for tailored procurement, deployment, and management of devices at scale.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Velvera Technologies | Document: corporate_booking | Section: Corporate Booking Plan — Customizability Documentation
+Velvera offers a flexible, enterprise-ready Corporate Booking Plan designed for organizations seeking tailored procurement, deployment, and management of Velvera products at scale. The plan emphasizes customizability, volume-based benefits, and dedicated support to align with diverse corporate needs.
+--- [2] Company: Velvera Technologies | Document: corporate_booking | Section: Corporate Booking Plan — Customizability Documentation > Contact & Next Steps
+For full schedule of plan benefits and options, log in to the Velvera Enterprise Portal.
+Velvera Corporate Booking Plan — Scalable, Secure, Personalized.
+--- [3] Company: Velvera Technologies | Document: corporate_booking_faqs | Section: Velvera Technologies > Corporate Booking Plan — Frequently Asked Questions > Can I customize device configurations for different departments?
+Yes, configurations (apps, settings, asset tags) can be department or regionspecific, managed via the booking portal or through your Account Manager.
+--- [4] Company: Velvera Technologies | Document: corporate_booking | Section: Corporate Booking Plan — Customizability Documentation > Customizability Options > 1. Product Selection Flexibility
+Example: A corporate customer books 350 devices: - 200 × Velvera One Pro 256GB (Deep Ocean Blue) - 90 × Velvera Pad Pro 12.9” 256GB (with Velvera Keyboard & Pencil) - 60 × Velvera Watch Deluxe 46mm (Silver)
+--- [5] Company: Velvera Technologies | Document: corporate_booking | Section: Corporate Booking Plan — Customizability Documentation > Illustrative Booking Scenarios
+package) - 120 × Velvera Watch Premium 49mm (Ocean Blue) - Barcode asset tagging compatible with enterprise inventory - Shipment consolidated to central warehouse, with express support SLA
+
+======================================================================
+QUESTION q0694: How should I adjust my driving in poor visibility compared to normal conditions?
+EXPECTED PASSAGES:
+  [P1] (file: Safe Driving Checklist.md) In poor visibility such as rain or fog, slow down and use low beams, whereas in normal conditions, obey all speed limits and use headlights only when necessary.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Aventro Motors | Document: safe driving checklist | Section: Safe Driving Checklist > 4. Special Situations
+□Slow down in rain, fog, or poor visibility. □Use low beams in fog or heavy rain. □Park only in designated areas; use the handbrake. □Never drive when extremely tired or drowsy.
+--- [2] Company: Aventro Motors | Document: best ways to use your headlamps | Section: Best Ways to Use Your headlamps Based on Road, Traffic, and Climate > 2. Rural Roads & Highways
+- Switch to high beam on poorly lit or empty stretches: Offers extended visibility where street lighting is absent.
+- Dip your beam for oncoming vehicles: Always shift back to low beam to avoid blinding other drivers.
+- Check for road signs: Many rural roads feature animal crossings or sharp curves—reduce speed and use dipped beams.
+--- [3] Company: Aventro Motors | Document: best ways to use your headlamps | Section: Best Ways to Use Your headlamps Based on Road, Traffic, and Climate > 7. Night Driving
+- Regularly alternate between high and low beam: Use high for extended visibility and low when another vehicle is near.
+- Avoid using only parking lights: These are not sufficient for visibility or indication.
+--- [4] Company: Aventro Motors | Document: best ways to use your headlamps | Section: Best Ways to Use Your headlamps Based on Road, Traffic, and Climate > 3. Foggy or Rainy Weather
+- Always use low beam: High beams reflect off fog or rain, worsening visibility.
+- Activate fog lamps if available: These cut through the mist close to the road.
+- Use hazard lights only when stationary on road shoulder: Do not use hazards while driving as it confuses other road users.
+- Reduce speed and increase distance: Wet roads mean longer stopping distances.
+--- [5] Company: Aventro Motors | Document: best ways to use your headlamps | Section: Best Ways to Use Your headlamps Based on Road, Traffic, and Climate > 4. Dusty or Smoggy Conditions
+- Low beam for better penetration: Cut through dust better and make your car visible to others.
+- Keep your headlamps and tail lamps clean: Dirt can cut your light output significantly.
+- Use headlamps during the day if visibility is poor: This helps both you and others.
+
+======================================================================
+QUESTION q0714: What parts does Aventro Motors offer and their prices?
+EXPECTED PASSAGES:
+  [P1] (file: Parts-3.md) Aventro Motors offers a range of automotive parts including windshield wipers, dashboard display units, infotainment systems, AC compressors, shock absorbers, radiators, alternators, bumpers, and seats. Prices range from 1,500 INR for windshield wipers to 75,000 INR for infotainment systems, all inclusive of GST.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Aventro Motors | Document: parts-3 | Section: Aventro Motors Pvt. Ltd. > Parts - Details & Prices > Notes
+- Prices are inclusive of GST, exclusive of installation charges.
+- Prices are reference only and may vary by location and model.
+- All parts are OEM grade and compatible with Aventro Motors models.
+- Prices as of June 2024 (Industry Estimates).
+--- [2] Company: Aventro Motors | Document: parts-5 | Section: Aventro Motors Pvt. Ltd. > Parts List with Industry Standard Prices
+- S.No: 1 | Part Name: Engine Assembly | Unit Price (INR): 85,000 | Notes: Complete engine, varies with model & fuel type
+- S.No: 2 | Part Name: Battery Pack | Unit Price (INR): 1,20,000 | Notes: High voltage for EVs/Hybrids;
+- S.No: 3 | Part Name: Transmission | Unit Price (INR): 70,000 | Notes: Lead-acid ~6,000 Automatic costlier than manual
+- S.No: 4 | Part Name: Brake Pads | Unit Price (INR): 2,500 | Notes: Per set of 4 pads
+- S.No: 5 | Part Name: Suspension | Unit Price (INR): 18,000 | Notes: Complete kit, front/rear only ~8,000
+- S.No: 6 | Part Name: System Air Filter | Unit Price (INR): 600 | Notes: 
+- S.No: 7 | Part Name: Oil Filter | Unit Price (INR): 350 | Notes: 
+- S.No: 8 | Part Name: Fuel Injector | Unit Price (INR): 3,500 | Notes: Each
+- S.No: 9 | Part Name: Spark Plug | Unit Price (INR): 500 | Notes: Each
+- S.No: 10 | Part Name: Alloy Wheels | Unit Price (INR): 8,000 | Notes: Per wheel
+- S.No: 11 | Part Name: Headlamps | Unit Price (INR): 3,200 | Notes: Per piece, LED variant adds cost
+- S.No: 12 | Part Name: Tail Lamps | Unit Price (INR): 2,400 | Notes: Per piece
+- S.No: 13 | Part Name: Windshield Wipers | Unit Price (INR): 650 | Notes: Per set
+- S.No: 14 | Part Name: Dashboard | Unit Price (INR): 12,500 | Notes: Touchscreen variant higher
+- S.No: 15 | Part Name: Display Infotainment | Unit Price (INR): 25,000 | Notes: (~18,000)
+- S.No: 16 | Part Name: System AC Compressor | Unit Price (INR): 14,000 | Notes: 
+- S.No: 17 | Part Name: Shock Absorber | Unit Price (INR): 4,000 | Notes: Per piece
+- S.No: 18 | Part Name: Radiator | Unit Price (INR): 7,500 | Notes: 
+- S.No: 19 | Part Name: Alternator | Unit Price (INR): 9,500 | Notes: 
+- S.No: 20 | Part Name: Bumper | Unit Price (INR): 6,000 | Notes: Front/rear, unpainted
+- S.No: 21 | Part Name: Seats | Unit Price (INR): 5,500 | Notes: Per seat, upholstery extra
+- S.No: 22 | Part Name: Door Locks | Unit Price (INR): 1,200 | Notes: Each
+- S.No: 23 | Part Name: Exhaust System | Unit Price (INR): 7,200 | Notes: Complete
+- S.No: 24 | Part Name: Steering | Unit Price (INR): 8,700 | Notes: 
+- S.No: 25 | Part Name: Column Side Mirrors | Unit Price (INR): 2,000 | Notes: Per piece, electronic adjustment adds cost
+--- [3] Company: Aventro Motors | Document: parts-3 | Section: Aventro Motors Pvt. Ltd. > Parts - Details & Prices
+- Part S.No Name: 1 Windshield | Description: High-quality silicone | Industry Standard Price (INR): 1,500 – 3,500 | Industry Standard Price (in Lakh): 0.015 – 0.035
+- Part S.No Name: Wipers | Description: blade with motor, pair | Industry Standard Price (INR):  | Industry Standard Price (in Lakh): 
+- Part S.No Name: 2 Dashboard | Description: Digital LCD/Cluster | Industry Standard Price (INR): 25,000 – | Industry Standard Price (in Lakh): 0.25 – 0.45
+- Part S.No Name: Display | Description: Display Unit | Industry Standard Price (INR): 45,000 | Industry Standard Price (in Lakh): 
+- Part S.No Name: 3 InfotainmentTouchscreen, | Description:  | Industry Standard Price (INR): 30,000 – | Industry Standard Price (in Lakh): 0.30 – 0.75
+- Part S.No Name: System | Description: Bluetooth, Android | Industry Standard Price (INR): 75,000 | Industry Standard Price (in Lakh): 
+- Part S.No Name: 4 AC Com- | Description: Auto/CarPlay OEM rotary/vane, all | Industry Standard Price (INR): 12,000 – | Industry Standard Price (in Lakh): 0.12 – 0.25
+- Part S.No Name: pressor | Description: variants | Industry Standard Price (INR): 25,000 | Industry Standard Price (in Lakh): 
+- Part S.No Name: 5 Shock Absorber | Description: Gas-filled, per piece, front/rear | Industry Standard Price (INR): 2,200 – 8,000 | Industry Standard Price (in Lakh): 0.022 – 0.08
+- Part S.No Name: 6 Radiator | Description: Aluminium core, OE | Industry Standard Price (INR): 8,000 – 18,000 | Industry Standard Price (in Lakh): 0.08 – 0.18
+- Part S.No Name: 7 Alternator | Description: specifications 12V–14V OEM, | Industry Standard Price (INR): 8,500 – 18,000 | Industry Standard Price (in Lakh): 0.085 – 0.18
+- Part S.No Name: 8 Bumper | Description: assembly Painted/Unpainted, | Industry Standard Price (INR): 6,000 – 20,000 | Industry Standard Price (in Lakh): 0.06 – 0.20
+- Part S.No Name: 9 Seats | Description: OEM grade, front/rear Fabric/PU Leather, with recline, per piece | Industry Standard Price (INR): 8,000 – 25,000 | Industry Standard Price (in Lakh): 0.08 – 0.25
+--- [4] Company: Aventro Motors | Document: parts-6 | Section: Aventro Motors Pvt. Ltd. > Parts Details and Prices (Industry Standard Estimate)
+- S.No.: 1 | Part Name: Engine Assembly | Description: Complete engine unit | Price (INR): ₹60,000 - ₹1,50,000
+- S.No.: 2 | Part Name: Battery Pack | Description: For electric/hybrid vehicles | Price (INR): ₹90,000 - ₹2,00,000
+- S.No.: 3 | Part Name: Transmission | Description: Manual/Automatic gearbox | Price (INR): ₹50,000 - ₹1,20,000
+- S.No.: 4 | Part Name: Brake Pads (Set of 4) | Description: Front & rear disc brake pads | Price (INR): ₹2,200 - ₹6,000
+- S.No.: 5 | Part Name: Suspension System | Description: Shock absorbers & struts (set) | Price (INR): ₹8,000 - ₹20,000
+- S.No.: 6 | Part Name: Air Filter | Description: Engine air filter | Price (INR): ₹400 - ₹1,000
+- S.No.: 7 | Part Name: Oil Filter | Description: Engine oil fliter | Price (INR): ₹250 - ₹700
+- S.No.: 8 | Part Name: Fuel Injector | Description: Single injector | Price (INR): ₹2,500 - ₹7,500
+- S.No.: 9 | Part Name: Spark Plug (each) | Description: Standard/iridium | Price (INR): ₹200 - ₹650
+- S.No.: 10 | Part Name: Alloy Wheels (each) | Description: 15-18 inch alloys | Price (INR): ₹6,000 - ₹18,000
+- S.No.: 11 | Part Name: Headlamps (each) | Description: Halogen/LED | Price (INR): ₹2,500 - ₹8,000
+- S.No.: 12 | Part Name: Tail Lamps (each) | Description: Halogen/LED | Price (INR): ₹1,800 - ₹4,500
+- S.No.: 13 | Part Name: Windshield Wipers (pair) | Description: Front pair | Price (INR): ₹400 - ₹1,200
+- S.No.: 14 | Part Name: Dashboard Display | Description: Complete digital unit | Price (INR): ₹8,000 - ₹35,000
+- S.No.: 15 | Part Name: Infotainment System | Description: Touchscreen unit | Price (INR): ₹10,000 - ₹40,000
+- S.No.: 16 | Part Name: AC Compressor | Description: Complete AC unit | Price (INR): ₹7,500 - ₹15,000
+- S.No.: 17 | Part Name: Shock Absorber (each) | Description: Front/Rear | Price (INR): ₹2,500 - ₹5,500
+- S.No.: 18 | Part Name: Radiator | Description: Engine radiator | Price (INR): ₹4,000 - ₹10,000
+- S.No.: 19 | Part Name: Alternator | Description: Electric generator | Price (INR): ₹5,000 - ₹18,000
+- S.No.: 20 | Part Name: Bumper (each) | Description: Front/Rear | Price (INR): ₹4,500 - ₹12,000
+- S.No.: 21 | Part Name: Seats (each) | Description: Fabric/Leather | Price (INR): ₹3,000 - ₹10,000
+- S.No.: 22 | Part Name: Door Locks (set of 4) | Description: Central/Manual | Price (INR): ₹1,000 - ₹2,500
+- S.No.: 23 | Part Name: Exhaust System | Description: Mufefl r, pipes, catalytic converter | Price (INR): ₹8,000 - ₹25,000
+- S.No.: 24 | Part Name: Steering Column | Description: Steering shaft assembly | Price (INR): ₹6,000 - ₹15,000
+- S.No.: 25 | Part Name: Side Mirrors (each) | Description: Electrically adjustable/heated | Price (INR): ₹1,200 - ₹6,000
+--- [5] Company: Aventro Motors | Document: parts-2 | Section: Aventro Motors Pvt. Ltd. > Parts List & Industry Standard Prices
+Below are typical details and industry average prices (2024) for commonly replaced automotive parts, applicable to Aventro as well as most mainstream passenger vehicles in India. Prices may vary by make/model, specification, and market.
+
+======================================================================
+QUESTION q0736: What are the features included in Velvera's Standard Corporate Booking Plan?
+EXPECTED PASSAGES:
+  [P1] (file: corporate_booking.md) Velvera offers a Standard Corporate Booking Plan that includes features such as Bulk Device Booking, Dedicated Account Manager, Custom Device Configuration, Flexible Delivery Scheduling, Priority Support & SLAs, Device Lifecycle Management, Enterprise Dashboard Access, Flexible Payment Options, and E-waste & Upgrade Programs.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Velvera Technologies | Document: corporate_booking | Section: Corporate Booking Plan — Customizability Documentation
+Velvera offers a flexible, enterprise-ready Corporate Booking Plan designed for organizations seeking tailored procurement, deployment, and management of Velvera products at scale. The plan emphasizes customizability, volume-based benefits, and dedicated support to align with diverse corporate needs.
+--- [2] Company: Velvera Technologies | Document: corporate_booking | Section: Corporate Booking Plan — Customizability Documentation > Contact & Next Steps
+For full schedule of plan benefits and options, log in to the Velvera Enterprise Portal.
+Velvera Corporate Booking Plan — Scalable, Secure, Personalized.
+--- [3] Company: Velvera Technologies | Document: corporate_booking | Section: Corporate Booking Plan — Customizability Documentation > Illustrative Booking Scenarios
+package) - 120 × Velvera Watch Premium 49mm (Ocean Blue) - Barcode asset tagging compatible with enterprise inventory - Shipment consolidated to central warehouse, with express support SLA
+--- [4] Company: Velvera Technologies | Document: corporate_booking | Section: Corporate Booking Plan — Customizability Documentation > Illustrative Booking Scenarios
+with secured banking apps) - 250 × Velvera Watch Standard 42mm (batteryoptimized firmware) - Delivery to 25 regional offices, with asset tagging mapped to branch codes - Invoice split by region with GST compliance
+--- [5] Company: Velvera Technologies | Document: corporate_booking_faqs | Section: Velvera Technologies > Corporate Booking Plan — Frequently Asked Questions > What reporting options are available?
+Velvera — Technology, Refined. Life, Elevated.
+Crafted with precision. Powered by innovation. Designed for tomorrow.
+
+======================================================================
+QUESTION q0692: What items are included in a vehicle emergency kit?
+EXPECTED PASSAGES:
+  [P1] (file: Safe Driving Checklist.md) Keep an emergency kit with first aid, flashlight, water, and basic tools.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Aventro Motors | Document: safe driving checklist | Section: Safe Driving Checklist > 5. Emergency Preparedness
+□Keep an emergency kit (first aid, flashlight, water, basic tools). □Carry important documents (license, registration, insurance copy). □Know emergency contact numbers and roadside assistance availability.
+--- [2] Company: Aventro Motors | Document: how to tow your aventro car | Section: How to Tow Your Aventro Car > Step 1: Gather Necessary Tools
+- Tow strap or tow rope (rated for your car weight)
+- Tow hook (provided with vehicle, usually in trunk/tool kit)
+- Torch (for visibility at night)
+- Warning triangle or cones
+--- [3] Company: Aventro Motors | Document: aventro motors- how to change a tyre | Section: Aventro Motors: How to Change a Tyre > Where to Find the Spare Tyre & Toolkit in Aventro Models
+- Model Type: Hatchback Sedan SUV | Common Location of Spare Tyre & Toolkit: Under the boot floor in the rear compartment Under the boot floor in the trunk Under the boot floor or mounted underneath the rear of the car
+- Model Type: (All Models) | Common Location of Spare Tyre & Toolkit: Toolkit is usually secured next to the spare tyre or inside a side panel of the boot/trunk
+Note: All variants (Petrol/Diesel/Electric/Hybrid) follow the same compartment arrangement.
+--- [4] Company: Aventro Motors | Document: aventro storm suv | Section: Aventro Motors Pvt. Ltd. > Storm Variants & Pricing > Safety & Tech Packages
+- 6 Airbags Standard
+- ABS, Electronic Stability Program (ESP)
+- Rear Parking Sensors & Camera (All Variants)
+- ISOFIX Child Seat Mounts
+- Tyre Pressure Monitoring System (X & ZX)
+--- [5] Company: Aventro Motors | Document: advice for pregnant women while in a car | Section: Advice for Pregnant Women While in a Car > 6. Emergency Preparedness
+- Phone Charged: Keep your phone fully charged and within reach.
+- Emergency Numbers: Have emergency contact and hospital numbers saved.
+- Medical Records: Carry a copy of your pregnancy-related medical records, especially for long trips.
+
+======================================================================
+QUESTION q0726: How does the Bolt Sedan compare to other Aventro models?
+EXPECTED PASSAGES:
+  [P1] (file: Aventro Bolt Sedan.md) Aventro Bolt Sedan is a premium mid-size sedan from Aventro Motors, designed for comfort, performance, and innovation. It offers a variety of fuel options, seating capacity, and advanced technology features, which might differ from other Aventro models that could focus on different segments.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Aventro Motors | Document: aventro bolt sedan | Section: Aventro Motors Pvt. Ltd. > Bolt Sedan
+Aventro Bolt Sedan is a premium mid-size sedan from Aventro Motors, designed for comfort, performance, and innovation. It is available in four fuel types—Petrol, Diesel, Electric, and Hybrid—each offered in three trims: Base, X, and ZX.
+--- [2] Company: Aventro Motors | Document: aventro bolt sedan | Section: Aventro Motors Pvt. Ltd. > Why Choose Bolt Sedan?
+Aventro Bolt Sedan is designed for buyers seeking a blend of performance, advanced technology, comfort, and safety—all at an accessible price point.
+--- [3] Company: Aventro Motors | Document: aventro bolt sedan | Section: Aventro Motors Pvt. Ltd. > Why Choose Bolt Sedan?
+- Performance: Available with best-in-segment petrol, diesel, electric, and hybrid engines.
+- Technology: State-of-the-art infotainment and safety features with ADAS.
+- Luxury: Top trims offer leather seats, premium audio, and connected technology.
+- Value: Feature-rich across all variants.
+--- [4] Company: Aventro Motors | Document: aventro bolt sedan | Section: Aventro Motors Pvt. Ltd. > Why Choose Bolt Sedan?
+To book a test drive or for more information, contact your nearest Aventro dealership or visit aventromotors.com.
+--- [5] Company: Aventro Motors | Document: aventro motors variants & pricing | Section: Aventro Motors Pvt. Ltd. > Aventro Car Models – Variants & Pricing > 2. Bolt (Sedan)
+- Variant: Petrol | Trim: Base | Price (Lakh): 8.2
+- Variant: Petrol | Trim: X | Price (Lakh): 8.7
+- Variant: Petrol | Trim: ZX | Price (Lakh): 9.2
+- Variant: Diesel | Trim: Base | Price (Lakh): 10.2
+- Variant: Diesel | Trim: X | Price (Lakh): 10.7
+- Variant: Diesel | Trim: ZX | Price (Lakh): 11.2
+- Variant: Electric | Trim: Base | Price (Lakh): 15.2
+- Variant: Electric | Trim: X | Price (Lakh): 15.7
+- Variant: Electric | Trim: ZX | Price (Lakh): 16.2
+- Variant: Hybrid | Trim: Base | Price (Lakh): 11.7
+- Variant: Hybrid | Trim: X | Price (Lakh): 12.2
+- Variant: Hybrid | Trim: ZX | Price (Lakh): 12.7
+
+======================================================================
+QUESTION q0708: How do I unlock my Aventro Motors car when the key remote battery is dead?
+EXPECTED PASSAGES:
+  [P3] (file: How to Open the Door When the Car Key Remote Battery is Dead.md) 2. Find the Key Slot on Your Car: The physical key slot is either exposed near the driver's door handle or hidden under a cover.
+  [P4] (file: How to Open the Door When the Car Key Remote Battery is Dead.md) 3. Insert and Turn the Key: Insert the physical key into the keyhole and turn it, usually clockwise, to unlock the door manually.
+  [P5] (file: How to Open the Door When the Car Key Remote Battery is Dead.md) Additional Notes: Some cars may trigger the alarm when opened manually, but you can disarm it by placing the key fob near the start/ignition button.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Aventro Motors | Document: how to open the door when the car key remote battery is dead | Section: How to Open the Door When the Car Key Remote Battery is Dead
+If your Aventro Motors car key remote battery is dead and you’re unable to unlock your car using the remote, you can still access your vehicle using the physical key. Follow these simple steps:
+--- [2] Company: Aventro Motors | Document: how to open the door when the car key remote battery is dead | Section: How to Open the Door When the Car Key Remote Battery is Dead > Additional Notes
+- Alarm: Some cars may trigger the alarm when opened manually. Don’t worry—once inside, place the key fob near the start/ignition button (if using push start) or insert it into the ignition to recognize the key and disarm the alarm.
+- Replace Remote Battery: As soon as possible, replace the battery in your key remote to restore full functionality.
+- For help, visit your nearest Aventro Service Center or call Aventro Motors at +91 124 1234567.
+--- [3] Company: Aventro Motors | Document: how to open the door when the car key remote battery is dead | Section: How to Open the Door When the Car Key Remote Battery is Dead > Need Assistance?
+Contact Aventro Motors Support: - Email: info@aventromotors.com -Roadside Assistance: Available via customer care or your local service center
+--- [4] Company: Aventro Motors | Document: how to open the door when the car key remote battery is dead | Section: How to Open the Door When the Car Key Remote Battery is Dead > Step-by-Step Instructions > 1. Locate the Physical Key
+- Most Aventro car key fobs have a hidden physical key.
+- Look for a release button or switch on your remote.
+- Slide or press the release to pull out the mechanical key from the remote.
+--- [5] Company: Aventro Motors | Document: how to start your aventro car | Section: How to Start Your Aventro Car > A. Petrol & Diesel Models > With Standard Key Ignition
+1. Insert the Key:
+  - Insert the car key into the ignition slot (usually on the right of the steering column).
+2. Turn the Key:
+  - Turn the key clockwise to the “ON” position (dashboard lights turn on).
+  - Continue turning to the “START” position. Release when the engine starts.
+
+======================================================================
+QUESTION q0738: What are the customizability options available for Velvera's Corporate Booking Plan?
+EXPECTED PASSAGES:
+  [P1] (file: corporate_booking.md) Velvera's Corporate Booking Plan offers customizability options such as Product Selection Flexibility, Custom Firmware & Profile Installation, Asset Tagging & Packaging, Staged Rollout & Replacement, Support Level Customization, and Invoice & Documentation Customization.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Velvera Technologies | Document: corporate_booking | Section: Corporate Booking Plan — Customizability Documentation
+Velvera offers a flexible, enterprise-ready Corporate Booking Plan designed for organizations seeking tailored procurement, deployment, and management of Velvera products at scale. The plan emphasizes customizability, volume-based benefits, and dedicated support to align with diverse corporate needs.
+--- [2] Company: Velvera Technologies | Document: corporate_booking | Section: Corporate Booking Plan — Customizability Documentation > Contact & Next Steps
+For full schedule of plan benefits and options, log in to the Velvera Enterprise Portal.
+Velvera Corporate Booking Plan — Scalable, Secure, Personalized.
+--- [3] Company: Velvera Technologies | Document: corporate_booking | Section: Corporate Booking Plan — Customizability Documentation > Contact & Next Steps
+To initiate a corporate booking or request a demonstration: - Corporate Sales Desk: corpbusiness@velvera.com - Phone (Business Support): +91-
+--- [4] Company: Velvera Technologies | Document: corporate_booking | Section: Corporate Booking Plan — Customizability Documentation > Customizability Options > 1. Product Selection Flexibility
+Example: A corporate customer books 350 devices: - 200 × Velvera One Pro 256GB (Deep Ocean Blue) - 90 × Velvera Pad Pro 12.9” 256GB (with Velvera Keyboard & Pencil) - 60 × Velvera Watch Deluxe 46mm (Silver)
+--- [5] Company: Velvera Technologies | Document: corporate_booking | Section: Corporate Booking Plan — Customizability Documentation > Illustrative Booking Scenarios
+package) - 120 × Velvera Watch Premium 49mm (Ocean Blue) - Barcode asset tagging compatible with enterprise inventory - Shipment consolidated to central warehouse, with express support SLA
+
+======================================================================
+QUESTION q0715: How can I get in touch with Aventro Motors for support or inquiries?
+EXPECTED PASSAGES:
+  [P1] (file: Parts-3.md) For support or inquiries, you can contact Aventro Motors Pvt. Ltd. at Aventro Tower, Sector 18, Gurgaon, Haryana - 122018, India. You can also reach them by phone at +91 124 1234567 or via email at info@aventromotors.com.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Aventro Motors | Document: aventro connectivity | Section: Aventro Motors Guide: Connecting Smartwatch Connectivity, Works with Alexa, and CarPlay > Support
+If you have any issues or questions: - Call Aventro Helpdesk: +91 124 1234567 - Email: info@aventromotors.com - Visit your nearest Aventro Service Center
+Enjoy your connected Aventro driving experience!
+--- [2] Company: Aventro Motors | Document: parts-3 | Section: Aventro Motors Pvt. Ltd. > Parts - Details & Prices > Contact & Support
+Contact: +91 124 1234567 Email: info@aventromotors.com
+Find authorized service centers across India.
+--- [3] Company: Aventro Motors | Document: opening and closing the boot | Section: Opening and Closing the Boot > Need Help?
+If you experience any issues with your boot mechanism, please visit the nearest Aventro Service Center or contact Aventro Motors Pvt. Ltd.
+- Email: info@aventromotors.com
+- Phone: +91 124 1234567
+--- [4] Company: Aventro Motors | Document: adjusting the steering wheel | Section: Adjusting the Steering Wheel > For Further Assistance
+If you encounter issues or need help with adjustments, visit your nearest Aventro Service Center or contact Aventro Motors Support:
+- Email: info@aventromotors.com
+- Phone: +91 124 1234567
+Drive safely and comfortably!
+--- [5] Company: Aventro Motors | Document: loans | Section: Loan Options for Aventro Motors Vehicles > Need Assistance?
+Contact our Finance Desk at any Aventro Motors showroom or email us at info@aventromotors.com We’ll be happy to guide you through the process and help you get the best deal!
+
+======================================================================
+QUESTION q0713: How does the pricing of Aventro Motors’ parts compare to industry standards?
+EXPECTED PASSAGES:
+  [P1] (file: Parts-3.md) Aventro Motors Pvt. Ltd. provides a list of automotive parts with their industry standard prices. For instance, the digital LCD/cluster display unit is priced at 25,000 – 45,000 INR, which is within the industry range of 0.25 – 0.45 lakh. All parts listed are OEM grade and their prices include GST but exclude installation charges.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Aventro Motors | Document: parts-2 | Section: Aventro Motors Pvt. Ltd. > Parts List & Industry Standard Prices
+Below are typical details and industry average prices (2024) for commonly replaced automotive parts, applicable to Aventro as well as most mainstream passenger vehicles in India. Prices may vary by make/model, specification, and market.
+--- [2] Company: Aventro Motors | Document: parts-4 | Section: Aventro Motors Pvt. Ltd. > Parts Price List
+- S.No: 1 | Part Name: Seats | Industry Standard Price (₹, in thousands): 18 – 45 | Notes: Varies by material,
+- S.No: 2 | Part Name: Door Locks | Industry Standard Price (₹, in thousands): 2.5 – 7 | Notes: segment Central locking cost
+- S.No: 3 | Part Name: Exhaust | Industry Standard Price (₹, in thousands): 9 – 20 | Notes: extra Depends on vehicle &
+- S.No: 4 | Part Name: System Steering | Industry Standard Price (₹, in thousands): 11 – 22 | Notes: material Could be manual or
+- S.No: 5 | Part Name: Column Side Mirrors | Industry Standard Price (₹, in thousands): 2 – 8 | Notes: power With/without electrical adjust
+--- [3] Company: Aventro Motors | Document: parts-5 | Section: Aventro Motors Pvt. Ltd. > Parts List with Industry Standard Prices
+- S.No: 1 | Part Name: Engine Assembly | Unit Price (INR): 85,000 | Notes: Complete engine, varies with model & fuel type
+- S.No: 2 | Part Name: Battery Pack | Unit Price (INR): 1,20,000 | Notes: High voltage for EVs/Hybrids;
+- S.No: 3 | Part Name: Transmission | Unit Price (INR): 70,000 | Notes: Lead-acid ~6,000 Automatic costlier than manual
+- S.No: 4 | Part Name: Brake Pads | Unit Price (INR): 2,500 | Notes: Per set of 4 pads
+- S.No: 5 | Part Name: Suspension | Unit Price (INR): 18,000 | Notes: Complete kit, front/rear only ~8,000
+- S.No: 6 | Part Name: System Air Filter | Unit Price (INR): 600 | Notes: 
+- S.No: 7 | Part Name: Oil Filter | Unit Price (INR): 350 | Notes: 
+- S.No: 8 | Part Name: Fuel Injector | Unit Price (INR): 3,500 | Notes: Each
+- S.No: 9 | Part Name: Spark Plug | Unit Price (INR): 500 | Notes: Each
+- S.No: 10 | Part Name: Alloy Wheels | Unit Price (INR): 8,000 | Notes: Per wheel
+- S.No: 11 | Part Name: Headlamps | Unit Price (INR): 3,200 | Notes: Per piece, LED variant adds cost
+- S.No: 12 | Part Name: Tail Lamps | Unit Price (INR): 2,400 | Notes: Per piece
+- S.No: 13 | Part Name: Windshield Wipers | Unit Price (INR): 650 | Notes: Per set
+- S.No: 14 | Part Name: Dashboard | Unit Price (INR): 12,500 | Notes: Touchscreen variant higher
+- S.No: 15 | Part Name: Display Infotainment | Unit Price (INR): 25,000 | Notes: (~18,000)
+- S.No: 16 | Part Name: System AC Compressor | Unit Price (INR): 14,000 | Notes: 
+- S.No: 17 | Part Name: Shock Absorber | Unit Price (INR): 4,000 | Notes: Per piece
+- S.No: 18 | Part Name: Radiator | Unit Price (INR): 7,500 | Notes: 
+- S.No: 19 | Part Name: Alternator | Unit Price (INR): 9,500 | Notes: 
+- S.No: 20 | Part Name: Bumper | Unit Price (INR): 6,000 | Notes: Front/rear, unpainted
+- S.No: 21 | Part Name: Seats | Unit Price (INR): 5,500 | Notes: Per seat, upholstery extra
+- S.No: 22 | Part Name: Door Locks | Unit Price (INR): 1,200 | Notes: Each
+- S.No: 23 | Part Name: Exhaust System | Unit Price (INR): 7,200 | Notes: Complete
+- S.No: 24 | Part Name: Steering | Unit Price (INR): 8,700 | Notes: 
+- S.No: 25 | Part Name: Column Side Mirrors | Unit Price (INR): 2,000 | Notes: Per piece, electronic adjustment adds cost
+--- [4] Company: Aventro Motors | Document: parts-3 | Section: Aventro Motors Pvt. Ltd. > Parts - Details & Prices
+- Part S.No Name: 1 Windshield | Description: High-quality silicone | Industry Standard Price (INR): 1,500 – 3,500 | Industry Standard Price (in Lakh): 0.015 – 0.035
+- Part S.No Name: Wipers | Description: blade with motor, pair | Industry Standard Price (INR):  | Industry Standard Price (in Lakh): 
+- Part S.No Name: 2 Dashboard | Description: Digital LCD/Cluster | Industry Standard Price (INR): 25,000 – | Industry Standard Price (in Lakh): 0.25 – 0.45
+- Part S.No Name: Display | Description: Display Unit | Industry Standard Price (INR): 45,000 | Industry Standard Price (in Lakh): 
+- Part S.No Name: 3 InfotainmentTouchscreen, | Description:  | Industry Standard Price (INR): 30,000 – | Industry Standard Price (in Lakh): 0.30 – 0.75
+- Part S.No Name: System | Description: Bluetooth, Android | Industry Standard Price (INR): 75,000 | Industry Standard Price (in Lakh): 
+- Part S.No Name: 4 AC Com- | Description: Auto/CarPlay OEM rotary/vane, all | Industry Standard Price (INR): 12,000 – | Industry Standard Price (in Lakh): 0.12 – 0.25
+- Part S.No Name: pressor | Description: variants | Industry Standard Price (INR): 25,000 | Industry Standard Price (in Lakh): 
+- Part S.No Name: 5 Shock Absorber | Description: Gas-filled, per piece, front/rear | Industry Standard Price (INR): 2,200 – 8,000 | Industry Standard Price (in Lakh): 0.022 – 0.08
+- Part S.No Name: 6 Radiator | Description: Aluminium core, OE | Industry Standard Price (INR): 8,000 – 18,000 | Industry Standard Price (in Lakh): 0.08 – 0.18
+- Part S.No Name: 7 Alternator | Description: specifications 12V–14V OEM, | Industry Standard Price (INR): 8,500 – 18,000 | Industry Standard Price (in Lakh): 0.085 – 0.18
+- Part S.No Name: 8 Bumper | Description: assembly Painted/Unpainted, | Industry Standard Price (INR): 6,000 – 20,000 | Industry Standard Price (in Lakh): 0.06 – 0.20
+- Part S.No Name: 9 Seats | Description: OEM grade, front/rear Fabric/PU Leather, with recline, per piece | Industry Standard Price (INR): 8,000 – 25,000 | Industry Standard Price (in Lakh): 0.08 – 0.25
+--- [5] Company: Aventro Motors | Document: parts-3 | Section: Aventro Motors Pvt. Ltd. > Parts - Details & Prices > Notes
+- Prices are inclusive of GST, exclusive of installation charges.
+- Prices are reference only and may vary by location and model.
+- All parts are OEM grade and compatible with Aventro Motors models.
+- Prices as of June 2024 (Industry Estimates).
+
+======================================================================
+QUESTION q0693: Why is it important to perform a quick walk-around inspection of the car?
+EXPECTED PASSAGES:
+  [P1] (file: Safe Driving Checklist.md) Performing a quick walk-around inspection ensures tire condition and pressure, functioning lights, and no visible leaks or loose parts, which are crucial for safe operation.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Aventro Motors | Document: safe driving checklist | Section: Safe Driving Checklist > 1. Before You Start the Car
+or strong medication. □Check weather and road conditions. □Perform a quick walk-around inspection of the car:
+□Tire condition and pressure □All lights functioning (headlights, brake lights, indicators) □No visible leaks or loose parts □Adjust your seat, headrest, and mirrors for comfort and proper view. □Fasten your seat belt and ensure all passengers are buckled up. □Check that all doors are properly closed and locked. □Clear the windshield and mirrors of obstructions/dirt. □Secure any loose items in the vehicle.
+--- [2] Company: Aventro Motors | Document: pre-owned certified cars | Section: Aventro Motors Pvt. Ltd. > Aventro 380+ Checkpoints: The Gold Standard in Assurance
+All Aventro Certified Pre-Owned Cars go through a rigorous inspection and reconditioning process at our state-of-the-art service centers. Our checklist covers every detail, including:
+1. Engine & Transmission (50+ Checks)
+  - Complete engine assessment (mounts, leaks, coils)
+  - Compression and performance check
+  - Oil filter and air filter health
+  - Starter motor, alternator, radiator, coolant system
+  - Transmission system & clutch operation
+  - Fuel injector & fuel pump condition
+2. Battery & Electrical Systems (40+ Checks)
+  - Battery health & terminals
+  - Starter/ alternator output
+  - Dashboard lights and alerts
+  - Headlamps, tail lamps, fog lamps, indicators
+  - Horn, internal cabin lights, switches, wiring
+3. Suspension & Brakes (30+ Checks)
+  - Shock absorbers, mounts, bushings
+  - Brake pads/ shoes, discs/ drums, fluid
+  - Brake response & pedal feedback
+  - Handbrake/ parking brake operation
+4. Exterior & Interior Body (70+ Checks)
+  - Paint and body surface integrity
+  - Bumper, bonnet, roof, door panels
+  - Grade of scratch/ dent (if any)
+  - Side mirrors, door locks, wiper operation
+  - Alloy wheels, tyre tread, spare tyre, jack
+  - Windshield, window glasses, water ingress
+5. HVAC & Comfort Systems (25+ Checks)
+  - AC compressor, cooling, heater function
+  - Air vents, blower speed, climate sensor
+  - Seat adjustment/ heating
+  - Cabin filter and dust checks
+6. Infotainment & Connectivity (20+ Checks)
+  - Dashboard display, infotainment system
+  - Audio/ video, Bluetooth, AUX/ USB
+  - Navigation, speakers, mic check
+7. Safety & Control Systems (40+ Checks)
+  - Airbags, seatbelts, pre-tensioners
+  - ABS, EBD modules, sensors
+  - Alarm system, immobilizer, hazard signals
+  - Steering column, wheel alignment
+8. Road Test Parameters (15+ Checks)
+  - Engine response, acceleration, noise & vibration
+  - Gear shift, steering feedback, road stability
+  - Suspension and brake performance at speed
+  - Unusual noises, warning signs
+--- [3] Company: Aventro Motors | Document: sell your car in 3 easy steps | Section: Sell Your Car in 3 Easy Steps | Aventro Motors Pvt. Ltd. > 🚗 Sell Your Car in 3 Easy Steps > 1. Book a Free Car Inspection
+- Contact us online, via phone, or email to schedule a free inspection at your nearest Aventro Service Center.
+- Our expert team will evaluate your car based on its condition, make, model, year, and mileage.
+- No obligation to sell after the evaluation!
+Book Now: Phone: +91 124 1234567 Email: info@aventromotors.com
+--- [4] Company: Aventro Motors | Document: pre-owned certified cars | Section: Aventro Motors Pvt. Ltd. > Pre-Owned Certified Cars > Why Choose Aventro Certified Pre-Owned Cars?
+a car, you’re investing in peace of mind. Each Aventro Certified Pre-Owned vehicle undergoes an exhaustive 380+ Check Points Inspection by our trained experts, ensuring you receive the best in safety, reliability, and comfort.
+--- [5] Company: Aventro Motors | Document: best ways to use your car ac | Section: Best Ways to Use Your Car AC in All Seasons > General Tips for All Seasons
+- Service Regularly: Schedule professional AC checks at Aventro Service Centers.
+- Check for Odors: Foul smells may indicate mold – get the filters and system checked.
+- Avoid Overloading: Don’t overload your car; heavy loads reduce AC efficiency.
+- Park in Shade: Protect your car from direct sun to reduce AC workload.
+
+======================================================================
+QUESTION q0705: “Tell me about the variant differences in the Aventro Zoom SUV.”
+EXPECTED PASSAGES:
+  [P2] (file: AventroZoom SUV.md) ### Zoom SUV X
+- **Upgrade Highlights:**
+ - **11-inch Infotainment System**
+ - **ADAS Level 1 (Advanced Driver Assistance System)**
+ - Cruise Control
+ - Automatic Climate Control
+ - Alloy Wheels 
+ - Steering-mounted controls
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Aventro Motors | Document: aventrozoom suv | Section: Aventro Motors Pvt. Ltd. > Model Overview: Zoom SUV > About Zoom SUV
+The Aventro Zoom is a versatile and robust SUV, perfect for families and adventure-lovers alike. It offers a dynamic blend of performance, comfort, and next-generation technology, making it a top contender in its segment. Zoom is available in four powertrains—Petrol, Diesel, Electric, and Hybrid—with three trim levels each: Base, X, and ZX.
+--- [2] Company: Aventro Motors | Document: aventrozoom suv | Section: Aventro Motors Pvt. Ltd. > Variants & Feature Highlights > Zoom SUV Base
+- Standard 7-inch Infotainment System
+- Dual front airbags, ABS with EBD
+- Manual AC
+- Fabric seats
+- Rear parking sensors
+--- [3] Company: Aventro Motors | Document: aventrozoom suv | Section: Aventro Motors Pvt. Ltd. > Contact & Bookings
+Explore the new Zoom SUV — Unleash Performance. Embrace Technology. Drive the Future.
+--- [4] Company: Aventro Motors | Document: aventro motors variants & pricing | Section: Aventro Motors Pvt. Ltd. > Aventro Car Models – Variants & Pricing > 3. Zoom (SUV)
+- Variant: Petrol | Trim: Base | Price (Lakh): 12.0
+- Variant: Petrol | Trim: X | Price (Lakh): 12.5
+- Variant: Petrol | Trim: ZX | Price (Lakh): 13.0
+- Variant: Diesel | Trim: Base | Price (Lakh): 16.0
+- Variant: Diesel | Trim: X | Price (Lakh): 16.5
+- Variant: Diesel | Trim: ZX | Price (Lakh): 17.0
+- Variant: Electric | Trim: Base | Price (Lakh): 19.0
+- Variant: Electric | Trim: X | Price (Lakh): 19.5
+- Variant: Electric | Trim: ZX | Price (Lakh): 20.0
+- Variant: Hybrid | Trim: Base | Price (Lakh): 15.5
+- Variant: Hybrid | Trim: X | Price (Lakh): 16.0
+- Variant: Hybrid | Trim: ZX | Price (Lakh): 16.5
+--- [5] Company: Aventro Motors | Document: aventrozoom suv | Section: Aventro Motors Pvt. Ltd. > Variants & Feature Highlights > Zoom SUV ZX
+- All Features of X, plus:
+  - 11-inch Infotainment System with Harman Sound System
+  - ADAS Level 2
+  - 360° Camera
+  - Premium Leather Seats
+  - Wireless charging
+  - Panoramic Sunroof

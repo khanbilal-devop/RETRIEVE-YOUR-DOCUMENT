@@ -25,3 +25,18 @@ All 1,071 questions, judged against the benchmark's supporting facts.
 | PDF, Docling | 444 (41.5%) | 271 (25.3%) | 356 (33.2%) |
 
 Questions that need more than one fact do worst: 44 to 50% complete with 1 fact, about 20% with 2.
+
+### 3. With the path added to each chunk, the top 5 hold the full answer for about 74% of questions
+
+Same 1,071 questions and judge as finding 2, but the chunks carry their section path (the form the answering model sees).
+
+| Source | Top 5 hold the full answer | Hold part of it | Hold none of it |
+|---|---|---|---|
+| Markdown | 799 (74.6%) | 203 (19.0%) | 69 (6.4%) |
+| DOCX | 795 (74.2%) | 205 (19.1%) | 71 (6.6%) |
+| PDF, PyMuPDF | 784 (73.2%) | 215 (20.1%) | 72 (6.7%) |
+| PDF, Docling | 786 (73.4%) | 209 (19.5%) | 76 (7.1%) |
+
+The path adds 30 to 34 points over plain chunks, and the four sources now sit within 1.4 points of each other. Multi-fact questions still do worst: about 80% complete with 1 fact, 52 to 54% with 2.
+
+Caveat: this run used a cheaper judge setup than finding 2 (low effort, passages with 80% word overlap counted as full without the judge, no repeated questions) and was not calibrated against it.

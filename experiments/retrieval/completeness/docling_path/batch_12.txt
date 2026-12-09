@@ -1,0 +1,1021 @@
+JUDGE BATCH 12: 30 questions
+
+QUESTION q0452: How do I apply to the M.Sc. in Public Health program at Cendara University?
+EXPECTED PASSAGES:
+  [P1] (file: dept_of_Public_Health.md) Additional information about the program can be found by consulting academic advisors for optimal course sequencing. Questions regarding the application process should be directed to the Public Health Office or science.advising@cendara.edu.
+  [P2] (file: dept_of_Public_Health.md) The Department of Public Health encourages reaching out to the Public Health Office, Cendara University, or using the contact email science.advising@cendara.edu for specific queries on application procedures.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Cendara University | Document: dept_of_public_health | Section: Cendara University > M.Sc. in Public Health > Core Graduate Courses
+PH 501 - Methods in Population Health Research Credits: 4 Prerequisites: Undergraduate degree in health sciences or related field Description: Seminar and lab-based exploration of quantitative and qualitative methods for population health research. Focus on research ethics, study design, data collection, and proposal development.
+--- [2] Company: Cendara University | Document: program_catalog | Section: Cendara University Program Catalog > School of Health Sciences > Department of Public Health
+B.Sc. in Public Health Concentrations: Epidemiology, Health Policy, Community Health
+--- [3] Company: Cendara University | Document: program_catalog | Section: Cendara University Program Catalog > School of Health Sciences > Department of Public Health
+M.Sc. in Public Health Research in population health, environmental health, health informatics
+--- [4] Company: Cendara University | Document: dept_of_public_health | Section: Cendara University > M.Sc. in Public Health > Graduate Electives
+PH 635 - Sexual and Reproductive Health Credits: 3 Prerequisites: PH 340 or equivalent Description: Comprehensive overview of public health interventions, policies, and research in sexual and reproductive health, including maternal morbidity and access to reproductive health services.
+--- [5] Company: Cendara University | Document: dept_of_public_health | Section: Cendara University > B.Sc. in Public Health > Core Required Courses
+PH 120 - Health Policy and Management Credits: 4 Prerequisites: PH 101 Description: Analysis of policy-making processes, organizational structure of healthcare systems, and principles of management in public health settings. Students will evaluate the effectiveness of local, national, and global health policies.
+
+======================================================================
+QUESTION q0476: What is the focus of the course CS210: Object-Oriented Programming?
+EXPECTED PASSAGES:
+  [P2] (file: dept_of_Computer_Science_Catalog.md) The course has prerequisites of CS115 and provides 4 credit hours.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Cendara University | Document: dept_of_computer_science_catalog | Section: Cendara University > Department of Computer Science > Course Listings > CS210: Object-Oriented Programming
+- Description: Principles of object-oriented programming using Java. Topics include classes, objects, inheritance, polymorphism, encapsulation, interfaces, and software design patterns.
+- Prerequisites: CS115
+- Credit Hours: 4
+--- [2] Company: Cendara University | Document: dept_of_computer_science_catalog | Section: Cendara University > Department of Computer Science > Course Listings > CS235: Computer Organization and Architecture
+- Description: Study of computer hardware and system organization. Covers digital logic, assembly language, processor design, memory hierarchy, and input/output systems.
+- Prerequisites: CS130
+- Credit Hours: 3
+--- [3] Company: Cendara University | Document: dept_of_computer_science_catalog | Section: Cendara University > Department of Computer Science > Course Listings > CS250: Introduction to Software Engineering
+- Description: Software design and development methodologies. Topics include requirement analysis, version control, Agile principles, system modeling, testing, and documentation.
+- Prerequisites: CS210
+- Credit Hours: 3
+--- [4] Company: Cendara University | Document: dept_of_computer_science_catalog | Section: Cendara University > Department of Computer Science > Electives by Track > CS441: Machine Learning
+- Description: Principles and algorithms in machine learning. Covers supervised and unsupervised learning, neural networks, feature selection, model evaluation, and practical applications.
+- Prerequisites: CS355, CS205
+- Credit Hours: 3
+--- [5] Company: Cendara University | Document: dept_of_computer_science_catalog | Section: Cendara University > Department of Computer Science > Course Listings > CS310: Theory of Computation
+- Description: Study of automata, formal languages, Turing machines, decidability, and computational complexity.
+- Prerequisites: CS205
+- Credit Hours: 3
+
+======================================================================
+QUESTION q0472: How does the undergraduate program differ from the graduate program at Cendara University's Department of Computer Science?
+EXPECTED PASSAGES:
+  [P1] (file: dept_of_Computer_Science_Catalog.md) The undergraduate program offers tracks such as Software Engineering, Artificial Intelligence, and Cybersecurity, with foundational and specialized courses designed for a bachelor's degree.
+  [P2] (file: dept_of_Computer_Science_Catalog.md) The graduate program focuses on advanced courses like Advanced Algorithms and Research Methods, designed for M.Sc./Ph.D. students, with a focus on in-depth studies and thesis research.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Cendara University | Document: dept_of_computer_science_catalog | Section: Cendara University > Graduate Program — M.Sc./Ph.D. in Computer Science > Core Graduate Courses > CS515: Advanced Database Systems
+- Description: Concepts in database theory, distributed databases, NoSQL, data warehousing, and big data management techniques.
+- Prerequisites: Undergraduate databases
+- Credit Hours: 3
+--- [2] Company: Cendara University | Document: dept_of_computer_science_catalog | Section: Cendara University > Graduate Program — M.Sc./Ph.D. in Computer Science > Graduate Electives > CS560: Distributed Systems
+- Description: Study of distributed computing architectures, synchronization, fault tolerance, distributed storage, and cloud computing.
+- Prerequisites: Graduate standing
+- Credit Hours: 3
+--- [3] Company: Cendara University | Document: dept_of_computer_science_catalog | Section: Cendara University > Graduate Program — M.Sc./Ph.D. in Computer Science > Core Graduate Courses > CS505: Research Methods in Computer Science
+- Description: Methodologies and practices for conducting research in computer science, including literature review, research proposal, data collection and analysis, and academic writing.
+- Prerequisites: Graduate standing
+- Credit Hours: 2
+--- [4] Company: Cendara University | Document: dept_of_computer_science_catalog | Section: Cendara University > Graduate Program — M.Sc./Ph.D. in Computer Science > Core Graduate Courses > CS542: Cybersecurity Principles
+- Description: Comprehensive survey of cybersecurity threats, defense mechanisms, cryptography, secure protocols, and regulatory frameworks.
+- Prerequisites: Undergraduate cybersecurity or equivalent
+- Credit Hours: 3
+--- [5] Company: Cendara University | Document: dept_of_computer_science_catalog | Section: Cendara University > Department of Computer Science > Course Catalog 2024–2025
+Undergraduate Program - B.Sc. in Computer Science Tracks Offered
+- Software Engineering
+- Artificial Intelligence
+- Cybersecurity
+
+======================================================================
+QUESTION q0470: What is the focus of the Conservation Biology specialization track for graduates?
+EXPECTED PASSAGES:
+  [P1] (file: dept_of_Biology_Catalog.md) The Conservation Biology track for graduates focuses on theoretical and practical approaches to ecosystem restoration and conservation, emphasizing adaptive management, population viability analysis, and conservation policy, with core courses BIOL 540 and BIOL 390.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Cendara University | Document: dept_of_biology_catalog | Section: Cendara University > Concentration and Specialization Tracks > Conservation Biology (Graduate)
+- Core: BIOL 540, BIOL 390
+--- [2] Company: Cendara University | Document: dept_of_biology_catalog | Section: Cendara University > Undergraduate Courses (B.Sc. in Biology) > BIOL 390 — Conservation Biology
+- Description: Principles and practice of conserving biodiversity. Topics include species extinction, habitat loss, and ecological restoration. Includes group projects with local conservation agencies.
+- Prerequisites: BIOL 235
+- Credit Hours: 3
+--- [3] Company: Cendara University | Document: dept_of_biology_catalog | Section: Cendara University > Concentration and Specialization Tracks > Ecology (B.Sc.)
+- Focused on BIOL 235, BIOL 350, and BIOL 390
+--- [4] Company: Cendara University | Document: dept_of_biology_catalog | Section: Cendara University > Concentration and Specialization Tracks > Molecular Biology (B.Sc. & Graduate)
+- Emphasizes advanced coursework in BIOL 121, BIOL 311, BIOL 501, BIOL 621
+--- [5] Company: Cendara University | Document: program_catalog | Section: Cendara University Program Catalog > School of Sciences > Department of Biology
+B.Sc. in Biology Concentrations: Molecular Biology, Ecology, Marine Biology
+M.Sc./Ph.D. in Biology Specializations in Genetics, Conservation Biology, and Cell Biology
+
+======================================================================
+QUESTION q0459: How can an undergraduate student enroll in PSY 110: Research Methods in Psychology?
+EXPECTED PASSAGES:
+  [P1] (file: dept_of_Psychology_Catalog.md) To enroll in PSY 110: Research Methods in Psychology at Cendara University, an undergraduate student must first complete the prerequisite course, PSY 101: Introduction to Psychology. Students should then register for the course through the university's course portal, subject to availability and departmental consent.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Cendara University | Document: dept_of_psychology_catalog | Section: Cendara University > Undergraduate Courses > PSY 110: Research Methods in Psychology
+- Credits: 4
+- Description: Introduction to the scientific method as applied to psychological phenomena. Students learn experimental design, data collection, basic analysis, and ethical considerations. Includes laboratory sessions.
+- Prerequisites: PSY 101
+--- [2] Company: Cendara University | Document: dept_of_psychology_catalog | Section: Cendara University > Undergraduate Courses > PSY 370: Psychological Statistics
+- Prerequisites: PSY 110, MTH 101 (Introduction to College Algebra)
+- Credits: 1-3 (variable)
+- Description:
+--- [3] Company: Cendara University | Document: dept_of_psychology_catalog | Section: Cendara University > Undergraduate Courses > PSY 101: Introduction to Psychology
+- Credits: 3
+- Description: An overview of the major theories, foundational concepts, and methods in psychology. Topics include perception, learning, motivation, development, and social behavior. Designed for students with no prior background in psychology.
+- Prerequisites: None
+--- [4] Company: Cendara University | Document: dept_of_psychology_catalog | Section: Cendara University > Graduate Courses > PSY 500: Advanced Research Methods
+- Credits: 3
+- Description: In-depth examination of quantitative and qualitative research methodologies, data analysis techniques, and ethics in advanced psychological research.
+- Prerequisites: PSY 370 or equivalent
+--- [5] Company: Cendara University | Document: dept_of_psychology_catalog | Section: Cendara University > Undergraduate Courses > PSY 340: Personality Psychology
+- Credits: 3
+- Description: Exploration of classical and contemporary theories of personality, methods of assessment, and research findings.
+- Prerequisites: PSY 101
+- Credits: 4
+- Description:
+
+======================================================================
+QUESTION q0482: What departments are in the School of Arts & Humanities at Cendara University?
+EXPECTED PASSAGES:
+  [P1] (file: faculty_directory.md) The School of Arts & Humanities at Cendara University includes the Department of English and Comparative Literature, Department of History, Department of Philosophy, and Department of Modern Languages.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Cendara University | Document: program_catalog | Section: Cendara University Academic Programs Summary > Schools and Departments > 1. School of Arts & Humanities
+- Department of English and Comparative Literature
+- Department of History
+- Department of Philosophy
+- Department of Modern Languages
+--- [2] Company: Cendara University | Document: faculty_directory | Section: Cendara University Faculty Directory > School of Arts & Humanities > Department of Philosophy
+- Dr. Peter Ji-Won Seo Professor, Ethics and Social Philosophy seopj@cendara.edu
+- Prof. Martina L. Farrow Assistant Professor, Epistemology farrow.martina@cendara.edu
+- Dr. Chandan Nair Associate Professor, Eastern Philosophy nair.chandan@cendara.edu
+--- [3] Company: Cendara University | Document: program_catalog | Section: Cendara University Program Catalog > School of Arts & Humanities > Department of Philosophy
+B.A./M.A. in Philosophy Training in logic, ethics, epistemology, and the history of philosophy.
+--- [4] Company: Cendara University | Document: program_catalog | Section: Cendara University Academic Programs Summary > Degrees Offered
+- Degree: Bachelor of Arts (B.A.) Bachelor of Science (B.Sc.) Bachelor of Engineering (B.Eng.) Bachelor of Business Administration (B.B.A.) Bachelor of Education (B.Ed.) Bachelor of Nursing Science (B.N.S.) Master of Arts (M.A.) Master of Science (M.Sc.) Master of Engineering (M.Eng.) Master of Business Administration (M.B.A.) Doctor of Philosophy (Ph.D.) | Schools/Departments: English, History, Philosophy, Modern Languages, Psychology, Political Science, Sociology Biology, Chemistry, Physics, Mathematics, Computer Science, Economics, Environmental Engineering Mechanical, Electrical, Civil and Environmental Engineering Management, Finance, Marketing, Entrepreneurship Curriculum & Instruction, Special Education Nursing English, History, Modern Languages, Philosophy Biology, Chemistry, Physics, Mathematics, Computer Science, Public Health, Nutrition Mechanical, Electrical, Civil and Environmental Engineering Management, Finance, Marketing English, History, Biology, Physics, Computer Science, Psychology, Education, Business
+--- [5] Company: Cendara University | Document: faculty_directory | Section: Cendara University Faculty Directory > School of Arts & Humanities > Department of English and Comparative Literature
+- Dr. Miriam Valdez Professor & Department Chair valdez.miriam@cendara.edu
+- Prof. Anthony R. Sloane Associate Professor, Renaissance Literature sloane.anthony@cendara.edu
+- Dr. Anisa Ganesha Assistant Professor, Comparative Literature ganesha.anisa@cendara.edu
+- Dr. Corrine Thuy-Bao Senior Lecturer, Media Studies & Linguistics bao.corrine@cendara.edu
+
+======================================================================
+QUESTION q0481: Why might a student choose to use the Wellness & Accessibility Garden at Cendara University?
+EXPECTED PASSAGES:
+  [P1] (file: infrastructure.md) The Wellness & Accessibility Garden near Sterling Academic Library offers sensory gardens with wheelchair-accessible paths, quiet reflection benches, and a mindfulness labyrinth. These features provide a peaceful environment, promoting relaxation, accessibility, and an opportunity to engage in guided walking groups during spring and autumn.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Cendara University | Document: infrastructure | Section: Cendara University Infrastructure Overview > 4. Additional Campus Facilities > c. Wellness & Accessibility Garden
+- Location: Near Sterling Academic Library
+- Highlights:
+  - Sensory garden with wheelchair-accessible paths
+  - Quiet reflection benches
+  - Student-designed mindfulness labyrinth
+  - Regular guided walking groups during spring and autumn
+--- [2] Company: Cendara University | Document: campus_map | Section: Cendara University Campus Map Guide > 6. Key Facilities & Points of Interest
+- Athletic & Recreation Center (ARC)
+  - Location: South Grounds
+  - Features: Indoor pool, basketball courts, cardio/weights, group fitness studios
+- Sylvan Library Rooftop Garden
+  - Location: SLA, 4th Floor
+  - Features: Outdoor study lounge, WiFi, green spaces
+- Fine Arts Amphitheatre
+  - Location: East Promenade, behind LAM
+  - Capacity: 250 seats, open-air
+- Reflection Lake
+  - Location: Central Quad
+  - Features: Walking paths, benches, annual Springfest site
+- Campus Shuttle Stop
+  - Locations: Main Entrance (South Gate), North Crescent, Commerce Circle
+  - Service: On-campus and off-campus routes (M-F, 7am-11pm)
+--- [3] Company: Cendara University | Document: infrastructure | Section: Cendara University Infrastructure Overview > 3. Wellness Centers
+1. Horizon Wellness Pavilion
+  - Location: Lotus Lane, Central Campus
+  - Total Area: 3,800 sq. meters
+  - Core Offerings:
+    - Fitness Gym (cardio, resistance, free weights)
+    - Yoga & Pilates Studios
+    - Meditation Sanctuary
+    - Nutrition and Counseling Services (licensed staff)
+    - Individual and Group Therapy Rooms
+  - Signature Programs:
+    - "Mindful Mornings" guided meditation series (every Tuesday/Thursday)
+    - Annual Wellness Week (February): health screenings, workshops, fitness challenges
+    - Campus Run for Mental Health (April)
+  - Wellness Cafe:
+    - Healthy snacks, smoothies, vegan-friendly options
+  - Registered Dietician Consultations: Tuesday & Friday afternoons
+--- [4] Company: Cendara University | Document: campus_overview | Section: Cendara University Campus Overview > Grounds and Outdoor Spaces
+- Cendara Arboretum (20 acres): Managed collection of native and exotic plants, walking trails, and an outdoor classroom amphitheater.
+- East Lake: Man-made, 3-acre lake with surrounding picnic and study areas.
+- Reflection Garden: Dedicated quiet zone adjacent to Samuelson Library, used for meditation and outdoor study.
+- Bike & Pedestrian Paths: Five miles of interconnected, ADA-accessible trails linking all campus sectors.
+--- [5] Company: Cendara University | Document: infrastructure | Section: Cendara University Infrastructure Overview > 2. Sports Facilities > c. Indoor Sports Arena
+- Location: Sports & Recreation Plaza
+- Features:
+  - Multi-purpose gymnasium (basketball, volleyball, badminton)
+  - Table tennis zone
+  - Fitness bootcamp area
+  - Indoor climbing wall (10m)
+- User Access:
+  - Free for students & staff
+  - Guest passes available for families
+- Additional:
+  - Equipment rental counter (racquets, balls, safety gear)
+
+======================================================================
+QUESTION q0477: What is the history of the Sterling Academic Library at Cendara University?
+EXPECTED PASSAGES:
+  [P1] (file: infrastructure.md) Sterling Academic Library is located at the Main Quad, Central Campus, and was established in 1964. It has a total seating capacity of 640 and holds a collection of 242,000 books, 7,500 physical journals, 12,400 digital journals, and the Cendara Historical Manuscript Collection dating back to the founding of the region.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Cendara University | Document: infrastructure | Section: Cendara University Infrastructure Overview > 1. Libraries
+1. Sterling Academic Library
+  - Location: Main Quad, Central Campus
+  - Established: 1964
+  - Total Seating Capacity: 640
+  - Collection Size:
+    - Books: 242,000
+    - Journals: 7,500 (physical), 12,400 (digital)
+    - Archives: Cendara Historical Manuscript Collection, dating back to the founding of the region
+  - Key Facilities:
+    - 24/7 Reading Room
+    - Digital Media Lab
+    - Special Collections Room
+    - 12 Private Study Pods (reservable online)
+    - Assistive Technology Suites
+  - Services:
+    - Interlibrary Loan Program
+    - Information Literacy Workshops (weekly)
+    - Research Consultation Appointments
+    - Device Lending (laptops, tablets, e-readers)
+  - Contact: library@cendara.edu | 318-555-0194
+2. Law & Social Science Library
+  - Location: East Hall, Law & Social Science Complex
+  - Collection Highlights:
+    - Legal texts, case law databases
+    - Social policy archives
+    - Government records
+  - Facilities:
+    - Moot Court Practice Room
+    - Quiet Study Zones
+    - Group Collaboration Spaces
+  - Featured Services:
+    - Citation Clinics (semesterly)
+    - Legal Research Support Desk
+  - Hours:
+    - Mon-Fri: 8am-9pm
+    - Sat: 10am-6pm
+    - Sun: 12pm-8pm
+--- [2] Company: Cendara University | Document: student_handbook | Section: Cendara University Student Handbook > Important Contacts > Campus Overview
+Cendara University is located in the thriving city of Larkspur, blending urban energy with the serenity of a landscaped, modern campus. Founded in 1927, Cendara is home to over 8,000 undergraduate and graduate students. Our campus includes:
+- Arches Academic Complex: Home to the Faculty of Sciences and lecture halls.
+- Silverleaf Library: Centrally located with extensive study spaces and digital resources.
+- Aspen Residence Hall: A state-of-the-art dormitory for first-year students.
+- Willows Student Center: Hub for student organizations and recreational activities.
+- Cendara Athletics Pavilion: Fitness center, swimming pool, and courts.
+--- [3] Company: Cendara University | Document: infrastructure | Section: Cendara University Infrastructure Overview > 4. Additional Campus Facilities > c. Wellness & Accessibility Garden
+- Location: Near Sterling Academic Library
+- Highlights:
+  - Sensory garden with wheelchair-accessible paths
+  - Quiet reflection benches
+  - Student-designed mindfulness labyrinth
+  - Regular guided walking groups during spring and autumn
+--- [4] Company: Cendara University | Document: student_exchange_program | Section: Cendara University Affiliations & Exchange Programs > 2. Student Exchange Programs > B. Inbound Exchange Opportunities
+Cendara University welcomes over 70 exchange students annually from partner institutions. The following services are provided:
+- Pre-arrival orientation
+- Dedicated exchange student housing in Sterling Residence Hall
+- Academic advising and language support
+- Peer mentorship and local culture introduction
+--- [5] Company: Cendara University | Document: campus_overview | Section: Cendara University Campus Overview > Introduction
+Founded in 1972, Cendara University spans a 180-acre campus nestled on the eastern edge of Windham City. The campus combines modern innovation with a respect for natural landscapes, offering an environment conducive to academic excellence and community engagement.
+
+======================================================================
+QUESTION q0451: How does the B.Sc. in Public Health differ from the M.Sc. in Public Health at Cendara University?
+EXPECTED PASSAGES:
+  [P1] (file: dept_of_Public_Health.md) The B.Sc. program includes core and elective courses aimed at foundational public health knowledge, while the M.Sc. program focuses on advanced topics such as Methods in Population Health Research and Advanced Epidemiology. The M.Sc. program also requires a thesis.
+  [P2] (file: dept_of_Public_Health.md) ### B.Sc. in Public Health 
+#### Core Courses include Introduction to Public Health, Epidemiology I, and Health Promotion and Behavior.
+
+### M.Sc. in Public Health 
+#### Core Graduate Courses include Methods in Population Health Research and Health Informatics. Thesis Research Seminar is also a component.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Cendara University | Document: program_catalog | Section: Cendara University Program Catalog > School of Health Sciences > Department of Public Health
+B.Sc. in Public Health Concentrations: Epidemiology, Health Policy, Community Health
+--- [2] Company: Cendara University | Document: dept_of_public_health | Section: Cendara University > B.Sc. in Public Health > Concentration Courses > Community Health Concentration
+PH 499 - Senior Seminar in Public Health Credits: 3 Prerequisites: Senior standing, completion of core courses Description: Integrative course focusing on analysis and synthesis of public health knowledge. Students complete a significant project or research paper addressing an emerging public health issue.
+--- [3] Company: Cendara University | Document: program_catalog | Section: Cendara University Program Catalog > School of Health Sciences > Department of Public Health
+M.Sc. in Public Health Research in population health, environmental health, health informatics
+--- [4] Company: Cendara University | Document: dept_of_public_health | Section: Cendara University > B.Sc. in Public Health > Elective Courses
+PH 340 - Maternal and Child Health Credits: 3 Prerequisites: PH 101 Description: Explores public health issues affecting women, infants, and children. Emphasis on health disparities, program development, and policy interventions.
+--- [5] Company: Cendara University | Document: dept_of_public_health | Section: Cendara University > M.Sc. in Public Health > Core Graduate Courses
+PH 501 - Methods in Population Health Research Credits: 4 Prerequisites: Undergraduate degree in health sciences or related field Description: Seminar and lab-based exploration of quantitative and qualitative methods for population health research. Focus on research ethics, study design, data collection, and proposal development.
+
+======================================================================
+QUESTION q0465: “When did Cendara University initiate its affiliation with the Royal Institute of Social Sciences?”
+EXPECTED PASSAGES:
+  [P1] (file: student_exchange_program.md) | Partner Institution | Year Initiated |
+|--------------------------------------------|----------------|
+| Royal Institute of Social Sciences | 2017 |
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Cendara University | Document: student_exchange_program | Section: Cendara University Affiliations & Exchange Programs > 1. International University Partnerships > A. Active Affiliations
+- Partner Institution: Humboldt School of Technology | Country: Germany | Type of Collaboration: Student & Faculty Exchange | Year Initi- ated: 2014 | Key Areas: Engineering, Informatics
+- Partner Institution: Royal Institute of Social Sciences | Country: United King- dom | Type of Collaboration: Research Consortium, Joint Seminars | Year Initi- ated: 2017 | Key Areas: Sociology, Public Policy
+- Partner Institution: East Asia University Consortium | Country: Japan, S. Korea | Type of Collaboration: Dual Degree Programs, Summer Schools | Year Initi- ated: 2016 | Key Areas: Language, Business
+- Partner Institution: Pontifica Universidad del Sur | Country: Chile | Type of Collaboration: Short-term Study Abroad, Joint Grants | Year Initi- ated: 2019 | Key Areas: Environmental Science
+- Partner Institution: Université de la Loire | Country: France | Type of Collaboration: Sabbatical Exchange, Workshops | Year Initi- ated: 2013 | Key Areas: Humanities, Linguistics
+- Partner Institution: Victoria State University | Country: Australia | Type of Collaboration: Semester Abroad, Joint Research Funds | Year Initi- ated: 2015 | Key Areas: Marine Biology
+--- [2] Company: Cendara University | Document: university_overview | Section: Founding History & Milestones > Founding
+Cendara University was established in the spring of 1956 by Dr. Franklin M. Avery, an educator and philanthropist with a vision to create a center of learning that combined academic rigor with social responsibility. Initially founded as Cendara College with just 87 students and 12 faculty members, the institution was housed in a restored municipal building on East Willow Avenue.
+--- [3] Company: Cendara University | Document: research_overview | Section: Cendara University Research Overview > Major Research Centers > Cendara Institute for Biomedical Research (CIBR)
+Founded: 1997 Director: Dr. Sven Rahmani Focus Areas: Cancer biology, regenerative medicine, neurodegenerative disease. Affiliations: Cendara University Hospital; national pharmaceutical partners Current Projects: - "Genomic Approaches in Alzheimer's Prevention" (NIH-funded) - Stem Cell Therapy for Type 1 Diabetes - Collaborative Drug Discovery Grants with Lanton Pharmaceuticals
+--- [4] Company: Cendara University | Document: university_overview | Section: Founding History & Milestones > Key Milestones > 1956: Founding & Inaugural Class
+- Cendara College opens its doors to students in August.
+- First academic programs offered in Humanities, Natural Sciences, and Teacher Education.
+--- [5] Company: Cendara University | Document: research_overview | Section: Cendara University Research Overview > Notable Recent Events
+- 2023: Inaugural Cendara Interdisciplinary Research Symposium attracted 400+ participants, including representatives from academia, industry, and government.
+- 2024: Launch of the "Global Health Futures Lecture Series" by CGS, featuring Nobel laureate Dr. Maria Sosa.
+- 2023: "Innovation in Action" Hackathon at CII-teams developed solutions addressing urban heat islands, accessible public transit, and disaster recovery communications.
+
+======================================================================
+QUESTION q0466: “Can you describe the visiting scholars program at Cendara University?”
+EXPECTED PASSAGES:
+  [P1] (file: student_exchange_program.md) The Visiting Scholars Program offers short-term residencies (2–12 months) for faculty and postdoctoral researchers affiliated with partner universities. Recent scholars include:
+
+- Dr. Hanae Sakamoto from East Asia University, Japan (Mar–Aug 2023)
+- Prof. Rohan Nambiar from Victoria State University (Jan–Jun 2024)
+- Dr. Inés Villalobos from Pontifica Universidad del Sur (Aug–Dec 2023)
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Cendara University | Document: student_exchange_program | Section: Cendara University Affiliations & Exchange Programs > 4. Visiting Scholars Program
+The Visiting Scholars Program offers short-term residencies (2-12 months) for faculty and postdoctoral researchers affiliated with partner universities.
+--- [2] Company: Cendara University | Document: student_exchange_program | Section: Cendara University Affiliations & Exchange Programs > 4. Visiting Scholars Program
+- Name: Dr. Hanae Sakamoto | Home Institution: East Asia University, Japan | Field: Linguistics | Duration: Mar- Aug 2023 | Cendara Host Department: Department of Modern Languages
+- Name: Prof. Rohan Nambiar | Home Institution: Victoria State University | Field: Marine Ecology | Duration: Jan- Jun 2024 | Cendara Host Department: School of Environmental Studies
+- Name: Dr. Inés Villalobos | Home Institution: Pontifica Universidad del Sur | Field: Urban Sociology | Duration: Aug- Dec 2023 | Cendara Host Department: Department of Sociology
+2023-2024 Recent Visiting Scholars:
+--- [3] Company: Cendara University | Document: student_exchange_program | Section: Cendara University Affiliations & Exchange Programs > 2. Student Exchange Programs > B. Inbound Exchange Opportunities
+Cendara University welcomes over 70 exchange students annually from partner institutions. The following services are provided:
+- Pre-arrival orientation
+- Dedicated exchange student housing in Sterling Residence Hall
+- Academic advising and language support
+- Peer mentorship and local culture introduction
+--- [4] Company: Cendara University | Document: student_exchange_program | Section: Cendara University Affiliations & Exchange Programs > 2. Student Exchange Programs > A. Outbound Exchange Programs > Summer Programs
+- East Asia Cultural Immersion (Seoul, Tokyo): 6-week program featuring language courses, company visits, and cultural excursions.
+- Pontifica Universidad del Sur (Santiago): 4-week Sustainability and Community Action project.
+--- [5] Company: Cendara University | Document: program_catalog | Section: Cendara University Academic Programs Summary > Specialized Programs
+- Honors College: Interdisciplinary honors curriculum for high-achieving undergraduates across all schools.
+- Sustainable Technology Initiative: Focused track within Engineering on renewable energy and sustainable infrastructure.
+- International Business Concentration: Specialized track within B.B.A. and M.B.A. integrating global business studies.
+- Undergraduate Research Scholars Program: Mentoring and research funding for undergraduates in STEM fields.
+- Global Education Exchange: Semester-abroad and dual-degree programs with partner institutions in Europe and Asia.
+- Teacher Residency Program: A year-long mentored teaching placement for M.Ed. students in area schools.
+- Health Informatics Certification: Post-baccalaureate certificate offered through Health Sciences.
+- Environmental Policy Minor: Interdisciplinary minor drawing on Environmental Engineering, Political Science, and Economics.
+
+======================================================================
+QUESTION q0473: How can I contact the Department of Computer Science at Cendara University?
+EXPECTED PASSAGES:
+  [P1] (file: dept_of_Computer_Science_Catalog.md) For more information about courses or degree requirements, please contact:
+Department of Computer Science 
+Cendara University 
+Email: cs-advising@cendara.edu 
+Phone: +1 (845) 555-7812
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Cendara University | Document: dept_of_computer_science_catalog | Section: Contact > Department of Computer Science
+Cendara University Email: cs-advising@cendara.edu Phone: +1 (845) 555-7812
+--- [2] Company: Cendara University | Document: student_handbook | Section: Cendara University Student Handbook > Important Contacts > Technology Support
+- IT Help Desk: helpdesk@cendara.edu, (473) 555-0197
+- Services:
+  - Free campus Wi-Fi (use login: studentID@cendara.edu)
+  - Computer labs in Academic Complex and Library
+  - Software downloads (Microsoft 365, Matlab, Adobe Creative Suite)
+  - 24/7 emergency tech support
+--- [3] Company: Cendara University | Document: faculty_directory | Section: Cendara University Faculty Directory > School of Engineering & Technology > Department of Computer Science
+- Dr. Uma Raghavan Professor & Department Chair, Machine Learning raghavan.uma@cendara.edu
+- Dr. Isaac Wong Associate Professor, Cybersecurity wong.isaac@cendara.edu
+- Prof. Elena Y. Orlov Assistant Professor, Software Engineering orlov.elena@cendara.edu
+- Dr. Mark O'Brien Senior Lecturer, Computer Systems obrien.mark@cendara.edu
+--- [4] Company: Cendara University | Document: program_catalog | Section: Cendara University Program Catalog > School of Engineering & Technology > Department of Computer Science
+B.Sc. in Computer Science Tracks: Software Engineering, Artificial Intelligence, Cybersecurity
+--- [5] Company: Cendara University | Document: contact_information | Section: Cendara University Contact Information > Key Departments
+- Department: Office of Admissions | Phone: (781) 555-1010 | Email Office Location: admissions@cendara.edu Walters Hall, Room 120 | Office Hours: Mon-Fri, 8:30am- 5:00pm
+- Department: Registrar's Office | Phone: (781) 555-1020 | Email Office Location: registrar@cendara.eduHayden Building, 1st Floor | Office Hours: Mon-Fri, 9:00am- 4:30pm
+- Department: Student Financial Services | Phone: (781) 555-1030 | Email Office Location: sfs@cendara.edu Sterling Center, Room 210 helpdesk@cendara.eduTech | Office Hours: Mon-Fri, 8:00am- 4:00pm Mon-Fri,
+- Department: IT Help Desk | Phone: (781) 555-1070 | Email Office Location: Commons, Lower Level student.affairs@cendara.edu Beckett Hall, Suite 200 | Office Hours: 8:00am- 6:00pm Mon-Fri, 9:00am-
+- Department: Office of Student Affairs | Phone: (781) 555-1040 | Email Office Location:  | Office Hours: 5:00pm
+
+======================================================================
+QUESTION q0456: Why might Cendara University emphasize diversity and inclusion?
+EXPECTED PASSAGES:
+  [P1] (file: employee_handbook.md) Diversity is integral to our academic mission.
+  [P2] (file: employee_handbook.md) The Mosaic Initiative advances equity for underrepresented groups in faculty and student recruitment.
+  [P3] (file: employee_handbook.md) Monthly “Voices Forum” discussions and annual Diversity Symposium.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Cendara University | Document: diversity_and_inclusion | Section: Cendara University Diversity and Inclusion Statement > Message from the President
+"At Cendara University, diversity and inclusion are not supplementarythey are central to our mission. We celebrate the vibrancy that difference brings and hold ourselves accountable for creating the conditions in which every student, faculty member, and staff colleague may flourish. Our progress is ongoing, and our commitment, unwavering."
+--- [2] Company: Cendara University | Document: diversity_and_inclusion | Section: Cendara University Diversity and Inclusion Statement > Commitment to Equity
+From its inception, Cendara University has viewed diversity as integral to academic excellence and institutional vitality. The adoption of the Inclusivity Pact in 1985 solidified our role as a leader among regional universities in fostering equity. The Pact mandates ongoing evaluation and action in the following areas:
+- Equitable recruitment, retention, and advancement of students, faculty, and staff from underrepresented groups.
+- Active identification and removal of institutional barriers.
+- Comprehensive support systems to enable personal and academic achievement for all.
+- Transparent and inclusive policy development that reflects a range of perspectives.
+--- [3] Company: Cendara University | Document: diversity_and_inclusion | Section: Cendara University Diversity and Inclusion Statement > Commitment to Equity
+Cendara University is steadfast in its dedication to nurturing an academic community where equity, access, and belonging are woven into the fabric of campus life. Our commitment goes beyond compliance; it is an enduring pledge to champion fairness, confront barriers to opportunity, and assure that every community member is empowered to thrive.
+--- [4] Company: Cendara University | Document: diversity_and_inclusion | Section: Cendara University Diversity and Inclusion Statement > Inclusive Campus Culture Initiatives
+Cendara University believes that true inclusion is a collective endeavor requiring intention, creativity, and accountability. Our comprehensive strategy includes:
+--- [5] Company: Cendara University | Document: student_handbook | Section: Cendara University Student Handbook > Important Contacts > Diversity & Inclusion
+Cendara University is committed to building a welcoming and equitable community. The Office of Diversity, Equity, & Inclusion (ODEI) leads campus-wide efforts in:
+- Bias incident reporting and response
+- Support for affinity groups (LGBTQ+, cultural groups, firstgeneration students)
+- Workshops on cultural competence and allyship
+- Scholarships and mentoring for underrepresented students
+
+======================================================================
+QUESTION q0460: How does the focus of PSY 312: Biological Bases of Behavior differ from PSY 340: Personality Psychology?
+EXPECTED PASSAGES:
+  [P1] (file: dept_of_Psychology_Catalog.md) PSY 312: Biological Bases of Behavior focuses on the neural and hormonal foundations of behavior, sensation, and motivation, emphasizing the connections between biological mechanisms and psychological processes. In contrast, PSY 340: Personality Psychology explores classical and contemporary theories of personality, methods of assessment, and research findings. While PSY 312 deals more with biological aspects, PSY 340 concentrates on theoretical and assessment aspects of personality.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Cendara University | Document: dept_of_psychology_catalog | Section: Cendara University > Undergraduate Courses > PSY 312: Biological Bases of Behavior
+- Credits: 3
+- Description: Study of the neural and hormonal foundations of behavior, sensation, and motivation. Emphasizes connections between biological mechanisms and psychological processes.
+- Prerequisites: PSY 101, PSY 110
+--- [2] Company: Cendara University | Document: dept_of_psychology_catalog | Section: Cendara University > Undergraduate Courses > PSY 340: Personality Psychology
+- Credits: 3
+- Description: Exploration of classical and contemporary theories of personality, methods of assessment, and research findings.
+- Prerequisites: PSY 101
+- Credits: 4
+- Description:
+--- [3] Company: Cendara University | Document: dept_of_psychology_catalog | Section: Cendara University > Undergraduate Courses > PSY 230: Social Psychology
+- Credits: 3
+- Description: Investigation of how social factors influence individual behavior. Major topics include aggression, conformity, group dynamics, attitudes, stereotypes, and prejudice.
+- Prerequisites: PSY 101
+- Credits: 3
+- Description:
+--- [4] Company: Cendara University | Document: dept_of_psychology_catalog | Section: Cendara University > Graduate Courses > PSY 540: Psychological Assessment
+- Credits: 4
+- Description: Principles and practices of assessment in clinical psychology, including intelligence, personality, and neuropsychological testing.
+- Prerequisites: PSY 340, PSY 320
+--- [5] Company: Cendara University | Document: dept_of_psychology_catalog | Section: Cendara University > Graduate Courses > PSY 532: Psychopathology
+- Credits: 3
+- Description: Advanced exploration of psychological disorders, diagnostic criteria, underlying mechanisms, and recent research trends.
+- Prerequisites: PSY 250, PSY 320
+
+======================================================================
+QUESTION q0471: What topics does BIOL 501 cover in its curriculum?
+EXPECTED PASSAGES:
+  [P1] (file: dept_of_Biology_Catalog.md) BIOL 501 offers an in-depth analysis of genetic mechanisms at the molecular level, including gene regulation, epigenetics, genomics, and CRISPR technologies with lab work on genome editing techniques.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Cendara University | Document: dept_of_biology_catalog | Section: Cendara University > Graduate Courses (M.Sc./Ph.D. in Biology) > BIOL 501 — Advanced Molecular Genetics
+- Description: In-depth analysis of genetic mechanisms at the molecular level. Topics include gene regulation, epigenetics, genomics, and CRISPR technologies. Lab includes genome editing techniques.
+- Prerequisites: Undergraduate degree in Biology or consent of instructor
+- Credit Hours: 4
+--- [2] Company: Cendara University | Document: dept_of_biology_catalog | Section: Cendara University > Graduate Courses (M.Sc./Ph.D. in Biology) > BIOL 621 — Genomics and Proteomics
+- Description: Analysis of whole-genome data and protein expression profiles. Emphasis on next-generation sequencing, bioinformatics, and mass spectrometry.
+- Prerequisites: BIOL 501 or instructor consent
+- Credit Hours: 3
+--- [3] Company: Cendara University | Document: dept_of_biology_catalog | Section: Cendara University > Undergraduate Courses (B.Sc. in Biology) > BIOL 121 — Introduction to Molecular Biology
+- Description: Covers the structure and function of biomolecules, DNA replication, gene expression, and genetic technologies. Laboratory work includes DNA extraction and electrophoresis.
+- Prerequisites: BIOL 101
+- Credit Hours:
+  - 4
+--- [4] Company: Cendara University | Document: dept_of_biology_catalog | Section: Cendara University > Graduate Courses (M.Sc./Ph.D. in Biology) > BIOL 512 — Cell Structure and Function
+- Description: Advanced study of cellular architecture, signal transduction, and microscopy methods. Investigates cell dynamics using live-cell imaging and flow cytometry.
+- Prerequisites: BIOL 311 or equivalent
+- Credit Hours: 4
+--- [5] Company: Cendara University | Document: dept_of_biology_catalog | Section: Cendara University > Undergraduate Courses (B.Sc. in Biology) > BIOL 201 — Botany: Plant Life and Processes
+- Description: Examination of plant anatomy, physiology, and evolution. Study of plant responses to the environment, photosynthesis, and biodiversity in terrestrial ecosystems.
+- Prerequisites: BIOL 101
+- Credit Hours:
+  - 3
+
+======================================================================
+QUESTION q0449: What departments have 24/7 availability at Cendara University?
+EXPECTED PASSAGES:
+  [P1] (file: contact_information.md) | Campus Security | (781) 555-1120 | security@cendara.edu | Security Pavilion, South Quad | 24/7 |
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Cendara University | Document: campus_map | Section: Cendara University Campus Map Guide > 8. Campus Safety Resources
+- 24/7 Campus Security Office: Located in the Walker Administration Building, Suite 105.
+- Escort Service: Available 6pm-2am daily. Call (732) 555-4488.
+- Automated External Defibrillators (AEDs): Located in all major buildings, clearly marked.
+--- [2] Company: Cendara University | Document: infrastructure | Section: Cendara University Infrastructure Overview > 5. Infrastructure Maintenance and Access
+- Maintenance Headquarters:
+  - Facilities Office, Carlow Street
+  - 24/7 emergency maintenance response line: 318-555-0452
+- Accessibility:
+  - All major facilities are ADA-compliant
+  - Mobility van service for students with physical impairments
+  - Maps and virtual tours available at: www.cendara.edu/infrastructure
+--- [3] Company: Cendara University | Document: contact_information | Section: Cendara University Contact Information > Key Departments
+- Department: Career Services | Phone: (781) 555-1100 | Email: careers@cendara.edu | Office Location: Oliver Center, Room 105 | Office Hours: Mon-Fri, 8:30am- 5:00pm
+- Department: Disability Services | Phone: (781) 555-1085 | Email: disability.services@cendara.edu | Office Location: Marcus Hall, Room 117 | Office Hours: Mon-Fri, 9:00am- 4:30pm
+- Department: Library Reference Desk | Phone: (781) 555-1111 | Email: library@cendara.edu | Office Location: Whitaker Library, Ground Floor | Office Hours: Mon-Sun, 8:00am- 10:00pm
+- Department: Campus Security | Phone: (781) 555-1120 | Email: security@cendara.edu | Office Location: Security Pavilion, South Quad | Office Hours: 24/7
+--- [4] Company: Cendara University | Document: student_handbook | Section: Cendara University Student Handbook > Important Contacts > Technology Support
+- IT Help Desk: helpdesk@cendara.edu, (473) 555-0197
+- Services:
+  - Free campus Wi-Fi (use login: studentID@cendara.edu)
+  - Computer labs in Academic Complex and Library
+  - Software downloads (Microsoft 365, Matlab, Adobe Creative Suite)
+  - 24/7 emergency tech support
+--- [5] Company: Cendara University | Document: infrastructure | Section: Cendara University Infrastructure Overview > 1. Libraries
+1. Sterling Academic Library
+  - Location: Main Quad, Central Campus
+  - Established: 1964
+  - Total Seating Capacity: 640
+  - Collection Size:
+    - Books: 242,000
+    - Journals: 7,500 (physical), 12,400 (digital)
+    - Archives: Cendara Historical Manuscript Collection, dating back to the founding of the region
+  - Key Facilities:
+    - 24/7 Reading Room
+    - Digital Media Lab
+    - Special Collections Room
+    - 12 Private Study Pods (reservable online)
+    - Assistive Technology Suites
+  - Services:
+    - Interlibrary Loan Program
+    - Information Literacy Workshops (weekly)
+    - Research Consultation Appointments
+    - Device Lending (laptops, tablets, e-readers)
+  - Contact: library@cendara.edu | 318-555-0194
+2. Law & Social Science Library
+  - Location: East Hall, Law & Social Science Complex
+  - Collection Highlights:
+    - Legal texts, case law databases
+    - Social policy archives
+    - Government records
+  - Facilities:
+    - Moot Court Practice Room
+    - Quiet Study Zones
+    - Group Collaboration Spaces
+  - Featured Services:
+    - Citation Clinics (semesterly)
+    - Legal Research Support Desk
+  - Hours:
+    - Mon-Fri: 8am-9pm
+    - Sat: 10am-6pm
+    - Sun: 12pm-8pm
+
+======================================================================
+QUESTION q0462: “How does Cendara University’s exchange program with Humboldt School of Technology differ from its program with Victoria State University?”
+EXPECTED PASSAGES:
+  [P1] (file: student_exchange_program.md) | Partner Institution | Type of Collaboration |
+|---------------------|-----------------------|
+| Humboldt School | Student & Faculty Exchange |
+| Victoria State | Semester Abroad, Joint Research Funds |
+
+Cendara has an exchange focused on engineering at Humboldt and a semester abroad with marine biology at Victoria State.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Cendara University | Document: student_exchange_program | Section: Cendara University Affiliations & Exchange Programs > 2. Student Exchange Programs > A. Outbound Exchange Programs > Semester & Year-Long Exchanges
+- Eligibility: Fully enrolled undergraduate or graduate students, minimum GPA 3.0, language proficiency as required by host.
+- Destinations (2024/25 academic year):
+  - Humboldt School of Technology, Berlin (Engineering)
+  - Royal Institute of Social Sciences, London (Political Science & Sociology)
+  - Université de la Loire, Tours (French Studies, Philosophy)
+  - Victoria State University, Melbourne (Environmental Sciences, Marine Biology)
+--- [2] Company: Cendara University | Document: student_exchange_program | Section: Cendara University Affiliations & Exchange Programs > 1. International University Partnerships > A. Active Affiliations
+- Partner Institution: Humboldt School of Technology | Country: Germany | Type of Collaboration: Student & Faculty Exchange | Year Initi- ated: 2014 | Key Areas: Engineering, Informatics
+- Partner Institution: Royal Institute of Social Sciences | Country: United King- dom | Type of Collaboration: Research Consortium, Joint Seminars | Year Initi- ated: 2017 | Key Areas: Sociology, Public Policy
+- Partner Institution: East Asia University Consortium | Country: Japan, S. Korea | Type of Collaboration: Dual Degree Programs, Summer Schools | Year Initi- ated: 2016 | Key Areas: Language, Business
+- Partner Institution: Pontifica Universidad del Sur | Country: Chile | Type of Collaboration: Short-term Study Abroad, Joint Grants | Year Initi- ated: 2019 | Key Areas: Environmental Science
+- Partner Institution: Université de la Loire | Country: France | Type of Collaboration: Sabbatical Exchange, Workshops | Year Initi- ated: 2013 | Key Areas: Humanities, Linguistics
+- Partner Institution: Victoria State University | Country: Australia | Type of Collaboration: Semester Abroad, Joint Research Funds | Year Initi- ated: 2015 | Key Areas: Marine Biology
+--- [3] Company: Cendara University | Document: student_exchange_program | Section: Cendara University Affiliations & Exchange Programs > 3. Faculty & Researcher Exchange
+Faculty and research staff at Cendara University have access to:
+- Sabbatical Placement: Up to 2 semesters at Université de la Loire (Humanities Faculty) or Humboldt School of Technology (STEM departments).
+- Research Collaboration Grants: Joint funding with partner institutions for bi-annual themed workshops and collaborative research, e.g., the Royal Institute of Social Sciences' annual Urban Studies Colloquium.
+- Teaching Fellowships: Visiting faculty positions at East Asia University Consortium with curriculum development roles and teaching assignments.
+--- [4] Company: Cendara University | Document: student_exchange_program | Section: Cendara University Affiliations & Exchange Programs > 4. Visiting Scholars Program
+- Name: Dr. Hanae Sakamoto | Home Institution: East Asia University, Japan | Field: Linguistics | Duration: Mar- Aug 2023 | Cendara Host Department: Department of Modern Languages
+- Name: Prof. Rohan Nambiar | Home Institution: Victoria State University | Field: Marine Ecology | Duration: Jan- Jun 2024 | Cendara Host Department: School of Environmental Studies
+- Name: Dr. Inés Villalobos | Home Institution: Pontifica Universidad del Sur | Field: Urban Sociology | Duration: Aug- Dec 2023 | Cendara Host Department: Department of Sociology
+2023-2024 Recent Visiting Scholars:
+--- [5] Company: Cendara University | Document: student_exchange_program | Section: Cendara University Affiliations & Exchange Programs > 4. Visiting Scholars Program
+The Visiting Scholars Program offers short-term residencies (2-12 months) for faculty and postdoctoral researchers affiliated with partner universities.
+
+======================================================================
+QUESTION q0468: How does BIOL 115 differ from BIOL 318?
+EXPECTED PASSAGES:
+  [P1] (file: dept_of_Biology_Catalog.md) BIOL 115 focuses on marine ecosystems, organismal diversity, ecological interactions, and adaptation with fieldwork in coastal environments.
+  [P2] (file: dept_of_Biology_Catalog.md) BIOL 318 is an immersive field-based course covering marine organisms, habitats, and ecological monitoring techniques, including a week-long research trip to the Gulf of Cendara.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Cendara University | Document: dept_of_biology_catalog | Section: Cendara University > Undergraduate Courses (B.Sc. in Biology) > BIOL 115 — Marine Diversity and Ecology
+- Description: A comprehensive exploration of marine ecosystems, focusing on organismal diversity, ecological interactions, and adaptation. Includes fieldwork in coastal environments and laboratory identification.
+- Prerequisites: BIOL 101
+- Credit Hours:
+  - 3
+--- [2] Company: Cendara University | Document: dept_of_biology_catalog | Section: Cendara University > Undergraduate Courses (B.Sc. in Biology) > BIOL 318 — Marine Biology Field Studies
+- Description: An immersive field-based course covering marine organisms, habitats, and ecological monitoring techniques. Includes a week-long research trip to the Gulf of Cendara.
+- Prerequisites: BIOL 115 BIOL 235
+- Credit Hours:
+  - 3
+--- [3] Company: Cendara University | Document: dept_of_biology_catalog | Section: Cendara University > Undergraduate Courses (B.Sc. in Biology) > BIOL 311 — Cell Biology
+- Description: Structure and function of eukaryotic cells, including membranes, organelles, and cytoskeleton. Explores cell communication, cycle regulation, and apoptosis with hands-on microscope work.
+- Prerequisites: BIOL 121 CHEM 110
+- Credit Hours: 4
+--- [4] Company: Cendara University | Document: dept_of_biology_catalog | Section: Cendara University > Concentration and Specialization Tracks > Marine Biology (B.Sc./Graduate)
+- Central courses: BIOL 115, BIOL 318, BIOL 558
+--- [5] Company: Cendara University | Document: dept_of_biology_catalog | Section: Cendara University > Undergraduate Courses (B.Sc. in Biology) > BIOL 350 — Evolutionary Biology
+- Description: Explores the mechanisms of evolution, natural selection, population genetics, and speciation. Integrates case studies and evolutionary analysis across major taxa.
+- Prerequisites: BIOL 221 BIOL 235
+- Credit Hours: 3
+
+======================================================================
+QUESTION q0450: What is the structure for the B.Sc. in Public Health program at Cendara University?
+EXPECTED PASSAGES:
+  [P1] (file: dept_of_Public_Health.md) The B.Sc. in Public Health program includes core required courses such as Introduction to Public Health, Global Health Perspectives, and Health Policy and Management, among others. Elective courses and concentration options in areas like Epidemiology and Health Policy are also available.
+  [P2] (file: dept_of_Public_Health.md) ### Core Required Courses 
+#### PH 101 – Introduction to Public Health 
+#### PH 110 – Global Health Perspectives 
+#### PH 120 – Health Policy and Management 
+#### PH 201 – Epidemiology I 
+#### PH 215 – Biostatistics 
+#### PH 230 – Environmental Health Science 
+#### PH 260 – Health Promotion and Behavior 
+#### PH 350 – Practicum in Public Health
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Cendara University | Document: program_catalog | Section: Cendara University Program Catalog > School of Health Sciences > Department of Public Health
+B.Sc. in Public Health Concentrations: Epidemiology, Health Policy, Community Health
+--- [2] Company: Cendara University | Document: dept_of_public_health | Section: Cendara University > B.Sc. in Public Health > Core Required Courses
+PH 120 - Health Policy and Management Credits: 4 Prerequisites: PH 101 Description: Analysis of policy-making processes, organizational structure of healthcare systems, and principles of management in public health settings. Students will evaluate the effectiveness of local, national, and global health policies.
+--- [3] Company: Cendara University | Document: dept_of_nursing_catalog | Section: Cendara University > Department of Nursing > B.N.S. in Nursing — Course Catalog
+The Bachelor of Nursing Science (B.N.S.) program at Cendara University is designed to prepare students for registered nurse licensure and to excel in modern clinical environments. The curriculum blends rigorous academic coursework with hands-on experience in partner hospitals.
+--- [4] Company: Cendara University | Document: dept_of_public_health | Section: Cendara University > B.Sc. in Public Health > Concentration Courses > Community Health Concentration
+PH 499 - Senior Seminar in Public Health Credits: 3 Prerequisites: Senior standing, completion of core courses Description: Integrative course focusing on analysis and synthesis of public health knowledge. Students complete a significant project or research paper addressing an emerging public health issue.
+--- [5] Company: Cendara University | Document: dept_of_public_health | Section: Cendara University > B.Sc. in Public Health > Concentration Courses > Community Health Concentration
+- PH 430 - Program Planning and Evaluation (Credits: 3)
+Prerequisites: PH 260 Introduction to designing, implementing, and evaluating public health programs within communities.
+
+======================================================================
+QUESTION q0453: What are some topics covered in the core graduate courses for the M.Sc. in Public Health?
+EXPECTED PASSAGES:
+  [P1] (file: dept_of_Public_Health.md) Core graduate courses include Methods in Population Health Research, Advanced Epidemiology, and Health Informatics. Topics cover quantitative and qualitative methods, epidemiologic theory, and health information systems.
+  [P2] (file: dept_of_Public_Health.md) #### PH 501 – Methods in Population Health Research 
+#### PH 510 – Advanced Epidemiology 
+#### PH 520 – Health Informatics
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Cendara University | Document: dept_of_public_health | Section: Cendara University > B.Sc. in Public Health > Core Required Courses
+PH 101 - Introduction to Public Health Credits: 3 Prerequisites: None Description: A foundational survey of public health principles, history, and the role of public health in society. Topics include epidemiological methods, health systems, disease prevention, and community engagement.
+--- [2] Company: Cendara University | Document: dept_of_public_health | Section: Cendara University > M.Sc. in Public Health > Core Graduate Courses
+PH 501 - Methods in Population Health Research Credits: 4 Prerequisites: Undergraduate degree in health sciences or related field Description: Seminar and lab-based exploration of quantitative and qualitative methods for population health research. Focus on research ethics, study design, data collection, and proposal development.
+--- [3] Company: Cendara University | Document: dept_of_public_health | Section: Cendara University > M.Sc. in Public Health > Core Graduate Courses > Capstone
+PH 550 - Leadership and Ethics in Public Health Credits: 3 Prerequisites: None Description: Focuses on leadership principles, ethical issues in health, and professional conduct. Includes discussions of current dilemmas and leadership case studies.
+--- [4] Company: Cendara University | Document: dept_of_public_health | Section: Cendara University > B.Sc. in Public Health > Concentration Courses > Community Health Concentration
+PH 499 - Senior Seminar in Public Health Credits: 3 Prerequisites: Senior standing, completion of core courses Description: Integrative course focusing on analysis and synthesis of public health knowledge. Students complete a significant project or research paper addressing an emerging public health issue.
+--- [5] Company: Cendara University | Document: dept_of_public_health | Section: Cendara University > B.Sc. in Public Health > Elective Courses
+PH 340 - Maternal and Child Health Credits: 3 Prerequisites: PH 101 Description: Explores public health issues affecting women, infants, and children. Emphasis on health disparities, program development, and policy interventions.
+
+======================================================================
+QUESTION q0458: What courses does Cendara University offer in its Psychology Department for undergraduates?
+EXPECTED PASSAGES:
+  [P1] (file: dept_of_Psychology_Catalog.md) Cendara University’s Department of Psychology offers several undergraduate courses, including PSY 101: Introduction to Psychology, PSY 110: Research Methods in Psychology, PSY 211: Developmental Psychology, PSY 218: Introduction to Cognitive Psychology, PSY 230: Social Psychology, PSY 250: Abnormal Psychology, PSY 312: Biological Bases of Behavior, PSY 320: Introduction to Clinical Psychology, PSY 340: Personality Psychology, PSY 370: Psychological Statistics, and PSY 399: Independent Study in Psychology.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Cendara University | Document: dept_of_psychology_catalog | Section: Cendara University
+Department of Psychology Course Catalog 2024-2025
+--- [2] Company: Cendara University | Document: program_catalog | Section: Cendara University Academic Programs Summary > Degrees Offered
+- Degree: Bachelor of Arts (B.A.) Bachelor of Science (B.Sc.) Bachelor of Engineering (B.Eng.) Bachelor of Business Administration (B.B.A.) Bachelor of Education (B.Ed.) Bachelor of Nursing Science (B.N.S.) Master of Arts (M.A.) Master of Science (M.Sc.) Master of Engineering (M.Eng.) Master of Business Administration (M.B.A.) Doctor of Philosophy (Ph.D.) | Schools/Departments: English, History, Philosophy, Modern Languages, Psychology, Political Science, Sociology Biology, Chemistry, Physics, Mathematics, Computer Science, Economics, Environmental Engineering Mechanical, Electrical, Civil and Environmental Engineering Management, Finance, Marketing, Entrepreneurship Curriculum & Instruction, Special Education Nursing English, History, Modern Languages, Philosophy Biology, Chemistry, Physics, Mathematics, Computer Science, Public Health, Nutrition Mechanical, Electrical, Civil and Environmental Engineering Management, Finance, Marketing English, History, Biology, Physics, Computer Science, Psychology, Education, Business
+--- [3] Company: Cendara University | Document: dept_of_psychology_catalog | Section: Cendara University > Undergraduate Courses > PSY 101: Introduction to Psychology
+- Credits: 3
+- Description: An overview of the major theories, foundational concepts, and methods in psychology. Topics include perception, learning, motivation, development, and social behavior. Designed for students with no prior background in psychology.
+- Prerequisites: None
+--- [4] Company: Cendara University | Document: dept_of_philosophy_catalog | Section: Cendara University > Overview
+The Department of Philosophy at Cendara University offers a rich curriculum for B.A. and M.A. students, emphasizing rigorous analysis in logic, ethics, epistemology, and the history of philosophy. Our program is designed to prepare students for graduate study, teaching, or careers requiring critical thought, communication, and ethical reasoning.
+--- [5] Company: Cendara University | Document: program_catalog | Section: Cendara University Program Catalog > School of Engineering & Technology > Department of Electrical Engineering
+School of Social Sciences Department of Psychology
+B.A./M.Sc./Ph.D. in Psychology Areas of study: Clinical, Developmental, Cognitive, Social Psychology
+
+======================================================================
+QUESTION q0461: What prerequisites are required for PSY 550: Interventions in Clinical Psychology, and why might they be necessary?
+EXPECTED PASSAGES:
+  [P1] (file: dept_of_Psychology_Catalog.md) PSY 550: Interventions in Clinical Psychology requires the prerequisites PSY 532: Psychopathology and PSY 540: Psychological Assessment. These prerequisites are necessary because they provide foundational knowledge of psychological disorders and assessment practices, which are critical for understanding and applying psychotherapeutic interventions effectively in clinical settings.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Cendara University | Document: dept_of_psychology_catalog | Section: Cendara University > Graduate Courses > PSY 550: Interventions in Clinical Psychology
+- Credits: 3
+- Description: Comprehensive overview of psychotherapeutic interventions, including cognitive-behavioral, psychodynamic, and humanistic approaches. Integrates case studies and supervised practice.
+- Prerequisites: PSY 532, PSY 540
+- Credits: 2
+- Description:
+--- [2] Company: Cendara University | Document: dept_of_psychology_catalog | Section: Cendara University > Undergraduate Courses > PSY 320: Introduction to Clinical Psychology
+- Credits: 3
+- Description: Survey of the principles and practices of clinical assessment, diagnosis, and treatment of mental health conditions. Emphasis on evidence-based approaches.
+- Prerequisites: PSY 250
+--- [3] Company: Cendara University | Document: dept_of_psychology_catalog | Section: Cendara University > Doctoral-Level Courses > PSY 610: Statistical Modeling for Psychologists
+- Credits: 3
+- Description: Intensive training in advanced statistical techniques including multilevel modeling, structural equation modeling, and Bayesian estimation.
+- Prerequisites: PSY 500
+--- [4] Company: Cendara University | Document: dept_of_psychology_catalog | Section: Cendara University > Graduate Courses > PSY 580: Teaching of Psychology
+Preparation for teaching undergraduate psychology, covering course planning, assessment, and student engagement strategies. Required for teaching assistants.
+- Prerequisites: Graduate standing in Psychology
+--- [5] Company: Cendara University | Document: dept_of_psychology_catalog | Section: Cendara University > Graduate Courses > PSY 500: Advanced Research Methods
+- Credits: 3
+- Description: In-depth examination of quantitative and qualitative research methodologies, data analysis techniques, and ethics in advanced psychological research.
+- Prerequisites: PSY 370 or equivalent
+
+======================================================================
+QUESTION q0474: Why might a student choose the Artificial Intelligence track in the undergraduate program?
+EXPECTED PASSAGES:
+  [P1] (file: dept_of_Computer_Science_Catalog.md) The Artificial Intelligence track offers courses such as CS355: Artificial Intelligence Foundations and electives like CS441: Machine Learning, providing students with a strong foundation in AI and machine learning.
+  [P2] (file: dept_of_Computer_Science_Catalog.md) These courses cover key topics such as search algorithms, knowledge representation, reasoning, and machine learning basics, appealing to those interested in pursuing careers in AI.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Cendara University | Document: dept_of_computer_science_catalog | Section: Cendara University > Graduate Program — M.Sc./Ph.D. in Computer Science > Core Graduate Courses > CS538: Artificial Intelligence Seminar
+- Description: Weekly seminar series featuring research topics in AI, including robotics, natural language processing, computer vision, and ethics in intelligent systems.
+- Prerequisites: Enrolled in M.Sc./Ph.D. or instructor approval
+- Credit Hours: 1
+--- [2] Company: Cendara University | Document: dept_of_computer_science_catalog | Section: Cendara University > Department of Computer Science > Course Catalog 2024–2025
+Undergraduate Program - B.Sc. in Computer Science Tracks Offered
+- Software Engineering
+- Artificial Intelligence
+- Cybersecurity
+--- [3] Company: Cendara University | Document: dept_of_computer_science_catalog | Section: Cendara University > Department of Computer Science > Electives by Track > Artificial Intelligence
+- CS441: Machine Learning
+- CS445: Natural Language Processing
+--- [4] Company: Cendara University | Document: dept_of_philosophy_catalog | Section: Cendara University > Course Listings > PHIL 325: Ethics of Technology
+- Credits: 3
+- Prerequisites: PHIL 210 or junior standing
+- Description: Explores ethical issues surrounding current and emerging technologies, such as artificial intelligence, privacy, and biotechnology. Students engage in critical discussion and policy analysis.
+--- [5] Company: Cendara University | Document: dept_of_computer_science_catalog | Section: Cendara University > Department of Computer Science > Course Listings > CS355: Artificial Intelligence Foundations
+- Description: Introduction to AI, including search algorithms, knowledge representation, reasoning, machine learning basics, and ethical issues in AI.
+- Prerequisites: CS130
+- Credit Hours: 3
+
+======================================================================
+QUESTION q0479: How does the Law & Social Science Library differ from the Science & Engineering Resource Center?
+EXPECTED PASSAGES:
+  [P1] (file: infrastructure.md) The Law & Social Science Library is located in the East Hall, focusing on legal texts, case law databases, and social policy archives, with facilities like a Moot Court Practice Room. The Science & Engineering Resource Center on Innovation Drive offers technical manuals, STEM research journals, a Computer Modeling Lab, and MakerSpace access.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Cendara University | Document: infrastructure | Section: Cendara University Infrastructure Overview > 1. Libraries > c. Science & Engineering Resource Center
+- Location: Innovation Drive, North Campus
+- Resources:
+  - Technical manuals
+  - Research journals (STEM)
+  - 3D printing guides
+- Facility Features:
+  - Computer Modeling Lab
+  - Patent and Standards Archive
+  - Project Meeting Rooms (8 total)
+- Special Initiatives:
+  - MakerSpace access for registered students
+  - Weekly Tech Demo Series
+- Contact: sciencelibrary@cendara.edu
+--- [2] Company: Cendara University | Document: campus_map | Section: Cendara University Campus Map Guide > 1. Academic Buildings
+- Name: Ivory Academic Hall | Abbreviation Location: IVH | Abbreviation Location: Central Quad | Departments/Offices: Mathematics, Philosophy, Academic Advising
+- Name: Harrow Science Complex | Abbreviation Location: HSC | Abbreviation Location: Science Drive | Departments/Offices: Biology, Chemistry, Physics, Science Labs
+- Name: Calderwood Engineering Center | Abbreviation Location: CEC | Abbreviation Location: West Avenue | Departments/Offices: Civil, Mechanical, Electrical Engineering
+- Name: Sylvan Library & Archives | Abbreviation Location: SLA | Abbreviation Location: Library Lane | Departments/Offices: Library Services, Special Collections, Study Spaces
+- Name: Lorraine Arts & Media Building | Abbreviation Location: LAM | Abbreviation Location: East Prome- nade | Departments/Offices: Fine Arts, Media Studies, Art Galleries
+- Name: Farrow Business Pavilion | Abbreviation Location: FBP | Abbreviation Location: Commerce Circle | Departments/Offices: Business, Marketing, Finance, Student Entrepreneur Hub
+- Name: Bramley Social Sciences Block | Abbreviation Location: BSS | Abbreviation Location: North Quad | Departments/Offices: Psychology, Sociology, Political Science
+--- [3] Company: Cendara University | Document: campus_map | Section: Cendara University Campus Map Guide > 6. Key Facilities & Points of Interest
+- Athletic & Recreation Center (ARC)
+  - Location: South Grounds
+  - Features: Indoor pool, basketball courts, cardio/weights, group fitness studios
+- Sylvan Library Rooftop Garden
+  - Location: SLA, 4th Floor
+  - Features: Outdoor study lounge, WiFi, green spaces
+- Fine Arts Amphitheatre
+  - Location: East Promenade, behind LAM
+  - Capacity: 250 seats, open-air
+- Reflection Lake
+  - Location: Central Quad
+  - Features: Walking paths, benches, annual Springfest site
+- Campus Shuttle Stop
+  - Locations: Main Entrance (South Gate), North Crescent, Commerce Circle
+  - Service: On-campus and off-campus routes (M-F, 7am-11pm)
+--- [4] Company: Cendara University | Document: infrastructure | Section: Cendara University Infrastructure Overview > 1. Libraries
+1. Sterling Academic Library
+  - Location: Main Quad, Central Campus
+  - Established: 1964
+  - Total Seating Capacity: 640
+  - Collection Size:
+    - Books: 242,000
+    - Journals: 7,500 (physical), 12,400 (digital)
+    - Archives: Cendara Historical Manuscript Collection, dating back to the founding of the region
+  - Key Facilities:
+    - 24/7 Reading Room
+    - Digital Media Lab
+    - Special Collections Room
+    - 12 Private Study Pods (reservable online)
+    - Assistive Technology Suites
+  - Services:
+    - Interlibrary Loan Program
+    - Information Literacy Workshops (weekly)
+    - Research Consultation Appointments
+    - Device Lending (laptops, tablets, e-readers)
+  - Contact: library@cendara.edu | 318-555-0194
+2. Law & Social Science Library
+  - Location: East Hall, Law & Social Science Complex
+  - Collection Highlights:
+    - Legal texts, case law databases
+    - Social policy archives
+    - Government records
+  - Facilities:
+    - Moot Court Practice Room
+    - Quiet Study Zones
+    - Group Collaboration Spaces
+  - Featured Services:
+    - Citation Clinics (semesterly)
+    - Legal Research Support Desk
+  - Hours:
+    - Mon-Fri: 8am-9pm
+    - Sat: 10am-6pm
+    - Sun: 12pm-8pm
+--- [5] Company: Cendara University | Document: campus_map | Section: Cendara University Campus Map Guide > 9. Quick Reference Table
+- Facility Type: Academic Buildings Dining Bookstore Student Union Recreation Parking Emergency Stations Health/Wellness Shuttle Stops | Notable Locations: IVH, HSC, CEC, LAM, BSS, FBP MDH, Coffee Shop @ SLA CBK USU ARC, Sylvan Garden P1-P5 E-1 to E-7 HWC Main Entrance, North Crescent, Commerce Circle
+
+======================================================================
+QUESTION q0447: What are the office hours for Cendara University's Library Reference Desk?
+EXPECTED PASSAGES:
+  [P1] (file: contact_information.md) | Library Reference Desk | (781) 555-1111 | library@cendara.edu | Whitaker Library, Ground Floor | Mon–Sun, 8:00am–10:00pm |
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Cendara University | Document: contact_information | Section: Cendara University Contact Information > Key Departments
+- Department: Career Services | Phone: (781) 555-1100 | Email: careers@cendara.edu | Office Location: Oliver Center, Room 105 | Office Hours: Mon-Fri, 8:30am- 5:00pm
+- Department: Disability Services | Phone: (781) 555-1085 | Email: disability.services@cendara.edu | Office Location: Marcus Hall, Room 117 | Office Hours: Mon-Fri, 9:00am- 4:30pm
+- Department: Library Reference Desk | Phone: (781) 555-1111 | Email: library@cendara.edu | Office Location: Whitaker Library, Ground Floor | Office Hours: Mon-Sun, 8:00am- 10:00pm
+- Department: Campus Security | Phone: (781) 555-1120 | Email: security@cendara.edu | Office Location: Security Pavilion, South Quad | Office Hours: 24/7
+--- [2] Company: Cendara University | Document: student_handbook | Section: Cendara University Student Handbook > Important Contacts > Library Services
+- Silverleaf Library: 120,000 print volumes, 400,000 digital items, 100 study carrels.
+- Hours: 8:00 AM - midnight (Mon-Thurs), closes at 10:00 PM Fri-Sun.
+- Services:
+  - Research consultations
+  - Laptop loans
+  - Group study rooms (reserve online)
+  - Printing and scanning
+--- [3] Company: Cendara University | Document: employee_handbook | Section: Cendara University Employee Handbook > Company Culture > 5.4 Community Engagement > 2.2 Attendance and Working Hours
+- Standard office hours: Monday-Friday, 8:30 a.m. to 5:00 p.m.
+- Faculty hours may vary by teaching schedules.
+- In case of absence or late arrival, notify your supervisor or department chair as early as possible.
+- Excessive unexcused absences may result in corrective action.
+--- [4] Company: Cendara University | Document: contact_information | Section: Cendara University Contact Information > Key Departments
+- Department: Office of Admissions | Phone: (781) 555-1010 | Email Office Location: admissions@cendara.edu Walters Hall, Room 120 | Office Hours: Mon-Fri, 8:30am- 5:00pm
+- Department: Registrar's Office | Phone: (781) 555-1020 | Email Office Location: registrar@cendara.eduHayden Building, 1st Floor | Office Hours: Mon-Fri, 9:00am- 4:30pm
+- Department: Student Financial Services | Phone: (781) 555-1030 | Email Office Location: sfs@cendara.edu Sterling Center, Room 210 helpdesk@cendara.eduTech | Office Hours: Mon-Fri, 8:00am- 4:00pm Mon-Fri,
+- Department: IT Help Desk | Phone: (781) 555-1070 | Email Office Location: Commons, Lower Level student.affairs@cendara.edu Beckett Hall, Suite 200 | Office Hours: 8:00am- 6:00pm Mon-Fri, 9:00am-
+- Department: Office of Student Affairs | Phone: (781) 555-1040 | Email Office Location:  | Office Hours: 5:00pm
+--- [5] Company: Cendara University | Document: alumni_directory | Section: Cendara University Alumni Directory > Contact the Cendara University Alumni Relations Office
+- Address: Alumni House, 3 Westlake Drive, Cendara City, NY 14921
+- Email: alumni@cendara.edu
+- Phone: +1 (845) 555-1879
+- Office Hours: Monday-Friday, 9:00am-5:30pm
+
+======================================================================
+QUESTION q0480: How can I participate in the “Mindful Mornings” program at Horizon Wellness Pavilion?
+EXPECTED PASSAGES:
+  [P1] (file: infrastructure.md) The “Mindful Mornings” guided meditation series occurs every Tuesday and Thursday at the Horizon Wellness Pavilion on Lotus Lane, Central Campus. Participants can join by attending the sessions directly or by inquiring at the Pavilion for more information on registration and participation.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Cendara University | Document: infrastructure | Section: Cendara University Infrastructure Overview > 3. Wellness Centers
+1. Horizon Wellness Pavilion
+  - Location: Lotus Lane, Central Campus
+  - Total Area: 3,800 sq. meters
+  - Core Offerings:
+    - Fitness Gym (cardio, resistance, free weights)
+    - Yoga & Pilates Studios
+    - Meditation Sanctuary
+    - Nutrition and Counseling Services (licensed staff)
+    - Individual and Group Therapy Rooms
+  - Signature Programs:
+    - "Mindful Mornings" guided meditation series (every Tuesday/Thursday)
+    - Annual Wellness Week (February): health screenings, workshops, fitness challenges
+    - Campus Run for Mental Health (April)
+  - Wellness Cafe:
+    - Healthy snacks, smoothies, vegan-friendly options
+  - Registered Dietician Consultations: Tuesday & Friday afternoons
+--- [2] Company: Cendara University | Document: student_handbook | Section: Cendara University Student Handbook > Important Contacts > Dining Services
+- Dining Halls: Oakleaf Commons and Willow Café. Vegetarian, vegan, and gluten-free meal options available.
+- Meal Plans: All resident students must purchase a meal plan (Silver, Gold, Platinum).
+- Hours: 7:00 AM - 10:00 PM weekdays; 8:00 AM - 9:00 PM weekends.
+--- [3] Company: Cendara University | Document: student_handbook | Section: Cendara University Student Handbook > Important Contacts > Health & Wellness Center
+- Location: West end of Arches Academic Complex
+- Hours: 8:30 AM - 6:00 PM (Weekdays)
+- Services:
+  - General health (routine check-ups, immunizations)
+  - Sexual health and counseling
+  - Telemedicine appointments
+--- [4] Company: Cendara University | Document: university_overview | Section: Founding History & Milestones > Key Milestones > 2021: COVID-19 Response and Remote Innovation
+- Rapid transition to hybrid learning models.
+- Launch of the Cendara Health and Wellness Collaborative supporting student and community mental health.
+--- [5] Company: Cendara University | Document: infrastructure | Section: Cendara University Infrastructure Overview > 4. Additional Campus Facilities > c. Wellness & Accessibility Garden
+- Location: Near Sterling Academic Library
+- Highlights:
+  - Sensory garden with wheelchair-accessible paths
+  - Quiet reflection benches
+  - Student-designed mindfulness labyrinth
+  - Regular guided walking groups during spring and autumn
+
+======================================================================
+QUESTION q0475: Does the Department of Computer Science offer a course specifically on ethical hacking?
+EXPECTED PASSAGES:
+  [P1] (file: dept_of_Computer_Science_Catalog.md) Yes, the department offers **CS460: Ethical Hacking and Penetration Testing**, which covers techniques and tools used in ethical hacking and penetration testing in legal and ethical frameworks.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Cendara University | Document: dept_of_computer_science_catalog | Section: Cendara University > Department of Computer Science > Electives by Track > CS460: Ethical Hacking and Penetration Testing
+- Description: Techniques and tools used in ethical hacking, penetration testing, vulnerability assessment, and incident reporting within legal and ethical frameworks.
+- Prerequisites: CS271
+- Credit Hours: 3
+--- [2] Company: Cendara University | Document: dept_of_computer_science_catalog | Section: Cendara University > Department of Computer Science > Electives by Track > Cybersecurity
+- CS460: Ethical Hacking and Penetration Testing
+- CS466: Network Security and Forensics
+--- [3] Company: Cendara University | Document: dept_of_computer_science_catalog | Section: Cendara University > Graduate Program — M.Sc./Ph.D. in Computer Science > Graduate Electives > CS580: Special Topics in Computer Science
+- Description: Rotating advanced topics across emerging areas such as quantum computing, advanced machine learning, or ethical AI.
+- Prerequisites: As announced per topic
+- Credit Hours: 3
+--- [4] Company: Cendara University | Document: dept_of_philosophy_catalog | Section: Cendara University > Course Listings > PHIL 325: Ethics of Technology
+- Credits: 3
+- Prerequisites: PHIL 210 or junior standing
+- Description: Explores ethical issues surrounding current and emerging technologies, such as artificial intelligence, privacy, and biotechnology. Students engage in critical discussion and policy analysis.
+--- [5] Company: Cendara University | Document: dept_of_computer_science_catalog | Section: Cendara University > Department of Computer Science > Course Listings > CS271: Principles of Cybersecurity
+- Description: An introductory course to cybersecurity concepts. Examines secure coding, cryptography basics, network security, and ethical issues in cybersecurity.
+- Prerequisites: CS130
+- Credit Hours: 3
+
+======================================================================
+QUESTION q0483: Who is the Department Chair of Computer Science at Cendara University?
+EXPECTED PASSAGES:
+  [P1] (file: faculty_directory.md) Dr. Uma Raghavan is the Professor & Department Chair of the Computer Science department at Cendara University.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Cendara University | Document: faculty_directory | Section: Cendara University Faculty Directory > School of Engineering & Technology > Department of Computer Science
+- Dr. Uma Raghavan Professor & Department Chair, Machine Learning raghavan.uma@cendara.edu
+- Dr. Isaac Wong Associate Professor, Cybersecurity wong.isaac@cendara.edu
+- Prof. Elena Y. Orlov Assistant Professor, Software Engineering orlov.elena@cendara.edu
+- Dr. Mark O'Brien Senior Lecturer, Computer Systems obrien.mark@cendara.edu
+--- [2] Company: Cendara University | Document: placement_report | Section: Cendara University Placement Report > Department-wise Placement Illustrations > Department of Computer Science
+- Placement Rate: 98%
+- Top Recruiters: Accelero Systems, Quantia Tech, Stratovault Solutions
+- Popular Roles: Software Developer, Data Analyst, Security Engineer
+--- [3] Company: Cendara University | Document: program_catalog | Section: Cendara University Program Catalog > School of Engineering & Technology > Department of Computer Science
+B.Sc. in Computer Science Tracks: Software Engineering, Artificial Intelligence, Cybersecurity
+--- [4] Company: Cendara University | Document: program_catalog | Section: Cendara University Program Catalog > School of Engineering & Technology > Department of Computer Science
+M.Sc./Ph.D. in Computer Science Focus on research, advanced algorithms, machine learning
+--- [5] Company: Cendara University | Document: dept_of_computer_science_catalog | Section: Cendara University > Department of Computer Science > Course Listings > CS395: Special Topics in Computer Science
+- Description: Offers in-depth study of new and emerging areas in computer science. Topics vary each semester and may include Internet of Things, Blockchain, or Advanced Web Development.
+- Prerequisites: Junior standing and instructor approval
+- Credit Hours: 3
+
+======================================================================
+QUESTION q0478: What facilities does the Marlow Aquatic Center offer?
+EXPECTED PASSAGES:
+  [P1] (file: infrastructure.md) The Marlow Aquatic Center, located on South Campus beside the Wellness Pavilion, features an Olympic-size swimming pool, a diving pool, a 100-seat spectator gallery, and hydrotherapy tanks. It is associated with the University Swim Team, Recreational Swimming Club, and the Lifeguard Training Program.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Cendara University | Document: infrastructure | Section: Cendara University Infrastructure Overview > 2. Sports Facilities > b. Marlow Aquatic Center
+- Location: South Campus, beside Wellness Pavilion
+- Facilities:
+  - Olympic-size swimming pool (50m)
+  - Diving pool (max depth: 5m)
+  - 100-seat spectator gallery
+  - Hydrotherapy tanks
+- Associated Clubs:
+  - University Swim Team
+  - Recreational Swimming Club
+  - Lifeguard Training Program
+- Special Events:
+  - Annual Intercollegiate Swim Meet (March)
+  - Synchronized Swimming Gala (November)
+--- [2] Company: Cendara University | Document: campus_map | Section: Cendara University Campus Map Guide > 6. Key Facilities & Points of Interest
+- Athletic & Recreation Center (ARC)
+  - Location: South Grounds
+  - Features: Indoor pool, basketball courts, cardio/weights, group fitness studios
+- Sylvan Library Rooftop Garden
+  - Location: SLA, 4th Floor
+  - Features: Outdoor study lounge, WiFi, green spaces
+- Fine Arts Amphitheatre
+  - Location: East Promenade, behind LAM
+  - Capacity: 250 seats, open-air
+- Reflection Lake
+  - Location: Central Quad
+  - Features: Walking paths, benches, annual Springfest site
+- Campus Shuttle Stop
+  - Locations: Main Entrance (South Gate), North Crescent, Commerce Circle
+  - Service: On-campus and off-campus routes (M-F, 7am-11pm)
+--- [3] Company: Cendara University | Document: sports_programs | Section: Cendara University Sports Overview > Recreation and Fitness Facilities
+- Harvell Arena: Main gym for basketball, volleyball, and large events; seating capacity 2,500
+- Darnell Aquatic Center: Eight-lane Olympic pool, diving boards, locker facilities
+- Ridgeview Stadium: Synthetic track, soccer and field event zones
+- Westbrook Tennis Courts: Six outdoor, two indoor courts
+- Cendara Fitness Center: Open 6am-11pm, with cardio, weights, yoga, and group classes
+- Thorndale Field: Multipurpose grass fields for soccer, lacrosse, and ultimate
+--- [4] Company: Cendara University | Document: campus_overview | Section: Cendara University Campus Overview > Physical Description of Facilities > Student Life & Recreation
+- Student Union Center Size: 48,000 sq. ft.
+Facilities:
+  - 400-person auditorium
+  - Student organization suites
+  - Meeting rooms
+  - Student legal services
+- Dalton Fitness & Recreation Complex Features:
+  - Olympic-size swimming pool
+  - Indoor climbing wall
+  - Three multicourt gyms
+  - Cardio & weight areas
+  - Fitness classrooms
+  - Outdoor sand volleyball courts
+--- [5] Company: Cendara University | Document: infrastructure | Section: Cendara University Infrastructure Overview > 4. Additional Campus Facilities > b. Student Recreation Center
+- Location: University Commons
+- Included:
+  - Dance studios
+  - Martial arts dojo
+  - Game lounge (billiards, table football, e-sports bays)
+  - Recreation staff for guided activities
+
+======================================================================
+QUESTION q0469: What are the prerequisites for taking BIOL 235?
+EXPECTED PASSAGES:
+  [P1] (file: dept_of_Biology_Catalog.md) Prerequisites for BIOL 235 include BIOL 101.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Cendara University | Document: dept_of_biology_catalog | Section: Cendara University > Graduate Courses (M.Sc./Ph.D. in Biology) > BIOL 540 — Conservation and Restoration Ecology
+- Description: Evaluation of theoretical and practical approaches to ecosystem restoration and conservation. Emphasizes adaptive management, population viability analysis, and conservation policy.
+- Prerequisites: BIOL 235 or graduate standing
+- Credit Hours: 3
+--- [2] Company: Cendara University | Document: dept_of_biology_catalog | Section: Cendara University > Undergraduate Courses (B.Sc. in Biology) > BIOL 235 — Ecology
+- Description: Concepts in population, community, and ecosystem ecology. Topics include biodiversity, energy flow, nutrient cycling, and human impacts on biological systems. Includes field data collection and statistical analysis.
+- Prerequisites: BIOL 101
+- Credit Hours:
+  - 3
+--- [3] Company: Cendara University | Document: dept_of_biology_catalog | Section: Cendara University > Undergraduate Courses (B.Sc. in Biology) > BIOL 350 — Evolutionary Biology
+- Description: Explores the mechanisms of evolution, natural selection, population genetics, and speciation. Integrates case studies and evolutionary analysis across major taxa.
+- Prerequisites: BIOL 221 BIOL 235
+- Credit Hours: 3
+--- [4] Company: Cendara University | Document: dept_of_biology_catalog | Section: Cendara University > Undergraduate Courses (B.Sc. in Biology) > BIOL 243 — Research Methods in Biology
+- Description: An introduction to experimental design, scientific writing, and quantitative analysis in biological research. Students develop skills in critical reading, hypothesis testing, and use of laboratory and field techniques.
+- Prerequisites: BIOL 101 MATH 150 (or concurrent enrollment)
+- Credit Hours: 3
+--- [5] Company: Cendara University | Document: dept_of_biology_catalog | Section: Cendara University > Undergraduate Courses (B.Sc. in Biology) > BIOL 390 — Conservation Biology
+- Description: Principles and practice of conserving biodiversity. Topics include species extinction, habitat loss, and ecological restoration. Includes group projects with local conservation agencies.
+- Prerequisites: BIOL 235
+- Credit Hours: 3

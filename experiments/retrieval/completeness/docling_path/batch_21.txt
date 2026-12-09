@@ -1,0 +1,975 @@
+JUDGE BATCH 21: 30 questions
+
+QUESTION q0857: How are Velvera store locations different from Velvera authorized service centers?
+EXPECTED PASSAGES:
+  [P1] (file: store_locations.md) Velvera store locations are focused on retail operations, offering products and customer experiences, whereas the authorized service centers provide maintenance and technical support services. Stores are located across major cities like Bengaluru, Mumbai, and Delhi, while service centers such as Akshara Tech Solutions in Pune and Spectra Service Hub in Lucknow are dedicated to service-related activities.
+  [P2] (file: store_locations.md) The operating hours and services offered also differ. For instance, stores like Velvera Experience Center in Bengaluru operate from 10 AM to 8 PM, Mon-Sun, while service centers like South India Care Center in Chennai offer specific technical assistance and are certified ISO 9001:2015.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Velvera Technologies | Document: warranty_and_service | Section: Warranty & Service > Service Network > Authorized Service Centers
+- 400+ service centers across 29 states and union territories
+- ISO-certified facilities with trained Velvera technicians
+- Average walk-in service wait time: <30 minutes
+--- [2] Company: Velvera Technologies | Document: store_locations | Section: Velvera Store Locations
+- Store Store ID: VL- 008 | Store Store Name: Velvera GVK One | City State/UT Address: Hyderabad Telangana S-09, GVK One Mall, Road 1, Banjara Hills, Hyderabad 500034 | Contact Num- ber Hours: 040- 67824681 10:30 AM - 9 PM, Daily | Contact Opening Manager Name: Smriti Desai | Contact Opening Manager Email: gvkone.hyd@velvera.com
+- Store Store ID: VL- 009 | Store Store Name: Velvera Sector 29 | City State/UT Address: Gurugram HaryanaShop 19, Leisure Valley Road, Sector 29, Gurugram 122001 | Contact Num- ber Hours: 0124- 4256701 11 AM - 8 PM, Mon- Sun 0172- | Contact Opening Manager Name: Harshad Kapoor | Contact Opening Manager Email: sector29.ggn@velvera.com
+- Store Store ID: VL- 010 | Store Store Name: Velvera Tril- lium Chandi- garh | City State/UT Address: Chandigarh Chandigarh Unit 2A, Trillium Mall, Industrial Area Phase 1, Chandigarh 160002 | Contact Num- ber Hours: 2990345 10 AM - 8 PM, Daily | Contact Opening Manager Name: Amanjeet Kaur | Contact Opening Manager Email: trillium.chd@velvera.com
+--- [3] Company: Velvera Technologies | Document: store_locations | Section: Velvera Store Locations
+- Contact Store Store ID: VL- 001 | Contact Store Store Name: Velvera Experi- ence Center | Contact City: Bengaluru Karnataka 12 MG Road, Trinity Circle, Bengaluru 560001 | Contact State/UT Address: Bengaluru Karnataka 12 MG Road, Trinity Circle, Bengaluru 560001 | Contact Num- ber Hours: 080- 46620013 10 AM 8 PM, Mon- | Contact Opening Manager Name: - Shreya Narayan | Contact Opening Manager Email: mgroad.blr@velvera.com
+- Contact Store Store ID: VL- 002 | Contact Store Store Name: Velvera Store Mum- bai Central | Contact City: MumbaiMaharashtra 401, Skyhigh Mall, Tardeo, Mumbai 400034 | Contact State/UT Address: MumbaiMaharashtra 401, Skyhigh Mall, Tardeo, Mumbai 400034 | Contact Num- ber Hours: Sun 022- 35012142 9 | Contact Opening Manager Name: 10:30 AM - PM, Daily Pranav Shetty | Contact Opening Manager Email: mum.central@velvera.com
+- Contact Store Store ID: VL- 003 | Contact Store Store Name: Velvera Signa- ture Hyder- abad | Contact City: Hyderabad Telangana Plot 15, Jubilee Hills, | Contact State/UT Address: Road No. 36, Hyderabad 500033 | Contact Num- ber Hours: 040- 78932216 11 AM 8 PM, Mon- | Contact Opening Manager Name: - Mehul Iyer | Contact Opening Manager Email: jubilee.hyd@velvera.com
+- Contact Store Store ID: VL- 004 | Contact Store Store Name: Velvera City Centre Delhi | Contact City: New Delhi Delhi | Contact State/UT Address: F-12, Connaught Place, New Delhi 110001 | Contact Num- ber Hours: Sun 011- 49300618 10 AM - 8:30 PM, Daily | Contact Opening Manager Name: Isha Ras- togi | Contact Opening Manager Email: cp.delhi@velvera.com
+- Contact Store Store ID: VL- 005 | Contact Store Store Name: Velvera Mall of Kochi | Contact City: Kochi Kerala | Contact State/UT Address: Unit 108, Lulu Mall, Edappally, Kochi 682024 | Contact Num- ber Hours: 0484- 6729021 10 AM - 9 PM, All Days | Contact Opening Manager Name: Thomas Mathew lulumall.kochi@velvera.com | Contact Opening Manager Email: Thomas Mathew lulumall.kochi@velvera.com
+- Contact Store Store ID: VL- 006 | Contact Store Store Name: Velvera Galaxy Ahmed- abad | Contact City: Ahmedabad Gujarat3rd Floor, Galaxy Highstreet, Prahlad Nagar, | Contact State/UT Address: Ahmedabad | Contact Num- ber Hours: 079- 65500411 11 AM 8 PM, Mon- Sun | Contact Opening Manager Name: - Vidhi Soni | Contact Opening Manager Email: gal.ahmedabad@velvera.com
+- Contact Store Store ID: VL- 007 | Contact Store Store Name: Velvera Salt Lake City | Contact City: 380015 KolkataWest Ben- gal Plot 221, Sector V, Salt | Contact State/UT Address: Lake City, Kolkata 700091 | Contact Num- ber Hours: 033- 41290238 10:30 AM - 8:30 PM, Daily | Contact Opening Manager Name: Rajdeep Baner- jee slc.kolkata@velvera.com | Contact Opening Manager Email: Rajdeep Baner- jee slc.kolkata@velvera.com
+--- [4] Company: Velvera Technologies | Document: store_locations | Section: Velvera Authorized Service Centers
+- Center ter ID: VC- | Service Cen- Name: Akshara | City State/UT Address: PuneMaharashtra B-82, | Contact Num- Certified ni- ber Since: 020- 2019 | Lead Tech- Num- Certified ni- cian: Manas | Email:  | Walk- in Facility Wait Type Time: akshara.pune@velvera.com ISO 18
+- Center ter ID: 0472 | Service Cen- Name: Tech Solu- tions | City State/UT Address: Suyash Park, Baner, Pune 411045 | Contact Num- Certified ni- ber Since: 45100899 | Lead Tech- Num- Certified ni- cian: Kulka- rni | Email:  | Walk- in Facility Wait Type Time: 9001:2015 min
+- Center ter ID: VC- 0551 | Service Cen- Name: Spectra Ser- vice Hub | City State/UT Address: Lucknow Uttar Pradesh 4/489, Vishal Khand, Gomti Nagar, Lucknow 226010 | Contact Num- Certified ni- ber Since: 0522- 4031286 2020 | Lead Tech- Num- Certified ni- cian: Priya Tan- don | Email:  | Walk- in Facility Wait Type Time: spectra.lko@velvera.com ISO 9001:2015 25 min
+--- [5] Company: Velvera Technologies | Document: servicing_details | Section: Servicing Details
+Service Process Overview: - Service booking: Initiate via Velvera App, website, or by contacting the nearest service center. - Diagnosis: Certified engineers assess reported issues, typically within 24 hours of product receipt. - Quote & Approval: Estimate shared for any non-warranty services or accidental damage; repairs begin post-approval. - Status Tracking: Transparent updates through app, SMS, and email notifications. - Delivery & Feedback: Products can be collected in person or delivered to the customer's address upon request.
+
+======================================================================
+QUESTION q0852: How does Velvera Plus differ from the Standard Warranty?
+EXPECTED PASSAGES:
+  [P1] (file: velvera_plus.md) | Coverage Area | Standard Warranty | Velvera Plus Plan |
+|-----------------------------------|-------------------|-----------------------|
+| Coverage Period | 1 Year | Up to 3 Years |
+| Parts & Labor | Included | Included |
+| Accidental Damage (Drops, Spills) | Not Covered | Included (limits apply)|
+| Battery Replacement | 1 time/12 months | Up to 2 times/plan |
+| Express Replacement Service | Not Included | Included |
+| Free Shipping (Repairs) | Not Included | Included (2/yr) |
+| 24x7 Priority Support | Not Included | Included |
+| International Service Assistance | Not Included | Included |
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Velvera Technologies | Document: velvera_plus | Section: Velvera Plus — Extended Protection & Accidental Damage Plan > Velvera Plus Service Plan Benefits
+- Coverage Area: Coverage Period Parts & Labor Accidental Damage (Drops, Spills) Battery Replacement Express Replacement Service Free Shipping (Repairs) 24x7 Priority Support International Service Assistance | Standard Warranty: 1 Year Included Not Covered 1 time/12 months Not Included Not Included Not Included Not Included | Velvera Plus Plan: Up to 3 Years Included Included (limits apply) Up to 2 times/plan Included Included (2/yr) Included Included
+--- [2] Company: Velvera Technologies | Document: velvera_plus | Section: Velvera Plus — Extended Protection & Accidental Damage Plan > What’s Included
+- Extended Warranty: Adds 1 or 2 years (total up to 3 years) device warranty, including all manufacturing defects.
+- Accidental Damage Protection: Covers screen, body, and internal hardware repairs due to accidental drops, liquid spills, electrical surges, and more (2 claims per year, deductible applies).
+- Battery Coverage: Free replacement for performance degradation (max 2 batteries during coverage).
+- Express Replacement Service: Receive a replacement device before returning the original for eligible issues.
+- Priority Support: 24x7 hotline and live chat access with expert technicians.
+- International Service: Coverage honored at authorized Velvera service points globally.
+- Free Shipping for Repairs: Doorstep pickup and delivery for service requests (up to 2 times per year).
+--- [3] Company: Velvera Technologies | Document: velvera_plus | Section: Velvera Plus — Extended Protection & Accidental Damage Plan
+Velvera Plus is our premium, optional paid service plan designed to safeguard your Velvera product investment. Extend your warranty, gain accidental damage protection, and experience prioritized support-ensuring peace of mind and seamless service, year after year.
+--- [4] Company: Velvera Technologies | Document: velvera_watch | Section: Velvera Watch Series — Product Specification Document > Warranty & Support
+- Standard Warranty: 1 year (manufacturer defects)
+- Premium Support: Available for Premium model (24/7 concierge hotline)
+--- [5] Company: Velvera Technologies | Document: warranty_and_service | Section: Warranty & Service > Warranty Coverage
+Velvera Care+ includes: - Free screen replacement - Liquid damage protection - Priority service - Two claims per coverage year
+
+======================================================================
+QUESTION q0840: What are the customization options available for Velvera devices?
+EXPECTED PASSAGES:
+  [P1] (file: build_your_own.md) | Attribute | Available Choices |
+|--------------------------|-----------------------------------------------------------------------------------------------------------------|
+| **Series** | Velvera One, Velvera One Pro, Velvera One Ultra, Velvera Edge, Velvera Edge Pro, Velvera Nexus, Velvera Core, Velvera Start |
+| **Display** | 6.1" OLED to 6.9" LTPO 144Hz (various models) |
+| **Processor** | Octa-core V5 Chip, Snapdragon 695, Helio G85, among others |
+| **Storage** | 64GB to 2TB |
+| **RAM** | 3GB to 20GB |
+| **Camera System** | 13MP Single to Quad Camera + Periscope Zoom |
+| **Colors** | Multiple options including Titanium Gray and Deep Ocean Blue |
+| **Battery** | 4000mAh to 6500mAh |
+| **Special Features** | Fast Charging, Wireless Charging, IP69K |
+| **Operating System** | VelveraOS, VelveraOS Lite |
+| **Accessories** | Leather Case, Velvera Pencil, SuperSafe Battery, and more |
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Velvera Technologies | Document: build_your_own | Section: Velvera Build Your Own Product Plan — Configure Your Custom Device
+Empowering you to design the Velvera device that fits your needs and style. Choose your preferred hardware, finish, storage, and exclusive add-ons for the perfect Velvera experience.
+--- [2] Company: Velvera Technologies | Document: build_your_own | Section: Velvera Build Your Own Product Plan — Configure Your Custom Device > Device Customization Options
+- Attribute: Series | Available Choices: Velvera One, Velvera One Pro, Velvera One Ultra, Velvera Edge, Velvera Edge Pro, Velvera Nexus, Velvera Core, Velvera Start
+- Attribute: Display | Available Choices: 6.1" OLED (Edge), 6.5" AMOLED 120Hz (One), 6.7" AMOLED HDR10+ (One Pro), 6.9" LTPO 2.0 144Hz (Ultra), 6.6"/6.8" HDR10 OLED (Nexus)
+- Attribute: Processor | Available Choices: Octa-core V5 Chip, V5+ AI-Tuned SoC, NeuralCore X/X+, Snapdragon 695, Snapdragon 720G, Helio G85
+- Attribute: Storage | Available Choices: 64GB, 128GB, 256GB, 512GB, 1TB, 2TB
+- Attribute: RAM | Available Choices: 3GB, 4GB, 6GB, 8GB, 12GB, 16GB, 20GB
+- Attribute: Camera | Available Choices: 13MP Single, 16MP Dual, 50MP+12MP Dual AI, 64MP Triple
+- Attribute: System | Available Choices: + Macro, Quad Camera + Periscope Zoom
+- Attribute: Colors | Available Choices: Titanium Gray, Deep Ocean Blue, Rose Gold, Midnight Black, Cloud Gray, Sage Green, Arctic White, Coral Pink, Classic
+- Attribute: Battery | Available Choices: Black, Pearl White, Sky Blue, Forest Green 4000mAh, 4400mAh, 4500mAh, 4600mAh, 5000mAh, 6000mAh, 6500mAh
+- Attribute: Special | Available Choices: Fast Charging, Wireless Charging, AI Studio, On-device
+- Attribute: Features | Available Choices: Transcription, Multi-language Translation, Diving Mode (Watch), IP69K
+- Attribute: Operating System | Available Choices: VelveraOS, VelveraOS Lite
+- Attribute: Accessories | Available Choices: Leather Case, Clear Case, Rugged Case, Screen Protector, Velvera Pencil, Velvera Keyboard, 65W GaN Charger, Wireless Dock, SuperSafe Battery, Stand Pro
+- Attribute: Warranty | Available Choices: 1 Year Standard, 2 Years Extended, 3 Years Premium
+--- [3] Company: Velvera Technologies | Document: build_your_own | Section: Velvera Build Your Own Product Plan — Configure Your Custom Device > Example Customization Configurations > 7. Fitness First Wearable Superpack
+- Attribute: Series | Configuration: Velvera Watch Premium
+- Attribute: Model | Configuration: Velvera Watch Premium 49mm
+- Attribute: Display | Configuration: 2.1" Sapphire AMOLED
+- Attribute: Health Features | Configuration: ECG, SpO2, Stress, GPS, Diving Mode
+- Attribute: Battery Life | Configuration: 10 days
+- Attribute: Connectivity | Configuration: Satellite + LTE
+- Attribute: Color | Configuration: Ocean Blue
+- Attribute: Accessories | Configuration: Extra Strap (Gold), Wireless Dock
+- Attribute: Warranty | Configuration: 3 Years Premium
+- Attribute: Total Price (INR) | Configuration: ₹56,999 (Device + selected accessories)
+--- [4] Company: Velvera Technologies | Document: build_your_own | Section: Velvera Build Your Own Product Plan — Configure Your Custom Device > Example Customization Configurations
+1. Power User Creator Bundle
+- Attribute: Series Model Display Processor Storage / RAM Camera System Color Battery Special Features Operating System Accessories Warranty Total Price (INR) | Configuration: Velvera One Pro Velvera One Pro 512GB 6.7" AMOLED HDR10+ Octa-core Velvera V7 512GB / 12GB Triple Lens + Macro (64MP) Titanium Gray 5000mAh Local AI Engine, 50W Wireless Charging, AI Studio VelveraOS Leather Case, Wireless Dock, Screen Protector 2 Years Extended ₹72,296 (Device + selected accessories)
+--- [5] Company: Velvera Technologies | Document: build_your_own | Section: Velvera Build Your Own Product Plan — Configure Your Custom Device > Notes
+- All customized plans are eligible for free shipping and priority technical support.
+- Devices are delivered pre-configured and fully functional, with userselected accessories included in the package.
+- Each configuration undergoes comprehensive quality control and performance tuning prior to shipment.
+
+======================================================================
+QUESTION q0828: What products are included in the Velvera Anniversary Experience Box?
+EXPECTED PASSAGES:
+  [P1] (file: special_editions.md) The Velvera Anniversary Experience Box includes the Velvera One Pro Anniversary Edition, Buds Sakura, and Watch Heritage. It also features a custom gift wrap and a thank you letter signed by the CEO.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Velvera Technologies | Document: special_editions | Section: Special Edition & Anniversary Edition Models > Exclusive Bundles & Accessories
+- Bundle Name: Velvera One Collector Set | Included Products: Velvera One Ultra Astral Edition + Leather Case + 65W GaN Charger + Certificate | Unique Items: Numbered display stand, Com- memorative book | Price (INR): ₹1,24,999$1,509 | Price (USD): 
+- Bundle Name: Velvera Anniversary Experience Box | Included Products: Velvera One Pro Anniversary Edition + Buds Sakura + Watch Heritage | Unique Items: Custom gift wrap, Thank you letter signed by CEO | Price (INR): ₹1,39,999$1,689 | Price (USD): 
+--- [2] Company: Velvera Technologies | Document: velvera_one | Section: Velvera One — Product Specifications > Overview
+The Velvera One is part of Velvera's Flagship Series, offering premium materials, durable build, and long-term software support. Designed for users seeking high performance and refined aesthetics, it delivers a future-ready experience with storage options suited for all needs.
+--- [3] Company: Velvera Technologies | Document: velvera_core | Section: Velvera Core — Product Specifications > Packaging & Accessories
+- Box Contents: Device, 18-30W Power Adapter (model dependent), USBC cable, SIM ejector, Basic TPU clear case, Quick Start Guide, Warranty Card
+--- [4] Company: Velvera Technologies | Document: promotional_offers | Section: Bundle Offers & Packages > Student & Young Professional Offers
+Velvera - Technology, Refined. Life, Elevated.
+Crafted with precision. Powered by innovation. Designed for tomorrow.
+--- [5] Company: Velvera Technologies | Document: velvra_expanded_catalog | Section: Velvera Complete Product Catalog 2025 > Audio — Velvera Audio Series
+Immersive sound experiences crafted for audiophiles and everyday users alike.
+
+======================================================================
+QUESTION q0851: Does the Velvera Edge series support wireless charging?
+EXPECTED PASSAGES:
+  [P1] (file: velvera_edge.md) ## Models & Variants
+- **Charging**: 33W Fast Charging (wired); 15W wireless charging for Velvera Edge
+- **Charging**: 45W Fast Charging (wired); 18W wireless charging for Velvera Edge Pro
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Velvera Technologies | Document: velvera_edge | Section: Velvera Edge Series — Product Specification > Additional Features (All Variants)
+- Sensors: Accelerometer, Gyroscope, Proximity, Ambient Light, Magnetometer, Barometer
+- Security: Secure enclave for biometric & payments
+- Software Updates: 3 years OS + 4 years security patches
+- In-Box Accessories: 33W/45W charger (model-dependent), USB-C cable, SIM ejector, Quick Start guide, translucent cover
+--- [2] Company: Velvera Technologies | Document: velvera_edge | Section: Velvera Edge Series — Product Specification > Velvera Edge (128GB / 256GB) > Common Features
+- Display: 6.1-inch OLED, 2400x1080 pixels, 120Hz refresh rate, HDR10+
+- Processor: Octa-core Velvera V5 Chip (4x2.8GHz + 4x1.9GHz)
+- GPU: Mali V530 Advanced
+- Operating System: VelveraOS 14 (Android 14 based)
+- Rear Cameras:
+  - 50MP f/1.8 Wide
+  - 12MP f/2.2 Ultra-wide (120° FOV)
+- Front Camera: 16MP f/2.0
+- Battery: 4400mAh Li-Ion (non-removable)
+- Charging: 33W Fast Charging (wired); 15W wireless charging
+- Biometrics: Under-display fingerprint, Face Unlock
+- SIM: Dual Nano SIM, eSIM support
+- Audio: Stereo speakers, Dolby Atmos, No 3.5mm jack
+- Build: Aluminum frame, Gorilla Glass 7 front & rear, IP68 water/dust resistant
+- Connectivity: 5G SA/NSA, Wi-Fi 6, Bluetooth 5.3, NFC, USB-C 3.1
+- Dimensions: 145.6 x 68.9 x 7.89 mm
+- Weight: 162g
+- Other: Haptic feedback engine, Linear vibration motor
+--- [3] Company: Velvera Technologies | Document: phone_usage_guide | Section: Velvera Smartphone Usage Guide > Charging and Battery Care
+- Fast Charging: Use the included 65W charger (One series and up) or the provided adapter for your model. Some models support up to 50W wireless charging.
+- Battery Tips: For longer lifespan, avoid letting the battery drop below 10% or charging constantly to 100%.
+- Power Saving: Enable battery saver mode in VelveraOS settings.
+--- [4] Company: Velvera Technologies | Document: velvera_edge | Section: Velvera Edge Series — Product Specification > Velvera Edge Pro (256GB / 512GB) > Common Upgrades Over Standard Edge
+- Processor: V5+ AI-Tuned SoC (4x3.0GHz + 4x2.2GHz, enhanced for AI performance)
+- GPU: Mali V535 AI-Enhanced
+- RAM: 12GB LPDDR5X
+- Main Camera: Additional 8MP f/2.4 Telephoto with OIS (3x Optical Zoom)
+- Battery: 4600mAh Li-Ion (non-removable)
+- Charging: 45W Fast Charging (wired); 18W wireless charging
+- OS: VelveraOS 14 Pro (exclusive AI features)
+- Audio: Enhanced stereo with Hi-Res audio support
+--- [5] Company: Velvera Technologies | Document: usage_guide_chargers | Section: Velvera Charging Solutions — Usage Guide > Velvera SuperSafe Battery
+- Intended Use: Portable charging for Velvera phones with MagSafe alignment and pass-through charging.
+- Setup Overview: Snap battery firmly to phone rear; MagSafe aligns automatically. Press power button to begin wireless charging or connect USB-C for wired charging.
+- Safety Instructions: Do not expose to extreme temperatures. Avoid contact with water. Use monitored charging stations when traveling.
+- Common Issues & Solutions:
+  - No wireless charging: Realign to MagSafe area and ensure battery is charged.
+  - Won't turn on: Recharge via USB-C for at least 30 minutes.
+- Maintenance & Care: Store at 50% charge if unused long-term. Wipe with microfiber cloth.
+- FAQ:
+  - Q: Can I see the remaining battery? A: Yes, check the LED indicators on the side.
+  - Q: Will it charge other phones? A: Yes, if they support Qi. MagSafe alignment is exclusive to Velvera One Series.
+
+======================================================================
+QUESTION q0838: “How does Velvera One differ from Velvera Edge?”
+EXPECTED PASSAGES:
+  [P1] (file: build_your_own.md) | **Series** | Velvera One, Velvera Edge |
+| **Display** | 6.5" AMOLED 120Hz (One), 6.1" OLED (Edge) |
+| **Processor** | Snapdragon 695 (One), Octa-core V5 Chip (Edge) |
+| **Camera System** | Dual AI Cameras for both One and Edge, but specifics may vary |
+| **Color** | Various options including Titanium Gray for One and Cloud Gray for Edge |
+| **Battery** | 4500mAh (One), 4400mAh (Edge) |
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Velvera Technologies | Document: build_your_own | Section: Velvera Build Your Own Product Plan — Configure Your Custom Device > Device Customization Options
+- Attribute: Series | Available Choices: Velvera One, Velvera One Pro, Velvera One Ultra, Velvera Edge, Velvera Edge Pro, Velvera Nexus, Velvera Core, Velvera Start
+- Attribute: Display | Available Choices: 6.1" OLED (Edge), 6.5" AMOLED 120Hz (One), 6.7" AMOLED HDR10+ (One Pro), 6.9" LTPO 2.0 144Hz (Ultra), 6.6"/6.8" HDR10 OLED (Nexus)
+- Attribute: Processor | Available Choices: Octa-core V5 Chip, V5+ AI-Tuned SoC, NeuralCore X/X+, Snapdragon 695, Snapdragon 720G, Helio G85
+- Attribute: Storage | Available Choices: 64GB, 128GB, 256GB, 512GB, 1TB, 2TB
+- Attribute: RAM | Available Choices: 3GB, 4GB, 6GB, 8GB, 12GB, 16GB, 20GB
+- Attribute: Camera | Available Choices: 13MP Single, 16MP Dual, 50MP+12MP Dual AI, 64MP Triple
+- Attribute: System | Available Choices: + Macro, Quad Camera + Periscope Zoom
+- Attribute: Colors | Available Choices: Titanium Gray, Deep Ocean Blue, Rose Gold, Midnight Black, Cloud Gray, Sage Green, Arctic White, Coral Pink, Classic
+- Attribute: Battery | Available Choices: Black, Pearl White, Sky Blue, Forest Green 4000mAh, 4400mAh, 4500mAh, 4600mAh, 5000mAh, 6000mAh, 6500mAh
+- Attribute: Special | Available Choices: Fast Charging, Wireless Charging, AI Studio, On-device
+- Attribute: Features | Available Choices: Transcription, Multi-language Translation, Diving Mode (Watch), IP69K
+- Attribute: Operating System | Available Choices: VelveraOS, VelveraOS Lite
+- Attribute: Accessories | Available Choices: Leather Case, Clear Case, Rugged Case, Screen Protector, Velvera Pencil, Velvera Keyboard, 65W GaN Charger, Wireless Dock, SuperSafe Battery, Stand Pro
+- Attribute: Warranty | Available Choices: 1 Year Standard, 2 Years Extended, 3 Years Premium
+--- [2] Company: Velvera Technologies | Document: velvera_edge | Section: Velvera Edge Series — Product Specification > Velvera Edge (128GB / 256GB) > Common Features
+- Display: 6.1-inch OLED, 2400x1080 pixels, 120Hz refresh rate, HDR10+
+- Processor: Octa-core Velvera V5 Chip (4x2.8GHz + 4x1.9GHz)
+- GPU: Mali V530 Advanced
+- Operating System: VelveraOS 14 (Android 14 based)
+- Rear Cameras:
+  - 50MP f/1.8 Wide
+  - 12MP f/2.2 Ultra-wide (120° FOV)
+- Front Camera: 16MP f/2.0
+- Battery: 4400mAh Li-Ion (non-removable)
+- Charging: 33W Fast Charging (wired); 15W wireless charging
+- Biometrics: Under-display fingerprint, Face Unlock
+- SIM: Dual Nano SIM, eSIM support
+- Audio: Stereo speakers, Dolby Atmos, No 3.5mm jack
+- Build: Aluminum frame, Gorilla Glass 7 front & rear, IP68 water/dust resistant
+- Connectivity: 5G SA/NSA, Wi-Fi 6, Bluetooth 5.3, NFC, USB-C 3.1
+- Dimensions: 145.6 x 68.9 x 7.89 mm
+- Weight: 162g
+- Other: Haptic feedback engine, Linear vibration motor
+--- [3] Company: Velvera Technologies | Document: phone_usage_guide | Section: Velvera Smartphone Usage Guide > Understanding Your Model > Compact Series ― Velvera Edge
+- Compact Yet Powerful: 6.1" OLED screens, Octa-core V5 or V5+ processors.
+- Battery Life: 4400-4600mAh for all-day use.
+- Colors: Cloud Gray, Midnight Ocean, Sage Green, Coral Pink, Arctic White.
+- Best Use: Daily carry, one-hand operation, portability.
+--- [4] Company: Velvera Technologies | Document: velvera_one | Section: Velvera One — Product Specifications > Overview
+The Velvera One is part of Velvera's Flagship Series, offering premium materials, durable build, and long-term software support. Designed for users seeking high performance and refined aesthetics, it delivers a future-ready experience with storage options suited for all needs.
+--- [5] Company: Velvera Technologies | Document: software_upgrade_policy | Section: Software & Updates > VelveraOS Features by Series
+- Feature: VelveraOS | One Series: 6.0 | Edge Series: 6.0 | Nexus Series: 6.0 AI | Core Series: 6.0 Lite | Start Series: 6.0 Go
+- Feature: Version AI Assistant Gaming Mode Desktop Mode | One Series: Advanced Pro ₹ | Edge Series: Standard Standard ₹ | Nexus Series: Premium Pro ₹ | Core Series: Basic Basic ₹ | Start Series: No No ₹
+- Feature: Multi-Window Multitask Privacy | One Series: Advanced ₹ | Edge Series: Standard ₹ | Nexus Series: Advanced ₹ | Core Series: Basic ₹ | Start Series: No ₹
+- Feature: Dashboard Live Translate | One Series: Yes | Edge Series: Yes | Nexus Series: Yes (AI- enhanced) | Core Series: No | Start Series: No
+- Feature: Velvera Studio (AI Suite) | One Series: Included | Edge Series: Optional | Nexus Series: Pre- installed | Core Series: Not Sup- ported | Start Series: Not Sup- ported
+
+======================================================================
+QUESTION q0833: What services does Velvera offer for its products?
+EXPECTED PASSAGES:
+  [P1] (file: warranty_and_service.md) Velvera is committed to delivering a worry-free ownership experience with transparent warranty coverage, nationwide service access, and AI-powered diagnostics. Whether you're in a metro city or a smaller town, support is always within reach.
+  [P2] (file: warranty_and_service.md) Velvera ensures nationwide accessibility and rapid repairs, backed by professional diagnostics and genuine parts. Their service network includes over 400 service centers, doorstep service in 200+ cities, and an Express Repair Program for same-day repairs on eligible issues.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Velvera Technologies | Document: warranty_and_service | Section: Warranty & Service > For Businesses
+Velvera - Technology, Refined. Life, Elevated.
+Crafted with precision. Powered by innovation. Designed for tomorrow.
+--- [2] Company: Velvera Technologies | Document: purchasing | Section: Availability & Purchase Options > 📞 Purchase Assistance
+Velvera - Technology, Refined. Life, Elevated.
+Crafted with precision. Powered by innovation. Designed for tomorrow.
+--- [3] Company: Velvera Technologies | Document: warranty_and_service | Section: Warranty & Service > Service Network
+Velvera ensures nationwide accessibility and rapid repairs, backed by professional diagnostics and genuine parts.
+--- [4] Company: Velvera Technologies | Document: servicing_details | Section: Servicing Details
+Service Process Overview: - Service booking: Initiate via Velvera App, website, or by contacting the nearest service center. - Diagnosis: Certified engineers assess reported issues, typically within 24 hours of product receipt. - Quote & Approval: Estimate shared for any non-warranty services or accidental damage; repairs begin post-approval. - Status Tracking: Transparent updates through app, SMS, and email notifications. - Delivery & Feedback: Products can be collected in person or delivered to the customer's address upon request.
+--- [5] Company: Velvera Technologies | Document: promotional_offers | Section: Bundle Offers & Packages > Student & Young Professional Offers
+Velvera - Technology, Refined. Life, Elevated.
+Crafted with precision. Powered by innovation. Designed for tomorrow.
+
+======================================================================
+QUESTION q0859: Why is ISO 9001:2015 certification important for Velvera service centers?
+EXPECTED PASSAGES:
+  [P1] (file: store_locations.md) ISO 9001:2015 certification is crucial for Velvera service centers as it signifies adherence to international quality management standards, ensuring the provision of high-quality services. This can enhance customer trust and satisfaction, particularly in technical support facilities like NewEdge Service Solutions in Jaipur and Zenith Smart Services in Bhubaneshwar.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Velvera Technologies | Document: store_locations | Section: Velvera Authorized Service Centers
+- Center ID Name: VC- 0168 South India Care Cen- ter | Service Cen- ter City State/UT Address: Chennai Tamil Nadu 17/3, Ko- dambakkam High Rd, Nungam- bakkam, Chennai 600034 | Contact Num- ber Certified Since: 044- 26952101 2018 | Lead Tech- ni- cian Email Type: Arvind N | Facility Walk- in Wait Time: sicc.chennai@velvera.com ISO 9001:2015 24 min
+- Center ID Name: VC- 0799 NewEdge Ser- vice Solu- JaipurRajasthan C-59, | Service Cen- ter City State/UT Address: Malviya Industrial Area, | Contact Num- ber Certified Since: 0141- 2766732 2021 | Lead Tech- ni- cian Email Type: Shaan Mathur | Facility Walk- in Wait Time: newedge.jpr@velvera.com ISO 9001:2015 16 min
+- Center ID Name: tions VC- 0242 Velocity Mo- bile | Service Cen- ter City State/UT Address: Jaipur 302017 Care SuratGujaratG-102, VR Mall, Dumas Road, Surat | Contact Num- ber Certified Since: 0261- 4021711 2020 | Lead Tech- ni- cian Email Type: Keval Dho- lakia | Facility Walk- in Wait Time: velocity.surat@velvera.com ISO 9001:2015 29 min
+- Center ID Name: VC- 0331 Aries Ser- vice Point | Service Cen- ter City State/UT Address: 395007 IndoreMadhya Pradesh 89B, Greater Brijesh- wari, Indore 452016 | Contact Num- ber Certified Since: 0731- 2999225 2019 | Lead Tech- ni- cian Email Type: Rashmi Shukla | Facility Walk- in Wait Time: aries.indore@velvera.com ISO 9001:2015 15 min
+- Center ID Name: VC- 0672 Zenith Smart Ser- vices | Service Cen- ter City State/UT Address: Bhubaneshwar Odisha64/7, Jaydev Vihar, Bhubanesh- war | Contact Num- ber Certified Since: 0674- 3029346 2021 | Lead Tech- ni- cian Email Type: Subrat Mishra | Facility Walk- in Wait Time: zenith.bbsr@velvera.com ISO 9001:2015 23 min
+- Center ID Name: VC- 0603 Maxtron De- vice | Service Cen- ter City State/UT Address: 751013 Care Chandigarh Chandigarh Plot 41, Industrial Area Phase 2, Chandi- garh 160002 | Contact Num- ber Certified Since: 0172- 2995123 2019 | Lead Tech- ni- cian Email Type: Avneet Saini | Facility Walk- in Wait Time: maxtron.chd@velvera.com ISO 9001:2015 19 min
+--- [2] Company: Velvera Technologies | Document: warranty_and_service | Section: Warranty & Service > Service Network > Authorized Service Centers
+- 400+ service centers across 29 states and union territories
+- ISO-certified facilities with trained Velvera technicians
+- Average walk-in service wait time: <30 minutes
+--- [3] Company: Velvera Technologies | Document: store_locations | Section: Velvera Authorized Service Centers
+- Center ter ID: VC- | Service Cen- Name: Akshara | City State/UT Address: PuneMaharashtra B-82, | Contact Num- Certified ni- ber Since: 020- 2019 | Lead Tech- Num- Certified ni- cian: Manas | Email:  | Walk- in Facility Wait Type Time: akshara.pune@velvera.com ISO 18
+- Center ter ID: 0472 | Service Cen- Name: Tech Solu- tions | City State/UT Address: Suyash Park, Baner, Pune 411045 | Contact Num- Certified ni- ber Since: 45100899 | Lead Tech- Num- Certified ni- cian: Kulka- rni | Email:  | Walk- in Facility Wait Type Time: 9001:2015 min
+- Center ter ID: VC- 0551 | Service Cen- Name: Spectra Ser- vice Hub | City State/UT Address: Lucknow Uttar Pradesh 4/489, Vishal Khand, Gomti Nagar, Lucknow 226010 | Contact Num- Certified ni- ber Since: 0522- 4031286 2020 | Lead Tech- Num- Certified ni- cian: Priya Tan- don | Email:  | Walk- in Facility Wait Type Time: spectra.lko@velvera.com ISO 9001:2015 25 min
+--- [4] Company: Velvera Technologies | Document: store_locations | Section: Velvera Authorized Service Centers
+- Center ID: VC- | Service Cen- ter Name: Riverstone KochiKerala54, | City State/UT Address: Riverstone KochiKerala54, | Contact Num- ber Certified Since: 0484- 2022 | Lead Tech- ni- cian Email: Athira riverstone.kochi@velvera.com ISO 22 | : Athira riverstone.kochi@velvera.com ISO 22 | Facility Type Walk- in Wait Time: Athira riverstone.kochi@velvera.com ISO 22
+- Center ID: 0827 | Service Cen- ter Name: Ser- vice Solu- tions | City State/UT Address: Sarovaram BioPark, Kakkanad, Kochi 682037 | Contact Num- ber Certified Since: 3560033 | Lead Tech- ni- cian Email: Se- bas- tian | :  | Facility Type Walk- in Wait Time: 9001:2015 min
+- Center ID: VC- 0104 | Service Cen- ter Name: Nexus Au- tho- rised Sup- port | City State/UT Address: NoidaUttar Pradesh D-22, Sector 10, Noida 201301 | Contact Num- ber Certified Since: 0120- 6679014 2018 | Lead Tech- ni- cian Email: Parth Mar- wah | : nexus.noida@velvera.com ISO 9001:2015 28 min | Facility Type Walk- in Wait Time: nexus.noida@velvera.com ISO 9001:2015 28 min
+--- [5] Company: Velvera Technologies | Document: awards_and_recognition | Section: Velvera: Awards and Recognition > Award Highlights
+Gold EcoVadis Certification (2025) Awarded to Velvera for leading environmental performance, responsible sourcing, and carbon footprint minimization-ranking in the global top tier for sustainable operations.
+
+======================================================================
+QUESTION q0834: How can I register a complaint with Velvera?
+EXPECTED PASSAGES:
+  [P1] (file: warranty_and_service.md) 1. **Register Complaint**: Via app, website, or customer care.
+2. **Schedule Appointment**: Choose in-store or doorstep service.
+3. **Real-Time Updates**: Track repair via SMS, app, or email.
+4. **Post-Service Summary**: Repair report + care status updated in the account.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Velvera Technologies | Document: servicing_details | Section: Servicing Details
+Service Process Overview: - Service booking: Initiate via Velvera App, website, or by contacting the nearest service center. - Diagnosis: Certified engineers assess reported issues, typically within 24 hours of product receipt. - Quote & Approval: Estimate shared for any non-warranty services or accidental damage; repairs begin post-approval. - Status Tracking: Transparent updates through app, SMS, and email notifications. - Delivery & Feedback: Products can be collected in person or delivered to the customer's address upon request.
+--- [2] Company: Velvera Technologies | Document: velvera_plus | Section: Velvera Plus — Extended Protection & Accidental Damage Plan > Claim Process
+1. Contact Support: Reach out via toll-free support, email, or in-app Service tab.
+2. Remote Troubleshooting: Velvera agents diagnose the issue.
+3. Pickup & Service: For damages or hardware issues, Velvera arranges pickup (where available); most repairs completed within 3-5 business days.
+4. Express Replacement: For major faults or urgent needs, eligible customers receive a replacement device in advance.
+5. Claim Limitation: Maximum of 2 accidental damage claims per year; unlimited hardware defect claims during coverage.
+--- [3] Company: Velvera Technologies | Document: audio_usage_guide | Section: Velvera Audio Series — Usage Guide > All Models: General Care & Support
+- Register your product in the Velvera Audio app for warranty and software updates.
+- Avoid exposing devices to extreme heat, humidity, or direct sunlight.
+- For troubleshooting or support, visit www.velvera.com/support or call 1800-123-VELVERA.
+Enjoy elevated listening-Velvera, where technology meets refinement.
+--- [4] Company: Velvera Technologies | Document: velvera_watch | Section: Velvera Watch Series — Product Specification Document > Contact
+For sales inquiries or after-sales support, please visit [company website] or call 1-800-VELVERA.
+--- [5] Company: Velvera Technologies | Document: usage_guide | Section: Do’s & Don’ts — Velvera Usage Guide > DO’s
+- Register Your Product Register your Velvera device on the Velvera Care App within 30 days to activate extended warranty benefits.
+- Use Certified Accessories Always use Velvera-certified chargers, cables, and cases to maintain optimal device performance and ensure safety.
+- Update Regularly Keep your device updated with the latest VelveraOS releases and security patches to benefit from new features and critical fixes.
+- Back Up Your Data Use Velvera Cloud or local backup options to safely store contacts, media, and documents.
+- Clean Responsibly
+  - Clean your device using microfiber cloths and non-abrasive cleaning
+
+======================================================================
+QUESTION q0842: Does Velvera offer a tablet option with its devices?
+EXPECTED PASSAGES:
+  [P1] (file: build_your_own.md) Yes, Velvera offers a tablet option with the Creative Professional Tablet Workstation configuration.
+  [P2] (file: build_your_own.md) | Series | Velvera Pad Pro |
+| Model | Velvera Pad Pro 12.9" 512GB |
+| Display | 12.9" OLED |
+| Accessories | Velvera Pencil, Velvera Keyboard, Stand Pro |
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Velvera Technologies | Document: tablet_catalog | Section: Velvera Tablets Catalog 2025 > Tablet Series — Velvera Pad > Velvera Pad Models & Pricing
+Compatible with Velvera Pencil and Velvera Keyboard (sold separately)
+Velvera - Technology, Refined. Life, Elevated.
+Crafted with precision. Powered by innovation. Designed for tomorrow.
+--- [2] Company: Velvera Technologies | Document: velvera_pad | Section: Velvera Pad Series — Product Specification Document
+The Velvera Pad Series delivers a compelling combination of productivity and entertainment in a premium tablet form-factor. Designed for creativity and performance, these tablets are ideal for work, play, and everything in between.
+--- [3] Company: Velvera Technologies | Document: velvra_expanded_catalog | Section: Velvera Complete Product Catalog 2025 > Tablet Series — Velvera Pad
+- Model: Velvera Pad 11" 128GB | Display Size: 11" IPS LCD | Processor Storage/RAM Features: Snapdragon 870 128GB / 8GB | Processor Storage/RAM Features: Wi-Fi, Stereo Speakers | Price (INR): ₹32,999 | Price (USD): $399
+- Model: Velvera Pad 11" 256GB | Display Size: 11" IPS LCD | Processor Storage/RAM Features: Snapdragon 870 256GB / 8GB | Processor Storage/RAM Features: Wi-Fi, Stereo Speakers | Price (INR): ₹37,999 | Price (USD): $459
+- Model: Velvera Pad Pro 12.9" 256GB | Display Size: 12.9" OLED | Processor Storage/RAM Features: Snapdragon 8+ Gen 1 256GB / 12GB | Processor Storage/RAM Features: Wi-Fi + 5G, Quad Speakers | Price (INR): ₹54,999 | Price (USD): $659
+- Model: Velvera Pad Pro 12.9" 512GB | Display Size: 12.9" OLED | Processor Storage/RAM Features: Snapdragon 8+ Gen 1 512GB / 12GB | Processor Storage/RAM Features: Wi-Fi + 5G, Quad Speakers | Price (INR): ₹64,999 | Price (USD): $779
+- Model: Velvera Pad Pro 12.9" 1TB | Display Size: 12.9" OLED | Processor Storage/RAM Features: Snapdragon 8+ Gen 1 1TB / 16GB | Processor Storage/RAM Features: Wi-Fi + 5G, Quad Speakers | Price (INR): ₹79,999 | Price (USD): $959
+--- [4] Company: Velvera Technologies | Document: tablet_catalog | Section: Velvera Tablets Catalog 2025 > Tablet Series — Velvera Pad > Velvera Pad Models & Pricing
+- Model: Velvera Pad 11" 128GB | Display Size: 11" IPS LCD | Processor Storage/RAM Features: Snapdragon 870 128GB / 8GB | Processor Storage/RAM Features: Wi-Fi, Stereo Speakers | Price (INR): ₹32,999 | Price (USD): $399
+- Model: Velvera Pad 11" 256GB | Display Size: 11" IPS LCD | Processor Storage/RAM Features: Snapdragon 870 256GB / 8GB | Processor Storage/RAM Features: Wi-Fi, Stereo Speakers | Price (INR): ₹37,999 | Price (USD): $459
+- Model: Velvera Pad Pro 12.9" 256GB | Display Size: 12.9" OLED | Processor Storage/RAM Features: Snapdragon 8+ Gen 1 256GB / 12GB | Processor Storage/RAM Features: Wi-Fi + 5G, Quad Speakers | Price (INR): ₹54,999 | Price (USD): $659
+- Model: Velvera Pad Pro 12.9" 512GB | Display Size: 12.9" OLED | Processor Storage/RAM Features: Snapdragon 8+ Gen 1 512GB / 12GB | Processor Storage/RAM Features: Wi-Fi + 5G, Quad Speakers | Price (INR): ₹64,999 | Price (USD): $779
+- Model: Velvera Pad Pro 12.9" 1TB | Display Size: 12.9" OLED | Processor Storage/RAM Features: Snapdragon 8+ Gen 1 1TB / 16GB | Processor Storage/RAM Features: Wi-Fi + 5G, Quad Speakers | Price (INR): ₹79,999 | Price (USD): $959
+--- [5] Company: Velvera Technologies | Document: velvra_expanded_catalog | Section: Velvera Complete Product Catalog 2025 > Tablet Series — Velvera Pad
+Productivity and entertainment redefined. Our tablet lineup offers the perfect balance of performance, portability, and creativity tools.
+
+======================================================================
+QUESTION q0849: Why might a user prefer the Velvera Edge Pro over the standard Velvera Edge?
+EXPECTED PASSAGES:
+  [P1] (file: velvera_edge.md) ## Velvera Edge Pro (256GB / 512GB)
+- **Processor**: Enhanced for AI performance
+- **RAM**: 12GB LPDDR5X
+- **Main Camera**: Additional 8MP Telephoto with OIS
+- **Battery**: Larger capacity with 18W wireless charging
+- **Audio**: Enhanced stereo with Hi-Res audio support
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Velvera Technologies | Document: velvera_edge | Section: Velvera Edge Series — Product Specification > Velvera Edge Pro (256GB / 512GB) > Common Upgrades Over Standard Edge
+- Processor: V5+ AI-Tuned SoC (4x3.0GHz + 4x2.2GHz, enhanced for AI performance)
+- GPU: Mali V535 AI-Enhanced
+- RAM: 12GB LPDDR5X
+- Main Camera: Additional 8MP f/2.4 Telephoto with OIS (3x Optical Zoom)
+- Battery: 4600mAh Li-Ion (non-removable)
+- Charging: 45W Fast Charging (wired); 18W wireless charging
+- OS: VelveraOS 14 Pro (exclusive AI features)
+- Audio: Enhanced stereo with Hi-Res audio support
+--- [2] Company: Velvera Technologies | Document: velvera_edge | Section: Velvera Edge Series — Product Specification > Model Comparison Table
+- Model: Velvera Edge 128GB | Processor: V5 Octa- core | RAMStorageBatteryRear Cameras: 8GB 128GB4400mAh 50MP wide + 12MP ultra-wide | Fast Charg- ing: 33W | Price (INR/USD): ₹42,999 / $519
+- Model: Velvera Edge 256GB | Processor: V5 Octa- core | RAMStorageBatteryRear Cameras: 8GB 256GB4400mAh 50MP wide + 12MP ultra-wide | Fast Charg- ing: 33W | Price (INR/USD): ₹47,999 / $579
+- Model: Velvera Edge Pro 256GB | Processor: V5+ AI- Tuned SoC | RAMStorageBatteryRear Cameras: 12GB256GB4600mAh 50MP wide + 12MP UW + 8MP tele- photo+OIS | Fast Charg- ing: 45W | Price (INR/USD): ₹54,999 / $659
+- Model: Velvera Edge Pro 512GB | Processor: V5+ AI- Tuned SoC | RAMStorageBatteryRear Cameras: 12GB512GB4600mAh 50MP wide + 12MP UW + 8MP tele- photo+OIS | Fast Charg- ing: 45W | Price (INR/USD): ₹61,999 / $749
+--- [3] Company: Velvera Technologies | Document: velvra_expanded_catalog | Section: Velvera Complete Product Catalog 2025 > Compact Series — Velvera Edge
+Premium performance, perfect pocketability. The Edge series is ideal for users who prefer smaller phones without compromising on power.
+--- [4] Company: Velvera Technologies | Document: velvera_edge | Section: Velvera Edge Series — Product Specification
+Premium performance, perfect pocketability. The Edge series is ideal for users who prefer smaller phones without compromising on power.
+--- [5] Company: Velvera Technologies | Document: phone_catalog | Section: Velvera Phones Catalog 2025 > Compact Series — Velvera Edge
+Premium performance, perfect pocketability. The Edge series is ideal for users who prefer smaller phones without compromising on power.
+
+======================================================================
+QUESTION q0843: What are the unique features of the Velvera Nexus series?
+EXPECTED PASSAGES:
+  [P1] (file: phone_usage_guide.md) ### AI-Centric Series ― Velvera Nexus
+- **AI First**: Powerful NeuralCore X/X+ engines. Real-time transcription, captioning, translation, and auto-summary.
+- **Velvera Studio**: Pre-installed productivity suite: notes, smart edit, code inference.
+- **Best Use**: Creators, students, frequent note-takers, multilingual users.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Velvera Technologies | Document: phone_catalog | Section: Velvera Phones Catalog 2025 > AI-Centric Series — Velvera Nexus
+The Nexus series is designed for thinkers, builders, and creators. AI-first architecture powers everything from smart photography to real-time captioning and note generation.
+--- [2] Company: Velvera Technologies | Document: velvra_expanded_catalog | Section: Velvera Complete Product Catalog 2025 > AI-Centric Series — Velvera Nexus
+The Nexus series is designed for thinkers, builders, and creators. AI-first architecture powers everything from smart photography to real-time captioning and note generation.
+--- [3] Company: Velvera Technologies | Document: velvera_nexus | Section: Velvera Nexus 1 Series — Specifications
+The Velvera Nexus 1 Series is built for creators, developers, and productivityfirst users. Featuring AI-first architecture powered by Velvera NeuralCore, this series delivers real-time offline intelligence, immersive visuals, and Velvera Studio - a complete AI productivity suite - preinstalled on every device.
+--- [4] Company: Velvera Technologies | Document: build_your_own | Section: Velvera Build Your Own Product Plan — Configure Your Custom Device > Example Customization Configurations > 3. AI Productivity Enthusiast
+- Attribute: Series | Configuration: Velvera Nexus
+- Attribute: Model | Configuration: Velvera Nexus 1 Pro 1TB
+- Attribute: Display | Configuration: 6.8" HDR10+ LTPO
+- Attribute: Processor | Configuration: NeuralCore X+
+- Attribute: Storage / RAM | Configuration: 1TB / 16GB
+- Attribute: Camera System | Configuration: Triple Lens + Macro (64MP), AI Smart Capture
+- Attribute: Color | Configuration: Deep Ocean Blue
+- Attribute: Battery | Configuration: 5000mAh
+- Attribute: Special Features | Configuration: Multi-language Translation, Code Inference, AI Studio
+- Attribute: Operating System | Configuration: VelveraOS
+- Attribute: Accessories | Configuration: Leather Case, Screen Protector, 100W Desktop Hub
+- Attribute: Warranty | Configuration: 3 Years Premium
+- Attribute: Total Price (INR) | Configuration: ₹97,996 (Device + selected accessories)
+--- [5] Company: Velvera Technologies | Document: velvera_nexus | Section: Velvera Nexus 1 Series — Specifications > What’s in the Box
+Velvera - Technology, Refined. Life, Elevated.
+Crafted with precision. Powered by innovation. Designed for tomorrow.
+
+======================================================================
+QUESTION q0863: What devices are included in the Family Connect Pack?
+EXPECTED PASSAGES:
+  [P1] (file: promotional_offers.md) | Bundle Name | Included Devices | Add-ons Included | Total Value | Bundle Price (INR) | You Save |
+|----------------------------|--------------------------------------|------------------------------------------|-------------|-------------------|----------|
+| **Family Connect Pack** | 2x Velvera Core Max 256GB + 2x Velvera Watch SE | Family Cloud Plan, 4 Cases | ₹1,05,996 | ₹89,999 | ₹15,997 |
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Velvera Technologies | Document: promotional_offers | Section: Bundle Offers & Packages
+- Bundle Name: Creator Pro Pack | Included Devices: Velvera One Pro 512GB + Velvera Pad Pro 256GB | Add-ons Included: Smart Stylus, Keyboard, Magnetic Pad | Total Value: ₹1,37,998₹1,19,999 | Bundle Price (INR): ₹1,37,998₹1,19,999 | You Save: ₹17,999
+- Bundle Name: Ultimate Power Kit | Included Devices: Velvera One Ultra 1TB + Velvera Watch Pro | Add-ons Included: Wireless Dock, Premium Case, Buds Pro | Total Value: ₹1,48,998₹1,29,999 | Bundle Price (INR): ₹1,48,998₹1,29,999 | You Save: ₹18,999
+- Bundle Name: AI Pro- ductivity Suite | Included Devices: Velvera Nexus 1 Pro 1TB + Velvera Pad 11" | Add-ons Included: Velvera Studio Pro, Cloud Storage | Total Value: ₹1,24,998₹1,09,999 | Bundle Price (INR): ₹1,24,998₹1,09,999 | You Save: ₹14,999
+- Bundle Name: Family Connect Pack | Included Devices: 2x Velvera Core Max 256GB + 2x Velvera Watch SE | Add-ons Included: Family Cloud Plan, 4 Cases | Total Value: ₹1,05,996₹89,999 | Bundle Price (INR): ₹1,05,996₹89,999 | You Save: ₹15,997
+--- [2] Company: Velvera Technologies | Document: tablet_usage_guide | Section: Velvera Pad Series — Usage Guide > Getting Started > 1. Unboxing and Setup
+- Included in the Box: Velvera Pad, 33W/45W USB-C power adapter, USB-C cable, Quick Start Guide, SIM ejector tool (Pro models only)
+- Optional Accessories: Velvera Pencil, Velvera Keyboard
+--- [3] Company: Velvera Technologies | Document: velvera_core | Section: Velvera Core — Product Specifications > Packaging & Accessories
+- Box Contents: Device, 18-30W Power Adapter (model dependent), USBC cable, SIM ejector, Basic TPU clear case, Quick Start Guide, Warranty Card
+--- [4] Company: Velvera Technologies | Document: velvra_expanded_catalog | Section: Velvera Complete Product Catalog 2025 > Accessories & Add-ons > Charging Solutions
+- Product: Velvera 65W GaN Charger | Compatibility: All Velvera Devices | Features: Fast Charging, Compact | Price (INR): ₹3,499 | Price (USD): $42
+- Product: Velvera 100W Desktop Hub | Compatibility: Laptops + Phones | Features: 4-Port, Wireless Pad | Price (INR): ₹7,999 | Price (USD): $96
+- Product: Velvera Wireless Dock | Compatibility: Phones + Watch + Buds | Features: 3-in-1 Charging Station | Price (INR): ₹8,999 | Price (USD): $109
+- Product: Velvera SuperSafe Battery | Compatibility: One Series | Features: 5000mAh, Magnetic Mount | Price (INR): ₹4,999 | Price (USD): $59
+--- [5] Company: Velvera Technologies | Document: velvera_watch | Section: Velvera Watch Series — Product Specification Document > Package Contents
+- Velvera Watch [Model]
+- Magnetic Charging Cable / Wireless Charger
+- Quick Start Guide
+- Additional Strap (Ocean Band for Premium)
+
+======================================================================
+QUESTION q0827: Why might Velvera choose to offer Premium after-sales support for Special Edition holders?
+EXPECTED PASSAGES:
+  [P1] (file: special_editions.md) Premium after-sales support is included for Special Edition holders, likely to enhance customer satisfaction and maintain the exclusivity and high value of these limited edition products.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Velvera Technologies | Document: special_editions | Section: Special Edition & Anniversary Edition Models > Exclusive Bundles & Accessories > Key Details
+- Special & Anniversary Editions are produced in limited runs, individually numbered, and authenticated with certificates of origin.
+- All special models feature edition-exclusive themes, wallpapers, and packaging.
+- Premium after-sales support included for Special Edition holders.
+- Availability: Select online channels and flagship Velvera retail lounges.
+--- [2] Company: Velvera Technologies | Document: special_editions | Section: Special Edition & Anniversary Edition Models
+To celebrate milestones and offer unique collector's pieces, Velvera unveils a curated line of Special and Anniversary Edition products. These exclusive models combine technological excellence with commemorative artistry, distinctive finishes, and bundled exclusives.
+--- [3] Company: Velvera Technologies | Document: special_editions | Section: Special Edition & Anniversary Edition Models > Velvera Special & Anniversary Edition Smartphones
+- Model: Velvera One Ultra 1TB Astral Edition | Edition Name: Astral Special Edition (2025) | Display: 6.9" LTPO 2.0, 144Hz | Storage/RAM Unique Features: 1TB / 16GB | Storage/RAM Unique Features: Blue titanium frame, Meteorite Black back, Engraved serial, Custom theme, Numbered units | Price (INR) Price (USD): ₹1,09,999 $1,319
+- Model: Velvera One Pro 512GB Aurora Gold | Edition Name: 10th An- niversary Collector's Edition | Display: 6.7" AMOLED HDR10+ | Storage/RAM Unique Features: 512GB / 12GB | Storage/RAM Unique Features: Aurora Gold finish, Commemorative box, Signed certificate, Anniversary UI accents | Price (INR) Price (USD): ₹87,999$1,059
+- Model: Velvera Edge Pro 256GB Alpine White | Edition Name: Alpine Limited Edition | Display: 6.1" OLED | Storage/RAM Unique Features: 256GB / 12GB | Storage/RAM Unique Features: Matte Alpine White, Frosted alloy sides, Exclusive wallpapers, Etched edition number | Price (INR) Price (USD): ₹63,999$769
+- Model: Velvera Nexus 1 Pro 1TB Iridescent | Edition Name: Aurora Prism Special Edition | Display: 6.8" HDR10+ LTPO | Storage/RAM Unique Features: 1TB / 16GB | Storage/RAM Unique Features: Iridescent glass back, AI-tuned sound pack, Aurora UI package, Limited to 600 units | Price (INR) Price (USD): ₹99,999$1,199
+- Model: Velvera Core Max 256GB Forest Green | Edition Name: Eco+ Plant-a- Tree Edition | Display: 6.7" FHD+ | Storage/RAM Unique Features: 256GB / 6GB | Storage/RAM Unique Features: Forest Green textured finish, Biodegradable case included, Tree planted per unit | Price (INR) Price (USD): ₹34,999$429
+--- [4] Company: Velvera Technologies | Document: special_editions | Section: Special Edition & Anniversary Edition Models > Velvera Pad & Audio Special Edition Lineup
+- Model: Velvera Pad Pro 12.9" 1TB Midnight | Edition Name: Midnight Gallery Edition | Storage/RAM Unique Features: 1TB / 16GB | Storage/RAM Unique Features: Deep matte black, Artful etching, Stylus with special tip, Exclusive digital artwork pack | Price (INR): ₹97,999 | Price (USD): $1,169
+- Model: Velvera Buds Deluxe Sakura | Edition Name: Sakura Pink Limited Edition | Storage/RAM Unique Features: N/A | Storage/RAM Unique Features: Metallic Sakura Pink, Cherry blossom case, Spring sound presets, Numbered set | Price (INR): ₹19,499 | Price (USD): $237
+--- [5] Company: Velvera Technologies | Document: velvera_plus | Section: Velvera Plus — Extended Protection & Accidental Damage Plan
+Velvera Plus is our premium, optional paid service plan designed to safeguard your Velvera product investment. Extend your warranty, gain accidental damage protection, and experience prioritized support-ensuring peace of mind and seamless service, year after year.
+
+======================================================================
+QUESTION q0854: Why might a customer choose Velvera Plus over standard coverage?
+EXPECTED PASSAGES:
+  [P1] (file: velvera_plus.md) Velvera Plus offers several advantages over standard coverage, including extended warranty up to 3 years, accidental damage protection, priority support, international service assistance, express replacement service, and free shipping for repairs. These benefits provide enhanced protection and convenience, ensuring peace of mind for customers.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Velvera Technologies | Document: velvera_plus | Section: Velvera Plus — Extended Protection & Accidental Damage Plan
+Velvera Plus is our premium, optional paid service plan designed to safeguard your Velvera product investment. Extend your warranty, gain accidental damage protection, and experience prioritized support-ensuring peace of mind and seamless service, year after year.
+--- [2] Company: Velvera Technologies | Document: velvera_plus | Section: Velvera Plus — Extended Protection & Accidental Damage Plan > Velvera Plus Service Plan Benefits
+- Coverage Area: Coverage Period Parts & Labor Accidental Damage (Drops, Spills) Battery Replacement Express Replacement Service Free Shipping (Repairs) 24x7 Priority Support International Service Assistance | Standard Warranty: 1 Year Included Not Covered 1 time/12 months Not Included Not Included Not Included Not Included | Velvera Plus Plan: Up to 3 Years Included Included (limits apply) Up to 2 times/plan Included Included (2/yr) Included Included
+--- [3] Company: Velvera Technologies | Document: velvera_plus | Section: Velvera Plus — Extended Protection & Accidental Damage Plan > What’s Included
+- Extended Warranty: Adds 1 or 2 years (total up to 3 years) device warranty, including all manufacturing defects.
+- Accidental Damage Protection: Covers screen, body, and internal hardware repairs due to accidental drops, liquid spills, electrical surges, and more (2 claims per year, deductible applies).
+- Battery Coverage: Free replacement for performance degradation (max 2 batteries during coverage).
+- Express Replacement Service: Receive a replacement device before returning the original for eligible issues.
+- Priority Support: 24x7 hotline and live chat access with expert technicians.
+- International Service: Coverage honored at authorized Velvera service points globally.
+- Free Shipping for Repairs: Doorstep pickup and delivery for service requests (up to 2 times per year).
+--- [4] Company: Velvera Technologies | Document: warranty_and_service | Section: Warranty & Service > Warranty Coverage
+Velvera Care+ includes: - Free screen replacement - Liquid damage protection - Priority service - Two claims per coverage year
+--- [5] Company: Velvera Technologies | Document: velvera_plus | Section: Velvera Plus — Extended Protection & Accidental Damage Plan > Plan Pricing by Product Category
+- Device Type: Flagship & Pro Phones | Coverage Duration: 2 Years | Price (INR): ₹7,999 | Price (USD): $95 | Key Notes: Includes accident protection, battery
+- Device Type: Flagship & Pro Phones | Coverage Duration: 3 Years | Price (INR): ₹11,999 | Price (USD): $145 | Key Notes: 
+- Device Type: Compact Series Phones | Coverage Duration: 2 Years | Price (INR): ₹6,499 | Price (USD): $78 | Key Notes: 
+- Device Type: Compact Series Phones | Coverage Duration: 3 Years | Price (INR): ₹9,499 | Price (USD): $115 | Key Notes: 
+- Device Type: AI-Centric | Coverage Duration: 2 Years | Price (INR): ₹8,499 | Price (USD): $102 | Key Notes: 
+- Device Type: Phones (Nexus) AI-Centric | Coverage Duration: 3 Years | Price (INR): ₹12,499 | Price (USD): $151 | Key Notes: 
+- Device Type: Phones (Nexus) Reliable & Budget Phones | Coverage Duration: 2 Years | Price (INR): ₹4,499 | Price (USD): $54 | Key Notes: Available for Core, Start series only
+- Device Type: Reliable & Budget Phones | Coverage Duration: 3 Years | Price (INR): ₹6,499 | Price (USD): $78 | Key Notes: 
+- Device Type: Velvera Pad (Tablets) | Coverage Duration: 2 Years | Price (INR): ₹7,499 | Price (USD): $91 | Key Notes: Also covers Velvera Pencil & Keyboard
+- Device Type: Velvera Pad (Tablets) | Coverage Duration: 3 Years | Price (INR): ₹10,999 | Price (USD): $133 | Key Notes: 
+- Device Type: Velvera Watch (Wearables) | Coverage Duration: 2 Years | Price (INR): ₹3,299 | Price (USD): $40 | Key Notes: 
+- Device Type: Velvera Watch (Wearables) | Coverage Duration: 3 Years | Price (INR): ₹4,799 | Price (USD): $58 | Key Notes: 
+- Device Type: Velvera Audio Products | Coverage Duration: 2 Years | Price (INR): ₹2,199 | Price (USD): $27 | Key Notes: 
+- Device Type: Velvera Audio Products | Coverage Duration: 3 Years | Price (INR): ₹3,099 | Price (USD): $37 | Key Notes: 
+
+======================================================================
+QUESTION q0826: How do Velvera's Special Edition watches differ in features?
+EXPECTED PASSAGES:
+  [P1] (file: special_editions.md) The Velvera Watch Deluxe Heritage Edition includes a classic brown leather band, a Blue domed crown, and a numbered caseback. The Mariner Anniversary Edition features a Deep Blue ceramic, a Brass bezel, and an engraved anniversary logo. Both have distinct health features, but the Mariner Edition offers additional diving mode features and exclusive tide faces.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Velvera Technologies | Document: special_editions | Section: Special Edition & Anniversary Edition Models > Velvera Special & Collector Watch Editions
+- Model: Velvera Watch Deluxe 46mm Heritage | Edition Name: Heritage Edition | Display: 1.9" LTPO AMOLED | Health Features: ECG, SpO2, Stress, GPS | Unique Features: Classic brown leather band, Blue domed crown, Numbered caseback, Heritage interface | Price (INR) Price (USD): ₹44,999$545
+- Model: Velvera Watch Premium 49mm Mariner | Edition Name: Mariner Anniver- sary Edition | Display: 2.1" Sap- phire AMOLED | Health Features: All Pro features + Diving mode | Unique Features: Deep Blue ceramic, Brass bezel, Engraved anniversary logo, Exclusive tide faces | Price (INR) Price (USD): ₹69,999$849
+--- [2] Company: Velvera Technologies | Document: special_editions | Section: Special Edition & Anniversary Edition Models > Exclusive Bundles & Accessories > Key Details
+- Special & Anniversary Editions are produced in limited runs, individually numbered, and authenticated with certificates of origin.
+- All special models feature edition-exclusive themes, wallpapers, and packaging.
+- Premium after-sales support included for Special Edition holders.
+- Availability: Select online channels and flagship Velvera retail lounges.
+--- [3] Company: Velvera Technologies | Document: special_editions | Section: Special Edition & Anniversary Edition Models
+To celebrate milestones and offer unique collector's pieces, Velvera unveils a curated line of Special and Anniversary Edition products. These exclusive models combine technological excellence with commemorative artistry, distinctive finishes, and bundled exclusives.
+--- [4] Company: Velvera Technologies | Document: velvera_watch | Section: Velvera Watch Series — Product Specification Document > Detailed Specifications > 2. Health & Activity Features
+- Standard Models (42mm & 46mm):
+  - Real-time Heart Rate Monitoring
+  - Sleep Tracking (Deep, Light, REM)
+  - Step Counter (Pedometer)
+  - Calorie Burn Estimation
+- Deluxe Models (42mm & 46mm):
+  - ECG Measurement
+  - SpO₹ Monitoring
+  - Stress Detection
+  - Multi-sport Fitness Modes
+  - Integrated GPS
+- Premium Model (49mm):
+  - All Deluxe Features
+  - Advanced Diving Mode (Water Resistant up to 100m/10ATM)
+  - Emergency SOS
+  - Altimeter & Barometer
+  - Skin Temperature Sensor
+--- [5] Company: Velvera Technologies | Document: special_editions | Section: Special Edition & Anniversary Edition Models > Velvera Special & Anniversary Edition Smartphones
+- Model: Velvera One Ultra 1TB Astral Edition | Edition Name: Astral Special Edition (2025) | Display: 6.9" LTPO 2.0, 144Hz | Storage/RAM Unique Features: 1TB / 16GB | Storage/RAM Unique Features: Blue titanium frame, Meteorite Black back, Engraved serial, Custom theme, Numbered units | Price (INR) Price (USD): ₹1,09,999 $1,319
+- Model: Velvera One Pro 512GB Aurora Gold | Edition Name: 10th An- niversary Collector's Edition | Display: 6.7" AMOLED HDR10+ | Storage/RAM Unique Features: 512GB / 12GB | Storage/RAM Unique Features: Aurora Gold finish, Commemorative box, Signed certificate, Anniversary UI accents | Price (INR) Price (USD): ₹87,999$1,059
+- Model: Velvera Edge Pro 256GB Alpine White | Edition Name: Alpine Limited Edition | Display: 6.1" OLED | Storage/RAM Unique Features: 256GB / 12GB | Storage/RAM Unique Features: Matte Alpine White, Frosted alloy sides, Exclusive wallpapers, Etched edition number | Price (INR) Price (USD): ₹63,999$769
+- Model: Velvera Nexus 1 Pro 1TB Iridescent | Edition Name: Aurora Prism Special Edition | Display: 6.8" HDR10+ LTPO | Storage/RAM Unique Features: 1TB / 16GB | Storage/RAM Unique Features: Iridescent glass back, AI-tuned sound pack, Aurora UI package, Limited to 600 units | Price (INR) Price (USD): ₹99,999$1,199
+- Model: Velvera Core Max 256GB Forest Green | Edition Name: Eco+ Plant-a- Tree Edition | Display: 6.7" FHD+ | Storage/RAM Unique Features: 256GB / 6GB | Storage/RAM Unique Features: Forest Green textured finish, Biodegradable case included, Tree planted per unit | Price (INR) Price (USD): ₹34,999$429
+
+======================================================================
+QUESTION q0836: Does Velvera offer doorstep service?
+EXPECTED PASSAGES:
+  [P1] (file: warranty_and_service.md) Yes, Velvera offers doorstep service in over 200+ cities, which includes pick and drop repair and on-site minor repairs. Customers can book these services via the Velvera Care App.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Velvera Technologies | Document: warranty_and_service | Section: Warranty & Service > Service Network > Doorstep Service
+- Available in 200+ cities
+- Includes:
+  - Pick & drop repair
+  - On-site minor repairs (battery, port, software)
+- Book via the Velvera Care App
+--- [2] Company: Velvera Technologies | Document: servicing_details | Section: Servicing Details
+Service Process Overview: - Service booking: Initiate via Velvera App, website, or by contacting the nearest service center. - Diagnosis: Certified engineers assess reported issues, typically within 24 hours of product receipt. - Quote & Approval: Estimate shared for any non-warranty services or accidental damage; repairs begin post-approval. - Status Tracking: Transparent updates through app, SMS, and email notifications. - Delivery & Feedback: Products can be collected in person or delivered to the customer's address upon request.
+--- [3] Company: Velvera Technologies | Document: warranty_and_service | Section: Warranty & Service
+Velvera is committed to delivering a worry-free ownership experience with transparent warranty coverage, nationwide service access, and AI-powered diagnostics. Whether you're in a metro city or a smaller town, support is always within reach.
+--- [4] Company: Velvera Technologies | Document: store_locations | Section: Velvera Store Locations
+- Contact Store Store ID: VL- 001 | Contact Store Store Name: Velvera Experi- ence Center | Contact City: Bengaluru Karnataka 12 MG Road, Trinity Circle, Bengaluru 560001 | Contact State/UT Address: Bengaluru Karnataka 12 MG Road, Trinity Circle, Bengaluru 560001 | Contact Num- ber Hours: 080- 46620013 10 AM 8 PM, Mon- | Contact Opening Manager Name: - Shreya Narayan | Contact Opening Manager Email: mgroad.blr@velvera.com
+- Contact Store Store ID: VL- 002 | Contact Store Store Name: Velvera Store Mum- bai Central | Contact City: MumbaiMaharashtra 401, Skyhigh Mall, Tardeo, Mumbai 400034 | Contact State/UT Address: MumbaiMaharashtra 401, Skyhigh Mall, Tardeo, Mumbai 400034 | Contact Num- ber Hours: Sun 022- 35012142 9 | Contact Opening Manager Name: 10:30 AM - PM, Daily Pranav Shetty | Contact Opening Manager Email: mum.central@velvera.com
+- Contact Store Store ID: VL- 003 | Contact Store Store Name: Velvera Signa- ture Hyder- abad | Contact City: Hyderabad Telangana Plot 15, Jubilee Hills, | Contact State/UT Address: Road No. 36, Hyderabad 500033 | Contact Num- ber Hours: 040- 78932216 11 AM 8 PM, Mon- | Contact Opening Manager Name: - Mehul Iyer | Contact Opening Manager Email: jubilee.hyd@velvera.com
+- Contact Store Store ID: VL- 004 | Contact Store Store Name: Velvera City Centre Delhi | Contact City: New Delhi Delhi | Contact State/UT Address: F-12, Connaught Place, New Delhi 110001 | Contact Num- ber Hours: Sun 011- 49300618 10 AM - 8:30 PM, Daily | Contact Opening Manager Name: Isha Ras- togi | Contact Opening Manager Email: cp.delhi@velvera.com
+- Contact Store Store ID: VL- 005 | Contact Store Store Name: Velvera Mall of Kochi | Contact City: Kochi Kerala | Contact State/UT Address: Unit 108, Lulu Mall, Edappally, Kochi 682024 | Contact Num- ber Hours: 0484- 6729021 10 AM - 9 PM, All Days | Contact Opening Manager Name: Thomas Mathew lulumall.kochi@velvera.com | Contact Opening Manager Email: Thomas Mathew lulumall.kochi@velvera.com
+- Contact Store Store ID: VL- 006 | Contact Store Store Name: Velvera Galaxy Ahmed- abad | Contact City: Ahmedabad Gujarat3rd Floor, Galaxy Highstreet, Prahlad Nagar, | Contact State/UT Address: Ahmedabad | Contact Num- ber Hours: 079- 65500411 11 AM 8 PM, Mon- Sun | Contact Opening Manager Name: - Vidhi Soni | Contact Opening Manager Email: gal.ahmedabad@velvera.com
+- Contact Store Store ID: VL- 007 | Contact Store Store Name: Velvera Salt Lake City | Contact City: 380015 KolkataWest Ben- gal Plot 221, Sector V, Salt | Contact State/UT Address: Lake City, Kolkata 700091 | Contact Num- ber Hours: 033- 41290238 10:30 AM - 8:30 PM, Daily | Contact Opening Manager Name: Rajdeep Baner- jee slc.kolkata@velvera.com | Contact Opening Manager Email: Rajdeep Baner- jee slc.kolkata@velvera.com
+--- [5] Company: Velvera Technologies | Document: warranty_and_service | Section: Warranty & Service > Service Network
+Velvera ensures nationwide accessibility and rapid repairs, backed by professional diagnostics and genuine parts.
+
+======================================================================
+QUESTION q0850: How can I find the price for the different Velvera Edge variants?
+EXPECTED PASSAGES:
+  [P1] (file: velvera_edge.md) ## Models & Variants
+- Navigate to the section detailing different variants for both Velvera Edge and Edge Pro.
+- Observe the price listed under each variant: 
+ - Velvera Edge 128GB: ₹42,999 / $519
+ - Velvera Edge 256GB: ₹47,999 / $579
+ - Velvera Edge Pro 256GB: ₹54,999 / $659
+ - Velvera Edge Pro 512GB: ₹61,999 / $749
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Velvera Technologies | Document: velvra_expanded_catalog | Section: Velvera Complete Product Catalog 2025 > Compact Series — Velvera Edge > Velvera Edge Models & Pricing
+- Model: Velvera Edge 128GB | Display Size: 6.1" OLED | Processor: Octa-core V5 Chip | : 128GB 8GB | Storage/RAM: / | Battery: 4400mAh | Price (INR): ₹42,999 | Price (USD): $519
+- Model: Velvera | Display Size: 6.1" | Processor: Octa-core | : 256GB 8GB | Storage/RAM: / | Battery: 4400mAh | Price (INR): ₹47,999 | Price (USD): $579
+- Model: Edge 256GB Velvera | Display Size: OLED 6.1" | Processor: V5 Chip V5+ | : 256GB | Storage/RAM: / | Battery: 4600mAh | Price (INR): ₹54,999 | Price (USD): $659
+- Model: Edge Pro 256GB | Display Size: OLED | Processor: AI-Tuned SoC | : 12GB | Storage/RAM:  | Battery:  | Price (INR):  | Price (USD): 
+--- [2] Company: Velvera Technologies | Document: velvera_edge | Section: Velvera Edge Series — Product Specification > Velvera Edge (128GB / 256GB) > Variants > Velvera Edge 128GB
+- RAM: 8GB LPDDR5
+- Storage: 128GB UFS 3.1
+- Battery: 4400mAh
+- Price: ₹42,999 ($519)
+--- [3] Company: Velvera Technologies | Document: phone_catalog | Section: Velvera Phones Catalog 2025 > Compact Series — Velvera Edge > Velvera Edge Models & Pricing
+- Model: Velvera Edge 128GB | Display Size: 6.1" OLED | Processor: Octa-core V5 Chip | : 128GB 8GB | Storage/RAM: / | Battery: 4400mAh | Price (INR): ₹42,999 | Price (USD): $519
+- Model: Velvera | Display Size: 6.1" | Processor: Octa-core | : 256GB 8GB | Storage/RAM: / | Battery: 4400mAh | Price (INR): ₹47,999 | Price (USD): $579
+- Model: Edge 256GB Velvera | Display Size: OLED 6.1" | Processor: V5 Chip V5+ | : 256GB | Storage/RAM: / | Battery: 4600mAh | Price (INR): ₹54,999 | Price (USD): $659
+- Model: Edge Pro 256GB | Display Size: OLED | Processor: AI-Tuned SoC | : 12GB | Storage/RAM:  | Battery:  | Price (INR):  | Price (USD): 
+--- [4] Company: Velvera Technologies | Document: velvera_edge | Section: Velvera Edge Series — Product Specification > Velvera Edge (128GB / 256GB) > Variants > Velvera Edge 256GB
+- RAM: 8GB LPDDR5
+- Storage: 256GB UFS 3.1
+- Battery: 4400mAh
+- Price: ₹47,999 ($579)
+--- [5] Company: Velvera Technologies | Document: velvera_edge | Section: Velvera Edge Series — Product Specification > Model Comparison Table
+- Model: Velvera Edge 128GB | Processor: V5 Octa- core | RAMStorageBatteryRear Cameras: 8GB 128GB4400mAh 50MP wide + 12MP ultra-wide | Fast Charg- ing: 33W | Price (INR/USD): ₹42,999 / $519
+- Model: Velvera Edge 256GB | Processor: V5 Octa- core | RAMStorageBatteryRear Cameras: 8GB 256GB4400mAh 50MP wide + 12MP ultra-wide | Fast Charg- ing: 33W | Price (INR/USD): ₹47,999 / $579
+- Model: Velvera Edge Pro 256GB | Processor: V5+ AI- Tuned SoC | RAMStorageBatteryRear Cameras: 12GB256GB4600mAh 50MP wide + 12MP UW + 8MP tele- photo+OIS | Fast Charg- ing: 45W | Price (INR/USD): ₹54,999 / $659
+- Model: Velvera Edge Pro 512GB | Processor: V5+ AI- Tuned SoC | RAMStorageBatteryRear Cameras: 12GB512GB4600mAh 50MP wide + 12MP UW + 8MP tele- photo+OIS | Fast Charg- ing: 45W | Price (INR/USD): ₹61,999 / $749
+
+======================================================================
+QUESTION q0837: What makes Velvera Care+ an attractive option for customers?
+EXPECTED PASSAGES:
+  [P1] (file: warranty_and_service.md) Velvera Care+ includes benefits such as free screen replacement, liquid damage protection, priority service, and allows two claims per coverage year. These features offer customers enhanced protection and convenience beyond standard warranties.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Velvera Technologies | Document: servicing_details | Section: Servicing Details
+Additional Support: - Same-day screen replacement at select centers for Velvera Care+ users (subject to slot availability). - Genuine Velvera parts and 90-day post-repair warranty for paid repairs. - Dedicated support hotline for Care+ members: 1800-210-5030
+--- [2] Company: Velvera Technologies | Document: warranty_and_service | Section: Warranty & Service > Warranty Coverage
+Velvera Care+ includes: - Free screen replacement - Liquid damage protection - Priority service - Two claims per coverage year
+--- [3] Company: Velvera Technologies | Document: velvera_plus | Section: Velvera Plus — Extended Protection & Accidental Damage Plan
+Velvera Plus is our premium, optional paid service plan designed to safeguard your Velvera product investment. Extend your warranty, gain accidental damage protection, and experience prioritized support-ensuring peace of mind and seamless service, year after year.
+--- [4] Company: Velvera Technologies | Document: promotional_offers | Section: Bundle Offers & Packages > Student & Young Professional Offers
+Velvera - Technology, Refined. Life, Elevated.
+Crafted with precision. Powered by innovation. Designed for tomorrow.
+--- [5] Company: Velvera Technologies | Document: velvra_expanded_catalog | Section: Velvera Complete Product Catalog 2025 > Reliable Series — Velvera Core
+Powerful, affordable, and thoughtfully designed. The Core lineup brings flagship durability and OS quality to accessible price points.
+
+======================================================================
+QUESTION q0841: Why might a user choose the AI Productivity Enthusiast configuration?
+EXPECTED PASSAGES:
+  [P1] (file: build_your_own.md) | Attribute | Configuration |
+|----------------------|------------------------------------------------------|
+| Series | Velvera Nexus |
+| Model | Velvera Nexus 1 Pro 1TB |
+| Processor | NeuralCore X+, offering advanced AI capabilities |
+| Storage / RAM | 1TB / 16GB, suitable for high-demand applications |
+| Special Features | Multi-language Translation, Code Inference, AI Studio, beneficial for productivity |
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Velvera Technologies | Document: velvra_expanded_catalog | Section: Velvera Complete Product Catalog 2025 > AI-Centric Series — Velvera Nexus
+The Nexus series is designed for thinkers, builders, and creators. AI-first architecture powers everything from smart photography to real-time captioning and note generation.
+--- [2] Company: Velvera Technologies | Document: software_upgrade_policy | Section: Software & Updates > Upgrade Recommendations
+- For Power Users: Stick with One or Nexus series to enjoy full feature continuity through OS 7, 8, and beyond.
+- For Budget Users: Core and Start Series still get essential security updates and performance enhancements for peace of mind.
+- For Developers & Early Adopters: Nexus series gets Beta Access to future VelveraOS versions through the Velvera Labs Program.
+--- [3] Company: Velvera Technologies | Document: velvera_nexus | Section: Velvera Nexus 1 Series — Specifications
+The Velvera Nexus 1 Series is built for creators, developers, and productivityfirst users. Featuring AI-first architecture powered by Velvera NeuralCore, this series delivers real-time offline intelligence, immersive visuals, and Velvera Studio - a complete AI productivity suite - preinstalled on every device.
+--- [4] Company: Velvera Technologies | Document: phone_catalog | Section: Velvera Phones Catalog 2025 > AI-Centric Series — Velvera Nexus
+The Nexus series is designed for thinkers, builders, and creators. AI-first architecture powers everything from smart photography to real-time captioning and note generation.
+--- [5] Company: Velvera Technologies | Document: build_your_own | Section: Velvera Build Your Own Product Plan — Configure Your Custom Device > Example Customization Configurations > 3. AI Productivity Enthusiast
+- Attribute: Series | Configuration: Velvera Nexus
+- Attribute: Model | Configuration: Velvera Nexus 1 Pro 1TB
+- Attribute: Display | Configuration: 6.8" HDR10+ LTPO
+- Attribute: Processor | Configuration: NeuralCore X+
+- Attribute: Storage / RAM | Configuration: 1TB / 16GB
+- Attribute: Camera System | Configuration: Triple Lens + Macro (64MP), AI Smart Capture
+- Attribute: Color | Configuration: Deep Ocean Blue
+- Attribute: Battery | Configuration: 5000mAh
+- Attribute: Special Features | Configuration: Multi-language Translation, Code Inference, AI Studio
+- Attribute: Operating System | Configuration: VelveraOS
+- Attribute: Accessories | Configuration: Leather Case, Screen Protector, 100W Desktop Hub
+- Attribute: Warranty | Configuration: 3 Years Premium
+- Attribute: Total Price (INR) | Configuration: ₹97,996 (Device + selected accessories)
+
+======================================================================
+QUESTION q0824: What are the unique features of Velvera's Special & Anniversary Edition smartphones?
+EXPECTED PASSAGES:
+  [P1] (file: special_editions.md) Velvera Special & Anniversary Edition smartphones offer unique features such as a Blue titanium frame, Meteorite Black back, engraved serial numbers, and custom themes for the Astral Special Edition. The 10th Anniversary Collector’s Edition has an Aurora Gold finish and comes with a signed certificate and commemorative UI accents. The Alpine Limited Edition has a Matte Alpine White finish and frosted alloy sides, while the Aurora Prism Special Edition features an Iridescent glass back and AI-tuned sound pack. The Eco+ Plant-a-Tree Edition includes a Forest Green textured finish with a biodegradable case.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Velvera Technologies | Document: special_editions | Section: Special Edition & Anniversary Edition Models > Exclusive Bundles & Accessories > Key Details
+- Special & Anniversary Editions are produced in limited runs, individually numbered, and authenticated with certificates of origin.
+- All special models feature edition-exclusive themes, wallpapers, and packaging.
+- Premium after-sales support included for Special Edition holders.
+- Availability: Select online channels and flagship Velvera retail lounges.
+--- [2] Company: Velvera Technologies | Document: special_editions | Section: Special Edition & Anniversary Edition Models
+To celebrate milestones and offer unique collector's pieces, Velvera unveils a curated line of Special and Anniversary Edition products. These exclusive models combine technological excellence with commemorative artistry, distinctive finishes, and bundled exclusives.
+--- [3] Company: Velvera Technologies | Document: special_editions | Section: Special Edition & Anniversary Edition Models > Velvera Special & Anniversary Edition Smartphones
+- Model: Velvera One Ultra 1TB Astral Edition | Edition Name: Astral Special Edition (2025) | Display: 6.9" LTPO 2.0, 144Hz | Storage/RAM Unique Features: 1TB / 16GB | Storage/RAM Unique Features: Blue titanium frame, Meteorite Black back, Engraved serial, Custom theme, Numbered units | Price (INR) Price (USD): ₹1,09,999 $1,319
+- Model: Velvera One Pro 512GB Aurora Gold | Edition Name: 10th An- niversary Collector's Edition | Display: 6.7" AMOLED HDR10+ | Storage/RAM Unique Features: 512GB / 12GB | Storage/RAM Unique Features: Aurora Gold finish, Commemorative box, Signed certificate, Anniversary UI accents | Price (INR) Price (USD): ₹87,999$1,059
+- Model: Velvera Edge Pro 256GB Alpine White | Edition Name: Alpine Limited Edition | Display: 6.1" OLED | Storage/RAM Unique Features: 256GB / 12GB | Storage/RAM Unique Features: Matte Alpine White, Frosted alloy sides, Exclusive wallpapers, Etched edition number | Price (INR) Price (USD): ₹63,999$769
+- Model: Velvera Nexus 1 Pro 1TB Iridescent | Edition Name: Aurora Prism Special Edition | Display: 6.8" HDR10+ LTPO | Storage/RAM Unique Features: 1TB / 16GB | Storage/RAM Unique Features: Iridescent glass back, AI-tuned sound pack, Aurora UI package, Limited to 600 units | Price (INR) Price (USD): ₹99,999$1,199
+- Model: Velvera Core Max 256GB Forest Green | Edition Name: Eco+ Plant-a- Tree Edition | Display: 6.7" FHD+ | Storage/RAM Unique Features: 256GB / 6GB | Storage/RAM Unique Features: Forest Green textured finish, Biodegradable case included, Tree planted per unit | Price (INR) Price (USD): ₹34,999$429
+--- [4] Company: Velvera Technologies | Document: special_editions | Section: Special Edition & Anniversary Edition Models > Velvera Special & Collector Watch Editions
+- Model: Velvera Watch Deluxe 46mm Heritage | Edition Name: Heritage Edition | Display: 1.9" LTPO AMOLED | Health Features: ECG, SpO2, Stress, GPS | Unique Features: Classic brown leather band, Blue domed crown, Numbered caseback, Heritage interface | Price (INR) Price (USD): ₹44,999$545
+- Model: Velvera Watch Premium 49mm Mariner | Edition Name: Mariner Anniver- sary Edition | Display: 2.1" Sap- phire AMOLED | Health Features: All Pro features + Diving mode | Unique Features: Deep Blue ceramic, Brass bezel, Engraved anniversary logo, Exclusive tide faces | Price (INR) Price (USD): ₹69,999$849
+--- [5] Company: Velvera Technologies | Document: special_editions | Section: Special Edition & Anniversary Edition Models > Exclusive Bundles & Accessories
+- Bundle Name: Velvera One Collector Set | Included Products: Velvera One Ultra Astral Edition + Leather Case + 65W GaN Charger + Certificate | Unique Items: Numbered display stand, Com- memorative book | Price (INR): ₹1,24,999$1,509 | Price (USD): 
+- Bundle Name: Velvera Anniversary Experience Box | Included Products: Velvera One Pro Anniversary Edition + Buds Sakura + Watch Heritage | Unique Items: Custom gift wrap, Thank you letter signed by CEO | Price (INR): ₹1,39,999$1,689 | Price (USD): 
+
+======================================================================
+QUESTION q0861: Does Velvera have an authorized service center in Kochi?
+EXPECTED PASSAGES:
+  [P1] (file: store_locations.md) Yes, Velvera has an authorized service center in Kochi called Riverstone Service Solutions, located at 54, Sarovaram BioPark, Kakkanad. You can reach them at 0484-3560033 or email Athira Sebastian at riverstone.kochi@velvera.com.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Velvera Technologies | Document: store_locations | Section: Velvera Authorized Service Centers
+- Center ID: VC- | Service Cen- ter Name: Riverstone KochiKerala54, | City State/UT Address: Riverstone KochiKerala54, | Contact Num- ber Certified Since: 0484- 2022 | Lead Tech- ni- cian Email: Athira riverstone.kochi@velvera.com ISO 22 | : Athira riverstone.kochi@velvera.com ISO 22 | Facility Type Walk- in Wait Time: Athira riverstone.kochi@velvera.com ISO 22
+- Center ID: 0827 | Service Cen- ter Name: Ser- vice Solu- tions | City State/UT Address: Sarovaram BioPark, Kakkanad, Kochi 682037 | Contact Num- ber Certified Since: 3560033 | Lead Tech- ni- cian Email: Se- bas- tian | :  | Facility Type Walk- in Wait Time: 9001:2015 min
+- Center ID: VC- 0104 | Service Cen- ter Name: Nexus Au- tho- rised Sup- port | City State/UT Address: NoidaUttar Pradesh D-22, Sector 10, Noida 201301 | Contact Num- ber Certified Since: 0120- 6679014 2018 | Lead Tech- ni- cian Email: Parth Mar- wah | : nexus.noida@velvera.com ISO 9001:2015 28 min | Facility Type Walk- in Wait Time: nexus.noida@velvera.com ISO 9001:2015 28 min
+--- [2] Company: Velvera Technologies | Document: store_locations | Section: Velvera Store Locations
+- Contact Store Store ID: VL- 001 | Contact Store Store Name: Velvera Experi- ence Center | Contact City: Bengaluru Karnataka 12 MG Road, Trinity Circle, Bengaluru 560001 | Contact State/UT Address: Bengaluru Karnataka 12 MG Road, Trinity Circle, Bengaluru 560001 | Contact Num- ber Hours: 080- 46620013 10 AM 8 PM, Mon- | Contact Opening Manager Name: - Shreya Narayan | Contact Opening Manager Email: mgroad.blr@velvera.com
+- Contact Store Store ID: VL- 002 | Contact Store Store Name: Velvera Store Mum- bai Central | Contact City: MumbaiMaharashtra 401, Skyhigh Mall, Tardeo, Mumbai 400034 | Contact State/UT Address: MumbaiMaharashtra 401, Skyhigh Mall, Tardeo, Mumbai 400034 | Contact Num- ber Hours: Sun 022- 35012142 9 | Contact Opening Manager Name: 10:30 AM - PM, Daily Pranav Shetty | Contact Opening Manager Email: mum.central@velvera.com
+- Contact Store Store ID: VL- 003 | Contact Store Store Name: Velvera Signa- ture Hyder- abad | Contact City: Hyderabad Telangana Plot 15, Jubilee Hills, | Contact State/UT Address: Road No. 36, Hyderabad 500033 | Contact Num- ber Hours: 040- 78932216 11 AM 8 PM, Mon- | Contact Opening Manager Name: - Mehul Iyer | Contact Opening Manager Email: jubilee.hyd@velvera.com
+- Contact Store Store ID: VL- 004 | Contact Store Store Name: Velvera City Centre Delhi | Contact City: New Delhi Delhi | Contact State/UT Address: F-12, Connaught Place, New Delhi 110001 | Contact Num- ber Hours: Sun 011- 49300618 10 AM - 8:30 PM, Daily | Contact Opening Manager Name: Isha Ras- togi | Contact Opening Manager Email: cp.delhi@velvera.com
+- Contact Store Store ID: VL- 005 | Contact Store Store Name: Velvera Mall of Kochi | Contact City: Kochi Kerala | Contact State/UT Address: Unit 108, Lulu Mall, Edappally, Kochi 682024 | Contact Num- ber Hours: 0484- 6729021 10 AM - 9 PM, All Days | Contact Opening Manager Name: Thomas Mathew lulumall.kochi@velvera.com | Contact Opening Manager Email: Thomas Mathew lulumall.kochi@velvera.com
+- Contact Store Store ID: VL- 006 | Contact Store Store Name: Velvera Galaxy Ahmed- abad | Contact City: Ahmedabad Gujarat3rd Floor, Galaxy Highstreet, Prahlad Nagar, | Contact State/UT Address: Ahmedabad | Contact Num- ber Hours: 079- 65500411 11 AM 8 PM, Mon- Sun | Contact Opening Manager Name: - Vidhi Soni | Contact Opening Manager Email: gal.ahmedabad@velvera.com
+- Contact Store Store ID: VL- 007 | Contact Store Store Name: Velvera Salt Lake City | Contact City: 380015 KolkataWest Ben- gal Plot 221, Sector V, Salt | Contact State/UT Address: Lake City, Kolkata 700091 | Contact Num- ber Hours: 033- 41290238 10:30 AM - 8:30 PM, Daily | Contact Opening Manager Name: Rajdeep Baner- jee slc.kolkata@velvera.com | Contact Opening Manager Email: Rajdeep Baner- jee slc.kolkata@velvera.com
+--- [3] Company: Velvera Technologies | Document: store_locations | Section: Velvera Authorized Service Centers
+- Center ter ID: VC- | Service Cen- Name: Akshara | City State/UT Address: PuneMaharashtra B-82, | Contact Num- Certified ni- ber Since: 020- 2019 | Lead Tech- Num- Certified ni- cian: Manas | Email:  | Walk- in Facility Wait Type Time: akshara.pune@velvera.com ISO 18
+- Center ter ID: 0472 | Service Cen- Name: Tech Solu- tions | City State/UT Address: Suyash Park, Baner, Pune 411045 | Contact Num- Certified ni- ber Since: 45100899 | Lead Tech- Num- Certified ni- cian: Kulka- rni | Email:  | Walk- in Facility Wait Type Time: 9001:2015 min
+- Center ter ID: VC- 0551 | Service Cen- Name: Spectra Ser- vice Hub | City State/UT Address: Lucknow Uttar Pradesh 4/489, Vishal Khand, Gomti Nagar, Lucknow 226010 | Contact Num- Certified ni- ber Since: 0522- 4031286 2020 | Lead Tech- Num- Certified ni- cian: Priya Tan- don | Email:  | Walk- in Facility Wait Type Time: spectra.lko@velvera.com ISO 9001:2015 25 min
+--- [4] Company: Velvera Technologies | Document: store_locations | Section: Velvera Authorized Service Centers
+- Center ID Name: VC- 0168 South India Care Cen- ter | Service Cen- ter City State/UT Address: Chennai Tamil Nadu 17/3, Ko- dambakkam High Rd, Nungam- bakkam, Chennai 600034 | Contact Num- ber Certified Since: 044- 26952101 2018 | Lead Tech- ni- cian Email Type: Arvind N | Facility Walk- in Wait Time: sicc.chennai@velvera.com ISO 9001:2015 24 min
+- Center ID Name: VC- 0799 NewEdge Ser- vice Solu- JaipurRajasthan C-59, | Service Cen- ter City State/UT Address: Malviya Industrial Area, | Contact Num- ber Certified Since: 0141- 2766732 2021 | Lead Tech- ni- cian Email Type: Shaan Mathur | Facility Walk- in Wait Time: newedge.jpr@velvera.com ISO 9001:2015 16 min
+- Center ID Name: tions VC- 0242 Velocity Mo- bile | Service Cen- ter City State/UT Address: Jaipur 302017 Care SuratGujaratG-102, VR Mall, Dumas Road, Surat | Contact Num- ber Certified Since: 0261- 4021711 2020 | Lead Tech- ni- cian Email Type: Keval Dho- lakia | Facility Walk- in Wait Time: velocity.surat@velvera.com ISO 9001:2015 29 min
+- Center ID Name: VC- 0331 Aries Ser- vice Point | Service Cen- ter City State/UT Address: 395007 IndoreMadhya Pradesh 89B, Greater Brijesh- wari, Indore 452016 | Contact Num- ber Certified Since: 0731- 2999225 2019 | Lead Tech- ni- cian Email Type: Rashmi Shukla | Facility Walk- in Wait Time: aries.indore@velvera.com ISO 9001:2015 15 min
+- Center ID Name: VC- 0672 Zenith Smart Ser- vices | Service Cen- ter City State/UT Address: Bhubaneshwar Odisha64/7, Jaydev Vihar, Bhubanesh- war | Contact Num- ber Certified Since: 0674- 3029346 2021 | Lead Tech- ni- cian Email Type: Subrat Mishra | Facility Walk- in Wait Time: zenith.bbsr@velvera.com ISO 9001:2015 23 min
+- Center ID Name: VC- 0603 Maxtron De- vice | Service Cen- ter City State/UT Address: 751013 Care Chandigarh Chandigarh Plot 41, Industrial Area Phase 2, Chandi- garh 160002 | Contact Num- ber Certified Since: 0172- 2995123 2019 | Lead Tech- ni- cian Email Type: Avneet Saini | Facility Walk- in Wait Time: maxtron.chd@velvera.com ISO 9001:2015 19 min
+--- [5] Company: Velvera Technologies | Document: warranty_and_service | Section: Warranty & Service > Service Network > Authorized Service Centers
+- 400+ service centers across 29 states and union territories
+- ISO-certified facilities with trained Velvera technicians
+- Average walk-in service wait time: <30 minutes
+
+======================================================================
+QUESTION q0835: How does Velvera's warranty for smartwatches differ from that for audio products?
+EXPECTED PASSAGES:
+  [P1] (file: warranty_and_service.md) For smartwatches, Velvera offers a standard warranty of 24 months with extended warranty options up to 3 years priced between ₹1,299 and ₹2,999. The Velvera Care+ protection ranges from ₹1,999 to ₹3,999.
+  [P2] (file: warranty_and_service.md) For audio products, the standard warranty is 12 months with optional extensions up to 2 years costing ₹499 to ₹1,499. Velvera Care+ for audio products is available from ₹999 to ₹2,999.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Velvera Technologies | Document: velvera_audio | Section: Velvera Audio Series — Product Specification Document > Common Specifications
+- Warranty: 1 Year Limited Warranty (all models)
+- Customer Support: 24/7 Online and Phone Support
+- Companion App: Velvera Audio (iOS & Android)
+- Firmware Updates: Supported (via App)
+--- [2] Company: Velvera Technologies | Document: warranty_and_service | Section: Warranty & Service > Warranty Coverage
+- Product Category: Smartphones | Standard Warranty: 24 Months | Extended Warranty Options: Up to 4 Years (₹1,999-₹4,999) | Accidental Damage Protection: Velvera Care+ (₹2,999-₹7,999)
+- Product Category: Tablets | Standard Warranty: 24 Months | Extended Warranty Options: Up to 3 Years (₹1,499-₹3,999) | Accidental Damage Protection: Velvera Care+ (₹3,999-₹5,999)
+- Product Category: Smartwatches | Standard Warranty: 24 Months | Extended Warranty Options: Up to 3 Years (₹1,299-₹2,999) | Accidental Damage Protection: Velvera Care+ (₹1,999-₹3,999)
+- Product Category: Audio Products | Standard Warranty: 12 Months | Extended Warranty Options: Up to 2 Years (₹499-₹1,499) | Accidental Damage Protection: Velvera Care+ (₹999-₹2,999)
+- Product Category: Accessories | Standard Warranty: 12 Months | Extended Warranty Options: 2 Years (₹399-₹899) | Accidental Damage Protection: Not Available
+--- [3] Company: Velvera Technologies | Document: velvera_audio | Section: Velvera Audio Series — Product Specification Document > Product Models & Detailed Specifications > 1. Velvera Buds
+- Type: True Wireless Earbuds
+- Key Features:
+  - Active Noise Cancellation (ANC)
+  - Spatial Audio for Surround-like Experience
+  - Ergonomic In-ear Design
+  - Sweat & Splash Resistant (IPX4)
+  - Bluetooth 5.2 Connectivity
+  - Touch Controls (Play/Pause, Calls, Voice Assistant)
+- Battery Life: Up to 6 hours per charge, 24 hours total with case
+- Charging: USB-C Fast Charging (15 min = 1.5 hr playback)
+- Microphones: Dual-mic for Clear Calls
+- Colors Available: Black, White
+- Ear Tips: S/M/L (Silicone)
+- Price: ₹8,999 / $109
+--- [4] Company: Velvera Technologies | Document: velvra_expanded_catalog | Section: Velvera Complete Product Catalog 2025 > Wearables — Velvera Watch Series
+- Model: Velvera Watch Standard 42mm | Display: 1.7" AMOLED Heart Sleep, | Health Features: Rate, Steps | Battery Life: 5 days | Connectivity Price (INR): Bluetooth₹19,999 | Price (USD): $239
+- Model: Velvera Watch Standard 46mm | Display: 1.9" AMOLED | Health Features: Heart Rate, Sleep, Steps | Battery Life: 6 days | Connectivity Price (INR): Bluetooth₹22,999 | Price (USD): $279
+- Model: Velvera Watch Deluxe 42mm | Display: 1.7" LTPO AMOLED | Health Features: ECG, SpO2, Stress, GPS | Battery Life: 7 days | Connectivity Price (INR): LTE + Blue- tooth ₹32,999 | Price (USD): $399
+- Model: Velvera Watch Deluxe 46mm | Display: 1.9" LTPO AMOLED | Health Features: ECG, SpO2, Stress, GPS | Battery Life: 8 days | Connectivity Price (INR): LTE + Blue- tooth ₹36,999 | Price (USD): $449
+- Model: Velvera Watch Premium 49mm | Display: 2.1" Sap- phire AMOLED | Health Features: All Pro features + Diving mode | Battery Life: 10 days | Connectivity Price (INR): Satellite + LTE ₹54,999 | Price (USD): $659
+--- [5] Company: Velvera Technologies | Document: velvra_expanded_catalog | Section: Velvera Complete Product Catalog 2025 > Audio — Velvera Audio Series > Velvera Audio Models & Pricing
+- Model: Velvera Buds | Type: True Wire- less | Features: ANC, Spatial Audio | Battery Life: 24hrs total | Price (INR): ₹8,999 | Price (USD): $109
+- Model: Velvera Buds Deluxe | Type: True Wire- less | Features: Advanced ANC, Wireless Charging | Battery Life: 30hrs total | Price (INR): ₹14,999 | Price (USD): $179
+- Model: Velvera Buds Premium | Type: True Wire- less | Features: Adaptive ANC, Premium Drivers | Battery Life: 36hrs total | Price (INR): ₹19,999 | Price (USD): $239
+- Model: Velvera Headphones Deluxe | Type: Over- ear | Features: Studio-grade ANC, Hi-Res Audio | Battery Life: 40hrs | Price (INR): ₹24,999 | Price (USD): $299
+- Model: Velvera Headphones Premium | Type: Over- ear | Features: Planar Magnetic, Audiophile | Battery Life: 50hrs | Price (INR): ₹39,999 | Price (USD): $479
+
+======================================================================
+QUESTION q0860: How can I contact the Velvera store in New Delhi?
+EXPECTED PASSAGES:
+  [P1] (file: store_locations.md) You can contact the Velvera City Centre Delhi store by calling 011-49300618. Alternatively, you can email Isha Rastogi at cp.delhi@velvera.com. The store is located at F-12, Connaught Place, New Delhi 110001, and operates daily from 10 AM to 8:30 PM.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Velvera Technologies | Document: store_locations | Section: Velvera Store Locations
+- Contact Store Store ID: VL- 001 | Contact Store Store Name: Velvera Experi- ence Center | Contact City: Bengaluru Karnataka 12 MG Road, Trinity Circle, Bengaluru 560001 | Contact State/UT Address: Bengaluru Karnataka 12 MG Road, Trinity Circle, Bengaluru 560001 | Contact Num- ber Hours: 080- 46620013 10 AM 8 PM, Mon- | Contact Opening Manager Name: - Shreya Narayan | Contact Opening Manager Email: mgroad.blr@velvera.com
+- Contact Store Store ID: VL- 002 | Contact Store Store Name: Velvera Store Mum- bai Central | Contact City: MumbaiMaharashtra 401, Skyhigh Mall, Tardeo, Mumbai 400034 | Contact State/UT Address: MumbaiMaharashtra 401, Skyhigh Mall, Tardeo, Mumbai 400034 | Contact Num- ber Hours: Sun 022- 35012142 9 | Contact Opening Manager Name: 10:30 AM - PM, Daily Pranav Shetty | Contact Opening Manager Email: mum.central@velvera.com
+- Contact Store Store ID: VL- 003 | Contact Store Store Name: Velvera Signa- ture Hyder- abad | Contact City: Hyderabad Telangana Plot 15, Jubilee Hills, | Contact State/UT Address: Road No. 36, Hyderabad 500033 | Contact Num- ber Hours: 040- 78932216 11 AM 8 PM, Mon- | Contact Opening Manager Name: - Mehul Iyer | Contact Opening Manager Email: jubilee.hyd@velvera.com
+- Contact Store Store ID: VL- 004 | Contact Store Store Name: Velvera City Centre Delhi | Contact City: New Delhi Delhi | Contact State/UT Address: F-12, Connaught Place, New Delhi 110001 | Contact Num- ber Hours: Sun 011- 49300618 10 AM - 8:30 PM, Daily | Contact Opening Manager Name: Isha Ras- togi | Contact Opening Manager Email: cp.delhi@velvera.com
+- Contact Store Store ID: VL- 005 | Contact Store Store Name: Velvera Mall of Kochi | Contact City: Kochi Kerala | Contact State/UT Address: Unit 108, Lulu Mall, Edappally, Kochi 682024 | Contact Num- ber Hours: 0484- 6729021 10 AM - 9 PM, All Days | Contact Opening Manager Name: Thomas Mathew lulumall.kochi@velvera.com | Contact Opening Manager Email: Thomas Mathew lulumall.kochi@velvera.com
+- Contact Store Store ID: VL- 006 | Contact Store Store Name: Velvera Galaxy Ahmed- abad | Contact City: Ahmedabad Gujarat3rd Floor, Galaxy Highstreet, Prahlad Nagar, | Contact State/UT Address: Ahmedabad | Contact Num- ber Hours: 079- 65500411 11 AM 8 PM, Mon- Sun | Contact Opening Manager Name: - Vidhi Soni | Contact Opening Manager Email: gal.ahmedabad@velvera.com
+- Contact Store Store ID: VL- 007 | Contact Store Store Name: Velvera Salt Lake City | Contact City: 380015 KolkataWest Ben- gal Plot 221, Sector V, Salt | Contact State/UT Address: Lake City, Kolkata 700091 | Contact Num- ber Hours: 033- 41290238 10:30 AM - 8:30 PM, Daily | Contact Opening Manager Name: Rajdeep Baner- jee slc.kolkata@velvera.com | Contact Opening Manager Email: Rajdeep Baner- jee slc.kolkata@velvera.com
+--- [2] Company: Velvera Technologies | Document: store_locations | Section: Velvera Store Locations
+- Store Store ID: VL- 008 | Store Store Name: Velvera GVK One | City State/UT Address: Hyderabad Telangana S-09, GVK One Mall, Road 1, Banjara Hills, Hyderabad 500034 | Contact Num- ber Hours: 040- 67824681 10:30 AM - 9 PM, Daily | Contact Opening Manager Name: Smriti Desai | Contact Opening Manager Email: gvkone.hyd@velvera.com
+- Store Store ID: VL- 009 | Store Store Name: Velvera Sector 29 | City State/UT Address: Gurugram HaryanaShop 19, Leisure Valley Road, Sector 29, Gurugram 122001 | Contact Num- ber Hours: 0124- 4256701 11 AM - 8 PM, Mon- Sun 0172- | Contact Opening Manager Name: Harshad Kapoor | Contact Opening Manager Email: sector29.ggn@velvera.com
+- Store Store ID: VL- 010 | Store Store Name: Velvera Tril- lium Chandi- garh | City State/UT Address: Chandigarh Chandigarh Unit 2A, Trillium Mall, Industrial Area Phase 1, Chandigarh 160002 | Contact Num- ber Hours: 2990345 10 AM - 8 PM, Daily | Contact Opening Manager Name: Amanjeet Kaur | Contact Opening Manager Email: trillium.chd@velvera.com
+--- [3] Company: Velvera Technologies | Document: velvera_watch | Section: Velvera Watch Series — Product Specification Document > Contact
+For sales inquiries or after-sales support, please visit [company website] or call 1-800-VELVERA.
+--- [4] Company: Velvera Technologies | Document: purchasing | Section: Availability & Purchase Options > 📞 Purchase Assistance
+Need help choosing the right Velvera device?
+- Live Chat: 9 AM - 10 PM IST on Velvera.com
+- Phone Support: 1800-123-VELVERA (toll-free)
+- WhatsApp: Message us at +91 91234 56789
+--- [5] Company: Velvera Technologies | Document: store_locations | Section: Velvera Authorized Service Centers
+- Center ID Name: VC- 0168 South India Care Cen- ter | Service Cen- ter City State/UT Address: Chennai Tamil Nadu 17/3, Ko- dambakkam High Rd, Nungam- bakkam, Chennai 600034 | Contact Num- ber Certified Since: 044- 26952101 2018 | Lead Tech- ni- cian Email Type: Arvind N | Facility Walk- in Wait Time: sicc.chennai@velvera.com ISO 9001:2015 24 min
+- Center ID Name: VC- 0799 NewEdge Ser- vice Solu- JaipurRajasthan C-59, | Service Cen- ter City State/UT Address: Malviya Industrial Area, | Contact Num- ber Certified Since: 0141- 2766732 2021 | Lead Tech- ni- cian Email Type: Shaan Mathur | Facility Walk- in Wait Time: newedge.jpr@velvera.com ISO 9001:2015 16 min
+- Center ID Name: tions VC- 0242 Velocity Mo- bile | Service Cen- ter City State/UT Address: Jaipur 302017 Care SuratGujaratG-102, VR Mall, Dumas Road, Surat | Contact Num- ber Certified Since: 0261- 4021711 2020 | Lead Tech- ni- cian Email Type: Keval Dho- lakia | Facility Walk- in Wait Time: velocity.surat@velvera.com ISO 9001:2015 29 min
+- Center ID Name: VC- 0331 Aries Ser- vice Point | Service Cen- ter City State/UT Address: 395007 IndoreMadhya Pradesh 89B, Greater Brijesh- wari, Indore 452016 | Contact Num- ber Certified Since: 0731- 2999225 2019 | Lead Tech- ni- cian Email Type: Rashmi Shukla | Facility Walk- in Wait Time: aries.indore@velvera.com ISO 9001:2015 15 min
+- Center ID Name: VC- 0672 Zenith Smart Ser- vices | Service Cen- ter City State/UT Address: Bhubaneshwar Odisha64/7, Jaydev Vihar, Bhubanesh- war | Contact Num- ber Certified Since: 0674- 3029346 2021 | Lead Tech- ni- cian Email Type: Subrat Mishra | Facility Walk- in Wait Time: zenith.bbsr@velvera.com ISO 9001:2015 23 min
+- Center ID Name: VC- 0603 Maxtron De- vice | Service Cen- ter City State/UT Address: 751013 Care Chandigarh Chandigarh Plot 41, Industrial Area Phase 2, Chandi- garh 160002 | Contact Num- ber Certified Since: 0172- 2995123 2019 | Lead Tech- ni- cian Email Type: Avneet Saini | Facility Walk- in Wait Time: maxtron.chd@velvera.com ISO 9001:2015 19 min
+
+======================================================================
+QUESTION q0823: What additional accessories are available for the Velvera Pad Series?
+EXPECTED PASSAGES:
+  [P1] (file: velvera_pad.md) The Velvera Pad Series offers additional accessories such as the Velvera Pencil, which features wireless charging, 4096 pressure sensitivity, and tilt detection; and the Velvera Keyboard, which includes a magnetic attachment, full-size layout, trackpad, and an adjustable stand.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Velvera Technologies | Document: tablet_usage_guide | Section: Velvera Pad Series — Usage Guide > Getting Started > 1. Unboxing and Setup
+- Included in the Box: Velvera Pad, 33W/45W USB-C power adapter, USB-C cable, Quick Start Guide, SIM ejector tool (Pro models only)
+- Optional Accessories: Velvera Pencil, Velvera Keyboard
+--- [2] Company: Velvera Technologies | Document: velvera_pad | Section: Velvera Pad Series — Product Specification Document > Detailed Specifications > 1. Velvera Pad 11”
+Additional Features: - Face unlock - Multi-window support - Stylus (Velvera Pencil) support - Keyboard accessory support
+--- [3] Company: Velvera Technologies | Document: velvera_pad | Section: Velvera Pad Series — Product Specification Document > Accessories (Sold Separately)
+- Velvera Pencil: Wireless charging, 4096 pressure sensitivity, tilt detection
+- Velvera Keyboard: Magnetic attachment, full-size layout, trackpad, adjustable stand
+--- [4] Company: Velvera Technologies | Document: velvera_pad | Section: Velvera Pad Series — Product Specification Document
+The Velvera Pad Series delivers a compelling combination of productivity and entertainment in a premium tablet form-factor. Designed for creativity and performance, these tablets are ideal for work, play, and everything in between.
+--- [5] Company: Velvera Technologies | Document: velvra_expanded_catalog | Section: Velvera Complete Product Catalog 2025 > Accessories & Add-ons > Productivity Tools
+- Product: Velvera Pencil | Compatibility: Velvera Pad Series | Features: Pressure Sensitive, Tilt | Price (INR): ₹8,999 | Price (USD): $109
+- Product: Velvera Keyboard | Compatibility: Velvera Pad Series | Features: Backlit, Magnetic | Price (INR): ₹12,999 | Price (USD): $157
+- Product: Velvera Stand Pro | Compatibility: Phones + Tablets | Features: Adjustable, Wireless Charging | Price (INR): ₹5,999 | Price (USD): $72
+
+======================================================================
+QUESTION q0862: How does the Creator Pro Pack differ from the Ultimate Power Kit?
+EXPECTED PASSAGES:
+  [P1] (file: promotional_offers.md) | Bundle Name | Included Devices | Add-ons Included | Total Value | Bundle Price (INR) | You Save |
+|----------------------------|--------------------------------------|------------------------------------------|-------------|-------------------|----------|
+| **Creator Pro Pack** | Velvera One Pro 512GB + Velvera Pad Pro 256GB | Smart Stylus, Keyboard, Magnetic Pad | ₹1,37,998 | ₹1,19,999 | ₹17,999 |
+| **Ultimate Power Kit** | Velvera One Ultra 1TB + Velvera Watch Pro | Wireless Dock, Premium Case, Buds Pro | ₹1,48,998 | ₹1,29,999 | ₹18,999 |
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Velvera Technologies | Document: promotional_offers | Section: Bundle Offers & Packages
+- Bundle Name: Creator Pro Pack | Included Devices: Velvera One Pro 512GB + Velvera Pad Pro 256GB | Add-ons Included: Smart Stylus, Keyboard, Magnetic Pad | Total Value: ₹1,37,998₹1,19,999 | Bundle Price (INR): ₹1,37,998₹1,19,999 | You Save: ₹17,999
+- Bundle Name: Ultimate Power Kit | Included Devices: Velvera One Ultra 1TB + Velvera Watch Pro | Add-ons Included: Wireless Dock, Premium Case, Buds Pro | Total Value: ₹1,48,998₹1,29,999 | Bundle Price (INR): ₹1,48,998₹1,29,999 | You Save: ₹18,999
+- Bundle Name: AI Pro- ductivity Suite | Included Devices: Velvera Nexus 1 Pro 1TB + Velvera Pad 11" | Add-ons Included: Velvera Studio Pro, Cloud Storage | Total Value: ₹1,24,998₹1,09,999 | Bundle Price (INR): ₹1,24,998₹1,09,999 | You Save: ₹14,999
+- Bundle Name: Family Connect Pack | Included Devices: 2x Velvera Core Max 256GB + 2x Velvera Watch SE | Add-ons Included: Family Cloud Plan, 4 Cases | Total Value: ₹1,05,996₹89,999 | Bundle Price (INR): ₹1,05,996₹89,999 | You Save: ₹15,997
+--- [2] Company: Velvera Technologies | Document: build_your_own | Section: Velvera Build Your Own Product Plan — Configure Your Custom Device > Example Customization Configurations
+1. Power User Creator Bundle
+- Attribute: Series Model Display Processor Storage / RAM Camera System Color Battery Special Features Operating System Accessories Warranty Total Price (INR) | Configuration: Velvera One Pro Velvera One Pro 512GB 6.7" AMOLED HDR10+ Octa-core Velvera V7 512GB / 12GB Triple Lens + Macro (64MP) Titanium Gray 5000mAh Local AI Engine, 50W Wireless Charging, AI Studio VelveraOS Leather Case, Wireless Dock, Screen Protector 2 Years Extended ₹72,296 (Device + selected accessories)
+--- [3] Company: Velvera Technologies | Document: tablet_usage_guide | Section: Velvera Pad Series — Usage Guide > Getting Started > 1. Unboxing and Setup
+- Included in the Box: Velvera Pad, 33W/45W USB-C power adapter, USB-C cable, Quick Start Guide, SIM ejector tool (Pro models only)
+- Optional Accessories: Velvera Pencil, Velvera Keyboard
+--- [4] Company: Velvera Technologies | Document: special_editions | Section: Special Edition & Anniversary Edition Models > Exclusive Bundles & Accessories
+- Bundle Name: Velvera One Collector Set | Included Products: Velvera One Ultra Astral Edition + Leather Case + 65W GaN Charger + Certificate | Unique Items: Numbered display stand, Com- memorative book | Price (INR): ₹1,24,999$1,509 | Price (USD): 
+- Bundle Name: Velvera Anniversary Experience Box | Included Products: Velvera One Pro Anniversary Edition + Buds Sakura + Watch Heritage | Unique Items: Custom gift wrap, Thank you letter signed by CEO | Price (INR): ₹1,39,999$1,689 | Price (USD): 
+--- [5] Company: Velvera Technologies | Document: velvera_one_pro | Section: Velvera One Pro — Product Specifications > Overview
+The Velvera One Pro pushes the flagship experience further with a larger HDR10+ display, a triple-lens + macro camera system, and higher RAM configurations. Built for creators, professionals, and performance seekers, it delivers unmatched productivity and visual brilliance.
+
+======================================================================
+QUESTION q0858: What are the store locations available for Velvera in Hyderabad?
+EXPECTED PASSAGES:
+  [P1] (file: store_locations.md) In Hyderabad, Velvera has two store locations: Velvera Signature Hyderabad, located at Plot 15, Jubilee Hills, Road No. 36, and Velvera GVK One, situated at S-09, GVK One Mall, Road 1, Banjara Hills. Both stores offer a range of Velvera products and services to customers.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Velvera Technologies | Document: store_locations | Section: Velvera Store Locations
+- Store Store ID: VL- 008 | Store Store Name: Velvera GVK One | City State/UT Address: Hyderabad Telangana S-09, GVK One Mall, Road 1, Banjara Hills, Hyderabad 500034 | Contact Num- ber Hours: 040- 67824681 10:30 AM - 9 PM, Daily | Contact Opening Manager Name: Smriti Desai | Contact Opening Manager Email: gvkone.hyd@velvera.com
+- Store Store ID: VL- 009 | Store Store Name: Velvera Sector 29 | City State/UT Address: Gurugram HaryanaShop 19, Leisure Valley Road, Sector 29, Gurugram 122001 | Contact Num- ber Hours: 0124- 4256701 11 AM - 8 PM, Mon- Sun 0172- | Contact Opening Manager Name: Harshad Kapoor | Contact Opening Manager Email: sector29.ggn@velvera.com
+- Store Store ID: VL- 010 | Store Store Name: Velvera Tril- lium Chandi- garh | City State/UT Address: Chandigarh Chandigarh Unit 2A, Trillium Mall, Industrial Area Phase 1, Chandigarh 160002 | Contact Num- ber Hours: 2990345 10 AM - 8 PM, Daily | Contact Opening Manager Name: Amanjeet Kaur | Contact Opening Manager Email: trillium.chd@velvera.com
+--- [2] Company: Velvera Technologies | Document: store_locations | Section: Velvera Store Locations
+- Contact Store Store ID: VL- 001 | Contact Store Store Name: Velvera Experi- ence Center | Contact City: Bengaluru Karnataka 12 MG Road, Trinity Circle, Bengaluru 560001 | Contact State/UT Address: Bengaluru Karnataka 12 MG Road, Trinity Circle, Bengaluru 560001 | Contact Num- ber Hours: 080- 46620013 10 AM 8 PM, Mon- | Contact Opening Manager Name: - Shreya Narayan | Contact Opening Manager Email: mgroad.blr@velvera.com
+- Contact Store Store ID: VL- 002 | Contact Store Store Name: Velvera Store Mum- bai Central | Contact City: MumbaiMaharashtra 401, Skyhigh Mall, Tardeo, Mumbai 400034 | Contact State/UT Address: MumbaiMaharashtra 401, Skyhigh Mall, Tardeo, Mumbai 400034 | Contact Num- ber Hours: Sun 022- 35012142 9 | Contact Opening Manager Name: 10:30 AM - PM, Daily Pranav Shetty | Contact Opening Manager Email: mum.central@velvera.com
+- Contact Store Store ID: VL- 003 | Contact Store Store Name: Velvera Signa- ture Hyder- abad | Contact City: Hyderabad Telangana Plot 15, Jubilee Hills, | Contact State/UT Address: Road No. 36, Hyderabad 500033 | Contact Num- ber Hours: 040- 78932216 11 AM 8 PM, Mon- | Contact Opening Manager Name: - Mehul Iyer | Contact Opening Manager Email: jubilee.hyd@velvera.com
+- Contact Store Store ID: VL- 004 | Contact Store Store Name: Velvera City Centre Delhi | Contact City: New Delhi Delhi | Contact State/UT Address: F-12, Connaught Place, New Delhi 110001 | Contact Num- ber Hours: Sun 011- 49300618 10 AM - 8:30 PM, Daily | Contact Opening Manager Name: Isha Ras- togi | Contact Opening Manager Email: cp.delhi@velvera.com
+- Contact Store Store ID: VL- 005 | Contact Store Store Name: Velvera Mall of Kochi | Contact City: Kochi Kerala | Contact State/UT Address: Unit 108, Lulu Mall, Edappally, Kochi 682024 | Contact Num- ber Hours: 0484- 6729021 10 AM - 9 PM, All Days | Contact Opening Manager Name: Thomas Mathew lulumall.kochi@velvera.com | Contact Opening Manager Email: Thomas Mathew lulumall.kochi@velvera.com
+- Contact Store Store ID: VL- 006 | Contact Store Store Name: Velvera Galaxy Ahmed- abad | Contact City: Ahmedabad Gujarat3rd Floor, Galaxy Highstreet, Prahlad Nagar, | Contact State/UT Address: Ahmedabad | Contact Num- ber Hours: 079- 65500411 11 AM 8 PM, Mon- Sun | Contact Opening Manager Name: - Vidhi Soni | Contact Opening Manager Email: gal.ahmedabad@velvera.com
+- Contact Store Store ID: VL- 007 | Contact Store Store Name: Velvera Salt Lake City | Contact City: 380015 KolkataWest Ben- gal Plot 221, Sector V, Salt | Contact State/UT Address: Lake City, Kolkata 700091 | Contact Num- ber Hours: 033- 41290238 10:30 AM - 8:30 PM, Daily | Contact Opening Manager Name: Rajdeep Baner- jee slc.kolkata@velvera.com | Contact Opening Manager Email: Rajdeep Baner- jee slc.kolkata@velvera.com
+--- [3] Company: Velvera Technologies | Document: purchasing | Section: Availability & Purchase Options > Where to Buy
+· Official Website: Purchase directly from Velvera.com and enjoy exclusive online-only deals, custom configurations, and early access to new releases.
+--- [4] Company: Velvera Technologies | Document: purchasing | Section: Availability & Purchase Options > 📞 Purchase Assistance
+Velvera - Technology, Refined. Life, Elevated.
+Crafted with precision. Powered by innovation. Designed for tomorrow.
+--- [5] Company: Velvera Technologies | Document: velevra_start | Section: Velvera Start Series — Product Specifications > After-Sales & Support
+- Customer Care: Toll-free, email, and in-app support
+- Service Network: 600+ authorized service centers across India, pickup & drop available in select cities
+
+======================================================================
+QUESTION q0846: Why might someone choose a Velvera Start model?
+EXPECTED PASSAGES:
+  [P1] (file: phone_usage_guide.md) ### Budget-Friendly Series ― Velvera Start
+- **Essentials Covered**: Reliable basics, strong battery, quality camera.
+- **Colors**: Classic Black, Pearl White, Sky Blue, Forest Green.
+- **Best Use**: First smartphone users, minimalists, backup phone.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Velvera Technologies | Document: velevra_start | Section: Velvera Start Series — Product Specifications > After-Sales & Support
+Velvera Start delivers simplicity and reliability you can trust - all at an affordable price.
+--- [2] Company: Velvera Technologies | Document: phone_catalog | Section: Velvera Phones Catalog 2025 > Budget-Friendly Series — Velvera Start > Velvera Start Models & Pricing
+Velvera - Technology, Refined. Life, Elevated.
+Crafted with precision. Powered by innovation. Designed for tomorrow.
+--- [3] Company: Velvera Technologies | Document: velvra_expanded_catalog | Section: Velvera Complete Product Catalog 2025 > Budget-Friendly Series — Velvera Start > Velvera Start Models & Pricing
+- Model: Velvera Start 32GB | Storage / RAM: 32GB / 3GB | Battery: 4000mAh | Display: 6.1" HD | Camera: 13MP Single | Price (INR): ₹12,999 | Price (USD): $157
+- Model: Velvera Start 64GB | Storage / RAM: 64GB / 3GB | Battery: 4000mAh | Display: 6.1" HD | Camera: 13MP Single | Price (INR): ₹14,999 | Price (USD): $179
+- Model: Velvera Start | Storage / RAM: 64GB / | Battery: 4500mAh | Display: 6.3" | Camera: 16MP | Price (INR): ₹17,999 | Price (USD): $217
+- Model: Plus 64GB | Storage / RAM: 4GB | Battery:  | Display: HD+ | Camera: Dual | Price (INR):  | Price (USD): 
+- Model: Velvera Start | Storage / RAM: 128GB / 4GB | Battery: 4500mAh | Display: 6.3" | Camera: 16MP Dual | Price (INR): ₹19,999 | Price (USD): $239
+- Model: Plus 128GB | Storage / RAM:  | Battery:  | Display: HD+ | Camera:  | Price (INR):  | Price (USD): 
+--- [4] Company: Velvera Technologies | Document: phone_catalog | Section: Velvera Phones Catalog 2025 > Budget-Friendly Series — Velvera Start > Velvera Start Models & Pricing
+- Model: Velvera Start 32GB | Storage / RAM: 32GB / 3GB | Battery: 4000mAh | Display: 6.1" HD | Camera: 13MP Single | Price (INR): ₹12,999 | Price (USD): $157
+- Model: Velvera Start 64GB | Storage / RAM: 64GB / 3GB | Battery: 4000mAh | Display: 6.1" HD | Camera: 13MP Single | Price (INR): ₹14,999 | Price (USD): $179
+- Model: Velvera Start | Storage / RAM: 64GB / | Battery: 4500mAh | Display: 6.3" | Camera: 16MP | Price (INR): ₹17,999 | Price (USD): $217
+- Model: Plus 64GB | Storage / RAM: 4GB | Battery:  | Display: HD+ | Camera: Dual | Price (INR):  | Price (USD): 
+- Model: Velvera Start | Storage / RAM: 128GB / 4GB | Battery: 4500mAh | Display: 6.3" | Camera: 16MP Dual | Price (INR): ₹19,999 | Price (USD): $239
+- Model: Plus 128GB | Storage / RAM:  | Battery:  | Display: HD+ | Camera:  | Price (INR):  | Price (USD): 
+--- [5] Company: Velvera Technologies | Document: velevra_start | Section: Velvera Start Series — Product Specifications
+Entry-level smartphones that prioritize essential features and everyday reliability. Ideal for first-time users or anyone seeking quality on a budget.
+
+======================================================================
+QUESTION q0847: “How does the Velvera Edge differ from the Velvera Edge Pro?”
+EXPECTED PASSAGES:
+  [P1] (file: velvera_edge.md) ## Velvera Edge (128GB / 256GB)
+- **Processor**: Octa-core Velvera V5 Chip
+- **RAM**: 8GB LPDDR5
+- **Battery**: 4400mAh
+- **Rear Cameras**: 50MP wide + 12MP ultra-wide
+- **Charging**: 33W Fast Charging (wired)
+  [P2] (file: velvera_edge.md) ## Velvera Edge Pro (256GB / 512GB)
+- **Processor**: V5+ AI-Tuned SoC
+- **RAM**: 12GB LPDDR5X
+- **Battery**: 4600mAh
+- **Rear Cameras**: 50MP wide + 12MP ultra-wide + 8MP telephoto with OIS
+- **Charging**: 45W Fast Charging (wired)
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Velvera Technologies | Document: velvera_edge | Section: Velvera Edge Series — Product Specification > Model Comparison Table
+- Model: Velvera Edge 128GB | Processor: V5 Octa- core | RAMStorageBatteryRear Cameras: 8GB 128GB4400mAh 50MP wide + 12MP ultra-wide | Fast Charg- ing: 33W | Price (INR/USD): ₹42,999 / $519
+- Model: Velvera Edge 256GB | Processor: V5 Octa- core | RAMStorageBatteryRear Cameras: 8GB 256GB4400mAh 50MP wide + 12MP ultra-wide | Fast Charg- ing: 33W | Price (INR/USD): ₹47,999 / $579
+- Model: Velvera Edge Pro 256GB | Processor: V5+ AI- Tuned SoC | RAMStorageBatteryRear Cameras: 12GB256GB4600mAh 50MP wide + 12MP UW + 8MP tele- photo+OIS | Fast Charg- ing: 45W | Price (INR/USD): ₹54,999 / $659
+- Model: Velvera Edge Pro 512GB | Processor: V5+ AI- Tuned SoC | RAMStorageBatteryRear Cameras: 12GB512GB4600mAh 50MP wide + 12MP UW + 8MP tele- photo+OIS | Fast Charg- ing: 45W | Price (INR/USD): ₹61,999 / $749
+--- [2] Company: Velvera Technologies | Document: velvera_edge | Section: Velvera Edge Series — Product Specification > Velvera Edge Pro (256GB / 512GB) > Common Upgrades Over Standard Edge
+- Processor: V5+ AI-Tuned SoC (4x3.0GHz + 4x2.2GHz, enhanced for AI performance)
+- GPU: Mali V535 AI-Enhanced
+- RAM: 12GB LPDDR5X
+- Main Camera: Additional 8MP f/2.4 Telephoto with OIS (3x Optical Zoom)
+- Battery: 4600mAh Li-Ion (non-removable)
+- Charging: 45W Fast Charging (wired); 18W wireless charging
+- OS: VelveraOS 14 Pro (exclusive AI features)
+- Audio: Enhanced stereo with Hi-Res audio support
+--- [3] Company: Velvera Technologies | Document: velvra_expanded_catalog | Section: Velvera Complete Product Catalog 2025 > Compact Series — Velvera Edge > Velvera Edge Models & Pricing
+- Model: Velvera Edge Pro 512GB | Display Size: 6.1" OLED | Processor: V5+ AI-Tuned SoC | Storage/RAM Battery: 512GB / 12GB 4600mAh | Price (INR): ₹61,999 | Price (USD): $749
+--- [4] Company: Velvera Technologies | Document: phone_catalog | Section: Velvera Phones Catalog 2025 > Compact Series — Velvera Edge > Velvera Edge Models & Pricing
+- Model: Velvera Edge Pro 512GB | Display Size: 6.1" OLED | Processor: V5+ AI-Tuned SoC | Storage/RAM Battery: 512GB / 12GB 4600mAh | Price (INR): ₹61,999 | Price (USD): $749
+--- [5] Company: Velvera Technologies | Document: velvra_expanded_catalog | Section: Velvera Complete Product Catalog 2025 > Compact Series — Velvera Edge > Velvera Edge Models & Pricing
+- Model: Velvera Edge 128GB | Display Size: 6.1" OLED | Processor: Octa-core V5 Chip | : 128GB 8GB | Storage/RAM: / | Battery: 4400mAh | Price (INR): ₹42,999 | Price (USD): $519
+- Model: Velvera | Display Size: 6.1" | Processor: Octa-core | : 256GB 8GB | Storage/RAM: / | Battery: 4400mAh | Price (INR): ₹47,999 | Price (USD): $579
+- Model: Edge 256GB Velvera | Display Size: OLED 6.1" | Processor: V5 Chip V5+ | : 256GB | Storage/RAM: / | Battery: 4600mAh | Price (INR): ₹54,999 | Price (USD): $659
+- Model: Edge Pro 256GB | Display Size: OLED | Processor: AI-Tuned SoC | : 12GB | Storage/RAM:  | Battery:  | Price (INR):  | Price (USD): 
+
+======================================================================
+QUESTION q0845: What options are available in the Velvera Flagship Series?
+EXPECTED PASSAGES:
+  [P1] (file: phone_usage_guide.md) ### Flagship Series ― Velvera One / Pro / Ultra
+- **Performance**: Top-tier speed with up to 20GB RAM and storage up to 2TB.
+- **Display**: Smooth AMOLED or advanced LTPO 2.0 display (up to 144Hz refresh rate).
+- **Cameras**: Dual, triple, or quad-lens setups — pro photography modes, periscope zoom (Ultra).
+- **Colors**: Titanium Gray, Deep Ocean Blue, Rose Gold, Midnight Black.
+- **Best Use**: Demanding apps, gaming, detailed photography, multitasking.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Velvera Technologies | Document: velvra_expanded_catalog | Section: Velvera Complete Product Catalog 2025 > Flagship Series — Velvera One > Series Highlights
+- Aerospace-grade aluminum body with Gorilla Glass Victus 2
+- IP68 water and dust resistance + IP69K rating
+- Local AI engine for offline productivity
+- 4 years OS + 5 years security updates
+- 65W fast charging + 50W wireless charging
+- Available in: Titanium Gray, Deep Ocean Blue, Rose Gold, Midnight Black
+--- [2] Company: Velvera Technologies | Document: velvra_expanded_catalog | Section: Velvera Complete Product Catalog 2025 > Flagship Series — Velvera One
+The Velvera One series represents the pinnacle of performance and craftsmanship. Built with advanced materials, tuned for efficiency, and supported for years.
+--- [3] Company: Velvera Technologies | Document: build_your_own | Section: Velvera Build Your Own Product Plan — Configure Your Custom Device > Device Customization Options
+- Attribute: Series | Available Choices: Velvera One, Velvera One Pro, Velvera One Ultra, Velvera Edge, Velvera Edge Pro, Velvera Nexus, Velvera Core, Velvera Start
+- Attribute: Display | Available Choices: 6.1" OLED (Edge), 6.5" AMOLED 120Hz (One), 6.7" AMOLED HDR10+ (One Pro), 6.9" LTPO 2.0 144Hz (Ultra), 6.6"/6.8" HDR10 OLED (Nexus)
+- Attribute: Processor | Available Choices: Octa-core V5 Chip, V5+ AI-Tuned SoC, NeuralCore X/X+, Snapdragon 695, Snapdragon 720G, Helio G85
+- Attribute: Storage | Available Choices: 64GB, 128GB, 256GB, 512GB, 1TB, 2TB
+- Attribute: RAM | Available Choices: 3GB, 4GB, 6GB, 8GB, 12GB, 16GB, 20GB
+- Attribute: Camera | Available Choices: 13MP Single, 16MP Dual, 50MP+12MP Dual AI, 64MP Triple
+- Attribute: System | Available Choices: + Macro, Quad Camera + Periscope Zoom
+- Attribute: Colors | Available Choices: Titanium Gray, Deep Ocean Blue, Rose Gold, Midnight Black, Cloud Gray, Sage Green, Arctic White, Coral Pink, Classic
+- Attribute: Battery | Available Choices: Black, Pearl White, Sky Blue, Forest Green 4000mAh, 4400mAh, 4500mAh, 4600mAh, 5000mAh, 6000mAh, 6500mAh
+- Attribute: Special | Available Choices: Fast Charging, Wireless Charging, AI Studio, On-device
+- Attribute: Features | Available Choices: Transcription, Multi-language Translation, Diving Mode (Watch), IP69K
+- Attribute: Operating System | Available Choices: VelveraOS, VelveraOS Lite
+- Attribute: Accessories | Available Choices: Leather Case, Clear Case, Rugged Case, Screen Protector, Velvera Pencil, Velvera Keyboard, 65W GaN Charger, Wireless Dock, SuperSafe Battery, Stand Pro
+- Attribute: Warranty | Available Choices: 1 Year Standard, 2 Years Extended, 3 Years Premium
+--- [4] Company: Velvera Technologies | Document: velvera_one | Section: Velvera One — Product Specifications > Overview
+The Velvera One is part of Velvera's Flagship Series, offering premium materials, durable build, and long-term software support. Designed for users seeking high performance and refined aesthetics, it delivers a future-ready experience with storage options suited for all needs.
+--- [5] Company: Velvera Technologies | Document: phone_catalog | Section: Velvera Phones Catalog 2025 > Flagship Series — Velvera One
+The Velvera One series represents the pinnacle of performance and craftsmanship. Built with advanced materials, tuned for efficiency, and supported for years.

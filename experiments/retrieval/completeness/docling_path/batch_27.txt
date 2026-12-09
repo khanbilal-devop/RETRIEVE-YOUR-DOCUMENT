@@ -1,0 +1,176 @@
+JUDGE BATCH 27: 6 questions
+
+QUESTION q1067: How does CloudWay 24’s special baggage policy differ for CloudLux and CloudSaver passengers?
+EXPECTED PASSAGES:
+  [P1] (file: Special Baggage Policy.md) CloudWay 24 offers different special baggage allowances based on the travel class. In CloudLux (First Class), 2 special items are included for free, whereas in CloudSaver (Economy), no free special baggage inclusion is provided, and all items incur standard excess baggage fees.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: CloudWay-24 | Document: baggage allowance | Section: CloudWay 24 Baggage Allowance Policy > Checked Baggage Allowance
+- Class: CloudLux (First) | Number of Bags: 3 | Max Weight (per bag): 32 kg | Total Allowance: 96 kg
+- Class: CloudElite (Business) | Number of Bags: 2 | Max Weight (per bag): 32 kg | Total Allowance: 64 kg
+- Class: CloudComfort (Premium Economy) | Number of Bags: 2 | Max Weight (per bag): 23 kg | Total Allowance: 46 kg
+- Class: CloudSaver (Economy) | Number of Bags: 1 | Max Weight (per bag): 23 kg | Total Allowance: 23 kg
+--- [2] Company: CloudWay-24 | Document: baggage allowance | Section: CloudWay 24 Baggage Allowance Policy > Cabin Baggage Allowance
+- Class: CloudLux (First) | Number of Bags: 2 | Max Weight (per bag): 10 kg each | Maximum Dimensions (L x W x H): 55 x 40 x 23 cm
+- Class: CloudElite (Business) | Number of Bags: 2 | Max Weight (per bag): 8 kg each | Maximum Dimensions (L x W x H): 55 x 40 x 23 cm
+- Class: CloudComfort (Premium Economy) | Number of Bags: 1 | Max Weight (per bag): 8 kg | Maximum Dimensions (L x W x H): 55 x 40 x 23 cm
+- Class: CloudSaver (Econ- omy) | Number of Bags: 1 | Max Weight (per bag): 7 kg | Maximum Dimensions (L x W x H): 55 x 40 x 23 cm
+--- [3] Company: CloudWay-24 | Document: special baggage policy | Section: CloudWay 24 Special Baggage Policy > 1. Eligible Special Baggage Categories > Musical Instruments > 2. Class-wise Special Baggage Allowance
+- Cabin Class: CloudLux (First Class) | Free Special Baggage Allowance: 2 special items included | Additional Fees: Additional items: Standard excess baggage fee | Priority Handling: Yes
+- Cabin Class: CloudElite (Business Class) | Free Special Baggage Allowance: 1 special item included | Additional Fees: Additional items: Standard excess baggage fee | Priority Handling: Yes
+- Cabin Class: CloudComfort (Premium Economy) No free inclusion | Free Special Baggage Allowance: CloudComfort (Premium Economy) No free inclusion | Additional Fees: All items: Standard excess baggage fee | Priority Handling: No
+- Cabin Class: CloudSaver (Econ- omy) | Free Special Baggage Allowance: No free inclusion | Additional Fees: All items: Standard excess baggage fee | Priority Handling: No
+Note: Size and weight limits apply. Items above permitted weight/size may attract oversize/overweight charges.
+--- [4] Company: CloudWay-24 | Document: special baggage policy | Section: CloudWay 24 Special Baggage Policy > 6. Exclusions and Restrictions
+For any questions or to pre-arrange your special baggage: - Visit CloudWay24.com - Use the CloudWay 24 App (iOS/Android) - Or contact our 24x7 Customer Support
+CloudWay 24 - Seamless Skies, Global Reach.
+--- [5] Company: CloudWay-24 | Document: baggage allowance | Section: CloudWay 24 Baggage Allowance Policy
+CloudWay 24 offers generous and convenient baggage allowances tailored to each cabin class, ensuring a comfortable and seamless journey for all passengers.
+
+======================================================================
+QUESTION q1066: What are the general passport validity requirements for travel to European countries from India?
+EXPECTED PASSAGES:
+  [P1] (file: Check Your Visa and Passport Requirements.md) For travel to European countries from India, the passport must have a minimum validity of 6 months from the date of arrival, and at least 2 blank pages are recommended for visa/stamping.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: CloudWay-24 | Document: check your visa and passport requirements | Section: CloudWay 24: Visa and Passport Requirements Guide > Europe (Schengen Zone & Others)
+- Country: Schengen Zone | Passport Validity: 6 months | Visa Required (Indian Citizens): Yes, Schengen Visa | Notes: Covers most of Western/Central Europe
+- Country: France | Passport Validity: 6 months | Visa Required (Indian Citizens): Yes, Schengen Visa | Notes: Covers most of Western/Central Europe
+- Country: Germany | Passport Validity: 6 months | Visa Required (Indian Citizens): Yes, Schengen Visa | Notes: Covers most of Western/Central Europe
+- Country: Netherlands | Passport Validity: 6 months | Visa Required (Indian Citizens): Yes, Schengen Visa | Notes: Covers most of Western/Central Europe
+- Country: Spain | Passport Validity: 6 months | Visa Required (Indian Citizens): Yes, Schengen Visa | Notes: Covers most of Western/Central Europe
+- Country: Italy | Passport Validity: 6 months | Visa Required (Indian Citizens): Yes, Schengen Visa | Notes: Covers most of Western/Central Europe
+- Country: Switzerland | Passport Validity: 6 months | Visa Required (Indian Citizens): Yes, Schengen Visa | Notes: Covers most of Western/Central Europe
+- Country: Greece | Passport Validity: 6 months | Visa Required (Indian Citizens): Yes, Schengen Visa | Notes: Covers most of Western/Central Europe
+- Country: Austria | Passport Validity: 6 months | Visa Required (Indian Citizens): Yes, Schengen Visa | Notes: Covers most of Western/Central Europe
+- Country: Belgium | Passport Validity: 6 months | Visa Required (Indian Citizens): Yes, Schengen Visa | Notes: 
+- Country: Sweden | Passport Validity: 6 months | Visa Required (Indian Citizens): Yes, Schengen Visa | Notes: 
+- Country: Norway | Passport Validity: 6 months | Visa Required (Indian Citizens): Yes, Schengen Visa | Notes: 
+- Country: UK | Passport Validity: 6 months | Visa Required (Indian Citizens): Yes, UK Visa | Notes: Separate from Schengen
+- Country: Ireland | Passport Validity: 6 months | Visa Required (Indian Citizens): Yes, Ireland Visa | Notes: Separate from Schengen
+- Country: Russia | Passport Validity: 6 months | Visa Required (Indian Citizens): Yes, Russian Visa | Notes: Invitation letter needed for some purposes
+- Country: Turkey | Passport Validity: 6 months | Visa Required (Indian Citizens): Yes, e-Visa/Sticker Visa | Notes: e-Visa for tourism/business
+- Country: Ukraine | Passport Validity: 6 months | Visa Required (Indian Citizens): Yes, e-Visa/Sticker Visa | Notes: 
+--- [2] Company: CloudWay-24 | Document: check your visa and passport requirements | Section: CloudWay 24: Visa and Passport Requirements Guide > Check Your Visa and Passport Requirements
+Before booking your CloudWay 24 flight, ensure that you meet all entry requirements for your destination. Below is a quick-reference guide for visa and passport requirements for travelers from India to countries in Europe, Western, and Middle East regions.
+--- [3] Company: CloudWay-24 | Document: check your visa and passport requirements | Section: CloudWay 24: Visa and Passport Requirements Guide > General Requirements
+- Passport Validity: Minimum 6 months validity from your date of arrival in most international destinations.
+- Blank Pages: At least 2 blank pages recommended for visa/stamping.
+- Return Ticket: Proof of onward/return travel may be required.
+- Travel Insurance: Mandatory for Schengen (Europe) and recommended for others.
+--- [4] Company: CloudWay-24 | Document: visa and passport requirements asia | Section: Visa and Passport Requirements for Destinations in Asia > General Guidelines
+- Passport Validity: Most Asian countries require a passport with at least 6 months' validity from the date of entry.
+- Blank Pages: At least 2 blank pages are usually recommended for entry/exit stamps and visas.
+- Return/Onward Ticket: Proof of onward or return travel is often required.
+- Travel Insurance: Strongly recommended; mandatory for some destinations.
+--- [5] Company: CloudWay-24 | Document: check your visa and passport requirements | Section: CloudWay 24: Visa and Passport Requirements Guide > Middle East Countries
+- Country: UAE (Dubai) | Passport Validity: 6 months | Visa Required (Indian Citizens): Yes, eVisa/Sticker Visa | Notes: Pre-arranged visa, On-arrival for some categories
+- Country: Saudi Arabia | Passport Validity: 6 months | Visa Required (Indian Citizens): Yes, eVisa/Sticker Visa | Notes: eVisa for tourism, other purposes need prior visa
+- Country: Qatar | Passport Validity: 6 months | Visa Required (Indian Citizens): Yes, eVisa/Sticker Visa | Notes: On-arrival for Indians with valid US/UK/Schengen
+- Country: Oman | Passport Validity: 6 months | Visa Required (Indian Citizens): Yes, eVisa | Notes: On-arrival possible for select travelers
+- Country: Kuwait | Passport Validity: 6 months | Visa Required (Indian Citizens): Yes, eVisa Yes, | Notes: 
+- Country: Bahrain | Passport Validity: 6 months | Visa Required (Indian Citizens): eVisa/On-Arrival | Notes: 
+- Country: Israel | Passport Validity: 6 months | Visa Required (Indian Citizens): Yes, Sticker Visa | Notes: Apply in advance
+- Country: Jordan | Passport Validity: 6 months | Visa Required (Indian Citizens): Yes, Visa on Arrival (Indian tourists) | Notes: 
+- Country: Iran | Passport Validity: 6 months | Visa Required (Indian Citizens): Yes, Visa on Arrival (at some airports) | Notes: Recommend pre-arranged Visa
+
+======================================================================
+QUESTION q1069: Does CloudWay 24 allow musical instruments as cabin baggage?
+EXPECTED PASSAGES:
+  [P1] (file: Special Baggage Policy.md) Yes, small musical instruments (up to 115 cm/45 in and 7kg) are allowed as cabin baggage, subject to space and safety conditions.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: CloudWay-24 | Document: special baggage policy | Section: CloudWay 24 Special Baggage Policy > 1. Eligible Special Baggage Categories > Musical Instruments > Musical Instruments
+- Small instruments (up to 115 cm/45 in and 7kg): Allowed as cabin baggage (subject to space and safety).
+- Larger instruments: Must be checked-in; special packing recommended; advance notification required.
+- For extra protection, a paid seat may be booked for larger valuable instruments (subject to availability).
+--- [2] Company: CloudWay-24 | Document: special baggage policy | Section: CloudWay 24 Special Baggage Policy > 1. Eligible Special Baggage Categories > Musical Instruments
+  - Guitars, violins, cellos, musical keyboards, etc.
+- Hunting & Sport Rifles
+  - Permitted only with valid licenses and prior airline approval.
+- Ammunition
+  - Only as checked baggage, under strict regulatory compliance.
+--- [3] Company: CloudWay-24 | Document: special baggage policy | Section: CloudWay 24 Special Baggage Policy
+CloudWay 24 offers customized handling and allowances for special baggage items across all travel classes. Passengers are encouraged to review class-wise entitlements and guidelines for items such as sports equipment, musical instruments, hunting/sport rifles, and ammunition.
+--- [4] Company: CloudWay-24 | Document: special baggage policy | Section: CloudWay 24 Special Baggage Policy > 1. Eligible Special Baggage Categories > Musical Instruments > 2. Class-wise Special Baggage Allowance
+- Cabin Class: CloudLux (First Class) | Free Special Baggage Allowance: 2 special items included | Additional Fees: Additional items: Standard excess baggage fee | Priority Handling: Yes
+- Cabin Class: CloudElite (Business Class) | Free Special Baggage Allowance: 1 special item included | Additional Fees: Additional items: Standard excess baggage fee | Priority Handling: Yes
+- Cabin Class: CloudComfort (Premium Economy) No free inclusion | Free Special Baggage Allowance: CloudComfort (Premium Economy) No free inclusion | Additional Fees: All items: Standard excess baggage fee | Priority Handling: No
+- Cabin Class: CloudSaver (Econ- omy) | Free Special Baggage Allowance: No free inclusion | Additional Fees: All items: Standard excess baggage fee | Priority Handling: No
+Note: Size and weight limits apply. Items above permitted weight/size may attract oversize/overweight charges.
+--- [5] Company: CloudWay-24 | Document: baggage allowance | Section: CloudWay 24 Baggage Allowance Policy > Special Baggage
+- Sporting equipment and musical instruments accepted as part of checked baggage allowance; items exceeding size/weight limits may attract charges.
+- Contact customer service for special arrangements or detailed advice.
+
+======================================================================
+QUESTION q1071: What are the packing guidelines for rifles and ammunition on CloudWay 24?
+EXPECTED PASSAGES:
+  [P1] (file: Special Baggage Policy.md) Rifles must be unloaded, dismantled if possible, and packed in rigid locked cases. Ammunition is limited to 5 kg per passenger, packed separately from firearms, in manufacturer’s packaging, adhering to local and international regulations.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: CloudWay-24 | Document: special baggage policy | Section: CloudWay 24 Special Baggage Policy > 1. Eligible Special Baggage Categories > Hunting & Sport Rifles, Ammunition
+- Only permitted as checked baggage with:
+  - Valid firearm license(s) and documentation.
+  - Prior notification (at least 72 hours before departure).
+  - Approval at origin and destination as per local and international regulations.
+- Packing: Unloaded, dismantled if possible, in rigid locked cases.
+- Ammunition: Limited to 5 kg per passenger, packed separately from firearms, in manufacturer's packaging.
+--- [2] Company: CloudWay-24 | Document: special baggage policy | Section: CloudWay 24 Special Baggage Policy
+CloudWay 24 offers customized handling and allowances for special baggage items across all travel classes. Passengers are encouraged to review class-wise entitlements and guidelines for items such as sports equipment, musical instruments, hunting/sport rifles, and ammunition.
+--- [3] Company: CloudWay-24 | Document: special baggage policy | Section: CloudWay 24 Special Baggage Policy > 4. Advance Arrangement & Approval
+- Advance notification is mandatory for all firearms, ammunition, and oversized/fragile items.
+- Submit requests via "Manage My Flight" or contact CloudWay 24 Customer Service.
+- Confirmation required before travel.
+--- [4] Company: CloudWay-24 | Document: armed forces discount program | Section: CloudWay 24 | Armed Forces Discount Program
+CloudWay 24 salutes the service and sacrifice of the armed forces. As part of our commitment to giving back, we offer exclusive discounts for both serving and retired members of the Indian Armed Forces when flying with CloudWay 24.
+--- [5] Company: CloudWay-24 | Document: armed forces discount program | Section: CloudWay 24 | Armed Forces Discount Program > Terms & Conditions
+Seamless Skies, Global Reach. Discover the world with respect-and savings.
+₹ CloudWay24.com
+
+======================================================================
+QUESTION q1068: How do I notify CloudWay 24 about carrying a hunting rifle?
+EXPECTED PASSAGES:
+  [P1] (file: Special Baggage Policy.md) Advance notification is mandatory for firearms and includes valid firearm licenses and documentation. Submit requests via “Manage My Flight” or contact CloudWay 24 Customer Service at least 72 hours before departure.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: CloudWay-24 | Document: special baggage policy | Section: CloudWay 24 Special Baggage Policy > 4. Advance Arrangement & Approval
+- Advance notification is mandatory for all firearms, ammunition, and oversized/fragile items.
+- Submit requests via "Manage My Flight" or contact CloudWay 24 Customer Service.
+- Confirmation required before travel.
+--- [2] Company: CloudWay-24 | Document: special baggage policy | Section: CloudWay 24 Special Baggage Policy > 1. Eligible Special Baggage Categories > Hunting & Sport Rifles, Ammunition
+- Only permitted as checked baggage with:
+  - Valid firearm license(s) and documentation.
+  - Prior notification (at least 72 hours before departure).
+  - Approval at origin and destination as per local and international regulations.
+- Packing: Unloaded, dismantled if possible, in rigid locked cases.
+- Ammunition: Limited to 5 kg per passenger, packed separately from firearms, in manufacturer's packaging.
+--- [3] Company: CloudWay-24 | Document: special baggage policy | Section: CloudWay 24 Special Baggage Policy
+CloudWay 24 offers customized handling and allowances for special baggage items across all travel classes. Passengers are encouraged to review class-wise entitlements and guidelines for items such as sports equipment, musical instruments, hunting/sport rifles, and ammunition.
+--- [4] Company: CloudWay-24 | Document: armed forces discount program | Section: CloudWay 24 | Armed Forces Discount Program
+CloudWay 24 salutes the service and sacrifice of the armed forces. As part of our commitment to giving back, we offer exclusive discounts for both serving and retired members of the Indian Armed Forces when flying with CloudWay 24.
+--- [5] Company: CloudWay-24 | Document: armed forces discount program | Section: CloudWay 24 | Armed Forces Discount Program > 📝 How to Avail:
+1. Sign Up / Login with your email or mobile on CloudWay24.com or the CloudWay24 App (iOS/Android).
+2. Select "Plan My Flight" and enter your round trip or one-way details.
+3. On the passenger details page, choose "Armed Forces Discount" and upload valid service/retirement ID proof.
+4. Proceed to payment - discounted fare and baggage benefits will be automatically applied.
+5. Complete booking using credit/debit card, netbanking, or SkyPoints 24 points.
+
+======================================================================
+QUESTION q1070: What might be the reasons for advance notice requirements for oversized sports equipment?
+EXPECTED PASSAGES:
+  [P1] (file: Special Baggage Policy.md) Oversized sports equipment requires advance notice to ensure proper packing and handling of fragile items and to arrange for necessary space and safety measures. This facilitates efficient management and reduces the risk of damage.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: CloudWay-24 | Document: special baggage policy | Section: CloudWay 24 Special Baggage Policy > 1. Eligible Special Baggage Categories > Musical Instruments > Sports Equipment
+- Should be securely packed and labeled.
+- Oversized items (e.g. bicycles, surfboards) require advance notice.
+- Fragile items: Passenger advised to insure against damage.
+--- [2] Company: CloudWay-24 | Document: special baggage policy | Section: CloudWay 24 Special Baggage Policy > 4. Advance Arrangement & Approval
+- Advance notification is mandatory for all firearms, ammunition, and oversized/fragile items.
+- Submit requests via "Manage My Flight" or contact CloudWay 24 Customer Service.
+- Confirmation required before travel.
+--- [3] Company: CloudWay-24 | Document: special assistance | Section: Special Assistance at CloudWay 24 > Guidelines & Additional Information
+- Advance Notice: Some services require advance notification and submission of medical documents.
+- Medical Fitness: In certain cases, a Medical Information Form (MEDIF) may be required from your doctor.
+- Traveling with Assistance Devices: Mobility aids such as wheelchairs and crutches are carried free of charge, subject to space and safety regulations.
+--- [4] Company: CloudWay-24 | Document: baggage allowance | Section: CloudWay 24 Baggage Allowance Policy > Special Baggage
+- Sporting equipment and musical instruments accepted as part of checked baggage allowance; items exceeding size/weight limits may attract charges.
+- Contact customer service for special arrangements or detailed advice.
+--- [5] Company: CloudWay-24 | Document: dangerous goods policy | Section: CloudWay 24 Dangerous Goods Policy > General Guidelines
+- Prohibited Items: Items that present a risk to health, safety, property, or the environment are strictly prohibited.
+- Declaration: All dangerous goods must be declared at the time of checkin.
+- Special Permission: Some items may be allowed only with prior approval.

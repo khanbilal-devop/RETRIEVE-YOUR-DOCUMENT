@@ -1,0 +1,1211 @@
+JUDGE BATCH 17: 30 questions
+
+QUESTION q0653: How does the Aventro Prime ZX differ from the Base variant?
+EXPECTED PASSAGES:
+  [P1] (file: Aventro Prime Sedan.md) | Feature | Base | ZX |
+|----------------------------------|------------------|-------------------------------------------------------------|
+| Touch Infotainment System | 7-inch | 11-inch (Harman-Kardon) |
+| ADAS (Advanced Driver Assist) | – | Level 2 |
+| Rear Parking Camera | ✔️ | 360° Camera |
+| Premium Upholstery | Fabric | Leather Seats |
+| Wireless Charging | – | ✔️ |
+  [P2] (file: Aventro Prime Sedan.md) ### ZX Trim (In addition to X)
+- 360° Surround View Camera
+- 11-inch Harman-Kardon Infotainment with Enhanced Audio
+- ADAS Level 2 Safety Suite
+- Luxurious Leather Seats
+- Powered Driver’s Seat
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Aventro Motors | Document: aventro aero | Section: Aventro Aero – Model Overview > Aero: Quick Comparison (ZX vs X vs Base)
+- Feature: Infotainment | Base: 7" | X: 11" | ZX: 11" Harman
+- Feature: ADAS | Base: No | X: Level 1 | ZX: Level 2
+- Feature: 360 Camera | Base: No | X: No | ZX: Yes
+- Feature: Leather Seats | Base: No | X: No | ZX: Yes
+- Feature: Premium Audio | Base: Std | X: Std | ZX: Harman
+--- [2] Company: Aventro Motors | Document: aventro storm suv | Section: Aventro Motors Pvt. Ltd. > Storm Variants & Pricing
+- Variant: Base | Engine Type: Petrol | Key Features: 7-inch Infotainment, Standard Safety, Fabric Seats | Ex-Showroom Price (₹ Lakh): 14.8
+- Variant: X | Engine Type: Petrol | Key Features: 11-inch Infotainment, Panoramic Sunroof, ADAS Level 1 | Ex-Showroom Price (₹ Lakh): 15.3
+- Variant: ZX | Engine Type: Petrol | Key Features: 360º Camera, 11-inch Harman Infotainment, ADAS Level 2, Leather Seats | Ex-Showroom Price (₹ Lakh): 15.8
+- Variant: Base | Engine Type: Diesel | Key Features: 7-inch Infotainment, Standard Safety, Fabric Seats | Ex-Showroom Price (₹ Lakh): 20.3
+- Variant: X | Engine Type: Diesel | Key Features: 11-inch Infotainment, Panoramic Sunroof, ADAS Level 1 | Ex-Showroom Price (₹ Lakh): 20.8
+- Variant: ZX | Engine Type: Diesel | Key Features: 360º Camera, 11-inch Harman Infotainment, ADAS Level 2, Leather Seats | Ex-Showroom Price (₹ Lakh): 21.3
+- Variant: Base | Engine Type: Electric | Key Features: 7-inch Infotainment, Standard Safety, Fabric Seats | Ex-Showroom Price (₹ Lakh): 21.8
+- Variant: X | Engine Type: Electric | Key Features: 11-inch Infotainment, Panoramic Sunroof, ADAS Level 1 | Ex-Showroom Price (₹ Lakh): 22.3
+- Variant: ZX | Engine Type: Electric | Key Features: 360º Camera, 11-inch Harman Infotainment, ADAS Level 2, Leather Seats | Ex-Showroom Price (₹ Lakh): 22.8
+- Variant: Base | Engine Type: Hybrid | Key Features: 7-inch Infotainment, Standard Safety, Fabric Seats | Ex-Showroom Price (₹ Lakh): 18.3
+- Variant: X | Engine Type: Hybrid | Key Features: 11-inch Infotainment, Panoramic Sunroof, ADAS Level 1 | Ex-Showroom Price (₹ Lakh): 18.8
+- Variant: ZX | Engine Type: Hybrid | Key Features: 360º Camera, 11-inch Harman Infotainment, ADAS Level 2, Leather Seats | Ex-Showroom Price (₹ Lakh): 19.3
+--- [3] Company: Aventro Motors | Document: aventro prime sedan | Section: Aventro Prime Sedan > Variants & Ex-Showroom Prices (in Lakhs)
+- Variant & Fuel Type: Prime Petrol | Base: 10.2 | X: 10.7 | ZX: 11.2
+- Variant & Fuel Type: Prime Diesel | Base: 14.2 | X: 14.7 | ZX: 15.2
+- Variant & Fuel Type: Prime Electric | Base: 17.2 | X: 17.7 | ZX: 18.2
+- Variant & Fuel Type: Prime Hybrid | Base: 13.7 | X: 14.2 | ZX: 14.7
+--- [4] Company: Aventro Motors | Document: aventro bolt sedan | Section: Aventro Motors Pvt. Ltd. > Available Variants & Prices
+- Fuel Type: Petrol | Trim: Base | Notable Features: Touchscreen infotainment, ABS, Airbags, Fabric seats | Ex- Showroom Price (Lakh ₹): 8.2
+- Fuel Type: Petrol | Trim: X | Notable Features: 11-inch Infotainment, ADAS Level 1, Enhanced Styling, Fabric seats | Ex- Showroom Price (Lakh ₹): 8.7
+- Fuel Type: Petrol | Trim: ZX | Notable Features: 360° Camera, 11-inch Infotainment, Harmon Audio, ADAS Level 2, Leather seats, Sunroof | Ex- Showroom Price (Lakh ₹): 9.2
+- Fuel Type: Diesel | Trim: Base | Notable Features: Same as Petrol Base, Diesel engine | Ex- Showroom Price (Lakh ₹): 10.2
+- Fuel Type: Diesel | Trim: X | Notable Features: Same as Petrol X, Diesel engine | Ex- Showroom Price (Lakh ₹): 10.7
+- Fuel Type: Diesel | Trim: ZX | Notable Features: Same as Petrol ZX, Diesel engine | Ex- Showroom Price (Lakh ₹): 11.2
+- Fuel Type: Electric | Trim: Base | Notable Features: Standard features, EV powertrain, Fast charging support | Ex- Showroom Price (Lakh ₹): 15.2
+- Fuel Type: Electric | Trim: X | Notable Features: 11-inch Infotainment, ADAS Level 1, EV powertrain | Ex- Showroom Price (Lakh ₹): 15.7
+- Fuel Type: Electric | Trim: ZX | Notable Features: All ZX features, Electric powertrain, Fast charging, Harmon audio | Ex- Showroom Price (Lakh ₹): 16.2
+- Fuel Type: Hybrid | Trim: Base | Notable Features: Standard features, Hybrid tech, high efficiency | Ex- Showroom Price (Lakh ₹): 11.7
+- Fuel Type: Hybrid | Trim: X | Notable Features: 11-inch Infotainment, ADAS Level 1, Hybrid tech | Ex- Showroom Price (Lakh ₹): 12.2
+- Fuel Type: Hybrid | Trim: ZX | Notable Features: All ZX features, Hybrid tech, Harmon audio | Ex- Showroom Price (Lakh ₹): 12.7
+--- [5] Company: Aventro Motors | Document: aventro spark hatchback | Section: Aventro Spark Hatchback > Variants & Pricing
+- Variant: Base | Fuel Type: Petrol | Price (Lakh, Ex- Showroom): 4.9 | Major Features: Standard Infotainment, Manual AC, Dual Airbags, Central Locking
+- Variant: X | Fuel Type: Petrol | Price (Lakh, Ex- Showroom): 5.4 | Major Features: 11-inch Infotainment, ADAS Level 1, Automatic Climate, Alloy Wheels, Reverse Parking Camera
+- Variant: ZX | Fuel Type: Petrol | Price (Lakh, Ex- Showroom): 5.9 | Major Features: 11-inch Infotainment, Harman System, 360° Camera, ADAS Level 2, Leather Seats, LED Lights
+- Variant: Base | Fuel Type: Diesel | Price (Lakh, Ex- Showroom): 6.9 | Major Features: Standard Infotainment, Manual AC, Dual Airbags, Central Locking
+- Variant: X | Fuel Type: Diesel | Price (Lakh, Ex- Showroom): 7.4 | Major Features: 11-inch Infotainment, ADAS Level 1, Automatic Climate, Alloy Wheels, Reverse Parking Camera
+- Variant: ZX | Fuel Type: Diesel | Price (Lakh, Ex- Showroom): 7.9 | Major Features: 11-inch Infotainment, Harman System, 360° Camera, ADAS Level 2, Leather Seats, LED Lights
+- Variant: Base | Fuel Type: Electric 11.9 | Price (Lakh, Ex- Showroom): Electric 11.9 | Major Features: Standard Infotainment, E-ABS, Regenerative Brakes, Dual Airbags
+- Variant: X | Fuel Type: Electric 12.4 | Price (Lakh, Ex- Showroom): Electric 12.4 | Major Features: 11-inch Infotainment, ADAS Level 1, Automatic Climate, Alloy Wheels, Fast Charging
+- Variant: ZX | Fuel Type: Electric 12.9 | Price (Lakh, Ex- Showroom): Electric 12.9 | Major Features: 11-inch Infotainment, Harman System, 360° Camera, ADAS Level 2, Leather Seats, Fast Charging, LED Lights
+- Variant: Base | Fuel Type: Hybrid | Price (Lakh, Ex- Showroom): 8.4 | Major Features: Standard Infotainment, Dual Airbags, Central Locking
+- Variant: X | Fuel Type: Hybrid | Price (Lakh, Ex- Showroom): 8.9 | Major Features: 11-inch Infotainment, ADAS Level 1, Automatic Climate, Alloy Wheels
+- Variant: ZX | Fuel Type: Hybrid | Price (Lakh, Ex- Showroom): 9.4 | Major Features: 11-inch Infotainment, Harman System, 360° Camera, ADAS Level 2, Leather Seats, LED Lights
+
+======================================================================
+QUESTION q0665: How can I open the boot of my Aventro vehicle using the manual release?
+EXPECTED PASSAGES:
+  [P1] (file: Opening and Closing the Boot.md) Locate the boot release lever or button inside the vehicle, usually found near the driver’s seat or on the driver’s side door panel. Pull the lever or press the button, and you’ll hear a click indicating the boot is unlocked. Then go to the rear of the vehicle and lift the boot lid upwards to open.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Aventro Motors | Document: opening and closing the boot | Section: Opening and Closing the Boot > Opening the Boot
+There are several ways you can open the boot (trunk) of your Aventro vehicle, depending on the model and features equipped:
+--- [2] Company: Aventro Motors | Document: how to open the hood of an aventro vehicle | Section: How to Open the Hood of an Aventro Vehicle > Steps to Open the Hood
+1. Park the Car Safely
+  - Ensure your car is parked on a level surface.
+  - Turn off the engine and engage the parking brake.
+2. Locate the Hood Release Lever
+  - The hood release lever is usually located under the dashboard, to the right or left of the driver's seat (near the footwell).
+  - Look for a lever with a hood icon (it may show a car with an open hood).
+3. Pull the Hood Release Lever
+  - Pull the lever firmly. You should hear a slight click as the hood pops up a little.
+4. Move to the Front of the Car
+  - Go to the front of the vehicle.
+  - The hood will now be slightly raised.
+5. Find the Secondary Latch
+  - Slide your hand under the center front edge of the hood.
+  - Feel for the secondary latch (usually a small lever or tab).
+  - Push or slide the latch to one side to release the hood completely.
+6. Lift the Hood
+  - Lift the hood open.
+  - (Some models may have hydraulic struts; if not, locate the prop rod and secure the hood in the open position.)
+7. Secure the Hood
+  - If your model uses a prop rod:
+    - Find the prop rod and insert it into the designated slot on the underside of the hood.
+  - For hoods with hydraulic struts, the hood will stay open automatically.
+--- [3] Company: Aventro Motors | Document: how to start your aventro car | Section: How to Start Your Aventro Car > A. Petrol & Diesel Models > With Standard Key Ignition
+1. Insert the Key:
+  - Insert the car key into the ignition slot (usually on the right of the steering column).
+2. 2. Turn the Key:
+  - Turn the key clockwise to the "ON" position (dashboard lights turn on).
+  - Continue turning to the "START" position. Release when the engine starts.
+--- [4] Company: Aventro Motors | Document: how to start your aventro car | Section: How to Start Your Aventro Car > C. Hybrid Models
+1. Key Fob Present
+  - Make sure the key fob is with you, inside the car.
+2. Press Brake Pedal
+  - Press and hold the brake pedal.
+3. Press Start Button
+  - Press the "Start/Stop" button.
+  - The car may start silently in EV mode or with a slight engine sound in engine mode. Watch for 'READY' signal on the dashboard.
+--- [5] Company: Aventro Motors | Document: how to start your aventro car | Section: How to Start Your Aventro Car > A. Petrol & Diesel Models > With Push-Button Start
+1. Ensure Key Fob is Inside the Car:
+  - The key fob should be in your pocket or bag within the vehicle.
+2. Press the Start/Stop Button:
+  - Press and hold the brake pedal.
+  - Press the "Start/Stop" button. The engine will start.
+
+======================================================================
+QUESTION q0682: How do I tow my Aventro car safely?
+EXPECTED PASSAGES:
+  [P2] (file: How to Tow Your Aventro Car.md) - Gather necessary tools: tow strap or tow rope, tow hook, torch, warning triangle or cones.
+- Locate and remove the tow hook covers on the bumper.
+- Attach the tow hook into the exposed thread.
+- Connect the tow strap or tow rope securely.
+- Prepare vehicle for towing: for manual, place in Neutral; for automatic and hybrid, use a flatbed; electric vehicles must only be flatbed towed.
+- Implement safety measures: place warning triangles, switch on hazard lights, agree on communication.
+- Conduct the towing: accelerate slowly, do not exceed 25 km/h, keep the ignition on in the towed vehicle.
+- After towing, unscrew the tow hook and store it, replace the tow hook cover.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Aventro Motors | Document: how to tow your aventro car | Section: How to Tow Your Aventro Car
+Whether you've had a breakdown, a minor accident, or just need to move your Aventro vehicle, towing it safely is critical. Below is a step-by-step guide for both manual and automatic Aventro car models.
+--- [2] Company: Aventro Motors | Document: how to tow your aventro car | Section: How to Tow Your Aventro Car > Before You Begin
+- Check Owner's Manual: Refer to your specific model's owner's manual for any towing restrictions or recommendations.
+- Warning! Never tow with wheels on the ground if your model is electric. Use a flatbed truck.
+--- [3] Company: Aventro Motors | Document: how to tow your aventro car | Section: How to Tow Your Aventro Car > Important Safety Notice
+- Never tow on highways unless necessary.
+- Do not allow passengers in the towed vehicle.
+- If in doubt, use Aventro Roadside Assistance or professional towing.
+--- [4] Company: Aventro Motors | Document: how to tow your aventro car | Section: How to Tow Your Aventro Car > Step 1: Gather Necessary Tools
+- Tow strap or tow rope (rated for your car weight)
+- Tow hook (provided with vehicle, usually in trunk/tool kit)
+- Torch (for visibility at night)
+- Warning triangle or cones
+--- [5] Company: Aventro Motors | Document: how to tow your aventro car | Section: How to Tow Your Aventro Car > Step 5: Prepare the Vehicle for Towing
+CAUTION: For automatics and hybrids, flatbed towing is recommended to avoid transmission damage.
+
+======================================================================
+QUESTION q0654: What are the price ranges for the Aventro Prime variants?
+EXPECTED PASSAGES:
+  [P1] (file: Aventro Prime Sedan.md) | Variant & Fuel Type | Base | X | ZX |
+|-------------------------------------------|------------|----------|----------|
+| **Prime Petrol** | 10.2 | 10.7 | 11.2 |
+| **Prime Diesel** | 14.2 | 14.7 | 15.2 |
+| **Prime Electric** | 17.2 | 17.7 | 18.2 |
+| **Prime Hybrid** | 13.7 | 14.2 | 14.7 |
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Aventro Motors | Document: aventro prime sedan | Section: Aventro Prime Sedan > Overview
+The Aventro Prime is an advanced sedan that blends style, comfort, and technology for the discerning modern driver. Designed for those who seek luxury and performance, the Prime boasts a sleek aerodynamic profile, a spacious interior, and state-of-the-art features across its variants. The Prime is available in four efficient powertrains: Petrol, Diesel, Electric, and Hybrid.
+--- [2] Company: Aventro Motors | Document: aventro prime sedan | Section: Aventro Prime Sedan > Variants & Ex-Showroom Prices (in Lakhs)
+- Variant & Fuel Type: Prime Petrol | Base: 10.2 | X: 10.7 | ZX: 11.2
+- Variant & Fuel Type: Prime Diesel | Base: 14.2 | X: 14.7 | ZX: 15.2
+- Variant & Fuel Type: Prime Electric | Base: 17.2 | X: 17.7 | ZX: 18.2
+- Variant & Fuel Type: Prime Hybrid | Base: 13.7 | X: 14.2 | ZX: 14.7
+--- [3] Company: Aventro Motors | Document: aventro motors variants & pricing | Section: Aventro Motors Pvt. Ltd. > Aventro Car Models – Variants & Pricing > 1. Aero (Hatchback)
+- Variant: Petrol | Trim: Base | Price (Lakh): 6.5
+- Variant: Petrol | Trim: X | Price (Lakh): 7.0
+- Variant: Petrol | Trim: ZX | Price (Lakh): 7.5
+- Variant: Diesel | Trim: Base | Price (Lakh): 8.5
+- Variant: Diesel | Trim: X | Price (Lakh): 9.0
+- Variant: Diesel | Trim: ZX | Price (Lakh): 9.5
+- Variant: Electric | Trim: Base | Price (Lakh): 13.5
+- Variant: Electric | Trim: X | Price (Lakh): 14.0
+- Variant: Electric | Trim: ZX | Price (Lakh): 14.5
+- Variant: Hybrid | Trim: Base | Price (Lakh): 10.0
+- Variant: Hybrid | Trim: X | Price (Lakh): 10.5
+- Variant: Hybrid | Trim: ZX | Price (Lakh): 11.0
+--- [4] Company: Aventro Motors | Document: aventro motors variants & pricing | Section: Aventro Motors Pvt. Ltd. > Aventro Car Models – Variants & Pricing > 1. Aero (Hatchback)
+- Variant: Petrol | Trim: Base | Price (Lakh): 8.2
+- Variant: Petrol | Trim: X | Price (Lakh): 8.7
+- Variant: Petrol | Trim: ZX | Price (Lakh): 9.2
+- Variant: Diesel | Trim: Base | Price (Lakh): 10.2
+- Variant: Diesel | Trim: X | Price (Lakh): 10.7
+- Variant: Diesel | Trim: ZX | Price (Lakh): 11.2
+- Variant: Electric | Trim: Base | Price (Lakh): 15.2
+- Variant: Electric | Trim: X | Price (Lakh): 15.7
+--- [5] Company: Aventro Motors | Document: aventro edge sedan | Section: Aventro Edge Sedan > Variants & Pricing
+- Variant: Edge Sedan Petrol | Engine Type ₹): Petrol | Price (Lakh: 9.8 | Key Features: 8-inch Infotainment, ABS, Dual Airbags, LED DRL
+- Variant: Base Edge Sedan Petrol X | Engine Type ₹): Petrol | Price (Lakh: 10.3 | Key Features: 11-inch Infotainment System, ADAS Level 1, Rear Camera, Wireless Charging
+- Variant: Edge Sedan Petrol ZX | Engine Type ₹): Petrol | Price (Lakh: 10.8 | Key Features: 360 Camera, 11-inch Infotainment (Harman Audio), ADAS Level 2, Leather Seats, Premium Alloys, Ambient Lighting
+- Variant: Edge Sedan Diesel | Engine Type ₹): Diesel | Price (Lakh: 13.8 | Key Features: (Features as per Petrol Base)
+- Variant: Base Edge Sedan | Engine Type ₹): Diesel | Price (Lakh: 14.3 | Key Features: (Features as per Petrol X)
+- Variant: Diesel X Edge Sedan Diesel ZX | Engine Type ₹): Diesel | Price (Lakh: 14.8 | Key Features: (Features as per Petrol ZX)
+- Variant: Edge Sedan Electric Base | Engine Type ₹): Electric | Price (Lakh: 16.8 | Key Features: (Features as per Petrol Base, Fast Charging Support, EV Range 380km*)
+
+======================================================================
+QUESTION q0664: What types of vehicles are available as Aventro Certified Pre-Owned Cars?
+EXPECTED PASSAGES:
+  [P2] (file: Pre-Owned Certified Cars.md) Aventro offers a variety of models including hatchbacks, sedans, SUVs, electrics, and hybrids, ensuring a wide choice for different consumer preferences.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Aventro Motors | Document: pre-owned certified cars | Section: Aventro Motors Pvt. Ltd. > Pre-Owned Certified Cars > Why Choose Aventro Certified Pre-Owned Cars?
+When you choose a pre-owned car from Aventro Motors, you're not just buying a car, you're investing in peace of mind. Each Aventro Certified Pre-Owned vehicle undergoes an exhaustive 380+ Check Points Inspection by our trained experts, ensuring you receive the best in safety, reliability, and comfort.
+--- [2] Company: Aventro Motors | Document: pre-owned certified cars | Section: Aventro Motors Pvt. Ltd. > Buy with Confidence
+Find your dream pre-owned Aventro model - hatchback, sedan, SUV, electric, hybrid & more - with nationwide service support at over 20+ major cities.
+--- [3] Company: Aventro Motors | Document: pre-owned certified cars | Section: Aventro Motors Pvt. Ltd. > Aventro 380+ Checkpoints: The Gold Standard in Assurance
+All Aventro Certified Pre-Owned Cars go through a rigorous inspection and reconditioning process at our state-of-the-art service centers. Our checklist covers every detail, including:
+1. Engine & Transmission (50+ Checks)
+  - Complete engine assessment (mounts, leaks, coils)
+  - Compression and performance check
+  - Oil filter and air filter health
+  - Starter motor, alternator, radiator, coolant system
+  - Transmission system & clutch operation
+  - Fuel injector & fuel pump condition
+2. Battery & Electrical Systems (40+ Checks)
+  - Battery health & terminals
+  - Starter/ alternator output
+  - Dashboard lights and alerts
+  - Headlamps, tail lamps, fog lamps, indicators
+  - Horn, internal cabin lights, switches, wiring
+3. Suspension & Brakes (30+ Checks)
+  - Shock absorbers, mounts, bushings
+  - Brake pads/ shoes, discs/ drums, fluid
+  - Brake response & pedal feedback
+  - Handbrake/ parking brake operation
+4. Exterior & Interior Body (70+ Checks)
+  - Paint and body surface integrity
+  - Bumper, bonnet, roof, door panels
+  - Grade of scratch/ dent (if any)
+  - Side mirrors, door locks, wiper operation
+  - Alloy wheels, tyre tread, spare tyre, jack
+  - Windshield, window glasses, water ingress
+5. HVAC & Comfort Systems (25+ Checks)
+  - AC compressor, cooling, heater function
+  - Air vents, blower speed, climate sensor
+  - Seat adjustment/ heating
+  - Cabin filter and dust checks
+6. Infotainment & Connectivity (20+ Checks)
+  - Dashboard display, infotainment system
+  - Audio/ video, Bluetooth, AUX/ USB
+  - Navigation, speakers, mic check
+7. Safety & Control Systems (40+ Checks)
+  - Airbags, seatbelts, pre-tensioners
+  - ABS, EBD modules, sensors
+  - Alarm system, immobilizer, hazard signals
+  - Steering column, wheel alignment
+8. Road Test Parameters (15+ Checks)
+  - Engine response, acceleration, noise & vibration
+  - Gear shift, steering feedback, road stability
+  - Suspension and brake performance at speed
+  - Unusual noises, warning signs
+--- [4] Company: Aventro Motors | Document: pre-owned certified cars | Section: Aventro Motors Pvt. Ltd. > All Aventro Certified Cars Come With:
+- Comprehensive Multi-Point Inspection Report
+- 6-12 Months Warranty (options available)
+- 72-Point Refurbishment (minimum standard)
+- 100% Genuine Parts Guaranteed
+- Verified Service History
+- Hassle-Free Transfer and Documentation
+- Roadside Assistance Options
+- Finance & Insurance Assistance
+- Exclusive deals on Custom Accessories
+--- [5] Company: Aventro Motors | Document: aventro prime sedan | Section: Aventro Prime Sedan > Overview
+The Aventro Prime is an advanced sedan that blends style, comfort, and technology for the discerning modern driver. Designed for those who seek luxury and performance, the Prime boasts a sleek aerodynamic profile, a spacious interior, and state-of-the-art features across its variants. The Prime is available in four efficient powertrains: Petrol, Diesel, Electric, and Hybrid.
+
+======================================================================
+QUESTION q0671: Why does the Aventro Swift Sedan offer different variants?
+EXPECTED PASSAGES:
+  [P1] (file: Aventro Swift Sedan.md) Aventro Swift Sedan variants offer a range of features and price points to cater to diverse consumer needs. From basic safety and comfort features in the base models to advanced technology and luxury elements in the ZX trim, the options allow customers to choose according to their budget and preferences.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Aventro Motors | Document: aventro swift sedan | Section: Aventro Swift Sedan > Overview
+Aventro Swift Sedan is an elegant and performance-driven sedan designed for Indian roads. With a blend of advanced safety, modern features, and fuelefficient technology, the Swift promises comfort, technology, and style. Available in Petrol, Diesel, Electric, and Hybrid variants.
+--- [2] Company: Aventro Motors | Document: aventro swift sedan | Section: Aventro Swift Sedan > Swift Sedan Variants & Prices
+- Variant: Petrol | Trim: Base X ZX | Price (Lakh: 7.6 8.1 8.6 | ₹):  | Highlighted Features: Standard safety & comfort features 11-inch infotainment, ADAS Level 1 11-inch + Harman Audio, 360º camera,
+- Variant: Diesel | Trim: Base X ZX | Price (Lakh: 11.6 12.1 12.6 | ₹):  | Highlighted Features: ADAS Level 2, Leather seats Standard safety & comfort features 11-inch infotainment, ADAS Level 1 11-inch + Harman Audio, 360º camera, ADAS Level 2, Leather seats
+- Variant: Electric | Trim: Base X ZX | Price (Lakh: 14.6 15.1 15.6 | ₹):  | Highlighted Features: Standard EV features, fast charging 11-inch infotainment, ADAS Level 1 11-inch + Harman Audio, 360º camera, ADAS Level 2, Leather seats
+- Variant: Hybrid | Trim: Base X ZX | Price (Lakh: 11.1 11.6 12.1 | ₹):  | Highlighted Features: Standard hybrid features 11-inch infotainment, ADAS Level 1 11-inch + Harman Audio, 360º camera, ADAS Level 2, Leather seats
+--- [3] Company: Aventro Motors | Document: aventro swift sedan | Section: Aventro Swift Sedan > Key Specifications
+- Body Type: Sedan
+- Seating Capacity: 5
+- Transmission: Manual / Automatic (depending on variant)
+- Infotainment System: Up to 11-inch touchscreen
+- ADAS: Level 1 and Level 2 (on higher trims)
+- Audio: Up to Harman sound system
+- Upholstery: Premium leather seats (on ZX)
+--- [4] Company: Aventro Motors | Document: aventro swift sedan | Section: Aventro Swift Sedan > Engine & Performance Specs
+- Variant: Petrol | Engine Type: 1.5L SmartTech Engine | Transmission: 5MT / 6AT | Max Power: 113 ps | Fuel Type / Battery: Petrol
+- Variant: Diesel | Engine Type: 1.5L TurboCRDi Diesel | Transmission: 6MT | Max Power: 108 ps | Fuel Type / Battery: Diesel
+- Variant: Electric | Engine Type: 50 kWh Li-ion battery, FWD | Transmission: Automatic | Max Power: 136 ps | Fuel Type / Battery: Electric
+- Variant: Hybrid | Engine Type: 1.5L Hybrid Petrol-Electric | Transmission: CVT | Max Power: 105 ps | Fuel Type / Battery: Hybrid
+--- [5] Company: Aventro Motors | Document: aventro swift sedan | Section: Aventro Swift Sedan > Notable Features
+- Safety: Dual airbags, ABS with EBD, Rear parking sensors, ESC
+- Technology: 11-inch touchscreen entertainment (X & ZX), Android Auto/Apple CarPlay
+- ADAS: Level 1 (X), Level 2 (ZX)
+- Entertainment: Harman Audio System (ZX)
+- Convenience: Push-button start, Keyless entry
+- Comfort: Automatic climate control, Leather seats (ZX only)
+- Camera: 360º camera (ZX only)
+- Wheels: 16" dual-tone alloy wheels (X & ZX)
+- Lighting: LED headlamps and DRLs
+
+======================================================================
+QUESTION q0687: What is the procedure for starting an Aventro electric car?
+EXPECTED PASSAGES:
+  [P1] (file: How to Start Your Aventro Car.md) Ensure the key fob is inside the vehicle, press and hold the brake pedal, then press the "Start/Stop" button. Wait for the 'READY' signal/light on the dashboard to indicate the car is ready to drive.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Aventro Motors | Document: how to start your aventro car | Section: How to Start Your Aventro Car
+Starting your Aventro car is a simple process, but exact procedures may vary slightly depending on the model, fuel type, and technology (conventional, electric, or hybrid). Below is a general step-by-step guide for Aventro Petrol, Diesel, Hybrid, and Electric cars.
+--- [2] Company: Aventro Motors | Document: how to start your aventro car | Section: How to Start Your Aventro Car > C. Hybrid Models
+1. Key Fob Present
+  - Make sure the key fob is with you, inside the car.
+2. Press Brake Pedal
+  - Press and hold the brake pedal.
+3. Press Start Button
+  - Press the "Start/Stop" button.
+  - The car may start silently in EV mode or with a slight engine sound in engine mode. Watch for 'READY' signal on the dashboard.
+--- [3] Company: Aventro Motors | Document: how to start your aventro car | Section: How to Start Your Aventro Car > B. Electric Models
+1. Key Fob Present
+  - Ensure the key fob is inside the vehicle.
+2. Press Brake Pedal
+  - Firmly press and hold the brake pedal.
+3. Press Start Button
+  - Press the "Start/Stop" button. Indicator lights and systems will activate.
+4. Ready Indicator
+  - Wait for the 'READY' signal/light on the dashboard. The car is now ready to drive silently.
+--- [4] Company: Aventro Motors | Document: how to start your aventro car | Section: How to Start Your Aventro Car > A. Petrol & Diesel Models > With Standard Key Ignition
+1. Insert the Key:
+  - Insert the car key into the ignition slot (usually on the right of the steering column).
+2. 2. Turn the Key:
+  - Turn the key clockwise to the "ON" position (dashboard lights turn on).
+  - Continue turning to the "START" position. Release when the engine starts.
+--- [5] Company: Aventro Motors | Document: how to start your aventro car | Section: How to Start Your Aventro Car > Additional Tips
+- For all models, ensure all warning lights turn off after starting.
+- Do not press the accelerator while starting.
+- For electric/hybrid, if 'READY' does not appear, try restarting. If you're unsure or the car doesn't start, refer to your Aventro user manual or contact the nearest Aventro Service Center.
+
+======================================================================
+QUESTION q0660: What is the process for ensuring the quality of Aventro Certified Pre-Owned Cars?
+EXPECTED PASSAGES:
+  [P2] (file: Pre-Owned Certified Cars.md) All Aventro Certified Pre-Owned Cars go through a rigorous inspection and reconditioning process at our state-of-the-art service centers. Our checklist covers every detail, including various categories like Engine & Transmission, Battery & Electrical Systems, Suspension & Brakes, and more.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Aventro Motors | Document: pre-owned certified cars | Section: Aventro Motors Pvt. Ltd. > Pre-Owned Certified Cars > Why Choose Aventro Certified Pre-Owned Cars?
+When you choose a pre-owned car from Aventro Motors, you're not just buying a car, you're investing in peace of mind. Each Aventro Certified Pre-Owned vehicle undergoes an exhaustive 380+ Check Points Inspection by our trained experts, ensuring you receive the best in safety, reliability, and comfort.
+--- [2] Company: Aventro Motors | Document: pre-owned certified cars | Section: Aventro Motors Pvt. Ltd. > Aventro 380+ Checkpoints: The Gold Standard in Assurance
+All Aventro Certified Pre-Owned Cars go through a rigorous inspection and reconditioning process at our state-of-the-art service centers. Our checklist covers every detail, including:
+1. Engine & Transmission (50+ Checks)
+  - Complete engine assessment (mounts, leaks, coils)
+  - Compression and performance check
+  - Oil filter and air filter health
+  - Starter motor, alternator, radiator, coolant system
+  - Transmission system & clutch operation
+  - Fuel injector & fuel pump condition
+2. Battery & Electrical Systems (40+ Checks)
+  - Battery health & terminals
+  - Starter/ alternator output
+  - Dashboard lights and alerts
+  - Headlamps, tail lamps, fog lamps, indicators
+  - Horn, internal cabin lights, switches, wiring
+3. Suspension & Brakes (30+ Checks)
+  - Shock absorbers, mounts, bushings
+  - Brake pads/ shoes, discs/ drums, fluid
+  - Brake response & pedal feedback
+  - Handbrake/ parking brake operation
+4. Exterior & Interior Body (70+ Checks)
+  - Paint and body surface integrity
+  - Bumper, bonnet, roof, door panels
+  - Grade of scratch/ dent (if any)
+  - Side mirrors, door locks, wiper operation
+  - Alloy wheels, tyre tread, spare tyre, jack
+  - Windshield, window glasses, water ingress
+5. HVAC & Comfort Systems (25+ Checks)
+  - AC compressor, cooling, heater function
+  - Air vents, blower speed, climate sensor
+  - Seat adjustment/ heating
+  - Cabin filter and dust checks
+6. Infotainment & Connectivity (20+ Checks)
+  - Dashboard display, infotainment system
+  - Audio/ video, Bluetooth, AUX/ USB
+  - Navigation, speakers, mic check
+7. Safety & Control Systems (40+ Checks)
+  - Airbags, seatbelts, pre-tensioners
+  - ABS, EBD modules, sensors
+  - Alarm system, immobilizer, hazard signals
+  - Steering column, wheel alignment
+8. Road Test Parameters (15+ Checks)
+  - Engine response, acceleration, noise & vibration
+  - Gear shift, steering feedback, road stability
+  - Suspension and brake performance at speed
+  - Unusual noises, warning signs
+--- [3] Company: Aventro Motors | Document: pre-owned certified cars | Section: Aventro Motors Pvt. Ltd. > All Aventro Certified Cars Come With:
+- Comprehensive Multi-Point Inspection Report
+- 6-12 Months Warranty (options available)
+- 72-Point Refurbishment (minimum standard)
+- 100% Genuine Parts Guaranteed
+- Verified Service History
+- Hassle-Free Transfer and Documentation
+- Roadside Assistance Options
+- Finance & Insurance Assistance
+- Exclusive deals on Custom Accessories
+--- [4] Company: Aventro Motors | Document: pre-owned certified cars | Section: Aventro Motors Pvt. Ltd. > Buy with Confidence
+Visit our website or nearest Aventro dealership for current certified pre-owned inventory and ongoing offers.
+--- [5] Company: Aventro Motors | Document: pre-owned certified cars | Section: Aventro Motors Pvt. Ltd. > Buy with Confidence
+Find your dream pre-owned Aventro model - hatchback, sedan, SUV, electric, hybrid & more - with nationwide service support at over 20+ major cities.
+
+======================================================================
+QUESTION q0676: Are corporate and government discounts at Aventro Motors combinable with all offers?
+EXPECTED PASSAGES:
+  [P1] (file: Discounts.md) Corporate discounts cannot be combined with some seasonal offers, promotional rebates, or exchange bonuses. Similarly, government discounts are not valid for resale prior to 1 year from delivery for institutional sales and cannot be combined with private exchange/finance offers.
+  [P2] (file: Discounts.md) Final discretion regarding these terms rests with Aventro Motors Pvt. Ltd., ensuring that not all offers can be clubbed together.
+  [P3] (file: Discounts.md) These conditions underline the company's intent to maintain a balanced approach to maximize both customer satisfaction and business profitability.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Aventro Motors | Document: discounts | Section: Aventro Motors Pvt. Ltd. > 1. Corporate Discounts > Terms & Conditions
+- Corporate discounts cannot be clubbed with some seasonal offers, promotional rebates, or exchange bonuses.
+- Discount amount and benefits at discretion of Aventro Motors Pvt. Ltd. and can vary by region/dealership.
+- GST & other statutory levies payable on discounted price.
+--- [2] Company: Aventro Motors | Document: discounts | Section: Aventro Motors Pvt. Ltd. > 2. Government Discounts > Terms & Conditions
+For updated discount slabs and eligibility, contact Aventro Motors corporate sales team: - Email: info@aventromotors.com
+Note: All discounts are subject to periodic revision and may change without prior notice. Ask your nearest dealer for prevailing offers.
+--- [3] Company: Aventro Motors | Document: discounts | Section: Aventro Motors Pvt. Ltd. > 2. Government Discounts > Terms & Conditions
+- Discounts subject to availability of models/variants and as per prevailing policy.
+- Not valid for resale prior to 1 year from delivery (especially for institutional sales).
+- Cannot be combined with some private exchange/finance offers.
+- Final discretion rests with Aventro Motors Pvt. Ltd.
+--- [4] Company: Aventro Motors | Document: discounts | Section: Aventro Motors Pvt. Ltd. > 2. Government Discounts > Eligibility
+- Applicable to Central/State Government organizations, PSUs, Public Sector Banks, Municipal Corporations, and accredited government officials.
+- Available for both official and personal purchases (subject to organization's rules).
+--- [5] Company: Aventro Motors | Document: discounts | Section: Aventro Motors Pvt. Ltd. > 1. Corporate Discounts > Discount Structure
+- General Corporate Discount: 2% - 5% off on ex-showroom price (varying by model, quantity, and corporate tie-up).
+- Fleet Purchase Discount: 5% - 8% off for purchase of 5+ vehicles in a single order.
+- Additional Benefits:
+  - Free 1st year maintenance package.
+  - Complimentary accessories kit on select models.
+  - Priority delivery slots.
+
+======================================================================
+QUESTION q0674: How can government employees avail discounts at Aventro Motors?
+EXPECTED PASSAGES:
+  [P1] (file: Discounts.md) Government discounts offer 3% - 7% off on ex-showroom prices for direct government orders, and 2% - 5% for public sector employees on submission of valid official ID. Defence/Police/Paramilitary Personnel receive an additional ₹10,000 - ₹20,000 benefit on specific models.
+  [P2] (file: Discounts.md) Documents required include an official purchase order, valid government photo ID/service card, and possibly a departmental recommendation letter.
+  [P3] (file: Discounts.md) The discount is subject to availability and cannot be combined with certain offers as specified in the terms and conditions.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Aventro Motors | Document: discounts | Section: Aventro Motors Pvt. Ltd. > 2. Government Discounts > Discount Structure
+- Direct Government Order: 3% - 7% off on ex-showroom price.
+- Public Sector Employees:
+  - 2% - 5% off on ex-showroom price (on submission of valid official ID).
+- Defence/Police/Paramilitary Personnel: Additional ₹10,000 - ₹20,000 benefit (model-specific).
+--- [2] Company: Aventro Motors | Document: discounts | Section: Aventro Motors Pvt. Ltd. > 2. Government Discounts > Eligibility
+- Applicable to Central/State Government organizations, PSUs, Public Sector Banks, Municipal Corporations, and accredited government officials.
+- Available for both official and personal purchases (subject to organization's rules).
+--- [3] Company: Aventro Motors | Document: discounts | Section: Aventro Motors Pvt. Ltd. > 2. Government Discounts > Terms & Conditions
+For updated discount slabs and eligibility, contact Aventro Motors corporate sales team: - Email: info@aventromotors.com
+Note: All discounts are subject to periodic revision and may change without prior notice. Ask your nearest dealer for prevailing offers.
+--- [4] Company: Aventro Motors | Document: discounts | Section: Aventro Motors Pvt. Ltd. > 1. Corporate Discounts > Discount Structure
+- General Corporate Discount: 2% - 5% off on ex-showroom price (varying by model, quantity, and corporate tie-up).
+- Fleet Purchase Discount: 5% - 8% off for purchase of 5+ vehicles in a single order.
+- Additional Benefits:
+  - Free 1st year maintenance package.
+  - Complimentary accessories kit on select models.
+  - Priority delivery slots.
+--- [5] Company: Aventro Motors | Document: discounts | Section: Aventro Motors Pvt. Ltd. > 1. Corporate Discounts > Terms & Conditions
+- Corporate discounts cannot be clubbed with some seasonal offers, promotional rebates, or exchange bonuses.
+- Discount amount and benefits at discretion of Aventro Motors Pvt. Ltd. and can vary by region/dealership.
+- GST & other statutory levies payable on discounted price.
+
+======================================================================
+QUESTION q0658: How does the use of AC change from summer to winter in Aventro Motors vehicles?
+EXPECTED PASSAGES:
+  [P1] (file: Best Ways to Use Your Car AC.md) **Summer: Beat the Heat**
+
+- Ventilate first by rolling down the windows and driving for a couple of minutes.
+- Use recirculation mode once the cabin is cool.
+- Set the temperature between 22-24°C (72-75°F).
+- Regular maintenance such as cleaning or replacing the cabin air filter.
+
+**Winter: Comfort with Care**
+
+- Run the AC for at least 10 minutes once a week to keep seals lubricated.
+- Use the AC with the heater for effective demisting.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Aventro Motors | Document: best ways to use your car ac | Section: Best Ways to Use Your Car AC in All Seasons
+For Aventro Motors Car Owners
+Your vehicle's air conditioning (AC) system is vital for comfort and safety throughout the year. Whether it's cooling in summer, defogging in monsoon, or maintaining a pleasant environment in winter, knowing how to use the AC efficiently will extend system life and enhance your driving experience. Here's a guide to making the most of your AC system during every season.
+--- [2] Company: Aventro Motors | Document: best ways to use your car ac | Section: Best Ways to Use Your Car AC in All Seasons > Summer: Beat the Heat
+1. 4. Regular Maintenance
+- Clean or replace the cabin air filter. - Get your AC system inspected and refrigerant topped up at an Aventro Service Center before summer starts.
+--- [3] Company: Aventro Motors | Document: best ways to use your car ac | Section: Best Ways to Use Your Car AC in All Seasons > General Tips for All Seasons
+- Service Regularly: Schedule professional AC checks at Aventro Service Centers.
+- Check for Odors: Foul smells may indicate mold - get the filters and system checked.
+- Avoid Overloading: Don't overload your car; heavy loads reduce AC efficiency.
+- Park in Shade: Protect your car from direct sun to reduce AC workload.
+--- [4] Company: Aventro Motors | Document: best ways to use your car ac | Section: Best Ways to Use Your Car AC in All Seasons > When to Seek Professional Help
+Visit your nearest Aventro Service Center for expert AC service and diagnostics.
+--- [5] Company: Aventro Motors | Document: best ways to use your car ac | Section: Best Ways to Use Your Car AC in All Seasons > When to Seek Professional Help
+For more information or to book an AC service, contact Aventro Motors at info@aventromotors.com or visit your nearest Aventro Service Center.
+
+======================================================================
+QUESTION q0646: Does the Aventro Glory SUV have a sunroof?
+EXPECTED PASSAGES:
+  [P1] (file: Aventro Glory SUV.md) Yes, the Aventro Glory SUV includes a sunroof as part of its notable features.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Aventro Motors | Document: aventro glory suv | Section: Aventro Motors Pvt. Ltd. > Model Focus: Aventro Glory SUV > Key Specifications
+- Seating Capacity: 5
+- Transmission Options: 6-speed manual / 7-speed automatic (variant
+  - specific)
+- Boot Space: 505 litres
+- Infotainment: Up to 11-inch advanced touchscreen system
+- ADAS: Level 1 & 2 (consult variants)
+- Safety: 6 airbags, ABS with EBD, ESC, 360-degree camera (ZX)
+- Tyre Size: 17-inch & 18-inch alloy wheels (variant specific)
+- Upholstery: Premium fabric & leather (ZX)
+- Audio: Standard/Advanced Harman Kardon system (ZX)
+- Notable Features: Sunroof, Automatic Climate Control, Keyless Entry, Wireless Charging
+--- [2] Company: Aventro Motors | Document: aventro glory suv | Section: Aventro Motors Pvt. Ltd. > Model Focus: Aventro Glory SUV > Overview
+The Aventro Glory is Aventro's flagship SUV designed to deliver outstanding comfort, performance, and cutting-edge technology. Blending power, style, and the latest automotive innovations, the Glory caters to all types of drivers-from families to adventure enthusiasts.
+--- [3] Company: Aventro Motors | Document: aventro grand suv | Section: Aventro Grand SUV > Notable Features (Trim-wise) > ZX Trim (All Fuel Types)
+- 360-Degree Camera
+- 11-inch Touchscreen with Harman Audio System
+- ADAS Level 2 (Enhanced: Adaptive Cruise, Traffic Jam Assist)
+- Premium Leather Seats
+- Panoramic Sunroof
+- Powered Tailgate
+- Ventilated Front Seats
+--- [4] Company: Aventro Motors | Document: aventro grand suv | Section: Aventro Grand SUV > Notable Features (Trim-wise) > Base Trim (All Fuel Types)
+- Projector Headlamps
+- Dual Zone Automatic Climate Control
+- Rear Parking Sensors and Camera
+- 8-inch Touchscreen Display
+- Cruise Control
+- Standard Safety & Airbags (6 airbags)
+--- [5] Company: Aventro Motors | Document: aventro motors variants & pricing | Section: Aventro Motors Pvt. Ltd. > Aventro Car Models – Variants & Pricing > 6. Glory (SUV)
+- Variant: Petrol | Trim: Base | Price (Lakh): 13.5
+- Variant: Petrol | Trim: X | Price (Lakh): 14.0
+- Variant: Petrol | Trim: ZX | Price (Lakh): 14.5
+- Variant: Diesel | Trim: Base | Price (Lakh): 19.0
+- Variant: Diesel | Trim: X | Price (Lakh): 19.5
+- Variant: Diesel | Trim: ZX | Price (Lakh): 20.0
+- Variant: Electric | Trim: Base | Price (Lakh): 20.5
+- Variant: Electric | Trim: X | Price (Lakh): 21.0
+- Variant: Electric | Trim: ZX | Price (Lakh): 21.5
+- Variant: Hybrid | Trim: Base | Price (Lakh): 17.0
+- Variant: Hybrid | Trim: X | Price (Lakh): 17.5
+- Variant: Hybrid | Trim: ZX | Price (Lakh): 18.0
+
+======================================================================
+QUESTION q0647: What is an Anti-lock Braking System (ABS) and how does it work?
+EXPECTED PASSAGES:
+  [P2] (file: What is ABS.md) ABS operates using a combination of sensors, valves, and electronic control units. Wheel speed sensors continuously monitor the rotational speed of the wheels. The Electronic Control Unit (ECU) processes this data and controls hydraulic brake pressure through modulator valves to prevent wheel lock-up, allowing drivers to maintain steering control.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Aventro Motors | Document: what is abs | Section: What is ABS (Anti-lock Braking System) and How Does It Work? > Conclusion
+Anti-lock Braking System (ABS) is a critical automotive safety technology that saves lives by helping drivers maintain control of their vehicles in emergency situations. By understanding how ABS works, drivers can maximize its benefits and contribute to safer roads.
+--- [2] Company: Aventro Motors | Document: what is abs | Section: What is ABS (Anti-lock Braking System) and How Does It Work? > Introduction
+ABS stands for Anti-lock Braking System. It is a vital safety feature in modern vehicles, designed to prevent the wheels from locking up during emergency braking situations. By maintaining tractive contact with the road surface, ABS enhances vehicle control and reduces stopping distances on both wet and dry surfaces.
+--- [3] Company: Aventro Motors | Document: what is abs | Section: What is ABS (Anti-lock Braking System) and How Does It Work? > How Does ABS Work?
+ABS operates using a combination of sensors, valves, and electronic control units. Here is a simplified step-by-step process:
+1.
+2.
+3.
+--- [4] Company: Aventro Motors | Document: what is abs | Section: What is ABS (Anti-lock Braking System) and How Does It Work? > Key Purpose of ABS
+- Prevents wheel lock-up during sudden or hard braking.
+- Maintains steering control, allowing the driver to maneuver the vehicle while braking.
+- Reduces the risk of skidding or uncontrolled vehicle movement.
+--- [5] Company: Aventro Motors | Document: what is abs | Section: What is ABS (Anti-lock Braking System) and How Does It Work? > How Does ABS Work? > Wheel Speed Sensors
+- ABS uses sensors located at each wheel to monitor the rotational speed of the wheels continuously.
+- If any sensor detects a sudden decrease in wheel speed (indicating potential lock-up), the ABS system is activated.
+
+======================================================================
+QUESTION q0661: Why might customers prefer Aventro Certified Pre-Owned Cars over competitors?
+EXPECTED PASSAGES:
+  [P1] (file: Pre-Owned Certified Cars.md) When you choose a pre-owned car from Aventro Motors, you're investing in peace of mind. Each vehicle undergoes a **380+ Check Points Inspection** ensuring the best in safety, reliability, and comfort. Additionally, Aventro offers comprehensive warranty options and 100% genuine parts.
+  [P2] (file: Pre-Owned Certified Cars.md) Aventro provides a comprehensive multi-point inspection report, warranty options, genuine parts guarantee, verified service history, roadside assistance, and hassle-free documentation, which may appeal to customers seeking reliability and assurance.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Aventro Motors | Document: pre-owned certified cars | Section: Aventro Motors Pvt. Ltd. > Pre-Owned Certified Cars > Why Choose Aventro Certified Pre-Owned Cars?
+When you choose a pre-owned car from Aventro Motors, you're not just buying a car, you're investing in peace of mind. Each Aventro Certified Pre-Owned vehicle undergoes an exhaustive 380+ Check Points Inspection by our trained experts, ensuring you receive the best in safety, reliability, and comfort.
+--- [2] Company: Aventro Motors | Document: sell your car in 3 easy steps | Section: Sell Your Car in 3 Easy Steps | Aventro Motors Pvt. Ltd. > Why Sell Your Car with Aventro?
+- Hassle-Free Process: Quick, transparent, and convenient.
+- Best Value Guarantee: Get the most competitive price for your vehicle.
+- Pan-India Coverage: 20+ service locations nationwide for inspections & support.
+--- [3] Company: Aventro Motors | Document: pre-owned certified cars | Section: Aventro Motors Pvt. Ltd. > Buy with Confidence
+Find your dream pre-owned Aventro model - hatchback, sedan, SUV, electric, hybrid & more - with nationwide service support at over 20+ major cities.
+--- [4] Company: Aventro Motors | Document: pre-owned certified cars | Section: Aventro Motors Pvt. Ltd. > Aventro 380+ Checkpoints: The Gold Standard in Assurance
+All Aventro Certified Pre-Owned Cars go through a rigorous inspection and reconditioning process at our state-of-the-art service centers. Our checklist covers every detail, including:
+1. Engine & Transmission (50+ Checks)
+  - Complete engine assessment (mounts, leaks, coils)
+  - Compression and performance check
+  - Oil filter and air filter health
+  - Starter motor, alternator, radiator, coolant system
+  - Transmission system & clutch operation
+  - Fuel injector & fuel pump condition
+2. Battery & Electrical Systems (40+ Checks)
+  - Battery health & terminals
+  - Starter/ alternator output
+  - Dashboard lights and alerts
+  - Headlamps, tail lamps, fog lamps, indicators
+  - Horn, internal cabin lights, switches, wiring
+3. Suspension & Brakes (30+ Checks)
+  - Shock absorbers, mounts, bushings
+  - Brake pads/ shoes, discs/ drums, fluid
+  - Brake response & pedal feedback
+  - Handbrake/ parking brake operation
+4. Exterior & Interior Body (70+ Checks)
+  - Paint and body surface integrity
+  - Bumper, bonnet, roof, door panels
+  - Grade of scratch/ dent (if any)
+  - Side mirrors, door locks, wiper operation
+  - Alloy wheels, tyre tread, spare tyre, jack
+  - Windshield, window glasses, water ingress
+5. HVAC & Comfort Systems (25+ Checks)
+  - AC compressor, cooling, heater function
+  - Air vents, blower speed, climate sensor
+  - Seat adjustment/ heating
+  - Cabin filter and dust checks
+6. Infotainment & Connectivity (20+ Checks)
+  - Dashboard display, infotainment system
+  - Audio/ video, Bluetooth, AUX/ USB
+  - Navigation, speakers, mic check
+7. Safety & Control Systems (40+ Checks)
+  - Airbags, seatbelts, pre-tensioners
+  - ABS, EBD modules, sensors
+  - Alarm system, immobilizer, hazard signals
+  - Steering column, wheel alignment
+8. Road Test Parameters (15+ Checks)
+  - Engine response, acceleration, noise & vibration
+  - Gear shift, steering feedback, road stability
+  - Suspension and brake performance at speed
+  - Unusual noises, warning signs
+--- [5] Company: Aventro Motors | Document: pre-owned certified cars | Section: Aventro Motors Pvt. Ltd. > Buy with Confidence
+Visit our website or nearest Aventro dealership for current certified pre-owned inventory and ongoing offers.
+
+======================================================================
+QUESTION q0673: What are the corporate discount offerings by Aventro Motors?
+EXPECTED PASSAGES:
+  [P1] (file: Discounts.md) The Corporate Discounts policy provides 2% - 5% off on ex-showroom prices, varying by model, quantity, and corporate tie-up. Bulk purchases for 5+ vehicles receive 5% - 8% off.
+  [P2] (file: Discounts.md) Additional benefits include a free 1st-year maintenance package, complimentary accessories kit on select models, and priority delivery slots.
+  [P3] (file: Discounts.md) Eligibility requires employees of approved corporate entities with a valid company ID, alongside specific documentation.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Aventro Motors | Document: discounts | Section: Aventro Motors Pvt. Ltd. > 1. Corporate Discounts > Discount Structure
+- General Corporate Discount: 2% - 5% off on ex-showroom price (varying by model, quantity, and corporate tie-up).
+- Fleet Purchase Discount: 5% - 8% off for purchase of 5+ vehicles in a single order.
+- Additional Benefits:
+  - Free 1st year maintenance package.
+  - Complimentary accessories kit on select models.
+  - Priority delivery slots.
+--- [2] Company: Aventro Motors | Document: discounts | Section: Aventro Motors Pvt. Ltd. > 1. Corporate Discounts > Terms & Conditions
+- Corporate discounts cannot be clubbed with some seasonal offers, promotional rebates, or exchange bonuses.
+- Discount amount and benefits at discretion of Aventro Motors Pvt. Ltd. and can vary by region/dealership.
+- GST & other statutory levies payable on discounted price.
+--- [3] Company: Aventro Motors | Document: discounts | Section: Aventro Motors Pvt. Ltd. > 2. Government Discounts > Terms & Conditions
+For updated discount slabs and eligibility, contact Aventro Motors corporate sales team: - Email: info@aventromotors.com
+Note: All discounts are subject to periodic revision and may change without prior notice. Ask your nearest dealer for prevailing offers.
+--- [4] Company: Aventro Motors | Document: aventro motors variants & pricing | Section: Aventro Motors Pvt. Ltd. > Aventro Car Models – Variants & Pricing
+Aventro Motors offers a wide range of 20 models, each available in multiple variants (Petrol, Diesel, Electric, Hybrid) and trims (Base, X, ZX).
+--- [5] Company: Aventro Motors | Document: about aventro motors | Section: Aventro Motors Pvt. Ltd. > Company Overview
+Aventro Motors Pvt. Ltd. is one of India's rapidly growing automobile manufacturers, renowned for its innovation in both conventional and alternative powertrain technologies. The company offers a comprehensive lineup of passenger cars that includes petrol, diesel, electric, and hybrid variants.
+
+======================================================================
+QUESTION q0681: How can I find out about exact pricing for Aventro Motors' parts?
+EXPECTED PASSAGES:
+  [P1] (file: Parts-6.md) For exact part/model-specific pricing, it is advised to contact your nearest Aventro dealership or service center. They can provide detailed information based on the model, city, and applicable taxes.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Aventro Motors | Document: parta-1 | Section: Aventro Motors Pvt. Ltd. > Notes
+- Prices are indicative, ex-showroom, exclude labor, taxes, and may vary by region/model.
+- For authorized fitment and exact part match, contact nearest Aventro Service Center or email info@aventromotors.com
+--- [2] Company: Aventro Motors | Document: parts-3 | Section: Aventro Motors Pvt. Ltd.
+Automotive Parts List & Prices (Industry Standard Reference)
+--- [3] Company: Aventro Motors | Document: parts-3 | Section: Aventro Motors Pvt. Ltd. > Parts - Details & Prices > Notes
+- Prices are inclusive of GST, exclusive of installation charges.
+- Prices are reference only and may vary by location and model.
+- All parts are OEM grade and compatible with Aventro Motors models.
+- Prices as of June 2024 (Industry Estimates).
+--- [4] Company: Aventro Motors | Document: parts-6 | Section: Aventro Motors Pvt. Ltd. > Parts Details and Prices (Industry Standard Estimate)
+- S.No.: 1 | Part Name: Engine Assembly | Description: Complete engine unit | Price (INR): ₹60,000 - ₹1,50,000
+- S.No.: 2 | Part Name: Battery Pack | Description: For electric/hybrid vehicles | Price (INR): ₹90,000 - ₹2,00,000
+- S.No.: 3 | Part Name: Transmission | Description: Manual/Automatic gearbox | Price (INR): ₹50,000 - ₹1,20,000
+- S.No.: 4 | Part Name: Brake Pads (Set of 4) | Description: Front & rear disc brake pads | Price (INR): ₹2,200 - ₹6,000
+- S.No.: 5 | Part Name: Suspension System | Description: Shock absorbers & struts (set) | Price (INR): ₹8,000 - ₹20,000
+- S.No.: 6 | Part Name: Air Filter | Description: Engine air filter | Price (INR): ₹400 - ₹1,000
+- S.No.: 7 | Part Name: Oil Filter | Description: Engine oil filter | Price (INR): ₹250 - ₹700
+- S.No.: 8 | Part Name: Fuel Injector | Description: Single injector | Price (INR): ₹2,500 - ₹7,500
+- S.No.: 9 10 | Part Name: Spark Plug (each) Alloy Wheels (each) | Description: Standard/iridium 15-18 inch alloys | Price (INR): ₹200 - ₹650 ₹6,000 - ₹18,000
+- S.No.: 11 | Part Name: Headlamps (each) | Description: Halogen/LED | Price (INR): ₹2,500 - ₹8,000
+- S.No.: 12 | Part Name: Tail Lamps (each) | Description: Halogen/LED | Price (INR): ₹1,800 - ₹4,500
+- S.No.: 13 | Part Name: Windshield Wipers (pair) | Description: Front pair | Price (INR): ₹400 - ₹1,200
+- S.No.: 14 | Part Name: Dashboard Display | Description: Complete digital unit | Price (INR): ₹8,000 - ₹35,000
+- S.No.: 15 | Part Name: Infotainment System | Description: Touchscreen unit | Price (INR): ₹10,000 - ₹40,000
+- S.No.: 16 | Part Name: AC Compressor | Description: Complete AC unit | Price (INR): ₹7,500 -
+- S.No.: 17 | Part Name: Shock Absorber (each) | Description: Front/Rear | Price (INR): ₹15,000 ₹2,500 - ₹5,500
+- S.No.: 18 | Part Name: Radiator | Description: Engine radiator | Price (INR): ₹4,000 - ₹10,000
+- S.No.: 19 | Part Name: Alternator | Description: Electric generator | Price (INR): ₹5,000 - ₹18,000
+- S.No.: 20 | Part Name: Bumper (each) | Description: Front/Rear | Price (INR): ₹4,500 - ₹12,000
+- S.No.: 21 | Part Name: Seats (each) | Description: Fabric/Leather | Price (INR): ₹3,000 - ₹10,000
+- S.No.: 22 | Part Name: Door Locks (set of 4) | Description: Central/Manual | Price (INR): ₹1,000 - ₹2,500
+- S.No.: 23 | Part Name: Exhaust System | Description: Muffler, pipes, catalytic converter | Price (INR): ₹8,000 - ₹25,000
+- S.No.: 24 | Part Name: Steering Column | Description: Steering shaft assembly | Price (INR): ₹6,000 - ₹15,000
+- S.No.: 25 | Part Name: Side Mirrors (each) | Description: Electrically adjustable/heated | Price (INR): ₹1,200 - ₹6,000
+--- [5] Company: Aventro Motors | Document: parts-5 | Section: Aventro Motors Pvt. Ltd. > Parts List with Industry Standard Prices
+- S.No: 1 | Part Name: Engine Assembly | Unit Price (INR): 85,000 | Notes: Complete engine, varies with model & fuel type
+- S.No: 2 | Part Name: Battery Pack | Unit Price (INR): 1,20,000 | Notes: High voltage for EVs/Hybrids; Lead-acid ~6,000
+- S.No: 3 | Part Name: Transmission | Unit Price (INR): 70,000 | Notes: Automatic costlier than manual
+- S.No: 4 | Part Name: Brake Pads | Unit Price (INR): 2,500 | Notes: Per set of 4 pads
+- S.No: 5 | Part Name: Suspension System | Unit Price (INR): 18,000 | Notes: Complete kit, front/rear only ~8,000
+- S.No: 6 | Part Name: Air Filter | Unit Price (INR): 600 | Notes: 
+- S.No: 7 | Part Name: Oil Filter | Unit Price (INR): 350 | Notes: 
+- S.No: 8 | Part Name: Fuel Injector | Unit Price (INR): 3,500 | Notes: Each
+- S.No: 9 | Part Name: Spark Plug | Unit Price (INR): 500 | Notes: Each
+- S.No: 10 | Part Name: Alloy Wheels | Unit Price (INR): 8,000 | Notes: Per wheel
+- S.No: 11 | Part Name: Headlamps | Unit Price (INR): 3,200 | Notes: Per piece, LED variant adds cost
+- S.No: 12 | Part Name: Tail Lamps | Unit Price (INR): 2,400 | Notes: Per piece
+- S.No: 13 | Part Name: Windshield Wipers | Unit Price (INR): 650 | Notes: Per set
+- S.No: 14 | Part Name: Dashboard Display | Unit Price (INR): 12,500 | Notes: Touchscreen variant higher (~18,000)
+- S.No: 15 | Part Name: Infotainment System | Unit Price (INR): 25,000 | Notes: 
+- S.No: 16 | Part Name: AC Compressor | Unit Price (INR): 14,000 | Notes: 
+- S.No: 17 | Part Name: Shock Absorber | Unit Price (INR): 4,000 | Notes: Per piece
+- S.No: 18 | Part Name: Radiator | Unit Price (INR): 7,500 | Notes: 
+- S.No: 19 | Part Name: Alternator | Unit Price (INR): 9,500 | Notes: 
+- S.No: 20 | Part Name: Bumper | Unit Price (INR): 6,000 | Notes: Front/rear, unpainted
+- S.No: 21 | Part Name: Seats | Unit Price (INR): 5,500 | Notes: Per seat, upholstery extra
+- S.No: 22 | Part Name: Door Locks | Unit Price (INR): 1,200 | Notes: Each
+- S.No: 23 | Part Name: Exhaust System | Unit Price (INR): 7,200 | Notes: Complete
+- S.No: 24 | Part Name: Steering Column | Unit Price (INR): 8,700 | Notes: 
+- S.No: 25 | Part Name: Side Mirrors | Unit Price (INR): 2,000 | Notes: Per piece, electronic adjustment adds cost
+
+======================================================================
+QUESTION q0662: How does the inspection process at Aventro Motors differ from standard industry practices?
+EXPECTED PASSAGES:
+  [P1] (file: Pre-Owned Certified Cars.md) Aventro Motors offers a unique **380+ Check Points Inspection** for all its Certified Pre-Owned Cars, covering areas such as Engine & Transmission, Battery & Electrical Systems, Suspension & Brakes, Exterior & Interior Body, and more.
+  [P2] (file: Pre-Owned Certified Cars.md) This extensive checklist ensures comprehensive coverage beyond standard industry practices, providing detailed attention to over 380 checkpoints, which may surpass typical pre-owned car inspection standards.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Aventro Motors | Document: pre-owned certified cars | Section: Aventro Motors Pvt. Ltd. > Aventro 380+ Checkpoints: The Gold Standard in Assurance
+All Aventro Certified Pre-Owned Cars go through a rigorous inspection and reconditioning process at our state-of-the-art service centers. Our checklist covers every detail, including:
+1. Engine & Transmission (50+ Checks)
+  - Complete engine assessment (mounts, leaks, coils)
+  - Compression and performance check
+  - Oil filter and air filter health
+  - Starter motor, alternator, radiator, coolant system
+  - Transmission system & clutch operation
+  - Fuel injector & fuel pump condition
+2. Battery & Electrical Systems (40+ Checks)
+  - Battery health & terminals
+  - Starter/ alternator output
+  - Dashboard lights and alerts
+  - Headlamps, tail lamps, fog lamps, indicators
+  - Horn, internal cabin lights, switches, wiring
+3. Suspension & Brakes (30+ Checks)
+  - Shock absorbers, mounts, bushings
+  - Brake pads/ shoes, discs/ drums, fluid
+  - Brake response & pedal feedback
+  - Handbrake/ parking brake operation
+4. Exterior & Interior Body (70+ Checks)
+  - Paint and body surface integrity
+  - Bumper, bonnet, roof, door panels
+  - Grade of scratch/ dent (if any)
+  - Side mirrors, door locks, wiper operation
+  - Alloy wheels, tyre tread, spare tyre, jack
+  - Windshield, window glasses, water ingress
+5. HVAC & Comfort Systems (25+ Checks)
+  - AC compressor, cooling, heater function
+  - Air vents, blower speed, climate sensor
+  - Seat adjustment/ heating
+  - Cabin filter and dust checks
+6. Infotainment & Connectivity (20+ Checks)
+  - Dashboard display, infotainment system
+  - Audio/ video, Bluetooth, AUX/ USB
+  - Navigation, speakers, mic check
+7. Safety & Control Systems (40+ Checks)
+  - Airbags, seatbelts, pre-tensioners
+  - ABS, EBD modules, sensors
+  - Alarm system, immobilizer, hazard signals
+  - Steering column, wheel alignment
+8. Road Test Parameters (15+ Checks)
+  - Engine response, acceleration, noise & vibration
+  - Gear shift, steering feedback, road stability
+  - Suspension and brake performance at speed
+  - Unusual noises, warning signs
+--- [2] Company: Aventro Motors | Document: pre-owned certified cars | Section: Aventro Motors Pvt. Ltd. > Aventro 380+ Checkpoints: The Gold Standard in Assurance
+…And More:
+- Exhaust system, emission checks
+- Chassis, underbody inspection, fluid leaks
+- OBD diagnostics, emissions compliance
+- Custom accessory condition
+--- [3] Company: Aventro Motors | Document: pre-owned certified cars | Section: Aventro Motors Pvt. Ltd. > All Aventro Certified Cars Come With:
+- Comprehensive Multi-Point Inspection Report
+- 6-12 Months Warranty (options available)
+- 72-Point Refurbishment (minimum standard)
+- 100% Genuine Parts Guaranteed
+- Verified Service History
+- Hassle-Free Transfer and Documentation
+- Roadside Assistance Options
+- Finance & Insurance Assistance
+- Exclusive deals on Custom Accessories
+--- [4] Company: Aventro Motors | Document: pre-owned certified cars | Section: Aventro Motors Pvt. Ltd. > Pre-Owned Certified Cars > Why Choose Aventro Certified Pre-Owned Cars?
+When you choose a pre-owned car from Aventro Motors, you're not just buying a car, you're investing in peace of mind. Each Aventro Certified Pre-Owned vehicle undergoes an exhaustive 380+ Check Points Inspection by our trained experts, ensuring you receive the best in safety, reliability, and comfort.
+--- [5] Company: Aventro Motors | Document: aventro awards & recognitions | Section: Aventro Motors Pvt. Ltd. - Awards & Recognitions > Overview
+Aventro Motors Pvt. Ltd. has been recognized for its excellence in research, innovation, customer satisfaction, and commitment to sustainability within the automotive industry. The company's state-of-the-art vehicles and services have earned several prestigious awards and industry recognitions.
+
+======================================================================
+QUESTION q0648: Why is ABS important for vehicle safety?
+EXPECTED PASSAGES:
+  [P1] (file: What is ABS.md) ABS is crucial for vehicle safety because it prevents wheel lock-up during sudden or hard braking, maintaining steering control and reducing the risk of skidding. By enabling a driver to continue steering during emergency braking, ABS helps avoid obstacles and reduces stopping distances, especially on slippery or wet roads.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Aventro Motors | Document: what is abs | Section: What is ABS (Anti-lock Braking System) and How Does It Work? > Introduction
+ABS stands for Anti-lock Braking System. It is a vital safety feature in modern vehicles, designed to prevent the wheels from locking up during emergency braking situations. By maintaining tractive contact with the road surface, ABS enhances vehicle control and reduces stopping distances on both wet and dry surfaces.
+--- [2] Company: Aventro Motors | Document: what is abs | Section: What is ABS (Anti-lock Braking System) and How Does It Work? > Key Purpose of ABS
+- Prevents wheel lock-up during sudden or hard braking.
+- Maintains steering control, allowing the driver to maneuver the vehicle while braking.
+- Reduces the risk of skidding or uncontrolled vehicle movement.
+--- [3] Company: Aventro Motors | Document: what is abs | Section: What is ABS (Anti-lock Braking System) and How Does It Work? > Conclusion
+Anti-lock Braking System (ABS) is a critical automotive safety technology that saves lives by helping drivers maintain control of their vehicles in emergency situations. By understanding how ABS works, drivers can maximize its benefits and contribute to safer roads.
+--- [4] Company: Aventro Motors | Document: what is abs | Section: What is ABS (Anti-lock Braking System) and How Does It Work? > Advantages of ABS
+- Improved Steering Control: Allows the driver to steer around obstacles while braking hard.
+- Shorter Stopping Distance: Especially on slippery or wet roads, ABS can reduce stopping distances.
+- Reduced Tire Wear: Prevents flat-spotting of tires due to skidding.
+--- [5] Company: Aventro Motors | Document: what is abs | Section: What is ABS (Anti-lock Braking System) and How Does It Work? > Common Misconceptions
+- ABS does not decrease stopping distance in all conditions, especially on loose gravel or snow where locked wheels can help build up material in front of the tires.
+- ABS is not a substitute for safe driving or maintaining a safe following distance.
+
+======================================================================
+QUESTION q0680: Is there a price range specified for Aventro Motors' tail lamps?
+EXPECTED PASSAGES:
+  [P1] (file: Parts-6.md) Yes, the price range for Aventro Motors' tail lamps is specified as ₹1,800 - ₹4,500 for each unit, which includes options for halogen or LED lamps.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Aventro Motors | Document: parts-2 | Section: Aventro Motors Pvt. Ltd. > 7. Tail Lamps
+Disclaimer:
+- All prices above are approximate (as of 2024) and for standard parts.
+- Prices are subject to GST and labor charges may be extra.
+- For Aventro OEM pricing or specific vehicle compatibility, please contact your nearest Aventro Service Center or refer to your vehicle manual.
+--- [2] Company: Aventro Motors | Document: parts-2 | Section: Aventro Motors Pvt. Ltd. > 7. Tail Lamps
+- Description: Rear light assemblies including brake, indicator, and reversing lights.
+- Average Market Price: ₹1,500 - ₹5,000 (per unit)
+- Note: LED tail lamp units and assembly with dynamic indicators may cost more.
+--- [3] Company: Aventro Motors | Document: parts-2 | Section: Aventro Motors Pvt. Ltd. > 6. Headlamps
+- Description: Main front lights for visibility and road safety; may be halogen, LED, or projector types.
+- Average Market Price:
+  - LED/Projector: ₹5,000 - ₹15,000 (per unit)
+- Note: Price varies by technology and vehicle segment.
+- Halogen: ₹2,000 - ₹4,500 (per unit)
+--- [4] Company: Aventro Motors | Document: parts-5 | Section: Aventro Motors Pvt. Ltd. > Parts List with Industry Standard Prices
+- S.No: 1 | Part Name: Engine Assembly | Unit Price (INR): 85,000 | Notes: Complete engine, varies with model & fuel type
+- S.No: 2 | Part Name: Battery Pack | Unit Price (INR): 1,20,000 | Notes: High voltage for EVs/Hybrids; Lead-acid ~6,000
+- S.No: 3 | Part Name: Transmission | Unit Price (INR): 70,000 | Notes: Automatic costlier than manual
+- S.No: 4 | Part Name: Brake Pads | Unit Price (INR): 2,500 | Notes: Per set of 4 pads
+- S.No: 5 | Part Name: Suspension System | Unit Price (INR): 18,000 | Notes: Complete kit, front/rear only ~8,000
+- S.No: 6 | Part Name: Air Filter | Unit Price (INR): 600 | Notes: 
+- S.No: 7 | Part Name: Oil Filter | Unit Price (INR): 350 | Notes: 
+- S.No: 8 | Part Name: Fuel Injector | Unit Price (INR): 3,500 | Notes: Each
+- S.No: 9 | Part Name: Spark Plug | Unit Price (INR): 500 | Notes: Each
+- S.No: 10 | Part Name: Alloy Wheels | Unit Price (INR): 8,000 | Notes: Per wheel
+- S.No: 11 | Part Name: Headlamps | Unit Price (INR): 3,200 | Notes: Per piece, LED variant adds cost
+- S.No: 12 | Part Name: Tail Lamps | Unit Price (INR): 2,400 | Notes: Per piece
+- S.No: 13 | Part Name: Windshield Wipers | Unit Price (INR): 650 | Notes: Per set
+- S.No: 14 | Part Name: Dashboard Display | Unit Price (INR): 12,500 | Notes: Touchscreen variant higher (~18,000)
+- S.No: 15 | Part Name: Infotainment System | Unit Price (INR): 25,000 | Notes: 
+- S.No: 16 | Part Name: AC Compressor | Unit Price (INR): 14,000 | Notes: 
+- S.No: 17 | Part Name: Shock Absorber | Unit Price (INR): 4,000 | Notes: Per piece
+- S.No: 18 | Part Name: Radiator | Unit Price (INR): 7,500 | Notes: 
+- S.No: 19 | Part Name: Alternator | Unit Price (INR): 9,500 | Notes: 
+- S.No: 20 | Part Name: Bumper | Unit Price (INR): 6,000 | Notes: Front/rear, unpainted
+- S.No: 21 | Part Name: Seats | Unit Price (INR): 5,500 | Notes: Per seat, upholstery extra
+- S.No: 22 | Part Name: Door Locks | Unit Price (INR): 1,200 | Notes: Each
+- S.No: 23 | Part Name: Exhaust System | Unit Price (INR): 7,200 | Notes: Complete
+- S.No: 24 | Part Name: Steering Column | Unit Price (INR): 8,700 | Notes: 
+- S.No: 25 | Part Name: Side Mirrors | Unit Price (INR): 2,000 | Notes: Per piece, electronic adjustment adds cost
+--- [5] Company: Aventro Motors | Document: parts-4 | Section: Aventro Motors Pvt. Ltd. > Parts Price List
+- S.No: 1 | Part Name: Seats | Industry Standard Price (₹, in thousands): 18 - 45 | Notes: Varies by material, segment
+- S.No: 2 | Part Name: Door Locks | Industry Standard Price (₹, in thousands): 2.5 - 7 | Notes: Central locking cost extra
+- S.No: 3 | Part Name: Exhaust System | Industry Standard Price (₹, in thousands): 9 - 20 | Notes: Depends on vehicle & material
+- S.No: 4 | Part Name: Steering Column | Industry Standard Price (₹, in thousands): 11 - 22 | Notes: Could be manual or power
+- S.No: 5 | Part Name: Side Mirrors | Industry Standard Price (₹, in thousands): 2 - 8 | Notes: With/without electrical adjust
+
+======================================================================
+QUESTION q0650: How does ABS differ in effectiveness on wet roads compared to loose gravel?
+EXPECTED PASSAGES:
+  [P1] (file: What is ABS.md) ABS is more effective on wet roads where it reduces stopping distances and enhances steering control. However, on loose gravel or snow, ABS may not decrease stopping distances as effectively because locked wheels can build up material in front of the tires, aiding in stopping. ABS is not a substitute for safe driving practices.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Aventro Motors | Document: what is abs | Section: What is ABS (Anti-lock Braking System) and How Does It Work? > Common Misconceptions
+- ABS does not decrease stopping distance in all conditions, especially on loose gravel or snow where locked wheels can help build up material in front of the tires.
+- ABS is not a substitute for safe driving or maintaining a safe following distance.
+--- [2] Company: Aventro Motors | Document: what is abs | Section: What is ABS (Anti-lock Braking System) and How Does It Work? > When is ABS Most Useful?
+- Wet or icy roads
+- Gravel or loose road surfaces
+- Emergency stops requiring both braking and steering maneuvers
+--- [3] Company: Aventro Motors | Document: what is abs | Section: What is ABS (Anti-lock Braking System) and How Does It Work? > Advantages of ABS
+- Improved Steering Control: Allows the driver to steer around obstacles while braking hard.
+- Shorter Stopping Distance: Especially on slippery or wet roads, ABS can reduce stopping distances.
+- Reduced Tire Wear: Prevents flat-spotting of tires due to skidding.
+--- [4] Company: Aventro Motors | Document: what is abs | Section: What is ABS (Anti-lock Braking System) and How Does It Work? > Introduction
+ABS stands for Anti-lock Braking System. It is a vital safety feature in modern vehicles, designed to prevent the wheels from locking up during emergency braking situations. By maintaining tractive contact with the road surface, ABS enhances vehicle control and reduces stopping distances on both wet and dry surfaces.
+--- [5] Company: Aventro Motors | Document: what is abs | Section: What is ABS (Anti-lock Braking System) and How Does It Work? > How Does ABS Work? > Brake Release and Reapplication
+- By releasing and then reapplying the brakes repeatedly in quick succession, ABS prevents the wheels from locking up.
+- The driver can continue to steer effectively even during heavy braking.
+
+======================================================================
+QUESTION q0655: How can I book a test drive for the Aventro Prime?
+EXPECTED PASSAGES:
+  [P1] (file: Aventro Prime Sedan.md) To Book a Test Drive or for More Details:
+Contact: +91 124 1234567 
+Email: info@aventromotors.com 
+Website: [www.aventromotors.com](http://www.aventromotors.com)
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Aventro Motors | Document: aventro prime sedan | Section: Aventro Prime Sedan > To Book a Test Drive or for More Details:
+Contact: +91 124 1234567 Email: info@aventromotors.com Website: www.aventromotors.com
+--- [2] Company: Aventro Motors | Document: test drive at your doorstep | Section: Request a Test Drive at Your Doorstep > Book a Test Drive
+Fill in the form below or contact us directly:
+- Phone: +91 124 1234567
+- Email: info@aventromotors.com
+--- [3] Company: Aventro Motors | Document: test drive at your doorstep | Section: Request a Test Drive at Your Doorstep
+Welcome to Aventro Motors Pvt. Ltd.! Experience the future of mobility from the comfort of your home. Book a test drive for any Aventro car, and we'll bring your chosen model to your doorstep, anywhere in India.
+--- [4] Company: Aventro Motors | Document: test drive at your doorstep | Section: Request a Test Drive at Your Doorstep > Book a Test Drive
+Required Details: - Full Name - Mobile Number - Email Address - Preferred Model & Variant (e.g., Aventro Zoom Petrol ZX) - Preferred Date & Time - Complete Address for Test Drive - Any Special Requests/Comments
+--- [5] Company: Aventro Motors | Document: aventro prime sedan | Section: Aventro Prime Sedan > Overview
+The Aventro Prime is an advanced sedan that blends style, comfort, and technology for the discerning modern driver. Designed for those who seek luxury and performance, the Prime boasts a sleek aerodynamic profile, a spacious interior, and state-of-the-art features across its variants. The Prime is available in four efficient powertrains: Petrol, Diesel, Electric, and Hybrid.
+
+======================================================================
+QUESTION q0686: How do I start an Aventro petrol or diesel car with a push-button start?
+EXPECTED PASSAGES:
+  [P1] (file: How to Start Your Aventro Car.md) For petrol and diesel models with push-button start, ensure the key fob is inside the car, press and hold the brake pedal, then press the "Start/Stop" button. The engine will start.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Aventro Motors | Document: how to start your aventro car | Section: How to Start Your Aventro Car > A. Petrol & Diesel Models > With Push-Button Start
+1. Ensure Key Fob is Inside the Car:
+  - The key fob should be in your pocket or bag within the vehicle.
+2. Press the Start/Stop Button:
+  - Press and hold the brake pedal.
+  - Press the "Start/Stop" button. The engine will start.
+--- [2] Company: Aventro Motors | Document: how to start your aventro car | Section: How to Start Your Aventro Car > A. Petrol & Diesel Models > With Standard Key Ignition
+1. Insert the Key:
+  - Insert the car key into the ignition slot (usually on the right of the steering column).
+2. 2. Turn the Key:
+  - Turn the key clockwise to the "ON" position (dashboard lights turn on).
+  - Continue turning to the "START" position. Release when the engine starts.
+--- [3] Company: Aventro Motors | Document: how to start your aventro car | Section: How to Start Your Aventro Car
+Starting your Aventro car is a simple process, but exact procedures may vary slightly depending on the model, fuel type, and technology (conventional, electric, or hybrid). Below is a general step-by-step guide for Aventro Petrol, Diesel, Hybrid, and Electric cars.
+--- [4] Company: Aventro Motors | Document: how to start your aventro car | Section: How to Start Your Aventro Car > C. Hybrid Models
+1. Key Fob Present
+  - Make sure the key fob is with you, inside the car.
+2. Press Brake Pedal
+  - Press and hold the brake pedal.
+3. Press Start Button
+  - Press the "Start/Stop" button.
+  - The car may start silently in EV mode or with a slight engine sound in engine mode. Watch for 'READY' signal on the dashboard.
+--- [5] Company: Aventro Motors | Document: how to start your aventro car | Section: How to Start Your Aventro Car > B. Electric Models
+1. Key Fob Present
+  - Ensure the key fob is inside the vehicle.
+2. Press Brake Pedal
+  - Firmly press and hold the brake pedal.
+3. Press Start Button
+  - Press the "Start/Stop" button. Indicator lights and systems will activate.
+4. Ready Indicator
+  - Wait for the 'READY' signal/light on the dashboard. The car is now ready to drive silently.
+
+======================================================================
+QUESTION q0649: How do the components of ABS work together to prevent wheel lock-up?
+EXPECTED PASSAGES:
+  [P1] (file: What is ABS.md) ABS uses sensors located at each wheel to monitor rotational speed. If a sensor detects a potential lock-up, the ECU receives this data and adjusts hydraulic brake pressure via modulator valves. This rapid increase or decrease in brake pressure prevents wheels from locking, allowing drivers to maintain control and avoiding skidding.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Aventro Motors | Document: what is abs | Section: What is ABS (Anti-lock Braking System) and How Does It Work? > Key Purpose of ABS
+- Prevents wheel lock-up during sudden or hard braking.
+- Maintains steering control, allowing the driver to maneuver the vehicle while braking.
+- Reduces the risk of skidding or uncontrolled vehicle movement.
+--- [2] Company: Aventro Motors | Document: what is abs | Section: What is ABS (Anti-lock Braking System) and How Does It Work? > Introduction
+ABS stands for Anti-lock Braking System. It is a vital safety feature in modern vehicles, designed to prevent the wheels from locking up during emergency braking situations. By maintaining tractive contact with the road surface, ABS enhances vehicle control and reduces stopping distances on both wet and dry surfaces.
+--- [3] Company: Aventro Motors | Document: what is abs | Section: What is ABS (Anti-lock Braking System) and How Does It Work? > How Does ABS Work? > Brake Release and Reapplication
+- By releasing and then reapplying the brakes repeatedly in quick succession, ABS prevents the wheels from locking up.
+- The driver can continue to steer effectively even during heavy braking.
+--- [4] Company: Aventro Motors | Document: what is abs | Section: What is ABS (Anti-lock Braking System) and How Does It Work? > How Does ABS Work? > Wheel Speed Sensors
+- ABS uses sensors located at each wheel to monitor the rotational speed of the wheels continuously.
+- If any sensor detects a sudden decrease in wheel speed (indicating potential lock-up), the ABS system is activated.
+--- [5] Company: Aventro Motors | Document: what is abs | Section: What is ABS (Anti-lock Braking System) and How Does It Work? > Conclusion
+Anti-lock Braking System (ABS) is a critical automotive safety technology that saves lives by helping drivers maintain control of their vehicles in emergency situations. By understanding how ABS works, drivers can maximize its benefits and contribute to safer roads.
+
+======================================================================
+QUESTION q0678: How does Aventro Motors' pricing for battery packs compare to other parts?
+EXPECTED PASSAGES:
+  [P1] (file: Parts-6.md) The price range for Aventro Motors' battery packs is ₹90,000 - ₹2,00,000, which is significantly higher compared to prices of other parts like brake pads (₹2,200 - ₹6,000) or oil filters (₹250 - ₹700), reflecting the advanced technology and materials involved in battery packs.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Aventro Motors | Document: parts-5 | Section: Aventro Motors Pvt. Ltd. > Parts List with Industry Standard Prices
+- S.No: 1 | Part Name: Engine Assembly | Unit Price (INR): 85,000 | Notes: Complete engine, varies with model & fuel type
+- S.No: 2 | Part Name: Battery Pack | Unit Price (INR): 1,20,000 | Notes: High voltage for EVs/Hybrids; Lead-acid ~6,000
+- S.No: 3 | Part Name: Transmission | Unit Price (INR): 70,000 | Notes: Automatic costlier than manual
+- S.No: 4 | Part Name: Brake Pads | Unit Price (INR): 2,500 | Notes: Per set of 4 pads
+- S.No: 5 | Part Name: Suspension System | Unit Price (INR): 18,000 | Notes: Complete kit, front/rear only ~8,000
+- S.No: 6 | Part Name: Air Filter | Unit Price (INR): 600 | Notes: 
+- S.No: 7 | Part Name: Oil Filter | Unit Price (INR): 350 | Notes: 
+- S.No: 8 | Part Name: Fuel Injector | Unit Price (INR): 3,500 | Notes: Each
+- S.No: 9 | Part Name: Spark Plug | Unit Price (INR): 500 | Notes: Each
+- S.No: 10 | Part Name: Alloy Wheels | Unit Price (INR): 8,000 | Notes: Per wheel
+- S.No: 11 | Part Name: Headlamps | Unit Price (INR): 3,200 | Notes: Per piece, LED variant adds cost
+- S.No: 12 | Part Name: Tail Lamps | Unit Price (INR): 2,400 | Notes: Per piece
+- S.No: 13 | Part Name: Windshield Wipers | Unit Price (INR): 650 | Notes: Per set
+- S.No: 14 | Part Name: Dashboard Display | Unit Price (INR): 12,500 | Notes: Touchscreen variant higher (~18,000)
+- S.No: 15 | Part Name: Infotainment System | Unit Price (INR): 25,000 | Notes: 
+- S.No: 16 | Part Name: AC Compressor | Unit Price (INR): 14,000 | Notes: 
+- S.No: 17 | Part Name: Shock Absorber | Unit Price (INR): 4,000 | Notes: Per piece
+- S.No: 18 | Part Name: Radiator | Unit Price (INR): 7,500 | Notes: 
+- S.No: 19 | Part Name: Alternator | Unit Price (INR): 9,500 | Notes: 
+- S.No: 20 | Part Name: Bumper | Unit Price (INR): 6,000 | Notes: Front/rear, unpainted
+- S.No: 21 | Part Name: Seats | Unit Price (INR): 5,500 | Notes: Per seat, upholstery extra
+- S.No: 22 | Part Name: Door Locks | Unit Price (INR): 1,200 | Notes: Each
+- S.No: 23 | Part Name: Exhaust System | Unit Price (INR): 7,200 | Notes: Complete
+- S.No: 24 | Part Name: Steering Column | Unit Price (INR): 8,700 | Notes: 
+- S.No: 25 | Part Name: Side Mirrors | Unit Price (INR): 2,000 | Notes: Per piece, electronic adjustment adds cost
+--- [2] Company: Aventro Motors | Document: parta-1 | Section: Aventro Motors Pvt. Ltd. > 2. Battery Pack
+- Description: High-capacity rechargeable battery powering Electric and Hybrid models.
+- Applicable Models: Electric & Hybrid variants
+- Industry Standard Price:
+  - Electric: ₹2,00,000 - ₹4,50,000 (depending on kWh rating)
+  - Hybrid: ₹60,000 - ₹1,50,000
+- Warranty: 8 years or 1,60,000 km (whichever earlier)
+- Note: Prices depend on size (kWh), chemistry, and import duties.
+--- [3] Company: Aventro Motors | Document: parts-6 | Section: Aventro Motors Pvt. Ltd. > Parts Details and Prices (Industry Standard Estimate)
+- S.No.: 1 | Part Name: Engine Assembly | Description: Complete engine unit | Price (INR): ₹60,000 - ₹1,50,000
+- S.No.: 2 | Part Name: Battery Pack | Description: For electric/hybrid vehicles | Price (INR): ₹90,000 - ₹2,00,000
+- S.No.: 3 | Part Name: Transmission | Description: Manual/Automatic gearbox | Price (INR): ₹50,000 - ₹1,20,000
+- S.No.: 4 | Part Name: Brake Pads (Set of 4) | Description: Front & rear disc brake pads | Price (INR): ₹2,200 - ₹6,000
+- S.No.: 5 | Part Name: Suspension System | Description: Shock absorbers & struts (set) | Price (INR): ₹8,000 - ₹20,000
+- S.No.: 6 | Part Name: Air Filter | Description: Engine air filter | Price (INR): ₹400 - ₹1,000
+- S.No.: 7 | Part Name: Oil Filter | Description: Engine oil filter | Price (INR): ₹250 - ₹700
+- S.No.: 8 | Part Name: Fuel Injector | Description: Single injector | Price (INR): ₹2,500 - ₹7,500
+- S.No.: 9 10 | Part Name: Spark Plug (each) Alloy Wheels (each) | Description: Standard/iridium 15-18 inch alloys | Price (INR): ₹200 - ₹650 ₹6,000 - ₹18,000
+- S.No.: 11 | Part Name: Headlamps (each) | Description: Halogen/LED | Price (INR): ₹2,500 - ₹8,000
+- S.No.: 12 | Part Name: Tail Lamps (each) | Description: Halogen/LED | Price (INR): ₹1,800 - ₹4,500
+- S.No.: 13 | Part Name: Windshield Wipers (pair) | Description: Front pair | Price (INR): ₹400 - ₹1,200
+- S.No.: 14 | Part Name: Dashboard Display | Description: Complete digital unit | Price (INR): ₹8,000 - ₹35,000
+- S.No.: 15 | Part Name: Infotainment System | Description: Touchscreen unit | Price (INR): ₹10,000 - ₹40,000
+- S.No.: 16 | Part Name: AC Compressor | Description: Complete AC unit | Price (INR): ₹7,500 -
+- S.No.: 17 | Part Name: Shock Absorber (each) | Description: Front/Rear | Price (INR): ₹15,000 ₹2,500 - ₹5,500
+- S.No.: 18 | Part Name: Radiator | Description: Engine radiator | Price (INR): ₹4,000 - ₹10,000
+- S.No.: 19 | Part Name: Alternator | Description: Electric generator | Price (INR): ₹5,000 - ₹18,000
+- S.No.: 20 | Part Name: Bumper (each) | Description: Front/Rear | Price (INR): ₹4,500 - ₹12,000
+- S.No.: 21 | Part Name: Seats (each) | Description: Fabric/Leather | Price (INR): ₹3,000 - ₹10,000
+- S.No.: 22 | Part Name: Door Locks (set of 4) | Description: Central/Manual | Price (INR): ₹1,000 - ₹2,500
+- S.No.: 23 | Part Name: Exhaust System | Description: Muffler, pipes, catalytic converter | Price (INR): ₹8,000 - ₹25,000
+- S.No.: 24 | Part Name: Steering Column | Description: Steering shaft assembly | Price (INR): ₹6,000 - ₹15,000
+- S.No.: 25 | Part Name: Side Mirrors (each) | Description: Electrically adjustable/heated | Price (INR): ₹1,200 - ₹6,000
+--- [4] Company: Aventro Motors | Document: parts-4 | Section: Aventro Motors Pvt. Ltd. > Notes
+- Prices are in thousands of Indian Rupees (₹), exclusive of taxes and labour unless specified.
+- Actual prices at Aventro Motors authorized service centers may vary depending on city, model, and part variants.
+- For Electric Vehicles (EV), battery costs are significantly higher due to advanced technology.
+- All service estimates are approximations and subject to vehicle condition and variant.
+--- [5] Company: Aventro Motors | Document: parts-3 | Section: Aventro Motors Pvt. Ltd. > Parts - Details & Prices > Notes
+- Prices are inclusive of GST, exclusive of installation charges.
+- Prices are reference only and may vary by location and model.
+- All parts are OEM grade and compatible with Aventro Motors models.
+- Prices as of June 2024 (Industry Estimates).
+
+======================================================================
+QUESTION q0651: What are some misconceptions about ABS?
+EXPECTED PASSAGES:
+  [P1] (file: What is ABS.md) Common misconceptions include the belief that ABS decreases stopping distance in all conditions and that it replaces the need for safe driving practices. In reality, ABS is not as effective on loose gravel or snow for stopping distance, and it is intended to assist rather than substitute safe driving habits.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Aventro Motors | Document: what is abs | Section: What is ABS (Anti-lock Braking System) and How Does It Work? > Common Misconceptions
+- ABS does not decrease stopping distance in all conditions, especially on loose gravel or snow where locked wheels can help build up material in front of the tires.
+- ABS is not a substitute for safe driving or maintaining a safe following distance.
+--- [2] Company: Aventro Motors | Document: what is abs | Section: What is ABS (Anti-lock Braking System) and How Does It Work? > Introduction
+ABS stands for Anti-lock Braking System. It is a vital safety feature in modern vehicles, designed to prevent the wheels from locking up during emergency braking situations. By maintaining tractive contact with the road surface, ABS enhances vehicle control and reduces stopping distances on both wet and dry surfaces.
+--- [3] Company: Aventro Motors | Document: what is abs | Section: What is ABS (Anti-lock Braking System) and How Does It Work? > Advantages of ABS
+- Improved Steering Control: Allows the driver to steer around obstacles while braking hard.
+- Shorter Stopping Distance: Especially on slippery or wet roads, ABS can reduce stopping distances.
+- Reduced Tire Wear: Prevents flat-spotting of tires due to skidding.
+--- [4] Company: Aventro Motors | Document: what is abs | Section: What is ABS (Anti-lock Braking System) and How Does It Work? > How Does ABS Work?
+ABS operates using a combination of sensors, valves, and electronic control units. Here is a simplified step-by-step process:
+1.
+2.
+3.
+--- [5] Company: Aventro Motors | Document: what is abs | Section: What is ABS (Anti-lock Braking System) and How Does It Work? > Key Purpose of ABS
+- Prevents wheel lock-up during sudden or hard braking.
+- Maintains steering control, allowing the driver to maneuver the vehicle while braking.
+- Reduces the risk of skidding or uncontrolled vehicle movement.
+
+======================================================================
+QUESTION q0679: What services does Aventro Motors offer for customer vehicles?
+EXPECTED PASSAGES:
+  [P1] (file: Parts-6.md) Aventro Motors provides a range of additional services including windshield replacement, roadside assistance, insurance claim assistance, pre-owned vehicle inspection, and custom accessories fitting. These services are designed to cater to various customer needs.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Aventro Motors | Document: parts-5 | Section: Aventro Motors Pvt. Ltd. > Service Types and Prices
+- S.No: 1 | Service: AC Service | Price (INR): 2,200 | Notes: Includes refrigerant refill, filter clean
+- S.No: 2 | Service: Electrical System Diagnostics | Price (INR): 1,000 | Notes: Computerized scan & manual inspection
+- S.No: 3 | Service: Tyre Replacement | Price (INR): 4,800 | Notes: Set of 4, tubeless, includes fitting & balancing
+- S.No: 4 | Service: Body & Paint Work | Price (INR): 5,000- 20,000 | Notes: Minor scratch to full panel repaint
+- S.No: 5 | Service: Infotainment Repair | Price (INR): 3,500 | Notes: Software & basic hardware (major repairs extra)
+- S.No: 6 | Service: Wheel Alignment | Price (INR): 900 | Notes: 4-wheel standard
+- S.No: 7 | Service: Fast Charging (Electric Vehicles) | Price (INR): 600 / session | Notes: Up to 80% charge, may vary by location
+- S.No: 8 | Service: Hybrid System Check | Price (INR): 2,500 | Notes: High voltage system health check
+- S.No: 9 | Service: Car Wash & Detailing | Price (INR): 1,200 | Notes: Shampoo wash, interior cleaning, polish
+--- [2] Company: Aventro Motors | Document: about aventro motors | Section: Aventro Motors Pvt. Ltd. > Company History
+Despite industry headwinds, Aventro Motors achieved consistent growth. By 2023, it had opened over 20 service centers across major Indian cities, diversified its product portfolio to 20 models, and launched digital initiatives for customer engagement and after-sales service. The company prides itself on fostering a culture of innovation and customer-centricity.
+--- [3] Company: Aventro Motors | Document: pre-owned certified cars | Section: Aventro Motors Pvt. Ltd. > All Aventro Certified Cars Come With:
+- Comprehensive Multi-Point Inspection Report
+- 6-12 Months Warranty (options available)
+- 72-Point Refurbishment (minimum standard)
+- 100% Genuine Parts Guaranteed
+- Verified Service History
+- Hassle-Free Transfer and Documentation
+- Roadside Assistance Options
+- Finance & Insurance Assistance
+- Exclusive deals on Custom Accessories
+--- [4] Company: Aventro Motors | Document: about aventro motors | Section: Aventro Motors Pvt. Ltd. > Company Overview
+Aventro Motors Pvt. Ltd. is one of India's rapidly growing automobile manufacturers, renowned for its innovation in both conventional and alternative powertrain technologies. The company offers a comprehensive lineup of passenger cars that includes petrol, diesel, electric, and hybrid variants.
+--- [5] Company: Aventro Motors | Document: careers | Section: Careers at Aventro Motors Pvt. Ltd. > Current Job Openings > 4. Customer Support Associate
+Key Responsibilities: - Handle customer inquiries about car models, servicing, and locations - Provide assistance for insurance claims, roadside support, and maintenance booking
+
+======================================================================
+QUESTION q0675: Why does Aventro Motors offer different discount rates to corporate and government entities?
+EXPECTED PASSAGES:
+  [P1] (file: Discounts.md) Corporate discounts range from 2% to 5% for general purchases and 5% to 8% for fleet purchases, while government discounts give 3% to 7% for direct orders, with additional perks for defense personnel.
+  [P2] (file: Discounts.md) This differentiation may be due to the larger volume of vehicles often purchased by government entities and the potential for long-term partnerships, as well as specific needs like fleet priority and quick delivery.
+  [P3] (file: Discounts.md) The variance in discount rates reflects the strategic importance of fostering strong relationships with both corporate and government sectors to enhance market penetration and brand loyalty.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Aventro Motors | Document: discounts | Section: Aventro Motors Pvt. Ltd. > 1. Corporate Discounts > Discount Structure
+- General Corporate Discount: 2% - 5% off on ex-showroom price (varying by model, quantity, and corporate tie-up).
+- Fleet Purchase Discount: 5% - 8% off for purchase of 5+ vehicles in a single order.
+- Additional Benefits:
+  - Free 1st year maintenance package.
+  - Complimentary accessories kit on select models.
+  - Priority delivery slots.
+--- [2] Company: Aventro Motors | Document: discounts | Section: Aventro Motors Pvt. Ltd. > 2. Government Discounts > Discount Structure
+- Direct Government Order: 3% - 7% off on ex-showroom price.
+- Public Sector Employees:
+  - 2% - 5% off on ex-showroom price (on submission of valid official ID).
+- Defence/Police/Paramilitary Personnel: Additional ₹10,000 - ₹20,000 benefit (model-specific).
+--- [3] Company: Aventro Motors | Document: discounts | Section: Aventro Motors Pvt. Ltd. > 1. Corporate Discounts > Terms & Conditions
+- Corporate discounts cannot be clubbed with some seasonal offers, promotional rebates, or exchange bonuses.
+- Discount amount and benefits at discretion of Aventro Motors Pvt. Ltd. and can vary by region/dealership.
+- GST & other statutory levies payable on discounted price.
+--- [4] Company: Aventro Motors | Document: discounts | Section: Aventro Motors Pvt. Ltd. > 2. Government Discounts > Eligibility
+- Applicable to Central/State Government organizations, PSUs, Public Sector Banks, Municipal Corporations, and accredited government officials.
+- Available for both official and personal purchases (subject to organization's rules).
+--- [5] Company: Aventro Motors | Document: discounts | Section: Aventro Motors Pvt. Ltd. > 2. Government Discounts > Terms & Conditions
+For updated discount slabs and eligibility, contact Aventro Motors corporate sales team: - Email: info@aventromotors.com
+Note: All discounts are subject to periodic revision and may change without prior notice. Ask your nearest dealer for prevailing offers.
+
+======================================================================
+QUESTION q0659: What maintenance steps are recommended for car AC systems in Aventro Motors vehicles?
+EXPECTED PASSAGES:
+  [P1] (file: Best Ways to Use Your Car AC.md) - Clean or replace the cabin air filter.
+- Get your AC system inspected and refrigerant topped up at an Aventro Service Center before summer starts.
+- Schedule professional AC checks at Aventro Service Centers regularly.
+- Check for odors to indicate mold, and inspect the filters and system if necessary.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Aventro Motors | Document: best ways to use your car ac | Section: Best Ways to Use Your Car AC in All Seasons > General Tips for All Seasons
+- Service Regularly: Schedule professional AC checks at Aventro Service Centers.
+- Check for Odors: Foul smells may indicate mold - get the filters and system checked.
+- Avoid Overloading: Don't overload your car; heavy loads reduce AC efficiency.
+- Park in Shade: Protect your car from direct sun to reduce AC workload.
+--- [2] Company: Aventro Motors | Document: best ways to use your car ac | Section: Best Ways to Use Your Car AC in All Seasons > Summer: Beat the Heat
+1. 4. Regular Maintenance
+- Clean or replace the cabin air filter. - Get your AC system inspected and refrigerant topped up at an Aventro Service Center before summer starts.
+--- [3] Company: Aventro Motors | Document: best ways to maintain good mileage | Section: Best Ways to Maintain Good Mileage > 1. Regular Maintenance
+- Follow Service Schedules: Stick to the manufacturer's recommended service intervals for oil changes, air filter replacements, and other checks.
+- Use Genuine Parts: Always use genuine Aventro spare parts for optimal performance (e.g., Air Filter, Spark Plug, Oil Filter).
+--- [4] Company: Aventro Motors | Document: best ways to use your car ac | Section: Best Ways to Use Your Car AC in All Seasons
+For Aventro Motors Car Owners
+Your vehicle's air conditioning (AC) system is vital for comfort and safety throughout the year. Whether it's cooling in summer, defogging in monsoon, or maintaining a pleasant environment in winter, knowing how to use the AC efficiently will extend system life and enhance your driving experience. Here's a guide to making the most of your AC system during every season.
+--- [5] Company: Aventro Motors | Document: parts-5 | Section: Aventro Motors Pvt. Ltd. > Service Types and Prices
+- S.No: 1 | Service: AC Service | Price (INR): 2,200 | Notes: Includes refrigerant refill, filter clean
+- S.No: 2 | Service: Electrical System Diagnostics | Price (INR): 1,000 | Notes: Computerized scan & manual inspection
+- S.No: 3 | Service: Tyre Replacement | Price (INR): 4,800 | Notes: Set of 4, tubeless, includes fitting & balancing
+- S.No: 4 | Service: Body & Paint Work | Price (INR): 5,000- 20,000 | Notes: Minor scratch to full panel repaint
+- S.No: 5 | Service: Infotainment Repair | Price (INR): 3,500 | Notes: Software & basic hardware (major repairs extra)
+- S.No: 6 | Service: Wheel Alignment | Price (INR): 900 | Notes: 4-wheel standard
+- S.No: 7 | Service: Fast Charging (Electric Vehicles) | Price (INR): 600 / session | Notes: Up to 80% charge, may vary by location
+- S.No: 8 | Service: Hybrid System Check | Price (INR): 2,500 | Notes: High voltage system health check
+- S.No: 9 | Service: Car Wash & Detailing | Price (INR): 1,200 | Notes: Shampoo wash, interior cleaning, polish
+
+======================================================================
+QUESTION q0663: How can I purchase a pre-owned car from Aventro Motors?
+EXPECTED PASSAGES:
+  [P2] (file: Pre-Owned Certified Cars.md) Visit the Aventro website or nearest dealership for current certified pre-owned inventory and ongoing offers. Further contact details and options for hassle-free transfer and documentation are available.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Aventro Motors | Document: pre-owned certified cars | Section: Aventro Motors Pvt. Ltd. > Buy with Confidence
+Find your dream pre-owned Aventro model - hatchback, sedan, SUV, electric, hybrid & more - with nationwide service support at over 20+ major cities.
+--- [2] Company: Aventro Motors | Document: pre-owned certified cars | Section: Aventro Motors Pvt. Ltd. > Pre-Owned Certified Cars > Why Choose Aventro Certified Pre-Owned Cars?
+When you choose a pre-owned car from Aventro Motors, you're not just buying a car, you're investing in peace of mind. Each Aventro Certified Pre-Owned vehicle undergoes an exhaustive 380+ Check Points Inspection by our trained experts, ensuring you receive the best in safety, reliability, and comfort.
+--- [3] Company: Aventro Motors | Document: sell your car in 3 easy steps | Section: Sell Your Car in 3 Easy Steps | Aventro Motors Pvt. Ltd. > 🚗 Sell Your Car in 3 Easy Steps > 1. Book a Free Car Inspection
+- Contact us online, via phone, or email to schedule a free inspection at your nearest Aventro Service Center.
+- Our expert team will evaluate your car based on its condition, make, model, year, and mileage.
+- No obligation to sell after the evaluation!
+Book Now: Phone: +91 124 1234567 Email: info@aventromotors.com
+--- [4] Company: Aventro Motors | Document: loans | Section: Loan Options for Aventro Motors Vehicles > Easy Car Loan Process
+1. Select Your Car Choose your favorite Aventro Motors model and variant at our showroom or website.
+2. Apply for Loan
+  - Fill in a simple online/offline loan application form at the dealership or on our website.
+  - Provide basic documents (ID, address proof, income proof, bank statement).
+3. Choose Loan Partner
+  - Our finance advisors help you pick the best bank/offer as per your eligibility & preferences.
+4. Quick Approval
+  - Get instant/within 24-hour approval for eligible candidates.
+5. Loan Disbursement
+  - Bank credits the loan amount directly to Aventro Motors for seamless vehicle delivery.
+6. Drive Away
+  - Take delivery of your new Aventro Motors car!
+--- [5] Company: Aventro Motors | Document: sell your car in 3 easy steps | Section: Sell Your Car in 3 Easy Steps | Aventro Motors Pvt. Ltd. > Why Sell Your Car with Aventro?
+- Hassle-Free Process: Quick, transparent, and convenient.
+- Best Value Guarantee: Get the most competitive price for your vehicle.
+- Pan-India Coverage: 20+ service locations nationwide for inspections & support.
+
+======================================================================
+QUESTION q0645: How can I book a test drive for the Aventro Glory?
+EXPECTED PASSAGES:
+  [P1] (file: Aventro Glory SUV.md) To book a test drive for the Aventro Glory, you can visit the Aventro Motors website or contact them via email at info@aventromotors.com. Alternatively, you can call them at +91 124 1234567.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Aventro Motors | Document: aventro glory suv | Section: Aventro Motors Pvt. Ltd. > Contact & Test Drive
+Explore the legacy of trust and innovation-Experience the Aventro Glory Today!
+--- [2] Company: Aventro Motors | Document: aventro prime sedan | Section: Aventro Prime Sedan > To Book a Test Drive or for More Details:
+Contact: +91 124 1234567 Email: info@aventromotors.com Website: www.aventromotors.com
+--- [3] Company: Aventro Motors | Document: test drive at your doorstep | Section: Request a Test Drive at Your Doorstep > Book a Test Drive
+Fill in the form below or contact us directly:
+- Phone: +91 124 1234567
+- Email: info@aventromotors.com
+--- [4] Company: Aventro Motors | Document: test drive at your doorstep | Section: Request a Test Drive at Your Doorstep
+Welcome to Aventro Motors Pvt. Ltd.! Experience the future of mobility from the comfort of your home. Book a test drive for any Aventro car, and we'll bring your chosen model to your doorstep, anywhere in India.
+--- [5] Company: Aventro Motors | Document: aventro glory suv | Section: Aventro Motors Pvt. Ltd. > Model Focus: Aventro Glory SUV > Overview
+The Aventro Glory is Aventro's flagship SUV designed to deliver outstanding comfort, performance, and cutting-edge technology. Blending power, style, and the latest automotive innovations, the Glory caters to all types of drivers-from families to adventure enthusiasts.

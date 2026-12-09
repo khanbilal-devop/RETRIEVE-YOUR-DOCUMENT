@@ -1,0 +1,871 @@
+JUDGE BATCH 9: 30 questions
+
+QUESTION q0373: What are the differences between MECH 101 and MECH 321?
+EXPECTED PASSAGES:
+  [P1] (file: dept_of_Mechanical_Catalog.md) ### MECH 101: Introduction to Mechanical Engineering
+**Credits:** 3 
+**Description:** 
+An overview of the field of mechanical engineering, including its history, fundamental principles, and modern applications. Topics include major subdisciplines, an introduction to engineering ethics, and industry practices. 
+**Prerequisites:** None
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Cendara University | Document: dept_of_mechanical_catalog | Section: Cendara University > Undergraduate Courses (B.Eng.) > MECH 321: Mechanics of Materials
+MECH 353: Mechanical Design I Credits: 3 Description: Fundamental approaches in mechanical design, including analysis and selection of mechanical elements such as gears, shafts, and fasteners. Team-based design project. Prerequisites: MECH 321 (Mechanics of Materials)
+--- [2] Company: Cendara University | Document: dept_of_mechanical_catalog | Section: Cendara University > Undergraduate Courses (B.Eng.) > MECH 321: Mechanics of Materials
+Credits: 4 Description: Covers stress and strain analysis, axial loading, bending, shear, torsion, deflection, and stability of structural members. Laboratory component included. Prerequisites: MECH 123 (Engineering Mechanics II), MECH 201 (Materials Science)
+--- [3] Company: Cendara University | Document: dept_of_mechanical_catalog | Section: Cendara University > Undergraduate Courses (B.Eng.) > MECH 321: Mechanics of Materials > MECH 401: Senior Project I
+MECH 402: Senior Project II Credits: 4 Description: Completion and presentation of a team engineering project, including design, analysis, prototyping, and reporting. Prerequisites: MECH 401 (Senior Project I)
+--- [4] Company: Cendara University | Document: dept_of_mechanical_catalog | Section: Cendara University > Undergraduate Courses (B.Eng.) > MECH 321: Mechanics of Materials > MECH 510: Advanced Thermodynamics
+Credits: 3 Description: In-depth exploration of thermodynamic theory for complex systems, including exergy analysis, multi-phase systems, and non-equilibrium thermodynamics. Prerequisites: MECH 331 (Thermodynamics II) or equivalent
+--- [5] Company: Cendara University | Document: dept_of_mechanical_catalog | Section: Cendara University > Undergraduate Courses (B.Eng.) > MECH 321: Mechanics of Materials
+MECH 331: Thermodynamics II Credits: 4 Description: Advanced concepts in thermodynamics, including cycles for power and refrigeration, mixtures, chemical reactions, and an introduction to heat transfer. Prerequisites: MECH 231 (Thermodynamics I)
+
+======================================================================
+QUESTION q0357: Does Cendara University charge students a fee for placement services?
+EXPECTED PASSAGES:
+  [P1] (file: placement_report.md) No, Cendara University does not charge students any fees for placement services, according to its Placement Policy.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Cendara University | Document: placement_report | Section: Cendara University Placement Report > Contact & Placement Policy
+All placement activities are managed in accordance with Cendara University's Placement Policy:
+- Equal opportunity for all eligible students.
+- Confidentiality and ethical conduct upheld during all recruitment processes.
+- No fees charged to students for placement services.
+- Continuous employer feedback integrated into curriculum design.
+--- [2] Company: Cendara University | Document: fee_structure | Section: Cendara University Undergraduate and Graduate Fee Structure > 3. Room (Housing)
+- Utilities and internet included in all campus housing
+- Limited off-campus housing listings available ($450 - $950/month per person)
+--- [3] Company: Cendara University | Document: fee_structure | Section: Cendara University Undergraduate and Graduate Fee Structure > 2. Mandatory Fees
+- Fee Category: Student Activities Fee | Annual Range: $350 - $500 | Description: Supports clubs, programming, and student government
+- Fee Category: Technology Fee | Annual Range: $250 - $400 | Description: Access to campus computing and online resources
+- Fee Category: Health Services Fee | Annual Range: $175 - $350 | Description: On-campus health clinic, mental health support
+- Fee Category: Library Fee | Annual Range: $90 - $140 | Description: Library resources and special collections
+- Fee Category: Registration Fee | Annual Range: $70 - $120 | Description: Course registration and records management
+- Fee Category: New Student Orientation | Annual Range: $120 - $200 | Description: One-time, for all first-time enrollees
+--- [4] Company: Cendara University | Document: fee_structure | Section: Cendara University Undergraduate and Graduate Fee Structure > 5. Additional/Estimated Expenses
+- Expense Category: Books & Materials | Range (Annual): $950 - $1,400 | Description: Varies by discipline and course load
+- Expense Category: Course/Lab Fees | Range (Annual): $120 - $650 | Description: Charged for select courses (labs, art studios, etc.)
+- Expense Category: Transportation | Range (Annual): $650 - $1,200 | Description: Local bus pass, occasional travel, parking if applicable
+- Expense Category: Personal/Miscellaneous $1,300 - | Range (Annual): Personal/Miscellaneous $1,300 - | Description: Clothing, laundry, personal care,
+- Expense Category:  | Range (Annual): $2,100 | Description: entertainment
+- Expense Category: Health Insurance | Range (Annual): $1,750 - $3,150 | Description: Required for those without comparable coverage
+- Expense Category: Study Abroad Fees | Range (Annual): $1,800 - $6,900 | Description: For approved global education program participants
+- Expense Category: Graduation Fee | Range (Annual): $90 - $200 | Description: Assessed in final semester
+--- [5] Company: Cendara University | Document: fee_structure | Section: Cendara University Undergraduate and Graduate Fee Structure
+Cendara University is committed to providing a transparent overview of the expected costs associated with enrollment. The fee ranges outlined below are for the academic year 2024-2025 and apply to both domestic and international students. Actual charges may vary based on chosen program, housing selection, dining preference, and individual course loads.
+
+======================================================================
+QUESTION q0372: What courses does Cendara University offer for undergraduate students in Mechanical Engineering?
+EXPECTED PASSAGES:
+  [P2] (file: dept_of_Mechanical_Catalog.md) ## Undergraduate Courses (B.Eng.)
+- **MECH 101**: Introduction to Mechanical Engineering
+- **MECH 111**: Engineering Graphics & CAD
+- **MECH 122**: Engineering Mechanics I – Statics
+- **MECH 123**: Engineering Mechanics II – Dynamics
+- **MECH 201**: Materials Science for Engineers
+- **MECH 231**: Thermodynamics I
+- **MECH 241**: Fluid Mechanics
+- **MECH 252**: Manufacturing Processes
+- **MECH 263**: Computer-Aided Manufacturing (CAM)
+- **MECH 272**: Mechatronics
+- **MECH 321**: Mechanics of Materials
+- **MECH 331**: Thermodynamics II
+- **MECH 342**: Heat Transfer
+- **MECH 353**: Mechanical Design I
+- **MECH 354**: Mechanical Design II
+- **MECH 371**: Dynamics of Machinery
+- **MECH 401**: Senior Project I
+- **MECH 402**: Senior Project II
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Cendara University | Document: dept_of_mechanical_catalog | Section: Cendara University > Department of Mechanical Engineering > Course Catalog > B.Eng./M.Eng. in Mechanical Engineering
+Below is a comprehensive listing of all Mechanical Engineering courses offered for undergraduate (B.Eng.) and graduate (M.Eng.) students. Each entry includes the course code, title, description, prerequisites, and assigned credit hours.
+--- [2] Company: Cendara University | Document: program_catalog | Section: Cendara University Program Catalog > School of Engineering & Technology > Department of Mechanical Engineering
+B.Eng./M.Eng. in Mechanical Engineering Core subjects: Thermodynamics, Mechanics, CAD/CAM, Mechatronics
+--- [3] Company: Cendara University | Document: dept_of_mechanical_catalog | Section: Cendara University > Undergraduate Courses (B.Eng.) > MECH 321: Mechanics of Materials > MECH 599: Graduate Thesis
+For further information and course planning, please consult the Academic Advising Office or the Department of Mechanical Engineering at mecheng@cendara.edu.
+--- [4] Company: Cendara University | Document: dept_of_mechanical_catalog | Section: Cendara University > Undergraduate Courses (B.Eng.) > MECH 101: Introduction to Mechanical Engineering
+Credits: 3 Description: An overview of the field of mechanical engineering, including its history, fundamental principles, and modern applications. Topics include major subdisciplines, an introduction to engineering ethics, and industry practices. Prerequisites: None
+--- [5] Company: Cendara University | Document: dept_of_mechanical_catalog | Section: Cendara University > Undergraduate Courses (B.Eng.) > MECH 321: Mechanics of Materials > MECH 590: Research Seminar in Mechanical Engineering
+Credits: 1 Description: Weekly seminars on current research topics in mechanical engineering. Participation in research discussions and presentations by faculty and guest speakers. Prerequisites: Graduate standing in Mechanical Engineering
+
+======================================================================
+QUESTION q0351: Is it mandatory for new students to meet with an advisor at Cendara University?
+EXPECTED PASSAGES:
+  [P1] (file: enrollment_process.md) While strongly recommended, undergraduate first-year and transfer students must meet with an advisor to approve their initial schedule, whereas graduate students should consult with their assigned faculty advisor.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Cendara University | Document: enrollment_process | Section: Cendara University Enrollment Procedures > Course Selection Guidance
+· Advising Support: Undergraduate first-year and transfer students must meet with an advisor to approve their initial schedule. Graduate students should consult with their assigned faculty advisor.
+--- [2] Company: Cendara University | Document: international_student_guide | Section: Cendara University International Student Guide > 1. Arrival and Orientation > International Student Orientation
+Fall 2024 Orientation: August 14-18, 2024 All new international students must attend the five-day orientation, which covers:
+- Immigration regulations & visa maintenance
+- Campus resources and facilities tour
+- Academic integrity and classroom expectations
+- Health insurance enrollment
+- Banking & mobile phone setup
+- City walking tour and cultural adjustment workshops
+--- [3] Company: Cendara University | Document: student_exchange_program | Section: Cendara University Affiliations & Exchange Programs > 5. How to Apply > For Cendara University Students:
+- Attend a mandatory Exchange Program Information Session (monthly, OIA Conference Room).
+- Consult with academic advisors for course and credit transfer planning.
+- Submit complete application and supporting materials (transcript, personal statement, recommendation letter) by March 1 (Fall) or October 1 (Spring).
+--- [4] Company: Cendara University | Document: enrollment_process | Section: Cendara University Enrollment Procedures > Frequently Asked Questions
+For further information, review the full Student Handbook or contact an enrollment advisor.
+--- [5] Company: Cendara University | Document: student_handbook | Section: Cendara University Student Handbook > Important Contacts > Welcome Message
+Dear Cendara University Students,
+Welcome to Cendara University! We are excited to have you as part of our vibrant, diverse, and innovative community. This handbook is designed to be your guide to campus life, helping you navigate academic expectations, student support resources, community standards, and the myriad opportunities available. If you have any questions, please reach out to Student Affairs at student.affairs@cendara.edu.
+
+======================================================================
+QUESTION q0369: “How do I contact the Department of Mathematics and Statistics at Cendara University?”
+EXPECTED PASSAGES:
+  [P1] (file: dept_of_Math_Catalog.md) For questions, contact the Department of Mathematics and Statistics at mathstat@cendara.edu.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Cendara University | Document: program_catalog | Section: Cendara University Program Catalog > School of Sciences > Department of Mathematics and Statistics
+B.Sc. in Mathematics Pathways: Pure Mathematics, Applied Mathematics, Data Science
+--- [2] Company: Cendara University | Document: dept_of_math_catalog | Section: Cendara University > Department of Mathematics and Statistics > Notes
+- Not all courses are offered every semester; check current timetable for scheduling.
+- Prerequisites may be waived with instructor approval under exceptional circumstances.
+- For questions about course selection and program pathways, contact the Department of Mathematics and Statistics, Cendara University (mathstat@cendara.edu).
+--- [3] Company: Cendara University | Document: program_catalog | Section: Cendara University Program Catalog > School of Sciences > Department of Mathematics and Statistics
+M.Sc. in Mathematics Research in algebra, combinatorics, and mathematical modeling
+--- [4] Company: Cendara University | Document: faculty_directory | Section: Cendara University Faculty Directory > School of Sciences > Department of Mathematics and Statistics
+- Dr. Anders Rutledge Professor & Department Chair, Pure Mathematics rutledge.anders@cendara.edu
+- Dr. Liwen Tang Associate Professor, Data Science tang.liwen@cendara.edu
+- Dr. Melinda Correia Assistant Professor, Statistics correia.melinda@cendara.edu
+--- [5] Company: Cendara University | Document: contact_information | Section: Cendara University Contact Information > Key Departments
+- Department: Office of Admissions | Phone: (781) 555-1010 | Email Office Location: admissions@cendara.edu Walters Hall, Room 120 | Office Hours: Mon-Fri, 8:30am- 5:00pm
+- Department: Registrar's Office | Phone: (781) 555-1020 | Email Office Location: registrar@cendara.eduHayden Building, 1st Floor | Office Hours: Mon-Fri, 9:00am- 4:30pm
+- Department: Student Financial Services | Phone: (781) 555-1030 | Email Office Location: sfs@cendara.edu Sterling Center, Room 210 helpdesk@cendara.eduTech | Office Hours: Mon-Fri, 8:00am- 4:00pm Mon-Fri,
+- Department: IT Help Desk | Phone: (781) 555-1070 | Email Office Location: Commons, Lower Level student.affairs@cendara.edu Beckett Hall, Suite 200 | Office Hours: 8:00am- 6:00pm Mon-Fri, 9:00am-
+- Department: Office of Student Affairs | Phone: (781) 555-1040 | Email Office Location:  | Office Hours: 5:00pm
+
+======================================================================
+QUESTION q0370: “Why might a student choose to study MAT 450: Data Mining and Statistical Learning?”
+EXPECTED PASSAGES:
+  [P1] (file: dept_of_Math_Catalog.md) MAT 450 covers algorithms and theory behind data mining, supervised and unsupervised learning, clustering, classification, and validation methods, offering valuable skills for data analysis.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Cendara University | Document: dept_of_math_catalog | Section: Cendara University > Department of Mathematics and Statistics > Advanced Undergraduate and Graduate Level > MAT 450: Data Mining and Statistical Learning
+- Credits: 3
+- Description: Algorithms and theory behind data mining, supervised and unsupervised learning, clustering, classification, and validation methods.
+- Prerequisites: MAT 340: Probability and Statistics II MAT 110: Introduction to Data Science
+--- [2] Company: Cendara University | Document: dept_of_math_catalog | Section: Cendara University > Department of Mathematics and Statistics > Course Listing > MAT 110: Introduction to Data Science
+- Credits: 3
+- Description: Foundations of data science, covering data wrangling, introductory statistics, data visualization, and the basics of data analysis using modern software tools.
+- Prerequisites: None
+--- [3] Company: Cendara University | Document: dept_of_math_catalog | Section: Cendara University > Department of Mathematics and Statistics > Graduate Program > MAT 540: Advanced Probability and Stochastic Processes
+- Credits: 3
+- Description: Measure-theoretic foundations of probability, advanced stochastic processes, martingales, and applications in finance and biology.
+- Prerequisites: MAT 445: Stochastic Processes or equivalent
+--- [4] Company: Cendara University | Document: dept_of_math_catalog | Section: Cendara University > Department of Mathematics and Statistics > Graduate Program > MAT 561: Mathematical Modeling and Simulation
+- Credits: 3
+- Description: Development and analysis of mathematical models for complex real-world systems; simulation techniques; connection to industrial and academic research.
+- Prerequisites: MAT 360: Mathematical Modeling or instructor approval
+--- [5] Company: Cendara University | Document: dept_of_math_catalog | Section: Cendara University > Department of Mathematics and Statistics > Course Listing > MAT 360: Mathematical Modeling
+- Credits: 3
+- Description: Construction and analysis of deterministic and stochastic models for problems in natural and social sciences, including dimensional analysis and simulation.
+- Prerequisites: MAT 211: Calculus III MAT 250: Differential Equations
+
+======================================================================
+QUESTION q0371: “Is Calculus I required before taking Linear Algebra I at Cendara University?”
+EXPECTED PASSAGES:
+  [P1] (file: dept_of_Math_Catalog.md) Yes, MAT 101: Calculus I is a prerequisite for MAT 120: Linear Algebra I.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Cendara University | Document: dept_of_math_catalog | Section: Cendara University > Department of Mathematics and Statistics > Course Listing > MAT 120: Linear Algebra I
+- Credits: 3
+- Description: Systems of linear equations, matrix operations, determinants, vector spaces, eigenvalues, and eigenvectors with applications in science and engineering.
+- Prerequisites: MAT 101: Calculus I
+--- [2] Company: Cendara University | Document: dept_of_math_catalog | Section: Cendara University > Department of Mathematics and Statistics > Course Listing > MAT 102: Calculus II
+- Credits: 4
+- Description: Continuation of Calculus I, including integration techniques, applications of the integral, sequences, series, and an introduction to differential equations.
+- Prerequisites: MAT 101: Calculus I
+--- [3] Company: Cendara University | Document: dept_of_math_catalog | Section: Cendara University > Department of Mathematics and Statistics > Course Listing > MAT 101: Calculus I
+- Credits: 4
+- Description: Introduction to the differential and integral calculus of one variable, focusing on limits, derivatives, applications of derivatives, and the Fundamental Theorem of Calculus. Emphasis on problem-solving and conceptual foundations.
+- Prerequisites: Secondary school mathematics (pre-calculus) or equivalent.
+--- [4] Company: Cendara University | Document: dept_of_math_catalog | Section: Cendara University > Department of Mathematics and Statistics > Course Listing > MAT 220: Linear Algebra II
+- Credits: 3
+- Description: Advanced topics in linear algebra including inner product spaces, diagonalization, Jordan forms, and applications to differential equations and data science.
+- Prerequisites: MAT 120: Linear Algebra I
+--- [5] Company: Cendara University | Document: dept_of_math_catalog | Section: Cendara University > Department of Mathematics and Statistics > Graduate Program > MAT 501: Graduate Algebra
+- Credits: 4
+- Description: Comprehensive study of group theory, ring theory, and module theory, with emphasis on structural theorems and modern algebraic techniques.
+- Prerequisites: MAT 410: Abstract Algebra II or equivalent
+
+======================================================================
+QUESTION q0363: How can I start a new student organization at Cendara University?
+EXPECTED PASSAGES:
+  [P1] (file: student_handbook.md) Cendara students can start a new organization by submitting a proposal to the Student Life Office. The university supports over 90 clubs and societies, providing many opportunities for student engagement.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Cendara University | Document: student_handbook | Section: Cendara University Student Handbook > Important Contacts > Student Organizations
+You can start a new organization by submitting a proposal to the Student Life Office.
+--- [2] Company: Cendara University | Document: enrollment_process | Section: Cendara University Enrollment Procedures > Step-by-Step Registration Process > 2. Create or Activate Your Student Account
+· New Students:
+  - Receive your Cendara University Student Identification (CUSID) number by email after admission confirmation.
+  - Use the issued CUSID to activate your MyCendara student portal account at my.cendara.edu.
+- Returning Students:
+  - Log in using your existing credentials.
+  - Reactivate your account by updating your password if prompted.
+--- [3] Company: Cendara University | Document: cocurricular_acitivities | Section: Cendara University Co-Curricular and Extra-Curricular Activities > How to Join a Club
+Interested students can sign up via the Office of Student Life portal or at the Club Fair. Most clubs welcome new members year-round. For details, contact studentlife@cendara.edu or visit the Student Center Room 102.
+--- [4] Company: Cendara University | Document: cocurricular_acitivities | Section: Cendara University Co-Curricular and Extra-Curricular Activities > Student Clubs and Organizations > 8. Cendara Volunteer Corps
+- President: Morgan McIntyre (morgan.mcintyre@cendara.edu)
+- Faculty Advisor: Ms. Stephanie Jesalva
+- Founded: 2001
+- Description: Coordinates student involvement in local community service projects including tutoring, senior outreach, and food drives.
+- Recent Project: "Cendara Cares" weekly meals program for the homeless.
+--- [5] Company: Cendara University | Document: student_handbook | Section: Cendara University Student Handbook > Important Contacts > Student Organizations
+Cendara students pursue passions through 90+ clubs and societies, including:
+- Cendara Debate Society
+- Women in Robotics
+- Black Student Union
+- Green Thumb (Environmental Club)
+- International Students Association
+- Chess and Go Club
+
+======================================================================
+QUESTION q0347: “Is health insurance mandatory for international students at Cendara University?”
+EXPECTED PASSAGES:
+  [P1] (file: international_student_guide.md) All international students are required to enroll in the Cendara University Student Health Insurance Plan (SHIP), which includes coverage for local hospitals and emergency care.
+  [P2] (file: international_student_guide.md) Waivers are available if students have comparable insurance, indicating that health insurance is indeed mandatory unless an exemption is granted.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Cendara University | Document: international_student_guide | Section: Cendara University International Student Guide > 5. Health, Wellness, and Safety > Health Insurance
+All international students are required to enroll in the Cendara University Student Health Insurance Plan (SHIP):
+- Coverage: On-campus Health Center services, local hospitals, mental health counseling, prescriptions, emergency care.
+- Annual Cost (2024-2025): $1,350
+- Waivers: Available if you have comparable insurance.
+--- [2] Company: Cendara University | Document: international_student_guide | Section: Cendara University International Student Guide > 5. Health, Wellness, and Safety > Health Services
+- Campus Health Center: Primary care, vaccinations, urgent care, and referral services. Open Monday-Friday, 8:00 a.m.-5:30 p.m.
+- Counseling Services: Free, confidential counseling with multicultural staff, plus support groups for international students.
+- Accessibility Services: Academic accommodations and assistive technology support.
+--- [3] Company: Cendara University | Document: international_student_guide | Section: Cendara University International Student Guide > 1. Arrival and Orientation > International Student Orientation
+Fall 2024 Orientation: August 14-18, 2024 All new international students must attend the five-day orientation, which covers:
+- Immigration regulations & visa maintenance
+- Campus resources and facilities tour
+- Academic integrity and classroom expectations
+- Health insurance enrollment
+- Banking & mobile phone setup
+- City walking tour and cultural adjustment workshops
+--- [4] Company: Cendara University | Document: dept_of_public_health | Section: Cendara University > B.Sc. in Public Health > Core Required Courses
+PH 110 - Global Health Perspectives Credits: 3 Prerequisites: None Description: Explores global trends in morbidity and mortality, the impact of globalization on health, and major international health organizations. Students will examine case studies from the Global South and North.
+--- [5] Company: Cendara University | Document: international_student_guide | Section: Cendara University International Student Guide > 1. Arrival and Orientation > Pre-Arrival Checklist
+- Confirm your student visa (F-1/J-1) is approved and valid.
+- Purchase airline tickets, aiming to arrive 7-10 days before classes start.
+- Arrange temporary or permanent housing in advance.
+- Submit required immunization records to Health Services.
+- Register for International Student Orientation via global.cendara.edu/orientation.
+
+======================================================================
+QUESTION q0355: Why is Cendara University effective in transitioning its graduates into the workforce?
+EXPECTED PASSAGES:
+  [P1] (file: placement_report.md) Cendara University is effective in transitioning its graduates into the workforce due to its robust campus placement program which leverages strong industry connections, comprehensive career services, and dedicated faculty mentorship. These elements ensure students from all academic backgrounds have meaningful career opportunities.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Cendara University | Document: placement_report | Section: Cendara University Placement Report > Overview
+Cendara University is committed to bridging academic excellence with meaningful career opportunities for its graduates. Our robust campus placement program leverages strong industry connections, comprehensive career services, and dedicated faculty mentorship to ensure that students from all academic backgrounds transition successfully into the workforce, further study, or entrepreneurial ventures.
+--- [2] Company: Cendara University | Document: placement_report | Section: Cendara University Placement Report > Employer Feedback
+- "Cendara graduates bring exceptional analytical and teamwork abilities. They adapt quickly to real-world business challenges."
+- Elaine Porter, Senior Talent Acquisition Lead, Epsilon Partners
+- "We've hired from Cendara's engineering programs for three years running. Their hands-on, solutions-oriented approach stands out."
+- Daniel Zhu, HR Manager, Stratovault Solutions
+--- [3] Company: Cendara University | Document: university_overview | Section: Founding History & Milestones > Looking Forward
+Cendara University continually adapts to serve current and future generations. With an alumni network over 46,000 strong and a vibrant, diverse student body, the university remains true to its founding spirit: inspiring minds and transforming lives through education.
+--- [4] Company: Cendara University | Document: international_student_guide | Section: Final Tips for Success
+We are delighted you chose Cendara University. Welcome to your new academic home!
+--- [5] Company: Cendara University | Document: placement_report | Section: Cendara University Placement Report > Placement Statistics (2022-2023)
+- Overall University Placement Rate: 92%
+- Percentage of Students in Graduate/Professional School: 15%
+- Entrepreneurship Launches Among Graduates: 6%
+
+======================================================================
+QUESTION q0356: How can students register for the placement process at Cendara University?
+EXPECTED PASSAGES:
+  [P1] (file: placement_report.md) Eligible final-year students at Cendara University must register with the Center for Career Development and submit their CVs as the first step of the placement process.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Cendara University | Document: placement_report | Section: Cendara University Placement Report > Placement Process
+1. Registration: Eligible final-year students register with the Center for Career Development and submit CVs.
+2. Pre-Placement Training: Includes resume workshops, interview preparation, group discussions, and aptitude tests.
+3. Company Presentations: Employers visit campus (virtually or in-person) to describe roles and organizational culture.
+4. Application & Shortlisting: Students apply to open positions; employers shortlist candidates based on their criteria.
+5. Interviews & Assessments: Conducted on campus or offsite, followed by HR and technical interviews.
+6. Offer Rollout: Successful candidates receive offer letters; assistance provided in decision-making and negotiations.
+Note: Specialized support is provided for international students, differently abled students, and those seeking opportunities in non-traditional sectors.
+--- [2] Company: Cendara University | Document: enrollment_process | Section: Cendara University Enrollment Procedures > Step-by-Step Registration Process > 4. Register for Classes
+- Access the Course Registration Portal:
+  - Log in to MyCendara and select the "Course Registration" tab.
+  - Choose the upcoming semester/term.
+- Search for Courses:
+  - Filter courses by department, course code, instructor, or meeting times.
+  - Review seat availability, prerequisites, and co-requisites displayed for each course.
+- Build Your Schedule:
+  - Add desired courses to your "Enrollment Cart."
+  - Ensure courses meet degree requirements and don't conflict in timing.
+- Enroll in Courses:
+  - Submit your enrollment cart for approval.
+  - If prerequisites/advisor approval is required, the request will be routed to the appropriate department automatically.
+  - Once approved, confirm and finalize enrollment.
+- Pay Fees and Tuition:
+  - Review your billing statement in the "Student Finances" section.
+  - Pay tuition and fees by the posted deadlines (online payment, wire transfer, or in-person).
+  - Failure to pay on time may result in deregistration.
+--- [3] Company: Cendara University | Document: enrollment_process | Section: Cendara University Enrollment Procedures > Step-by-Step Registration Process > 1. Pre-Enrollment Preparation
+- Meet with Your Advisor (Strongly Recommended)
+  - Schedule an appointment through the Student Portal to discuss academic
+planning, transfer credits, prerequisites, and individualized schedules.
+--- [4] Company: Cendara University | Document: enrollment_process | Section: Cendara University Enrollment Procedures
+Welcome to Cendara University! The following guide serves all new and returning students as a comprehensive resource for the complete step-by-step enrollment process, including initial registration, course selection, and procedures for making schedule changes.
+--- [5] Company: Cendara University | Document: placement_report | Section: Cendara University Placement Report > Contact & Placement Policy
+All placement activities are managed in accordance with Cendara University's Placement Policy:
+- Equal opportunity for all eligible students.
+- Confidentiality and ethical conduct upheld during all recruitment processes.
+- No fees charged to students for placement services.
+- Continuous employer feedback integrated into curriculum design.
+
+======================================================================
+QUESTION q0368: “What are the prerequisites for MAT 310: Real Analysis I?”
+EXPECTED PASSAGES:
+  [P1] (file: dept_of_Math_Catalog.md) MAT 310 requires MAT 102: Calculus II and MAT 225: Introduction to Mathematical Proof.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Cendara University | Document: dept_of_math_catalog | Section: Cendara University > Department of Mathematics and Statistics > Course Listing > MAT 310: Real Analysis I
+- Credits: 3
+- Description: Rigorous development of real numbers, sequences, series, limits, continuity, and differentiability. Focuses on precise definitions and logic.
+- Prerequisites: MAT 102: Calculus II MAT 225: Introduction to Mathematical Proof
+--- [2] Company: Cendara University | Document: dept_of_math_catalog | Section: Cendara University > Department of Mathematics and Statistics > Advanced Undergraduate and Graduate Level > MAT 420: Real Analysis II
+- Credits: 3
+- Description: Metric spaces, sequences and series of functions, uniform convergence, and introduction to measure theory.
+- Prerequisites: MAT 310: Real Analysis I
+--- [3] Company: Cendara University | Document: dept_of_math_catalog | Section: Cendara University > Department of Mathematics and Statistics > Graduate Program > MAT 510: Graduate Analysis
+- Credits: 4
+- Description: Lebesgue integration, convergence theorems, function spaces, and Hilbert spaces, with applications to mathematical modeling.
+- Prerequisites: MAT 420: Real Analysis II or equivalent
+--- [4] Company: Cendara University | Document: dept_of_math_catalog | Section: Cendara University > Department of Mathematics and Statistics > Graduate Program > MAT 561: Mathematical Modeling and Simulation
+- Credits: 3
+- Description: Development and analysis of mathematical models for complex real-world systems; simulation techniques; connection to industrial and academic research.
+- Prerequisites: MAT 360: Mathematical Modeling or instructor approval
+--- [5] Company: Cendara University | Document: dept_of_math_catalog | Section: Cendara University > Department of Mathematics and Statistics > Course Listing > MAT 120: Linear Algebra I
+- Credits: 3
+- Description: Systems of linear equations, matrix operations, determinants, vector spaces, eigenvalues, and eigenvectors with applications in science and engineering.
+- Prerequisites: MAT 101: Calculus I
+
+======================================================================
+QUESTION q0350: What should I prepare before enrolling at Cendara University?
+EXPECTED PASSAGES:
+  [P1] (file: enrollment_process.md) Before enrollment, review academic program requirements, check key dates on the academic calendar, and meet with your advisor for academic planning, transfer credits, and schedule discussions.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Cendara University | Document: enrollment_process | Section: Cendara University Enrollment Procedures > Step-by-Step Registration Process > 1. Pre-Enrollment Preparation
+- Meet with Your Advisor (Strongly Recommended)
+  - Schedule an appointment through the Student Portal to discuss academic
+planning, transfer credits, prerequisites, and individualized schedules.
+--- [2] Company: Cendara University | Document: international_student_guide | Section: Cendara University International Student Guide > 1. Arrival and Orientation > Pre-Arrival Checklist
+- Confirm your student visa (F-1/J-1) is approved and valid.
+- Purchase airline tickets, aiming to arrive 7-10 days before classes start.
+- Arrange temporary or permanent housing in advance.
+- Submit required immunization records to Health Services.
+- Register for International Student Orientation via global.cendara.edu/orientation.
+--- [3] Company: Cendara University | Document: enrollment_process | Section: Cendara University Enrollment Procedures > Step-by-Step Registration Process > 4. Register for Classes
+- Access the Course Registration Portal:
+  - Log in to MyCendara and select the "Course Registration" tab.
+  - Choose the upcoming semester/term.
+- Search for Courses:
+  - Filter courses by department, course code, instructor, or meeting times.
+  - Review seat availability, prerequisites, and co-requisites displayed for each course.
+- Build Your Schedule:
+  - Add desired courses to your "Enrollment Cart."
+  - Ensure courses meet degree requirements and don't conflict in timing.
+- Enroll in Courses:
+  - Submit your enrollment cart for approval.
+  - If prerequisites/advisor approval is required, the request will be routed to the appropriate department automatically.
+  - Once approved, confirm and finalize enrollment.
+- Pay Fees and Tuition:
+  - Review your billing statement in the "Student Finances" section.
+  - Pay tuition and fees by the posted deadlines (online payment, wire transfer, or in-person).
+  - Failure to pay on time may result in deregistration.
+--- [4] Company: Cendara University | Document: enrollment_process | Section: Cendara University Enrollment Procedures > Step-by-Step Registration Process > 1. Pre-Enrollment Preparation
+- Review Academic Program Requirements Access your intended degree requirements via the Online Program Catalog or visit your departmental academic advisor.
+--- [5] Company: Cendara University | Document: enrollment_process | Section: Cendara University Enrollment Procedures
+Welcome to Cendara University! The following guide serves all new and returning students as a comprehensive resource for the complete step-by-step enrollment process, including initial registration, course selection, and procedures for making schedule changes.
+
+======================================================================
+QUESTION q0364: Does Cendara University have a Health & Wellness Center on campus?
+EXPECTED PASSAGES:
+  [P1] (file: student_handbook.md) Yes, Cendara University has a Health & Wellness Center located at the west end of the Arches Academic Complex, offering services such as routine check-ups, immunizations, and telemedicine appointments.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Cendara University | Document: student_handbook | Section: Cendara University Student Handbook > Important Contacts > Health & Wellness Center
+- Location: West end of Arches Academic Complex
+- Hours: 8:30 AM - 6:00 PM (Weekdays)
+- Services:
+  - General health (routine check-ups, immunizations)
+  - Sexual health and counseling
+  - Telemedicine appointments
+--- [2] Company: Cendara University | Document: infrastructure | Section: Cendara University Infrastructure Overview > 3. Wellness Centers
+1. Horizon Wellness Pavilion
+  - Location: Lotus Lane, Central Campus
+  - Total Area: 3,800 sq. meters
+  - Core Offerings:
+    - Fitness Gym (cardio, resistance, free weights)
+    - Yoga & Pilates Studios
+    - Meditation Sanctuary
+    - Nutrition and Counseling Services (licensed staff)
+    - Individual and Group Therapy Rooms
+  - Signature Programs:
+    - "Mindful Mornings" guided meditation series (every Tuesday/Thursday)
+    - Annual Wellness Week (February): health screenings, workshops, fitness challenges
+    - Campus Run for Mental Health (April)
+  - Wellness Cafe:
+    - Healthy snacks, smoothies, vegan-friendly options
+  - Registered Dietician Consultations: Tuesday & Friday afternoons
+--- [3] Company: Cendara University | Document: infrastructure | Section: Cendara University Infrastructure Overview > 3. Wellness Centers > b. Student Health Center
+- Location: Aspen Building, adjacent to Student Union
+- Core Services:
+  - Primary health care (walk-in and appointments)
+  - Immunizations and travel clinics
+  - Emergency first aid
+  - Prescription delivery services
+  - Mental health triage and referral
+- Special Campaigns:
+  - Flu Shot Fair (October)
+  - Sexual Health Awareness Month (March)
+- Confidential Counseling:
+  - Drop-in sessions daily 11am-4pm
+- Contact: healthcenter@cendara.edu | 318-555-0287
+--- [4] Company: Cendara University | Document: student_handbook | Section: Cendara University Student Handbook > Important Contacts > Campus Overview
+Cendara University is located in the thriving city of Larkspur, blending urban energy with the serenity of a landscaped, modern campus. Founded in 1927, Cendara is home to over 8,000 undergraduate and graduate students. Our campus includes:
+- Arches Academic Complex: Home to the Faculty of Sciences and lecture halls.
+- Silverleaf Library: Centrally located with extensive study spaces and digital resources.
+- Aspen Residence Hall: A state-of-the-art dormitory for first-year students.
+- Willows Student Center: Hub for student organizations and recreational activities.
+- Cendara Athletics Pavilion: Fitness center, swimming pool, and courts.
+--- [5] Company: Cendara University | Document: international_student_guide | Section: Cendara University International Student Guide > 5. Health, Wellness, and Safety > Health Services
+- Campus Health Center: Primary care, vaccinations, urgent care, and referral services. Open Monday-Friday, 8:00 a.m.-5:30 p.m.
+- Counseling Services: Free, confidential counseling with multicultural staff, plus support groups for international students.
+- Accessibility Services: Academic accommodations and assistive technology support.
+
+======================================================================
+QUESTION q0362: What is the history of Cendara University?
+EXPECTED PASSAGES:
+  [P1] (file: student_handbook.md) Cendara University is located in the thriving city of Larkspur and was founded in 1927.
+  [P2] (file: student_handbook.md) The university is home to over 8,000 undergraduate and graduate students, offering a blend of urban energy and serene, landscaped campus environments.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Cendara University | Document: university_overview | Section: Founding History & Milestones > Founding
+Cendara University was established in the spring of 1956 by Dr. Franklin M. Avery, an educator and philanthropist with a vision to create a center of learning that combined academic rigor with social responsibility. Initially founded as Cendara College with just 87 students and 12 faculty members, the institution was housed in a restored municipal building on East Willow Avenue.
+--- [2] Company: Cendara University | Document: student_handbook | Section: Cendara University Student Handbook > Important Contacts > Campus Overview
+Cendara University is located in the thriving city of Larkspur, blending urban energy with the serenity of a landscaped, modern campus. Founded in 1927, Cendara is home to over 8,000 undergraduate and graduate students. Our campus includes:
+- Arches Academic Complex: Home to the Faculty of Sciences and lecture halls.
+- Silverleaf Library: Centrally located with extensive study spaces and digital resources.
+- Aspen Residence Hall: A state-of-the-art dormitory for first-year students.
+- Willows Student Center: Hub for student organizations and recreational activities.
+- Cendara Athletics Pavilion: Fitness center, swimming pool, and courts.
+--- [3] Company: Cendara University | Document: campus_overview | Section: Cendara University Campus Overview > Introduction
+Founded in 1972, Cendara University spans a 180-acre campus nestled on the eastern edge of Windham City. The campus combines modern innovation with a respect for natural landscapes, offering an environment conducive to academic excellence and community engagement.
+--- [4] Company: Cendara University | Document: university_overview | Section: Founding History & Milestones > Key Milestones > 1964: University Charter Granted
+- Achieved status as Cendara University by state legislature recognition.
+- Expanded campus with the construction of Yale Hall, the first purposebuilt academic building.
+--- [5] Company: Cendara University | Document: university_overview | Section: Founding History & Milestones > Key Milestones > 1956: Founding & Inaugural Class
+- Cendara College opens its doors to students in August.
+- First academic programs offered in Humanities, Natural Sciences, and Teacher Education.
+
+======================================================================
+QUESTION q0344: “How do I apply for on-campus employment at Cendara University?”
+EXPECTED PASSAGES:
+  [P1] (file: international_student_guide.md) On-campus employment allows international students to work up to 20 hours per week during semesters and full-time during breaks. Opportunities include roles such as library assistant and research aide.
+  [P2] (file: international_student_guide.md) For employment, international students need to secure a job offer and can then apply for a Social Security Number (SSN).
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Cendara University | Document: placement_report | Section: Cendara University Placement Report > Placement Process
+1. Registration: Eligible final-year students register with the Center for Career Development and submit CVs.
+2. Pre-Placement Training: Includes resume workshops, interview preparation, group discussions, and aptitude tests.
+3. Company Presentations: Employers visit campus (virtually or in-person) to describe roles and organizational culture.
+4. Application & Shortlisting: Students apply to open positions; employers shortlist candidates based on their criteria.
+5. Interviews & Assessments: Conducted on campus or offsite, followed by HR and technical interviews.
+6. Offer Rollout: Successful candidates receive offer letters; assistance provided in decision-making and negotiations.
+Note: Specialized support is provided for international students, differently abled students, and those seeking opportunities in non-traditional sectors.
+--- [2] Company: Cendara University | Document: student_exchange_program | Section: Cendara University Affiliations & Exchange Programs > 5. How to Apply > For Cendara University Students:
+- Attend a mandatory Exchange Program Information Session (monthly, OIA Conference Room).
+- Consult with academic advisors for course and credit transfer planning.
+- Submit complete application and supporting materials (transcript, personal statement, recommendation letter) by March 1 (Fall) or October 1 (Spring).
+--- [3] Company: Cendara University | Document: dept_of_management_catalog | Section: Notes
+- Course Rotation: Some courses are offered every semester, while others are available annually or biennially. Current schedule available on the Cendara University portal.
+- Enrollment: For prerequisites marked "departmental approval," contact the department office at management@cendara.edu.
+- Internship and Practicum: Placement assistance is provided. Enrollment contingent on GPA and advisor recommendation.
+--- [4] Company: Cendara University | Document: student_exchange_program | Section: Cendara University Affiliations & Exchange Programs > 5. How to Apply > For Faculty/Researchers:
+- Contact departmental international liaison for available placements.
+- Prepare research proposal or teaching plan.
+- Attach CV and evidence of institutional support from home university.
+--- [5] Company: Cendara University | Document: placement_report | Section: Cendara University Placement Report > Overview
+Cendara University is committed to bridging academic excellence with meaningful career opportunities for its graduates. Our robust campus placement program leverages strong industry connections, comprehensive career services, and dedicated faculty mentorship to ensure that students from all academic backgrounds transition successfully into the workforce, further study, or entrepreneurial ventures.
+
+======================================================================
+QUESTION q0365: How do the dining services at Cendara University accommodate different dietary needs compared to typical university cafeterias?
+EXPECTED PASSAGES:
+  [P1] (file: student_handbook.md) Cendara University offers meal options including vegetarian, vegan, and gluten-free choices at dining halls such as Oakleaf Commons and Willow Café. All resident students are required to purchase a meal plan from options like Silver, Gold, or Platinum.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Cendara University | Document: international_student_guide | Section: Cendara University International Student Guide > 4. Campus Life and Community > Dining
+- Dining Commons: Diverse menu with global cuisine options (vegetarian, halal, gluten-free available).
+- Campus Cafés: Java Junction and The Garden Table offer coffee, snacks, and study space.
+--- [2] Company: Cendara University | Document: student_handbook | Section: Cendara University Student Handbook > Important Contacts > Dining Services
+- Dining Halls: Oakleaf Commons and Willow Café. Vegetarian, vegan, and gluten-free meal options available.
+- Meal Plans: All resident students must purchase a meal plan (Silver, Gold, Platinum).
+- Hours: 7:00 AM - 10:00 PM weekdays; 8:00 AM - 9:00 PM weekends.
+--- [3] Company: Cendara University | Document: campus_overview | Section: Cendara University Campus Overview > Physical Description of Facilities > Dining Facilities
+- The Grove Dining Hall Seating: 475 Description: Central dining area offering all-day buffet, vegan and international stations, and late-night café
+- Market Street Café Location: Student Center Options: Bistro fare, grab-and-go, espresso bar
+--- [4] Company: Cendara University | Document: campus_overview | Section: Cendara University Campus Overview > Infrastructure Capacity
+- Facility Type: Lecture Halls | Number/Capacity: 12 (60-250 seats each) | Utilities & Technologies: Smart boards, lecture-capture, audio systems
+- Facility Type: General Classrooms | Number/Capacity: 67 | Utilities & Technologies: All Wi-Fi enabled; 75% have projection tech
+- Facility Type: Labs (Research & Teaching) | Number/Capacity: 34 | Utilities & Technologies: Fume hoods, BSL-2/BSL-1 compliant, 24/7 HVAC
+- Facility Type: Library Study Seats | Number/Capacity: 635 | Utilities & Technologies: Power outlets, high-speed internet
+- Facility Type: Student Housing | Number/Capacity: 1,095 beds total | Utilities & Technologies: Ethernet, laundry per hall, CCTV security
+- Facility Type: Dining Capacity | Number/Capacity: 690 simultaneous diners | Utilities & Technologies: Food allergen monitoring, sustainability
+- Facility Type: Parking Spaces (vehicular) | Number/Capacity: 1,780 | Utilities & Technologies: EV charging: 54 stations, LED-lit, patrolled
+- Facility Type: Bike Racks | Number/Capacity: 990 spaces | Utilities & Technologies: Covered and open racks throughout campus
+- Facility Type: Wireless Access Points | Number/Capacity: 420+ | Utilities & Technologies: Dual-band, upgraded 2022 for high bandwidth
+--- [5] Company: Cendara University | Document: fee_structure | Section: Cendara University Undergraduate and Graduate Fee Structure > 4. Board (Meal Plans)
+Meal plans are required for first- and second-year residents.
+- Plan Type: Platinum | Annual Range: $5,200 - $5,850 | Average Meals per Week: Unlimited dining hall + retail credit
+- Plan Type: Gold | Annual Range: $4,600 - $5,100 | Average Meals per Week: 14 meals/week + snack credits
+- Plan Type: Silver | Annual Range: $3,800 - $4,350 | Average Meals per Week: 10 meals/week + à la carte access
+
+======================================================================
+QUESTION q0354: How does the placement rate of the School of Business compare to the School of Arts & Humanities in Cendara University?
+EXPECTED PASSAGES:
+  [P1] (file: placement_report.md) The School of Business at Cendara University has a placement rate of 98%. In contrast, the School of Arts & Humanities has a placement rate of 83%, indicating a higher placement success in the School of Business.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Cendara University | Document: placement_report | Section: Cendara University Placement Report > Placement Statistics (2022-2023)
+- School: School of Business | Placement Rate: 98% | Median Salary (USD): $61,000 | Top Recruiters: Deloitte, Epsilon Partners, Vanguard
+- School: School of Engineering & Tech | Placement Rate: 96% | Median Salary (USD): $65,500 | Top Recruiters: Accelero Systems, Quantia Tech, Bluemont Energy
+- School: School of Health Sciences | Placement Rate: 94% | Median Salary (USD): $57,000 | Top Recruiters: Silver Creek Hospital, Kinetix Health
+- School: School of Sciences | Placement Rate: 91% | Median Salary (USD): $56,000 | Top Recruiters: GeneVista Labs, EnviroLogic, DataWave Analytics
+- School: School of Social Sciences | Placement Rate: 89% | Median Salary (USD): $51,000 | Top Recruiters: Atlas Research, StateEd Solutions
+- School: School of Arts & Humanities | Placement Rate: 83% | Median Salary (USD): $47,000 | Top Recruiters: Starling Publishing, Museo & Co.
+- School: School of Education | Placement Rate: 93% | Median Salary (USD): $46,500 | Top Recruiters: Metro Unified School District, TeachForward
+--- [2] Company: Cendara University | Document: placement_report | Section: Cendara University Placement Report > Placement Statistics (2022-2023)
+- Overall University Placement Rate: 92%
+- Percentage of Students in Graduate/Professional School: 15%
+- Entrepreneurship Launches Among Graduates: 6%
+--- [3] Company: Cendara University | Document: placement_report | Section: Cendara University Placement Report > Sector-wise Placement Distribution (Class of 2023)
+- Corporate/Private Sector: 65%
+- Public Sector/Government: 11%
+- Non-Profit/Education: 10%
+- Healthcare: 8%
+- Graduate/Professional School: 6%
+--- [4] Company: Cendara University | Document: placement_report | Section: Cendara University Placement Report > Department-wise Placement Illustrations > Department of Computer Science
+- Placement Rate: 98%
+- Top Recruiters: Accelero Systems, Quantia Tech, Stratovault Solutions
+- Popular Roles: Software Developer, Data Analyst, Security Engineer
+--- [5] Company: Cendara University | Document: program_catalog | Section: Cendara University Academic Programs Summary > Schools and Departments > 1. School of Arts & Humanities
+- Department of English and Comparative Literature
+- Department of History
+- Department of Philosophy
+- Department of Modern Languages
+
+======================================================================
+QUESTION q0348: How do I register for classes at Cendara University?
+EXPECTED PASSAGES:
+  [P1] (file: enrollment_process.md) Registering for classes involves accessing the MyCendara portal, selecting the “Course Registration” tab, choosing the upcoming semester, searching for courses, adding them to your “Enrollment Cart,” and submitting for approval.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Cendara University | Document: enrollment_process | Section: Cendara University Enrollment Procedures > Step-by-Step Registration Process > 4. Register for Classes
+- Access the Course Registration Portal:
+  - Log in to MyCendara and select the "Course Registration" tab.
+  - Choose the upcoming semester/term.
+- Search for Courses:
+  - Filter courses by department, course code, instructor, or meeting times.
+  - Review seat availability, prerequisites, and co-requisites displayed for each course.
+- Build Your Schedule:
+  - Add desired courses to your "Enrollment Cart."
+  - Ensure courses meet degree requirements and don't conflict in timing.
+- Enroll in Courses:
+  - Submit your enrollment cart for approval.
+  - If prerequisites/advisor approval is required, the request will be routed to the appropriate department automatically.
+  - Once approved, confirm and finalize enrollment.
+- Pay Fees and Tuition:
+  - Review your billing statement in the "Student Finances" section.
+  - Pay tuition and fees by the posted deadlines (online payment, wire transfer, or in-person).
+  - Failure to pay on time may result in deregistration.
+--- [2] Company: Cendara University | Document: enrollment_process | Section: Cendara University Enrollment Procedures
+Welcome to Cendara University! The following guide serves all new and returning students as a comprehensive resource for the complete step-by-step enrollment process, including initial registration, course selection, and procedures for making schedule changes.
+--- [3] Company: Cendara University | Document: enrollment_process | Section: Cendara University Enrollment Procedures > Step-by-Step Registration Process > 2. Create or Activate Your Student Account
+· New Students:
+  - Receive your Cendara University Student Identification (CUSID) number by email after admission confirmation.
+  - Use the issued CUSID to activate your MyCendara student portal account at my.cendara.edu.
+- Returning Students:
+  - Log in using your existing credentials.
+  - Reactivate your account by updating your password if prompted.
+--- [4] Company: Cendara University | Document: entrance_exxam_guidelines | Section: Cendara University Entrance Exam Information > Exam Registration Process > 2. Register for the Exam
+- Log in to MyCendara at my.cendara.edu.
+- Navigate to the "Entrance Exams" section under the Applicant Dashboard.
+- Select your required exam(s) and preferred examination session.
+- Review and confirm testing accommodations if applicable (see Accessibility Services below).
+--- [5] Company: Cendara University | Document: enrollment_process | Section: Cendara University Enrollment Procedures > Step-by-Step Registration Process > 1. Pre-Enrollment Preparation
+- Meet with Your Advisor (Strongly Recommended)
+  - Schedule an appointment through the Student Portal to discuss academic
+planning, transfer credits, prerequisites, and individualized schedules.
+
+======================================================================
+QUESTION q0375: How can a student enroll in MECH 590 at Cendara University?
+EXPECTED PASSAGES:
+  [P2] (file: dept_of_Mechanical_Catalog.md) To enroll in MECH 590, a student must have graduate standing in Mechanical Engineering. They should consult the Academic Advising Office or the Department of Mechanical Engineering for guidance on enrollment procedures.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Cendara University | Document: dept_of_mechanical_catalog | Section: Cendara University > Undergraduate Courses (B.Eng.) > MECH 321: Mechanics of Materials > MECH 599: Graduate Thesis
+Credits: 6 Description: Original research under the guidance of a faculty advisor, culminating in a written thesis and oral defense before a faculty committee. Prerequisites: Completion of at least 18 graduate credits; approval of thesis proposal
+--- [2] Company: Cendara University | Document: dept_of_mechanical_catalog | Section: Cendara University > Undergraduate Courses (B.Eng.) > MECH 321: Mechanics of Materials > MECH 599: Graduate Thesis
+For further information and course planning, please consult the Academic Advising Office or the Department of Mechanical Engineering at mecheng@cendara.edu.
+--- [3] Company: Cendara University | Document: dept_of_mechanical_catalog | Section: Cendara University > Undergraduate Courses (B.Eng.) > MECH 321: Mechanics of Materials > MECH 590: Research Seminar in Mechanical Engineering
+Credits: 1 Description: Weekly seminars on current research topics in mechanical engineering. Participation in research discussions and presentations by faculty and guest speakers. Prerequisites: Graduate standing in Mechanical Engineering
+--- [4] Company: Cendara University | Document: dept_of_mechanical_catalog | Section: Cendara University > Undergraduate Courses (B.Eng.) > MECH 321: Mechanics of Materials > MECH 531: Robotics and Automation
+MECH 542: Advanced Fluid Mechanics Credits: 3 Description:
+Covers advanced fluid dynamics topics including compressible flow, boundary layers, turbulence modeling, and computational techniques. Prerequisites: MECH 241 (Fluid Mechanics)
+--- [5] Company: Cendara University | Document: dept_of_mechanical_catalog | Section: Cendara University > Undergraduate Courses (B.Eng.) > MECH 321: Mechanics of Materials > MECH 598: Independent Study
+Credits: 2-4 Description: Individual study or research under faculty supervision in an area of special interest to the student. Requires approval of supervising faculty and department chair. Prerequisites: Graduate standing; instructor consent
+
+======================================================================
+QUESTION q0346: “What community and cultural programs are available for international students at Cendara University?”
+EXPECTED PASSAGES:
+  [P1] (file: international_student_guide.md) Cendara University offers a variety of cultural programs, including International Night, Lunar New Year Festival, Diwali Celebration, and Eid Gathering, which celebrate global diversity.
+  [P2] (file: international_student_guide.md) The International Students Association organizes social events, cultural festivals, and mentorship programs, providing ample opportunities for engagement.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Cendara University | Document: international_student_guide | Section: Cendara University International Student Guide > 4. Campus Life and Community > Cultural Programs
+- International Night (October): Music, dance, and food from around the world.
+- Lunar New Year Festival (February), Diwali Celebration (November), Eid Gathering (April).
+- Cendara Unity Dialogues: Dialogue series on belonging, identity, and intercultural understanding.
+--- [2] Company: Cendara University | Document: international_student_guide | Section: Cendara University International Student Guide > 4. Campus Life and Community > Student Organizations
+- International Students Association (ISA): Social events, cultural festivals, and mentorship programs.
+- Multicultural Resource Center: Affinity groups, language exchange, and interfaith dialogues.
+- Student Government Association: Advocacy and leadership opportunities.
+--- [3] Company: Cendara University | Document: international_student_guide | Section: Cendara University International Student Guide > Welcome Letter from the Office of Global Engagement
+Dear International Students,
+Welcome to Cendara University! Whether you are joining us from across the globe or continuing your studies far from home, we are thrilled to have you as a valued member of our vibrant and diverse campus community. Navigating a new country and academic environment can be both exciting and challenging, but please know you are not alone-our entire community is eager to support your journey and help you thrive.
+--- [4] Company: Cendara University | Document: cocurricular_acitivities | Section: Cendara University Co-Curricular and Extra-Curricular Activities > Student Clubs and Organizations > 6. International Students’ Association
+- President: Hyun-Jae Lee (hyunjae.lee@cendara.edu)
+- Faculty Advisor: Prof. Nadira Munroe
+- Founded: 1992
+- Description: Fosters cross-cultural exchange and provides support for international students through cultural nights, language conversation tables, and visa guidance sessions.
+- Annual Event: "Cultures of Cendara" Festival (April 19, 2024).
+--- [5] Company: Cendara University | Document: student_exchange_program | Section: Cendara University Affiliations & Exchange Programs > 2. Student Exchange Programs > B. Inbound Exchange Opportunities
+Cendara University welcomes over 70 exchange students annually from partner institutions. The following services are provided:
+- Pre-arrival orientation
+- Dedicated exchange student housing in Sterling Residence Hall
+- Academic advising and language support
+- Peer mentorship and local culture introduction
+
+======================================================================
+QUESTION q0345: “Why is it important for international students at Cendara University to attend the orientation?”
+EXPECTED PASSAGES:
+  [P1] (file: international_student_guide.md) The orientation covers essential topics such as immigration regulations, academic expectations, health insurance enrollment, and cultural adjustment, providing a holistic introduction to university life.
+  [P2] (file: international_student_guide.md) Peer Mentors are available to help new students acclimate, making the orientation critical for successful integration into the Cendara community.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Cendara University | Document: international_student_guide | Section: Cendara University International Student Guide > 1. Arrival and Orientation > International Student Orientation
+Fall 2024 Orientation: August 14-18, 2024 All new international students must attend the five-day orientation, which covers:
+- Immigration regulations & visa maintenance
+- Campus resources and facilities tour
+- Academic integrity and classroom expectations
+- Health insurance enrollment
+- Banking & mobile phone setup
+- City walking tour and cultural adjustment workshops
+--- [2] Company: Cendara University | Document: international_student_guide | Section: Cendara University International Student Guide > Welcome Letter from the Office of Global Engagement
+Dear International Students,
+Welcome to Cendara University! Whether you are joining us from across the globe or continuing your studies far from home, we are thrilled to have you as a valued member of our vibrant and diverse campus community. Navigating a new country and academic environment can be both exciting and challenging, but please know you are not alone-our entire community is eager to support your journey and help you thrive.
+--- [3] Company: Cendara University | Document: international_student_guide | Section: Cendara University International Student Guide > 1. Arrival and Orientation > Pre-Arrival Checklist
+- Confirm your student visa (F-1/J-1) is approved and valid.
+- Purchase airline tickets, aiming to arrive 7-10 days before classes start.
+- Arrange temporary or permanent housing in advance.
+- Submit required immunization records to Health Services.
+- Register for International Student Orientation via global.cendara.edu/orientation.
+--- [4] Company: Cendara University | Document: international_student_guide | Section: Cendara University International Student Guide > Welcome Letter from the Office of Global Engagement
+This guide provides essential information to help you transition smoothly to life at Cendara University and in the city of Albaire. Inside, you'll find details about orientation, support services, immigration compliance, academics, and student life, as well as the many ways you can connect with others and make the most of your experience.
+--- [5] Company: Cendara University | Document: international_student_guide | Section: Cendara University International Student Guide > 1. Arrival and Orientation > International Student Orientation
+Peer Mentors will be on hand to answer your questions and help you meet fellow new students.
+
+======================================================================
+QUESTION q0359: What factors might influence the success of Cendara's Urban Resilience Initiative?
+EXPECTED PASSAGES:
+  [P1] (file: research_overview.md) Center for Interdisciplinary Innovation (CII) focuses on cross-disciplinary solutions to challenges like urban development. The Urban Resilience Initiative is a collaborative project with the City of Riverdale, which could be influenced by partnerships, funding, city engagement, and innovative approaches.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Cendara University | Document: research_overview | Section: Cendara University Research Overview > Major Research Centers > Center for Interdisciplinary Innovation (CII)
+Established: 2023 Director: Dr. Lucia Benton Mission: Fostering entrepreneurship and cross-disciplinary solutions to challenges such as climate change, urban development, and digital transformation. Current Projects: - Urban Resilience Initiative (collaborative project with the City of Riverdale) - Adaptive Learning Technologies in Higher Education - Community-Based Clean Water Solutions
+--- [2] Company: Cendara University | Document: research_overview | Section: Cendara University Research Overview > Notable Recent Events
+- 2023: Inaugural Cendara Interdisciplinary Research Symposium attracted 400+ participants, including representatives from academia, industry, and government.
+- 2024: Launch of the "Global Health Futures Lecture Series" by CGS, featuring Nobel laureate Dr. Maria Sosa.
+- 2023: "Innovation in Action" Hackathon at CII-teams developed solutions addressing urban heat islands, accessible public transit, and disaster recovery communications.
+--- [3] Company: Cendara University | Document: university_overview | Section: Founding History & Milestones > Key Milestones > 2021: COVID-19 Response and Remote Innovation
+- Rapid transition to hybrid learning models.
+- Launch of the Cendara Health and Wellness Collaborative supporting student and community mental health.
+--- [4] Company: Cendara University | Document: awards_and_recognition | Section: Cendara University > Awards and Recognition > 2023 Institutional Achievements
+- Top Regional University Award Granted by the Eastern Academic Review Board for outstanding academic innovation and student satisfaction.
+- Excellence in Diversity and Inclusion (Gold Level) Awarded by the National Association for Inclusive Education (NAIE) for Cendara's "Bridge Horizons" initiative, boosting underrepresented groups in STEM by 35%.
+- Innovative Campus Sustainability Program Award Recognized by the Green Futures Alliance for the comprehensive "Solar Steps" campus energy overhaul, including solar canopy installations and electric fleet conversion.
+--- [5] Company: Cendara University | Document: research_overview | Section: Cendara University Research Overview > Major Research Centers > Center for Sustainable Futures
+Founded: 2010 Director: Dr. Anika Mbogo Core Research Themes: Renewable energy, climate adaptation, environmental policy Facilities: 300 kW Solar Array Testbed, Green Roofs Pilot Project Flagship Initiatives: - Smart Microgrid Demonstration (Department of Energy/DOE grant) - Urban Biodiversity Index
+- Regional Clean Energy Policy Forum
+
+======================================================================
+QUESTION q0349: How can I change my course schedule after enrollment?
+EXPECTED PASSAGES:
+  [P1] (file: enrollment_process.md) Log in to MyCendara, access “Enrollment Management,” search and add available courses, or drop current ones directly from your schedule during the add/drop period. For withdrawals or modifications after adding/dropping, follow the specific procedures outlined in the student guide.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Cendara University | Document: enrollment_process | Section: Cendara University Enrollment Procedures > Schedule Changes: Add/Drop, Withdrawal, and Modification Procedures > 3. Schedule Modifications After Enrollment
+- Changing Sections:
+  - You may switch sections (e.g., different class times or instructors) within the same course during add/drop.
+- Switching Modality:
+  - For hybrid/online classes, request a change in MyCendara or through your department as available.
+- Overloads & Underloads:
+  - Approval from your advisor (and, for overloads, the Dean of your school) required to exceed maximum or fall below minimum credit limits.
+--- [2] Company: Cendara University | Document: enrollment_process | Section: Cendara University Enrollment Procedures > Schedule Changes: Add/Drop, Withdrawal, and Modification Procedures > 1. Add/Drop Period
+· How to Add/Drop:
+- Log in to MyCendara and access "Enrollment Management."
+- Search and add available courses, or drop current ones directly from your schedule.
+- Changes are reflected instantly; always confirm your updated course list.
+--- [3] Company: Cendara University | Document: enrollment_process | Section: Cendara University Enrollment Procedures > Schedule Changes: Add/Drop, Withdrawal, and Modification Procedures > 2. Course Withdrawal
+- Withdrawing After Add/Drop:
+  - Withdrawals permitted until designated mid-semester deadline (specific dates in Calendar).
+  - Withdrawn courses appear as "W" on transcripts and may impact financial aid or athletic eligibility.
+--- [4] Company: Cendara University | Document: enrollment_process | Section: Cendara University Enrollment Procedures > Schedule Changes: Add/Drop, Withdrawal, and Modification Procedures > 1. Add/Drop Period
+- Timeframe:
+  - Add/drop is permitted through the second week of classes in standard semesters (see Academic Calendar for exact dates).
+--- [5] Company: Cendara University | Document: enrollment_process | Section: Cendara University Enrollment Procedures > Schedule Changes: Add/Drop, Withdrawal, and Modification Procedures > 4. Special Considerations
+· Prerequisite Issues: If unable to register due to missing prerequisites, request a prerequisite override in consultation with your academic advisor and course instructor.
+
+======================================================================
+QUESTION q0367: “How is the B.Sc. in Mathematics program structured in terms of pathways at Cendara University?”
+EXPECTED PASSAGES:
+  [P1] (file: dept_of_Math_Catalog.md) The B.Sc. in Mathematics offers three pathways: Pure Mathematics, Applied Mathematics, and Data Science.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Cendara University | Document: dept_of_math_catalog | Section: Cendara University > Department of Mathematics and Statistics > Undergraduate Programs
+B.Sc. in Mathematics Pathways:
+- Pure Mathematics
+- Applied Mathematics
+- Data Science
+--- [2] Company: Cendara University | Document: program_catalog | Section: Cendara University Program Catalog > School of Sciences > Department of Mathematics and Statistics
+B.Sc. in Mathematics Pathways: Pure Mathematics, Applied Mathematics, Data Science
+--- [3] Company: Cendara University | Document: dept_of_math_catalog | Section: Cendara University > Department of Mathematics and Statistics > Graduate Program
+M.Sc. in Mathematics Specializations:
+- Algebra
+- Combinatorics
+- Mathematical Modeling
+--- [4] Company: Cendara University | Document: program_catalog | Section: Cendara University Academic Programs Summary > Degrees Offered
+- Degree: Bachelor of Arts (B.A.) Bachelor of Science (B.Sc.) Bachelor of Engineering (B.Eng.) Bachelor of Business Administration (B.B.A.) Bachelor of Education (B.Ed.) Bachelor of Nursing Science (B.N.S.) Master of Arts (M.A.) Master of Science (M.Sc.) Master of Engineering (M.Eng.) Master of Business Administration (M.B.A.) Doctor of Philosophy (Ph.D.) | Schools/Departments: English, History, Philosophy, Modern Languages, Psychology, Political Science, Sociology Biology, Chemistry, Physics, Mathematics, Computer Science, Economics, Environmental Engineering Mechanical, Electrical, Civil and Environmental Engineering Management, Finance, Marketing, Entrepreneurship Curriculum & Instruction, Special Education Nursing English, History, Modern Languages, Philosophy Biology, Chemistry, Physics, Mathematics, Computer Science, Public Health, Nutrition Mechanical, Electrical, Civil and Environmental Engineering Management, Finance, Marketing English, History, Biology, Physics, Computer Science, Psychology, Education, Business
+--- [5] Company: Cendara University | Document: dept_of_economics_catalog | Section: Cendara University > Graduate Program: M.Sc. in Economics
+Concentration: Advanced microeconomic and macroeconomic theory, applied research
+Graduate Courses ECON 501: Mathematical Methods for Economists Credits: 4 Description:
+Advanced mathematical techniques for economic modeling: calculus, optimization, and linear algebra tailored to economic applications. Prerequisites: Undergraduate-level mathematics
+
+======================================================================
+QUESTION q0352: What is the process for withdrawing from a course at Cendara University?
+EXPECTED PASSAGES:
+  [P1] (file: enrollment_process.md) Access the “Course Withdrawal” form in MyCendara, obtain necessary electronic signatures, submit the form, and monitor the status. Withdrawals are permitted until the mid-semester deadline, as specified in the academic calendar.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Cendara University | Document: enrollment_process | Section: Cendara University Enrollment Procedures > Schedule Changes: Add/Drop, Withdrawal, and Modification Procedures > 2. Course Withdrawal
+· Process:
+- Access the "Course Withdrawal" form in MyCendara.
+- Obtain required electronic signatures from your advisor and instructor if specified.
+- Submit form and monitor status; confirmation will be sent to your email.
+- Review tuition refund policy for withdrawn courses in the Student Financial Guide.
+--- [2] Company: Cendara University | Document: student_handbook | Section: Cendara University Student Handbook > Important Contacts > Course Registration and Withdrawal
+- Registration opens twice a year: May 10 for Fall, November 15 for Spring.
+- Add/Drop Period: First two weeks of the semester.
+- Withdrawal deadline: End of Week 10. W on transcript, no impact on GPA.
+- Late withdrawal requests require approval from the Dean of Students.
+--- [3] Company: Cendara University | Document: enrollment_process | Section: Cendara University Enrollment Procedures > Schedule Changes: Add/Drop, Withdrawal, and Modification Procedures > 2. Course Withdrawal
+- Withdrawing After Add/Drop:
+  - Withdrawals permitted until designated mid-semester deadline (specific dates in Calendar).
+  - Withdrawn courses appear as "W" on transcripts and may impact financial aid or athletic eligibility.
+--- [4] Company: Cendara University | Document: enrollment_process | Section: Cendara University Enrollment Procedures > Schedule Changes: Add/Drop, Withdrawal, and Modification Procedures > 1. Add/Drop Period
+· How to Add/Drop:
+- Log in to MyCendara and access "Enrollment Management."
+- Search and add available courses, or drop current ones directly from your schedule.
+- Changes are reflected instantly; always confirm your updated course list.
+--- [5] Company: Cendara University | Document: academic_calendar | Section: Cendara University Academic Calendar 2024–2025 > Fall Semester 2024
+- Date: July 15 - August 11, 2024 | Event: Online Course Registration
+- Date: August 19, 2024 | Event: Residence Halls Open
+- Date: August 22, 2024 | Event: New Student Orientation Begins
+- Date: August 26, 2024 | Event: First Day of Classes
+- Date: September 2, 2024 | Event: Last Day to Add/Drop Courses
+- Date: September 23, 2024 | Event: Census Date (Official Enrollment Confirmation)
+- Date: October 11 - 13, 2024 | Event: Midterm Break (No Classes)
+- Date: October 17, 2024 | Event: Midterm Grades Due
+- Date: November 4, 2024 | Event: Spring 2025 Registration Opens
+- Date: November 21, 2024 | Event: Last Day to Withdraw from a Course
+- Date: November 28 - 29, 2024 | Event: Thanksgiving Holiday (University Closed)
+- Date: December 6, 2024 | Event: Last Day of Classes
+- Date: December 9 - 13, 2024 | Event: Final Examinations
+- Date: December 13, 2024 | Event: End of Fall Semester / Residence Halls Close (5:00 PM)
+- Date: December 20, 2024 | Event: Final Grades Due (Faculty Submission Deadline)
+
+======================================================================
+QUESTION q0366: Why is maintaining academic integrity important at Cendara University?
+EXPECTED PASSAGES:
+  [P1] (file: student_handbook.md) Cendara University emphasizes academic integrity through strict policies against plagiarism and cheating; violations result in significant consequences such as failing grades or expulsion to uphold the university’s principles of respect and integrity.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Cendara University | Document: university_overview | Section: Cendara University Institutional Overview > Core Values
+Cendara University is guided by a set of foundational values that inform every decision, policy, and initiative across our academic and administrative landscape. Our core values are:
+· Integrity We uphold the highest standards of ethical conduct, transparency, and accountability in all university affairs.
+--- [2] Company: Cendara University | Document: diversity_and_inclusion | Section: Cendara University Diversity and Inclusion Statement > Commitment to Equity
+Cendara University is steadfast in its dedication to nurturing an academic community where equity, access, and belonging are woven into the fabric of campus life. Our commitment goes beyond compliance; it is an enduring pledge to champion fairness, confront barriers to opportunity, and assure that every community member is empowered to thrive.
+--- [3] Company: Cendara University | Document: diversity_and_inclusion | Section: Cendara University Diversity and Inclusion Statement > Commitment to Equity
+From its inception, Cendara University has viewed diversity as integral to academic excellence and institutional vitality. The adoption of the Inclusivity Pact in 1985 solidified our role as a leader among regional universities in fostering equity. The Pact mandates ongoing evaluation and action in the following areas:
+- Equitable recruitment, retention, and advancement of students, faculty, and staff from underrepresented groups.
+- Active identification and removal of institutional barriers.
+- Comprehensive support systems to enable personal and academic achievement for all.
+- Transparent and inclusive policy development that reflects a range of perspectives.
+--- [4] Company: Cendara University | Document: accreditation_status | Section: Cendara University Accreditation Status > 1. Regional Accreditation > Evaluation Comments (2022 Report)
+- "Cendara University demonstrates sustained excellence in academic rigor, faculty qualifications, and student-centered support. The Commission commends the university's commitment to continuous improvement and community engagement."
+--- [5] Company: Cendara University | Document: university_overview | Section: Founding History & Milestones > Looking Forward
+Cendara University continually adapts to serve current and future generations. With an alumni network over 46,000 strong and a vibrant, diverse student body, the university remains true to its founding spirit: inspiring minds and transforming lives through education.
+
+======================================================================
+QUESTION q0360: How can one participate in the Global Health Futures Lecture Series by CGS at Cendara University?
+EXPECTED PASSAGES:
+  [P1] (file: research_overview.md) 2024: Launch of the “Global Health Futures Lecture Series” by the Center for Global Studies (CGS), featuring Nobel laureate Dr. Maria Sosa. Participation details could involve checking Cendara's event announcements, registering through their platform, or contacting CGS.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Cendara University | Document: research_overview | Section: Cendara University Research Overview > Notable Recent Events
+- 2023: Inaugural Cendara Interdisciplinary Research Symposium attracted 400+ participants, including representatives from academia, industry, and government.
+- 2024: Launch of the "Global Health Futures Lecture Series" by CGS, featuring Nobel laureate Dr. Maria Sosa.
+- 2023: "Innovation in Action" Hackathon at CII-teams developed solutions addressing urban heat islands, accessible public transit, and disaster recovery communications.
+--- [2] Company: Cendara University | Document: dept_of_public_health | Section: Cendara University > B.Sc. in Public Health > Core Required Courses
+PH 110 - Global Health Perspectives Credits: 3 Prerequisites: None Description: Explores global trends in morbidity and mortality, the impact of globalization on health, and major international health organizations. Students will examine case studies from the Global South and North.
+--- [3] Company: Cendara University | Document: dept_of_public_health | Section: Cendara University > B.Sc. in Public Health > Concentration Courses > Community Health Concentration
+PH 499 - Senior Seminar in Public Health Credits: 3 Prerequisites: Senior standing, completion of core courses Description: Integrative course focusing on analysis and synthesis of public health knowledge. Students complete a significant project or research paper addressing an emerging public health issue.
+--- [4] Company: Cendara University | Document: dept_of_biology_catalog | Section: Cendara University > Graduate Courses (M.Sc./Ph.D. in Biology) > BIOL 698 — Graduate Seminar
+- Description: Weekly seminar series featuring guest speakers, student research presentations, and discussions of current literature in genetics, conservation, and cell biology.
+- Prerequisites: Graduate standing
+- Credit Hours: 1
+--- [5] Company: Cendara University | Document: student_exchange_program | Section: Cendara University Affiliations & Exchange Programs > 1. International University Partnerships > B. Academic Networks
+Cendara University is an active member of:
+- Global Education Connect (GEC): A network of 250+ universities fostering global teaching and learning innovation.
+- Consortium for Sustainability R&D: Focused on climate resilience and environmental sciences.
+- Intercollegiate Language Partners (ILP): Collaborative projects in translation, interpretation, and cross-cultural communication.
+
+======================================================================
+QUESTION q0361: Is there a dedicated research center for digital humanities at Cendara University?
+EXPECTED PASSAGES:
+  [P1] (file: research_overview.md) Santoro Digital Humanities Lab
+Founded: 2016 
+Director: Dr. Elliott Voss 
+Purpose: Integration of digital tools and computational analysis into humanities research. Highlights include projects like Mapping Lost Languages and Interactive Digital Oral Histories.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Cendara University | Document: research_overview | Section: Cendara University Research Overview > Major Research Centers > Santoro Digital Humanities Lab
+Founded: 2016 Director: Dr. Elliott Voss Purpose: Integration of digital tools and computational analysis into humanities research Highlights: - Mapping Lost Languages Project (funded by Mellon Foundation) - Interactive Digital Oral Histories initiative - Curation of Virtual Reality Literature Exhibits
+--- [2] Company: Cendara University | Document: dept_of_history_catalog | Section: Cendara University > Undergraduate Courses (B.A. in History) > HIST 320: Public History: Theory and Practice > Graduate Courses (M.A./Ph.D. in History)
+HIST 545: Digital History and Public Engagement Credit Hours: 3 Description: This course introduces digital tools for historical research and public presentation, including GIS mapping, digital exhibition design, and social media outreach. Students develop and present collaborative digital projects. Prerequisites: HIST 511
+--- [3] Company: Cendara University | Document: research_overview | Section: Cendara University Research Overview > Research Funding Sources > Private Foundations & Industry
+- Mellon Foundation: Digital humanities innovation ($1.8M)
+- Gardner Health Trust: Biomedical device research ($2.4M)
+- Lanton Pharmaceuticals, Inc.: Joint neuropharmacology research agreements ($3.2M)
+- EcoPower Solutions: Industry partnership for campus microgrid testbed ($1.1M)
+--- [4] Company: Cendara University | Document: research_overview | Section: Cendara University Research Overview > Notable Recent Events
+Cendara University's research enterprise is propelled by a culture of curiosity, diversity, and community-focused innovation. As it continues to expand its research footprint, the university remains steadfast in its goal: translating knowledge into real-world impact for the 21st century and beyond.
+--- [5] Company: Cendara University | Document: student_handbook | Section: Cendara University Student Handbook > Important Contacts > Technology Support
+- IT Help Desk: helpdesk@cendara.edu, (473) 555-0197
+- Services:
+  - Free campus Wi-Fi (use login: studentID@cendara.edu)
+  - Computer labs in Academic Complex and Library
+  - Software downloads (Microsoft 365, Matlab, Adobe Creative Suite)
+  - 24/7 emergency tech support
+
+======================================================================
+QUESTION q0374: Why does the course MECH 231 require PHYS 130 and MATH 121 as prerequisites?
+EXPECTED PASSAGES:
+  [P2] (file: dept_of_Mechanical_Catalog.md) Prerequisites such as PHYS 130 and MATH 121 are required for MECH 231 because understanding the principles of thermodynamics relies heavily on concepts like energy transformations and various mathematical calculations to model physical systems accurately, which are covered extensively in Physics I and Calculus II.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Cendara University | Document: dept_of_mechanical_catalog | Section: Cendara University > Undergraduate Courses (B.Eng.) > MECH 231: Thermodynamics I
+Credits: 4 Description: Introduces the first and second laws of thermodynamics, basic thermodynamic properties, simple systems, energy transformations, and entropy concepts. Prerequisites: PHYS 130 (General Physics I); MATH 121 (Calculus II)
+--- [2] Company: Cendara University | Document: dept_of_mechanical_catalog | Section: Cendara University > Undergraduate Courses (B.Eng.) > MECH 321: Mechanics of Materials > MECH 371: Dynamics of Machinery
+Credits: 3 Description: Kinematics and dynamics of machines including linkages, cams, gears, and balancing of rotating and reciprocating masses. Prerequisites: MECH 123 (Engineering Mechanics II)
+--- [3] Company: Cendara University | Document: dept_of_mechanical_catalog | Section: Cendara University > Undergraduate Courses (B.Eng.) > MECH 321: Mechanics of Materials
+MECH 331: Thermodynamics II Credits: 4 Description: Advanced concepts in thermodynamics, including cycles for power and refrigeration, mixtures, chemical reactions, and an introduction to heat transfer. Prerequisites: MECH 231 (Thermodynamics I)
+--- [4] Company: Cendara University | Document: dept_of_mechanical_catalog | Section: Cendara University > Undergraduate Courses (B.Eng.) > MECH 321: Mechanics of Materials > MECH 570: Mechanical Systems Control
+Credits: 3 Description: Dynamic modeling and control of mechanical systems using classical and modern methods. Includes simulation and analysis using MATLAB/Simulink. Prerequisites: MECH 371 (Dynamics of Machinery); recommended: EECS 305 (Control Systems)
+--- [5] Company: Cendara University | Document: dept_of_mechanical_catalog | Section: Cendara University > Undergraduate Courses (B.Eng.) > MECH 321: Mechanics of Materials
+Credits: 4 Description: Covers stress and strain analysis, axial loading, bending, shear, torsion, deflection, and stability of structural members. Laboratory component included. Prerequisites: MECH 123 (Engineering Mechanics II), MECH 201 (Materials Science)
