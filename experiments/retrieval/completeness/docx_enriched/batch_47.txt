@@ -1,0 +1,827 @@
+JUDGE BATCH 47: 22 questions
+
+QUESTION q0922: Do Indian citizens need a visa to enter Nepal?
+EXPECTED PASSAGES:
+  [P1] (file: Visa and Passport Requirements Asia.md) Indian citizens do not need a visa to enter Nepal. They must carry a valid passport or election ID.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: CloudWay-24 | Document: visa and passport requirements asia | Section: Visa and Passport Requirements for Destinations in Asia > Popular Asian Destinations: Visa Policy Overview > 7. Nepal
+- Visa-Free: For Indian citizens (no visa required, must carry valid passport/election ID)
+- Entry Points: Airports and designated land borders
+--- [2] Company: CloudWay-24 | Document: check your visa and passport requirements | Section: CloudWay 24: Visa and Passport Requirements Guide > Europe (Schengen Zone & Others)
+- Country: Schengen Zone | Passport Validity: 6 months | Visa Required (Indian Citizens): Yes, Schengen Visa | Notes: Covers most of Western/Central Europe
+- Country: France | Passport Validity: 6 months | Visa Required (Indian Citizens): Yes, Schengen Visa | Notes: 
+- Country: Germany | Passport Validity: 6 months | Visa Required (Indian Citizens): Yes, Schengen Visa | Notes: 
+- Country: Netherlands | Passport Validity: 6 months | Visa Required (Indian Citizens): Yes, Schengen Visa | Notes: 
+- Country: Spain | Passport Validity: 6 months | Visa Required (Indian Citizens): Yes, Schengen Visa | Notes: 
+- Country: Italy | Passport Validity: 6 months | Visa Required (Indian Citizens): Yes, Schengen Visa | Notes: 
+- Country: Switzerland | Passport Validity: 6 months | Visa Required (Indian Citizens): Yes, Schengen Visa | Notes: 
+- Country: Greece | Passport Validity: 6 months | Visa Required (Indian Citizens): Yes, Schengen Visa | Notes: 
+- Country: Austria | Passport Validity: 6 months | Visa Required (Indian Citizens): Yes, Schengen Visa | Notes: 
+- Country: Belgium | Passport Validity: 6 months | Visa Required (Indian Citizens): Yes, Schengen Visa | Notes: 
+- Country: Sweden | Passport Validity: 6 months | Visa Required (Indian Citizens): Yes, Schengen Visa | Notes: 
+- Country: Norway | Passport Validity: 6 months | Visa Required (Indian Citizens): Yes, Schengen Visa | Notes: 
+- Country: UK | Passport Validity: 6 months | Visa Required (Indian Citizens): Yes, UK Visa | Notes: Separate from Schengen
+- Country: Ireland | Passport Validity: 6 months | Visa Required (Indian Citizens): Yes, Ireland Visa | Notes: Separate from Schengen
+- Country: Russia | Passport Validity: 6 months | Visa Required (Indian Citizens): Yes, Russian Visa | Notes: Invitation letter needed for some purposes
+- Country: Turkey | Passport Validity: 6 months | Visa Required (Indian Citizens): Yes, e-Visa/Sticker Visa | Notes: e-Visa for tourism/business
+- Country: Ukraine | Passport Validity: 6 months | Visa Required (Indian Citizens): Yes, e-Visa/Sticker Visa | Notes: 
+--- [3] Company: CloudWay-24 | Document: check your visa and passport requirements | Section: CloudWay 24: Visa and Passport Requirements Guide > Middle East Countries
+- Country: UAE (Dubai) | Passport Validity: 6 months | Visa Required (Indian Citizens): Yes, eVisa/Sticker Visa | Notes: Pre-arranged visa, On-arrival for some categories
+- Country: Saudi Arabia | Passport Validity: 6 months | Visa Required (Indian Citizens): Yes, eVisa/Sticker Visa | Notes: eVisa for tourism, other purposes need prior visa
+- Country: Qatar | Passport Validity: 6 months | Visa Required (Indian Citizens): Yes, eVisa/Sticker Visa | Notes: On-arrival for Indians with valid US/UK/Schengen
+- Country: Oman | Passport Validity: 6 months | Visa Required (Indian Citizens): Yes, eVisa | Notes: On-arrival possible for select travelers
+- Country: Kuwait | Passport Validity: 6 months | Visa Required (Indian Citizens): Yes, eVisa | Notes: 
+- Country: Bahrain | Passport Validity: 6 months | Visa Required (Indian Citizens): Yes, eVisa/On-Arrival | Notes: 
+- Country: Israel | Passport Validity: 6 months | Visa Required (Indian Citizens): Yes, Sticker Visa | Notes: Apply in advance
+- Country: Jordan | Passport Validity: 6 months | Visa Required (Indian Citizens): Yes, Visa on Arrival (Indian tourists) | Notes: 
+- Country: Iran | Passport Validity: 6 months | Visa Required (Indian Citizens): Yes, Visa on Arrival (at some airports) | Notes: Recommend pre-arranged Visa
+--- [4] Company: CloudWay-24 | Document: visa and passport requirements asia | Section: Visa and Passport Requirements for Destinations in Asia > Popular Asian Destinations: Visa Policy Overview > 8. Bangladesh
+- Visa Required: Indian citizens need a visa; advance application required
+- Documents: Travel itinerary, invitation (as applicable), hotel booking
+--- [5] Company: CloudWay-24 | Document: visa and passport requirements asia | Section: Visa and Passport Requirements for Destinations in Asia > Popular Asian Destinations: Visa Policy Overview > 3. Japan
+- Visa Required: All Indian citizens must obtain a visa in advance from the Japanese embassy/consulate
+- Documents: Invitation letter/travel itinerary, bank statement, return ticket
+
+======================================================================
+QUESTION q0923: As of now, how long can Indian citizens stay visa-free in Hong Kong?
+EXPECTED PASSAGES:
+  [P1] (file: Visa and Passport Requirements Asia.md) Indian citizens can stay in Hong Kong visa-free for up to 14 days after completing mandatory pre-arrival online registration.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: CloudWay-24 | Document: visa and passport requirements asia | Section: Visa and Passport Requirements for Destinations in Asia > Popular Asian Destinations: Visa Policy Overview > 9. Hong Kong (SAR)
+- Pre-arrival Online Registration: Mandatory for Indian citizens (up to 14 days stay)
+- Visa Required: For stays longer than 14 days, work, or study
+--- [2] Company: CloudWay-24 | Document: visa and passport requirements asia | Section: Visa and Passport Requirements for Destinations in Asia > Popular Asian Destinations: Visa Policy Overview > 1. Singapore
+- Visa-Free: Indian citizens (up to 30 days for select categories, mostly require e-visa prior to travel)
+- E-Visa: Required for Indian passport holders (Apply before travel)
+- On Arrival: Not available
+- Documents: Proof of funds, return ticket, hotel booking
+--- [3] Company: CloudWay-24 | Document: check your visa and passport requirements | Section: CloudWay 24: Visa and Passport Requirements Guide > Europe (Schengen Zone & Others)
+- Country: Schengen Zone | Passport Validity: 6 months | Visa Required (Indian Citizens): Yes, Schengen Visa | Notes: Covers most of Western/Central Europe
+- Country: France | Passport Validity: 6 months | Visa Required (Indian Citizens): Yes, Schengen Visa | Notes: 
+- Country: Germany | Passport Validity: 6 months | Visa Required (Indian Citizens): Yes, Schengen Visa | Notes: 
+- Country: Netherlands | Passport Validity: 6 months | Visa Required (Indian Citizens): Yes, Schengen Visa | Notes: 
+- Country: Spain | Passport Validity: 6 months | Visa Required (Indian Citizens): Yes, Schengen Visa | Notes: 
+- Country: Italy | Passport Validity: 6 months | Visa Required (Indian Citizens): Yes, Schengen Visa | Notes: 
+- Country: Switzerland | Passport Validity: 6 months | Visa Required (Indian Citizens): Yes, Schengen Visa | Notes: 
+- Country: Greece | Passport Validity: 6 months | Visa Required (Indian Citizens): Yes, Schengen Visa | Notes: 
+- Country: Austria | Passport Validity: 6 months | Visa Required (Indian Citizens): Yes, Schengen Visa | Notes: 
+- Country: Belgium | Passport Validity: 6 months | Visa Required (Indian Citizens): Yes, Schengen Visa | Notes: 
+- Country: Sweden | Passport Validity: 6 months | Visa Required (Indian Citizens): Yes, Schengen Visa | Notes: 
+- Country: Norway | Passport Validity: 6 months | Visa Required (Indian Citizens): Yes, Schengen Visa | Notes: 
+- Country: UK | Passport Validity: 6 months | Visa Required (Indian Citizens): Yes, UK Visa | Notes: Separate from Schengen
+- Country: Ireland | Passport Validity: 6 months | Visa Required (Indian Citizens): Yes, Ireland Visa | Notes: Separate from Schengen
+- Country: Russia | Passport Validity: 6 months | Visa Required (Indian Citizens): Yes, Russian Visa | Notes: Invitation letter needed for some purposes
+- Country: Turkey | Passport Validity: 6 months | Visa Required (Indian Citizens): Yes, e-Visa/Sticker Visa | Notes: e-Visa for tourism/business
+- Country: Ukraine | Passport Validity: 6 months | Visa Required (Indian Citizens): Yes, e-Visa/Sticker Visa | Notes: 
+--- [4] Company: CloudWay-24 | Document: visa and passport requirements asia | Section: Visa and Passport Requirements for Destinations in Asia > Popular Asian Destinations: Visa Policy Overview > 2. Thailand
+- Visa-On-Arrival: For Indian citizens (up to 15 days, fee payable, limited entry points)
+- E-Visa: Option available
+- Requirements: Proof of accommodation, funds, return ticket
+--- [5] Company: CloudWay-24 | Document: visa and passport requirements asia | Section: Visa and Passport Requirements for Destinations in Asia > Popular Asian Destinations: Visa Policy Overview > 6. Indonesia (Bali/Jakarta)
+- Visa-on-arrival: Indian citizens eligible (USD fee, valid for 30 days, extendable)
+- E-Visa: Pre-application possible
+- Requirements: Return flight, hotel booking
+
+======================================================================
+QUESTION q0901: What are the differences between Velvera Buds Premium and Velvera Buds Deluxe in terms of controls?
+EXPECTED PASSAGES:
+  [P1] (file: audio_usage_guide.md) Velvera Buds Premium controls: Single tap for Play/Pause, triple tap to cycle ANC modes, tap and hold for customizable functions. 
+Velvera Buds Deluxe controls: Tap for Play/Pause, double tap (right) for volume up, double tap (left) for volume down, long press to switch ANC/Transparency/Normal mode.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Velvera Technologies | Document: velvera_audio | Section: Velvera Audio Series — Product Specification Document > Product Models & Detailed Specifications
+- Model: Velvera Buds | Type: True Wireless | Features: Active Noise Cancellation (ANC), Spatial Audio | Battery Life: Up to 24 hrs (case included) | Price (INR): ₹8,999 | Price (USD): $109
+- Model: Velvera Buds Deluxe | Type: True Wireless | Features: Advanced ANC, Wireless Charging, Touch Controls | Battery Life: Up to 30 hrs (case included) | Price (INR): ₹14,999 | Price (USD): $179
+- Model: Velvera Buds Premium | Type: True Wireless | Features: Adaptive ANC, Premium Audio Drivers, IPX5 Water Resistance | Battery Life: Up to 36 hrs (case included) | Price (INR): ₹19,999 | Price (USD): $239
+- Model: Velvera Headphones Deluxe | Type: Over-ear | Features: Studio-grade ANC, Hi-Res Audio, 40mm Drivers, Foldable Design | Battery Life: Up to 40 hrs | Price (INR): ₹24,999 | Price (USD): $299
+- Model: Velvera Headphones Premium | Type: Over-ear | Features: Planar Magnetic Drivers, Audiophile Tuning, Premium Comfort | Battery Life: Up to 50 hrs | Price (INR): ₹39,999 | Price (USD): $479
+--- [2] Company: Velvera Technologies | Document: audio_catalog | Section: Audio — Velvera Audio Series > Velvera Audio Models & Pricing
+- Model: Velvera Buds | Type: True Wireless | Features: ANC, Spatial Audio | Battery Life: 24hrs total | Price (INR): ₹8,999 | Price (USD): $109
+- Model: Velvera Buds Deluxe | Type: True Wireless | Features: Advanced ANC, Wireless Charging | Battery Life: 30hrs total | Price (INR): ₹14,999 | Price (USD): $179
+- Model: Velvera Buds Premium | Type: True Wireless | Features: Adaptive ANC, Premium Drivers | Battery Life: 36hrs total | Price (INR): ₹19,999 | Price (USD): $239
+- Model: Velvera Headphones Deluxe | Type: Over-ear | Features: Studio-grade ANC, Hi-Res Audio | Battery Life: 40hrs | Price (INR): ₹24,999 | Price (USD): $299
+- Model: Velvera Headphones Premium | Type: Over-ear | Features: Planar Magnetic, Audiophile | Battery Life: 50hrs | Price (INR): ₹39,999 | Price (USD): $479
+--- [3] Company: Velvera Technologies | Document: velvra_expanded_catalog | Section: Velvera Complete Product Catalog 2025 > Audio — Velvera Audio Series > Velvera Audio Models & Pricing
+- Model: Velvera Buds | Type: True Wireless | Features: ANC, Spatial Audio | Battery Life: 24hrs total | Price (INR): ₹8,999 | Price (USD): $109
+- Model: Velvera Buds Deluxe | Type: True Wireless | Features: Advanced ANC, Wireless Charging | Battery Life: 30hrs total | Price (INR): ₹14,999 | Price (USD): $179
+- Model: Velvera Buds Premium | Type: True Wireless | Features: Adaptive ANC, Premium Drivers | Battery Life: 36hrs total | Price (INR): ₹19,999 | Price (USD): $239
+- Model: Velvera Headphones Deluxe | Type: Over-ear | Features: Studio-grade ANC, Hi-Res Audio | Battery Life: 40hrs | Price (INR): ₹24,999 | Price (USD): $299
+- Model: Velvera Headphones Premium | Type: Over-ear | Features: Planar Magnetic, Audiophile | Battery Life: 50hrs | Price (INR): ₹39,999 | Price (USD): $479
+--- [4] Company: Velvera Technologies | Document: audio_usage_guide | Section: Velvera Audio Series — Usage Guide > Velvera Buds Premium
+Controls:
+- Single tap: Play/Pause
+- Triple tap: Cycle ANC modes
+- Tap and hold: Customizable function (set in Velvera Audio app)
+- Remove to auto-pause via sensor
+--- [5] Company: Velvera Technologies | Document: velvera_audio | Section: Velvera Audio Series — Product Specification Document > Product Models & Detailed Specifications > 2. Velvera Buds Deluxe
+- Type: True Wireless Earbuds
+- Key Features:
+  - Advanced ANC with Transparency Mode
+  - Wireless Qi Charging & USB-C Fast Charging
+  - Enhanced Touch Controls (Volume, Mode Switching)
+  - Comfortable Ergonomic Fit
+  - Bluetooth 5.3, Low-Latency Mode
+  - Voice Assistant Support (Google/Siri)
+- Battery Life: Up to 7 hours per charge, 30 hours total with case
+- Water Resistance: IPX5
+- Microphones: Triple-mic Array with Noise Suppression
+- Colors Available: Midnight Blue, Pearl White
+- Ear Tips: S/M/L (Memory Foam)
+- Price: ₹14,999 / $179
+
+======================================================================
+QUESTION q0929: How does the cabin baggage allowance differ between CloudLux and CloudSaver classes?
+EXPECTED PASSAGES:
+  [P1] (file: Baggage Allowance.md) CloudWay 24 offers generous and convenient baggage allowances tailored to each cabin class, ensuring a comfortable and seamless journey for all passengers.
+  [P2] (file: Baggage Allowance.md) | Class | Number of Bags | Max Weight (per bag) | Maximum Dimensions (L x W x H) |
+| -------------- | -------------- | -------------------- | ------------------------------- |
+| **CloudLux (First)** | 2 | 10 kg each | 55 x 40 x 23 cm |
+| **CloudSaver (Economy)** | 1 | 7 kg | 55 x 40 x 23 cm |
+  [P3] (file: Baggage Allowance.md) > *In addition, 1 small personal item (laptop bag/handbag) per passenger is permitted.*
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: CloudWay-24 | Document: special baggage policy | Section: CloudWay 24 Special Baggage Policy > 2. Class-wise Special Baggage Allowance
+- Cabin Class: CloudLux (First Class) | Free Special Baggage Allowance: 2 special items included | Additional Fees: Additional items: Standard excess baggage fee | Priority Handling: Yes
+- Cabin Class: CloudElite (Business Class) | Free Special Baggage Allowance: 1 special item included | Additional Fees: Additional items: Standard excess baggage fee | Priority Handling: Yes
+- Cabin Class: CloudComfort (Premium Economy) | Free Special Baggage Allowance: No free inclusion | Additional Fees: All items: Standard excess baggage fee | Priority Handling: No
+- Cabin Class: CloudSaver (Economy) | Free Special Baggage Allowance: No free inclusion | Additional Fees: All items: Standard excess baggage fee | Priority Handling: No
+Note: Size and weight limits apply. Items above permitted weight/size may attract oversize/overweight charges.
+--- [2] Company: CloudWay-24 | Document: baggage allowance | Section: CloudWay 24 Baggage Allowance Policy > Cabin Baggage Allowance
+- Class: CloudLux (First) | Number of Bags: 2 | Max Weight (per bag): 10 kg each | Maximum Dimensions (L x W x H): 55 x 40 x 23 cm
+- Class: CloudElite (Business) | Number of Bags: 2 | Max Weight (per bag): 8 kg each | Maximum Dimensions (L x W x H): 55 x 40 x 23 cm
+- Class: CloudComfort (Premium Economy) | Number of Bags: 1 | Max Weight (per bag): 8 kg | Maximum Dimensions (L x W x H): 55 x 40 x 23 cm
+- Class: CloudSaver (Economy) | Number of Bags: 1 | Max Weight (per bag): 7 kg | Maximum Dimensions (L x W x H): 55 x 40 x 23 cm
+In addition: 1 small personal item (laptop bag/handbag) per passenger is permitted.
+--- [3] Company: CloudWay-24 | Document: baggage allowance | Section: CloudWay 24 Baggage Allowance Policy > Checked Baggage Allowance
+- Class: CloudLux (First) | Number of Bags: 3 | Max Weight (per bag): 32 kg | Total Allowance: 96 kg
+- Class: CloudElite (Business) | Number of Bags: 2 | Max Weight (per bag): 32 kg | Total Allowance: 64 kg
+- Class: CloudComfort (Premium Economy) | Number of Bags: 2 | Max Weight (per bag): 23 kg | Total Allowance: 46 kg
+- Class: CloudSaver (Economy) | Number of Bags: 1 | Max Weight (per bag): 23 kg | Total Allowance: 23 kg
+Bags exceeding 158 cm (62 in) in total dimensions (L+W+H) or the permitted weight may incur excess baggage fees.
+--- [4] Company: CloudWay-24 | Document: boeing 787 dreamliner | Section: Boeing 787 Dreamliner – CloudWay 24 Fleet Overview > Cabin Class & Seating Configuration
+- Cabin Class: CloudLux | No. of Seats: 8 | Configuration: 1-2-1
+- Cabin Class: CloudElite | No. of Seats: 32 | Configuration: 1-2-1
+- Cabin Class: CloudComfort | No. of Seats: 40 | Configuration: 2-3-2
+- Cabin Class: CloudSaver | No. of Seats: 210 | Configuration: 3-3-3
+--- [5] Company: CloudWay-24 | Document: upgrade your seat | Section: Upgrade Your Seat with CloudWay 24 > Cabin Classes Available for Upgrade
+- CloudSaver (Economy) → CloudComfort (Premium Economy)
+- CloudComfort (Premium Economy) → CloudElite (Business Class)
+- CloudElite (Business Class) → CloudLux (First Class)
+
+======================================================================
+QUESTION q0926: What are the main features of the Airbus A380's First Class?
+EXPECTED PASSAGES:
+  [P1] (file: Airbus A380.md) First Class features fully flat suites with privacy doors, offering personal suites with lie-flat beds, direct aisle access, luxury amenity kits, designer bedding, personal wardrobe storage, a private minibar, in-seat power and USB charging, 32-40” HD entertainment screens, access to an onboard lounge/bar (on select airlines), and fine-dining menus served on demand.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: CloudWay-24 | Document: airbus a380 | Section: Airbus A380: Overview & Cabin Features > Cabin Features by Class > 1. First Class (CloudLux)
+- Seating: Fully flat suites with privacy doors (1-2-1 configuration)
+- Features:
+  - Personal suite with lie-flat bed
+  - Direct aisle access
+  - Luxury amenity kits & designer bedding
+  - Personal wardrobe storage
+  - Private minibar
+  - In-seat power and USB charging
+  - 32-40” HD inflight entertainment screens
+  - Access to onboard lounge/bar (select airlines)
+  - Fine-dining menus, served on demand
+--- [2] Company: CloudWay-24 | Document: airbus a380 | Section: Airbus A380: Overview & Cabin Features > Aircraft Overview: Airbus A380
+The Airbus A380 is the world’s largest passenger airliner, renowned for its double-deck, wide-body design, offering unmatched space, comfort, and quietness in long-haul travel. With its advanced aerodynamics and efficient engines, the A380 is a flagship for many leading airlines, optimizing both capacity and passenger experience.
+--- [3] Company: CloudWay-24 | Document: airbus a380 | Section: Airbus A380: Overview & Cabin Features > Seating Capacity
+- Total Seating: Typically 500–575 passengers (can be configured for up to 853 in all-economy layout)
+- Decks: Double-deck (Main and Upper)
+- Class Configuration (typical 4-class layout):
+  - First Class: 8–14 seats
+  - Business Class: 70–100 seats
+  - Premium Economy: 50–55 seats
+  - Economy Class: 350–450 seats
+--- [4] Company: CloudWay-24 | Document: airbus a380 | Section: Airbus A380: Overview & Cabin Features > Additional A380 Features
+- Spacious cabins with reduced noise levels
+- Mood lighting for reduced jetlag
+- Wide aisles and larger lavatories
+- Onboard bars/lounges for premium cabins (some airlines)
+- Advanced air filtration and humidity control
+- Wheelchair-accessible lavatories
+Note: Seating configuration and amenities may vary by airline.
+--- [5] Company: CloudWay-24 | Document: airbus a380 | Section: Airbus A380: Overview & Cabin Features > Cabin Features by Class > 3. Premium Economy (CloudComfort)
+- Seating: Wider seats, extra legroom (2-3-2 or 2-4-2)
+- Features:
+  - Up to 38” seat pitch, 19–20” width
+  - Deeper seat recline and adjustable footrests
+  - Enhanced meal service & welcome drinks
+  - 13–15” personal screens
+  - Dedicated cabin and lavatories
+  - Extra luggage allowance
+
+======================================================================
+QUESTION q0924: Why is travel insurance strongly recommended for Asian destinations?
+EXPECTED PASSAGES:
+  [P1] (file: Visa and Passport Requirements Asia.md) Travel insurance is strongly recommended for Asian destinations because it provides financial protection against potential risks like medical emergencies, trip cancellations, or loss of belongings. Some destinations even mandate insurance for entry.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: CloudWay-24 | Document: visa and passport requirements asia | Section: Visa and Passport Requirements for Destinations in Asia > General Guidelines
+- Passport Validity:
+  - Most Asian countries require a passport with at least 6 months’ validity from the date of entry.
+- Blank Pages:
+  - At least 2 blank pages are usually recommended for entry/exit stamps and visas.
+- Return/Onward Ticket:
+  - Proof of onward or return travel is often required.
+- Travel Insurance:
+  - Strongly recommended; mandatory for some destinations.
+--- [2] Company: CloudWay-24 | Document: mumbai inbound & outbound flights | Section: CloudWay 24: Mumbai to China & Australia Flight Schedule > Outbound Flights: Departing from Mumbai
+- Destination City: Beijing (PEK) | Country: China | Flight Number: CW2401 | Departure Time (Mumbai): 00:30 | Arrival Time (Local): 08:35 | Aircraft Type: Boeing 787 Dreamliner | Travel Time: 6h 35m
+- Destination City: Shanghai (PVG) | Country: China | Flight Number: CW2403 | Departure Time (Mumbai): 13:45 | Arrival Time (Local): 22:10 | Aircraft Type: Airbus A350 | Travel Time: 6h 55m
+- Destination City: Guangzhou (CAN) | Country: China | Flight Number: CW2405 | Departure Time (Mumbai): 21:00 | Arrival Time (Local): 04:30 (+1) | Aircraft Type: Boeing 787 Dreamliner | Travel Time: 6h 00m
+- Destination City: Shenzhen (SZX) | Country: China | Flight Number: CW2407 | Departure Time (Mumbai): 11:25 | Arrival Time (Local): 19:25 | Aircraft Type: Airbus A350 | Travel Time: 5h 30m
+- Destination City: Chengdu (CTU) | Country: China | Flight Number: CW2409 | Departure Time (Mumbai): 16:40 | Arrival Time (Local): 23:45 | Aircraft Type: Boeing 787 Dreamliner | Travel Time: 5h 35m
+- Destination City: Sydney (SYD) | Country: Australia | Flight Number: CW2411 | Departure Time (Mumbai): 19:30 | Arrival Time (Local): 12:00 (+1) | Aircraft Type: Airbus A380 | Travel Time: 11h 00m
+- Destination City: Melbourne (MEL) | Country: Australia | Flight Number: CW2413 | Departure Time (Mumbai): 21:55 | Arrival Time (Local): 14:05 (+1) | Aircraft Type: Boeing 787 Dreamliner | Travel Time: 11h 40m
+- Destination City: Brisbane (BNE) | Country: Australia | Flight Number: CW2415 | Departure Time (Mumbai): 00:20 | Arrival Time (Local): 16:15 (+1) | Aircraft Type: Airbus A350 | Travel Time: 11h 25m
+- Destination City: Perth (PER) | Country: Australia | Flight Number: CW2417 | Departure Time (Mumbai): 09:00 | Arrival Time (Local): 17:30 | Aircraft Type: Boeing 787 Dreamliner | Travel Time: 7h 00m
+- Destination City: Adelaide (ADL) | Country: Australia | Flight Number: CW2419 | Departure Time (Mumbai): 23:50 | Arrival Time (Local): 16:10 (+1) | Aircraft Type: Airbus A350 | Travel Time: 10h 50m
+--- [3] Company: CloudWay-24 | Document: visa and passport requirements asia | Section: Visa and Passport Requirements for Destinations in Asia > Popular Asian Destinations: Visa Policy Overview > 4. Malaysia
+- E-Visa: Available for Indian tourists (Apply online prior to travel, valid for 30 days)
+- Visa-On-Arrival: Possible when arriving from Singapore, Thailand, Indonesia, or Brunei (conditions apply)
+- Requirements: Proof of funds, return/onward ticket, hotel booking
+--- [4] Company: CloudWay-24 | Document: mumbai inbound & outbound flights | Section: CloudWay 24: Mumbai to China & Australia Flight Schedule > Inbound Flights: Arriving to Mumbai
+- Origin City: Beijing (PEK) | Country: China | Flight Number: CW2402 | Departure Time (Local): 10:30 | Arrival Time (Mumbai): 15:15 | Aircraft Type: Boeing 787 Dreamliner | Travel Time: 6h 15m
+- Origin City: Shanghai (PVG) | Country: China | Flight Number: CW2404 | Departure Time (Local): 23:10 | Arrival Time (Mumbai): 04:55 (+1) | Aircraft Type: Airbus A350 | Travel Time: 6h 15m
+- Origin City: Guangzhou (CAN) | Country: China | Flight Number: CW2406 | Departure Time (Local): 08:00 | Arrival Time (Mumbai): 12:30 | Aircraft Type: Boeing 787 Dreamliner | Travel Time: 5h 00m
+- Origin City: Shenzhen (SZX) | Country: China | Flight Number: CW2408 | Departure Time (Local): 21:45 | Arrival Time (Mumbai): 02:10 (+1) | Aircraft Type: Airbus A350 | Travel Time: 5h 55m
+- Origin City: Chengdu (CTU) | Country: China | Flight Number: CW2410 | Departure Time (Local): 13:15 | Arrival Time (Mumbai): 17:10 | Aircraft Type: Boeing 787 Dreamliner | Travel Time: 5h 25m
+- Origin City: Sydney (SYD) | Country: Australia | Flight Number: CW2412 | Departure Time (Local): 13:50 | Arrival Time (Mumbai): 19:45 | Aircraft Type: Airbus A380 | Travel Time: 10h 25m
+- Origin City: Melbourne (MEL) | Country: Australia | Flight Number: CW2414 | Departure Time (Local): 16:30 | Arrival Time (Mumbai): 22:20 | Aircraft Type: Boeing 787 Dreamliner | Travel Time: 10h 20m
+- Origin City: Brisbane (BNE) | Country: Australia | Flight Number: CW2416 | Departure Time (Local): 19:15 | Arrival Time (Mumbai): 00:35 (+1) | Aircraft Type: Airbus A350 | Travel Time: 10h 50m
+- Origin City: Perth (PER) | Country: Australia | Flight Number: CW2418 | Departure Time (Local): 19:00 | Arrival Time (Mumbai): 00:10 (+1) | Aircraft Type: Boeing 787 Dreamliner | Travel Time: 7h 40m
+- Origin City: Adelaide (ADL) | Country: Australia | Flight Number: CW2420 | Departure Time (Local): 17:25 | Arrival Time (Mumbai): 22:50 | Aircraft Type: Airbus A350 | Travel Time: 8h 55m
+Note: Flight numbers, timings, and travel durations are for illustrative purposes only and do not reflect actual schedules. Time differences have been reflected where applicable (+1 = next day arrival).
+--- [5] Company: CloudWay-24 | Document: check your visa and passport requirements | Section: CloudWay 24: Visa and Passport Requirements Guide > Europe (Schengen Zone & Others)
+- Country: Schengen Zone | Passport Validity: 6 months | Visa Required (Indian Citizens): Yes, Schengen Visa | Notes: Covers most of Western/Central Europe
+- Country: France | Passport Validity: 6 months | Visa Required (Indian Citizens): Yes, Schengen Visa | Notes: 
+- Country: Germany | Passport Validity: 6 months | Visa Required (Indian Citizens): Yes, Schengen Visa | Notes: 
+- Country: Netherlands | Passport Validity: 6 months | Visa Required (Indian Citizens): Yes, Schengen Visa | Notes: 
+- Country: Spain | Passport Validity: 6 months | Visa Required (Indian Citizens): Yes, Schengen Visa | Notes: 
+- Country: Italy | Passport Validity: 6 months | Visa Required (Indian Citizens): Yes, Schengen Visa | Notes: 
+- Country: Switzerland | Passport Validity: 6 months | Visa Required (Indian Citizens): Yes, Schengen Visa | Notes: 
+- Country: Greece | Passport Validity: 6 months | Visa Required (Indian Citizens): Yes, Schengen Visa | Notes: 
+- Country: Austria | Passport Validity: 6 months | Visa Required (Indian Citizens): Yes, Schengen Visa | Notes: 
+- Country: Belgium | Passport Validity: 6 months | Visa Required (Indian Citizens): Yes, Schengen Visa | Notes: 
+- Country: Sweden | Passport Validity: 6 months | Visa Required (Indian Citizens): Yes, Schengen Visa | Notes: 
+- Country: Norway | Passport Validity: 6 months | Visa Required (Indian Citizens): Yes, Schengen Visa | Notes: 
+- Country: UK | Passport Validity: 6 months | Visa Required (Indian Citizens): Yes, UK Visa | Notes: Separate from Schengen
+- Country: Ireland | Passport Validity: 6 months | Visa Required (Indian Citizens): Yes, Ireland Visa | Notes: Separate from Schengen
+- Country: Russia | Passport Validity: 6 months | Visa Required (Indian Citizens): Yes, Russian Visa | Notes: Invitation letter needed for some purposes
+- Country: Turkey | Passport Validity: 6 months | Visa Required (Indian Citizens): Yes, e-Visa/Sticker Visa | Notes: e-Visa for tourism/business
+- Country: Ukraine | Passport Validity: 6 months | Visa Required (Indian Citizens): Yes, e-Visa/Sticker Visa | Notes: 
+
+======================================================================
+QUESTION q0928: Why might airlines choose to use the Airbus A380 for long-haul routes?
+EXPECTED PASSAGES:
+  [P1] (file: Airbus A380.md) The Airbus A380 offers a wide-body design, optimizing both capacity and passenger experience with its advanced aerodynamics and efficient engines. Its spacious cabins, reduced noise levels, mood lighting, wide aisles, larger lavatories, and additional features like onboard bars/lounges make it ideal for enhancing long-haul travel comfort.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: CloudWay-24 | Document: airbus a380 | Section: Airbus A380: Overview & Cabin Features > Aircraft Overview: Airbus A380
+The Airbus A380 is the world’s largest passenger airliner, renowned for its double-deck, wide-body design, offering unmatched space, comfort, and quietness in long-haul travel. With its advanced aerodynamics and efficient engines, the A380 is a flagship for many leading airlines, optimizing both capacity and passenger experience.
+--- [2] Company: CloudWay-24 | Document: airbus a380 | Section: Airbus A380: Overview & Cabin Features > Additional A380 Features
+- Spacious cabins with reduced noise levels
+- Mood lighting for reduced jetlag
+- Wide aisles and larger lavatories
+- Onboard bars/lounges for premium cabins (some airlines)
+- Advanced air filtration and humidity control
+- Wheelchair-accessible lavatories
+Note: Seating configuration and amenities may vary by airline.
+--- [3] Company: CloudWay-24 | Document: airbus a350 | Section: Airbus A350 – CloudWay 24 Fleet Overview > Aircraft Overview
+The Airbus A350 is a next-generation, long-haul wide-body aircraft known for its advanced aerodynamics, fuel efficiency, and passenger comfort. Operated by CloudWay 24 on major intercontinental routes, the A350 delivers a premium flying experience across all cabin classes.
+--- [4] Company: CloudWay-24 | Document: careers at cloudway 24 | Section: CloudWay 24 Careers: Administration Department > Current Openings: Flight Operations > 4. Captain & Above
+- Working Hours: Variable, scheduled as per flight operations; includes command on ultra-long-haul flights.
+- Location: Mumbai, Delhi, Bengaluru (assigned base)
+- Educational Qualifications:
+  - Valid ATPL with PIC rating on Boeing 787 / Airbus A350 / A380
+  - Total flying experience: 5000+ hours (2000+ hours as PIC on type)
+  - Valid DGCA/ ICAO Medical Category 1
+- Package: INR 1.1 - 1.5 crores per annum + performance incentives, travel perks & leadership benefits
+- Roles & Responsibilities:
+  - Command and supervise international flights ensuring utmost safety.
+  - Decision making in all operational aspects, including emergencies.
+  - Ensure compliance with all regulatory and company standards.
+  - Lead and mentor cockpit and cabin crew.
+  - Represent CloudWay 24 in audits and regulatory checks.
+--- [5] Company: CloudWay-24 | Document: mumbai inbound & outbound flights | Section: CloudWay 24: Mumbai–USA Flight Schedule > Outbound Flights: Mumbai to USA
+- Flight No.: CW241 | Destination City: New York (JFK) | Departure (BOM): 01:10 | Arrival (Local): 07:30 | Aircraft Type: Boeing 787-9 | Travel Time: 15h 50m
+- Flight No.: CW243 | Destination City: Chicago (ORD) | Departure (BOM): 02:40 | Arrival (Local): 09:20 | Aircraft Type: Airbus A350-900 | Travel Time: 16h 10m
+- Flight No.: CW245 | Destination City: San Francisco (SFO) | Departure (BOM): 00:25 | Arrival (Local): 06:25 | Aircraft Type: Airbus A350-1000 | Travel Time: 16h 30m
+- Flight No.: CW247 | Destination City: Los Angeles (LAX) | Departure (BOM): 23:50 | Arrival (Local): 05:20 | Aircraft Type: Boeing 787-10 | Travel Time: 16h 00m
+- Flight No.: CW249 | Destination City: Dallas (DFW) | Departure (BOM): 03:15 | Arrival (Local): 09:35 | Aircraft Type: Airbus A380 | Travel Time: 16h 50m
+- Flight No.: CW251 | Destination City: Washington D.C. (IAD) | Departure (BOM): 01:55 | Arrival (Local): 08:10 | Aircraft Type: Boeing 787-9 | Travel Time: 15h 45m
+- Flight No.: CW253 | Destination City: Boston (BOS) | Departure (BOM): 00:40 | Arrival (Local): 06:55 | Aircraft Type: Airbus A350-900 | Travel Time: 15h 45m
+- Flight No.: CW255 | Destination City: Seattle (SEA) | Departure (BOM): 04:25 | Arrival (Local): 07:55 | Aircraft Type: Boeing 787-10 | Travel Time: 16h 00m
+- Flight No.: CW257 | Destination City: Houston (IAH) | Departure (BOM): 02:10 | Arrival (Local): 09:10 | Aircraft Type: Airbus A350-1000 | Travel Time: 16h 30m
+- Flight No.: CW259 | Destination City: Miami (MIA) | Departure (BOM): 22:20 | Arrival (Local): 04:40 | Aircraft Type: Boeing 787-9 | Travel Time: 17h 50m
+
+======================================================================
+QUESTION q0939: Can I web check-in for CloudWay 24 if I need special assistance?
+EXPECTED PASSAGES:
+  [P1] (file: Web Check-In Guide.md) Web check-in may not be available for passengers needing special assistance, such as those requiring medical support or minors traveling alone.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: CloudWay-24 | Document: web check-in guide | Section: Web Check-In Guide – CloudWay 24 > Important Notes
+- Web check-in may not be available for:
+  - Passengers needing special assistance (medical, minors traveling alone, etc.)
+  - Certain international flights due to security regulations
+- Valid photo identification is mandatory at the airport, along with your boarding pass.
+- If you have upgraded or changed your booking after check-in, re-issue your boarding pass.
+--- [2] Company: CloudWay-24 | Document: special assistance | Section: Special Assistance at CloudWay 24 > How to Request Special Assistance
+You can request special assistance: - During the booking process on CloudWay24.com or the CloudWay24 mobile app
+- By contacting our Customer Service Team via email or phone
+- At the airport check-in counter prior to your flight
+Note: For the best experience, please inform us at least 48 hours before departure.
+--- [3] Company: CloudWay-24 | Document: web check-in guide | Section: Web Check-In Guide – CloudWay 24 > How to Web Check-In with CloudWay 24 > Step 5: Add Extras (Optional)
+- Indicate meal preferences
+- Add or update frequent flyer details
+- Request special assistance
+--- [4] Company: CloudWay-24 | Document: special assistance | Section: Special Assistance at CloudWay 24
+CloudWay 24 is committed to making air travel accessible, comfortable, and convenient for every passenger. If you require any kind of special assistance for your journey, our dedicated team is here to help at every step – from booking your ticket to arriving at your final destination.
+--- [5] Company: CloudWay-24 | Document: web check-in guide | Section: Web Check-In Guide – CloudWay 24 > What is Web Check-In?
+Web check-in allows you to check-in for your CloudWay 24 flight online via the website or mobile app before arriving at the airport. You can:
+- Select/modify your seat
+- Download/print your boarding pass
+- Add frequent flyer details
+- Save time and avoid airport queues
+
+======================================================================
+QUESTION q0935: How does CloudWay 24's baggage tracking process differ from other airlines?
+EXPECTED PASSAGES:
+  [P1] (file: Delayed Baggage.md) You can track your baggage using the tracking reference number given on your Property Irregularity Report (PIR). Visit CloudWay24.com/baggage-tracking or track via the CloudWay24 app. Other airlines may have varying procedures.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: CloudWay-24 | Document: boarding process | Section: Boarding Process with CloudWay 24 > 2. Baggage Drop
+- Proceed to the designated baggage drop counter for your class:
+  - CloudLux / CloudElite: Dedicated Priority Counters
+  - CloudComfort / CloudSaver: Standard Counters
+- Ensure all bags abide by CloudWay 24’s baggage policy (refer to ticket for details).
+--- [2] Company: CloudWay-24 | Document: special baggage policy | Section: CloudWay 24 Special Baggage Policy
+CloudWay 24 offers customized handling and allowances for special baggage items across all travel classes. Passengers are encouraged to review class-wise entitlements and guidelines for items such as sports equipment, musical instruments, hunting/sport rifles, and ammunition.
+--- [3] Company: CloudWay-24 | Document: delayed baggage | Section: Delayed Baggage – CloudWay 24 > What To Do If Your Bag Is Delayed
+1. Report Immediately
+  - Upon arrival, proceed to the CloudWay 24 Baggage Services Desk in the arrivals area before exiting the airport.
+  - Provide your baggage claim tag and boarding pass.
+2. File a Report
+  - Fill out the Property Irregularity Report (PIR) with our baggage staff.
+  - Note your local contact details and delivery address.
+3. Track Your Baggage
+  - Use the tracking reference number given on your PIR.
+  - Visit CloudWay24.com/baggage-tracking (https://CloudWay24.com/baggage-tracking) or track via the CloudWay24 app.
+--- [4] Company: CloudWay-24 | Document: delayed baggage | Section: Delayed Baggage – CloudWay 24
+Traveling with CloudWay 24 should always be seamless, but in rare cases, your checked baggage may be delayed. Here’s what you need to know and how we support you through the process.
+--- [5] Company: CloudWay-24 | Document: baggage allowance | Section: CloudWay 24 Baggage Allowance Policy
+CloudWay 24 offers generous and convenient baggage allowances tailored to each cabin class, ensuring a comfortable and seamless journey for all passengers.
+
+======================================================================
+QUESTION q0933: How do I report a delayed bag with CloudWay 24?
+EXPECTED PASSAGES:
+  [P1] (file: Delayed Baggage.md) Upon arrival, proceed to the CloudWay 24 Baggage Services Desk in the arrivals area before exiting the airport. Provide your baggage claim tag and boarding pass, and fill out the Property Irregularity Report (PIR) with the baggage staff.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: CloudWay-24 | Document: delayed baggage | Section: Delayed Baggage – CloudWay 24 > What To Do If Your Bag Is Delayed
+1. Report Immediately
+  - Upon arrival, proceed to the CloudWay 24 Baggage Services Desk in the arrivals area before exiting the airport.
+  - Provide your baggage claim tag and boarding pass.
+2. File a Report
+  - Fill out the Property Irregularity Report (PIR) with our baggage staff.
+  - Note your local contact details and delivery address.
+3. Track Your Baggage
+  - Use the tracking reference number given on your PIR.
+  - Visit CloudWay24.com/baggage-tracking (https://CloudWay24.com/baggage-tracking) or track via the CloudWay24 app.
+--- [2] Company: CloudWay-24 | Document: damaged baggage policy | Section: Damaged Baggage Policy – CloudWay 24 > Reporting Damaged Baggage > At the Airport
+1. Report immediately to the CloudWay 24 Baggage Service Desk before leaving the arrival hall.
+2. Fill out the Damaged Baggage Claim Form with our representative.
+3. Provide your boarding pass, bag tags, and a valid photo ID.
+--- [3] Company: CloudWay-24 | Document: damaged baggage policy | Section: Damaged Baggage Policy – CloudWay 24 > Contact & Support
+- Baggage Desk at any CloudWay 24 arrival hall
+- Customer Support:
+  - Email: baggagesupport@cloudway24.com
+  - Website: CloudWay24.com/support (https://cloudway24.com/support)
+  - App: Use “Manage My Flight” > “Report Baggage Issue”
+--- [4] Company: CloudWay-24 | Document: delayed baggage | Section: Delayed Baggage – CloudWay 24 > Compensation & Claims
+- If your bag is not located within 21 days, it may be treated as lost and compensation claims can be initiated as per our policy and international regulations (e.g., Montreal Convention).
+- Submit claims on our website or through customer service.
+--- [5] Company: CloudWay-24 | Document: damaged baggage policy | Section: Damaged Baggage Policy – CloudWay 24 > Reporting Damaged Baggage > After Leaving the Airport
+- If you notice the damage after leaving, report it in writing within 7 days of receiving your baggage.
+- Email: baggagesupport@cloudway24.com
+- Include: Photos of the damage, baggage tag, travel details, and contact information.
+
+======================================================================
+QUESTION q0936: Why is it important to keep baggage tags and boarding passes with CloudWay 24?
+EXPECTED PASSAGES:
+  [P1] (file: Delayed Baggage.md) Keeping your baggage tags and boarding passes ensures you can report any issues with your luggage accurately and facilitates the tracking and retrieval process in case of delays.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: CloudWay-24 | Document: delayed baggage | Section: Delayed Baggage – CloudWay 24 > Important Tips
+- Always label your checked bags with your name and contact details.
+- Keep your baggage tags and boarding passes until you collect your luggage.
+- Pack essential medication and valuables in your carry-on.
+--- [2] Company: CloudWay-24 | Document: damaged baggage policy | Section: Damaged Baggage Policy – CloudWay 24 > Helpful Tips
+- Keep your bag tags and receipts until the end of your journey.
+- Inspect your baggage immediately upon collection.
+- Use name labels on your baggage.
+--- [3] Company: CloudWay-24 | Document: baggage allowance | Section: CloudWay 24 Baggage Allowance Policy
+CloudWay 24 offers generous and convenient baggage allowances tailored to each cabin class, ensuring a comfortable and seamless journey for all passengers.
+--- [4] Company: CloudWay-24 | Document: cloudway 24 - passenger rights | Section: CloudWay 24 – Passenger Rights > Need Assistance?
+CloudWay 24 is dedicated to upholding your rights and ensuring a seamless, fair, and enjoyable travel experience.
+--- [5] Company: CloudWay-24 | Document: boarding process | Section: Boarding Process with CloudWay 24
+CloudWay 24 is committed to delivering a smooth and efficient boarding experience for all passengers. Below is an outline of the standard boarding process, from check-in to takeoff.
+
+======================================================================
+QUESTION q0927: What are the cabin features available in the Airbus A380's Economy Class?
+EXPECTED PASSAGES:
+  [P1] (file: Airbus A380.md) In Economy Class, seating is configured with a pitch of 31–33” and a width of 18–18.5”. The class includes adjustable headrests, personal 10–13” HD screens, hundreds of movies, music, games, complimentary meals and beverages, family and bassinet seating options, and power outlets on select fleets.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: CloudWay-24 | Document: airbus a380 | Section: Airbus A380: Overview & Cabin Features > Cabin Features by Class > 4. Economy Class (CloudSaver)
+- Seating: Standard seats (3-4-3 on main deck; 2-4-2 on upper deck, select rows)
+- Features:
+  - Seat pitch: 31–33”, width: 18–18.5”
+  - Adjustable headrests
+  - Personal 10–13” HD screens
+  - Hundreds of movies, music, games
+  - Complimentary meals and beverages
+  - Family and bassinet seating options
+  - Power outlets on select fleets
+--- [2] Company: CloudWay-24 | Document: airbus a380 | Section: Airbus A380: Overview & Cabin Features > Cabin Features by Class > 3. Premium Economy (CloudComfort)
+- Seating: Wider seats, extra legroom (2-3-2 or 2-4-2)
+- Features:
+  - Up to 38” seat pitch, 19–20” width
+  - Deeper seat recline and adjustable footrests
+  - Enhanced meal service & welcome drinks
+  - 13–15” personal screens
+  - Dedicated cabin and lavatories
+  - Extra luggage allowance
+--- [3] Company: CloudWay-24 | Document: airbus a380 | Section: Airbus A380: Overview & Cabin Features > Cabin Features by Class > 1. First Class (CloudLux)
+- Seating: Fully flat suites with privacy doors (1-2-1 configuration)
+- Features:
+  - Personal suite with lie-flat bed
+  - Direct aisle access
+  - Luxury amenity kits & designer bedding
+  - Personal wardrobe storage
+  - Private minibar
+  - In-seat power and USB charging
+  - 32-40” HD inflight entertainment screens
+  - Access to onboard lounge/bar (select airlines)
+  - Fine-dining menus, served on demand
+--- [4] Company: CloudWay-24 | Document: airbus a380 | Section: Airbus A380: Overview & Cabin Features > Seating Capacity
+- Total Seating: Typically 500–575 passengers (can be configured for up to 853 in all-economy layout)
+- Decks: Double-deck (Main and Upper)
+- Class Configuration (typical 4-class layout):
+  - First Class: 8–14 seats
+  - Business Class: 70–100 seats
+  - Premium Economy: 50–55 seats
+  - Economy Class: 350–450 seats
+--- [5] Company: CloudWay-24 | Document: airbus a380 | Section: Airbus A380: Overview & Cabin Features > Additional A380 Features
+- Spacious cabins with reduced noise levels
+- Mood lighting for reduced jetlag
+- Wide aisles and larger lavatories
+- Onboard bars/lounges for premium cabins (some airlines)
+- Advanced air filtration and humidity control
+- Wheelchair-accessible lavatories
+Note: Seating configuration and amenities may vary by airline.
+
+======================================================================
+QUESTION q0921: How can an Indian citizen apply for a visa to Japan?
+EXPECTED PASSAGES:
+  [P1] (file: Visa and Passport Requirements Asia.md) All Indian citizens must obtain a visa in advance from the Japanese embassy or consulate. Required documents include an invitation letter or travel itinerary, a bank statement, and a return ticket.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: CloudWay-24 | Document: visa and passport requirements asia | Section: Visa and Passport Requirements for Destinations in Asia > Popular Asian Destinations: Visa Policy Overview > 3. Japan
+- Visa Required: All Indian citizens must obtain a visa in advance from the Japanese embassy/consulate
+- Documents: Invitation letter/travel itinerary, bank statement, return ticket
+--- [2] Company: CloudWay-24 | Document: check your visa and passport requirements | Section: CloudWay 24: Visa and Passport Requirements Guide > Europe (Schengen Zone & Others)
+- Country: Schengen Zone | Passport Validity: 6 months | Visa Required (Indian Citizens): Yes, Schengen Visa | Notes: Covers most of Western/Central Europe
+- Country: France | Passport Validity: 6 months | Visa Required (Indian Citizens): Yes, Schengen Visa | Notes: 
+- Country: Germany | Passport Validity: 6 months | Visa Required (Indian Citizens): Yes, Schengen Visa | Notes: 
+- Country: Netherlands | Passport Validity: 6 months | Visa Required (Indian Citizens): Yes, Schengen Visa | Notes: 
+- Country: Spain | Passport Validity: 6 months | Visa Required (Indian Citizens): Yes, Schengen Visa | Notes: 
+- Country: Italy | Passport Validity: 6 months | Visa Required (Indian Citizens): Yes, Schengen Visa | Notes: 
+- Country: Switzerland | Passport Validity: 6 months | Visa Required (Indian Citizens): Yes, Schengen Visa | Notes: 
+- Country: Greece | Passport Validity: 6 months | Visa Required (Indian Citizens): Yes, Schengen Visa | Notes: 
+- Country: Austria | Passport Validity: 6 months | Visa Required (Indian Citizens): Yes, Schengen Visa | Notes: 
+- Country: Belgium | Passport Validity: 6 months | Visa Required (Indian Citizens): Yes, Schengen Visa | Notes: 
+- Country: Sweden | Passport Validity: 6 months | Visa Required (Indian Citizens): Yes, Schengen Visa | Notes: 
+- Country: Norway | Passport Validity: 6 months | Visa Required (Indian Citizens): Yes, Schengen Visa | Notes: 
+- Country: UK | Passport Validity: 6 months | Visa Required (Indian Citizens): Yes, UK Visa | Notes: Separate from Schengen
+- Country: Ireland | Passport Validity: 6 months | Visa Required (Indian Citizens): Yes, Ireland Visa | Notes: Separate from Schengen
+- Country: Russia | Passport Validity: 6 months | Visa Required (Indian Citizens): Yes, Russian Visa | Notes: Invitation letter needed for some purposes
+- Country: Turkey | Passport Validity: 6 months | Visa Required (Indian Citizens): Yes, e-Visa/Sticker Visa | Notes: e-Visa for tourism/business
+- Country: Ukraine | Passport Validity: 6 months | Visa Required (Indian Citizens): Yes, e-Visa/Sticker Visa | Notes: 
+--- [3] Company: CloudWay-24 | Document: visa and passport requirements asia | Section: Visa and Passport Requirements for Destinations in Asia > Popular Asian Destinations: Visa Policy Overview > 6. Indonesia (Bali/Jakarta)
+- Visa-on-arrival: Indian citizens eligible (USD fee, valid for 30 days, extendable)
+- E-Visa: Pre-application possible
+- Requirements: Return flight, hotel booking
+--- [4] Company: CloudWay-24 | Document: visa and passport requirements asia | Section: Visa and Passport Requirements for Destinations in Asia > Popular Asian Destinations: Visa Policy Overview > 1. Singapore
+- Visa-Free: Indian citizens (up to 30 days for select categories, mostly require e-visa prior to travel)
+- E-Visa: Required for Indian passport holders (Apply before travel)
+- On Arrival: Not available
+- Documents: Proof of funds, return ticket, hotel booking
+--- [5] Company: CloudWay-24 | Document: visa and passport requirements asia | Section: Visa and Passport Requirements for Destinations in Asia > Popular Asian Destinations: Visa Policy Overview > 9. Hong Kong (SAR)
+- Pre-arrival Online Registration: Mandatory for Indian citizens (up to 14 days stay)
+- Visa Required: For stays longer than 14 days, work, or study
+
+======================================================================
+QUESTION q0940: Why is it beneficial to use web check-in for CloudWay 24?
+EXPECTED PASSAGES:
+  [P1] (file: Web Check-In Guide.md) Web check-in for CloudWay 24 allows you to select or modify your seat, download your boarding pass, and add frequent flyer details. It saves time and helps you avoid airport queues by allowing you to complete check-in from home.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: CloudWay-24 | Document: web check-in guide | Section: Web Check-In Guide – CloudWay 24
+Web check-in with CloudWay 24 is an easy and convenient way to confirm your travel, choose your seat, and save valuable time at the airport. Here’s everything you need to know:
+--- [2] Company: CloudWay-24 | Document: web check-in guide | Section: Web Check-In Guide – CloudWay 24 > What is Web Check-In?
+Web check-in allows you to check-in for your CloudWay 24 flight online via the website or mobile app before arriving at the airport. You can:
+- Select/modify your seat
+- Download/print your boarding pass
+- Add frequent flyer details
+- Save time and avoid airport queues
+--- [3] Company: CloudWay-24 | Document: web check-in guide | Section: Web Check-In Guide – CloudWay 24 > Important Notes
+- Web check-in may not be available for:
+  - Passengers needing special assistance (medical, minors traveling alone, etc.)
+  - Certain international flights due to security regulations
+- Valid photo identification is mandatory at the airport, along with your boarding pass.
+- If you have upgraded or changed your booking after check-in, re-issue your boarding pass.
+--- [4] Company: CloudWay-24 | Document: web check-in guide | Section: Web Check-In Guide – CloudWay 24 > How to Web Check-In with CloudWay 24 > Step 1: Access Web Check-In
+- Visit CloudWay24.com (https://www.cloudway24.com) OR open the CloudWay24 mobile app
+- Go to: Manage My Flight → Web Check-In
+--- [5] Company: CloudWay-24 | Document: boarding process | Section: Boarding Process with CloudWay 24 > 1. Check-In
+- Online Check-In:
+  - Available 48 to 2 hours prior to departure via CloudWay24.com (https://cloudway24.com) or the CloudWay 24 app (iOS & Android).
+- Airport Check-In Counters:
+  - Open 3 hours before international departures and close 60 minutes prior to departure.
+- Required Documents:
+  - Passport, visa (if required), and valid ticket/boarding pass.
+
+======================================================================
+QUESTION q0938: When can I begin and finish web check-in for my CloudWay 24 flight?
+EXPECTED PASSAGES:
+  [P1] (file: Web Check-In Guide.md) Web check-in opens 48 hours before your scheduled departure and closes 2 hours before the flight.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: CloudWay-24 | Document: web check-in guide | Section: Web Check-In Guide – CloudWay 24 > When Can I Check-In Online?
+- Opens: 48 hours before scheduled departure
+- Closes: 2 hours before the flight departure
+--- [2] Company: CloudWay-24 | Document: boarding process | Section: Boarding Process with CloudWay 24 > 1. Check-In
+- Online Check-In:
+  - Available 48 to 2 hours prior to departure via CloudWay24.com (https://cloudway24.com) or the CloudWay 24 app (iOS & Android).
+- Airport Check-In Counters:
+  - Open 3 hours before international departures and close 60 minutes prior to departure.
+- Required Documents:
+  - Passport, visa (if required), and valid ticket/boarding pass.
+--- [3] Company: CloudWay-24 | Document: web check-in guide | Section: Web Check-In Guide – CloudWay 24 > What is Web Check-In?
+Web check-in allows you to check-in for your CloudWay 24 flight online via the website or mobile app before arriving at the airport. You can:
+- Select/modify your seat
+- Download/print your boarding pass
+- Add frequent flyer details
+- Save time and avoid airport queues
+--- [4] Company: CloudWay-24 | Document: web check-in guide | Section: Web Check-In Guide – CloudWay 24 > Baggage Drop at the Airport
+- Already checked-in online?
+  - Drop off check-in bags at the CloudWay 24 Baggage Drop Counter at least 60 minutes before departure.
+- Traveling with only cabin baggage?
+  - Proceed directly to security with your e-boarding pass and valid ID.
+--- [5] Company: CloudWay-24 | Document: staff accommodation policy | Section: CloudWay 24 – Staff Accommodation Policy: Pilots & Cabin Crew > Accommodation Policy > 5. Facilities Provided
+- 24-hour check-in/check-out flexibility for flight disruptions.
+- In-room Wi-Fi and meal allowances/buffet breakfast included.
+- Crew lounge access where available.
+- Health & safety: Chosen hotels have robust security and clean food options.
+
+======================================================================
+QUESTION q0937: How do I complete a web check-in for CloudWay 24?
+EXPECTED PASSAGES:
+  [P1] (file: Web Check-In Guide.md) Web check-in with CloudWay 24 allows you to confirm your travel online before arriving at the airport. 
+- Access the web check-in via CloudWay24.com or the mobile app. 
+- Navigate to "Manage My Flight → Web Check-In."
+- Enter your Booking Reference and last name or registered mobile/email.
+- Select the passenger(s) to check-in, choose or upgrade your seat, and confirm.
+- Add optional extras like meal preferences or frequent flyer details.
+- Confirm your check-in and download or email your boarding pass.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: CloudWay-24 | Document: web check-in guide | Section: Web Check-In Guide – CloudWay 24 > What is Web Check-In?
+Web check-in allows you to check-in for your CloudWay 24 flight online via the website or mobile app before arriving at the airport. You can:
+- Select/modify your seat
+- Download/print your boarding pass
+- Add frequent flyer details
+- Save time and avoid airport queues
+--- [2] Company: CloudWay-24 | Document: web check-in guide | Section: Web Check-In Guide – CloudWay 24 > How to Web Check-In with CloudWay 24 > Step 1: Access Web Check-In
+- Visit CloudWay24.com (https://www.cloudway24.com) OR open the CloudWay24 mobile app
+- Go to: Manage My Flight → Web Check-In
+--- [3] Company: CloudWay-24 | Document: web check-in guide | Section: Web Check-In Guide – CloudWay 24
+Web check-in with CloudWay 24 is an easy and convenient way to confirm your travel, choose your seat, and save valuable time at the airport. Here’s everything you need to know:
+--- [4] Company: CloudWay-24 | Document: boarding process | Section: Boarding Process with CloudWay 24 > 1. Check-In
+- Online Check-In:
+  - Available 48 to 2 hours prior to departure via CloudWay24.com (https://cloudway24.com) or the CloudWay 24 app (iOS & Android).
+- Airport Check-In Counters:
+  - Open 3 hours before international departures and close 60 minutes prior to departure.
+- Required Documents:
+  - Passport, visa (if required), and valid ticket/boarding pass.
+--- [5] Company: CloudWay-24 | Document: web check-in guide | Section: Web Check-In Guide – CloudWay 24 > Baggage Drop at the Airport
+- Already checked-in online?
+  - Drop off check-in bags at the CloudWay 24 Baggage Drop Counter at least 60 minutes before departure.
+- Traveling with only cabin baggage?
+  - Proceed directly to security with your e-boarding pass and valid ID.
+
+======================================================================
+QUESTION q0902: Why is IPX5 rating beneficial for Velvera Buds Deluxe?
+EXPECTED PASSAGES:
+  [P1] (file: audio_usage_guide.md) The IPX5 rating on Velvera Buds Deluxe provides improved water resistance, making them suitable for workouts and use in environments where they might be exposed to sweat or light rain.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Velvera Technologies | Document: audio_usage_guide | Section: Velvera Audio Series — Usage Guide > Velvera Buds Deluxe
+Maintenance:
+- Wipe with a damp cloth as needed (IPX5 rated for improved water resistance).
+- Update firmware via the Velvera Audio app regularly.
+--- [2] Company: Velvera Technologies | Document: velvera_audio | Section: Velvera Audio Series — Product Specification Document > Product Models & Detailed Specifications
+- Model: Velvera Buds | Type: True Wireless | Features: Active Noise Cancellation (ANC), Spatial Audio | Battery Life: Up to 24 hrs (case included) | Price (INR): ₹8,999 | Price (USD): $109
+- Model: Velvera Buds Deluxe | Type: True Wireless | Features: Advanced ANC, Wireless Charging, Touch Controls | Battery Life: Up to 30 hrs (case included) | Price (INR): ₹14,999 | Price (USD): $179
+- Model: Velvera Buds Premium | Type: True Wireless | Features: Adaptive ANC, Premium Audio Drivers, IPX5 Water Resistance | Battery Life: Up to 36 hrs (case included) | Price (INR): ₹19,999 | Price (USD): $239
+- Model: Velvera Headphones Deluxe | Type: Over-ear | Features: Studio-grade ANC, Hi-Res Audio, 40mm Drivers, Foldable Design | Battery Life: Up to 40 hrs | Price (INR): ₹24,999 | Price (USD): $299
+- Model: Velvera Headphones Premium | Type: Over-ear | Features: Planar Magnetic Drivers, Audiophile Tuning, Premium Comfort | Battery Life: Up to 50 hrs | Price (INR): ₹39,999 | Price (USD): $479
+--- [3] Company: Velvera Technologies | Document: velvera_audio | Section: Velvera Audio Series — Product Specification Document > Product Models & Detailed Specifications > 2. Velvera Buds Deluxe
+- Type: True Wireless Earbuds
+- Key Features:
+  - Advanced ANC with Transparency Mode
+  - Wireless Qi Charging & USB-C Fast Charging
+  - Enhanced Touch Controls (Volume, Mode Switching)
+  - Comfortable Ergonomic Fit
+  - Bluetooth 5.3, Low-Latency Mode
+  - Voice Assistant Support (Google/Siri)
+- Battery Life: Up to 7 hours per charge, 30 hours total with case
+- Water Resistance: IPX5
+- Microphones: Triple-mic Array with Noise Suppression
+- Colors Available: Midnight Blue, Pearl White
+- Ear Tips: S/M/L (Memory Foam)
+- Price: ₹14,999 / $179
+--- [4] Company: Velvera Technologies | Document: audio_usage_guide | Section: Velvera Audio Series — Usage Guide > Velvera Buds Premium
+Care & Cleaning:
+- IPX5 water resistance guards against sweat and splashes.
+- Clean tips and charging contacts weekly.
+--- [5] Company: Velvera Technologies | Document: velvera_audio | Section: Velvera Audio Series — Product Specification Document > Product Models & Detailed Specifications > 3. Velvera Buds Premium
+- Type: True Wireless Earbuds
+- Key Features:
+  - Adaptive ANC (Auto-adjusts to Environment)
+  - Premium Graphene Audio Drivers
+  - IPX5 Water Resistant (Sweat/Light Rain)
+  - Customizable EQ with Velvera App
+  - Automatic Ear Detection
+  - Multi-Point Bluetooth Connectivity
+- Battery Life: Up to 9 hours per charge, 36 hours total with case
+- Charging: Qi Wireless & USB-C Fast Charging
+- Microphones: Quad-mic with Wind Noise Reduction
+- Colors Available: Obsidian Black, Aurora Silver
+- Ear Tips: S/M/L (Hybrid Silicone/Foam)
+- Price: ₹19,999 / $239
+
+======================================================================
+QUESTION q0925: How does the Airbus A380 compare to other passenger aircraft in terms of capacity?
+EXPECTED PASSAGES:
+  [P1] (file: Airbus A380.md) The Airbus A380 is the world’s largest passenger airliner, offering unmatched space with its double-deck design. It typically seats 500–575 passengers and can be configured to accommodate up to 853 in an all-economy layout.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: CloudWay-24 | Document: airbus a380 | Section: Airbus A380: Overview & Cabin Features > Aircraft Overview: Airbus A380
+The Airbus A380 is the world’s largest passenger airliner, renowned for its double-deck, wide-body design, offering unmatched space, comfort, and quietness in long-haul travel. With its advanced aerodynamics and efficient engines, the A380 is a flagship for many leading airlines, optimizing both capacity and passenger experience.
+--- [2] Company: CloudWay-24 | Document: airbus a380 | Section: Airbus A380: Overview & Cabin Features > Seating Capacity
+- Total Seating: Typically 500–575 passengers (can be configured for up to 853 in all-economy layout)
+- Decks: Double-deck (Main and Upper)
+- Class Configuration (typical 4-class layout):
+  - First Class: 8–14 seats
+  - Business Class: 70–100 seats
+  - Premium Economy: 50–55 seats
+  - Economy Class: 350–450 seats
+--- [3] Company: CloudWay-24 | Document: mumbai inbound & outbound flights | Section: CloudWay 24: Mumbai to China & Australia Flight Schedule > Outbound Flights: Departing from Mumbai
+- Destination City: Beijing (PEK) | Country: China | Flight Number: CW2401 | Departure Time (Mumbai): 00:30 | Arrival Time (Local): 08:35 | Aircraft Type: Boeing 787 Dreamliner | Travel Time: 6h 35m
+- Destination City: Shanghai (PVG) | Country: China | Flight Number: CW2403 | Departure Time (Mumbai): 13:45 | Arrival Time (Local): 22:10 | Aircraft Type: Airbus A350 | Travel Time: 6h 55m
+- Destination City: Guangzhou (CAN) | Country: China | Flight Number: CW2405 | Departure Time (Mumbai): 21:00 | Arrival Time (Local): 04:30 (+1) | Aircraft Type: Boeing 787 Dreamliner | Travel Time: 6h 00m
+- Destination City: Shenzhen (SZX) | Country: China | Flight Number: CW2407 | Departure Time (Mumbai): 11:25 | Arrival Time (Local): 19:25 | Aircraft Type: Airbus A350 | Travel Time: 5h 30m
+- Destination City: Chengdu (CTU) | Country: China | Flight Number: CW2409 | Departure Time (Mumbai): 16:40 | Arrival Time (Local): 23:45 | Aircraft Type: Boeing 787 Dreamliner | Travel Time: 5h 35m
+- Destination City: Sydney (SYD) | Country: Australia | Flight Number: CW2411 | Departure Time (Mumbai): 19:30 | Arrival Time (Local): 12:00 (+1) | Aircraft Type: Airbus A380 | Travel Time: 11h 00m
+- Destination City: Melbourne (MEL) | Country: Australia | Flight Number: CW2413 | Departure Time (Mumbai): 21:55 | Arrival Time (Local): 14:05 (+1) | Aircraft Type: Boeing 787 Dreamliner | Travel Time: 11h 40m
+- Destination City: Brisbane (BNE) | Country: Australia | Flight Number: CW2415 | Departure Time (Mumbai): 00:20 | Arrival Time (Local): 16:15 (+1) | Aircraft Type: Airbus A350 | Travel Time: 11h 25m
+- Destination City: Perth (PER) | Country: Australia | Flight Number: CW2417 | Departure Time (Mumbai): 09:00 | Arrival Time (Local): 17:30 | Aircraft Type: Boeing 787 Dreamliner | Travel Time: 7h 00m
+- Destination City: Adelaide (ADL) | Country: Australia | Flight Number: CW2419 | Departure Time (Mumbai): 23:50 | Arrival Time (Local): 16:10 (+1) | Aircraft Type: Airbus A350 | Travel Time: 10h 50m
+--- [4] Company: CloudWay-24 | Document: mumbai inbound & outbound flights | Section: CloudWay 24: Mumbai–USA Flight Schedule > Outbound Flights: Mumbai to USA
+- Flight No.: CW241 | Destination City: New York (JFK) | Departure (BOM): 01:10 | Arrival (Local): 07:30 | Aircraft Type: Boeing 787-9 | Travel Time: 15h 50m
+- Flight No.: CW243 | Destination City: Chicago (ORD) | Departure (BOM): 02:40 | Arrival (Local): 09:20 | Aircraft Type: Airbus A350-900 | Travel Time: 16h 10m
+- Flight No.: CW245 | Destination City: San Francisco (SFO) | Departure (BOM): 00:25 | Arrival (Local): 06:25 | Aircraft Type: Airbus A350-1000 | Travel Time: 16h 30m
+- Flight No.: CW247 | Destination City: Los Angeles (LAX) | Departure (BOM): 23:50 | Arrival (Local): 05:20 | Aircraft Type: Boeing 787-10 | Travel Time: 16h 00m
+- Flight No.: CW249 | Destination City: Dallas (DFW) | Departure (BOM): 03:15 | Arrival (Local): 09:35 | Aircraft Type: Airbus A380 | Travel Time: 16h 50m
+- Flight No.: CW251 | Destination City: Washington D.C. (IAD) | Departure (BOM): 01:55 | Arrival (Local): 08:10 | Aircraft Type: Boeing 787-9 | Travel Time: 15h 45m
+- Flight No.: CW253 | Destination City: Boston (BOS) | Departure (BOM): 00:40 | Arrival (Local): 06:55 | Aircraft Type: Airbus A350-900 | Travel Time: 15h 45m
+- Flight No.: CW255 | Destination City: Seattle (SEA) | Departure (BOM): 04:25 | Arrival (Local): 07:55 | Aircraft Type: Boeing 787-10 | Travel Time: 16h 00m
+- Flight No.: CW257 | Destination City: Houston (IAH) | Departure (BOM): 02:10 | Arrival (Local): 09:10 | Aircraft Type: Airbus A350-1000 | Travel Time: 16h 30m
+- Flight No.: CW259 | Destination City: Miami (MIA) | Departure (BOM): 22:20 | Arrival (Local): 04:40 | Aircraft Type: Boeing 787-9 | Travel Time: 17h 50m
+--- [5] Company: CloudWay-24 | Document: mumbai inbound & outbound flights | Section: ✈️ CloudWay 24: Mumbai ⇄ Middle East Major Cities Flight Schedule > Outbound Flights: Mumbai → Middle East
+- Flight No.: CW241 | Destination City: Dubai (DXB) | Departure (Mumbai): 09:30 IST | Arrival (Local): 11:15 GST | Aircraft: Boeing 787 | Duration: 3h 15m
+- Flight No.: CW243 | Destination City: Abu Dhabi (AUH) | Departure (Mumbai): 16:00 IST | Arrival (Local): 17:45 GST | Aircraft: Airbus A350 | Duration: 3h 15m
+- Flight No.: CW245 | Destination City: Doha (DOH) | Departure (Mumbai): 12:10 IST | Arrival (Local): 13:15 AST | Aircraft: Boeing 787 | Duration: 4h 35m
+- Flight No.: CW247 | Destination City: Muscat (MCT) | Departure (Mumbai): 21:25 IST | Arrival (Local): 22:45 GST | Aircraft: Airbus A350 | Duration: 2h 50m
+- Flight No.: CW249 | Destination City: Riyadh (RUH) | Departure (Mumbai): 23:55 IST | Arrival (Local): 02:15 AST (+1) | Aircraft: Airbus A380 | Duration: 4h 50m
+- Flight No.: CW251 | Destination City: Jeddah (JED) | Departure (Mumbai): 07:30 IST | Arrival (Local): 10:30 AST | Aircraft: Boeing 787 | Duration: 5h 30m
+- Flight No.: CW253 | Destination City: Kuwait City (KWI) | Departure (Mumbai): 20:15 IST | Arrival (Local): 22:05 AST | Aircraft: Airbus A350 | Duration: 3h 20m
+- Flight No.: CW255 | Destination City: Bahrain (BAH) | Departure (Mumbai): 14:45 IST | Arrival (Local): 16:55 AST | Aircraft: Boeing 787 | Duration: 3h 40m
+
+======================================================================
+QUESTION q0932: Is a personal item allowed in addition to the cabin baggage on CloudWay 24?
+EXPECTED PASSAGES:
+  [P1] (file: Baggage Allowance.md) In addition: 1 small personal item (laptop bag/handbag) per passenger is permitted.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: CloudWay-24 | Document: baggage allowance | Section: CloudWay 24 Baggage Allowance Policy > Cabin Baggage Allowance
+- Class: CloudLux (First) | Number of Bags: 2 | Max Weight (per bag): 10 kg each | Maximum Dimensions (L x W x H): 55 x 40 x 23 cm
+- Class: CloudElite (Business) | Number of Bags: 2 | Max Weight (per bag): 8 kg each | Maximum Dimensions (L x W x H): 55 x 40 x 23 cm
+- Class: CloudComfort (Premium Economy) | Number of Bags: 1 | Max Weight (per bag): 8 kg | Maximum Dimensions (L x W x H): 55 x 40 x 23 cm
+- Class: CloudSaver (Economy) | Number of Bags: 1 | Max Weight (per bag): 7 kg | Maximum Dimensions (L x W x H): 55 x 40 x 23 cm
+In addition: 1 small personal item (laptop bag/handbag) per passenger is permitted.
+--- [2] Company: CloudWay-24 | Document: special baggage policy | Section: CloudWay 24 Special Baggage Policy > 2. Class-wise Special Baggage Allowance
+- Cabin Class: CloudLux (First Class) | Free Special Baggage Allowance: 2 special items included | Additional Fees: Additional items: Standard excess baggage fee | Priority Handling: Yes
+- Cabin Class: CloudElite (Business Class) | Free Special Baggage Allowance: 1 special item included | Additional Fees: Additional items: Standard excess baggage fee | Priority Handling: Yes
+- Cabin Class: CloudComfort (Premium Economy) | Free Special Baggage Allowance: No free inclusion | Additional Fees: All items: Standard excess baggage fee | Priority Handling: No
+- Cabin Class: CloudSaver (Economy) | Free Special Baggage Allowance: No free inclusion | Additional Fees: All items: Standard excess baggage fee | Priority Handling: No
+Note: Size and weight limits apply. Items above permitted weight/size may attract oversize/overweight charges.
+--- [3] Company: CloudWay-24 | Document: special baggage policy | Section: CloudWay 24 Special Baggage Policy > 3. Packing & Handling Guidelines > Musical Instruments
+- Small instruments (up to 115 cm/45 in and 7kg): Allowed as cabin baggage (subject to space and safety).
+- Larger instruments: Must be checked-in; special packing recommended; advance notification required.
+- For extra protection, a paid seat may be booked for larger valuable instruments (subject to availability).
+--- [4] Company: CloudWay-24 | Document: student offers | Section: CloudWay 24 – Student Offers > Terms & Conditions
+- *Up to 10% discount applicable only on base fare; taxes and surcharges apply.
+- **One-time free date change permitted up to 48 hours before scheduled departure.
+- Additional baggage allowed only upon presenting proof at check-in desk.
+- Offer subject to seat availability and black-out dates (public holidays, peak seasons).
+- CloudWay 24 reserves the right to withdraw/modify the offer at any time.
+--- [5] Company: CloudWay-24 | Document: special baggage policy | Section: CloudWay 24 Special Baggage Policy
+CloudWay 24 offers customized handling and allowances for special baggage items across all travel classes. Passengers are encouraged to review class-wise entitlements and guidelines for items such as sports equipment, musical instruments, hunting/sport rifles, and ammunition.
+
+======================================================================
+QUESTION q0930: Why should travelers consider pre-purchasing excess baggage at CloudWay 24?
+EXPECTED PASSAGES:
+  [P1] (file: Baggage Allowance.md) Excess Baggage: Can be pre-purchased at a discounted rate via the CloudWay24 app or website during booking or under "Manage My Flight."
+  [P2] (file: Baggage Allowance.md) At Airport: Higher fees apply for additional or overweight baggage checked at the airport counter.
+  [P3] (file: Baggage Allowance.md) SkyPoints 24 Members: Elite tier members may enjoy additional free allowance—check your SkyPoints 24 tier benefits.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: CloudWay-24 | Document: baggage allowance | Section: CloudWay 24 Baggage Allowance Policy > Excess Baggage Policy
+- Excess Baggage: Can be pre-purchased at a discounted rate via the CloudWay24 app or website during booking or under “Manage My Flight.”
+- At Airport: Higher fees apply for additional or overweight baggage checked at the airport counter.
+- SkyPoints 24 Members: Elite tier members may enjoy additional free allowance—check your SkyPoints 24 tier benefits.
+--- [2] Company: CloudWay-24 | Document: special baggage policy | Section: CloudWay 24 Special Baggage Policy
+CloudWay 24 offers customized handling and allowances for special baggage items across all travel classes. Passengers are encouraged to review class-wise entitlements and guidelines for items such as sports equipment, musical instruments, hunting/sport rifles, and ammunition.
+--- [3] Company: CloudWay-24 | Document: baggage allowance | Section: CloudWay 24 Baggage Allowance Policy
+CloudWay 24 offers generous and convenient baggage allowances tailored to each cabin class, ensuring a comfortable and seamless journey for all passengers.
+--- [4] Company: CloudWay-24 | Document: special baggage policy | Section: CloudWay 24 Special Baggage Policy > 2. Class-wise Special Baggage Allowance
+- Cabin Class: CloudLux (First Class) | Free Special Baggage Allowance: 2 special items included | Additional Fees: Additional items: Standard excess baggage fee | Priority Handling: Yes
+- Cabin Class: CloudElite (Business Class) | Free Special Baggage Allowance: 1 special item included | Additional Fees: Additional items: Standard excess baggage fee | Priority Handling: Yes
+- Cabin Class: CloudComfort (Premium Economy) | Free Special Baggage Allowance: No free inclusion | Additional Fees: All items: Standard excess baggage fee | Priority Handling: No
+- Cabin Class: CloudSaver (Economy) | Free Special Baggage Allowance: No free inclusion | Additional Fees: All items: Standard excess baggage fee | Priority Handling: No
+Note: Size and weight limits apply. Items above permitted weight/size may attract oversize/overweight charges.
+--- [5] Company: CloudWay-24 | Document: damaged baggage policy | Section: Damaged Baggage Policy – CloudWay 24 > Overview
+At CloudWay 24, we strive to ensure the safety and care of your baggage throughout your journey. However, in the rare event your baggage is damaged during transit, we are committed to addressing your concerns promptly and fairly.
+
+======================================================================
+QUESTION q0934: What support does CloudWay 24 offer while I wait for my delayed baggage?
+EXPECTED PASSAGES:
+  [P1] (file: Delayed Baggage.md) Eligible passengers may receive an amenity kit with basic toiletries. Reimbursement may be provided (subject to policy and ticket class) for essential items purchased due to delayed baggage. Save all receipts.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: CloudWay-24 | Document: delayed baggage | Section: Delayed Baggage – CloudWay 24 > Baggage Delivery
+- Once your baggage arrives, CloudWay 24 will arrange free delivery to your local address listed in the PIR report.
+- Our team will keep you updated via SMS, email, or calls.
+--- [2] Company: CloudWay-24 | Document: cloudway 24 - passenger rights | Section: CloudWay 24 – Passenger Rights > 5. Right to Baggage Protection
+- Lost or Damaged Baggage:
+  - If your checked baggage is lost, delayed, or damaged, you are entitled to compensation as per airline and international regulations.
+- Prompt Tracing and Updates:
+  - Our team will keep you informed and work towards swift baggage location and return.
+--- [3] Company: CloudWay-24 | Document: delayed baggage | Section: Delayed Baggage – CloudWay 24
+Traveling with CloudWay 24 should always be seamless, but in rare cases, your checked baggage may be delayed. Here’s what you need to know and how we support you through the process.
+--- [4] Company: CloudWay-24 | Document: delayed baggage | Section: Delayed Baggage – CloudWay 24 > What To Do If Your Bag Is Delayed
+1. Report Immediately
+  - Upon arrival, proceed to the CloudWay 24 Baggage Services Desk in the arrivals area before exiting the airport.
+  - Provide your baggage claim tag and boarding pass.
+2. File a Report
+  - Fill out the Property Irregularity Report (PIR) with our baggage staff.
+  - Note your local contact details and delivery address.
+3. Track Your Baggage
+  - Use the tracking reference number given on your PIR.
+  - Visit CloudWay24.com/baggage-tracking (https://CloudWay24.com/baggage-tracking) or track via the CloudWay24 app.
+--- [5] Company: CloudWay-24 | Document: cloudway 24 - passenger rights | Section: CloudWay 24 – Passenger Rights > 3. Right to Refunds and Compensation
+- Refunds:
+  - In case of flight cancellation or significant schedule change by CloudWay 24, you are entitled to a full refund or rebooking at no additional cost.
+- Compensation:
+  - You may be eligible for compensation for flight delays, cancellations, or baggage issues as per DGCA guidelines and international conventions.
+
+======================================================================
+QUESTION q0931: How do I arrange to travel with special baggage like sporting equipment?
+EXPECTED PASSAGES:
+  [P1] (file: Baggage Allowance.md) Special Baggage: Sporting equipment and musical instruments accepted as part of checked baggage allowance; items exceeding size/weight limits may attract charges.
+  [P2] (file: Baggage Allowance.md) Contact customer service for special arrangements or detailed advice.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: CloudWay-24 | Document: special baggage policy | Section: CloudWay 24 Special Baggage Policy > 3. Packing & Handling Guidelines > Sports Equipment
+- Should be securely packed and labeled.
+- Oversized items (e.g. bicycles, surfboards) require advance notice.
+- Fragile items: Passenger advised to insure against damage.
+--- [2] Company: CloudWay-24 | Document: special baggage policy | Section: CloudWay 24 Special Baggage Policy
+CloudWay 24 offers customized handling and allowances for special baggage items across all travel classes. Passengers are encouraged to review class-wise entitlements and guidelines for items such as sports equipment, musical instruments, hunting/sport rifles, and ammunition.
+--- [3] Company: CloudWay-24 | Document: baggage allowance | Section: CloudWay 24 Baggage Allowance Policy > Special Baggage
+- Sporting equipment and musical instruments accepted as part of checked baggage allowance; items exceeding size/weight limits may attract charges.
+- Contact customer service for special arrangements or detailed advice.
+--- [4] Company: CloudWay-24 | Document: special baggage policy | Section: CloudWay 24 Special Baggage Policy > 1. Eligible Special Baggage Categories
+- Sports Equipment
+  - Golf bags, skis, snowboards, bicycles, surfboards, cricket kits, etc.
+- Musical Instruments
+  - Guitars, violins, cellos, musical keyboards, etc.
+- Hunting & Sport Rifles
+  - Permitted only with valid licenses and prior airline approval.
+- Ammunition
+  - Only as checked baggage, under strict regulatory compliance.
+--- [5] Company: CloudWay-24 | Document: special baggage policy | Section: CloudWay 24 Special Baggage Policy > 3. Packing & Handling Guidelines > Hunting & Sport Rifles, Ammunition
+- Only permitted as checked baggage with:
+  - Valid firearm license(s) and documentation.
+  - Prior notification (at least 72 hours before departure).
+  - Approval at origin and destination as per local and international regulations.
+- Packing: Unloaded, dismantled if possible, in rigid locked cases.
+- Ammunition: Limited to 5 kg per passenger, packed separately from firearms, in manufacturer’s packaging.

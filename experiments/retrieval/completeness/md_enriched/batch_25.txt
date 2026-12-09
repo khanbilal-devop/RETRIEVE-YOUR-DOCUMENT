@@ -1,0 +1,845 @@
+JUDGE BATCH 25: 22 questions
+
+QUESTION q0482: What departments are in the School of Arts & Humanities at Cendara University?
+EXPECTED PASSAGES:
+  [P1] (file: faculty_directory.md) The School of Arts & Humanities at Cendara University includes the Department of English and Comparative Literature, Department of History, Department of Philosophy, and Department of Modern Languages.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Cendara University | Document: faculty_directory | Section: Cendara University Faculty Directory > School of Arts & Humanities > Department of English and Comparative Literature
+- Dr. Miriam Valdez
+  - Professor & Department Chair
+  - valdez.miriam@cendara.edu
+- Prof. Anthony R. Sloane
+  - Associate Professor, Renaissance Literature
+  - sloane.anthony@cendara.edu
+- Dr. Anisa Ganesha
+  - Assistant Professor, Comparative Literature
+  - ganesha.anisa@cendara.edu
+- Dr. Corrine Thuy-Bao
+  - Senior Lecturer, Media Studies & Linguistics
+  - bao.corrine@cendara.edu
+--- [2] Company: Cendara University | Document: campus_overview | Section: Cendara University Campus Overview > Physical Description of Facilities > Academic Buildings
+- Morgan Academic Complex
+  - Constructed: 1974, Renovated 2017
+  - Description: Three interconnected wings house 60 classrooms, 7 computer labs, and 15 faculty offices. The complex supports the College of Arts & Humanities and features multimedia-enabled lecture halls (maximum capacity: 250 students each).
+- Rosenfeld Science Center
+  - Constructed: 1983, Expanded 2015
+  - Description: A four-story structure dedicated to the Departments of Biology, Chemistry, and Environmental Sciences. Facilities include:
+  - 8 research laboratories (BSL-2 and chemistry wet labs)
+  - 2 lecture auditoriums (seating 160 and 120)
+  - A rooftop greenhouse (2,500 sq. ft.)
+  - A microscopy imaging core
+- Helena L. Martin Engineering Hall
+  - Opened: 2005
+  - Description: Features workshop spaces, prototyping rooms, 12 teaching labs, and a design center supporting civil, electrical, and mechanical engineering programs.
+- Mendell Business Pavilion
+  - Constructed: 1991
+  - Highlights:
+  - 10 seminar rooms with tiered seating
+  - Real-time financial data lab
+  - Entrepreneurship incubator suite (capacity: 40 student teams)
+--- [3] Company: Cendara University | Document: dept_of_philosophy_catalog | Section: Cendara University > Overview
+The Department of Philosophy at Cendara University offers a rich curriculum for B.A. and M.A. students, emphasizing rigorous analysis in logic, ethics, epistemology, and the history of philosophy. Our program is designed to prepare students for graduate study, teaching, or careers requiring critical thought, communication, and ethical reasoning.
+--- [4] Company: Cendara University | Document: contact_information | Section: Cendara University Contact Information > Key Departments
+- Department: Office of Admissions | Phone: (781) 555-1010 | Email: admissions@cendara.edu | Office Location: Walters Hall, Room 120 | Office Hours: Mon–Fri, 8:30am–5:00pm
+- Department: Registrar’s Office | Phone: (781) 555-1020 | Email: registrar@cendara.edu | Office Location: Hayden Building, 1st Floor | Office Hours: Mon–Fri, 9:00am–4:30pm
+- Department: Student Financial Services | Phone: (781) 555-1030 | Email: sfs@cendara.edu | Office Location: Sterling Center, Room 210 | Office Hours: Mon–Fri, 8:00am–4:00pm
+- Department: IT Help Desk | Phone: (781) 555-1070 | Email: helpdesk@cendara.edu | Office Location: Tech Commons, Lower Level | Office Hours: Mon–Fri, 8:00am–6:00pm
+- Department: Office of Student Affairs | Phone: (781) 555-1040 | Email: student.affairs@cendara.edu | Office Location: Beckett Hall, Suite 200 | Office Hours: Mon–Fri, 9:00am–5:00pm
+- Department: Career Services | Phone: (781) 555-1100 | Email: careers@cendara.edu | Office Location: Oliver Center, Room 105 | Office Hours: Mon–Fri, 8:30am–5:00pm
+- Department: Disability Services | Phone: (781) 555-1085 | Email: disability.services@cendara.edu | Office Location: Marcus Hall, Room 117 | Office Hours: Mon–Fri, 9:00am–4:30pm
+- Department: Library Reference Desk | Phone: (781) 555-1111 | Email: library@cendara.edu | Office Location: Whitaker Library, Ground Floor | Office Hours: Mon–Sun, 8:00am–10:00pm
+- Department: Campus Security | Phone: (781) 555-1120 | Email: security@cendara.edu | Office Location: Security Pavilion, South Quad | Office Hours: 24/7
+--- [5] Company: Cendara University | Document: student_exchange_program | Section: Cendara University Affiliations & Exchange Programs > 3. Faculty & Researcher Exchange
+Faculty and research staff at Cendara University have access to:
+- Sabbatical Placement: Up to 2 semesters at Université de la Loire (Humanities Faculty) or Humboldt School of Technology (STEM departments).
+- Research Collaboration Grants: Joint funding with partner institutions for bi-annual themed workshops and collaborative research, e.g., the Royal Institute of Social Sciences' annual Urban Studies Colloquium.
+- Teaching Fellowships: Visiting faculty positions at East Asia University Consortium with curriculum development roles and teaching assignments.
+
+======================================================================
+QUESTION q0499: What types of loans are available for students at Cendara University?
+EXPECTED PASSAGES:
+  [P1] (file: financial_aid.md) Federal Student Loans for U.S. citizens include Direct Subsidized, Direct Unsubsidized, Grad PLUS, and Parent PLUS Loans with varying limits and interest rates. Institutional Loan Programs like Cendara Opportunity Loan and Short-term Emergency Loan are also available.
+  [P2] (file: financial_aid.md) Each loan has specific conditions, such as need-based requirements, interest rates, and credit checks, with loan counseling required for new borrowers.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Cendara University | Document: financial_aid | Section: Cendara University Financial Aid Guide > 1. Types of Financial Aid
+Cendara University offers the following forms of assistance:
+- Scholarships: Merit-based, talent-based, and need-based awards that do not require repayment.
+- Grants: Need-based aid, typically from university, state, or federal sources; no repayment required.
+- Loans: Borrowed funds that must be repaid with interest; both federal and institutional loans are available.
+- Work-Study: Part-time campus employment to earn money during the academic year.
+--- [2] Company: Cendara University | Document: financial_aid | Section: Cendara University Financial Aid Guide > 4. Loans > 4.2 Institutional Loan Programs (Domestic & International)
+- Cendara Opportunity Loan: Up to $7,500/year (Fixed 6.25% interest, deferred repayment until 6 months post-graduation; cosigner required for international students)
+- Short-term Emergency Loan: Up to $1,200/semester (No interest, payable within 6 months)
+Note: Loan counseling is required for all new borrowers.
+--- [3] Company: Cendara University | Document: financial_aid | Section: Cendara University Financial Aid Guide
+Academic Year 2024–2025
+The Office of Financial Assistance is dedicated to making a Cendara University education accessible and affordable. Cendara offers a range of scholarships, grants, loans, and work-study opportunities to help offset educational expenses outlined in the annual fee structure. This guide details available aid programs and provides step-by-step application instructions.
+--- [4] Company: Cendara University | Document: financial_aid | Section: Cendara University Financial Aid Guide > 4. Loans
+Student loans are designed to help cover gaps after scholarships and grants are applied. Repayment with interest is required.
+--- [5] Company: Cendara University | Document: financial_aid | Section: Cendara University Financial Aid Guide > 7. Additional Financial Support Resources
+- Outside Scholarships: Students encouraged to apply for external awards (employers, civic groups, national competitions).
+- Payment Plans: Flexible semester installment plans available via the Bursar’s Office.
+- Emergency Assistance Fund: One-time support for unforeseen crises; contact deanofstudents@cendara.edu.
+
+======================================================================
+QUESTION q0492: How do I enroll in an Honors Thesis course?
+EXPECTED PASSAGES:
+  [P1] (file: dept_of_English_and_Comp_Litreature_Catalog.md) To enroll in ENGL 498: Honors Thesis, students need an invitation to the Honors Program and must have completed ENGL 340. The course involves individualized research and thesis writing under faculty supervision.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Cendara University | Document: dept_of_english_and_comp_litreature_catalog | Section: Cendara University > Upper-Level Undergraduate and Graduate Courses > ENGL 498: Honors Thesis
+Credits: 6 (over two semesters)
+Description:
+Individualized research and thesis writing under faculty supervision on a topic approved by the department.
+Prerequisites: Invitation to Honors Program; ENGL 340
+--- [2] Company: Cendara University | Document: enrollment_process | Section: Cendara University Enrollment Procedures > Course Selection Guidance
+- Advising Support:
+  - Undergraduate first-year and transfer students must meet with an advisor to approve their initial schedule. Graduate students should consult with their assigned faculty advisor.
+- Selecting Courses:
+  - Requirements: Ensure all selected courses align with your major, concentration, and general education requirements.
+  - Electives and Minors: Use available electives for minors, interdisciplinary certificates, or personal interest areas.
+  - Credit Load: Full-time undergraduates must register for 12–18 credits per semester; graduates for 9–15 credits, unless otherwise authorized.
+- Special Programs:
+  - Participation in Honors College, Sustainable Technology Initiative, or international programs may have unique registration steps. Contact the relevant coordinator for details.
+- Waitlists:
+  - If a desired course is full, add yourself to its waitlist. Notification of available seats is sent via your university email.
+--- [3] Company: Cendara University | Document: enrollment_process | Section: Cendara University Enrollment Procedures > Step-by-Step Registration Process > 4. Register for Classes
+- Access the Course Registration Portal:
+  - Log in to MyCendara and select the “Course Registration” tab.
+  - Choose the upcoming semester/term.
+- Search for Courses:
+  - Filter courses by department, course code, instructor, or meeting times.
+  - Review seat availability, prerequisites, and co-requisites displayed for each course.
+- Build Your Schedule:
+  - Add desired courses to your “Enrollment Cart.”
+  - Ensure courses meet degree requirements and don’t conflict in timing.
+- Enroll in Courses:
+  - Submit your enrollment cart for approval.
+  - If prerequisites/advisor approval is required, the request will be routed to the appropriate department automatically.
+  - Once approved, confirm and finalize enrollment.
+- Pay Fees and Tuition:
+  - Review your billing statement in the “Student Finances” section.
+  - Pay tuition and fees by the posted deadlines (online payment, wire transfer, or in-person).
+  - Failure to pay on time may result in deregistration.
+--- [4] Company: Cendara University | Document: dept_of_economics_catalog | Section: Cendara University > Undergraduate Courses > ECON 399: Research Methods in Economics
+Credits: 3
+Description:
+Training in empirical research design, data collection, and interpretation of results. Preparation for honors thesis or upper-level research projects.
+Prerequisites: ECON 221, Junior standing
+--- [5] Company: Cendara University | Document: dept_of_philosophy_catalog | Section: Cendara University > Summary Table
+- Course: PHIL 101 | Title: Introduction to Philosophy | Credits: 3 | Prerequisites: None
+- Course: PHIL 120 | Title: Introduction to Logic | Credits: 3 | Prerequisites: None
+- Course: PHIL 201 | Title: Ancient Greek Philosophy | Credits: 4 | Prerequisites: PHIL 101 or consent of instructor
+- Course: PHIL 210 | Title: Introduction to Ethics | Credits: 3 | Prerequisites: None
+- Course: PHIL 218 | Title: Philosophy of Mind | Credits: 3 | Prerequisites: PHIL 101 or sophomore standing
+- Course: PHIL 247 | Title: Epistemology | Credits: 3 | Prerequisites: PHIL 101
+- Course: PHIL 260 | Title: Philosophy of Science | Credits: 3 | Prerequisites: PHIL 101 or one science course
+- Course: PHIL 302 | Title: Modern Philosophy | Credits: 4 | Prerequisites: PHIL 201
+- Course: PHIL 325 | Title: Ethics of Technology | Credits: 3 | Prerequisites: PHIL 210 or junior standing
+- Course: PHIL 341 | Title: Existentialism | Credits: 3 | Prerequisites: PHIL 101
+- Course: PHIL 370 | Title: Asian Philosophies | Credits: 3 | Prerequisites: PHIL 101 or consent of instructor
+- Course: PHIL 385 | Title: Political Philosophy | Credits: 3 | Prerequisites: PHIL 101 and PHIL 201
+- Course: PHIL 400 | Title: Senior Seminar | Credits: 3 | Prerequisites: Senior standing in Philosophy major
+- Course: PHIL 410 | Title: Advanced Topics in Contemporary Ethics | Credits: 3 | Prerequisites: PHIL 210 and junior standing
+- Course: PHIL 445 | Title: Graduate Proseminar in Philosophy | Credits: 3 | Prerequisites: Admission to M.A. or permission
+- Course: PHIL 503 | Title: Seminar in Analytic Philosophy | Credits: 3 | Prerequisites: Graduate standing or consent of instructor
+- Course: PHIL 514 | Title: Seminar in Phenomenology and Hermeneutics | Credits: 3 | Prerequisites: Graduate standing
+- Course: PHIL 560 | Title: Research in Philosophy | Credits: 3–6 | Prerequisites: Graduate standing and department approval
+
+======================================================================
+QUESTION q0496: How do I apply for financial aid at Cendara University?
+EXPECTED PASSAGES:
+  [P1] (file: financial_aid.md) To receive financial aid, applicants must complete the appropriate forms and follow these steps: Gather required documents, complete applications, submit supplemental materials, meet all deadlines, review aid offer, and maintain eligibility.
+  [P2] (file: financial_aid.md) Applicants must submit the FAFSA or CSS Profile, depending on their eligibility, through the provided links, with priority deadlines and additional department-specific requirements detailed in the guide.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Cendara University | Document: financial_aid | Section: Cendara University Financial Aid Guide > 6. Application Procedures > Step 2: Complete Applications
+- Aid Type: Federal Aid (U.S.) | Required Application(s): FAFSA | Link / Submission Method: https://studentaid.gov (https://studentaid.gov) (School Code: 036469)
+- Aid Type: Need-Based Aid (Intl) | Required Application(s): CSS Profile | Link / Submission Method: https://cssprofile.collegeboard.org (https://cssprofile.collegeboard.org)
+- Aid Type: University Scholarships | Required Application(s): Cendara Scholarship Portal | Link / Submission Method: scholarships.cendara.edu/apply (https://scholarships.cendara.edu/apply)
+- Aid Type: Indiana State Grants | Required Application(s): FAFSA (by April 15) | Link / Submission Method: Same as above
+- Aid Type: Graduate Department Awards | Required Application(s): Dept. Application | Link / Submission Method: Contact department directly
+--- [2] Company: Cendara University | Document: financial_aid | Section: Cendara University Financial Aid Guide > 6. Application Procedures > Step 5: Review Aid Offer & Accept
+- Cendara’s Office of Financial Assistance will send an “Aid Notification” via email/portal.
+- Review your offer, accept/decline individual items online.
+- Submit additional documents if requested (tax forms, clarification letters, etc.)
+--- [3] Company: Cendara University | Document: financial_aid | Section: Cendara University Financial Aid Guide
+To contact us:
+Office of Financial Assistance
+2nd Floor, Founders Hall
+Email: financial.aid@cendara.edu | Phone: (317) 555-2473
+--- [4] Company: Cendara University | Document: financial_aid | Section: Cendara University Financial Aid Guide > 1. Types of Financial Aid
+Cendara University offers the following forms of assistance:
+- Scholarships: Merit-based, talent-based, and need-based awards that do not require repayment.
+- Grants: Need-based aid, typically from university, state, or federal sources; no repayment required.
+- Loans: Borrowed funds that must be repaid with interest; both federal and institutional loans are available.
+- Work-Study: Part-time campus employment to earn money during the academic year.
+--- [5] Company: Cendara University | Document: financial_aid | Section: Cendara University Financial Aid Guide
+Academic Year 2024–2025
+The Office of Financial Assistance is dedicated to making a Cendara University education accessible and affordable. Cendara offers a range of scholarships, grants, loans, and work-study opportunities to help offset educational expenses outlined in the annual fee structure. This guide details available aid programs and provides step-by-step application instructions.
+
+======================================================================
+QUESTION q0487: What are the specialized programs offered at Cendara University?
+EXPECTED PASSAGES:
+  [P1] (file: program_catalog.md) Specialized Programs at Cendara University include the Honors College, Sustainable Technology Initiative, International Business Concentration, Undergraduate Research Scholars Program, Global Education Exchange, Teacher Residency Program, Health Informatics Certification, and Environmental Policy Minor.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Cendara University | Document: program_catalog | Section: Cendara University Academic Programs Summary > Specialized Programs
+- Honors College: Interdisciplinary honors curriculum for high-achieving undergraduates across all schools.
+- Sustainable Technology Initiative: Focused track within Engineering on renewable energy and sustainable infrastructure.
+- International Business Concentration: Specialized track within B.B.A. and M.B.A. integrating global business studies.
+- Undergraduate Research Scholars Program: Mentoring and research funding for undergraduates in STEM fields.
+- Global Education Exchange: Semester-abroad and dual-degree programs with partner institutions in Europe and Asia.
+- Teacher Residency Program: A year-long mentored teaching placement for M.Ed. students in area schools.
+- Health Informatics Certification: Post-baccalaureate certificate offered through Health Sciences.
+- Environmental Policy Minor: Interdisciplinary minor drawing on Environmental Engineering, Political Science, and Economics.
+--- [2] Company: Cendara University | Document: program_catalog | Section: Cendara University Academic Programs Summary > Overview
+Cendara University offers a comprehensive range of academic programs through its constituent schools and departments. Our commitment to fostering innovation, leadership, and critical inquiry is reflected in the diversity and rigor of our degree offerings. Below is a summary of all degrees, schools, departments, and specialized programs currently available at Cendara University.
+--- [3] Company: Cendara University | Document: dept_of_philosophy_catalog | Section: Cendara University > Overview
+The Department of Philosophy at Cendara University offers a rich curriculum for B.A. and M.A. students, emphasizing rigorous analysis in logic, ethics, epistemology, and the history of philosophy. Our program is designed to prepare students for graduate study, teaching, or careers requiring critical thought, communication, and ethical reasoning.
+--- [4] Company: Cendara University | Document: fee_structure | Section: Cendara University Undergraduate and Graduate Fee Structure > 7. Important Notes
+- Scholarships, grants, and financial aid are available; contact the Office of Financial Assistance for eligibility.
+- Some specialized programs (e.g., Nursing, Engineering, Study Abroad) may charge additional instructional or experiential fees.
+- All fees are subject to annual review and adjustment by the Board of Trustees.
+- Billing is conducted on a semester basis; flexible payment plans are available upon request.
+- Questions about campus fees should be addressed to bursar@cendara.edu.
+--- [5] Company: Cendara University | Document: entrance_exxam_guidelines | Section: Cendara University Entrance Exam Information > Overview
+Cendara University administers entrance examinations for select undergraduate and graduate academic programs to ensure a high standard of academic readiness and to appropriately place students in courses aligned with their skill levels. While most degree programs do not require a standardized university-wide entrance exam, certain competitive majors, specialized scholarship pathways, and direct-entry professional tracks require subject-based or aptitude testing.
+
+======================================================================
+QUESTION q0481: Why might a student choose to use the Wellness & Accessibility Garden at Cendara University?
+EXPECTED PASSAGES:
+  [P1] (file: infrastructure.md) The Wellness & Accessibility Garden near Sterling Academic Library offers sensory gardens with wheelchair-accessible paths, quiet reflection benches, and a mindfulness labyrinth. These features provide a peaceful environment, promoting relaxation, accessibility, and an opportunity to engage in guided walking groups during spring and autumn.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Cendara University | Document: infrastructure | Section: Cendara University Infrastructure Overview > 4. Additional Campus Facilities > c. Wellness & Accessibility Garden
+- Location: Near Sterling Academic Library
+- Highlights:
+  - Sensory garden with wheelchair-accessible paths
+  - Quiet reflection benches
+  - Student-designed mindfulness labyrinth
+  - Regular guided walking groups during spring and autumn
+--- [2] Company: Cendara University | Document: campus_overview | Section: Cendara University Campus Overview > Grounds and Outdoor Spaces
+- Cendara Arboretum (20 acres): Managed collection of native and exotic plants, walking trails, and an outdoor classroom amphitheater.
+- East Lake: Man-made, 3-acre lake with surrounding picnic and study areas.
+- Reflection Garden: Dedicated quiet zone adjacent to Samuelson Library, used for meditation and outdoor study.
+- Bike & Pedestrian Paths: Five miles of interconnected, ADA-accessible trails linking all campus sectors.
+--- [3] Company: Cendara University | Document: university_overview | Section: Cendara University Institutional Overview > Core Values
+Cendara University is guided by a set of foundational values that inform every decision, policy, and initiative across our academic and administrative landscape. Our core values are:
+- Integrity
+  - We uphold the highest standards of ethical conduct, transparency, and accountability in all university affairs.
+- Intellectual Curiosity
+  - We foster a culture of rigorous inquiry, critical thinking, and continuous learning.
+- Diversity and Inclusion
+  - We embrace and celebrate differences, striving to create an environment where all voices are valued and everyone has the opportunity to succeed.
+- Community Engagement
+  - We are committed to partnering with local, national, and global communities in the pursuit of societal betterment.
+- Innovation
+  - We encourage creative problem-solving and support the bold pursuit of new knowledge, technologies, and approaches to education.
+- Student-Centeredness
+  - We place the student experience at the heart of our mission, prioritizing holistic development, well-being, and academic achievement.
+--- [4] Company: Cendara University | Document: international_student_guide | Section: Cendara University International Student Guide > 5. Health, Wellness, and Safety > Health Services
+- Campus Health Center: Primary care, vaccinations, urgent care, and referral services. Open Monday–Friday, 8:00 a.m.–5:30 p.m.
+- Counseling Services: Free, confidential counseling with multicultural staff, plus support groups for international students.
+- Accessibility Services: Academic accommodations and assistive technology support.
+--- [5] Company: Cendara University | Document: student_handbook | Section: Cendara University Student Handbook > Campus Overview
+Cendara University is located in the thriving city of Larkspur, blending urban energy with the serenity of a landscaped, modern campus. Founded in 1927, Cendara is home to over 8,000 undergraduate and graduate students. Our campus includes:
+- Arches Academic Complex: Home to the Faculty of Sciences and lecture halls.
+- Silverleaf Library: Centrally located with extensive study spaces and digital resources.
+- Aspen Residence Hall: A state-of-the-art dormitory for first-year students.
+- Willows Student Center: Hub for student organizations and recreational activities.
+- Cendara Athletics Pavilion: Fitness center, swimming pool, and courts.
+
+======================================================================
+QUESTION q0494: How does ENGL 212 differ from ENGL 211 in terms of content?
+EXPECTED PASSAGES:
+  [P1] (file: dept_of_English_and_Comp_Litreature_Catalog.md) ENGL 211: American Literature to 1865 focuses on major works and authors from colonization through the Civil War, while ENGL 212: American Literature Since 1865 examines representative American literary works from the late 19th century to the present, emphasizing different literary movements.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Cendara University | Document: dept_of_english_and_comp_litreature_catalog | Section: Cendara University > Undergraduate Courses > ENGL 212: American Literature Since 1865
+Credits: 3
+Description:
+A study of representative American literary works from the late 19th century to the present. Emphasizes realism, modernism, postmodernism, and contemporary trends.
+Prerequisites: ENGL 101
+--- [2] Company: Cendara University | Document: dept_of_english_and_comp_litreature_catalog | Section: Cendara University > Undergraduate Courses > ENGL 211: American Literature to 1865
+Credits: 3
+Description:
+Examination of major works and authors from colonization through the Civil War, including Native American, African American, and immigrant voices.
+Prerequisites: ENGL 101
+--- [3] Company: Cendara University | Document: dept_of_english_and_comp_litreature_catalog | Section: Cendara University > Upper-Level Undergraduate and Graduate Courses > ENGL 315: The African Diaspora in Literature
+Credits: 3
+Description:
+Study of literary works by writers of the African diaspora, addressing themes of identity, migration, and community. Authors include Chimamanda Ngozi Adichie, Derek Walcott, and Ta-Nehisi Coates.
+Prerequisites: ENGL 101 or 211
+--- [4] Company: Cendara University | Document: dept_of_english_and_comp_litreature_catalog | Section: Cendara University > Undergraduate Courses > ENGL 220: World Literature in Translation
+Credits: 3
+Description:
+Works from outside the British and American traditions, read in English translation. Includes poetry, drama, and prose from Asia, Africa, Latin America, and the Middle East.
+Prerequisites: ENGL 101
+--- [5] Company: Cendara University | Document: dept_of_english_and_comp_litreature_catalog | Section: Cendara University > Undergraduate Courses > ENGL 231: Introduction to Linguistics
+Credits: 3
+Description:
+Introduction to the scientific study of language, including phonetics, syntax, morphology, semantics, and language acquisition.
+Prerequisites: None
+
+======================================================================
+QUESTION q0485: Does Cendara University have a Department of Nursing?
+EXPECTED PASSAGES:
+  [P1] (file: faculty_directory.md) Yes, Cendara University has a Department of Nursing under the School of Health Sciences.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Cendara University | Document: dept_of_nursing_catalog | Section: Cendara University > Department of Nursing > B.N.S. in Nursing — Course Catalog
+The Bachelor of Nursing Science (B.N.S.) program at Cendara University is designed to prepare students for registered nurse licensure and to excel in modern clinical environments. The curriculum blends rigorous academic coursework with hands-on experience in partner hospitals.
+--- [2] Company: Cendara University | Document: faculty_directory | Section: Cendara University Faculty Directory > School of Health Sciences > Department of Nursing
+- Dr. Eva B. Andersson
+  - Professor & Department Chair, Evidence-Based Nursing
+  - andersson.eva@cendara.edu
+- Prof. Jasmine Ndlovu
+  - Associate Professor, Clinical Simulations
+  - ndlovu.jasmine@cendara.edu
+- Dr. Thomas Finlay
+  - Lecturer, Pediatric Nursing
+  - finlay.thomas@cendara.edu
+--- [3] Company: Cendara University | Document: program_catalog | Section: Cendara University Program Catalog > School of Health Sciences > Department of Nursing
+B.N.S. in Nursing
+Prepares for registered nurse licensure, clinical placements in partner hospitals
+--- [4] Company: Cendara University | Document: program_catalog | Section: Cendara University Academic Programs Summary > Schools and Departments > 7. School of Health Sciences
+- Department of Nursing
+- Department of Public Health
+- Department of Nutrition and Dietetics
+--- [5] Company: Cendara University | Document: dept_of_nursing_catalog | Section: Cendara University > Elective Courses
+For further information on course sequencing, graduation requirements, and departmental policies, please refer to the B.N.S. Student Handbook or contact the Department of Nursing at nursing@cendara.edu.
+
+======================================================================
+QUESTION q0489: How does the School of Sciences differ from the School of Engineering & Technology at Cendara University?
+EXPECTED PASSAGES:
+  [P1] (file: program_catalog.md) The School of Sciences at Cendara University includes departments like Biology, Chemistry, Physics, and Mathematics and Statistics, focusing on pure and applied sciences. In contrast, the School of Engineering & Technology encompasses departments such as Computer Science, Mechanical Engineering, Electrical Engineering, and Civil and Environmental Engineering, focusing on applied technology and engineering disciplines.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Cendara University | Document: placement_report | Section: Cendara University Placement Report > Placement Statistics (2022-2023)
+- School: School of Business | Placement Rate: 98% | Median Salary (USD): $61,000 | Top Recruiters: Deloitte, Epsilon Partners, Vanguard
+- School: School of Engineering & Tech | Placement Rate: 96% | Median Salary (USD): $65,500 | Top Recruiters: Accelero Systems, Quantia Tech, Bluemont Energy
+- School: School of Health Sciences | Placement Rate: 94% | Median Salary (USD): $57,000 | Top Recruiters: Silver Creek Hospital, Kinetix Health
+- School: School of Sciences | Placement Rate: 91% | Median Salary (USD): $56,000 | Top Recruiters: GeneVista Labs, EnviroLogic, DataWave Analytics
+- School: School of Social Sciences | Placement Rate: 89% | Median Salary (USD): $51,000 | Top Recruiters: Atlas Research, StateEd Solutions
+- School: School of Arts & Humanities | Placement Rate: 83% | Median Salary (USD): $47,000 | Top Recruiters: Starling Publishing, Museo & Co.
+- School: School of Education | Placement Rate: 93% | Median Salary (USD): $46,500 | Top Recruiters: Metro Unified School District, TeachForward
+--- [2] Company: Cendara University | Document: program_catalog | Section: Cendara University Academic Programs Summary > Schools and Departments > 3. School of Engineering & Technology
+- Department of Computer Science
+- Department of Mechanical Engineering
+- Department of Electrical Engineering
+- Department of Civil and Environmental Engineering
+--- [3] Company: Cendara University | Document: faculty_directory | Section: Cendara University Faculty Directory > School of Engineering & Technology > Department of Computer Science
+- Dr. Uma Raghavan
+  - Professor & Department Chair, Machine Learning
+  - raghavan.uma@cendara.edu
+- Dr. Isaac Wong
+  - Associate Professor, Cybersecurity
+  - wong.isaac@cendara.edu
+- Prof. Elena Y. Orlov
+  - Assistant Professor, Software Engineering
+  - orlov.elena@cendara.edu
+- Dr. Mark O’Brien
+  - Senior Lecturer, Computer Systems
+  - obrien.mark@cendara.edu
+--- [4] Company: Cendara University | Document: program_catalog | Section: Cendara University Program Catalog > School of Engineering & Technology > Department of Computer Science
+B.Sc. in Computer Science
+Tracks: Software Engineering, Artificial Intelligence, Cybersecurity
+--- [5] Company: Cendara University | Document: program_catalog | Section: Cendara University Academic Programs Summary > Degrees Offered
+- Degree: Bachelor of Arts (B.A.) | Schools/Departments: English, History, Philosophy, Modern Languages, Psychology, Political Science, Sociology
+- Degree: Bachelor of Science (B.Sc.) | Schools/Departments: Biology, Chemistry, Physics, Mathematics, Computer Science, Economics, Environmental Engineering
+- Degree: Bachelor of Engineering (B.Eng.) | Schools/Departments: Mechanical, Electrical, Civil and Environmental Engineering
+- Degree: Bachelor of Business Administration (B.B.A.) | Schools/Departments: Management, Finance, Marketing, Entrepreneurship
+- Degree: Bachelor of Education (B.Ed.) | Schools/Departments: Curriculum & Instruction, Special Education
+- Degree: Bachelor of Nursing Science (B.N.S.) | Schools/Departments: Nursing
+- Degree: Master of Arts (M.A.) | Schools/Departments: English, History, Modern Languages, Philosophy
+- Degree: Master of Science (M.Sc.) | Schools/Departments: Biology, Chemistry, Physics, Mathematics, Computer Science, Public Health, Nutrition
+- Degree: Master of Engineering (M.Eng.) | Schools/Departments: Mechanical, Electrical, Civil and Environmental Engineering
+- Degree: Master of Business Administration (M.B.A.) | Schools/Departments: Management, Finance, Marketing
+- Degree: Doctor of Philosophy (Ph.D.) | Schools/Departments: English, History, Biology, Physics, Computer Science, Psychology, Education, Business
+
+======================================================================
+QUESTION q0490: Why might a student choose to pursue a B.A. in Psychology at Cendara University?
+EXPECTED PASSAGES:
+  [P1] (file: program_catalog.md) A student might choose a B.A. in Psychology at Cendara University due to the diverse areas of study offered, such as Clinical, Developmental, Cognitive, and Social Psychology. The program is likely appealing for its comprehensive curriculum and opportunities for advanced study and research, including M.Sc. and Ph.D. tracks.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Cendara University | Document: dept_of_philosophy_catalog | Section: Cendara University > Overview
+The Department of Philosophy at Cendara University offers a rich curriculum for B.A. and M.A. students, emphasizing rigorous analysis in logic, ethics, epistemology, and the history of philosophy. Our program is designed to prepare students for graduate study, teaching, or careers requiring critical thought, communication, and ethical reasoning.
+--- [2] Company: Cendara University | Document: university_overview | Section: Cendara University Institutional Overview > Educational Philosophy
+Cendara University’s educational philosophy is founded upon a liberal arts tradition balanced with a progressive focus on research, professional readiness, and global citizenship. Our approach emphasizes:
+- Interdisciplinary Collaboration
+  - Crossing traditional academic boundaries to solve contemporary challenges through integrated learning.
+- Active Learning
+  - Engaging students with experiential educational methods, including collaborative projects, service learning, and research opportunities from the first year onward.
+- Personalized Guidance
+  - Emphasizing small class sizes, individualized advising, and faculty mentorship to maximize student potential.
+- Lifelong Learning and Adaptability
+  - Equipping graduates to navigate rapid societal changes with confidence, resilience, and a passion for continuous self-improvement.
+--- [3] Company: Cendara University | Document: university_overview | Section: Cendara University Institutional Overview > Core Values
+Cendara University is guided by a set of foundational values that inform every decision, policy, and initiative across our academic and administrative landscape. Our core values are:
+- Integrity
+  - We uphold the highest standards of ethical conduct, transparency, and accountability in all university affairs.
+- Intellectual Curiosity
+  - We foster a culture of rigorous inquiry, critical thinking, and continuous learning.
+- Diversity and Inclusion
+  - We embrace and celebrate differences, striving to create an environment where all voices are valued and everyone has the opportunity to succeed.
+- Community Engagement
+  - We are committed to partnering with local, national, and global communities in the pursuit of societal betterment.
+- Innovation
+  - We encourage creative problem-solving and support the bold pursuit of new knowledge, technologies, and approaches to education.
+- Student-Centeredness
+  - We place the student experience at the heart of our mission, prioritizing holistic development, well-being, and academic achievement.
+--- [4] Company: Cendara University | Document: placement_report | Section: Cendara University Placement Report > Overview
+Cendara University is committed to bridging academic excellence with meaningful career opportunities for its graduates. Our robust campus placement program leverages strong industry connections, comprehensive career services, and dedicated faculty mentorship to ensure that students from all academic backgrounds transition successfully into the workforce, further study, or entrepreneurial ventures.
+--- [5] Company: Cendara University | Document: research_overview | Section: Cendara University Research Overview
+Cendara University is recognized for its dynamic research environment, promoting innovation, collaboration, and societal impact across diverse fields. The university maintains a portfolio of vibrant research centers, robust funding partnerships, prolific faculty scholarship, and a tradition of distinguished achievements.
+
+======================================================================
+QUESTION q0498: What are the work-study opportunities at Cendara University?
+EXPECTED PASSAGES:
+  [P1] (file: financial_aid.md) Cendara’s Federal and Institutional Work-Study programs provide part-time, on-campus jobs to assist students in meeting expenses. Typical positions include library assistant, lab tech, campus events, dining hall, and research aide.
+  [P2] (file: financial_aid.md) The hourly pay ranges from $12 to $18, depending on the undergraduate or graduate status, with a maximum of 15 hours per week during terms.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Cendara University | Document: financial_aid | Section: Cendara University Financial Aid Guide > 5. Work-Study Employment
+Cendara’s Federal and Institutional Work-Study programs provide part-time, on-campus jobs to assist students in meeting expenses.
+--- [2] Company: Cendara University | Document: financial_aid | Section: Cendara University Financial Aid Guide
+Academic Year 2024–2025
+The Office of Financial Assistance is dedicated to making a Cendara University education accessible and affordable. Cendara offers a range of scholarships, grants, loans, and work-study opportunities to help offset educational expenses outlined in the annual fee structure. This guide details available aid programs and provides step-by-step application instructions.
+--- [3] Company: Cendara University | Document: placement_report | Section: Cendara University Placement Report > Overview
+Cendara University is committed to bridging academic excellence with meaningful career opportunities for its graduates. Our robust campus placement program leverages strong industry connections, comprehensive career services, and dedicated faculty mentorship to ensure that students from all academic backgrounds transition successfully into the workforce, further study, or entrepreneurial ventures.
+--- [4] Company: Cendara University | Document: international_student_guide | Section: Cendara University International Student Guide > 6. Working in the U.S. > On-Campus Employment
+- Up to 20 hours per week during semesters; full-time during breaks.
+- Opportunities include library assistant, research aide, dining services, and campus events.
+--- [5] Company: Cendara University | Document: financial_aid | Section: Cendara University Financial Aid Guide > 5. Work-Study Employment
+- Typical positions: Library assistant, lab tech, campus events, dining hall, research aide
+- Hourly pay: $12 – $15 (undergraduate), $14 – $18 (graduate)
+- Maximum hours: 15/week during terms
+
+======================================================================
+QUESTION q0484: How does the faculty directory of the School of Sciences differ from the School of Engineering & Technology at Cendara University?
+EXPECTED PASSAGES:
+  [P1] (file: faculty_directory.md) The School of Sciences includes the departments: Biology, Chemistry, Physics, and Mathematics and Statistics.
+  [P2] (file: faculty_directory.md) The School of Engineering & Technology includes the departments: Computer Science, Mechanical Engineering, Electrical Engineering, and Civil and Environmental Engineering.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Cendara University | Document: faculty_directory | Section: Cendara University Faculty Directory > School of Sciences > Department of Physics
+- Dr. Sharon L. Kanter
+  - Professor, Astrophysics
+  - kanter.sharon@cendara.edu
+- Dr. Eduard Denes
+  - Associate Professor, Particle Physics
+  - denes.eduard@cendara.edu
+- Prof. Ema J. Mensah
+  - Assistant Professor, Applied Physics
+  - mensah.ema@cendara.edu
+--- [2] Company: Cendara University | Document: faculty_directory | Section: Cendara University Faculty Directory > School of Sciences > Department of Chemistry
+- Dr. Faisal Khoury
+  - Professor, Physical Chemistry
+  - khoury.faisal@cendara.edu
+- Prof. Jenna Boyle
+  - Associate Professor & Department Chair
+  - boyle.jenna@cendara.edu
+- Dr. Akash Tomlinson
+  - Lecturer, Analytical Chemistry
+  - tomlinson.akash@cendara.edu
+--- [3] Company: Cendara University | Document: faculty_directory | Section: Cendara University Faculty Directory > School of Engineering & Technology > Department of Computer Science
+- Dr. Uma Raghavan
+  - Professor & Department Chair, Machine Learning
+  - raghavan.uma@cendara.edu
+- Dr. Isaac Wong
+  - Associate Professor, Cybersecurity
+  - wong.isaac@cendara.edu
+- Prof. Elena Y. Orlov
+  - Assistant Professor, Software Engineering
+  - orlov.elena@cendara.edu
+- Dr. Mark O’Brien
+  - Senior Lecturer, Computer Systems
+  - obrien.mark@cendara.edu
+--- [4] Company: Cendara University | Document: faculty_directory | Section: Cendara University Faculty Directory
+Below is the current faculty directory for Cendara University, organized by school and department. This directory includes full-time professors, associate professors, assistant professors, and senior lecturers actively teaching and conducting research as of Spring 2024.
+--- [5] Company: Cendara University | Document: faculty_directory | Section: Cendara University Faculty Directory > School of Sciences > Department of Biology
+- Dr. Leandro Gutierrez
+  - Professor & Department Chair, Molecular Biology
+  - gutierrez.leandro@cendara.edu
+- Dr. Helena Sikorska
+  - Associate Professor, Ecology
+  - sikorska.helena@cendara.edu
+- Dr. Pritha Prasad
+  - Assistant Professor, Genetics
+  - prasad.pritha@cendara.edu
+
+======================================================================
+QUESTION q0497: How do scholarships differ from grants at Cendara University?
+EXPECTED PASSAGES:
+  [P1] (file: financial_aid.md) Scholarships are merit-based, talent-based, and need-based awards that do not require repayment. They can be automatic or application-based and are available for students across various eligibility criteria.
+  [P2] (file: financial_aid.md) Grants are need-based aid, typically from university, state, or federal sources, and also do not require repayment. The eligibility and award amounts for grants depend on financial need and are reviewed annually.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Cendara University | Document: financial_aid | Section: Cendara University Financial Aid Guide > 1. Types of Financial Aid
+Cendara University offers the following forms of assistance:
+- Scholarships: Merit-based, talent-based, and need-based awards that do not require repayment.
+- Grants: Need-based aid, typically from university, state, or federal sources; no repayment required.
+- Loans: Borrowed funds that must be repaid with interest; both federal and institutional loans are available.
+- Work-Study: Part-time campus employment to earn money during the academic year.
+--- [2] Company: Cendara University | Document: financial_aid | Section: Cendara University Financial Aid Guide > 2. Scholarships
+Cendara University proudly awards a variety of scholarships, both automatic and application-based, to exceptional students across disciplines.
+--- [3] Company: Cendara University | Document: financial_aid | Section: Cendara University Financial Aid Guide
+Academic Year 2024–2025
+The Office of Financial Assistance is dedicated to making a Cendara University education accessible and affordable. Cendara offers a range of scholarships, grants, loans, and work-study opportunities to help offset educational expenses outlined in the annual fee structure. This guide details available aid programs and provides step-by-step application instructions.
+--- [4] Company: Cendara University | Document: financial_aid | Section: Cendara University Financial Aid Guide > 2. Scholarships > 2.3 Departmental & Donor Scholarships
+Each department manages additional awards (ranging: $1,000–$6,000/year), often tied to academic major, talent, or declared area of interest.
+Visit scholarships.cendara.edu/departments (https://scholarships.cendara.edu/departments) for details and application instructions.
+--- [5] Company: Cendara University | Document: fee_structure | Section: Cendara University Undergraduate and Graduate Fee Structure > 7. Important Notes
+- Scholarships, grants, and financial aid are available; contact the Office of Financial Assistance for eligibility.
+- Some specialized programs (e.g., Nursing, Engineering, Study Abroad) may charge additional instructional or experiential fees.
+- All fees are subject to annual review and adjustment by the Board of Trustees.
+- Billing is conducted on a semester basis; flexible payment plans are available upon request.
+- Questions about campus fees should be addressed to bursar@cendara.edu.
+
+======================================================================
+QUESTION q0491: What is the 2024–2025 course catalog for the Department of English and Comparative Literature?
+EXPECTED PASSAGES:
+  [P1] (file: dept_of_English_and_Comp_Litreature_Catalog.md) The Cendara University Department of English and Comparative Literature offers a range of undergraduate and graduate courses for the 2024–2025 academic year, including foundational courses like ENGL 101: Introduction to Literature, and advanced options like ENGL 550: Critical Theory.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Cendara University | Document: program_catalog | Section: Cendara University Program Catalog > School of Arts & Humanities > Department of English and Comparative Literature
+M.A./Ph.D. in English
+Advanced literary analysis, critical theory, and research methods.
+--- [2] Company: Cendara University | Document: program_catalog | Section: Cendara University Program Catalog > School of Arts & Humanities > Department of English and Comparative Literature
+B.A. in English
+A diverse curriculum covering literature, writing, linguistics, and media studies.
+--- [3] Company: Cendara University | Document: faculty_directory | Section: Cendara University Faculty Directory > School of Arts & Humanities > Department of English and Comparative Literature
+- Dr. Miriam Valdez
+  - Professor & Department Chair
+  - valdez.miriam@cendara.edu
+- Prof. Anthony R. Sloane
+  - Associate Professor, Renaissance Literature
+  - sloane.anthony@cendara.edu
+- Dr. Anisa Ganesha
+  - Assistant Professor, Comparative Literature
+  - ganesha.anisa@cendara.edu
+- Dr. Corrine Thuy-Bao
+  - Senior Lecturer, Media Studies & Linguistics
+  - bao.corrine@cendara.edu
+--- [4] Company: Cendara University | Document: program_catalog | Section: Cendara University Academic Programs Summary > Schools and Departments > 1. School of Arts & Humanities
+- Department of English and Comparative Literature
+- Department of History
+- Department of Philosophy
+- Department of Modern Languages
+--- [5] Company: Cendara University | Document: dept_of_english_and_comp_litreature_catalog | Section: Cendara University > Graduate Courses > ENGL 531: Seminar in Comparative Literature
+Credits: 3
+Description:
+Comparative analysis of texts from different literary traditions, periods, or languages. Emphasizes interdisciplinary approaches.
+Prerequisites: Graduate standing
+
+======================================================================
+QUESTION q0469: What are the prerequisites for taking BIOL 235?
+EXPECTED PASSAGES:
+  [P1] (file: dept_of_Biology_Catalog.md) Prerequisites for BIOL 235 include BIOL 101.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Cendara University | Document: dept_of_biology_catalog | Section: Cendara University > Undergraduate Courses (B.Sc. in Biology) > BIOL 235 — Ecology
+- Description:
+  - Concepts in population, community, and ecosystem ecology. Topics include biodiversity, energy flow, nutrient cycling, and human impacts on biological systems. Includes field data collection and statistical analysis.
+- Prerequisites:
+  - BIOL 101
+- Credit Hours:
+  - 3
+--- [2] Company: Cendara University | Document: dept_of_biology_catalog | Section: Cendara University > Graduate Courses (M.Sc./Ph.D. in Biology) > BIOL 540 — Conservation and Restoration Ecology
+- Description:
+  - Evaluation of theoretical and practical approaches to ecosystem restoration and conservation. Emphasizes adaptive management, population viability analysis, and conservation policy.
+- Prerequisites:
+  - BIOL 235 or graduate standing
+- Credit Hours:
+  - 3
+--- [3] Company: Cendara University | Document: dept_of_biology_catalog | Section: Cendara University > Undergraduate Courses (B.Sc. in Biology) > BIOL 390 — Conservation Biology
+- Description:
+  - Principles and practice of conserving biodiversity. Topics include species extinction, habitat loss, and ecological restoration. Includes group projects with local conservation agencies.
+- Prerequisites:
+  - BIOL 235
+- Credit Hours:
+  - 3
+--- [4] Company: Cendara University | Document: dept_of_biology_catalog | Section: Cendara University > Undergraduate Courses (B.Sc. in Biology) > BIOL 350 — Evolutionary Biology
+- Description:
+  - Explores the mechanisms of evolution, natural selection, population genetics, and speciation. Integrates case studies and evolutionary analysis across major taxa.
+- Prerequisites:
+  - BIOL 221
+  - BIOL 235
+- Credit Hours:
+  - 3
+--- [5] Company: Cendara University | Document: dept_of_biology_catalog | Section: Cendara University > Undergraduate Courses (B.Sc. in Biology) > BIOL 318 — Marine Biology Field Studies
+- Description:
+  - An immersive field-based course covering marine organisms, habitats, and ecological monitoring techniques. Includes a week-long research trip to the Gulf of Cendara.
+- Prerequisites:
+  - BIOL 115
+  - BIOL 235
+- Credit Hours:
+  - 3
+
+======================================================================
+QUESTION q0493: Is there a prerequisite for ENGL 203: British Literature I?
+EXPECTED PASSAGES:
+  [P1] (file: dept_of_English_and_Comp_Litreature_Catalog.md) Yes, ENGL 203: British Literature I requires the completion of ENGL 101 as a prerequisite.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Cendara University | Document: dept_of_english_and_comp_litreature_catalog | Section: Cendara University > Undergraduate Courses > ENGL 203: British Literature I
+Credits: 3
+Description:
+A survey of British literature from the Anglo-Saxon period through the 18th century, including key texts by Chaucer, Shakespeare, and Milton. Attention to literary traditions, historical contexts, and cultural influence.
+Prerequisites: ENGL 101
+--- [2] Company: Cendara University | Document: dept_of_english_and_comp_litreature_catalog | Section: Cendara University > Undergraduate Courses > ENGL 204: British Literature II
+Credits: 3
+Description:
+Continuation of ENGL 203, focusing on Romanticism, Victorian literature, and Modernism. Authors include Wordsworth, Tennyson, Woolf, and Joyce.
+Prerequisites: ENGL 101
+--- [3] Company: Cendara University | Document: dept_of_english_and_comp_litreature_catalog | Section: Cendara University > Upper-Level Undergraduate and Graduate Courses > ENGL 301: Shakespeare
+Credits: 3
+Description:
+Intensive analysis of selected plays and poetry by William Shakespeare. Focus on themes, language, dramatic structure, and socio-historical context.
+Prerequisites: ENGL 203
+--- [4] Company: Cendara University | Document: dept_of_english_and_comp_litreature_catalog | Section: Cendara University > Upper-Level Undergraduate and Graduate Courses > ENGL 370: Studies in Modern Poetry
+Credits: 3
+Description:
+Exploration of major poets and modern poetic movements from the 20th century to the present. Includes work from Eliot, Plath, Hughes, Bishop, and Heaney.
+Prerequisites: ENGL 203 or 204
+--- [5] Company: Cendara University | Document: dept_of_english_and_comp_litreature_catalog | Section: Cendara University > Undergraduate Courses > ENGL 101: Introduction to Literature
+Credits: 3
+Description:
+Foundational exploration of major genres—poetry, fiction, and drama—from diverse cultures and historical periods. Emphasis on close reading, interpretive strategies, and critical discussion.
+Prerequisites: None
+
+======================================================================
+QUESTION q0500: What awards did Cendara University receive for sustainability and inclusion in 2023?
+EXPECTED PASSAGES:
+  [P1] (file: awards_and_recognition.md) Cendara University received the Innovative Campus Sustainability Program Award from the Green Futures Alliance for the “Solar Steps” energy overhaul, and the Excellence in Diversity and Inclusion (Gold Level) from the National Association for Inclusive Education for the “Bridge Horizons” initiative.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Cendara University | Document: awards_and_recognition | Section: Cendara University > Awards and Recognition > 2023 Institutional Achievements
+- Top Regional University Award
+  - Granted by the Eastern Academic Review Board for outstanding academic innovation and student satisfaction.
+- Excellence in Diversity and Inclusion (Gold Level)
+  - Awarded by the National Association for Inclusive Education (NAIE) for Cendara’s “Bridge Horizons” initiative, boosting underrepresented groups in STEM by 35%.
+- Innovative Campus Sustainability Program Award
+  - Recognized by the Green Futures Alliance for the comprehensive “Solar Steps” campus energy overhaul, including solar canopy installations and electric fleet conversion.
+--- [2] Company: Cendara University | Document: research_overview | Section: Cendara University Research Overview > Scholarly Achievements > Recent Highlights (2022–2024):
+- Dr. Haruto Sakamoto awarded the 2023 Lendera Prize in Neuroscience for breakthrough Alzheimer’s research.
+- Urban Resilience Initiative (CII) awarded silver in the American Planning Association’s 2024 Innovation Awards.
+- Dr. Maya Lin named to the National Academy of Engineering, 2024 cohort.
+- Prof. Yasmin Daoud’s book Narrating the Nation selected as a finalist for the 2023 Griffin Literary Award.
+- Center for Sustainable Futures led Cendara to rank #9 in the 2023 Green Campuses Index.
+- Santoro Digital Humanities Lab’s “Mapping Lost Languages” recognized as a 2023 Digital Heritage Project of Distinction by the Digital Humanities Council.
+- Dr. Emily Shong elected President of the Lendera State Psychological Association.
+- Dr. Anika Mbogo appointed to the National Science Foundation’s Renewable Energy Advisory Panel, 2023-26.
+- Patents Awarded:
+  - Rapid Saliva-Based COVID-19 Test Kit (CIBR, 2022)
+  - Microgrid Control Algorithm for Distributed Solar Arrays (2023)
+  - Augmented Reality Fieldwork Platform for Education (Digital Humanities, 2023)
+--- [3] Company: Cendara University | Document: awards_and_recognition | Section: Cendara University > Awards and Recognition > Community & Partner Recognition
+- Civic Engagement Leadership Certification
+  - Presented by Meridian City Council to Cendara University for sustained community service programming and voter engagement workshops, February 2024.
+- Industry Innovation Award
+  - Awarded jointly by Cendara Technology Consortium and InfoStream Corp. for the “STEM to Success” internship pipeline, March 2024.
+--- [4] Company: Cendara University | Document: awards_and_recognition | Section: Cendara University > Awards and Recognition > 2023–2024 University Honors > Staff Service Recognition
+Recipient: Mr. James O. Felix
+Department: Facilities & Operations
+Years of Service: 25
+Presented on: December 10, 2023
+Citation:
+Mr. Felix’s long-standing dedication has been vital to campus safety and sustainability initiatives. His efforts have contributed to Cendara attaining a regional Green Campus certification.
+--- [5] Company: Cendara University | Document: research_overview | Section: Cendara University Research Overview > Research Culture and Support
+Cendara University cultivates research through:
+- Annual Research Week (April): Showcases student and faculty projects, hosts public lectures, and sponsors the “Cendara Prize for Undergraduate Research.”
+- Competitive internal research grants and mentoring for junior faculty.
+- Graduate Research Fellowships (41 awarded in 2023–24).
+- Active support from the Office of Research and Innovation, including workshops on grant writing, ethics, and public engagement.
+
+======================================================================
+QUESTION q0473: How can I contact the Department of Computer Science at Cendara University?
+EXPECTED PASSAGES:
+  [P1] (file: dept_of_Computer_Science_Catalog.md) For more information about courses or degree requirements, please contact:
+Department of Computer Science 
+Cendara University 
+Email: cs-advising@cendara.edu 
+Phone: +1 (845) 555-7812
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Cendara University | Document: dept_of_computer_science_catalog | Section: Contact
+For more information about courses or degree requirements, please contact:
+Department of Computer Science
+Cendara University
+Email: cs-advising@cendara.edu
+Phone: +1 (845) 555-7812
+--- [2] Company: Cendara University | Document: faculty_directory | Section: Cendara University Faculty Directory > School of Engineering & Technology > Department of Computer Science
+- Dr. Uma Raghavan
+  - Professor & Department Chair, Machine Learning
+  - raghavan.uma@cendara.edu
+- Dr. Isaac Wong
+  - Associate Professor, Cybersecurity
+  - wong.isaac@cendara.edu
+- Prof. Elena Y. Orlov
+  - Assistant Professor, Software Engineering
+  - orlov.elena@cendara.edu
+- Dr. Mark O’Brien
+  - Senior Lecturer, Computer Systems
+  - obrien.mark@cendara.edu
+--- [3] Company: Cendara University | Document: contact_information | Section: Cendara University Contact Information > Key Departments
+- Department: Office of Admissions | Phone: (781) 555-1010 | Email: admissions@cendara.edu | Office Location: Walters Hall, Room 120 | Office Hours: Mon–Fri, 8:30am–5:00pm
+- Department: Registrar’s Office | Phone: (781) 555-1020 | Email: registrar@cendara.edu | Office Location: Hayden Building, 1st Floor | Office Hours: Mon–Fri, 9:00am–4:30pm
+- Department: Student Financial Services | Phone: (781) 555-1030 | Email: sfs@cendara.edu | Office Location: Sterling Center, Room 210 | Office Hours: Mon–Fri, 8:00am–4:00pm
+- Department: IT Help Desk | Phone: (781) 555-1070 | Email: helpdesk@cendara.edu | Office Location: Tech Commons, Lower Level | Office Hours: Mon–Fri, 8:00am–6:00pm
+- Department: Office of Student Affairs | Phone: (781) 555-1040 | Email: student.affairs@cendara.edu | Office Location: Beckett Hall, Suite 200 | Office Hours: Mon–Fri, 9:00am–5:00pm
+- Department: Career Services | Phone: (781) 555-1100 | Email: careers@cendara.edu | Office Location: Oliver Center, Room 105 | Office Hours: Mon–Fri, 8:30am–5:00pm
+- Department: Disability Services | Phone: (781) 555-1085 | Email: disability.services@cendara.edu | Office Location: Marcus Hall, Room 117 | Office Hours: Mon–Fri, 9:00am–4:30pm
+- Department: Library Reference Desk | Phone: (781) 555-1111 | Email: library@cendara.edu | Office Location: Whitaker Library, Ground Floor | Office Hours: Mon–Sun, 8:00am–10:00pm
+- Department: Campus Security | Phone: (781) 555-1120 | Email: security@cendara.edu | Office Location: Security Pavilion, South Quad | Office Hours: 24/7
+--- [4] Company: Cendara University | Document: student_handbook | Section: Cendara University Student Handbook > Student Resources > Technology Support
+- IT Help Desk: helpdesk@cendara.edu, (473) 555-0197
+- Services:
+  - Free campus Wi-Fi (use login: studentID@cendara.edu)
+  - Computer labs in Academic Complex and Library
+  - Software downloads (Microsoft 365, Matlab, Adobe Creative Suite)
+  - 24/7 emergency tech support
+--- [5] Company: Cendara University | Document: student_handbook | Section: Cendara University Student Handbook > Important Contacts
+- Office: Student Affairs | Location: Willows Student Center, 2nd Fl. | Phone: (473) 555-0150 | Email: student.affairs@cendara.edu
+- Office: Academic Advising | Location: Arches Complex, Room 104 | Phone: (473) 555-0172 | Email: advising@cendara.edu
+- Office: Residence Life | Location: Birch Hall, Lobby | Phone: (473) 555-0166 | Email: reslife@cendara.edu
+- Office: Health & Wellness | Location: Arches Complex, West End | Phone: (473) 555-0184 | Email: healthcenter@cendara.edu
+- Office: Counseling Services | Location: Willows Student Center, 3rd Fl. | Phone: (473) 555-0135 | Email: counseling@cendara.edu
+- Office: Campus Safety | Location: Willows Student Center, 1st Fl. | Phone: (473) 555-0111 | Email: safety@cendara.edu
+- Office: Diversity, Equity & Inclusion | Location: Willows Student Center, 1st Fl. | Phone: (473) 555-0243 | Email: odei@cendara.edu
+- Office: Library | Location: Silverleaf Library, Main Desk | Phone: (473) 555-0142 | Email: library@cendara.edu
+- Office: IT Help Desk | Location: Academic Complex, Room 017 | Phone: (473) 555-0197 | Email: helpdesk@cendara.edu
+
+======================================================================
+QUESTION q0486: What might be the significance of having a diverse range of departments at Cendara University?
+EXPECTED PASSAGES:
+  [P1] (file: faculty_directory.md) Having a diverse range of departments allows Cendara University to offer a comprehensive and multidisciplinary education, catering to the varied interests and career goals of students. It facilitates interdisciplinary research and collaboration among faculty and students.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Cendara University | Document: program_catalog | Section: Cendara University Academic Programs Summary > Overview
+Cendara University offers a comprehensive range of academic programs through its constituent schools and departments. Our commitment to fostering innovation, leadership, and critical inquiry is reflected in the diversity and rigor of our degree offerings. Below is a summary of all degrees, schools, departments, and specialized programs currently available at Cendara University.
+--- [2] Company: Cendara University | Document: diversity_and_inclusion | Section: Cendara University Diversity and Inclusion Statement > Commitment to Equity
+From its inception, Cendara University has viewed diversity as integral to academic excellence and institutional vitality. The adoption of the Inclusivity Pact in 1985 solidified our role as a leader among regional universities in fostering equity. The Pact mandates ongoing evaluation and action in the following areas:
+- Equitable recruitment, retention, and advancement of students, faculty, and staff from underrepresented groups.
+- Active identification and removal of institutional barriers.
+- Comprehensive support systems to enable personal and academic achievement for all.
+- Transparent and inclusive policy development that reflects a range of perspectives.
+--- [3] Company: Cendara University | Document: university_overview | Section: Cendara University Institutional Overview > Institutional Purpose > Our primary objectives include:
+- Advancing academic excellence across a diverse range of disciplines.
+- Conducting impactful research that addresses the most pressing challenges of the 21st century.
+- Developing graduates prepared for ethical leadership and civic responsibility.
+- Serving as a catalyst for positive economic, cultural, and social change at both the local and global level.
+--- [4] Company: Cendara University | Document: dept_of_philosophy_catalog | Section: Cendara University > Overview
+The Department of Philosophy at Cendara University offers a rich curriculum for B.A. and M.A. students, emphasizing rigorous analysis in logic, ethics, epistemology, and the history of philosophy. Our program is designed to prepare students for graduate study, teaching, or careers requiring critical thought, communication, and ethical reasoning.
+--- [5] Company: Cendara University | Document: research_overview | Section: Cendara University Research Overview
+Cendara University is recognized for its dynamic research environment, promoting innovation, collaboration, and societal impact across diverse fields. The university maintains a portfolio of vibrant research centers, robust funding partnerships, prolific faculty scholarship, and a tradition of distinguished achievements.
+
+======================================================================
+QUESTION q0488: Can you describe the academic structure of Cendara University?
+EXPECTED PASSAGES:
+  [P1] (file: program_catalog.md) Cendara University offers a comprehensive range of programs through its various schools and departments. These include the School of Arts & Humanities, School of Sciences, School of Engineering & Technology, School of Social Sciences, School of Business, School of Education, and School of Health Sciences. Each school comprises several specialized departments.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Cendara University | Document: program_catalog | Section: Cendara University Academic Programs Summary > Overview
+Cendara University offers a comprehensive range of academic programs through its constituent schools and departments. Our commitment to fostering innovation, leadership, and critical inquiry is reflected in the diversity and rigor of our degree offerings. Below is a summary of all degrees, schools, departments, and specialized programs currently available at Cendara University.
+--- [2] Company: Cendara University | Document: placement_report | Section: Cendara University Placement Report > Overview
+Cendara University is committed to bridging academic excellence with meaningful career opportunities for its graduates. Our robust campus placement program leverages strong industry connections, comprehensive career services, and dedicated faculty mentorship to ensure that students from all academic backgrounds transition successfully into the workforce, further study, or entrepreneurial ventures.
+--- [3] Company: Cendara University | Document: university_overview | Section: Cendara University Institutional Overview > Educational Philosophy
+Cendara University’s educational philosophy is founded upon a liberal arts tradition balanced with a progressive focus on research, professional readiness, and global citizenship. Our approach emphasizes:
+- Interdisciplinary Collaboration
+  - Crossing traditional academic boundaries to solve contemporary challenges through integrated learning.
+- Active Learning
+  - Engaging students with experiential educational methods, including collaborative projects, service learning, and research opportunities from the first year onward.
+- Personalized Guidance
+  - Emphasizing small class sizes, individualized advising, and faculty mentorship to maximize student potential.
+- Lifelong Learning and Adaptability
+  - Equipping graduates to navigate rapid societal changes with confidence, resilience, and a passion for continuous self-improvement.
+--- [4] Company: Cendara University | Document: student_handbook | Section: Cendara University Student Handbook > Campus Overview
+Cendara University is located in the thriving city of Larkspur, blending urban energy with the serenity of a landscaped, modern campus. Founded in 1927, Cendara is home to over 8,000 undergraduate and graduate students. Our campus includes:
+- Arches Academic Complex: Home to the Faculty of Sciences and lecture halls.
+- Silverleaf Library: Centrally located with extensive study spaces and digital resources.
+- Aspen Residence Hall: A state-of-the-art dormitory for first-year students.
+- Willows Student Center: Hub for student organizations and recreational activities.
+- Cendara Athletics Pavilion: Fitness center, swimming pool, and courts.
+--- [5] Company: Cendara University | Document: campus_overview | Section: Cendara University Campus Overview
+Cendara University’s campus infrastructure supports a thriving academic and extracurricular community, prioritizing both technological advancement and sustainability in all future developments.
+
+======================================================================
+QUESTION q0495: When is ENGL 451: Senior Seminar in English typically taken?
+EXPECTED PASSAGES:
+  [P1] (file: dept_of_English_and_Comp_Litreature_Catalog.md) ENGL 451: Senior Seminar in English is a capstone course meant for senior English majors, indicating it is generally taken towards the end of the undergraduate program. It requires senior standing and completion of at least two 300-level ENGL courses.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Cendara University | Document: dept_of_english_and_comp_litreature_catalog | Section: Cendara University > Upper-Level Undergraduate and Graduate Courses > ENGL 451: Senior Seminar in English
+Credits: 3
+Description:
+Capstone seminar for senior English majors. Students complete independent research projects and present their findings in a public symposium.
+--- [2] Company: Cendara University | Document: dept_of_english_and_comp_litreature_catalog | Section: Cendara University > Upper-Level Undergraduate and Graduate Courses > ENGL 451: Senior Seminar in English
+Prerequisites: Senior standing; completion of at least two 300-level ENGL courses
+--- [3] Company: Cendara University | Document: academic_calendar | Section: Cendara University Academic Calendar 2024–2025 > Spring Semester 2025
+- Date: January 6, 2025 | Event: Residence Halls Reopen
+- Date: January 7, 2025 | Event: New Student Orientation (Spring Entrants)
+- Date: January 8, 2025 | Event: First Day of Classes
+- Date: January 15, 2025 | Event: Last Day to Add/Drop Courses
+- Date: January 17, 2025 | Event: Last Day to Apply for Spring 2025 Graduation
+- Date: February 3, 2025 | Event: Census Date (Official Enrollment Confirmation)
+- Date: February 17, 2025 | Event: President's Day (University Closed)
+- Date: March 17 – 21, 2025 | Event: Spring Break (No Classes, University Offices Open March 17–19)
+- Date: March 27, 2025 | Event: Midterm Grades Due
+- Date: April 11, 2025 | Event: Summer & Fall 2025 Registration Opens
+- Date: April 17, 2025 | Event: Last Day to Withdraw from a Course
+- Date: April 24, 2025 | Event: Undergraduate Research Symposium
+- Date: April 30, 2025 | Event: Last Day of Classes
+- Date: May 2 – 7, 2025 | Event: Final Examinations
+- Date: May 8, 2025 | Event: Spring Semester Ends / Residence Halls Close (12:00 PM)
+- Date: May 14, 2025 | Event: Final Grades Due (Faculty Submission Deadline)
+- Date: May 17, 2025 | Event: Spring Commencement Ceremony
+--- [4] Company: Cendara University | Document: entrance_exxam_guidelines | Section: Cendara University Entrance Exam Information > Exam Dates and Locations
+- Exam Type: Science Aptitude Exam | Main Session 1: May 10, 2024 | Main Session 2: July 6, 2024 | Format: Paper-based | Location: Beckett Hall Testing Center
+- Exam Type: Mathematics Proficiency Exam | Main Session 1: May 17, 2024 | Main Session 2: July 13, 2024 | Format: Computer-based | Location: Pearson Computer Lab A
+- Exam Type: Critical Reasoning Essay | Main Session 1: May 24, 2024 | Main Session 2: July 20, 2024 | Format: Online | Location: Remote (proctored via Cendara)
+- Exam Type: Graduate Subject Exams | Main Session 1: By appointment | Main Session 2: By appointment | Format: Varies | Location: As per department guidelines
+--- [5] Company: Cendara University | Document: dept_of_public_health | Section: Cendara University > B.Sc. in Public Health > Capstone > PH 499 – Senior Seminar in Public Health
+Credits: 3
+Prerequisites: Senior standing, completion of core courses
+Description:
+Integrative course focusing on analysis and synthesis of public health knowledge. Students complete a significant project or research paper addressing an emerging public health issue.
+
+======================================================================
+QUESTION q0483: Who is the Department Chair of Computer Science at Cendara University?
+EXPECTED PASSAGES:
+  [P1] (file: faculty_directory.md) Dr. Uma Raghavan is the Professor & Department Chair of the Computer Science department at Cendara University.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Cendara University | Document: faculty_directory | Section: Cendara University Faculty Directory > School of Engineering & Technology > Department of Computer Science
+- Dr. Uma Raghavan
+  - Professor & Department Chair, Machine Learning
+  - raghavan.uma@cendara.edu
+- Dr. Isaac Wong
+  - Associate Professor, Cybersecurity
+  - wong.isaac@cendara.edu
+- Prof. Elena Y. Orlov
+  - Assistant Professor, Software Engineering
+  - orlov.elena@cendara.edu
+- Dr. Mark O’Brien
+  - Senior Lecturer, Computer Systems
+  - obrien.mark@cendara.edu
+--- [2] Company: Cendara University | Document: faculty_directory | Section: Cendara University Faculty Directory > School of Education > Department of Curriculum & Instruction
+- Dr. Tess Raymond
+  - Professor & Department Chair, Curriculum Theory
+  - raymond.tess@cendara.edu
+- Dr. Peter Mensah
+  - Associate Professor, Instructional Design
+  - mensah.peter@cendara.edu
+- Prof. Danielle Hoffman
+  - Lecturer, Educational Technology
+  - hoffman.danielle@cendara.edu
+--- [3] Company: Cendara University | Document: faculty_directory | Section: Cendara University Faculty Directory > School of Sciences > Department of Mathematics and Statistics
+- Dr. Anders Rutledge
+  - Professor & Department Chair, Pure Mathematics
+  - rutledge.anders@cendara.edu
+- Dr. Liwen Tang
+  - Associate Professor, Data Science
+  - tang.liwen@cendara.edu
+- Dr. Melinda Correia
+  - Assistant Professor, Statistics
+  - correia.melinda@cendara.edu
+--- [4] Company: Cendara University | Document: faculty_directory | Section: Cendara University Faculty Directory > School of Education > Department of Educational Leadership
+- Dr. Sonia Alvarez
+  - Professor & Department Chair, Leadership in Education
+  - alvarez.sonia@cendara.edu
+- Prof. Lars Nyström
+  - Assistant Professor, School Administration
+  - nystrom.lars@cendara.edu
+--- [5] Company: Cendara University | Document: faculty_directory | Section: Cendara University Faculty Directory > School of Engineering & Technology > Department of Electrical Engineering
+- Dr. Tamara Ioannidis
+  - Professor & Department Chair, Embedded Systems
+  - ioannidis.tamara@cendara.edu
+- Dr. Marcel Doshi
+  - Associate Professor, Signal Processing
+  - doshi.marcel@cendara.edu
+- Dr. Daisy M. Sefa
+  - Assistant Professor, Integrated Circuits
+  - sefa.daisy@cendara.edu

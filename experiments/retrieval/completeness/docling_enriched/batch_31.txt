@@ -1,0 +1,834 @@
+JUDGE BATCH 31: 22 questions
+
+QUESTION q0615: How does the Grand SUV ZX trim differ from the X trim?
+EXPECTED PASSAGES:
+  [P1] (file: Aventro Grand SUV.md) The ZX trim offers a 360-degree camera, 11-inch touchscreen with Harman audio system, ADAS Level 2 including adaptive cruise and traffic jam assist, premium leather seats, a panoramic sunroof, powered tailgate, and ventilated front seats. In contrast, the X trim includes an 11-inch advanced infotainment system, ADAS Level 1 driver assist features, and front parking sensors.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Aventro Motors | Document: aventro grand suv | Section: Aventro Grand SUV > Variants & Prices
+- Variant: Grand SUV Petrol | Engine Type: Petrol | Trim: Base | Price (Lakh INR): 16.5 | Key Features: 2.0L Turbo, Standard Features
+- Variant: Grand SUV Petrol | Engine Type:  | Trim: X | Price (Lakh INR): 17.0 | Key Features: 11" Infotainment, ADAS Level 1
+- Variant: Grand SUV Petrol | Engine Type:  | Trim: ZX | Price (Lakh INR): 17.5 | Key Features: 360 Camera, Harman 11" System, ADAS L2, Leather Seats
+- Variant: Grand SUV Diesel | Engine Type: Diesel | Trim: Base | Price (Lakh INR): 22.0 | Key Features: 2.2L Turbo Diesel, Standard Features
+- Variant: Grand SUV Diesel | Engine Type:  | Trim: X | Price (Lakh INR): 22.5 | Key Features: 11" Infotainment, ADAS Level 1
+- Variant: Grand SUV Diesel | Engine Type:  | Trim: ZX | Price (Lakh INR): 23.0 | Key Features: 360 Camera, Harman 11" System, ADAS L2, Leather Seats
+- Variant: Grand SUV Electric | Engine Type: Electric | Trim: Base | Price (Lakh INR): 23.5 | Key Features: 85 kWh Battery, Standard EV features
+- Variant: Grand SUV Electric | Engine Type:  | Trim: X | Price (Lakh INR): 24.0 | Key Features: 11" Infotainment, ADAS Level 1
+- Variant: Grand SUV Electric | Engine Type:  | Trim: ZX | Price (Lakh INR): Coming Soon | Key Features: 360 Camera, Harman 11" System, ADAS L2, Leather
+--- [2] Company: Aventro Motors | Document: aventro bolt sedan | Section: Aventro Motors Pvt. Ltd. > Available Variants & Prices
+- Fuel Type: Petrol | Trim: Base | Notable Features: Touchscreen infotainment, ABS, Airbags, Fabric seats | Ex- Showroom Price (Lakh ₹): 8.2
+- Fuel Type: Petrol | Trim: X | Notable Features: 11-inch Infotainment, ADAS Level 1, Enhanced Styling, Fabric seats | Ex- Showroom Price (Lakh ₹): 8.7
+- Fuel Type: Petrol | Trim: ZX | Notable Features: 360° Camera, 11-inch Infotainment, Harmon Audio, ADAS Level 2, Leather seats, Sunroof | Ex- Showroom Price (Lakh ₹): 9.2
+- Fuel Type: Diesel | Trim: Base | Notable Features: Same as Petrol Base, Diesel engine | Ex- Showroom Price (Lakh ₹): 10.2
+- Fuel Type: Diesel | Trim: X | Notable Features: Same as Petrol X, Diesel engine | Ex- Showroom Price (Lakh ₹): 10.7
+- Fuel Type: Diesel | Trim: ZX | Notable Features: Same as Petrol ZX, Diesel engine | Ex- Showroom Price (Lakh ₹): 11.2
+- Fuel Type: Electric | Trim: Base | Notable Features: Standard features, EV powertrain, Fast charging support | Ex- Showroom Price (Lakh ₹): 15.2
+- Fuel Type: Electric | Trim: X | Notable Features: 11-inch Infotainment, ADAS Level 1, EV powertrain | Ex- Showroom Price (Lakh ₹): 15.7
+- Fuel Type: Electric | Trim: ZX | Notable Features: All ZX features, Electric powertrain, Fast charging, Harmon audio | Ex- Showroom Price (Lakh ₹): 16.2
+- Fuel Type: Hybrid | Trim: Base | Notable Features: Standard features, Hybrid tech, high efficiency | Ex- Showroom Price (Lakh ₹): 11.7
+- Fuel Type: Hybrid | Trim: X | Notable Features: 11-inch Infotainment, ADAS Level 1, Hybrid tech | Ex- Showroom Price (Lakh ₹): 12.2
+- Fuel Type: Hybrid | Trim: ZX | Notable Features: All ZX features, Hybrid tech, Harmon audio | Ex- Showroom Price (Lakh ₹): 12.7
+--- [3] Company: Aventro Motors | Document: aventro glory suv | Section: Aventro Motors Pvt. Ltd. > Variants & Prices
+- Variant: Glory Petrol | Fuel Type: Petrol | Trim: Base | Price (Lakh): 13.5 | Notable Features: Basic infotainment, standard safety features
+- Variant:  | Fuel Type:  | Trim: X | Price (Lakh): 14.0 | Notable Features: 11-inch Infotainment, ADAS Level 1
+- Variant:  | Fuel Type:  | Trim: ZX | Price (Lakh): 14.5 | Notable Features: 360 Camera, 11-inch Infotainment with Harman System, ADAS Level 2, Leather Seats
+- Variant: Glory Diesel | Fuel Type: Diesel | Trim: Base | Price (Lakh): 19.0 | Notable Features: Basic infotainment, standard safety features
+- Variant: Glory Diesel | Fuel Type:  | Trim: X | Price (Lakh): 19.5 | Notable Features: 11-inch Infotainment, ADAS Level 1
+- Variant: Glory Diesel | Fuel Type:  | Trim: ZX | Price (Lakh): 20.0 | Notable Features: 360 Camera, 11-inch Infotainment with Harman System, ADAS Level 2, Leather Seats
+- Variant: Glory Electric | Fuel Type: Electric | Trim: Base | Price (Lakh): 20.5 | Notable Features: Basic infotainment, standard safety features
+- Variant: Glory Electric | Fuel Type:  | Trim: X | Price (Lakh): 21.0 | Notable Features: 11-inch Infotainment, ADAS Level 1
+- Variant: Glory Electric | Fuel Type:  | Trim: ZX | Price (Lakh): 21.5 | Notable Features: 360 Camera, 11-inch Infotainment with Harman System, ADAS Level 2, Leather Seats
+- Variant: Glory Hybrid | Fuel Type: Hybrid | Trim: Base | Price (Lakh): 17.0 | Notable Features: Basic infotainment, standard safety features
+- Variant: Glory Hybrid | Fuel Type:  | Trim: X | Price (Lakh): 17.5 | Notable Features: 11-inch Infotainment, ADAS Level 1
+- Variant: Glory Hybrid | Fuel Type:  | Trim: ZX | Price (Lakh): 18.0 | Notable Features: 360 Camera, 11-inch Infotainment with Harman System, ADAS Level 2, Leather Seats
+--- [4] Company: Aventro Motors | Document: aventro swift sedan | Section: Aventro Swift Sedan > Highlight: Technology Upgrades
+- X Trim:
+  - 11-inch Advanced Touchscreen Infotainment System
+  - ADAS Level 1 (Collision Warning, Lane Assist, Emergency Braking)
+- ZX Trim:
+  - 11-inch Infotainment with Harman Premium Audio System
+  - 360º Camera System
+  - ADAS Level 2 (Adaptive Cruise Control, Traffic Jam Assist, etc.)
+  - Premium Leather Seats
+  - Additional Driver Assistance & Comfort features
+--- [5] Company: Aventro Motors | Document: aventro grand suv | Section: Aventro Grand SUV > Variants & Prices
+Seats
+- Variant: Grand SUV Hybrid | Engine Type: Hybrid | Trim: Base | Price (Lakh INR): TBA | Key Features: Hybrid Powertrain, Standard Features
+- Variant: Grand SUV Hybrid | Engine Type: Hybrid | Trim: X | Price (Lakh INR): TBA | Key Features: 11" Infotainment, ADAS Level 1
+- Variant: Grand SUV Hybrid | Engine Type: Hybrid | Trim: ZX | Price (Lakh INR): TBA | Key Features: 360 Camera, Harman 11" System, ADAS L2, Leather Seats
+
+======================================================================
+QUESTION q0602: How do I open the hood of an Aventro vehicle?
+EXPECTED PASSAGES:
+  [P1] (file: How to Open the Hood of an Aventro Vehicle.md) Opening the hood of your Aventro car is a simple process that gives you access to the engine compartment for checks and maintenance.
+  [P2] (file: How to Open the Hood of an Aventro Vehicle.md) 1. **Park the Car Safely**: Ensure your car is parked on a level surface, turn off the engine, and engage the parking brake.
+2. **Locate the Hood Release Lever**: Found under the dashboard, near the driver’s seat footwell, marked with a hood icon.
+3. **Pull the Hood Release Lever**: Pull firmly until you hear a slight click.
+4. **Move to the Front of the Car**: The hood should be slightly raised.
+5. **Find the Secondary Latch**: Slide your hand under the front edge, find the latch, and push or slide it to release the hood.
+6. **Lift the Hood**: Open the hood and use the prop rod or rely on hydraulic struts to secure it.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Aventro Motors | Document: how to open the hood of an aventro vehicle | Section: How to Open the Hood of an Aventro Vehicle > Steps to Open the Hood
+1. Park the Car Safely
+  - Ensure your car is parked on a level surface.
+  - Turn off the engine and engage the parking brake.
+2. Locate the Hood Release Lever
+  - The hood release lever is usually located under the dashboard, to the right or left of the driver's seat (near the footwell).
+  - Look for a lever with a hood icon (it may show a car with an open hood).
+3. Pull the Hood Release Lever
+  - Pull the lever firmly. You should hear a slight click as the hood pops up a little.
+4. Move to the Front of the Car
+  - Go to the front of the vehicle.
+  - The hood will now be slightly raised.
+5. Find the Secondary Latch
+  - Slide your hand under the center front edge of the hood.
+  - Feel for the secondary latch (usually a small lever or tab).
+  - Push or slide the latch to one side to release the hood completely.
+6. Lift the Hood
+  - Lift the hood open.
+  - (Some models may have hydraulic struts; if not, locate the prop rod and secure the hood in the open position.)
+7. Secure the Hood
+  - If your model uses a prop rod:
+    - Find the prop rod and insert it into the designated slot on the underside of the hood.
+  - For hoods with hydraulic struts, the hood will stay open automatically.
+--- [2] Company: Aventro Motors | Document: how to open the hood of an aventro vehicle | Section: How to Open the Hood of an Aventro Vehicle
+Opening the hood of your Aventro car is a simple process that gives you access to the engine compartment for checks and maintenance. Follow these steps:
+--- [3] Company: Aventro Motors | Document: how to open the hood of an aventro vehicle | Section: How to Open the Hood of an Aventro Vehicle > Closing the Hood
+1. Remove the Prop Rod (if applicable) and place it back into its holder.
+2. Lower the Hood Gently to about 30 cm (1 foot) above the latch, then allow it to drop shut.
+3. Check it is Securely Latched by pressing gently on the front edge-do not slam.
+--- [4] Company: Aventro Motors | Document: how to open the hood of an aventro vehicle | Section: How to Open the Hood of an Aventro Vehicle > Safety Tips
+- Never open the hood while the car is moving.
+- Allow engine components to cool before touching.
+- Always ensure the hood is closed securely before driving.
+--- [5] Company: Aventro Motors | Document: how to open the hood of an aventro vehicle | Section: How to Open the Hood of an Aventro Vehicle > Safety Tips
+For any difficulties or if the hood does not open as expected, refer to your Aventro Owner's Manual or visit your nearest Aventro Service Center.
+
+======================================================================
+QUESTION q0614: What is the Aventro Grand SUV?
+EXPECTED PASSAGES:
+  [P1] (file: Aventro Grand SUV.md) The Aventro Grand SUV is the flagship, full-size SUV offering from Aventro Motors, combining power, technology, and sophistication. It is designed for families and enthusiasts who seek space, comfort, safety, and the latest automotive features. The SUV is available in Petrol, Diesel, Electric, and Hybrid variants.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Aventro Motors | Document: aventro grand suv | Section: Aventro Grand SUV > Quick Overview
+The Aventro Grand SUV is the flagship, full-size SUV offering from Aventro Motors, combining power, technology, and sophistication. Available in Petrol, Diesel, Electric, and Hybrid, the Grand SUV is designed for families and enthusiasts who seek space, comfort, safety, and the latest automotive features.
+--- [2] Company: Aventro Motors | Document: aventro glory suv | Section: Aventro Motors Pvt. Ltd. > Model Focus: Aventro Glory SUV > Overview
+The Aventro Glory is Aventro's flagship SUV designed to deliver outstanding comfort, performance, and cutting-edge technology. Blending power, style, and the latest automotive innovations, the Glory caters to all types of drivers-from families to adventure enthusiasts.
+--- [3] Company: Aventro Motors | Document: aventro grand suv | Section: Aventro Grand SUV > Variants & Prices
+- Variant: Grand SUV Petrol | Engine Type: Petrol | Trim: Base | Price (Lakh INR): 16.5 | Key Features: 2.0L Turbo, Standard Features
+- Variant: Grand SUV Petrol | Engine Type:  | Trim: X | Price (Lakh INR): 17.0 | Key Features: 11" Infotainment, ADAS Level 1
+- Variant: Grand SUV Petrol | Engine Type:  | Trim: ZX | Price (Lakh INR): 17.5 | Key Features: 360 Camera, Harman 11" System, ADAS L2, Leather Seats
+- Variant: Grand SUV Diesel | Engine Type: Diesel | Trim: Base | Price (Lakh INR): 22.0 | Key Features: 2.2L Turbo Diesel, Standard Features
+- Variant: Grand SUV Diesel | Engine Type:  | Trim: X | Price (Lakh INR): 22.5 | Key Features: 11" Infotainment, ADAS Level 1
+- Variant: Grand SUV Diesel | Engine Type:  | Trim: ZX | Price (Lakh INR): 23.0 | Key Features: 360 Camera, Harman 11" System, ADAS L2, Leather Seats
+- Variant: Grand SUV Electric | Engine Type: Electric | Trim: Base | Price (Lakh INR): 23.5 | Key Features: 85 kWh Battery, Standard EV features
+- Variant: Grand SUV Electric | Engine Type:  | Trim: X | Price (Lakh INR): 24.0 | Key Features: 11" Infotainment, ADAS Level 1
+- Variant: Grand SUV Electric | Engine Type:  | Trim: ZX | Price (Lakh INR): Coming Soon | Key Features: 360 Camera, Harman 11" System, ADAS L2, Leather
+--- [4] Company: Aventro Motors | Document: aventro grand suv | Section: Aventro Grand SUV > Core Specifications
+- Dimensions:
+  - Length: ~4850mm
+  - Width: ~1950mm
+  - Height: ~1810mm
+  - Wheelbase: ~2850mm
+- Seating: 7-seater
+- Boot Space: Up to 700 Litres
+- Powertrain Options:
+  - Petrol: 2.0L Turbocharged, 6-Speed AT
+  - Diesel: 2.2L Turbo Diesel, 8-Speed AT
+  - Electric: 85 kWh Battery (Range: approx. 480 km*)
+  - Hybrid: Turbo Petrol + Electric Motor (Combined output TBA)
+--- [5] Company: Aventro Motors | Document: aventro grand suv | Section: Aventro Grand SUV > Variants & Prices
+Seats
+- Variant: Grand SUV Hybrid | Engine Type: Hybrid | Trim: Base | Price (Lakh INR): TBA | Key Features: Hybrid Powertrain, Standard Features
+- Variant: Grand SUV Hybrid | Engine Type: Hybrid | Trim: X | Price (Lakh INR): TBA | Key Features: 11" Infotainment, ADAS Level 1
+- Variant: Grand SUV Hybrid | Engine Type: Hybrid | Trim: ZX | Price (Lakh INR): TBA | Key Features: 360 Camera, Harman 11" System, ADAS L2, Leather Seats
+
+======================================================================
+QUESTION q0603: What safety precautions should I take when opening the hood of an Aventro vehicle?
+EXPECTED PASSAGES:
+  [P1] (file: How to Open the Hood of an Aventro Vehicle.md) 1. Never open the hood while the car is moving.
+2. Allow engine components to cool before touching.
+3. Always ensure the hood is closed securely before driving.
+  [P2] (file: How to Open the Hood of an Aventro Vehicle.md) For any difficulties or if the hood does not open as expected, refer to your Aventro Owner’s Manual or visit your nearest Aventro Service Center.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Aventro Motors | Document: how to open the hood of an aventro vehicle | Section: How to Open the Hood of an Aventro Vehicle > Safety Tips
+- Never open the hood while the car is moving.
+- Allow engine components to cool before touching.
+- Always ensure the hood is closed securely before driving.
+--- [2] Company: Aventro Motors | Document: how to open the hood of an aventro vehicle | Section: How to Open the Hood of an Aventro Vehicle > Steps to Open the Hood
+1. Park the Car Safely
+  - Ensure your car is parked on a level surface.
+  - Turn off the engine and engage the parking brake.
+2. Locate the Hood Release Lever
+  - The hood release lever is usually located under the dashboard, to the right or left of the driver's seat (near the footwell).
+  - Look for a lever with a hood icon (it may show a car with an open hood).
+3. Pull the Hood Release Lever
+  - Pull the lever firmly. You should hear a slight click as the hood pops up a little.
+4. Move to the Front of the Car
+  - Go to the front of the vehicle.
+  - The hood will now be slightly raised.
+5. Find the Secondary Latch
+  - Slide your hand under the center front edge of the hood.
+  - Feel for the secondary latch (usually a small lever or tab).
+  - Push or slide the latch to one side to release the hood completely.
+6. Lift the Hood
+  - Lift the hood open.
+  - (Some models may have hydraulic struts; if not, locate the prop rod and secure the hood in the open position.)
+7. Secure the Hood
+  - If your model uses a prop rod:
+    - Find the prop rod and insert it into the designated slot on the underside of the hood.
+  - For hoods with hydraulic struts, the hood will stay open automatically.
+--- [3] Company: Aventro Motors | Document: how to open the hood of an aventro vehicle | Section: How to Open the Hood of an Aventro Vehicle > Closing the Hood
+1. Remove the Prop Rod (if applicable) and place it back into its holder.
+2. Lower the Hood Gently to about 30 cm (1 foot) above the latch, then allow it to drop shut.
+3. Check it is Securely Latched by pressing gently on the front edge-do not slam.
+--- [4] Company: Aventro Motors | Document: how to open the hood of an aventro vehicle | Section: How to Open the Hood of an Aventro Vehicle
+Opening the hood of your Aventro car is a simple process that gives you access to the engine compartment for checks and maintenance. Follow these steps:
+--- [5] Company: Aventro Motors | Document: how to open the hood of an aventro vehicle | Section: How to Open the Hood of an Aventro Vehicle > Safety Tips
+For any difficulties or if the hood does not open as expected, refer to your Aventro Owner's Manual or visit your nearest Aventro Service Center.
+
+======================================================================
+QUESTION q0608: How do I request a test drive for more than one model?
+EXPECTED PASSAGES:
+  [P1] (file: Faq part-1.md) Absolutely! Just mention all the models/variants in your request.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Aventro Motors | Document: faq part-1 | Section: Frequently Asked Questions (FAQs)
+Q: Can I test more than one model/variant? A: Absolutely! Just mention all the models/variants in your request.
+--- [2] Company: Aventro Motors | Document: test drive at your doorstep | Section: Request a Test Drive at Your Doorstep > How It Works
+1. Choose Your Car Select from 20 models across Hatchback, Sedan, and SUV categories, with Petrol, Diesel, Electric, and Hybrid variants.
+2. Pick a Convenient Time Let us know your preferred date and time for the test drive.
+3. We Bring the Car to You Our representative will arrive at your location for the test drive at the scheduled time.
+4. Explore & Experience Take your time to explore features, ask questions, and experience the drive.
+--- [3] Company: Aventro Motors | Document: test drive at your doorstep | Section: Request a Test Drive at Your Doorstep > Book a Test Drive
+Required Details: - Full Name - Mobile Number - Email Address - Preferred Model & Variant (e.g., Aventro Zoom Petrol ZX) - Preferred Date & Time - Complete Address for Test Drive - Any Special Requests/Comments
+--- [4] Company: Aventro Motors | Document: test drive at your doorstep | Section: Request a Test Drive at Your Doorstep > Book a Test Drive
+If you are submitting via email, mention:Test Drive at Doorstep Request in the subject line.
+--- [5] Company: Aventro Motors | Document: test drive at your doorstep | Section: Request a Test Drive at Your Doorstep
+Welcome to Aventro Motors Pvt. Ltd.! Experience the future of mobility from the comfort of your home. Book a test drive for any Aventro car, and we'll bring your chosen model to your doorstep, anywhere in India.
+
+======================================================================
+QUESTION q0612: Are all car models from Aventro Motors available in electric variants?
+EXPECTED PASSAGES:
+  [P1] (file: Aventro Motors Variants & Pricing.md) Aventro Motors offers a wide range of 20 models, each available in multiple variants (Petrol, Diesel, Electric, Hybrid) and trims (Base, X, ZX).
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Aventro Motors | Document: aventro motors variants & pricing | Section: Aventro Motors Pvt. Ltd. > Aventro Car Models – Variants & Pricing
+Aventro Motors offers a wide range of 20 models, each available in multiple variants (Petrol, Diesel, Electric, Hybrid) and trims (Base, X, ZX).
+--- [2] Company: Aventro Motors | Document: about aventro motors | Section: Aventro Motors Pvt. Ltd. > Company Overview
+Aventro Motors Pvt. Ltd. is one of India's rapidly growing automobile manufacturers, renowned for its innovation in both conventional and alternative powertrain technologies. The company offers a comprehensive lineup of passenger cars that includes petrol, diesel, electric, and hybrid variants.
+--- [3] Company: Aventro Motors | Document: aventro motors variants & pricing | Section: Aventro Motors Pvt. Ltd. > Aventro Car Models – Variants & Pricing > 1. Aero (Hatchback)
+- Variant: Petrol | Trim: Base | Price (Lakh): 6.5
+- Variant: Petrol | Trim: X | Price (Lakh): 7.0
+- Variant: Petrol | Trim: ZX | Price (Lakh): 7.5
+- Variant: Diesel | Trim: Base | Price (Lakh): 8.5
+- Variant: Diesel | Trim: X | Price (Lakh): 9.0
+- Variant: Diesel | Trim: ZX | Price (Lakh): 9.5
+- Variant: Electric | Trim: Base | Price (Lakh): 13.5
+- Variant: Electric | Trim: X | Price (Lakh): 14.0
+- Variant: Electric | Trim: ZX | Price (Lakh): 14.5
+- Variant: Hybrid | Trim: Base | Price (Lakh): 10.0
+- Variant: Hybrid | Trim: X | Price (Lakh): 10.5
+- Variant: Hybrid | Trim: ZX | Price (Lakh): 11.0
+--- [4] Company: Aventro Motors | Document: aventro motors variants & pricing | Section: Aventro Motors Pvt. Ltd. > Aventro Car Models – Variants & Pricing > 8. Pulse (Hatchback)
+- Variant: Petrol | Trim: Base | Price (Lakh): 5.5
+- Variant: Petrol | Trim: X | Price (Lakh): 6.0
+- Variant: Petrol | Trim: ZX | Price (Lakh): 6.5
+- Variant: Diesel | Trim: Base | Price (Lakh): 7.5
+- Variant: Diesel | Trim: X | Price (Lakh): 8.0
+- Variant: Diesel | Trim: ZX | Price (Lakh): 8.5
+- Variant: Electric | Trim: Base | Price (Lakh): 12.5
+- Variant: Electric | Trim: X | Price (Lakh): 13.0
+- Variant: Electric | Trim: ZX | Price (Lakh): 13.5
+- Variant: Hybrid | Trim: Base | Price (Lakh): 9.0
+- Variant: Hybrid | Trim: X | Price (Lakh): 9.5
+- Variant: Hybrid | Trim: ZX | Price (Lakh): 10.0
+--- [5] Company: Aventro Motors | Document: aventro motors variants & pricing | Section: Aventro Motors Pvt. Ltd. > Aventro Car Models – Variants & Pricing > 6. Glory (SUV)
+- Variant: Petrol | Trim: Base | Price (Lakh): 7.6
+- Variant: Petrol | Trim: X | Price (Lakh): 8.1
+- Variant: Petrol | Trim: ZX | Price (Lakh): 8.6
+- Variant: Diesel | Trim: Base | Price (Lakh): 11.6
+- Variant: Diesel | Trim: X | Price (Lakh): 12.1
+- Variant: Diesel | Trim: ZX | Price (Lakh): 12.6
+- Variant: Electric | Trim: Base | Price (Lakh): 14.6
+- Variant: Electric | Trim: X | Price (Lakh): 15.1
+- Variant: Electric | Trim: ZX | Price (Lakh): 15.6
+- Variant: Hybrid | Trim: Base | Price (Lakh): 11.1
+- Variant: Hybrid | Trim: X | Price (Lakh): 11.6
+- Variant: Hybrid | Trim: ZX | Price (Lakh): 12.1
+
+======================================================================
+QUESTION q0592: How do tilt and telescopic steering adjustments differ in Aventro Motors vehicles?
+EXPECTED PASSAGES:
+  [P1] (file: Adjusting the Steering Wheel.md) Types of Steering Wheel Adjustments: Most Aventro Motors vehicles come with either or both of the following:
+  [P2] (file: Adjusting the Steering Wheel.md) Tilt Adjustment: Allows the wheel to move up and down.
+Telescopic Adjustment: Allows the wheel to move closer or farther from the driver.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Aventro Motors | Document: adjusting the steering wheel | Section: Adjusting the Steering Wheel > Types of Steering Wheel Adjustments
+Most Aventro Motors vehicles come with either or both of the following:
+- Tilt Adjustment: Allows the wheel to move up and down.
+- Telescopic Adjustment: Allows the wheel to move closer or farther from the driver.
+--- [2] Company: Aventro Motors | Document: adjusting the steering wheel | Section: Adjusting the Steering Wheel > Step-by-Step Guide > 4. Adjust the Steering Wheel
+- Tilt: Move the wheel up or down to a comfortable height.
+- Telescopic: Pull the wheel towards you or push it away to set a comfortable distance.
+- The steering wheel should not obstruct your view of the gauges.
+--- [3] Company: Aventro Motors | Document: traction control | Section: Traction Control > Traction Control in Aventro Motors Cars
+Most modern vehicles, including Aventro Motors models across Hatchback, Sedan, and SUV variants, are equipped with traction control as standard or optional, especially in ZX or higher trim levels. This is part of Aventro's commitment to vehicle safety and performance under varied driving conditions.
+--- [4] Company: Aventro Motors | Document: adjusting the seat positions | Section: Adjusting the Seat Positions in Aventro Motors Vehicles > Tips for Safe Seat Adjustment
+- Adjust your seat before starting the engine and while the car is stationary.
+- Ensure all adjustments are firmly locked in place before driving.
+- The distance between your chest and the steering wheel should be at least 25 cm (10 inches).
+- Adjust the steering wheel if required, for optimal hand positioning.
+- All passengers should also adjust their seats and headrests.
+--- [5] Company: Aventro Motors | Document: about aventro motors | Section: Aventro Motors Pvt. Ltd. > Company Overview
+Aventro Motors Pvt. Ltd. is one of India's rapidly growing automobile manufacturers, renowned for its innovation in both conventional and alternative powertrain technologies. The company offers a comprehensive lineup of passenger cars that includes petrol, diesel, electric, and hybrid variants.
+
+======================================================================
+QUESTION q0610: “How does the pricing of the Aero model compare to the Bolt model?”
+EXPECTED PASSAGES:
+  [P1] (file: Aventro Motors Variants & Pricing.md) ### 1. Aero (Hatchback)
+| Variant | Trim | Price (Lakh) |
+|-------------|-------|--------------|
+| Petrol | Base | 6.5 |
+| Petrol | X | 7.0 |
+| Petrol | ZX | 7.5 |
+| Diesel | Base | 8.5 |
+| Diesel | X | 9.0 |
+| Diesel | ZX | 9.5 |
+| Electric | Base | 13.5 |
+| Electric | X | 14.0 |
+| Electric | ZX | 14.5 |
+| Hybrid | Base | 10.0 |
+| Hybrid | X | 10.5 |
+| Hybrid | ZX | 11.0 |
+  [P2] (file: Aventro Motors Variants & Pricing.md) ### 2. Bolt (Sedan)
+| Variant | Trim | Price (Lakh) |
+|-------------|-------|--------------|
+| Petrol | Base | 8.2 |
+| Petrol | X | 8.7 |
+| Petrol | ZX | 9.2 |
+| Diesel | Base | 10.2 |
+| Diesel | X | 10.7 |
+| Diesel | ZX | 11.2 |
+| Electric | Base | 15.2 |
+| Electric | X | 15.7 |
+| Electric | ZX | 16.2 |
+| Hybrid | Base | 11.7 |
+| Hybrid | X | 12.2 |
+| Hybrid | ZX | 12.7 |
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Aventro Motors | Document: aventro motors variants & pricing | Section: Aventro Motors Pvt. Ltd. > Aventro Car Models – Variants & Pricing > 1. Aero (Hatchback)
+- Variant: Petrol | Trim: Base | Price (Lakh): 6.5
+- Variant: Petrol | Trim: X | Price (Lakh): 7.0
+- Variant: Petrol | Trim: ZX | Price (Lakh): 7.5
+- Variant: Diesel | Trim: Base | Price (Lakh): 8.5
+- Variant: Diesel | Trim: X | Price (Lakh): 9.0
+- Variant: Diesel | Trim: ZX | Price (Lakh): 9.5
+- Variant: Electric | Trim: Base | Price (Lakh): 13.5
+- Variant: Electric | Trim: X | Price (Lakh): 14.0
+- Variant: Electric | Trim: ZX | Price (Lakh): 14.5
+- Variant: Hybrid | Trim: Base | Price (Lakh): 10.0
+- Variant: Hybrid | Trim: X | Price (Lakh): 10.5
+- Variant: Hybrid | Trim: ZX | Price (Lakh): 11.0
+--- [2] Company: Aventro Motors | Document: aventro motors variants & pricing | Section: Aventro Motors Pvt. Ltd. > Aventro Car Models – Variants & Pricing > 1. Aero (Hatchback)
+- Variant: Petrol | Trim: Base | Price (Lakh): 8.2
+- Variant: Petrol | Trim: X | Price (Lakh): 8.7
+- Variant: Petrol | Trim: ZX | Price (Lakh): 9.2
+- Variant: Diesel | Trim: Base | Price (Lakh): 10.2
+- Variant: Diesel | Trim: X | Price (Lakh): 10.7
+- Variant: Diesel | Trim: ZX | Price (Lakh): 11.2
+- Variant: Electric | Trim: Base | Price (Lakh): 15.2
+- Variant: Electric | Trim: X | Price (Lakh): 15.7
+--- [3] Company: Aventro Motors | Document: aventro aero | Section: Aventro Aero – Model Overview > Aero Model Variants & Prices
+- Variant: Petrol | Trim: Base X | Price (Lakh ₹): 6.5 7.0
+- Variant: Diesel | Trim: ZX Base X | Price (Lakh ₹): 7.5 8.5 9.0
+- Variant: Electric | Trim: ZX Base X | Price (Lakh ₹): 9.5 13.5
+- Variant: Hybrid | Trim: ZX | Price (Lakh ₹): 14.0 14.5
+- Variant:  | Trim: Base X ZX | Price (Lakh ₹): 10.0 10.5 11.0
+--- [4] Company: Aventro Motors | Document: aventro motors variants & pricing | Section: Aventro Motors Pvt. Ltd. > Aventro Car Models – Variants & Pricing > 2. Bolt (Sedan)
+- Variant: Petrol | Trim: Base | Price (Lakh): 12.0
+- Variant: Petrol | Trim: X | Price (Lakh): 12.5
+- Variant: Petrol | Trim: ZX | Price (Lakh): 13.0
+- Variant: Diesel | Trim: Base | Price (Lakh): 16.0
+- Variant: Diesel | Trim: X | Price (Lakh): 16.5
+- Variant: Diesel | Trim: ZX | Price (Lakh): 17.0
+- Variant: Electric | Trim: Base | Price (Lakh): 19.0
+- Variant: Electric | Trim: X | Price (Lakh): 19.5
+- Variant: Electric | Trim: ZX | Price (Lakh): 20.0
+- Variant: Hybrid | Trim: Base | Price (Lakh): 15.5
+- Variant: Hybrid | Trim: X | Price (Lakh): 16.0
+- Variant: Hybrid | Trim: ZX | Price (Lakh): 16.5
+--- [5] Company: Aventro Motors | Document: aventro motors variants & pricing | Section: Aventro Motors Pvt. Ltd. > Aventro Car Models – Variants & Pricing > 2. Bolt (Sedan)
+- Variant: Electric | Trim: ZX | Price (Lakh): 16.2
+- Variant: Hybrid | Trim: Base | Price (Lakh): 11.7
+- Variant: Hybrid | Trim: X | Price (Lakh): 12.2
+- Variant: Hybrid | Trim: ZX | Price (Lakh): 12.7
+
+======================================================================
+QUESTION q0620: Should I avoid using low-cost electrical parts for my Aventro car?
+EXPECTED PASSAGES:
+  [P1] (file: Do and Donts About 3rd Party.md) Don’t Use Low-Cost, Sub-Standard Parts: Avoid cheap, uncertified or counterfeit electrical accessories—they can cause malfunction, fire, or permanent damage.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Aventro Motors | Document: do and donts about 3rd party | Section: Do’s and Don’ts About 3rd Party Accessories & Electrical Accessories for Your Car > Summary Table
+- Do's: Research compatibility Buy from reputed dealers Consult Aventro Service Verify warranty impact Professional installation Follow safety standards Retain all records | Don'ts: Don't void your warranty Don't use cheap parts Don't overload system No DIY on electronics Don't ignore warning signs Don't block airbags/sensors Don't forget insurance
+--- [2] Company: Aventro Motors | Document: do and donts about 3rd party | Section: Do’s and Don’ts About 3rd Party Accessories & Electrical Accessories for Your Car > Don’ts > 2. Don’t Use Low-Cost, Sub-Standard Parts
+- Avoid cheap, uncertified or counterfeit electrical accessories-they can cause malfunction, fire, or permanent damage.
+--- [3] Company: Aventro Motors | Document: do and donts about 3rd party | Section: Do’s and Don’ts About 3rd Party Accessories & Electrical Accessories for Your Car
+When it comes to enhancing your Aventro vehicle with aftermarket or thirdparty accessories, especially electrical ones, it's critical to protect your investment, warranty, and safety. Here's a comprehensive guide outlining the essential do's and don'ts.
+--- [4] Company: Aventro Motors | Document: do and donts about 3rd party | Section: Do’s and Don’ts About 3rd Party Accessories & Electrical Accessories for Your Car > Summary Table
+Always prioritize safety, reliability, and warranty protection when considering third-party accessories for your vehicle. For any doubts, reach out to your nearest Aventro Service Center.
+--- [5] Company: Aventro Motors | Document: do and donts about 3rd party | Section: Do’s and Don’ts About 3rd Party Accessories & Electrical Accessories for Your Car > Do’s > 1. Do Research Thoroughly
+- Always check the compatibility of the accessory with your specific Aventro model and variant.
+- Look for genuine reviews and ratings from other users and professionals.
+
+======================================================================
+QUESTION q0604: Is it necessary to turn off the engine before opening the hood?
+EXPECTED PASSAGES:
+  [P1] (file: How to Open the Hood of an Aventro Vehicle.md) Ensure your car is parked on a level surface, turn off the engine, and engage the parking brake.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Aventro Motors | Document: how to open the hood of an aventro vehicle | Section: How to Open the Hood of an Aventro Vehicle > Steps to Open the Hood
+1. Park the Car Safely
+  - Ensure your car is parked on a level surface.
+  - Turn off the engine and engage the parking brake.
+2. Locate the Hood Release Lever
+  - The hood release lever is usually located under the dashboard, to the right or left of the driver's seat (near the footwell).
+  - Look for a lever with a hood icon (it may show a car with an open hood).
+3. Pull the Hood Release Lever
+  - Pull the lever firmly. You should hear a slight click as the hood pops up a little.
+4. Move to the Front of the Car
+  - Go to the front of the vehicle.
+  - The hood will now be slightly raised.
+5. Find the Secondary Latch
+  - Slide your hand under the center front edge of the hood.
+  - Feel for the secondary latch (usually a small lever or tab).
+  - Push or slide the latch to one side to release the hood completely.
+6. Lift the Hood
+  - Lift the hood open.
+  - (Some models may have hydraulic struts; if not, locate the prop rod and secure the hood in the open position.)
+7. Secure the Hood
+  - If your model uses a prop rod:
+    - Find the prop rod and insert it into the designated slot on the underside of the hood.
+  - For hoods with hydraulic struts, the hood will stay open automatically.
+--- [2] Company: Aventro Motors | Document: how to open the hood of an aventro vehicle | Section: How to Open the Hood of an Aventro Vehicle > Safety Tips
+- Never open the hood while the car is moving.
+- Allow engine components to cool before touching.
+- Always ensure the hood is closed securely before driving.
+--- [3] Company: Aventro Motors | Document: how to open the hood of an aventro vehicle | Section: How to Open the Hood of an Aventro Vehicle
+Opening the hood of your Aventro car is a simple process that gives you access to the engine compartment for checks and maintenance. Follow these steps:
+--- [4] Company: Aventro Motors | Document: how to open the hood of an aventro vehicle | Section: How to Open the Hood of an Aventro Vehicle > Closing the Hood
+1. Remove the Prop Rod (if applicable) and place it back into its holder.
+2. Lower the Hood Gently to about 30 cm (1 foot) above the latch, then allow it to drop shut.
+3. Check it is Securely Latched by pressing gently on the front edge-do not slam.
+--- [5] Company: Aventro Motors | Document: how to open the fuel knob in aventro cars | Section: How to Open the Fuel Knob in Aventro Cars > Steps to Open the Fuel Knob
+1. Park & Switch Off the Engine
+  - Ensure your car is completely stopped and the engine is turned off.
+  - Engage the parking brake for safety.
+2. Locate the Fuel Knob Release Lever
+  - The fuel knob release lever is typically found:
+    - On the driver's side floor, near the seat or door.
+    - In some models, it may be on the dashboard or central console.
+3. Pull the Release Lever
+  - Pull up or push the lever labelled with a fuel pump icon.
+  - You may hear a click indicating the fuel lid has been released.
+4. Exit the Car
+  - Step out of the vehicle and go to the side where the fuel lid (fuel door) is located.
+5. Open the Fuel Lid
+  - Gently open the fuel lid.
+  - You'll now see the fuel knob (fuel cap).
+6. Turn and Remove the Fuel Knob
+  - Twist the fuel knob (cap) anti-clockwise to unscrew it.
+  - Remove the cap and place it in a secure slot (usually on the lid itself or hold it carefully).
+7. Refuel Safely
+  - Proceed with refueling as needed.
+8. After Refueling
+  - Screw the fuel knob (cap) back on clockwise until you hear a click (to ensure it's sealed).
+  - Close the fuel lid securely.
+
+======================================================================
+QUESTION q0606: Is the doorstep test drive service available throughout India?
+EXPECTED PASSAGES:
+  [P1] (file: Faq part-1.md) Yes, we offer this service pan India, including all major cities and nearby locations.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Aventro Motors | Document: faq part-1 | Section: Frequently Asked Questions (FAQs)
+Q: Is the doorstep test drive service available in all cities? A: Yes, we offer this service pan India, including all major cities and nearby locations.
+--- [2] Company: Aventro Motors | Document: test drive at your doorstep | Section: Request a Test Drive at Your Doorstep
+Welcome to Aventro Motors Pvt. Ltd.! Experience the future of mobility from the comfort of your home. Book a test drive for any Aventro car, and we'll bring your chosen model to your doorstep, anywhere in India.
+--- [3] Company: Aventro Motors | Document: faq part-1 | Section: Frequently Asked Questions (FAQs)
+Q: Are there any charges for doorstep test drives? A: No, this service is absolutely free.
+--- [4] Company: Aventro Motors | Document: test drive at your doorstep | Section: Request a Test Drive at Your Doorstep > How It Works
+1. Choose Your Car Select from 20 models across Hatchback, Sedan, and SUV categories, with Petrol, Diesel, Electric, and Hybrid variants.
+2. Pick a Convenient Time Let us know your preferred date and time for the test drive.
+3. We Bring the Car to You Our representative will arrive at your location for the test drive at the scheduled time.
+4. Explore & Experience Take your time to explore features, ask questions, and experience the drive.
+--- [5] Company: Aventro Motors | Document: test drive at your doorstep | Section: Request a Test Drive at Your Doorstep > Book a Test Drive
+If you are submitting via email, mention:Test Drive at Doorstep Request in the subject line.
+
+======================================================================
+QUESTION q0617: What are the engine options for the Aventro Grand SUV?
+EXPECTED PASSAGES:
+  [P1] (file: Aventro Grand SUV.md) The Aventro Grand SUV offers different powertrain options: Petrol with a 2.0L Turbocharged engine and 6-Speed AT, Diesel with a 2.2L Turbo Diesel engine and 8-Speed AT, Electric with an 85 kWh battery (approx. 480 km range), and a Hybrid with a Turbo Petrol and Electric Motor.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Aventro Motors | Document: aventro grand suv | Section: Aventro Grand SUV > Variants & Prices
+- Variant: Grand SUV Petrol | Engine Type: Petrol | Trim: Base | Price (Lakh INR): 16.5 | Key Features: 2.0L Turbo, Standard Features
+- Variant: Grand SUV Petrol | Engine Type:  | Trim: X | Price (Lakh INR): 17.0 | Key Features: 11" Infotainment, ADAS Level 1
+- Variant: Grand SUV Petrol | Engine Type:  | Trim: ZX | Price (Lakh INR): 17.5 | Key Features: 360 Camera, Harman 11" System, ADAS L2, Leather Seats
+- Variant: Grand SUV Diesel | Engine Type: Diesel | Trim: Base | Price (Lakh INR): 22.0 | Key Features: 2.2L Turbo Diesel, Standard Features
+- Variant: Grand SUV Diesel | Engine Type:  | Trim: X | Price (Lakh INR): 22.5 | Key Features: 11" Infotainment, ADAS Level 1
+- Variant: Grand SUV Diesel | Engine Type:  | Trim: ZX | Price (Lakh INR): 23.0 | Key Features: 360 Camera, Harman 11" System, ADAS L2, Leather Seats
+- Variant: Grand SUV Electric | Engine Type: Electric | Trim: Base | Price (Lakh INR): 23.5 | Key Features: 85 kWh Battery, Standard EV features
+- Variant: Grand SUV Electric | Engine Type:  | Trim: X | Price (Lakh INR): 24.0 | Key Features: 11" Infotainment, ADAS Level 1
+- Variant: Grand SUV Electric | Engine Type:  | Trim: ZX | Price (Lakh INR): Coming Soon | Key Features: 360 Camera, Harman 11" System, ADAS L2, Leather
+--- [2] Company: Aventro Motors | Document: aventro grand suv | Section: Aventro Grand SUV > Core Specifications
+- Dimensions:
+  - Length: ~4850mm
+  - Width: ~1950mm
+  - Height: ~1810mm
+  - Wheelbase: ~2850mm
+- Seating: 7-seater
+- Boot Space: Up to 700 Litres
+- Powertrain Options:
+  - Petrol: 2.0L Turbocharged, 6-Speed AT
+  - Diesel: 2.2L Turbo Diesel, 8-Speed AT
+  - Electric: 85 kWh Battery (Range: approx. 480 km*)
+  - Hybrid: Turbo Petrol + Electric Motor (Combined output TBA)
+--- [3] Company: Aventro Motors | Document: aventro grand suv | Section: Aventro Grand SUV > Quick Overview
+The Aventro Grand SUV is the flagship, full-size SUV offering from Aventro Motors, combining power, technology, and sophistication. Available in Petrol, Diesel, Electric, and Hybrid, the Grand SUV is designed for families and enthusiasts who seek space, comfort, safety, and the latest automotive features.
+--- [4] Company: Aventro Motors | Document: aventro grand suv | Section: Aventro Grand SUV > Variants & Prices
+Seats
+- Variant: Grand SUV Hybrid | Engine Type: Hybrid | Trim: Base | Price (Lakh INR): TBA | Key Features: Hybrid Powertrain, Standard Features
+- Variant: Grand SUV Hybrid | Engine Type: Hybrid | Trim: X | Price (Lakh INR): TBA | Key Features: 11" Infotainment, ADAS Level 1
+- Variant: Grand SUV Hybrid | Engine Type: Hybrid | Trim: ZX | Price (Lakh INR): TBA | Key Features: 360 Camera, Harman 11" System, ADAS L2, Leather Seats
+--- [5] Company: Aventro Motors | Document: aventrozoom suv | Section: Aventro Motors Pvt. Ltd. > Powertrain Options
+- Petrol Engine: Responsive and efficient for city and highway drives.
+- Diesel Engine: High-torque performer for long-distance cruising.
+- Electric Variant: Zero emission, fast charging, and long range for the sustainable commuter.
+- Hybrid Variant: Intelligent fuel efficiency blending petrol and electric power.
+
+======================================================================
+QUESTION q0616: How can I book a test drive for the Aventro Grand SUV?
+EXPECTED PASSAGES:
+  [P1] (file: Aventro Grand SUV.md) For more details or to book a test drive, contact your nearest Aventro dealership or locate a service center via the provided email info@aventromotors.com.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Aventro Motors | Document: aventro glory suv | Section: Aventro Motors Pvt. Ltd. > Contact & Test Drive
+- Visit Aventro Motors Website or call us at +91 124 1234567 to book a test drive.
+- Find your nearest service center for more info on sales and aftersales - locations across all major Indian cities.
+--- [2] Company: Aventro Motors | Document: test drive at your doorstep | Section: Request a Test Drive at Your Doorstep > Book a Test Drive
+Fill in the form below or contact us directly:
+- Phone: +91 124 1234567
+- Email: info@aventromotors.com
+--- [3] Company: Aventro Motors | Document: aventro storm suv | Section: Aventro Motors Pvt. Ltd. > Storm Variants & Pricing > Contact & Test Drive
+Book a test drive today at your nearest Aventro dealership or service center! For bookings and more information: ₹ +91 124 1234567 ₹ info@aventromotors.com
+₹ Back to All Models Overview
+--- [4] Company: Aventro Motors | Document: test drive at your doorstep | Section: Request a Test Drive at Your Doorstep > Book a Test Drive
+Required Details: - Full Name - Mobile Number - Email Address - Preferred Model & Variant (e.g., Aventro Zoom Petrol ZX) - Preferred Date & Time - Complete Address for Test Drive - Any Special Requests/Comments
+--- [5] Company: Aventro Motors | Document: aventro grand suv | Section: Aventro Grand SUV > Notes
+- Prices are ex-showroom, Delhi.
+- EV and Hybrid prices/features subject to availability and future updates.
+- Range and figures are manufacturer estimates. For more details or to book a test drive, contact your nearest Aventro dealership or locate a service center.
+
+======================================================================
+QUESTION q0605: What steps should I follow to close the hood of an Aventro vehicle?
+EXPECTED PASSAGES:
+  [P1] (file: How to Open the Hood of an Aventro Vehicle.md) 1. **Remove the Prop Rod** (if applicable) and place it back into its holder.
+2. **Lower the Hood Gently** to about 30 cm (1 foot) above the latch, then allow it to drop shut.
+3. **Check it is Securely Latched** by pressing gently on the front edge—do not slam.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Aventro Motors | Document: how to open the hood of an aventro vehicle | Section: How to Open the Hood of an Aventro Vehicle > Closing the Hood
+1. Remove the Prop Rod (if applicable) and place it back into its holder.
+2. Lower the Hood Gently to about 30 cm (1 foot) above the latch, then allow it to drop shut.
+3. Check it is Securely Latched by pressing gently on the front edge-do not slam.
+--- [2] Company: Aventro Motors | Document: how to open the hood of an aventro vehicle | Section: How to Open the Hood of an Aventro Vehicle > Steps to Open the Hood
+1. Park the Car Safely
+  - Ensure your car is parked on a level surface.
+  - Turn off the engine and engage the parking brake.
+2. Locate the Hood Release Lever
+  - The hood release lever is usually located under the dashboard, to the right or left of the driver's seat (near the footwell).
+  - Look for a lever with a hood icon (it may show a car with an open hood).
+3. Pull the Hood Release Lever
+  - Pull the lever firmly. You should hear a slight click as the hood pops up a little.
+4. Move to the Front of the Car
+  - Go to the front of the vehicle.
+  - The hood will now be slightly raised.
+5. Find the Secondary Latch
+  - Slide your hand under the center front edge of the hood.
+  - Feel for the secondary latch (usually a small lever or tab).
+  - Push or slide the latch to one side to release the hood completely.
+6. Lift the Hood
+  - Lift the hood open.
+  - (Some models may have hydraulic struts; if not, locate the prop rod and secure the hood in the open position.)
+7. Secure the Hood
+  - If your model uses a prop rod:
+    - Find the prop rod and insert it into the designated slot on the underside of the hood.
+  - For hoods with hydraulic struts, the hood will stay open automatically.
+--- [3] Company: Aventro Motors | Document: how to open the hood of an aventro vehicle | Section: How to Open the Hood of an Aventro Vehicle > Safety Tips
+- Never open the hood while the car is moving.
+- Allow engine components to cool before touching.
+- Always ensure the hood is closed securely before driving.
+--- [4] Company: Aventro Motors | Document: how to open the hood of an aventro vehicle | Section: How to Open the Hood of an Aventro Vehicle
+Opening the hood of your Aventro car is a simple process that gives you access to the engine compartment for checks and maintenance. Follow these steps:
+--- [5] Company: Aventro Motors | Document: how to open the hood of an aventro vehicle | Section: How to Open the Hood of an Aventro Vehicle > Safety Tips
+For any difficulties or if the hood does not open as expected, refer to your Aventro Owner's Manual or visit your nearest Aventro Service Center.
+
+======================================================================
+QUESTION q0587: “What are the main features of the Aventro Spark's ZX variant?”
+EXPECTED PASSAGES:
+  [P1] (file: Aventro Spark Hatchback.md) The ZX variant of the Aventro Spark boasts an 11-inch touchscreen with a Harman sound system, 360° surround view camera, ADAS Level 2, leather seats, and premium LED lighting. These features enhance comfort, safety, and driving assistance for a superior user experience.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Aventro Motors | Document: aventro spark hatchback | Section: Aventro Spark Hatchback > Variants & Pricing
+- Variant: Base | Fuel Type: Petrol | Price (Lakh, Ex- Showroom): 4.9 | Major Features: Standard Infotainment, Manual AC, Dual Airbags, Central Locking
+- Variant: X | Fuel Type: Petrol | Price (Lakh, Ex- Showroom): 5.4 | Major Features: 11-inch Infotainment, ADAS Level 1, Automatic Climate, Alloy Wheels, Reverse Parking Camera
+- Variant: ZX | Fuel Type: Petrol | Price (Lakh, Ex- Showroom): 5.9 | Major Features: 11-inch Infotainment, Harman System, 360° Camera, ADAS Level 2, Leather Seats, LED Lights
+- Variant: Base | Fuel Type: Diesel | Price (Lakh, Ex- Showroom): 6.9 | Major Features: Standard Infotainment, Manual AC, Dual Airbags, Central Locking
+- Variant: X | Fuel Type: Diesel | Price (Lakh, Ex- Showroom): 7.4 | Major Features: 11-inch Infotainment, ADAS Level 1, Automatic Climate, Alloy Wheels, Reverse Parking Camera
+- Variant: ZX | Fuel Type: Diesel | Price (Lakh, Ex- Showroom): 7.9 | Major Features: 11-inch Infotainment, Harman System, 360° Camera, ADAS Level 2, Leather Seats, LED Lights
+- Variant: Base | Fuel Type: Electric 11.9 | Price (Lakh, Ex- Showroom): Electric 11.9 | Major Features: Standard Infotainment, E-ABS, Regenerative Brakes, Dual Airbags
+- Variant: X | Fuel Type: Electric 12.4 | Price (Lakh, Ex- Showroom): Electric 12.4 | Major Features: 11-inch Infotainment, ADAS Level 1, Automatic Climate, Alloy Wheels, Fast Charging
+- Variant: ZX | Fuel Type: Electric 12.9 | Price (Lakh, Ex- Showroom): Electric 12.9 | Major Features: 11-inch Infotainment, Harman System, 360° Camera, ADAS Level 2, Leather Seats, Fast Charging, LED Lights
+- Variant: Base | Fuel Type: Hybrid | Price (Lakh, Ex- Showroom): 8.4 | Major Features: Standard Infotainment, Dual Airbags, Central Locking
+- Variant: X | Fuel Type: Hybrid | Price (Lakh, Ex- Showroom): 8.9 | Major Features: 11-inch Infotainment, ADAS Level 1, Automatic Climate, Alloy Wheels
+- Variant: ZX | Fuel Type: Hybrid | Price (Lakh, Ex- Showroom): 9.4 | Major Features: 11-inch Infotainment, Harman System, 360° Camera, ADAS Level 2, Leather Seats, LED Lights
+--- [2] Company: Aventro Motors | Document: aventro spark hatchback | Section: Aventro Spark Hatchback > Special Variant Features
+· ZX Variant:
+- 11-inch touchscreen with Harman sound system
+- 360° Surround View Camera
+- ADAS Level 2 (includes lane keep assist, adaptive cruise control)
+- Leather seats
+- Premium LED lighting
+--- [3] Company: Aventro Motors | Document: aventro spark hatchback | Section: Aventro Spark Hatchback > Overview
+The Spark Hatchback is designed for city comfort, agility, and fuel efficiency, all while being packed with modern features. Whether you opt for the practical Base, feature-rich X, or the technologically advanced ZX variant, you get reliability-a true value for your family.
+--- [4] Company: Aventro Motors | Document: aventro spark hatchback | Section: Aventro Spark Hatchback > Features (Highlights)
+- LED Headlamps and Tail Lamps (ZX only)
+- Premium Fabric or Leather Seats (ZX)
+- Push Button Start (X & ZX)
+- Rear Parking Sensors (All trims)
+- Cruise Control (X & ZX)
+- Automatic Climate Control (X & ZX)
+- 11-inch Infotainment Touchscreen (X & ZX)
+- Harman Audio System (ZX only)
+--- [5] Company: Aventro Motors | Document: aventro bolt sedan | Section: Aventro Motors Pvt. Ltd. > Available Variants & Prices
+- Fuel Type: Petrol | Trim: Base | Notable Features: Touchscreen infotainment, ABS, Airbags, Fabric seats | Ex- Showroom Price (Lakh ₹): 8.2
+- Fuel Type: Petrol | Trim: X | Notable Features: 11-inch Infotainment, ADAS Level 1, Enhanced Styling, Fabric seats | Ex- Showroom Price (Lakh ₹): 8.7
+- Fuel Type: Petrol | Trim: ZX | Notable Features: 360° Camera, 11-inch Infotainment, Harmon Audio, ADAS Level 2, Leather seats, Sunroof | Ex- Showroom Price (Lakh ₹): 9.2
+- Fuel Type: Diesel | Trim: Base | Notable Features: Same as Petrol Base, Diesel engine | Ex- Showroom Price (Lakh ₹): 10.2
+- Fuel Type: Diesel | Trim: X | Notable Features: Same as Petrol X, Diesel engine | Ex- Showroom Price (Lakh ₹): 10.7
+- Fuel Type: Diesel | Trim: ZX | Notable Features: Same as Petrol ZX, Diesel engine | Ex- Showroom Price (Lakh ₹): 11.2
+- Fuel Type: Electric | Trim: Base | Notable Features: Standard features, EV powertrain, Fast charging support | Ex- Showroom Price (Lakh ₹): 15.2
+- Fuel Type: Electric | Trim: X | Notable Features: 11-inch Infotainment, ADAS Level 1, EV powertrain | Ex- Showroom Price (Lakh ₹): 15.7
+- Fuel Type: Electric | Trim: ZX | Notable Features: All ZX features, Electric powertrain, Fast charging, Harmon audio | Ex- Showroom Price (Lakh ₹): 16.2
+- Fuel Type: Hybrid | Trim: Base | Notable Features: Standard features, Hybrid tech, high efficiency | Ex- Showroom Price (Lakh ₹): 11.7
+- Fuel Type: Hybrid | Trim: X | Notable Features: 11-inch Infotainment, ADAS Level 1, Hybrid tech | Ex- Showroom Price (Lakh ₹): 12.2
+- Fuel Type: Hybrid | Trim: ZX | Notable Features: All ZX features, Hybrid tech, Harmon audio | Ex- Showroom Price (Lakh ₹): 12.7
+
+======================================================================
+QUESTION q0613: How can I get in touch with Aventro Motors for inquiries?
+EXPECTED PASSAGES:
+  [P1] (file: Aventro Motors Variants & Pricing.md) **Head Office:** 
+Aventro Tower, Sector 18, Gurgaon, Haryana - 122018, India 
+**Contact:** +91 124 1234567 
+**Email:** info@aventromotors.com
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Aventro Motors | Document: aventro glory suv | Section: Aventro Motors Pvt. Ltd. > Contact & Test Drive
+- Visit Aventro Motors Website or call us at +91 124 1234567 to book a test drive.
+- Find your nearest service center for more info on sales and aftersales - locations across all major Indian cities.
+--- [2] Company: Aventro Motors | Document: best ways to maintain good mileage | Section: Best Ways to Maintain Good Mileage > Aventro Service Tip
+For bookings and more tips, contact: Aventro Motors Pvt. Ltd. Aventro Tower, Sector 18, Gurgaon, Haryana - 122018, India Email: info@aventromotors.com | Contact: +91 124 1234567
+--- [3] Company: Aventro Motors | Document: aventro connectivity | Section: Aventro Motors Guide: Connecting Smartwatch Connectivity, Works with Alexa, and CarPlay > Support
+If you have any issues or questions: - Call Aventro Helpdesk: +91 124 1234567 - Email: info@aventromotors.com - Visit your nearest Aventro Service Center
+Enjoy your connected Aventro driving experience!
+--- [4] Company: Aventro Motors | Document: aventrozoom suv | Section: Aventro Motors Pvt. Ltd. > Contact & Bookings
+For more details, visit your nearest Aventro showroom or contact us:
+Aventro Motors Pvt. Ltd. Aventro Tower, Sector 18, Gurgaon, Haryana - 122018, India Contact: +91 124 1234567 Email: info@aventromotors.com
+--- [5] Company: Aventro Motors | Document: pre-owned certified cars | Section: Aventro Motors Pvt. Ltd. > Buy with Confidence > Contact Us
+Aventro Motors Pvt. Ltd. Aventro Tower, Sector 18, Gurugram, Haryana 122018, India ₹ +91 124 1234567 ₹ info@aventromotors.com
+Aventro Certified Pre-Owned Cars - Inspected, Assured, Trusted.
+
+======================================================================
+QUESTION q0618: Why might someone choose the Electric variant of the Aventro Grand SUV?
+EXPECTED PASSAGES:
+  [P1] (file: Aventro Grand SUV.md) The Electric variant of the Aventro Grand SUV features an 85 kWh battery with an approximate range of 480 km. It incorporates standard EV features and is ideal for those seeking an eco-friendly option with cutting-edge technology. Additionally, over-the-air updates and multiple connected car features enhance its appeal for tech-savvy consumers.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Aventro Motors | Document: aventro grand suv | Section: Aventro Grand SUV > Quick Overview
+The Aventro Grand SUV is the flagship, full-size SUV offering from Aventro Motors, combining power, technology, and sophistication. Available in Petrol, Diesel, Electric, and Hybrid, the Grand SUV is designed for families and enthusiasts who seek space, comfort, safety, and the latest automotive features.
+--- [2] Company: Aventro Motors | Document: aventro grand suv | Section: Aventro Grand SUV > Variants & Prices
+- Variant: Grand SUV Petrol | Engine Type: Petrol | Trim: Base | Price (Lakh INR): 16.5 | Key Features: 2.0L Turbo, Standard Features
+- Variant: Grand SUV Petrol | Engine Type:  | Trim: X | Price (Lakh INR): 17.0 | Key Features: 11" Infotainment, ADAS Level 1
+- Variant: Grand SUV Petrol | Engine Type:  | Trim: ZX | Price (Lakh INR): 17.5 | Key Features: 360 Camera, Harman 11" System, ADAS L2, Leather Seats
+- Variant: Grand SUV Diesel | Engine Type: Diesel | Trim: Base | Price (Lakh INR): 22.0 | Key Features: 2.2L Turbo Diesel, Standard Features
+- Variant: Grand SUV Diesel | Engine Type:  | Trim: X | Price (Lakh INR): 22.5 | Key Features: 11" Infotainment, ADAS Level 1
+- Variant: Grand SUV Diesel | Engine Type:  | Trim: ZX | Price (Lakh INR): 23.0 | Key Features: 360 Camera, Harman 11" System, ADAS L2, Leather Seats
+- Variant: Grand SUV Electric | Engine Type: Electric | Trim: Base | Price (Lakh INR): 23.5 | Key Features: 85 kWh Battery, Standard EV features
+- Variant: Grand SUV Electric | Engine Type:  | Trim: X | Price (Lakh INR): 24.0 | Key Features: 11" Infotainment, ADAS Level 1
+- Variant: Grand SUV Electric | Engine Type:  | Trim: ZX | Price (Lakh INR): Coming Soon | Key Features: 360 Camera, Harman 11" System, ADAS L2, Leather
+--- [3] Company: Aventro Motors | Document: aventrozoom suv | Section: Aventro Motors Pvt. Ltd. > Powertrain Options
+- Petrol Engine: Responsive and efficient for city and highway drives.
+- Diesel Engine: High-torque performer for long-distance cruising.
+- Electric Variant: Zero emission, fast charging, and long range for the sustainable commuter.
+- Hybrid Variant: Intelligent fuel efficiency blending petrol and electric power.
+--- [4] Company: Aventro Motors | Document: aventro grand suv | Section: Aventro Grand SUV > Core Specifications
+- Dimensions:
+  - Length: ~4850mm
+  - Width: ~1950mm
+  - Height: ~1810mm
+  - Wheelbase: ~2850mm
+- Seating: 7-seater
+- Boot Space: Up to 700 Litres
+- Powertrain Options:
+  - Petrol: 2.0L Turbocharged, 6-Speed AT
+  - Diesel: 2.2L Turbo Diesel, 8-Speed AT
+  - Electric: 85 kWh Battery (Range: approx. 480 km*)
+  - Hybrid: Turbo Petrol + Electric Motor (Combined output TBA)
+--- [5] Company: Aventro Motors | Document: aventro glory suv | Section: Aventro Motors Pvt. Ltd. > Variants & Prices
+- Variant: Glory Petrol | Fuel Type: Petrol | Trim: Base | Price (Lakh): 13.5 | Notable Features: Basic infotainment, standard safety features
+- Variant:  | Fuel Type:  | Trim: X | Price (Lakh): 14.0 | Notable Features: 11-inch Infotainment, ADAS Level 1
+- Variant:  | Fuel Type:  | Trim: ZX | Price (Lakh): 14.5 | Notable Features: 360 Camera, 11-inch Infotainment with Harman System, ADAS Level 2, Leather Seats
+- Variant: Glory Diesel | Fuel Type: Diesel | Trim: Base | Price (Lakh): 19.0 | Notable Features: Basic infotainment, standard safety features
+- Variant: Glory Diesel | Fuel Type:  | Trim: X | Price (Lakh): 19.5 | Notable Features: 11-inch Infotainment, ADAS Level 1
+- Variant: Glory Diesel | Fuel Type:  | Trim: ZX | Price (Lakh): 20.0 | Notable Features: 360 Camera, 11-inch Infotainment with Harman System, ADAS Level 2, Leather Seats
+- Variant: Glory Electric | Fuel Type: Electric | Trim: Base | Price (Lakh): 20.5 | Notable Features: Basic infotainment, standard safety features
+- Variant: Glory Electric | Fuel Type:  | Trim: X | Price (Lakh): 21.0 | Notable Features: 11-inch Infotainment, ADAS Level 1
+- Variant: Glory Electric | Fuel Type:  | Trim: ZX | Price (Lakh): 21.5 | Notable Features: 360 Camera, 11-inch Infotainment with Harman System, ADAS Level 2, Leather Seats
+- Variant: Glory Hybrid | Fuel Type: Hybrid | Trim: Base | Price (Lakh): 17.0 | Notable Features: Basic infotainment, standard safety features
+- Variant: Glory Hybrid | Fuel Type:  | Trim: X | Price (Lakh): 17.5 | Notable Features: 11-inch Infotainment, ADAS Level 1
+- Variant: Glory Hybrid | Fuel Type:  | Trim: ZX | Price (Lakh): 18.0 | Notable Features: 360 Camera, 11-inch Infotainment with Harman System, ADAS Level 2, Leather Seats
+
+======================================================================
+QUESTION q0609: What documents are required for a doorstep test drive?
+EXPECTED PASSAGES:
+  [P1] (file: Faq part-1.md) Please keep a valid driving license handy for verification before the test drive.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Aventro Motors | Document: test drive at your doorstep | Section: Request a Test Drive at Your Doorstep > Book a Test Drive
+Required Details: - Full Name - Mobile Number - Email Address - Preferred Model & Variant (e.g., Aventro Zoom Petrol ZX) - Preferred Date & Time - Complete Address for Test Drive - Any Special Requests/Comments
+--- [2] Company: Aventro Motors | Document: faq part-1 | Section: Frequently Asked Questions (FAQs)
+Q: Do I need to submit any documents? A: Please keep a valid driving license handy for verification before the test drive.
+--- [3] Company: Aventro Motors | Document: test drive at your doorstep | Section: Request a Test Drive at Your Doorstep > Book a Test Drive
+If you are submitting via email, mention:Test Drive at Doorstep Request in the subject line.
+--- [4] Company: Aventro Motors | Document: test drive at your doorstep | Section: Request a Test Drive at Your Doorstep
+Welcome to Aventro Motors Pvt. Ltd.! Experience the future of mobility from the comfort of your home. Book a test drive for any Aventro car, and we'll bring your chosen model to your doorstep, anywhere in India.
+--- [5] Company: Aventro Motors | Document: test drive at your doorstep | Section: Request a Test Drive at Your Doorstep > How It Works
+1. Choose Your Car Select from 20 models across Hatchback, Sedan, and SUV categories, with Petrol, Diesel, Electric, and Hybrid variants.
+2. Pick a Convenient Time Let us know your preferred date and time for the test drive.
+3. We Bring the Car to You Our representative will arrive at your location for the test drive at the scheduled time.
+4. Explore & Experience Take your time to explore features, ask questions, and experience the drive.
+
+======================================================================
+QUESTION q0601: Why is it important to adjust your seat before starting the engine in an Aventro Motors vehicle?
+EXPECTED PASSAGES:
+  [P1] (file: Adjusting the Seat Positions.md) Adjust your seat before starting the engine and while the car is stationary. Ensure all adjustments are firmly locked in place before driving. The distance between your chest and the steering wheel should be at least 25 cm (10 inches). Adjust the steering wheel if required, for optimal hand positioning. All passengers should also adjust their seats and headrests.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Aventro Motors | Document: adjusting the seat positions | Section: Adjusting the Seat Positions in Aventro Motors Vehicles > Tips for Safe Seat Adjustment
+- Adjust your seat before starting the engine and while the car is stationary.
+- Ensure all adjustments are firmly locked in place before driving.
+- The distance between your chest and the steering wheel should be at least 25 cm (10 inches).
+- Adjust the steering wheel if required, for optimal hand positioning.
+- All passengers should also adjust their seats and headrests.
+--- [2] Company: Aventro Motors | Document: adjusting the seat positions | Section: Adjusting the Seat Positions in Aventro Motors Vehicles > Overview
+Proper seat adjustment is essential for driving comfort, safety, and visibility. Aventro Motors vehicles are equipped with manual and/or electronic seat adjustment controls, depending on the model and trim. This guide walks you through adjusting your seat position for the safest and most comfortable driving experience.
+--- [3] Company: Aventro Motors | Document: adjusting the seat positions | Section: Adjusting the Seat Positions in Aventro Motors Vehicles > Steps for Adjusting the Seat Positions > 3. Adjusting the Seat Backrest Angle
+- Find the seat backrest adjustment lever or rotary knob at the side of the seat.
+- Lean forward slightly and pull or rotate the control to release the backrest.
+- Adjust the backrest angle so you are sitting upright, with your shoulders touching the seatback.
+- The ideal angle is slightly reclined for comfort, but never more than 30° from upright.
+- Ensure the backrest is firmly locked in position before driving.
+--- [4] Company: Aventro Motors | Document: how to start your aventro car | Section: How to Start Your Aventro Car > For All Aventro Models > 1. Ensure Safety First
+- Sit in the driver's seat and fasten your seatbelt.
+- Ensure the gear lever is in 'P' (Park, for automatic) or 'N' (Neutral, for manual).
+- Press the brake pedal (and the clutch for manual transmission).
+--- [5] Company: Aventro Motors | Document: adjusting the seat positions | Section: Adjusting the Seat Positions in Aventro Motors Vehicles > Steps for Adjusting the Seat Positions > 5. Adjusting the Lumbar Support (if equipped)
+- Use the lumbar support lever, dial, or electronic switch (side of seatback).
+- Increase or decrease support as needed for comfort and spine alignment.
+- Proper lumbar support helps reduce fatigue on long drives.
+
+======================================================================
+QUESTION q0611: What are the available colors for Aventro car models?
+EXPECTED PASSAGES:
+  [P1] (file: Aventro Motors Variants & Pricing.md) ## Colours Available for All Models
+
+> All car models at Aventro Motors are available in the following colours:
+- Arctic White
+- Sterling Silver
+- Midnight Black
+- Azure Blue
+- Fiery Red
+- Sunburst Orange
+- Forest Green
+
+(Note: Availability of specific colours may vary by model and variant; please check with your nearest Aventro Motors dealer for details.)
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Aventro Motors | Document: aventro motors variants & pricing | Section: Aventro Motors Pvt. Ltd. > Colours Available for All Models
+All car models at Aventro Motors are available in the following colours: - Arctic White - Sterling Silver - Midnight Black - Azure Blue - Fiery Red - Sunburst Orange - Forest Green
+(Note: Availability of specific colours may vary by model and variant; please check with your nearest Avent
+--- [2] Company: Aventro Motors | Document: aventro motors variants & pricing | Section: Aventro Motors Pvt. Ltd. > Aventro Car Models – Variants & Pricing
+Aventro Motors offers a wide range of 20 models, each available in multiple variants (Petrol, Diesel, Electric, Hybrid) and trims (Base, X, ZX).
+--- [3] Company: Aventro Motors | Document: aventro motors variants & pricing | Section: Aventro Motors Pvt. Ltd. > Aventro Car Models – Variants & Pricing > 6. Glory (SUV)
+- Variant: Petrol | Trim: Base | Price (Lakh): 7.6
+- Variant: Petrol | Trim: X | Price (Lakh): 8.1
+- Variant: Petrol | Trim: ZX | Price (Lakh): 8.6
+- Variant: Diesel | Trim: Base | Price (Lakh): 11.6
+- Variant: Diesel | Trim: X | Price (Lakh): 12.1
+- Variant: Diesel | Trim: ZX | Price (Lakh): 12.6
+- Variant: Electric | Trim: Base | Price (Lakh): 14.6
+- Variant: Electric | Trim: X | Price (Lakh): 15.1
+- Variant: Electric | Trim: ZX | Price (Lakh): 15.6
+- Variant: Hybrid | Trim: Base | Price (Lakh): 11.1
+- Variant: Hybrid | Trim: X | Price (Lakh): 11.6
+- Variant: Hybrid | Trim: ZX | Price (Lakh): 12.1
+--- [4] Company: Aventro Motors | Document: aventro motors variants & pricing | Section: Aventro Motors Pvt. Ltd. > Aventro Car Models – Variants & Pricing > 1. Aero (Hatchback)
+- Variant: Petrol | Trim: Base | Price (Lakh): 6.5
+- Variant: Petrol | Trim: X | Price (Lakh): 7.0
+- Variant: Petrol | Trim: ZX | Price (Lakh): 7.5
+- Variant: Diesel | Trim: Base | Price (Lakh): 8.5
+- Variant: Diesel | Trim: X | Price (Lakh): 9.0
+- Variant: Diesel | Trim: ZX | Price (Lakh): 9.5
+- Variant: Electric | Trim: Base | Price (Lakh): 13.5
+- Variant: Electric | Trim: X | Price (Lakh): 14.0
+- Variant: Electric | Trim: ZX | Price (Lakh): 14.5
+- Variant: Hybrid | Trim: Base | Price (Lakh): 10.0
+- Variant: Hybrid | Trim: X | Price (Lakh): 10.5
+- Variant: Hybrid | Trim: ZX | Price (Lakh): 11.0
+--- [5] Company: Aventro Motors | Document: aventro motors variants & pricing | Section: Aventro Motors Pvt. Ltd. > Aventro Car Models – Variants & Pricing > 9. Spark (Hatchback)
+- Variant: Petrol | Trim: Base | Price (Lakh): 4.9
+- Variant: Petrol | Trim: X | Price (Lakh): 5.4
+- Variant: Petrol | Trim: ZX | Price (Lakh): 5.9
+- Variant: Diesel | Trim: Base | Price (Lakh): 6.9
+- Variant: Diesel | Trim: X | Price (Lakh): 7.4
+- Variant: Diesel | Trim: ZX | Price (Lakh): 7.9
+- Variant: Electric | Trim: Base | Price (Lakh): 11.9
+- Variant: Electric | Trim: X | Price (Lakh): 12.4
+- Variant: Electric | Trim: ZX | Price (Lakh): 12.9
+- Variant: Hybrid | Trim: Base | Price (Lakh): 8.4
+- Variant: Hybrid | Trim: X | Price (Lakh): 8.9
+- Variant: Hybrid | Trim: ZX | Price (Lakh): 9.4
+
+======================================================================
+QUESTION q0607: Are there any charges for test drives compared to other companies?
+EXPECTED PASSAGES:
+  [P1] (file: Faq part-1.md) No, this service is absolutely free.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Aventro Motors | Document: faq part-1 | Section: Frequently Asked Questions (FAQs)
+Q: Are there any charges for doorstep test drives? A: No, this service is absolutely free.
+--- [2] Company: Aventro Motors | Document: test drive at your doorstep | Section: Request a Test Drive at Your Doorstep > How It Works
+1. Choose Your Car Select from 20 models across Hatchback, Sedan, and SUV categories, with Petrol, Diesel, Electric, and Hybrid variants.
+2. Pick a Convenient Time Let us know your preferred date and time for the test drive.
+3. We Bring the Car to You Our representative will arrive at your location for the test drive at the scheduled time.
+4. Explore & Experience Take your time to explore features, ask questions, and experience the drive.
+--- [3] Company: Aventro Motors | Document: faq part-1 | Section: Frequently Asked Questions (FAQs)
+Q: Is the doorstep test drive service available in all cities? A: Yes, we offer this service pan India, including all major cities and nearby locations.
+--- [4] Company: Aventro Motors | Document: test drive at your doorstep | Section: Request a Test Drive at Your Doorstep
+Welcome to Aventro Motors Pvt. Ltd.! Experience the future of mobility from the comfort of your home. Book a test drive for any Aventro car, and we'll bring your chosen model to your doorstep, anywhere in India.
+--- [5] Company: Aventro Motors | Document: aventro glory suv | Section: Aventro Motors Pvt. Ltd. > Contact & Test Drive
+- Visit Aventro Motors Website or call us at +91 124 1234567 to book a test drive.
+- Find your nearest service center for more info on sales and aftersales - locations across all major Indian cities.
+
+======================================================================
+QUESTION q0619: How can I ensure my third-party accessories do not void the warranty on my Aventro vehicle?
+EXPECTED PASSAGES:
+  [P1] (file: Do and Donts About 3rd Party.md) Do Verify Warranty Implications: Ask specifically about warranty impact; certified installations at Aventro Service Centers are less likely to void your warranty.
+  [P2] (file: Do and Donts About 3rd Party.md) Consult Aventro Authorized Service: Before installation, consult your nearest Aventro Service Center or authorized dealer for advice.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Aventro Motors | Document: do and donts about 3rd party | Section: Do’s and Don’ts About 3rd Party Accessories & Electrical Accessories for Your Car > Don’ts > 1. Don’t Compromise Vehicle Warranty
+- Installing uncertified or incompatible accessories can void your company warranty-consult Aventro first!
+- Never bypass or disable factory safety features (like airbags, sensors, antitheft systems).
+--- [2] Company: Aventro Motors | Document: do and donts about 3rd party | Section: Do’s and Don’ts About 3rd Party Accessories & Electrical Accessories for Your Car
+When it comes to enhancing your Aventro vehicle with aftermarket or thirdparty accessories, especially electrical ones, it's critical to protect your investment, warranty, and safety. Here's a comprehensive guide outlining the essential do's and don'ts.
+--- [3] Company: Aventro Motors | Document: do and donts about 3rd party | Section: Do’s and Don’ts About 3rd Party Accessories & Electrical Accessories for Your Car > Summary Table
+Always prioritize safety, reliability, and warranty protection when considering third-party accessories for your vehicle. For any doubts, reach out to your nearest Aventro Service Center.
+--- [4] Company: Aventro Motors | Document: do and donts about 3rd party | Section: Do’s and Don’ts About 3rd Party Accessories & Electrical Accessories for Your Car > Summary Table
+- Do's: Research compatibility Buy from reputed dealers Consult Aventro Service Verify warranty impact Professional installation Follow safety standards Retain all records | Don'ts: Don't void your warranty Don't use cheap parts Don't overload system No DIY on electronics Don't ignore warning signs Don't block airbags/sensors Don't forget insurance
+--- [5] Company: Aventro Motors | Document: do and donts about 3rd party | Section: Do’s and Don’ts About 3rd Party Accessories & Electrical Accessories for Your Car > Do’s > 4. Do Verify Warranty Implications
+- Ask specifically about warranty impact: certified installations at Aventro Service Centers are less likely to void your warranty.

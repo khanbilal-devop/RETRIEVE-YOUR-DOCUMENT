@@ -1,0 +1,664 @@
+JUDGE BATCH 3: 22 questions
+
+QUESTION q0032: When did ZX Bank Ltd. establish its branch in Colombo, Western Province?
+EXPECTED PASSAGES:
+  [P1] (file: Sri Lanka Branch Network.md) The specific establishment date of each branch isn't provided. However, ZX Bank Ltd. has a presence in Colombo, Western Province, with the branch located at 123 Galle Road, Colombo 03.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: ZX Bank | Document: about zx bank ltd | Section: ZX Bank Ltd.
+Headquarters: Mumbai, Maharashtra, India
+Founded: 1998
+Bank Type: Private Sector, Commercial Banking
+SWIFT Code: ZXININBB
+IFSC Example: ZXIN0000123
+Website: www.zxbank.asia (https://www.zxbank.asia)
+--- [2] Company: ZX Bank | Document: sri lanka branch network | Section: ZX Bank Ltd. – Sri Lanka Branch Network > Western Province
+- Branch Address: 123 Galle Road, Colombo 03 | IFSC Code: ZXINLK0001 | Contact Number: 011-2345123
+- Branch Address: 49 Negombo Road, Wattala | IFSC Code: ZXINLK0002 | Contact Number: 011-2987645
+- Branch Address: No. 15 Main Street, Nugegoda | IFSC Code: ZXINLK0003 | Contact Number: 011-4823597
+- Branch Address: 20 Hospital Road, Dehiwala | IFSC Code: ZXINLK0004 | Contact Number: 011-2721087
+- Branch Address: 181 High Level Road, Maharagama | IFSC Code: ZXINLK0005 | Contact Number: 011-5702158
+- Branch Address: 212 Kandy Road, Kelaniya | IFSC Code: ZXINLK0006 | Contact Number: 011-4975236
+- Branch Address: 77 Beach Road, Moratuwa | IFSC Code: ZXINLK0007 | Contact Number: 011-4389552
+- Branch Address: 8 Old Road, Ratmalana | IFSC Code: ZXINLK0008 | Contact Number: 011-2653815
+--- [3] Company: ZX Bank | Document: bangalore branch network | Section: ZX Bank Ltd. – Bangalore Branch Network
+ZX Bank is committed to providing comprehensive and accessible financial services across Bangalore, one of India’s most dynamic metropolitan cities. With a robust branch network distributed throughout North, South, East, West, and Central Bangalore, customers enjoy seamless banking solutions close to their neighborhoods. The branches are strategically located to cater to residential, commercial, and emerging tech districts, ensuring a convenient banking experience for every customer.
+--- [4] Company: ZX Bank | Document: sri lanka branch network | Section: ZX Bank Ltd. – Sri Lanka Branch Network
+ZX Bank Ltd. has established a robust presence in Sri Lanka with a strategically distributed network of 32 branches spanning all major provinces. This extensive coverage ensures that customers across Sri Lanka have convenient access to a wide range of banking services, from retail and SME banking to remittances and digital solutions. Each branch is equipped to support both individuals and businesses, furthering financial inclusion nation-wide.
+--- [5] Company: ZX Bank | Document: branches in kolkata | Section: ZX Bank Branches in Kolkata
+Kolkata, the cultural and financial hub of Eastern India, enjoys robust banking infrastructure supported by ZX Bank’s expanding network. To serve the diverse needs of individuals and businesses, ZX Bank has strategically distributed its branches across the city’s major regions—North, South, East, West, and Central Kolkata. This facilitates convenient access to retail, digital, and corporate banking services for residents, business owners, and visitors throughout the metropolitan area.
+
+======================================================================
+QUESTION q0058: How do I apply for an Agriculture Loan at ZX Bank?
+EXPECTED PASSAGES:
+  [P1] (file: ZX Bank Agriculture Loan.md) 1. **Online Application (Recommended):** 
+ - Download the ZX Bank Asia Mobile App.
+ - Register with a mobile number and e-KYC.
+ - Navigate to Loans > Agriculture Loan.
+ - Fill out the form and upload documents.
+ - Track the application in real-time using the “Zia” AI assistant.
+ 
+2. **Visit a Branch or Digital Kiosk:** 
+ - Visit the nearest branch or digital kiosk.
+ - Collect and fill the Agriculture Loan Application form.
+ - Submit documents and receive assistance from Agri-Loan officers.
+ 
+3. **Contact Customer Care:** 
+ - Call the Agri Loan helpline: 1800-123-4567.
+ - Email support: agrihelp@zxbank.asia.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: ZX Bank | Document: agriculture loan | Section: ZX Bank Agriculture Loan > How to Apply? > 2. Visit a Branch or Digital Kiosk
+- Visit your nearest ZX Bank branch or digital banking kiosk
+- Collect & fill the Agriculture Loan Application form
+- Submit required documents for verification
+- Get assistance from dedicated Agri-Loan officers
+--- [2] Company: ZX Bank | Document: zx bank agriculture loan | Section: ZX Bank Agriculture Loan > How to Apply? > 2. Visit a Branch or Digital Kiosk
+- Visit your nearest ZX Bank branch or digital banking kiosk
+- Collect & fill the Agriculture Loan Application form
+- Submit required documents for verification
+- Get assistance from dedicated Agri-Loan officers
+--- [3] Company: ZX Bank | Document: agriculture loan | Section: ZX Bank Agriculture Loan > How to Apply? > 1. Online Application (Recommended)
+- Download the ZX Bank Asia Mobile App (Android / iOS)
+- Login/Register with mobile number and e-KYC
+- Go to Loans > Agriculture Loan
+- Fill out the application form & upload documents
+- Track your application status in real-time
+- Use the “Zia” AI assistant for help
+--- [4] Company: ZX Bank | Document: zx bank agriculture loan | Section: ZX Bank Agriculture Loan > How to Apply? > 1. Online Application (Recommended)
+- Download the ZX Bank Asia Mobile App (Android / iOS)
+- Login/Register with mobile number and e-KYC
+- Go to Loans > Agriculture Loan
+- Fill out the application form & upload documents
+- Track your application status in real-time
+- Use the “Zia” AI assistant for help
+--- [5] Company: ZX Bank | Document: agriculture loan | Section: ZX Bank Agriculture Loan > How to Apply? > 3. Contact Customer Care
+- Call our Agri Loan helpline: 1800-123-4567 (toll-free)
+- Email support: agrihelp@zxbank.asia
+
+======================================================================
+QUESTION q0056: How does the PRM Assistant Program personalize banking compared to general services?
+EXPECTED PASSAGES:
+  [P1] (file: Personal Relationship Manager Assistant Program.md) The PRM Assistant provides a named manager as a single point of contact, offers priority assistance, gives personalized help with transactions, and provides tailored recommendations on banking products and investment opportunities, enhancing the personalization compared to general banking services.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: ZX Bank | Document: personal relationship manager assistant program | Section: ZX Bank – Personal Relationship Manager Assistant Program > What is the PRM Assistant Program?
+The Personal Relationship Manager Assistant Program connects you with a dedicated relationship manager—a friendly banking expert who understands your unique needs. Whether you manage your finances digitally or prefer in-person services, your PRM Assistant will guide and support you, making banking easier and more personalized than ever before.
+--- [2] Company: ZX Bank | Document: personal relationship manager assistant program | Section: ZX Bank – Personal Relationship Manager Assistant Program > Why Choose the PRM Assistant Program?
+- Personalized attention: A truly customer-centric service experience.
+- Time-saving: Let your PRM handle the details while you focus on what matters.
+- Expert guidance: Make informed decisions with your banking ally by your side.
+Experience seamless, stress-free banking with the Personal Relationship Manager Assistant Program—your gateway to premium, personalized service at ZX Bank.
+--- [3] Company: ZX Bank | Document: personal relationship manager assistant program | Section: ZX Bank – Personal Relationship Manager Assistant Program
+Welcome to the Personal Relationship Manager (PRM) Assistant Program, an exclusive service designed for all ZX Bank account holders. Our PRM Assistant transforms the way you bank—offering dedicated, professional, and tailored support for your daily financial needs.
+--- [4] Company: ZX Bank | Document: personal relationship manager assistant program | Section: ZX Bank – Personal Relationship Manager Assistant Program > How The PRM Assistant Helps You
+- Service: Account Inquiries | How PRM Assistant Supports You: Resolves questions about balances, statements, etc.
+- Service: Digital Banking Guidance | How PRM Assistant Supports You: Helps set up BillPay, NetBanking, UPI, and more.
+- Service: Loan & Credit Advisory | How PRM Assistant Supports You: Assists in applying/tracking loans; explains options.
+- Service: Wealth & Investment Concierge | How PRM Assistant Supports You: Connects with investment specialists as needed.
+- Service: Remittance & NRI Services | How PRM Assistant Supports You: Manages cross-border transfers and NRI requirements.
+- Service: Issue Resolution | How PRM Assistant Supports You: Expedites resolution of service or transaction issues.
+--- [5] Company: ZX Bank | Document: personal relationship manager assistant program | Section: ZX Bank – Personal Relationship Manager Assistant Program > Key Features and Benefits
+- Dedicated Support
+  - Get a named manager as your single point of contact for all banking queries.
+  - Receive priority assistance for account-related concerns, service requests, and troubleshooting.
+- Efficient Account Management
+  - Assistance with day-to-day transactions: fund transfers, deposits, withdrawals, and more.
+  - Personalized help with cheque books, debit/credit card management, and loan tracking.
+- Personalized Services
+  - Account usage insights, budgeting tips, and notification of important account activities.
+  - Tailored recommendations on banking products and investment opportunities to suit your goals.
+- On-Demand Engagement
+  - Connect with your PRM via phone, email, scheduled video calls, or secure chat through ZX Bank Asia mobile app.
+  - Direct appointment booking for in-branch meetings.
+- Proactive Updates
+  - Timely notifications about offers, maturity dates, and upcoming payments.
+  - Regulatory and compliance alerts to keep you compliant and informed.
+
+======================================================================
+QUESTION q0059: Why does ZX Bank offer special schemes for women-led agri ventures?
+EXPECTED PASSAGES:
+  [P1] (file: ZX Bank Agriculture Loan.md) ZX Bank provides an extra 1% interest rate discount for women-led agri ventures. This initiative aims to promote inclusivity and empower women farmers by making financial resources more accessible, thereby supporting women-led agricultural activities and rural development.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: ZX Bank | Document: agriculture loan | Section: ZX Bank Agriculture Loan > Key Features
+- Flexible Loan Amounts: From ₹25,000 up to ₹50 lakhs (or local equivalent)
+- Attractive Interest Rates: Competitive and affordable for farmers
+- Flexible Repayment: Seasonal EMI or bullet repayment options
+- Quick Disbursement: Fast-tracked application & approval process
+- No Prepayment Penalty: Repay early at no additional cost
+- Collateral Options: Available as secured or partially secured loans
+- Special Women Farmer Schemes: Extra 1% interest rate discount for women-led agri ventures
+--- [2] Company: ZX Bank | Document: zx bank agriculture loan | Section: ZX Bank Agriculture Loan > Key Features
+- Flexible Loan Amounts: From ₹25,000 up to ₹50 lakhs (or local equivalent)
+- Attractive Interest Rates: Competitive and affordable for farmers
+- Flexible Repayment: Seasonal EMI or bullet repayment options
+- Quick Disbursement: Fast-tracked application & approval process
+- No Prepayment Penalty: Repay early at no additional cost
+- Collateral Options: Available as secured or partially secured loans
+- Special Women Farmer Schemes: Extra 1% interest rate discount for women-led agri ventures
+--- [3] Company: ZX Bank | Document: zx bank agriculture loan | Section: ZX Bank Agriculture Loan
+ZX Bank offers specialized Agriculture Loans to empower farmers and agribusinesses across South Asia. Designed to support crop production, equipment purchase, irrigation solutions, dairy, and allied activities, our Agriculture Loan aims to fuel rural prosperity with flexible terms and low interest rates.
+--- [4] Company: ZX Bank | Document: agriculture loan | Section: ZX Bank Agriculture Loan
+ZX Bank offers specialized Agriculture Loans to empower farmers and agribusinesses across South Asia. Designed to support crop production, equipment purchase, irrigation solutions, dairy, and allied activities, our Agriculture Loan aims to fuel rural prosperity with flexible terms and low interest rates.
+--- [5] Company: ZX Bank | Document: awards & recognitions | Section: ZX Bank Ltd. — Awards & Recognitions > 5. Best Women’s Banking Initiative – South Asia (2023)
+Awarded by: Women in Banking & Finance Network
+Highlight: Recognized for specialized micro-loan programs and financial empowerment projects for women-led enterprises.
+
+======================================================================
+QUESTION q0049: How do I secure my account if I suspect a breach at ZX Bank?
+EXPECTED PASSAGES:
+  [P1] (file: Safety Features.md) Stay vigilant, never share your passwords or OTPs, and contact ZX Bank support if you notice any suspicious activity. ZX Bank offers 24/7 support with a dedicated helpline and an in-app AI assistant "Zia" for instant security advice.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: ZX Bank | Document: fraud transaction | Section: How to Report a Fraud Transaction at ZX Bank
+If you suspect or identify a fraudulent transaction on your ZX Bank account, follow these steps immediately to secure your funds and resolve the issue.
+--- [2] Company: ZX Bank | Document: safety features | Section: ZX Bank – Safety Features Against Online Threats > 9. Secure Remittance Corridors
+Your security is our mission: Stay vigilant, never share your passwords or OTPs, and contact ZX Bank support if you notice any suspicious activity.
+--- [3] Company: ZX Bank | Document: netbanking guide | Section: ZX Bank – NetBanking Guide > Security Tips
+- Never share your NetBanking password/OTP.
+- Update password regularly.
+- Login only via official website or ZX Bank Asia app.
+- Enable two-factor authentication.
+--- [4] Company: ZX Bank | Document: fraud transaction | Section: How to Report a Fraud Transaction at ZX Bank > Extra Tips
+- Never share PIN, OTP, or passwords with anyone.
+- Activate transaction alerts via SMS and Email.
+- Regularly review your account statements.
+- For urgent blocking, use the “Block Instantly” option in the app.
+Your safety is our priority. Report suspicious activities as soon as possible to minimize risk.
+--- [5] Company: ZX Bank | Document: safety features | Section: ZX Bank – Safety Features Against Online Threats
+At ZX Bank, the security of your digital banking experience is our top priority. Here’s how we protect you from online threats:
+
+======================================================================
+QUESTION q0042: How do I report a fraudulent transaction at ZX Bank?
+EXPECTED PASSAGES:
+  [P1] (file: Fraud Transaction.md) If you suspect or identify a fraudulent transaction on your ZX Bank account, follow these steps immediately to secure your funds and resolve the issue.
+  [P2] (file: Fraud Transaction.md) Step 1: Contact ZX Bank Immediately. Use the hotline, email, or mobile app to report. Step 2: Block Your Card or Account, if applicable. Step 3: Gather key information for reporting. Step 4: File a written complaint at the branch or online. Step 5: Follow up and track resolution.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: ZX Bank | Document: fraud transaction | Section: How to Report a Fraud Transaction at ZX Bank > Step 4: File a Written Complaint
+- In Branch: Visit your nearest ZX Bank branch and submit a written complaint.
+- Online:
+  - Use NetBanking > Service Requests > Dispute Transaction
+  - Email a formal complaint to fraudreport@zxbank.asia
+--- [2] Company: ZX Bank | Document: fraud transaction | Section: How to Report a Fraud Transaction at ZX Bank > Step 1: Contact ZX Bank Immediately
+- Hotline (24x7):
+  - India: 1800 123 9876
+  - Sri Lanka: +94 11 2345678
+  - Bangladesh: +880 9612 345678
+  - Bhutan: +975 2 345678
+  - Nepal: +977 1 2345678
+- Email: fraudreport@zxbank.asia
+- Mobile App: Go to ZX Bank Asia app → Support → Report Fraud
+--- [3] Company: ZX Bank | Document: fraud transaction | Section: How to Report a Fraud Transaction at ZX Bank > Step 3: Gather Key Information
+When reporting, be ready with the following: - Your account number/User ID - Date and time of the suspicious transaction - Transaction amount and details - Any SMS/email alerts received - Screenshots or documentation (if available)
+--- [4] Company: ZX Bank | Document: fraud transaction | Section: How to Report a Fraud Transaction at ZX Bank > Extra Tips
+- Never share PIN, OTP, or passwords with anyone.
+- Activate transaction alerts via SMS and Email.
+- Regularly review your account statements.
+- For urgent blocking, use the “Block Instantly” option in the app.
+Your safety is our priority. Report suspicious activities as soon as possible to minimize risk.
+--- [5] Company: ZX Bank | Document: fraud transaction | Section: How to Report a Fraud Transaction at ZX Bank
+If you suspect or identify a fraudulent transaction on your ZX Bank account, follow these steps immediately to secure your funds and resolve the issue.
+
+======================================================================
+QUESTION q0048: How does ZX Bank employ AI in its security measures?
+EXPECTED PASSAGES:
+  [P1] (file: Safety Features.md) AI-driven Fraud Detection at ZX Bank includes real-time monitoring where AI systems look for suspicious activities and immediately flag unusual account behavior. Customers receive immediate alerts for any unauthorized or suspicious transaction attempts.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: ZX Bank | Document: safety features | Section: ZX Bank – Safety Features Against Online Threats > 2. AI-driven Fraud Detection
+- Real-Time Monitoring: AI systems monitor for suspicious activities and flag unusual account behavior instantly.
+- Fraud Alerts: Customers receive immediate alerts for any unauthorized or suspicious transaction attempts.
+--- [2] Company: ZX Bank | Document: cross-border payments | Section: Fast Cross-Border Payments with ZX Bank > Digital Convenience
+- ZX Bank Asia Mobile App enables transfers 24/7, backed by secure biometric login, OTP authentication, and instant in-app support via AI assistant “Zia”.
+--- [3] Company: ZX Bank | Document: safety features | Section: ZX Bank – Safety Features Against Online Threats > 7. User Education
+- Financial Literacy Campaigns: Regular alerts and campaigns educating customers on safe banking practices (how to recognize scams, avoid phishing, etc.).
+- 24/7 Support: Dedicated helpline and in-app AI assistant “Zia” for instant security advice.
+--- [4] Company: ZX Bank | Document: ask zia - your 24:7 banking assistant | Section: ASK Zia – Your 24/7 Banking Assistant
+Meet ASK Zia, ZX Bank’s intelligent AI-powered chatbot, designed to make your banking experience seamless, simple, and secure. Now available on both our website and WhatsApp!
+--- [5] Company: ZX Bank | Document: awards & recognitions | Section: ZX Bank Ltd. — Awards & Recognitions > 1. Best Digital Transformation Bank – South Asia (2023)
+Awarded by: Asian Banking & Finance Magazine
+Highlight: Recognized for pioneering digital onboarding, robust mobile app (ZX Bank Asia), and adoption of AI chatbot “Zia” across all operating countries.
+
+======================================================================
+QUESTION q0050: Does ZX Bank use biometric login for security?
+EXPECTED PASSAGES:
+  [P1] (file: Safety Features.md) Yes, ZX Bank uses biometric login which offers secure access via fingerprint or facial recognition on the ZX Bank Asia app.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: ZX Bank | Document: safety features | Section: ZX Bank – Safety Features Against Online Threats > 1. Multi-Factor Authentication (MFA)
+- Biometric Login: Secure access via fingerprint or facial recognition on the ZX Bank Asia app.
+- OTP Verification: Transactions require a One-Time Password (OTP) sent to your registered mobile/email.
+- Device Registration: New device logins trigger verification steps.
+--- [2] Company: ZX Bank | Document: cross-border payments | Section: Fast Cross-Border Payments with ZX Bank > Digital Convenience
+- ZX Bank Asia Mobile App enables transfers 24/7, backed by secure biometric login, OTP authentication, and instant in-app support via AI assistant “Zia”.
+--- [3] Company: ZX Bank | Document: zx bank asia mobile app guide | Section: ZX Bank Asia Mobile App Guide > 5. Security Options
+- Biometric login (fingerprint/Face ID)
+- Dynamic device registration & One-Time Password (OTP) validation
+- Instant blocking of internet/mobile banking through the app
+--- [4] Company: ZX Bank | Document: zx bank asia mobile app guide | Section: ZX Bank Asia Mobile App Guide > 3. How to Login
+- Open the app.
+- Enter your PIN or use biometric login (if enabled).
+- Access your dashboard securely.
+--- [5] Company: ZX Bank | Document: savings account overview | Section: ZX Bank Ltd. – Savings Account Overview > Savings Account Features
+- Attractive Interest Rates: Earn competitive interest on your daily balance.
+- Zero or Low Minimum Balance Options: Choose accounts that suit your needs and avoid penalties.
+- Instant Account Activation: Through fully digital onboarding (e-KYC) and AI-powered support.
+- Free International Debit Card: Accepted worldwide for shopping, travel, and online payments.
+- Seamless Digital Access: Manage your account via ZX Bank Asia mobile app and NetBanking.
+- UPI & QR Payments: Fast money transfers and secure payments on the go.
+- Reward Points: Earn rewards on all debit transactions.
+- Safe & Secure: Biometric login, card controls, and transaction alerts for peace of mind.
+- Nomination Facility: Assign a nominee for account safety.
+
+======================================================================
+QUESTION q0052: What is the PRM Assistant Program at ZX Bank?
+EXPECTED PASSAGES:
+  [P1] (file: Personal Relationship Manager Assistant Program.md) The Personal Relationship Manager Assistant Program connects you with a dedicated relationship manager—a friendly banking expert who understands your unique needs. Whether you manage your finances digitally or prefer in-person services, your PRM Assistant will guide and support you, making banking easier and more personalized than ever before.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: ZX Bank | Document: personal relationship manager assistant program | Section: ZX Bank – Personal Relationship Manager Assistant Program
+Welcome to the Personal Relationship Manager (PRM) Assistant Program, an exclusive service designed for all ZX Bank account holders. Our PRM Assistant transforms the way you bank—offering dedicated, professional, and tailored support for your daily financial needs.
+--- [2] Company: ZX Bank | Document: personal relationship manager assistant program | Section: ZX Bank – Personal Relationship Manager Assistant Program > What is the PRM Assistant Program?
+The Personal Relationship Manager Assistant Program connects you with a dedicated relationship manager—a friendly banking expert who understands your unique needs. Whether you manage your finances digitally or prefer in-person services, your PRM Assistant will guide and support you, making banking easier and more personalized than ever before.
+--- [3] Company: ZX Bank | Document: personal relationship manager assistant program | Section: ZX Bank – Personal Relationship Manager Assistant Program > Why Choose the PRM Assistant Program?
+- Personalized attention: A truly customer-centric service experience.
+- Time-saving: Let your PRM handle the details while you focus on what matters.
+- Expert guidance: Make informed decisions with your banking ally by your side.
+Experience seamless, stress-free banking with the Personal Relationship Manager Assistant Program—your gateway to premium, personalized service at ZX Bank.
+--- [4] Company: ZX Bank | Document: personal relationship manager assistant program | Section: ZX Bank – Personal Relationship Manager Assistant Program > Key Features and Benefits
+- Dedicated Support
+  - Get a named manager as your single point of contact for all banking queries.
+  - Receive priority assistance for account-related concerns, service requests, and troubleshooting.
+- Efficient Account Management
+  - Assistance with day-to-day transactions: fund transfers, deposits, withdrawals, and more.
+  - Personalized help with cheque books, debit/credit card management, and loan tracking.
+- Personalized Services
+  - Account usage insights, budgeting tips, and notification of important account activities.
+  - Tailored recommendations on banking products and investment opportunities to suit your goals.
+- On-Demand Engagement
+  - Connect with your PRM via phone, email, scheduled video calls, or secure chat through ZX Bank Asia mobile app.
+  - Direct appointment booking for in-branch meetings.
+- Proactive Updates
+  - Timely notifications about offers, maturity dates, and upcoming payments.
+  - Regulatory and compliance alerts to keep you compliant and informed.
+--- [5] Company: ZX Bank | Document: personal relationship manager assistant program | Section: ZX Bank – Personal Relationship Manager Assistant Program > Who Can Use the PRM Assistant?
+All ZX Bank account holders, regardless of account type, automatically get access to a Personal Relationship Manager Assistant at no extra charge.
+
+======================================================================
+QUESTION q0046: How does ZX Bank's fraud reporting process differ between in-branch and online?
+EXPECTED PASSAGES:
+  [P1] (file: Fraud Transaction.md) In Branch: Visit your nearest ZX Bank branch and submit a written complaint.
+Online: Use NetBanking > Service Requests > Dispute Transaction or email a formal complaint to fraudreport@zxbank.asia.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: ZX Bank | Document: fraud transaction | Section: How to Report a Fraud Transaction at ZX Bank > Step 4: File a Written Complaint
+- In Branch: Visit your nearest ZX Bank branch and submit a written complaint.
+- Online:
+  - Use NetBanking > Service Requests > Dispute Transaction
+  - Email a formal complaint to fraudreport@zxbank.asia
+--- [2] Company: ZX Bank | Document: fraud transaction | Section: How to Report a Fraud Transaction at ZX Bank > Step 1: Contact ZX Bank Immediately
+- Hotline (24x7):
+  - India: 1800 123 9876
+  - Sri Lanka: +94 11 2345678
+  - Bangladesh: +880 9612 345678
+  - Bhutan: +975 2 345678
+  - Nepal: +977 1 2345678
+- Email: fraudreport@zxbank.asia
+- Mobile App: Go to ZX Bank Asia app → Support → Report Fraud
+--- [3] Company: ZX Bank | Document: current account overview | Section: ZX Bank Ltd. – Current Account Overview > How to Apply for a Current Account
+Online Process: 1. Visit www.zxbank.asia (https://www.zxbank.asia/current-account). 2. Click on ‘Open Current Account’. 3. Complete digital e-KYC with Aadhaar and PAN. 4. Upload business documents (as applicable). 5. Choose branch & verify mobile/email via OTP. 6. Receive instant account number and digital onboarding kit.
+--- [4] Company: ZX Bank | Document: fraud transaction | Section: How to Report a Fraud Transaction at ZX Bank > Step 5: Follow Up & Track Resolution
+- ZX Bank will provide a reference number for your complaint.
+- You can track progress via the app (Support > Track Requests) or by calling the hotline.
+- ZX Bank targets resolution within 10 working days.
+--- [5] Company: ZX Bank | Document: fraud transaction | Section: How to Report a Fraud Transaction at ZX Bank
+If you suspect or identify a fraudulent transaction on your ZX Bank account, follow these steps immediately to secure your funds and resolve the issue.
+
+======================================================================
+QUESTION q0025: How do branch locations in South Bangalore differ from those in West Bangalore for ZX Bank?
+EXPECTED PASSAGES:
+  [P1] (file: Bangalore Branch Network.md) South Bangalore branches include locations like JP Nagar, Jayanagar 4th Block, Banashankari, and Electronic City, which are likely residential and tech-centric areas. In contrast, West Bangalore branches include locations such as Rajajinagar Industrial Town and Yeshwanthpur Industrial Suburb, which might cater more to industrial and traditional commercial areas.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: ZX Bank | Document: bangalore branch network | Section: ZX Bank Ltd. – Bangalore Branch Network
+ZX Bank is committed to providing comprehensive and accessible financial services across Bangalore, one of India’s most dynamic metropolitan cities. With a robust branch network distributed throughout North, South, East, West, and Central Bangalore, customers enjoy seamless banking solutions close to their neighborhoods. The branches are strategically located to cater to residential, commercial, and emerging tech districts, ensuring a convenient banking experience for every customer.
+--- [2] Company: ZX Bank | Document: network in mumbai | Section: ZX Bank Branch Network in Mumbai
+Mumbai, as a financial powerhouse of India, is central to ZX Bank’s operations and service delivery. To ensure citywide coverage and facilitate ease of banking, ZX Bank has established a robust presence across all major regions—South, North, East, West, and Central Mumbai. With a network of 34 well-placed branches, customers can access retail, corporate, and digital banking services seamlessly from any part of the metropolis. Each branch is equipped with advanced infrastructure and knowledgeable staff, underlining ZX Bank’s commitment to accessibility, convenience, and quality banking for all Mumbaikars.
+--- [3] Company: ZX Bank | Document: bangalore branch network | Section: ZX Bank Ltd. – Bangalore Branch Network > South Bangalore
+- Branch Address: 88/5, Bannerghatta Main Road, JP Nagar | IFSC Code: ZXIN0002201 | Contact Number: 080-41002201
+- Branch Address: 12, 7th Main, Jayanagar 4th Block | IFSC Code: ZXIN0002202 | Contact Number: 080-41002202
+- Branch Address: #271, Kanakapura Main Road, Banashankari | IFSC Code: ZXIN0002203 | Contact Number: 080-41002203
+- Branch Address: 54, BTM Layout 2nd Stage, 100 ft Ring Road | IFSC Code: ZXIN0002204 | Contact Number: 080-41002204
+- Branch Address: 302, Electronic City Phase 1, Neeladri Nagar | IFSC Code: ZXIN0002205 | Contact Number: 080-41002205
+- Branch Address: 148, HSR Layout Sector 2, Agara Main Road | IFSC Code: ZXIN0002206 | Contact Number: 080-41002206
+- Branch Address: 41/9, Sarakki Gate, Uttarahalli Road | IFSC Code: ZXIN0002207 | Contact Number: 080-41002207
+- Branch Address: 23, Kumaraswamy Layout, 1st Stage | IFSC Code: ZXIN0002208 | Contact Number: 080-41002208
+--- [4] Company: ZX Bank | Document: network in mumbai | Section: ZX Bank Branch Network in Mumbai > South Mumbai Branches
+- Branch Address: Maker Chambers V, Nariman Point, Mumbai 400021 | IFSC Code: ZXIN0000101 | Contact Number: 022-24510011
+- Branch Address: 146, M. G. Road, Fort, Mumbai 400001 | IFSC Code: ZXIN0000102 | Contact Number: 022-24982255
+- Branch Address: 21/23, K. Dubash Marg, Kala Ghoda, Mumbai 400032 | IFSC Code: ZXIN0000103 | Contact Number: 022-22851122
+- Branch Address: Ballard Estate, Fort, Mumbai 400038 | IFSC Code: ZXIN0000104 | Contact Number: 022-26269988
+- Branch Address: Ground Floor, Cuffe Parade, Colaba, Mumbai 400005 | IFSC Code: ZXIN0000105 | Contact Number: 022-22114477
+- Branch Address: 117, Marine Drive, Churchgate, Mumbai 400020 | IFSC Code: ZXIN0000106 | Contact Number: 022-22671199
+- Branch Address: Haji Ali, Tardeo Road, Mumbai 400034 | IFSC Code: ZXIN0000107 | Contact Number: 022-24880044
+--- [5] Company: ZX Bank | Document: network in mumbai | Section: ZX Bank Branch Network in Mumbai > West Mumbai Branches
+- Branch Address: 101, Juhu Tara Road, Santacruz (West), Mumbai 400049 | IFSC Code: ZXIN0000401 | Contact Number: 022-26605510
+- Branch Address: 501, SV Road, Andheri (West), Mumbai 400058 | IFSC Code: ZXIN0000402 | Contact Number: 022-26773355
+- Branch Address: Carter Road, Bandra (West), Mumbai 400050 | IFSC Code: ZXIN0000403 | Contact Number: 022-26487577
+- Branch Address: Lokhandwala Complex, Andheri (West), Mumbai 400053 | IFSC Code: ZXIN0000404 | Contact Number: 022-26361188
+- Branch Address: Oshiwara, Jogeshwari (West), Mumbai 400102 | IFSC Code: ZXIN0000405 | Contact Number: 022-28756612
+- Branch Address: Yari Road, Versova, Andheri (West), Mumbai 400061 | IFSC Code: ZXIN0000406 | Contact Number: 022-26338891
+- Branch Address: S.V. Patel Nagar, Kandivali (West), Mumbai 400067 | IFSC Code: ZXIN0000407 | Contact Number: 022-28093971
+
+======================================================================
+QUESTION q0054: How can a ZX Bank account holder contact their PRM Assistant?
+EXPECTED PASSAGES:
+  [P1] (file: Personal Relationship Manager Assistant Program.md) Via ZX Bank Asia App: Tap ‘PRM Assistant’ for secure messaging or video calls. By Phone: Call your dedicated relationship manager directly (contact found in the app or welcome kit). In Branch: Schedule a face-to-face meeting at your nearest ZX Bank branch.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: ZX Bank | Document: personal relationship manager assistant program | Section: ZX Bank – Personal Relationship Manager Assistant Program > How to Reach Your PRM Assistant
+- Via ZX Bank Asia App: Tap ‘PRM Assistant’ for secure messaging or video calls.
+- By Phone: Call your dedicated relationship manager directly (contact found in the app or welcome kit).
+- In Branch: Schedule a face-to-face meeting at your nearest ZX Bank branch.
+--- [2] Company: ZX Bank | Document: personal relationship manager assistant program | Section: ZX Bank – Personal Relationship Manager Assistant Program > Who Can Use the PRM Assistant?
+All ZX Bank account holders, regardless of account type, automatically get access to a Personal Relationship Manager Assistant at no extra charge.
+--- [3] Company: ZX Bank | Document: personal relationship manager assistant program | Section: ZX Bank – Personal Relationship Manager Assistant Program
+Welcome to the Personal Relationship Manager (PRM) Assistant Program, an exclusive service designed for all ZX Bank account holders. Our PRM Assistant transforms the way you bank—offering dedicated, professional, and tailored support for your daily financial needs.
+--- [4] Company: ZX Bank | Document: personal relationship manager assistant program | Section: ZX Bank – Personal Relationship Manager Assistant Program > Key Features and Benefits
+- Dedicated Support
+  - Get a named manager as your single point of contact for all banking queries.
+  - Receive priority assistance for account-related concerns, service requests, and troubleshooting.
+- Efficient Account Management
+  - Assistance with day-to-day transactions: fund transfers, deposits, withdrawals, and more.
+  - Personalized help with cheque books, debit/credit card management, and loan tracking.
+- Personalized Services
+  - Account usage insights, budgeting tips, and notification of important account activities.
+  - Tailored recommendations on banking products and investment opportunities to suit your goals.
+- On-Demand Engagement
+  - Connect with your PRM via phone, email, scheduled video calls, or secure chat through ZX Bank Asia mobile app.
+  - Direct appointment booking for in-branch meetings.
+- Proactive Updates
+  - Timely notifications about offers, maturity dates, and upcoming payments.
+  - Regulatory and compliance alerts to keep you compliant and informed.
+--- [5] Company: ZX Bank | Document: personal relationship manager assistant program | Section: ZX Bank – Personal Relationship Manager Assistant Program > What is the PRM Assistant Program?
+The Personal Relationship Manager Assistant Program connects you with a dedicated relationship manager—a friendly banking expert who understands your unique needs. Whether you manage your finances digitally or prefer in-person services, your PRM Assistant will guide and support you, making banking easier and more personalized than ever before.
+
+======================================================================
+QUESTION q0044: Why is it important to act quickly when reporting a fraud transaction at ZX Bank?
+EXPECTED PASSAGES:
+  [P1] (file: Fraud Transaction.md) Your safety is our priority. Report suspicious activities as soon as possible to minimize risk. Regularly reviewing your account statements helps in detecting unauthorized transactions. Following steps promptly ensures quicker resolution.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: ZX Bank | Document: fraud transaction | Section: How to Report a Fraud Transaction at ZX Bank
+If you suspect or identify a fraudulent transaction on your ZX Bank account, follow these steps immediately to secure your funds and resolve the issue.
+--- [2] Company: ZX Bank | Document: fraud transaction | Section: How to Report a Fraud Transaction at ZX Bank > Extra Tips
+- Never share PIN, OTP, or passwords with anyone.
+- Activate transaction alerts via SMS and Email.
+- Regularly review your account statements.
+- For urgent blocking, use the “Block Instantly” option in the app.
+Your safety is our priority. Report suspicious activities as soon as possible to minimize risk.
+--- [3] Company: ZX Bank | Document: fraud transaction | Section: How to Report a Fraud Transaction at ZX Bank > Step 1: Contact ZX Bank Immediately
+- Hotline (24x7):
+  - India: 1800 123 9876
+  - Sri Lanka: +94 11 2345678
+  - Bangladesh: +880 9612 345678
+  - Bhutan: +975 2 345678
+  - Nepal: +977 1 2345678
+- Email: fraudreport@zxbank.asia
+- Mobile App: Go to ZX Bank Asia app → Support → Report Fraud
+--- [4] Company: ZX Bank | Document: fraud transaction | Section: How to Report a Fraud Transaction at ZX Bank > Step 3: Gather Key Information
+When reporting, be ready with the following: - Your account number/User ID - Date and time of the suspicious transaction - Transaction amount and details - Any SMS/email alerts received - Screenshots or documentation (if available)
+--- [5] Company: ZX Bank | Document: fraud transaction | Section: How to Report a Fraud Transaction at ZX Bank > Step 4: File a Written Complaint
+- In Branch: Visit your nearest ZX Bank branch and submit a written complaint.
+- Online:
+  - Use NetBanking > Service Requests > Dispute Transaction
+  - Email a formal complaint to fraudreport@zxbank.asia
+
+======================================================================
+QUESTION q0060: Does ZX Bank offer a discount for women farmers?
+EXPECTED PASSAGES:
+  [P1] (file: ZX Bank Agriculture Loan.md) Yes, ZX Bank provides an extra 1% interest rate discount for women-led agri ventures under their Agriculture Loan schemes.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: ZX Bank | Document: agriculture loan | Section: ZX Bank Agriculture Loan > Key Features
+- Flexible Loan Amounts: From ₹25,000 up to ₹50 lakhs (or local equivalent)
+- Attractive Interest Rates: Competitive and affordable for farmers
+- Flexible Repayment: Seasonal EMI or bullet repayment options
+- Quick Disbursement: Fast-tracked application & approval process
+- No Prepayment Penalty: Repay early at no additional cost
+- Collateral Options: Available as secured or partially secured loans
+- Special Women Farmer Schemes: Extra 1% interest rate discount for women-led agri ventures
+--- [2] Company: ZX Bank | Document: zx bank agriculture loan | Section: ZX Bank Agriculture Loan > Key Features
+- Flexible Loan Amounts: From ₹25,000 up to ₹50 lakhs (or local equivalent)
+- Attractive Interest Rates: Competitive and affordable for farmers
+- Flexible Repayment: Seasonal EMI or bullet repayment options
+- Quick Disbursement: Fast-tracked application & approval process
+- No Prepayment Penalty: Repay early at no additional cost
+- Collateral Options: Available as secured or partially secured loans
+- Special Women Farmer Schemes: Extra 1% interest rate discount for women-led agri ventures
+--- [3] Company: ZX Bank | Document: zx bank agriculture loan | Section: ZX Bank Agriculture Loan
+ZX Bank offers specialized Agriculture Loans to empower farmers and agribusinesses across South Asia. Designed to support crop production, equipment purchase, irrigation solutions, dairy, and allied activities, our Agriculture Loan aims to fuel rural prosperity with flexible terms and low interest rates.
+--- [4] Company: ZX Bank | Document: agriculture loan | Section: ZX Bank Agriculture Loan
+ZX Bank offers specialized Agriculture Loans to empower farmers and agribusinesses across South Asia. Designed to support crop production, equipment purchase, irrigation solutions, dairy, and allied activities, our Agriculture Loan aims to fuel rural prosperity with flexible terms and low interest rates.
+--- [5] Company: ZX Bank | Document: about zx bank ltd | Section: ZX Bank Ltd. > CSR & ESG Focus
+- Green Finance Projects
+  - Partnering with Bhutan hydropower & Nepal solar ventures
+- Financial Literacy Campaigns
+  - Grassroots programs in rural India & Bangladesh
+- Women Empowerment Loans
+  - Micro-loans for women-led businesses across South Asia
+ZX Bank – Shaping tomorrow’s banking across South Asia 🌏
+
+======================================================================
+QUESTION q0051: How does ZX Bank's approach to phishing protection compare to its security updates?
+EXPECTED PASSAGES:
+  [P1] (file: Safety Features.md) ZX Bank employs both regular security updates and phishing protection as part of its security measures. Frequent app updates patch vulnerabilities and enhance defenses, while built-in features detect phishing links and sites, alerting users to potential threats.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: ZX Bank | Document: safety features | Section: ZX Bank – Safety Features Against Online Threats > 6. Regular Security Updates
+- App Patching: Frequent updates to the ZX Bank Asia mobile app patch vulnerabilities and enhance defenses.
+- Phishing Protection: Built-in app features detect phishing links and sites, alerting users to potential threats.
+--- [2] Company: ZX Bank | Document: safety features | Section: ZX Bank – Safety Features Against Online Threats
+At ZX Bank, the security of your digital banking experience is our top priority. Here’s how we protect you from online threats:
+--- [3] Company: ZX Bank | Document: safety features | Section: ZX Bank – Safety Features Against Online Threats > 7. User Education
+- Financial Literacy Campaigns: Regular alerts and campaigns educating customers on safe banking practices (how to recognize scams, avoid phishing, etc.).
+- 24/7 Support: Dedicated helpline and in-app AI assistant “Zia” for instant security advice.
+--- [4] Company: ZX Bank | Document: safety features | Section: ZX Bank – Safety Features Against Online Threats > 9. Secure Remittance Corridors
+Your security is our mission: Stay vigilant, never share your passwords or OTPs, and contact ZX Bank support if you notice any suspicious activity.
+--- [5] Company: ZX Bank | Document: safety features | Section: ZX Bank – Safety Features Against Online Threats > 1. Multi-Factor Authentication (MFA)
+- Biometric Login: Secure access via fingerprint or facial recognition on the ZX Bank Asia app.
+- OTP Verification: Transactions require a One-Time Password (OTP) sent to your registered mobile/email.
+- Device Registration: New device logins trigger verification steps.
+
+======================================================================
+QUESTION q0055: What services does the PRM Assistant provide?
+EXPECTED PASSAGES:
+  [P1] (file: Personal Relationship Manager Assistant Program.md) The PRM Assistant supports account inquiries, digital banking guidance, loan and credit advisory, wealth and investment concierge services, remittance and NRI services, and expedites issue resolution of service or transaction issues.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: ZX Bank | Document: personal relationship manager assistant program | Section: ZX Bank – Personal Relationship Manager Assistant Program > How The PRM Assistant Helps You
+- Service: Account Inquiries | How PRM Assistant Supports You: Resolves questions about balances, statements, etc.
+- Service: Digital Banking Guidance | How PRM Assistant Supports You: Helps set up BillPay, NetBanking, UPI, and more.
+- Service: Loan & Credit Advisory | How PRM Assistant Supports You: Assists in applying/tracking loans; explains options.
+- Service: Wealth & Investment Concierge | How PRM Assistant Supports You: Connects with investment specialists as needed.
+- Service: Remittance & NRI Services | How PRM Assistant Supports You: Manages cross-border transfers and NRI requirements.
+- Service: Issue Resolution | How PRM Assistant Supports You: Expedites resolution of service or transaction issues.
+--- [2] Company: ZX Bank | Document: personal relationship manager assistant program | Section: ZX Bank – Personal Relationship Manager Assistant Program > What is the PRM Assistant Program?
+The Personal Relationship Manager Assistant Program connects you with a dedicated relationship manager—a friendly banking expert who understands your unique needs. Whether you manage your finances digitally or prefer in-person services, your PRM Assistant will guide and support you, making banking easier and more personalized than ever before.
+--- [3] Company: ZX Bank | Document: personal relationship manager assistant program | Section: ZX Bank – Personal Relationship Manager Assistant Program
+Welcome to the Personal Relationship Manager (PRM) Assistant Program, an exclusive service designed for all ZX Bank account holders. Our PRM Assistant transforms the way you bank—offering dedicated, professional, and tailored support for your daily financial needs.
+--- [4] Company: ZX Bank | Document: personal relationship manager assistant program | Section: ZX Bank – Personal Relationship Manager Assistant Program > Why Choose the PRM Assistant Program?
+- Personalized attention: A truly customer-centric service experience.
+- Time-saving: Let your PRM handle the details while you focus on what matters.
+- Expert guidance: Make informed decisions with your banking ally by your side.
+Experience seamless, stress-free banking with the Personal Relationship Manager Assistant Program—your gateway to premium, personalized service at ZX Bank.
+--- [5] Company: ZX Bank | Document: personal relationship manager assistant program | Section: ZX Bank – Personal Relationship Manager Assistant Program > Key Features and Benefits
+- Dedicated Support
+  - Get a named manager as your single point of contact for all banking queries.
+  - Receive priority assistance for account-related concerns, service requests, and troubleshooting.
+- Efficient Account Management
+  - Assistance with day-to-day transactions: fund transfers, deposits, withdrawals, and more.
+  - Personalized help with cheque books, debit/credit card management, and loan tracking.
+- Personalized Services
+  - Account usage insights, budgeting tips, and notification of important account activities.
+  - Tailored recommendations on banking products and investment opportunities to suit your goals.
+- On-Demand Engagement
+  - Connect with your PRM via phone, email, scheduled video calls, or secure chat through ZX Bank Asia mobile app.
+  - Direct appointment booking for in-branch meetings.
+- Proactive Updates
+  - Timely notifications about offers, maturity dates, and upcoming payments.
+  - Regulatory and compliance alerts to keep you compliant and informed.
+
+======================================================================
+QUESTION q0057: What is ZX Bank’s Agriculture Loan?
+EXPECTED PASSAGES:
+  [P1] (file: ZX Bank Agriculture Loan.md) ZX Bank offers specialized Agriculture Loans designed to support crop production, equipment purchase, irrigation solutions, dairy, and allied activities across South Asia. The loans aim to empower farmers and agribusinesses with flexible terms and low-interest rates to fuel rural prosperity.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: ZX Bank | Document: zx bank agriculture loan | Section: ZX Bank Agriculture Loan
+ZX Bank offers specialized Agriculture Loans to empower farmers and agribusinesses across South Asia. Designed to support crop production, equipment purchase, irrigation solutions, dairy, and allied activities, our Agriculture Loan aims to fuel rural prosperity with flexible terms and low interest rates.
+--- [2] Company: ZX Bank | Document: agriculture loan | Section: ZX Bank Agriculture Loan
+ZX Bank offers specialized Agriculture Loans to empower farmers and agribusinesses across South Asia. Designed to support crop production, equipment purchase, irrigation solutions, dairy, and allied activities, our Agriculture Loan aims to fuel rural prosperity with flexible terms and low interest rates.
+--- [3] Company: ZX Bank | Document: zx bank agriculture loan | Section: ZX Bank Agriculture Loan > Key Features
+- Flexible Loan Amounts: From ₹25,000 up to ₹50 lakhs (or local equivalent)
+- Attractive Interest Rates: Competitive and affordable for farmers
+- Flexible Repayment: Seasonal EMI or bullet repayment options
+- Quick Disbursement: Fast-tracked application & approval process
+- No Prepayment Penalty: Repay early at no additional cost
+- Collateral Options: Available as secured or partially secured loans
+- Special Women Farmer Schemes: Extra 1% interest rate discount for women-led agri ventures
+--- [4] Company: ZX Bank | Document: agriculture loan | Section: ZX Bank Agriculture Loan > Key Features
+- Flexible Loan Amounts: From ₹25,000 up to ₹50 lakhs (or local equivalent)
+- Attractive Interest Rates: Competitive and affordable for farmers
+- Flexible Repayment: Seasonal EMI or bullet repayment options
+- Quick Disbursement: Fast-tracked application & approval process
+- No Prepayment Penalty: Repay early at no additional cost
+- Collateral Options: Available as secured or partially secured loans
+- Special Women Farmer Schemes: Extra 1% interest rate discount for women-led agri ventures
+--- [5] Company: ZX Bank | Document: zx bank agriculture loan | Section: ZX Bank Agriculture Loan > ZX Bank Supporting Rural Dreams
+- Partnering with local agri-input suppliers and markets for seamless credit
+- Exclusive SMS alerts, agri-weather tips, and crop advisory with every loan
+
+======================================================================
+QUESTION q0043: Can you report fraud through the ZX Bank app?
+EXPECTED PASSAGES:
+  [P1] (file: Fraud Transaction.md) Yes, you can report fraud through the ZX Bank Asia app by navigating to Support and selecting Report Fraud.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: ZX Bank | Document: fraud transaction | Section: How to Report a Fraud Transaction at ZX Bank > Step 1: Contact ZX Bank Immediately
+- Hotline (24x7):
+  - India: 1800 123 9876
+  - Sri Lanka: +94 11 2345678
+  - Bangladesh: +880 9612 345678
+  - Bhutan: +975 2 345678
+  - Nepal: +977 1 2345678
+- Email: fraudreport@zxbank.asia
+- Mobile App: Go to ZX Bank Asia app → Support → Report Fraud
+--- [2] Company: ZX Bank | Document: fraud transaction | Section: How to Report a Fraud Transaction at ZX Bank > Step 4: File a Written Complaint
+- In Branch: Visit your nearest ZX Bank branch and submit a written complaint.
+- Online:
+  - Use NetBanking > Service Requests > Dispute Transaction
+  - Email a formal complaint to fraudreport@zxbank.asia
+--- [3] Company: ZX Bank | Document: fraud transaction | Section: How to Report a Fraud Transaction at ZX Bank
+If you suspect or identify a fraudulent transaction on your ZX Bank account, follow these steps immediately to secure your funds and resolve the issue.
+--- [4] Company: ZX Bank | Document: fraud transaction | Section: How to Report a Fraud Transaction at ZX Bank > Step 5: Follow Up & Track Resolution
+- ZX Bank will provide a reference number for your complaint.
+- You can track progress via the app (Support > Track Requests) or by calling the hotline.
+- ZX Bank targets resolution within 10 working days.
+--- [5] Company: ZX Bank | Document: safety features | Section: ZX Bank – Safety Features Against Online Threats > 2. AI-driven Fraud Detection
+- Real-Time Monitoring: AI systems monitor for suspicious activities and flag unusual account behavior instantly.
+- Fraud Alerts: Customers receive immediate alerts for any unauthorized or suspicious transaction attempts.
+
+======================================================================
+QUESTION q0041: How can I request account conversion through ZX Bank's Digital Banking services?
+EXPECTED PASSAGES:
+  [P1] (file: Salary Account to a Savings Account.md) Alternative: Conversion via Digital Banking: ZX Bank also enables digital requests through the ZX Bank Asia Mobile App or NetBanking.
+  [P2] (file: Salary Account to a Savings Account.md) Go to “Service Requests” > “Convert Salary Account to Savings Account.” Fill in details and upload necessary KYC docs, if asked. Receive confirmation after processing.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: ZX Bank | Document: salary account to a savings account | Section: How to Convert Your Salary Account to a Savings Account at ZX Bank > Alternative: Conversion via Digital Banking
+ZX Bank also enables digital requests:
+1. Open the ZX Bank Asia Mobile App or log into NetBanking.
+2. Go to “Service Requests” > “Convert Salary Account to Savings Account.”
+3. Fill in details and upload necessary KYC docs, if asked.
+4. Receive confirmation after processing.
+--- [2] Company: ZX Bank | Document: salary account to a savings account | Section: How to Convert Your Salary Account to a Savings Account at ZX Bank > Steps to Convert Salary Account to Savings Account > 2. Fill Out the Account Conversion Request Form
+- Request a Salary to Savings Account Conversion Form at the branch.
+- Fill in your details, mention your account number, and select “Convert to Savings Account.”
+- Attach self-attested copies of requested KYC documents (if required).
+--- [3] Company: ZX Bank | Document: savings account to a salary account | Section: How to Convert Your ZX Bank Savings Account to a Salary Account > Steps to Convert Savings Account to Salary Account at ZX Bank > 4. Fill Out Conversion Form
+- At the branch: Ask for the Account Conversion/Upgrade Form and fill in the details.
+- On app: Navigate to ☰ > Account Services > Convert to Salary Account and follow on-screen prompts. Upload scanned documents if prompted.
+--- [4] Company: ZX Bank | Document: savings account to a salary account | Section: How to Convert Your ZX Bank Savings Account to a Salary Account > Steps to Convert Savings Account to Salary Account at ZX Bank > 2. Visit Your Home Branch or Use ZX Bank Asia App
+- You can initiate the conversion:
+  - By visiting your ZX Bank home branch, OR
+  - Through the “Account Services” section in the ZX Bank Asia app
+--- [5] Company: ZX Bank | Document: apply for a cheque book | Section: How to Apply for a Cheque Book at ZX Bank > 2. Through NetBanking
+1. Log in to ZX Bank NetBanking (https://www.zxbank.asia).
+2. Go to Services > Cheque Book Request.
+3. Select your account and number of leaves required.
+4. Verify your address and submit the request.
+5. Track status online under Request History.
+
+======================================================================
+QUESTION q0053: Why should ZX Bank account holders use the PRM Assistant Program?
+EXPECTED PASSAGES:
+  [P1] (file: Personal Relationship Manager Assistant Program.md) The PRM Assistant Program offers personalized attention with customer-centric service, saving time by handling banking details and providing expert guidance to help customers make informed decisions. This seamless, stress-free banking experience is accessible to all account holders at no extra charge.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: ZX Bank | Document: personal relationship manager assistant program | Section: ZX Bank – Personal Relationship Manager Assistant Program > Why Choose the PRM Assistant Program?
+- Personalized attention: A truly customer-centric service experience.
+- Time-saving: Let your PRM handle the details while you focus on what matters.
+- Expert guidance: Make informed decisions with your banking ally by your side.
+Experience seamless, stress-free banking with the Personal Relationship Manager Assistant Program—your gateway to premium, personalized service at ZX Bank.
+--- [2] Company: ZX Bank | Document: personal relationship manager assistant program | Section: ZX Bank – Personal Relationship Manager Assistant Program
+Welcome to the Personal Relationship Manager (PRM) Assistant Program, an exclusive service designed for all ZX Bank account holders. Our PRM Assistant transforms the way you bank—offering dedicated, professional, and tailored support for your daily financial needs.
+--- [3] Company: ZX Bank | Document: personal relationship manager assistant program | Section: ZX Bank – Personal Relationship Manager Assistant Program > What is the PRM Assistant Program?
+The Personal Relationship Manager Assistant Program connects you with a dedicated relationship manager—a friendly banking expert who understands your unique needs. Whether you manage your finances digitally or prefer in-person services, your PRM Assistant will guide and support you, making banking easier and more personalized than ever before.
+--- [4] Company: ZX Bank | Document: personal relationship manager assistant program | Section: ZX Bank – Personal Relationship Manager Assistant Program > Key Features and Benefits
+- Dedicated Support
+  - Get a named manager as your single point of contact for all banking queries.
+  - Receive priority assistance for account-related concerns, service requests, and troubleshooting.
+- Efficient Account Management
+  - Assistance with day-to-day transactions: fund transfers, deposits, withdrawals, and more.
+  - Personalized help with cheque books, debit/credit card management, and loan tracking.
+- Personalized Services
+  - Account usage insights, budgeting tips, and notification of important account activities.
+  - Tailored recommendations on banking products and investment opportunities to suit your goals.
+- On-Demand Engagement
+  - Connect with your PRM via phone, email, scheduled video calls, or secure chat through ZX Bank Asia mobile app.
+  - Direct appointment booking for in-branch meetings.
+- Proactive Updates
+  - Timely notifications about offers, maturity dates, and upcoming payments.
+  - Regulatory and compliance alerts to keep you compliant and informed.
+--- [5] Company: ZX Bank | Document: personal relationship manager assistant program | Section: ZX Bank – Personal Relationship Manager Assistant Program > Who Can Use the PRM Assistant?
+All ZX Bank account holders, regardless of account type, automatically get access to a Personal Relationship Manager Assistant at no extra charge.
+
+======================================================================
+QUESTION q0045: What are the steps to block a card or account at ZX Bank?
+EXPECTED PASSAGES:
+  [P1] (file: Fraud Transaction.md) Via Mobile App or NetBanking: Go to “Card Management” or “Account Services.” Select “Block/Card Hotlisting” or “Freeze Account” and confirm the action.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: ZX Bank | Document: fraud transaction | Section: How to Report a Fraud Transaction at ZX Bank > Step 2: Block Your Card or Account (If Applicable)
+- Via Mobile App or NetBanking:
+  - Go to “Card Management” or “Account Services”
+  - Select “Block/Card Hotlisting” or “Freeze Account”
+  - Confirm the action
+--- [2] Company: ZX Bank | Document: zx bank credit card help | Section: How to Close Your ZX Bank Credit Card > 4. Request Card Closure > a. Via ZX Bank Mobile App (“ZX Bank Asia”)
+1. Login to the app.
+2. Go to Card Services > Credit Card Closure.
+3. Select your card and follow the on-screen prompts.
+--- [3] Company: ZX Bank | Document: zx bank credit card help | Section: How to Close Your ZX Bank Credit Card > 4. Request Card Closure > b. Through ZX NetBanking
+1. Login to ZX NetBanking.
+2. Navigate to Cards > Credit Cards > Close Credit Card.
+3. Select your credit card and confirm your request.
+--- [4] Company: ZX Bank | Document: zx bank credit card help | Section: How to Close Your ZX Bank Credit Card > 4. Request Card Closure > d. Branch Visit
+- Visit your nearest ZX Bank branch.
+- Submit a written request or fill out a card closure form.
+--- [5] Company: ZX Bank | Document: zx bank asia mobile app guide | Section: ZX Bank Asia Mobile App Guide > 4. App Features > Cards > Check, Apply & Manage Credit/Debit Cards
+- View existing cards with usage summary, payment due dates, statements, and reward points.
+- Block Card: Select card → More options → Block (immediate effect).
+- Reset Card PIN: Select card → Change PIN → Enter old & new PIN.
+- Apply New Card: Cards Menu → Apply for New Card → Choose credit or debit → Fill application & submit docs.
+
+======================================================================
+QUESTION q0047: What security features does ZX Bank offer against online threats?
+EXPECTED PASSAGES:
+  [P1] (file: Safety Features.md) At ZX Bank, the security of your digital banking experience is our top priority. Here’s how we protect you from online threats: Multi-Factor Authentication (MFA), AI-driven Fraud Detection, End-to-End Encryption, Session Timeout & Auto-Logout, Secure Fund Transfer Controls, Regular Security Updates, User Education, Transaction Notifications, and Secure Remittance Corridors.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: ZX Bank | Document: safety features | Section: ZX Bank – Safety Features Against Online Threats > 1. Multi-Factor Authentication (MFA)
+- Biometric Login: Secure access via fingerprint or facial recognition on the ZX Bank Asia app.
+- OTP Verification: Transactions require a One-Time Password (OTP) sent to your registered mobile/email.
+- Device Registration: New device logins trigger verification steps.
+--- [2] Company: ZX Bank | Document: safety features | Section: ZX Bank – Safety Features Against Online Threats > 6. Regular Security Updates
+- App Patching: Frequent updates to the ZX Bank Asia mobile app patch vulnerabilities and enhance defenses.
+- Phishing Protection: Built-in app features detect phishing links and sites, alerting users to potential threats.
+--- [3] Company: ZX Bank | Document: safety features | Section: ZX Bank – Safety Features Against Online Threats > 9. Secure Remittance Corridors
+Your security is our mission: Stay vigilant, never share your passwords or OTPs, and contact ZX Bank support if you notice any suspicious activity.
+--- [4] Company: ZX Bank | Document: safety features | Section: ZX Bank – Safety Features Against Online Threats
+At ZX Bank, the security of your digital banking experience is our top priority. Here’s how we protect you from online threats:
+--- [5] Company: ZX Bank | Document: safety features | Section: ZX Bank – Safety Features Against Online Threats > 7. User Education
+- Financial Literacy Campaigns: Regular alerts and campaigns educating customers on safe banking practices (how to recognize scams, avoid phishing, etc.).
+- 24/7 Support: Dedicated helpline and in-app AI assistant “Zia” for instant security advice.

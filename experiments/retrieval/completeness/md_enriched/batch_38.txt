@@ -1,0 +1,999 @@
+JUDGE BATCH 38: 22 questions
+
+QUESTION q0741: How does Velvera One differ from other Velvera models?
+EXPECTED PASSAGES:
+  [P1] (file: velvera_one.md) The Velvera One is part of Velvera's Flagship Series, offering premium materials, durable build, and long-term software support, which are intended for users seeking high performance and refined aesthetics.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Velvera Technologies | Document: velvera_one | Section: Velvera One — Product Specifications > Overview
+The Velvera One is part of Velvera's Flagship Series, offering premium materials, durable build, and long-term software support. Designed for users seeking high performance and refined aesthetics, it delivers a future-ready experience with storage options suited for all needs.
+--- [2] Company: Velvera Technologies | Document: awards_and_recognition | Section: 
+- Award / Recognition: Red Dot Product Design Award – Winner | Organization: Red Dot GmbH & Co. KG | Year: 2025 | Recognized Product/Category: Velvera One Pro | Description: Honored for exceptional product design harmonizing ergonomics, aesthetics, and sustainability. | Country: Germany
+- Award / Recognition: Global 100 Most Ethical Companies | Organization: Ethisphere Institute | Year: 2025 | Recognized Product/Category: Corporate Ethics & Responsibility | Description: Awarded for transparent supply chain, fair labor, and industry-leading privacy standards. | Country: USA
+- Award / Recognition: Privacy Innovation Award – Mobile | Organization: European Data Protection Authority | Year: 2024 | Recognized Product/Category: Hardware-level Privacy & Security | Description: Recognized for world-class device encryption and hardware-embedded privacy on all Velvera devices. | Country: EU
+- Award / Recognition: Best Green Consumer Electronics Brand | Organization: GreenTech World Awards | Year: 2025 | Recognized Product/Category: Sustainability & Circular Economy | Description: Cited for carbon-neutral manufacturing, recyclable packaging, and take-back/e-waste programs. | Country: UK
+- Award / Recognition: IF Design Award – Communication Technology | Organization: International Forum Design (iF) | Year: 2025 | Recognized Product/Category: Velvera Nexus 1 Pro | Description: Honored for minimalist interface and seamless AI integration enhancing productivity and accessibility. | Country: Germany
+- Award / Recognition: Mobile Security Leadership Award | Organization: Frost & Sullivan | Year: 2024 | Recognized Product/Category: Enterprise Mobile Security | Description: Awarded for pioneering secure boot architecture and device management for enterprise clients. | Country: USA
+- Award / Recognition: Gold Certification – EcoVadis | Organization: EcoVadis SAS | Year: 2025 | Recognized Product/Category: Environmental, Social, Governance | Description: Scored in the top 5% globally for sustainability and ethical business practices. | Country: France
+- Award / Recognition: Editor’s Choice – Best Premium Smartphone | Organization: TechRadar Global Awards | Year: 2025 | Recognized Product/Category: Velvera One Ultra | Description: Selected for build quality, software longevity, and privacy-first features amid fierce competition. | Country: UK/Global
+- Award / Recognition: Outstanding Contribution to Circular Tech | Organization: Sustainable Tech Foundation | Year: 2025 | Recognized Product/Category: Device Longevity & Material Recovery | Description: Recognized for achieving 90%+ recyclable materials across all product lines. | Country: Switzerland
+- Award / Recognition: Top Startup Employer – Consumer Technology | Organization: LinkedIn / Digital India Chamber | Year: 2024 | Recognized Product/Category: Corporate Culture & Employee Growth | Description: Named for progressive workplace policies, upskilling, and strong employee retention rates. | Country: India
+--- [3] Company: Velvera Technologies | Document: phone_catalog | Section: Velvera Phones Catalog 2025 > Flagship Series — Velvera One > Velvera One Models & Pricing
+- Model: Velvera One 128GB | Display: 6.5" AMOLED, 120Hz | Storage Options: 128GB | RAM: 8GB | Camera Setup: Dual AI Cameras (50MP+12MP) | Price (INR): ₹49,999 | Price (USD): $599
+- Model: Velvera One 256GB | Display: 6.5" AMOLED, 120Hz | Storage Options: 256GB | RAM: 8GB | Camera Setup: Dual AI Cameras (50MP+12MP) | Price (INR): ₹54,999 | Price (USD): $659
+- Model: Velvera One 512GB | Display: 6.5" AMOLED, 120Hz | Storage Options: 512GB | RAM: 12GB | Camera Setup: Dual AI Cameras (50MP+12MP) | Price (INR): ₹62,999 | Price (USD): $759
+--- [4] Company: Velvera Technologies | Document: build_your_own | Section: Velvera Build Your Own Product Plan — Configure Your Custom Device > Device Customization Options
+- Attribute: Series | Available Choices: Velvera One, Velvera One Pro, Velvera One Ultra, Velvera Edge, Velvera Edge Pro, Velvera Nexus, Velvera Core, Velvera Start
+- Attribute: Display | Available Choices: 6.1" OLED (Edge), 6.5" AMOLED 120Hz (One), 6.7" AMOLED HDR10+ (One Pro), 6.9" LTPO 2.0 144Hz (Ultra), 6.6"/6.8" HDR10 OLED (Nexus)
+- Attribute: Processor | Available Choices: Octa-core V5 Chip, V5+ AI-Tuned SoC, NeuralCore X/X+, Snapdragon 695, Snapdragon 720G, Helio G85
+- Attribute: Storage | Available Choices: 64GB, 128GB, 256GB, 512GB, 1TB, 2TB
+- Attribute: RAM | Available Choices: 3GB, 4GB, 6GB, 8GB, 12GB, 16GB, 20GB
+- Attribute: Camera System | Available Choices: 13MP Single, 16MP Dual, 50MP+12MP Dual AI, 64MP Triple + Macro, Quad Camera + Periscope Zoom
+- Attribute: Colors | Available Choices: Titanium Gray, Deep Ocean Blue, Rose Gold, Midnight Black, Cloud Gray, Sage Green, Arctic White, Coral Pink, Classic Black, Pearl White, Sky Blue, Forest Green
+- Attribute: Battery | Available Choices: 4000mAh, 4400mAh, 4500mAh, 4600mAh, 5000mAh, 6000mAh, 6500mAh
+- Attribute: Special Features | Available Choices: Fast Charging, Wireless Charging, AI Studio, On-device Transcription, Multi-language Translation, Diving Mode (Watch), IP69K
+- Attribute: Operating System | Available Choices: VelveraOS, VelveraOS Lite
+- Attribute: Accessories | Available Choices: Leather Case, Clear Case, Rugged Case, Screen Protector, Velvera Pencil, Velvera Keyboard, 65W GaN Charger, Wireless Dock, SuperSafe Battery, Stand Pro
+- Attribute: Warranty | Available Choices: 1 Year Standard, 2 Years Extended, 3 Years Premium
+--- [5] Company: Velvera Technologies | Document: special_editions | Section: Special Edition & Anniversary Edition Models > Velvera Special & Anniversary Edition Smartphones
+- Model: Velvera One Ultra 1TB Astral Edition | Edition Name: Astral Special Edition (2025) | Display: 6.9" LTPO 2.0, 144Hz | Storage/RAM: 1TB / 16GB | Unique Features: Blue titanium frame, Meteorite Black back, Engraved serial, Custom theme, Numbered units | Price (INR): ₹1,09,999 | Price (USD): $1,319
+- Model: Velvera One Pro 512GB Aurora Gold | Edition Name: 10th Anniversary Collector’s Edition | Display: 6.7" AMOLED HDR10+ | Storage/RAM: 512GB / 12GB | Unique Features: Aurora Gold finish, Commemorative box, Signed certificate, Anniversary UI accents | Price (INR): ₹87,999 | Price (USD): $1,059
+- Model: Velvera Edge Pro 256GB Alpine White | Edition Name: Alpine Limited Edition | Display: 6.1" OLED | Storage/RAM: 256GB / 12GB | Unique Features: Matte Alpine White, Frosted alloy sides, Exclusive wallpapers, Etched edition number | Price (INR): ₹63,999 | Price (USD): $769
+- Model: Velvera Nexus 1 Pro 1TB Iridescent | Edition Name: Aurora Prism Special Edition | Display: 6.8" HDR10+ LTPO | Storage/RAM: 1TB / 16GB | Unique Features: Iridescent glass back, AI-tuned sound pack, Aurora UI package, Limited to 600 units | Price (INR): ₹99,999 | Price (USD): $1,199
+- Model: Velvera Core Max 256GB Forest Green | Edition Name: Eco+ Plant-a-Tree Edition | Display: 6.7" FHD+ | Storage/RAM: 256GB / 6GB | Unique Features: Forest Green textured finish, Biodegradable case included, Tree planted per unit | Price (INR): ₹34,999 | Price (USD): $429
+
+======================================================================
+QUESTION q0742: What special features does Velvera One offer?
+EXPECTED PASSAGES:
+  [P1] (file: velvera_one.md) Special features of Velvera One include a premium aerospace-grade build and design, Corning Gorilla Glass Victus 2 on both sides, IP68 & IP69K water/dust/high-pressure resistance, fast wired and wireless charging with reverse charge, AI-driven features that work offline, and long-term software and security support.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Velvera Technologies | Document: velvera_one | Section: Velvera One — Product Specifications > Special Features
+- Premium aerospace-grade build and design
+- Corning Gorilla Glass Victus 2 on both sides
+- IP68 & IP69K water/dust/high-pressure resistance
+- Fast wired and wireless charging with reverse charge
+- AI-driven features that work offline
+- Long-term software and security support
+--- [2] Company: Velvera Technologies | Document: velvera_one | Section: Velvera One — Product Specifications > Overview
+The Velvera One is part of Velvera's Flagship Series, offering premium materials, durable build, and long-term software support. Designed for users seeking high performance and refined aesthetics, it delivers a future-ready experience with storage options suited for all needs.
+--- [3] Company: Velvera Technologies | Document: build_your_own | Section: Velvera Build Your Own Product Plan — Configure Your Custom Device > Device Customization Options
+- Attribute: Series | Available Choices: Velvera One, Velvera One Pro, Velvera One Ultra, Velvera Edge, Velvera Edge Pro, Velvera Nexus, Velvera Core, Velvera Start
+- Attribute: Display | Available Choices: 6.1" OLED (Edge), 6.5" AMOLED 120Hz (One), 6.7" AMOLED HDR10+ (One Pro), 6.9" LTPO 2.0 144Hz (Ultra), 6.6"/6.8" HDR10 OLED (Nexus)
+- Attribute: Processor | Available Choices: Octa-core V5 Chip, V5+ AI-Tuned SoC, NeuralCore X/X+, Snapdragon 695, Snapdragon 720G, Helio G85
+- Attribute: Storage | Available Choices: 64GB, 128GB, 256GB, 512GB, 1TB, 2TB
+- Attribute: RAM | Available Choices: 3GB, 4GB, 6GB, 8GB, 12GB, 16GB, 20GB
+- Attribute: Camera System | Available Choices: 13MP Single, 16MP Dual, 50MP+12MP Dual AI, 64MP Triple + Macro, Quad Camera + Periscope Zoom
+- Attribute: Colors | Available Choices: Titanium Gray, Deep Ocean Blue, Rose Gold, Midnight Black, Cloud Gray, Sage Green, Arctic White, Coral Pink, Classic Black, Pearl White, Sky Blue, Forest Green
+- Attribute: Battery | Available Choices: 4000mAh, 4400mAh, 4500mAh, 4600mAh, 5000mAh, 6000mAh, 6500mAh
+- Attribute: Special Features | Available Choices: Fast Charging, Wireless Charging, AI Studio, On-device Transcription, Multi-language Translation, Diving Mode (Watch), IP69K
+- Attribute: Operating System | Available Choices: VelveraOS, VelveraOS Lite
+- Attribute: Accessories | Available Choices: Leather Case, Clear Case, Rugged Case, Screen Protector, Velvera Pencil, Velvera Keyboard, 65W GaN Charger, Wireless Dock, SuperSafe Battery, Stand Pro
+- Attribute: Warranty | Available Choices: 1 Year Standard, 2 Years Extended, 3 Years Premium
+--- [4] Company: Velvera Technologies | Document: build_your_own | Section: Velvera Build Your Own Product Plan — Configure Your Custom Device > Example Customization Configurations > 1. Power User Creator Bundle
+- Attribute: Series | Configuration: Velvera One Pro
+- Attribute: Model | Configuration: Velvera One Pro 512GB
+- Attribute: Display | Configuration: 6.7" AMOLED HDR10+
+- Attribute: Processor | Configuration: Octa-core Velvera V7
+- Attribute: Storage / RAM | Configuration: 512GB / 12GB
+- Attribute: Camera System | Configuration: Triple Lens + Macro (64MP)
+- Attribute: Color | Configuration: Titanium Gray
+- Attribute: Battery | Configuration: 5000mAh
+- Attribute: Special Features | Configuration: Local AI Engine, 50W Wireless Charging, AI Studio
+- Attribute: Operating System | Configuration: VelveraOS
+- Attribute: Accessories | Configuration: Leather Case, Wireless Dock, Screen Protector
+- Attribute: Warranty | Configuration: 2 Years Extended
+- Attribute: Total Price (INR) | Configuration: ₹72,296 (Device + selected accessories)
+--- [5] Company: Velvera Technologies | Document: special_editions | Section: Special Edition & Anniversary Edition Models > Velvera Special & Anniversary Edition Smartphones
+- Model: Velvera One Ultra 1TB Astral Edition | Edition Name: Astral Special Edition (2025) | Display: 6.9" LTPO 2.0, 144Hz | Storage/RAM: 1TB / 16GB | Unique Features: Blue titanium frame, Meteorite Black back, Engraved serial, Custom theme, Numbered units | Price (INR): ₹1,09,999 | Price (USD): $1,319
+- Model: Velvera One Pro 512GB Aurora Gold | Edition Name: 10th Anniversary Collector’s Edition | Display: 6.7" AMOLED HDR10+ | Storage/RAM: 512GB / 12GB | Unique Features: Aurora Gold finish, Commemorative box, Signed certificate, Anniversary UI accents | Price (INR): ₹87,999 | Price (USD): $1,059
+- Model: Velvera Edge Pro 256GB Alpine White | Edition Name: Alpine Limited Edition | Display: 6.1" OLED | Storage/RAM: 256GB / 12GB | Unique Features: Matte Alpine White, Frosted alloy sides, Exclusive wallpapers, Etched edition number | Price (INR): ₹63,999 | Price (USD): $769
+- Model: Velvera Nexus 1 Pro 1TB Iridescent | Edition Name: Aurora Prism Special Edition | Display: 6.8" HDR10+ LTPO | Storage/RAM: 1TB / 16GB | Unique Features: Iridescent glass back, AI-tuned sound pack, Aurora UI package, Limited to 600 units | Price (INR): ₹99,999 | Price (USD): $1,199
+- Model: Velvera Core Max 256GB Forest Green | Edition Name: Eco+ Plant-a-Tree Edition | Display: 6.7" FHD+ | Storage/RAM: 256GB / 6GB | Unique Features: Forest Green textured finish, Biodegradable case included, Tree planted per unit | Price (INR): ₹34,999 | Price (USD): $429
+
+======================================================================
+QUESTION q0758: Will using a non-certified charger void my Velvera warranty?
+EXPECTED PASSAGES:
+  [P1] (file: usage_guide.md) Avoid using non-certified high-wattage chargers. This may **void your warranty** and cause internal damage.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Velvera Technologies | Document: usage_guide | Section: Do's &  Don’ts — Velvera Usage Guide > DON’Ts
+- Don’t Use Third-Party Fast Chargers
+  - Avoid using non-certified high-wattage chargers. This may void your warranty and cause internal damage.
+- Don’t Jailbreak or Root Devices
+  - Modifying VelveraOS disables key security features and invalidates all warranty and Care+ protection plans.
+- Don’t Ignore Overheating or Swelling
+  - Discontinue use and immediately contact support if you notice battery swelling, overheating, or performance drops.
+- Don’t Install Unverified Apps
+  - Use only trusted sources (Velvera Store, Google Play) to avoid security risks and data compromise.
+- Don’t Expose to Water Beyond Rated Depth
+  - Even with IP68/IP69K ratings, avoid prolonged water submersion, especially in salt water or soapy environments.
+- Don’t Disassemble Your Device
+  - DIY repairs or tampering with internals will void your warranty and may cause further damage.
+- Don’t Delay Warranty Claims
+  - Initiate warranty claims promptly. Devices showing signs of neglect or post-damage usage may be rejected.
+- Don’t Share Your Velvera ID Credentials
+  - Your Velvera ID gives access to cloud services, backups, and AI features — keep it secure and enable 2FA.
+--- [2] Company: Velvera Technologies | Document: usage_guide | Section: Do's &  Don’ts — Velvera Usage Guide > DO's
+- Register Your Product
+  - Register your Velvera device on the Velvera Care App (https://velvera.com/care-app) within 30 days to activate extended warranty benefits.
+- Use Certified Accessories
+  - Always use Velvera-certified chargers, cables, and cases to maintain optimal device performance and ensure safety.
+- Update Regularly
+  - Keep your device updated with the latest VelveraOS releases and security patches to benefit from new features and critical fixes.
+- Back Up Your Data
+  - Use Velvera Cloud or local backup options to safely store contacts, media, and documents.
+- Clean Responsibly
+  - Clean your device using microfiber cloths and non-abrasive cleaning agents. Ensure ports remain dry and lint-free.
+- Use Privacy Features
+  - Explore and customize your VelveraOS Privacy Dashboard for complete control over permissions and tracking.
+- Utilize Velvera Trade-in & Recycling
+  - When upgrading, recycle your old device through Velvera’s TakeBack+ program to earn green credits and reduce e-waste.
+- Contact Authorized Support
+  - Always reach out to Velvera-authorized service centers or customer support for diagnostics, repairs, or technical issues.
+--- [3] Company: Velvera Technologies | Document: watch_usage_guide | Section: Velvera Watch Series — Usage Guide > Important Tips
+- Software updates improve features and security—enable auto-update via the Velvera App.
+- Only use Velvera-certified chargers and accessories for safe operation.
+- Regularly back up health and fitness data to your linked account.
+--- [4] Company: Velvera Technologies | Document: phone_usage_guide | Section: Velvera Smartphone Usage Guide > Warranty & Care
+- Warranty Period: All devices include a 1-year manufacturer warranty; extended warranty available on purchase.
+- Care Tips
+  - Use a certified case and screen protector.
+  - Avoid extreme temperatures and water submersion beyond IP rating limits.
+  - Clean with a soft, dry cloth.
+--- [5] Company: Velvera Technologies | Document: velvera_edge | Section: Velvera Edge Series — Product Specification > Certification & Warranty
+- Certification: BIS, CE, FCC, RoHS
+- Warranty: 1 year manufacturer warranty, 6 months for accessories
+
+======================================================================
+QUESTION q0755: Why might an audiophile choose Velvera Headphones Premium over other models?
+EXPECTED PASSAGES:
+  [P1] (file: audio_catalog.md) | Model | Type | Features | Battery Life | Price (INR) | Price (USD) |
+|------------------------------|---------------|----------------------------------|--------------|-------------|-------------|
+| **Velvera Headphones Premium** | Over-ear | Planar Magnetic, Audiophile | 50hrs | ₹39,999 | $479 |
+  [P2] (file: audio_catalog.md) **Velvera** — *Technology, Refined. Life, Elevated.*
+  [P3] (file: audio_catalog.md) *Crafted with precision. Powered by innovation. Designed for tomorrow.*
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Velvera Technologies | Document: velvera_audio | Section: Velvera Audio Series — Product Specification Document > Product Models & Detailed Specifications > 5. Velvera Headphones Premium
+- Type: Over-ear Wireless Headphones
+- Key Features:
+  - Planar Magnetic Drivers for Audiophile Sound
+  - Lossless High-Resolution Audio via USB-C DAC
+  - Ultra-Comfort Vegan Leather Earpads
+  - Adaptive Headband with Pressure Relief
+  - Luxurious and Robust Construction (Aluminum, Carbon Fiber)
+  - Smart Touch Controls and Wear Sensors
+  - App-based EQ and Firmware Updates
+  - Bluetooth 5.4, LDAC Support
+- Battery Life: Up to 50 hours playback
+- Wired Input: USB-C + 3.5mm (Hi-Res, Balanced)
+- Microphones: 3-mic Array with AI Noise Isolation
+- Colors Available: Graphite Black, Platinum Silver
+- Carrying Case: Premium Hard Case Included
+- Price: ₹39,999 / $479
+--- [2] Company: Velvera Technologies | Document: audio_catalog | Section: Audio — Velvera Audio Series > Velvera Audio Models & Pricing
+- Model: Velvera Buds | Type: True Wireless | Features: ANC, Spatial Audio | Battery Life: 24hrs total | Price (INR): ₹8,999 | Price (USD): $109
+- Model: Velvera Buds Deluxe | Type: True Wireless | Features: Advanced ANC, Wireless Charging | Battery Life: 30hrs total | Price (INR): ₹14,999 | Price (USD): $179
+- Model: Velvera Buds Premium | Type: True Wireless | Features: Adaptive ANC, Premium Drivers | Battery Life: 36hrs total | Price (INR): ₹19,999 | Price (USD): $239
+- Model: Velvera Headphones Deluxe | Type: Over-ear | Features: Studio-grade ANC, Hi-Res Audio | Battery Life: 40hrs | Price (INR): ₹24,999 | Price (USD): $299
+- Model: Velvera Headphones Premium | Type: Over-ear | Features: Planar Magnetic, Audiophile | Battery Life: 50hrs | Price (INR): ₹39,999 | Price (USD): $479
+--- [3] Company: Velvera Technologies | Document: velvera_audio | Section: Velvera Audio Series — Product Specification Document > Product Models & Detailed Specifications
+- Model: Velvera Buds | Type: True Wireless | Features: Active Noise Cancellation (ANC), Spatial Audio | Battery Life: Up to 24 hrs (case included) | Price (INR): ₹8,999 | Price (USD): $109
+- Model: Velvera Buds Deluxe | Type: True Wireless | Features: Advanced ANC, Wireless Charging, Touch Controls | Battery Life: Up to 30 hrs (case included) | Price (INR): ₹14,999 | Price (USD): $179
+- Model: Velvera Buds Premium | Type: True Wireless | Features: Adaptive ANC, Premium Audio Drivers, IPX5 Water Resistance | Battery Life: Up to 36 hrs (case included) | Price (INR): ₹19,999 | Price (USD): $239
+- Model: Velvera Headphones Deluxe | Type: Over-ear | Features: Studio-grade ANC, Hi-Res Audio, 40mm Drivers, Foldable Design | Battery Life: Up to 40 hrs | Price (INR): ₹24,999 | Price (USD): $299
+- Model: Velvera Headphones Premium | Type: Over-ear | Features: Planar Magnetic Drivers, Audiophile Tuning, Premium Comfort | Battery Life: Up to 50 hrs | Price (INR): ₹39,999 | Price (USD): $479
+--- [4] Company: Velvera Technologies | Document: velvra_expanded_catalog | Section: Velvera Complete Product Catalog 2025 > Audio — Velvera Audio Series > Velvera Audio Models & Pricing
+- Model: Velvera Buds | Type: True Wireless | Features: ANC, Spatial Audio | Battery Life: 24hrs total | Price (INR): ₹8,999 | Price (USD): $109
+- Model: Velvera Buds Deluxe | Type: True Wireless | Features: Advanced ANC, Wireless Charging | Battery Life: 30hrs total | Price (INR): ₹14,999 | Price (USD): $179
+- Model: Velvera Buds Premium | Type: True Wireless | Features: Adaptive ANC, Premium Drivers | Battery Life: 36hrs total | Price (INR): ₹19,999 | Price (USD): $239
+- Model: Velvera Headphones Deluxe | Type: Over-ear | Features: Studio-grade ANC, Hi-Res Audio | Battery Life: 40hrs | Price (INR): ₹24,999 | Price (USD): $299
+- Model: Velvera Headphones Premium | Type: Over-ear | Features: Planar Magnetic, Audiophile | Battery Life: 50hrs | Price (INR): ₹39,999 | Price (USD): $479
+--- [5] Company: Velvera Technologies | Document: velvera_audio | Section: Velvera Audio Series — Product Specification Document > Velvera Audio Series Overview
+The Velvera Audio Series offers a suite of premium audio devices designed for immersive sound, cutting-edge noise cancellation, and all-day comfort. Featuring advanced wireless technologies, long battery life, and stunning sound profiles, these devices bring your favorite music, calls, and movies to life.
+
+======================================================================
+QUESTION q0760: Why is it important to keep my Velvera device updated?
+EXPECTED PASSAGES:
+  [P1] (file: usage_guide.md) Keep your device updated with the latest **VelveraOS releases and security patches** to benefit from new features and critical fixes.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Velvera Technologies | Document: watch_usage_guide | Section: Velvera Watch Series — Usage Guide > Important Tips
+- Software updates improve features and security—enable auto-update via the Velvera App.
+- Only use Velvera-certified chargers and accessories for safe operation.
+- Regularly back up health and fitness data to your linked account.
+--- [2] Company: Velvera Technologies | Document: usage_guide | Section: Do's &  Don’ts — Velvera Usage Guide > DO's
+- Register Your Product
+  - Register your Velvera device on the Velvera Care App (https://velvera.com/care-app) within 30 days to activate extended warranty benefits.
+- Use Certified Accessories
+  - Always use Velvera-certified chargers, cables, and cases to maintain optimal device performance and ensure safety.
+- Update Regularly
+  - Keep your device updated with the latest VelveraOS releases and security patches to benefit from new features and critical fixes.
+- Back Up Your Data
+  - Use Velvera Cloud or local backup options to safely store contacts, media, and documents.
+- Clean Responsibly
+  - Clean your device using microfiber cloths and non-abrasive cleaning agents. Ensure ports remain dry and lint-free.
+- Use Privacy Features
+  - Explore and customize your VelveraOS Privacy Dashboard for complete control over permissions and tracking.
+- Utilize Velvera Trade-in & Recycling
+  - When upgrading, recycle your old device through Velvera’s TakeBack+ program to earn green credits and reduce e-waste.
+- Contact Authorized Support
+  - Always reach out to Velvera-authorized service centers or customer support for diagnostics, repairs, or technical issues.
+--- [3] Company: Velvera Technologies | Document: software_upgrade_policy | Section: Software & Updates > Update Timeline
+Velvera ensures long-term device viability through a clear and transparent software lifecycle policy.
+--- [4] Company: Velvera Technologies | Document: audio_usage_guide | Section: Velvera Audio Series — Usage Guide > All Models: General Care & Support
+- Register your product in the Velvera Audio app for warranty and software updates.
+- Avoid exposing devices to extreme heat, humidity, or direct sunlight.
+- For troubleshooting or support, visit www.velvera.com/support or call 1800-123-VELVERA.
+Enjoy elevated listening—Velvera, where technology meets refinement.
+--- [5] Company: Velvera Technologies | Document: software_upgrade_policy | Section: Software & Updates
+Velvera smartphones run on VelveraOS, a secure, AI-enhanced, and privacy-respecting operating system optimized for performance and longevity. Software support and feature availability vary by series to best match user needs — whether you're a power user, gamer, student, or first-time smartphone owner.
+
+======================================================================
+QUESTION q0752: What AI features are available in the Velvera Nexus 1 Pro?
+EXPECTED PASSAGES:
+  [P1] (file: velvera_nexus.md) The Velvera Nexus 1 Pro includes AI features like Live Note with multilingual transcription and real-time captioning, Smart Edit Pro for AI enhancements in documents, code, and media, a code inference and suggestion engine for developers, and contextual translation across all apps.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Velvera Technologies | Document: velvera_nexus | Section: Velvera Nexus 1 Series — Specifications > Velvera Nexus 1 Pro Series > AI Features (Pro)
+- Live Note: multilingual transcription + real-time captioning
+- Smart Edit Pro: AI enhancements for docs, code, and media
+- Code inference & suggestion engine (dev-ready)
+- Contextual translation across all apps (multi-language)
+- On-device search, summarization, noise filtering, and voice control
+--- [2] Company: Velvera Technologies | Document: velvra_expanded_catalog | Section: Velvera Complete Product Catalog 2025 > AI-Centric Series — Velvera Nexus > Velvera Nexus Models & Pricing
+- Model: Velvera Nexus 1 256GB | Neural Engine: NeuralCore X | Display: 6.6" HDR10 OLED | Storage/RAM: 256GB / 12GB | AI Features Included: On-device transcription, Auto-summary, Smart Edit | Price (INR): ₹59,999 | Price (USD): $719
+- Model: Velvera Nexus 1 512GB | Neural Engine: NeuralCore X | Display: 6.6" HDR10 OLED | Storage/RAM: 512GB / 12GB | AI Features Included: On-device transcription, Auto-summary, Smart Edit | Price (INR): ₹67,999 | Price (USD): $819
+- Model: Velvera Nexus 1 Pro 512GB | Neural Engine: NeuralCore X+ | Display: 6.8" HDR10+ LTPO | Storage/RAM: 512GB / 16GB | AI Features Included: Adds multi-language translation and code inference | Price (INR): ₹74,999 | Price (USD): $899
+- Model: Velvera Nexus 1 Pro 1TB | Neural Engine: NeuralCore X+ | Display: 6.8" HDR10+ LTPO | Storage/RAM: 1TB / 16GB | AI Features Included: Adds multi-language translation and code inference | Price (INR): ₹86,999 | Price (USD): $1,049
+--- [3] Company: Velvera Technologies | Document: phone_catalog | Section: Velvera Phones Catalog 2025 > AI-Centric Series — Velvera Nexus > Velvera Nexus Models & Pricing
+- Model: Velvera Nexus 1 256GB | Neural Engine: NeuralCore X | Display: 6.6" HDR10 OLED | Storage/RAM: 256GB / 12GB | AI Features Included: On-device transcription, Auto-summary, Smart Edit | Price (INR): ₹59,999 | Price (USD): $719
+- Model: Velvera Nexus 1 512GB | Neural Engine: NeuralCore X | Display: 6.6" HDR10 OLED | Storage/RAM: 512GB / 12GB | AI Features Included: On-device transcription, Auto-summary, Smart Edit | Price (INR): ₹67,999 | Price (USD): $819
+- Model: Velvera Nexus 1 Pro 512GB | Neural Engine: NeuralCore X+ | Display: 6.8" HDR10+ LTPO | Storage/RAM: 512GB / 16GB | AI Features Included: Adds multi-language translation and code inference | Price (INR): ₹74,999 | Price (USD): $899
+- Model: Velvera Nexus 1 Pro 1TB | Neural Engine: NeuralCore X+ | Display: 6.8" HDR10+ LTPO | Storage/RAM: 1TB / 16GB | AI Features Included: Adds multi-language translation and code inference | Price (INR): ₹86,999 | Price (USD): $1,049
+--- [4] Company: Velvera Technologies | Document: velvera_nexus | Section: Velvera Nexus 1 Series — Specifications
+The Velvera Nexus 1 Series is built for creators, developers, and productivity-first users. Featuring AI-first architecture powered by Velvera NeuralCore, this series delivers real-time offline intelligence, immersive visuals, and Velvera Studio — a complete AI productivity suite — preinstalled on every device.
+--- [5] Company: Velvera Technologies | Document: velvera_nexus | Section: Velvera Nexus 1 Series — Specifications > Velvera Nexus 1 Pro Series
+Built for professionals, engineers, and creatives, the Nexus 1 Pro Series delivers top-tier specs, advanced AI, and pro-grade performance for productivity, photography, and development tasks.
+
+======================================================================
+QUESTION q0747: How can customers control privacy settings on Velvera devices?
+EXPECTED PASSAGES:
+  [P1] (file: terms_and_conditions.md) VelveraOS provides a **granular privacy dashboard** to control app permissions, background activity, and data access logs. Mic/Camera indicators and hardware kill-switch options (Nexus series) enhance user control.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Velvera Technologies | Document: terms_and_conditions | Section: Important Notes & Terms > Privacy & Data Security > Security Highlights
+- Hardware-Level Encryption:
+  - All Velvera devices include secure enclaves and tamper-proof encryption modules.
+- Local Data Processing:
+  - AI features like voice processing, photo indexing, and suggestions are executed on-device by default, reducing unnecessary data transmission to cloud servers.
+- Privacy Controls:
+  - VelveraOS provides a granular privacy dashboard to control app permissions, background activity, and data access logs.
+  - Mic/Camera indicators and hardware kill-switch options (Nexus series) enhance user control.
+- Data Compliance:
+  - Fully GDPR, India PDP Act, and California Consumer Privacy Act (CCPA) compliant.
+  - Annual third-party audits and white-hat bug bounty programs ensure continuous hardening.
+- No Ad Tracking Policy:
+  - Velvera does not monetize user data or permit third-party behavioral ads across its ecosystem.
+  - Anonymous telemetry (if enabled) is used solely for performance improvement.
+--- [2] Company: Velvera Technologies | Document: velvra_expanded_catalog | Section: Velvera Complete Product Catalog 2025 > Important Notes & Terms > Privacy & Data Security
+- All Velvera devices come with hardware-level encryption
+- Local data processing with minimal cloud dependency
+- Transparent privacy controls in VelveraOS
+- Regular security audits and penetration testing
+- GDPR and Indian data protection law compliant
+--- [3] Company: Velvera Technologies | Document: usage_guide | Section: Do's &  Don’ts — Velvera Usage Guide > DO's
+- Register Your Product
+  - Register your Velvera device on the Velvera Care App (https://velvera.com/care-app) within 30 days to activate extended warranty benefits.
+- Use Certified Accessories
+  - Always use Velvera-certified chargers, cables, and cases to maintain optimal device performance and ensure safety.
+- Update Regularly
+  - Keep your device updated with the latest VelveraOS releases and security patches to benefit from new features and critical fixes.
+- Back Up Your Data
+  - Use Velvera Cloud or local backup options to safely store contacts, media, and documents.
+- Clean Responsibly
+  - Clean your device using microfiber cloths and non-abrasive cleaning agents. Ensure ports remain dry and lint-free.
+- Use Privacy Features
+  - Explore and customize your VelveraOS Privacy Dashboard for complete control over permissions and tracking.
+- Utilize Velvera Trade-in & Recycling
+  - When upgrading, recycle your old device through Velvera’s TakeBack+ program to earn green credits and reduce e-waste.
+- Contact Authorized Support
+  - Always reach out to Velvera-authorized service centers or customer support for diagnostics, repairs, or technical issues.
+--- [4] Company: Velvera Technologies | Document: awards_and_recognition | Section: 
+- Award / Recognition: Red Dot Product Design Award – Winner | Organization: Red Dot GmbH & Co. KG | Year: 2025 | Recognized Product/Category: Velvera One Pro | Description: Honored for exceptional product design harmonizing ergonomics, aesthetics, and sustainability. | Country: Germany
+- Award / Recognition: Global 100 Most Ethical Companies | Organization: Ethisphere Institute | Year: 2025 | Recognized Product/Category: Corporate Ethics & Responsibility | Description: Awarded for transparent supply chain, fair labor, and industry-leading privacy standards. | Country: USA
+- Award / Recognition: Privacy Innovation Award – Mobile | Organization: European Data Protection Authority | Year: 2024 | Recognized Product/Category: Hardware-level Privacy & Security | Description: Recognized for world-class device encryption and hardware-embedded privacy on all Velvera devices. | Country: EU
+- Award / Recognition: Best Green Consumer Electronics Brand | Organization: GreenTech World Awards | Year: 2025 | Recognized Product/Category: Sustainability & Circular Economy | Description: Cited for carbon-neutral manufacturing, recyclable packaging, and take-back/e-waste programs. | Country: UK
+- Award / Recognition: IF Design Award – Communication Technology | Organization: International Forum Design (iF) | Year: 2025 | Recognized Product/Category: Velvera Nexus 1 Pro | Description: Honored for minimalist interface and seamless AI integration enhancing productivity and accessibility. | Country: Germany
+- Award / Recognition: Mobile Security Leadership Award | Organization: Frost & Sullivan | Year: 2024 | Recognized Product/Category: Enterprise Mobile Security | Description: Awarded for pioneering secure boot architecture and device management for enterprise clients. | Country: USA
+- Award / Recognition: Gold Certification – EcoVadis | Organization: EcoVadis SAS | Year: 2025 | Recognized Product/Category: Environmental, Social, Governance | Description: Scored in the top 5% globally for sustainability and ethical business practices. | Country: France
+- Award / Recognition: Editor’s Choice – Best Premium Smartphone | Organization: TechRadar Global Awards | Year: 2025 | Recognized Product/Category: Velvera One Ultra | Description: Selected for build quality, software longevity, and privacy-first features amid fierce competition. | Country: UK/Global
+- Award / Recognition: Outstanding Contribution to Circular Tech | Organization: Sustainable Tech Foundation | Year: 2025 | Recognized Product/Category: Device Longevity & Material Recovery | Description: Recognized for achieving 90%+ recyclable materials across all product lines. | Country: Switzerland
+- Award / Recognition: Top Startup Employer – Consumer Technology | Organization: LinkedIn / Digital India Chamber | Year: 2024 | Recognized Product/Category: Corporate Culture & Employee Growth | Description: Named for progressive workplace policies, upskilling, and strong employee retention rates. | Country: India
+--- [5] Company: Velvera Technologies | Document: terms_and_conditions | Section: Important Notes & Terms > Privacy & Data Security
+Velvera is committed to safeguarding your digital rights, privacy, and data through a privacy-first design philosophy embedded in all our products and services.
+
+======================================================================
+QUESTION q0759: What is the difference between using certified and non-certified accessories for Velvera devices?
+EXPECTED PASSAGES:
+  [P1] (file: usage_guide.md) Always use **Velvera-certified chargers, cables, and cases** to maintain optimal device performance and ensure safety.
+  [P2] (file: usage_guide.md) Avoid using non-certified high-wattage chargers. This may **void your warranty** and cause internal damage.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Velvera Technologies | Document: usage_guide | Section: Do's &  Don’ts — Velvera Usage Guide > DO's
+- Register Your Product
+  - Register your Velvera device on the Velvera Care App (https://velvera.com/care-app) within 30 days to activate extended warranty benefits.
+- Use Certified Accessories
+  - Always use Velvera-certified chargers, cables, and cases to maintain optimal device performance and ensure safety.
+- Update Regularly
+  - Keep your device updated with the latest VelveraOS releases and security patches to benefit from new features and critical fixes.
+- Back Up Your Data
+  - Use Velvera Cloud or local backup options to safely store contacts, media, and documents.
+- Clean Responsibly
+  - Clean your device using microfiber cloths and non-abrasive cleaning agents. Ensure ports remain dry and lint-free.
+- Use Privacy Features
+  - Explore and customize your VelveraOS Privacy Dashboard for complete control over permissions and tracking.
+- Utilize Velvera Trade-in & Recycling
+  - When upgrading, recycle your old device through Velvera’s TakeBack+ program to earn green credits and reduce e-waste.
+- Contact Authorized Support
+  - Always reach out to Velvera-authorized service centers or customer support for diagnostics, repairs, or technical issues.
+--- [2] Company: Velvera Technologies | Document: watch_usage_guide | Section: Velvera Watch Series — Usage Guide > Important Tips
+- Software updates improve features and security—enable auto-update via the Velvera App.
+- Only use Velvera-certified chargers and accessories for safe operation.
+- Regularly back up health and fitness data to your linked account.
+--- [3] Company: Velvera Technologies | Document: usage_guide | Section: Do's &  Don’ts — Velvera Usage Guide > DON’Ts
+- Don’t Use Third-Party Fast Chargers
+  - Avoid using non-certified high-wattage chargers. This may void your warranty and cause internal damage.
+- Don’t Jailbreak or Root Devices
+  - Modifying VelveraOS disables key security features and invalidates all warranty and Care+ protection plans.
+- Don’t Ignore Overheating or Swelling
+  - Discontinue use and immediately contact support if you notice battery swelling, overheating, or performance drops.
+- Don’t Install Unverified Apps
+  - Use only trusted sources (Velvera Store, Google Play) to avoid security risks and data compromise.
+- Don’t Expose to Water Beyond Rated Depth
+  - Even with IP68/IP69K ratings, avoid prolonged water submersion, especially in salt water or soapy environments.
+- Don’t Disassemble Your Device
+  - DIY repairs or tampering with internals will void your warranty and may cause further damage.
+- Don’t Delay Warranty Claims
+  - Initiate warranty claims promptly. Devices showing signs of neglect or post-damage usage may be rejected.
+- Don’t Share Your Velvera ID Credentials
+  - Your Velvera ID gives access to cloud services, backups, and AI features — keep it secure and enable 2FA.
+--- [4] Company: Velvera Technologies | Document: environmental_policy | Section: Environmental Commitment > Sustainability Initiatives
+- Carbon Neutral Packaging
+  - All Velvera packaging is made from 100% recycled paper, printed with soy-based inks, and manufactured in carbon-neutral facilities.
+- ** Plastic-Free Experience**
+  - Zero plastic across packaging — including tapes, wraps, and trays. Instead, we use biodegradable fiber-based cushioning and compostable seals.
+- ** Trade-In & Recycling Program**
+  - Recycle your old Velvera or any brand’s device responsibly through our TakeBack+ program.
+  - Instant trade-in value at velvera.com/trade-in (https://velvera.com/trade-in)
+  - Certified e-waste recycling partners
+  - Earn up to ₹1,500 in green credits
+- Energy Efficiency
+  - All Velvera chargers and power adapters exceed 90% energy efficiency standards and are designed to minimize phantom power drain.
+- Conflict-Free Materials
+  - All key components (tantalum, tin, tungsten, and gold) are sourced from conflict-free and ethically audited supply chains.
+- Eco-Friendly Accessories
+  - Accessories like phone cases and watch bands made from bio-polymer, plant-based leather, and recycled ocean plastic.
+--- [5] Company: Velvera Technologies | Document: environmental_policy | Section: Environmental Commitment > Green Certifications
+- Certification: EPEAT Gold | Description: Awarded to all Velvera tablets for meeting highest environmental criteria
+- Certification: Energy Star | Description: Certified on all Velvera chargers, power banks, and audio devices
+- Certification: RoHS Compliant | Description: Restricts use of hazardous substances in manufacturing
+- Certification: ISO 14001 | Description: Environmental management systems certified across all production facilities
+- Certification: RE100 Member | Description: Committed to sourcing 100% renewable electricity by 2027
+Did You Know?
+Every Velvera One unit ships with 30% less packaging volume than the previous generation — reducing shipping emissions by 18% per unit.
+
+======================================================================
+QUESTION q0754: How do Velvera Buds Deluxe and Velvera Headphones Deluxe differ?
+EXPECTED PASSAGES:
+  [P1] (file: audio_catalog.md) | Model | Type | Features | Battery Life | Price (INR) | Price (USD) |
+|------------------------------|---------------|----------------------------------|--------------|-------------|-------------|
+| **Velvera Buds Deluxe** | True Wireless | Advanced ANC, Wireless Charging | 30hrs total | ₹14,999 | $179 |
+| **Velvera Headphones Deluxe** | Over-ear | Studio-grade ANC, Hi-Res Audio | 40hrs | ₹24,999 | $299 |
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Velvera Technologies | Document: velvera_audio | Section: Velvera Audio Series — Product Specification Document > Product Models & Detailed Specifications
+- Model: Velvera Buds | Type: True Wireless | Features: Active Noise Cancellation (ANC), Spatial Audio | Battery Life: Up to 24 hrs (case included) | Price (INR): ₹8,999 | Price (USD): $109
+- Model: Velvera Buds Deluxe | Type: True Wireless | Features: Advanced ANC, Wireless Charging, Touch Controls | Battery Life: Up to 30 hrs (case included) | Price (INR): ₹14,999 | Price (USD): $179
+- Model: Velvera Buds Premium | Type: True Wireless | Features: Adaptive ANC, Premium Audio Drivers, IPX5 Water Resistance | Battery Life: Up to 36 hrs (case included) | Price (INR): ₹19,999 | Price (USD): $239
+- Model: Velvera Headphones Deluxe | Type: Over-ear | Features: Studio-grade ANC, Hi-Res Audio, 40mm Drivers, Foldable Design | Battery Life: Up to 40 hrs | Price (INR): ₹24,999 | Price (USD): $299
+- Model: Velvera Headphones Premium | Type: Over-ear | Features: Planar Magnetic Drivers, Audiophile Tuning, Premium Comfort | Battery Life: Up to 50 hrs | Price (INR): ₹39,999 | Price (USD): $479
+--- [2] Company: Velvera Technologies | Document: velvra_expanded_catalog | Section: Velvera Complete Product Catalog 2025 > Audio — Velvera Audio Series > Velvera Audio Models & Pricing
+- Model: Velvera Buds | Type: True Wireless | Features: ANC, Spatial Audio | Battery Life: 24hrs total | Price (INR): ₹8,999 | Price (USD): $109
+- Model: Velvera Buds Deluxe | Type: True Wireless | Features: Advanced ANC, Wireless Charging | Battery Life: 30hrs total | Price (INR): ₹14,999 | Price (USD): $179
+- Model: Velvera Buds Premium | Type: True Wireless | Features: Adaptive ANC, Premium Drivers | Battery Life: 36hrs total | Price (INR): ₹19,999 | Price (USD): $239
+- Model: Velvera Headphones Deluxe | Type: Over-ear | Features: Studio-grade ANC, Hi-Res Audio | Battery Life: 40hrs | Price (INR): ₹24,999 | Price (USD): $299
+- Model: Velvera Headphones Premium | Type: Over-ear | Features: Planar Magnetic, Audiophile | Battery Life: 50hrs | Price (INR): ₹39,999 | Price (USD): $479
+--- [3] Company: Velvera Technologies | Document: audio_catalog | Section: Audio — Velvera Audio Series > Velvera Audio Models & Pricing
+- Model: Velvera Buds | Type: True Wireless | Features: ANC, Spatial Audio | Battery Life: 24hrs total | Price (INR): ₹8,999 | Price (USD): $109
+- Model: Velvera Buds Deluxe | Type: True Wireless | Features: Advanced ANC, Wireless Charging | Battery Life: 30hrs total | Price (INR): ₹14,999 | Price (USD): $179
+- Model: Velvera Buds Premium | Type: True Wireless | Features: Adaptive ANC, Premium Drivers | Battery Life: 36hrs total | Price (INR): ₹19,999 | Price (USD): $239
+- Model: Velvera Headphones Deluxe | Type: Over-ear | Features: Studio-grade ANC, Hi-Res Audio | Battery Life: 40hrs | Price (INR): ₹24,999 | Price (USD): $299
+- Model: Velvera Headphones Premium | Type: Over-ear | Features: Planar Magnetic, Audiophile | Battery Life: 50hrs | Price (INR): ₹39,999 | Price (USD): $479
+--- [4] Company: Velvera Technologies | Document: velvera_audio | Section: Velvera Audio Series — Product Specification Document > Product Models & Detailed Specifications > 4. Velvera Headphones Deluxe
+- Type: Over-ear Wireless Headphones
+- Key Features:
+  - Studio-grade ANC
+  - Hi-Res Audio Certified, 40mm Titanium Drivers
+  - Foldable & Lightweight Design
+  - Plush Memory Foam Ear Cushions
+  - Ambient Sound Mode
+  - USB-C Fast Charging (10 min = 3 hrs playback)
+  - Bluetooth 5.3, Multipoint Connectivity
+- Battery Life: Up to 40 hours continuous playback
+- Wired Input: 3.5mm Audio Jack (Included Cable)
+- Microphones: 2x Beamforming mics for Voice Clarity
+- Colors Available: Classic Black, Space Grey
+- Carrying Case: Hard-shell Included
+- Price: ₹24,999 / $299
+--- [5] Company: Velvera Technologies | Document: audio_usage_guide | Section: Velvera Audio Series — Usage Guide > Velvera Headphones Deluxe
+Setup:
+1. Fully charge headphones with the included USB-C cable.
+2. For pairing, slide power switch up and hold for 2 seconds; LED will blink blue.
+3. Select “Velvera Headphones Deluxe” on your device.
+
+======================================================================
+QUESTION q0757: How can I activate the extended warranty for my Velvera device?
+EXPECTED PASSAGES:
+  [P1] (file: usage_guide.md) Register your Velvera device on the [Velvera Care App](https://velvera.com/care-app) within 30 days to activate extended warranty benefits.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Velvera Technologies | Document: usage_guide | Section: Do's &  Don’ts — Velvera Usage Guide > DO's
+- Register Your Product
+  - Register your Velvera device on the Velvera Care App (https://velvera.com/care-app) within 30 days to activate extended warranty benefits.
+- Use Certified Accessories
+  - Always use Velvera-certified chargers, cables, and cases to maintain optimal device performance and ensure safety.
+- Update Regularly
+  - Keep your device updated with the latest VelveraOS releases and security patches to benefit from new features and critical fixes.
+- Back Up Your Data
+  - Use Velvera Cloud or local backup options to safely store contacts, media, and documents.
+- Clean Responsibly
+  - Clean your device using microfiber cloths and non-abrasive cleaning agents. Ensure ports remain dry and lint-free.
+- Use Privacy Features
+  - Explore and customize your VelveraOS Privacy Dashboard for complete control over permissions and tracking.
+- Utilize Velvera Trade-in & Recycling
+  - When upgrading, recycle your old device through Velvera’s TakeBack+ program to earn green credits and reduce e-waste.
+- Contact Authorized Support
+  - Always reach out to Velvera-authorized service centers or customer support for diagnostics, repairs, or technical issues.
+--- [2] Company: Velvera Technologies | Document: warranty_and_service | Section: Warranty & Service > Warranty Coverage
+- Product Category: Smartphones | Standard Warranty: 24 Months | Extended Warranty Options: Up to 4 Years (₹1,999–₹4,999) | Accidental Damage Protection: Velvera Care+ (₹2,999–₹7,999)
+- Product Category: Tablets | Standard Warranty: 24 Months | Extended Warranty Options: Up to 3 Years (₹1,499–₹3,999) | Accidental Damage Protection: Velvera Care+ (₹3,999–₹5,999)
+- Product Category: Smartwatches | Standard Warranty: 24 Months | Extended Warranty Options: Up to 3 Years (₹1,299–₹2,999) | Accidental Damage Protection: Velvera Care+ (₹1,999–₹3,999)
+- Product Category: Audio Products | Standard Warranty: 12 Months | Extended Warranty Options: Up to 2 Years (₹499–₹1,499) | Accidental Damage Protection: Velvera Care+ (₹999–₹2,999)
+- Product Category: Accessories | Standard Warranty: 12 Months | Extended Warranty Options: 2 Years (₹399–₹899) | Accidental Damage Protection: Not Available
+All products registered via the Velvera App within 30 days of purchase get an extra 3 months warranty.
+--- [3] Company: Velvera Technologies | Document: velvera_plus | Section: Velvera Plus — Extended Protection & Accidental Damage Plan > What’s Included
+- Extended Warranty: Adds 1 or 2 years (total up to 3 years) device warranty, including all manufacturing defects.
+- Accidental Damage Protection: Covers screen, body, and internal hardware repairs due to accidental drops, liquid spills, electrical surges, and more (2 claims per year, deductible applies).
+- Battery Coverage: Free replacement for performance degradation (max 2 batteries during coverage).
+- Express Replacement Service: Receive a replacement device before returning the original for eligible issues.
+- Priority Support: 24x7 hotline and live chat access with expert technicians.
+- International Service: Coverage honored at authorized Velvera service points globally.
+- Free Shipping for Repairs: Doorstep pickup and delivery for service requests (up to 2 times per year).
+--- [4] Company: Velvera Technologies | Document: velvera_plus | Section: Velvera Plus — Extended Protection & Accidental Damage Plan
+Velvera Plus is our premium, optional paid service plan designed to safeguard your Velvera product investment. Extend your warranty, gain accidental damage protection, and experience prioritized support—ensuring peace of mind and seamless service, year after year.
+--- [5] Company: Velvera Technologies | Document: velvera_plus | Section: Velvera Plus — Extended Protection & Accidental Damage Plan > Eligibility & Enrollment
+- Eligible Devices: All new Velvera smartphones, tablets, watches, and audio products purchased from authorized sales channels.
+- Enrollment Window: Within 120 days of original purchase date.
+- Plan Transfer: Coverage transfers automatically if device ownership changes via Velvera’s official transfer portal.
+- Coverage Start: Begins on the date of original device purchase.
+- Proof of Purchase: Required at time of service request.
+
+======================================================================
+QUESTION q0744: How can I maximize storage on the Velvera One?
+EXPECTED PASSAGES:
+  [P1] (file: velvera_one.md) To maximize storage on the Velvera One, you can use the expandable storage feature, which allows up to 1TB of additional space via a microSD card.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Velvera Technologies | Document: build_your_own | Section: Velvera Build Your Own Product Plan — Configure Your Custom Device > Device Customization Options
+- Attribute: Series | Available Choices: Velvera One, Velvera One Pro, Velvera One Ultra, Velvera Edge, Velvera Edge Pro, Velvera Nexus, Velvera Core, Velvera Start
+- Attribute: Display | Available Choices: 6.1" OLED (Edge), 6.5" AMOLED 120Hz (One), 6.7" AMOLED HDR10+ (One Pro), 6.9" LTPO 2.0 144Hz (Ultra), 6.6"/6.8" HDR10 OLED (Nexus)
+- Attribute: Processor | Available Choices: Octa-core V5 Chip, V5+ AI-Tuned SoC, NeuralCore X/X+, Snapdragon 695, Snapdragon 720G, Helio G85
+- Attribute: Storage | Available Choices: 64GB, 128GB, 256GB, 512GB, 1TB, 2TB
+- Attribute: RAM | Available Choices: 3GB, 4GB, 6GB, 8GB, 12GB, 16GB, 20GB
+- Attribute: Camera System | Available Choices: 13MP Single, 16MP Dual, 50MP+12MP Dual AI, 64MP Triple + Macro, Quad Camera + Periscope Zoom
+- Attribute: Colors | Available Choices: Titanium Gray, Deep Ocean Blue, Rose Gold, Midnight Black, Cloud Gray, Sage Green, Arctic White, Coral Pink, Classic Black, Pearl White, Sky Blue, Forest Green
+- Attribute: Battery | Available Choices: 4000mAh, 4400mAh, 4500mAh, 4600mAh, 5000mAh, 6000mAh, 6500mAh
+- Attribute: Special Features | Available Choices: Fast Charging, Wireless Charging, AI Studio, On-device Transcription, Multi-language Translation, Diving Mode (Watch), IP69K
+- Attribute: Operating System | Available Choices: VelveraOS, VelveraOS Lite
+- Attribute: Accessories | Available Choices: Leather Case, Clear Case, Rugged Case, Screen Protector, Velvera Pencil, Velvera Keyboard, 65W GaN Charger, Wireless Dock, SuperSafe Battery, Stand Pro
+- Attribute: Warranty | Available Choices: 1 Year Standard, 2 Years Extended, 3 Years Premium
+--- [2] Company: Velvera Technologies | Document: special_editions | Section: Special Edition & Anniversary Edition Models > Velvera Special & Anniversary Edition Smartphones
+- Model: Velvera One Ultra 1TB Astral Edition | Edition Name: Astral Special Edition (2025) | Display: 6.9" LTPO 2.0, 144Hz | Storage/RAM: 1TB / 16GB | Unique Features: Blue titanium frame, Meteorite Black back, Engraved serial, Custom theme, Numbered units | Price (INR): ₹1,09,999 | Price (USD): $1,319
+- Model: Velvera One Pro 512GB Aurora Gold | Edition Name: 10th Anniversary Collector’s Edition | Display: 6.7" AMOLED HDR10+ | Storage/RAM: 512GB / 12GB | Unique Features: Aurora Gold finish, Commemorative box, Signed certificate, Anniversary UI accents | Price (INR): ₹87,999 | Price (USD): $1,059
+- Model: Velvera Edge Pro 256GB Alpine White | Edition Name: Alpine Limited Edition | Display: 6.1" OLED | Storage/RAM: 256GB / 12GB | Unique Features: Matte Alpine White, Frosted alloy sides, Exclusive wallpapers, Etched edition number | Price (INR): ₹63,999 | Price (USD): $769
+- Model: Velvera Nexus 1 Pro 1TB Iridescent | Edition Name: Aurora Prism Special Edition | Display: 6.8" HDR10+ LTPO | Storage/RAM: 1TB / 16GB | Unique Features: Iridescent glass back, AI-tuned sound pack, Aurora UI package, Limited to 600 units | Price (INR): ₹99,999 | Price (USD): $1,199
+- Model: Velvera Core Max 256GB Forest Green | Edition Name: Eco+ Plant-a-Tree Edition | Display: 6.7" FHD+ | Storage/RAM: 256GB / 6GB | Unique Features: Forest Green textured finish, Biodegradable case included, Tree planted per unit | Price (INR): ₹34,999 | Price (USD): $429
+--- [3] Company: Velvera Technologies | Document: velvera_one | Section: Velvera One — Product Specifications > Overview
+The Velvera One is part of Velvera's Flagship Series, offering premium materials, durable build, and long-term software support. Designed for users seeking high performance and refined aesthetics, it delivers a future-ready experience with storage options suited for all needs.
+--- [4] Company: Velvera Technologies | Document: velvera_one | Section: Velvera One — Product Specifications > Performance
+- Processor: VelveraVision X1 (Octa-core, 4nm)
+- GPU: Adreno V900
+- Expandable Storage: Up to 1TB via microSD
+--- [5] Company: Velvera Technologies | Document: usage_guide_chargers | Section: Velvera Charging Solutions — Usage Guide > Velvera SuperSafe Battery
+- Intended Use: Portable charging for Velvera phones with MagSafe alignment and pass-through charging.
+- Setup Overview: Snap battery firmly to phone rear; MagSafe aligns automatically. Press power button to begin wireless charging or connect USB-C for wired charging.
+- Safety Instructions: Do not expose to extreme temperatures. Avoid contact with water. Use monitored charging stations when traveling.
+- Common Issues & Solutions:
+  - No wireless charging: Realign to MagSafe area and ensure battery is charged.
+  - Won’t turn on: Recharge via USB-C for at least 30 minutes.
+- Maintenance & Care: Store at 50% charge if unused long-term. Wipe with microfiber cloth.
+- FAQ:
+  - Q: Can I see the remaining battery?
+    - A: Yes, check the LED indicators on the side.
+  - Q: Will it charge other phones?
+    - A: Yes, if they support Qi. MagSafe alignment is exclusive to Velvera One Series.
+
+======================================================================
+QUESTION q0748: What is Velvera's approach to security and data privacy?
+EXPECTED PASSAGES:
+  [P1] (file: terms_and_conditions.md) Velvera is committed to safeguarding privacy through a **privacy-first design philosophy**. All devices include secure enclaves and tamper-proof encryption modules. They comply with GDPR, India PDP Act, and CCPA, and conduct annual audits and bug bounty programs. Velvera does not monetize user data.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Velvera Technologies | Document: terms_and_conditions | Section: Important Notes & Terms > Privacy & Data Security
+Velvera is committed to safeguarding your digital rights, privacy, and data through a privacy-first design philosophy embedded in all our products and services.
+--- [2] Company: Velvera Technologies | Document: velevra_company | Section: Velvera COMPANY OVERVIEW > PRODUCT PHILOSOPHY > TECHNICAL ARCHITECTURE PRINCIPLES
+Security-by-Design represents our commitment to user privacy and data protection. Security considerations are integrated into the initial design phase rather than added as subsequent layers. This approach includes hardware security modules, encrypted storage architecture, and secure boot processes that protect user data from the ground up.
+--- [3] Company: Velvera Technologies | Document: terms_and_conditions | Section: Important Notes & Terms > Privacy & Data Security > Security Highlights
+- Hardware-Level Encryption:
+  - All Velvera devices include secure enclaves and tamper-proof encryption modules.
+- Local Data Processing:
+  - AI features like voice processing, photo indexing, and suggestions are executed on-device by default, reducing unnecessary data transmission to cloud servers.
+- Privacy Controls:
+  - VelveraOS provides a granular privacy dashboard to control app permissions, background activity, and data access logs.
+  - Mic/Camera indicators and hardware kill-switch options (Nexus series) enhance user control.
+- Data Compliance:
+  - Fully GDPR, India PDP Act, and California Consumer Privacy Act (CCPA) compliant.
+  - Annual third-party audits and white-hat bug bounty programs ensure continuous hardening.
+- No Ad Tracking Policy:
+  - Velvera does not monetize user data or permit third-party behavioral ads across its ecosystem.
+  - Anonymous telemetry (if enabled) is used solely for performance improvement.
+--- [4] Company: Velvera Technologies | Document: velvra_expanded_catalog | Section: Velvera Complete Product Catalog 2025 > Important Notes & Terms > Privacy & Data Security
+- All Velvera devices come with hardware-level encryption
+- Local data processing with minimal cloud dependency
+- Transparent privacy controls in VelveraOS
+- Regular security audits and penetration testing
+- GDPR and Indian data protection law compliant
+--- [5] Company: Velvera Technologies | Document: velevra_company | Section: Velvera COMPANY OVERVIEW > EXECUTIVE SUMMARY
+Our differentiated approach combines enterprise-grade security with consumer-friendly design, targeting discerning users who demand both performance and principles from their technology investments.
+
+======================================================================
+QUESTION q0728: Tell me about the features available in the ZX trim of Bolt Sedan.
+EXPECTED PASSAGES:
+  [P1] (file: Aventro Bolt Sedan.md) The ZX trim of the Aventro Bolt Sedan offers features like a 360° surround view camera, an 11-inch infotainment system with Harmon premium audio, ADAS Level 2, powered leather seats, and a powered sunroof.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Aventro Motors | Document: aventro bolt sedan | Section: Aventro Motors Pvt. Ltd. > Key Specifications
+- Body Type: Sedan
+- Seating Capacity: 5
+- Boot Space: 470 litres (approx.)
+- Transmission: Manual / Automatic (varies by variant)
+- Fuel Options: Petrol, Diesel, Electric, Hybrid
+- Infotainment System: Up to 11-inch touchscreen (X & ZX)
+- ADAS: Level 1 (X), Level 2 (ZX)
+- Sunroof: Available in ZX trim
+- Upholstery: Fabric (Base & X), Leather (ZX)
+- Speakers: Premium Harmon System (ZX)
+- Safety: ABS, EBD, Multiple Airbags (Standard across all variants)
+--- [2] Company: Aventro Motors | Document: aventro bolt sedan | Section: Aventro Motors Pvt. Ltd. > Available Variants & Prices
+- Fuel Type: Petrol | Trim: Base | Notable Features: Touchscreen infotainment, ABS, Airbags, Fabric seats | Ex-Showroom Price (Lakh ₹): 8.2
+- Fuel Type: Petrol | Trim: X | Notable Features: 11-inch Infotainment, ADAS Level 1, Enhanced Styling, Fabric seats | Ex-Showroom Price (Lakh ₹): 8.7
+- Fuel Type: Petrol | Trim: ZX | Notable Features: 360° Camera, 11-inch Infotainment, Harmon Audio, ADAS Level 2, Leather seats, Sunroof | Ex-Showroom Price (Lakh ₹): 9.2
+- Fuel Type: Diesel | Trim: Base | Notable Features: Same as Petrol Base, Diesel engine | Ex-Showroom Price (Lakh ₹): 10.2
+- Fuel Type: Diesel | Trim: X | Notable Features: Same as Petrol X, Diesel engine | Ex-Showroom Price (Lakh ₹): 10.7
+- Fuel Type: Diesel | Trim: ZX | Notable Features: Same as Petrol ZX, Diesel engine | Ex-Showroom Price (Lakh ₹): 11.2
+- Fuel Type: Electric | Trim: Base | Notable Features: Standard features, EV powertrain, Fast charging support | Ex-Showroom Price (Lakh ₹): 15.2
+- Fuel Type: Electric | Trim: X | Notable Features: 11-inch Infotainment, ADAS Level 1, EV powertrain | Ex-Showroom Price (Lakh ₹): 15.7
+- Fuel Type: Electric | Trim: ZX | Notable Features: All ZX features, Electric powertrain, Fast charging, Harmon audio | Ex-Showroom Price (Lakh ₹): 16.2
+- Fuel Type: Hybrid | Trim: Base | Notable Features: Standard features, Hybrid tech, high efficiency | Ex-Showroom Price (Lakh ₹): 11.7
+- Fuel Type: Hybrid | Trim: X | Notable Features: 11-inch Infotainment, ADAS Level 1, Hybrid tech | Ex-Showroom Price (Lakh ₹): 12.2
+- Fuel Type: Hybrid | Trim: ZX | Notable Features: All ZX features, Hybrid tech, Harmon audio | Ex-Showroom Price (Lakh ₹): 12.7
+--- [3] Company: Aventro Motors | Document: aventro bolt sedan | Section: Aventro Motors Pvt. Ltd. > Highlighted Features by Trim > ZX (adds over X)
+- 360° surround view camera
+- 11-inch infotainment system with Harmon premium audio
+- ADAS Level 2 (Auto Emergency Braking, Enhanced Lane Keep Assist, Adaptive Cruise)
+- Powered leather seats
+- Powered sunroof
+--- [4] Company: Aventro Motors | Document: aventro bolt sedan | Section: Aventro Motors Pvt. Ltd. > Bolt Sedan
+Aventro Bolt Sedan is a premium mid-size sedan from Aventro Motors, designed for comfort, performance, and innovation. It is available in four fuel types—Petrol, Diesel, Electric, and Hybrid—each offered in three trims: Base, X, and ZX.
+--- [5] Company: Aventro Motors | Document: aventro motors variants & pricing | Section: Aventro Motors Pvt. Ltd. > Aventro Car Models – Variants & Pricing > 2. Bolt (Sedan)
+- Variant: Petrol | Trim: Base | Price (Lakh): 8.2
+- Variant: Petrol | Trim: X | Price (Lakh): 8.7
+- Variant: Petrol | Trim: ZX | Price (Lakh): 9.2
+- Variant: Diesel | Trim: Base | Price (Lakh): 10.2
+- Variant: Diesel | Trim: X | Price (Lakh): 10.7
+- Variant: Diesel | Trim: ZX | Price (Lakh): 11.2
+- Variant: Electric | Trim: Base | Price (Lakh): 15.2
+- Variant: Electric | Trim: X | Price (Lakh): 15.7
+- Variant: Electric | Trim: ZX | Price (Lakh): 16.2
+- Variant: Hybrid | Trim: Base | Price (Lakh): 11.7
+- Variant: Hybrid | Trim: X | Price (Lakh): 12.2
+- Variant: Hybrid | Trim: ZX | Price (Lakh): 12.7
+
+======================================================================
+QUESTION q0746: How are Velvera's privacy measures different from other tech companies?
+EXPECTED PASSAGES:
+  [P1] (file: terms_and_conditions.md) Security Highlights
+- Velvera does not monetize user data or permit third-party behavioral ads across its ecosystem. 
+- AI features like voice processing are executed on-device by default, reducing unnecessary data transmission to cloud servers.
+- VelveraOS provides a **granular privacy dashboard** to control app permissions and data access.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Velvera Technologies | Document: awards_and_recognition | Section: 
+- Award / Recognition: Red Dot Product Design Award – Winner | Organization: Red Dot GmbH & Co. KG | Year: 2025 | Recognized Product/Category: Velvera One Pro | Description: Honored for exceptional product design harmonizing ergonomics, aesthetics, and sustainability. | Country: Germany
+- Award / Recognition: Global 100 Most Ethical Companies | Organization: Ethisphere Institute | Year: 2025 | Recognized Product/Category: Corporate Ethics & Responsibility | Description: Awarded for transparent supply chain, fair labor, and industry-leading privacy standards. | Country: USA
+- Award / Recognition: Privacy Innovation Award – Mobile | Organization: European Data Protection Authority | Year: 2024 | Recognized Product/Category: Hardware-level Privacy & Security | Description: Recognized for world-class device encryption and hardware-embedded privacy on all Velvera devices. | Country: EU
+- Award / Recognition: Best Green Consumer Electronics Brand | Organization: GreenTech World Awards | Year: 2025 | Recognized Product/Category: Sustainability & Circular Economy | Description: Cited for carbon-neutral manufacturing, recyclable packaging, and take-back/e-waste programs. | Country: UK
+- Award / Recognition: IF Design Award – Communication Technology | Organization: International Forum Design (iF) | Year: 2025 | Recognized Product/Category: Velvera Nexus 1 Pro | Description: Honored for minimalist interface and seamless AI integration enhancing productivity and accessibility. | Country: Germany
+- Award / Recognition: Mobile Security Leadership Award | Organization: Frost & Sullivan | Year: 2024 | Recognized Product/Category: Enterprise Mobile Security | Description: Awarded for pioneering secure boot architecture and device management for enterprise clients. | Country: USA
+- Award / Recognition: Gold Certification – EcoVadis | Organization: EcoVadis SAS | Year: 2025 | Recognized Product/Category: Environmental, Social, Governance | Description: Scored in the top 5% globally for sustainability and ethical business practices. | Country: France
+- Award / Recognition: Editor’s Choice – Best Premium Smartphone | Organization: TechRadar Global Awards | Year: 2025 | Recognized Product/Category: Velvera One Ultra | Description: Selected for build quality, software longevity, and privacy-first features amid fierce competition. | Country: UK/Global
+- Award / Recognition: Outstanding Contribution to Circular Tech | Organization: Sustainable Tech Foundation | Year: 2025 | Recognized Product/Category: Device Longevity & Material Recovery | Description: Recognized for achieving 90%+ recyclable materials across all product lines. | Country: Switzerland
+- Award / Recognition: Top Startup Employer – Consumer Technology | Organization: LinkedIn / Digital India Chamber | Year: 2024 | Recognized Product/Category: Corporate Culture & Employee Growth | Description: Named for progressive workplace policies, upskilling, and strong employee retention rates. | Country: India
+--- [2] Company: Velvera Technologies | Document: terms_and_conditions | Section: Important Notes & Terms > Privacy & Data Security > Security Highlights
+- Hardware-Level Encryption:
+  - All Velvera devices include secure enclaves and tamper-proof encryption modules.
+- Local Data Processing:
+  - AI features like voice processing, photo indexing, and suggestions are executed on-device by default, reducing unnecessary data transmission to cloud servers.
+- Privacy Controls:
+  - VelveraOS provides a granular privacy dashboard to control app permissions, background activity, and data access logs.
+  - Mic/Camera indicators and hardware kill-switch options (Nexus series) enhance user control.
+- Data Compliance:
+  - Fully GDPR, India PDP Act, and California Consumer Privacy Act (CCPA) compliant.
+  - Annual third-party audits and white-hat bug bounty programs ensure continuous hardening.
+- No Ad Tracking Policy:
+  - Velvera does not monetize user data or permit third-party behavioral ads across its ecosystem.
+  - Anonymous telemetry (if enabled) is used solely for performance improvement.
+--- [3] Company: Velvera Technologies | Document: velevra_company | Section: Velvera COMPANY OVERVIEW > MARKET POSITIONING > COMPETITIVE DIFFERENTIATION
+Transparency sets Velvera apart through full disclosure of supply chain practices, manufacturing processes, and data handling policies. While industry standards maintain opacity around these practices, our commitment to transparency builds trust and enables informed purchasing decisions.
+--- [4] Company: Velvera Technologies | Document: velevra_company | Section: Velvera COMPANY OVERVIEW > EXECUTIVE SUMMARY
+Velvera represents a paradigm shift in mobile technology, positioning itself as the premium alternative to mass-market smartphone manufacturers. Founded on the principle that technology should enhance human potential rather than exploit it, we deliver meticulously crafted mobile devices that prioritize user agency, privacy, and sustainable innovation.
+--- [5] Company: Velvera Technologies | Document: terms_and_conditions | Section: Important Notes & Terms > Privacy & Data Security
+Velvera is committed to safeguarding your digital rights, privacy, and data through a privacy-first design philosophy embedded in all our products and services.
+
+======================================================================
+QUESTION q0743: Why might the Velvera One be considered durable?
+EXPECTED PASSAGES:
+  [P1] (file: velvera_one.md) The Velvera One boasts durability features like an aerospace-grade aluminum frame, Corning Gorilla Glass Victus 2 on both front and back, and an IP68 & IP69K rating for water and dust protection, including high-pressure resistance.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Velvera Technologies | Document: velvera_one | Section: Velvera One — Product Specifications > Overview
+The Velvera One is part of Velvera's Flagship Series, offering premium materials, durable build, and long-term software support. Designed for users seeking high performance and refined aesthetics, it delivers a future-ready experience with storage options suited for all needs.
+--- [2] Company: Velvera Technologies | Document: awards_and_recognition | Section: Award Highlights
+Red Dot Product Design Award (2025) – Velvera One Pro
+Velvera’s signature flagship earned one of the world’s most prestigious design distinctions for its synthesis of durable materials, tactile comfort, and timeless visual identity.
+--- [3] Company: Velvera Technologies | Document: awards_and_recognition | Section: 
+- Award / Recognition: Red Dot Product Design Award – Winner | Organization: Red Dot GmbH & Co. KG | Year: 2025 | Recognized Product/Category: Velvera One Pro | Description: Honored for exceptional product design harmonizing ergonomics, aesthetics, and sustainability. | Country: Germany
+- Award / Recognition: Global 100 Most Ethical Companies | Organization: Ethisphere Institute | Year: 2025 | Recognized Product/Category: Corporate Ethics & Responsibility | Description: Awarded for transparent supply chain, fair labor, and industry-leading privacy standards. | Country: USA
+- Award / Recognition: Privacy Innovation Award – Mobile | Organization: European Data Protection Authority | Year: 2024 | Recognized Product/Category: Hardware-level Privacy & Security | Description: Recognized for world-class device encryption and hardware-embedded privacy on all Velvera devices. | Country: EU
+- Award / Recognition: Best Green Consumer Electronics Brand | Organization: GreenTech World Awards | Year: 2025 | Recognized Product/Category: Sustainability & Circular Economy | Description: Cited for carbon-neutral manufacturing, recyclable packaging, and take-back/e-waste programs. | Country: UK
+- Award / Recognition: IF Design Award – Communication Technology | Organization: International Forum Design (iF) | Year: 2025 | Recognized Product/Category: Velvera Nexus 1 Pro | Description: Honored for minimalist interface and seamless AI integration enhancing productivity and accessibility. | Country: Germany
+- Award / Recognition: Mobile Security Leadership Award | Organization: Frost & Sullivan | Year: 2024 | Recognized Product/Category: Enterprise Mobile Security | Description: Awarded for pioneering secure boot architecture and device management for enterprise clients. | Country: USA
+- Award / Recognition: Gold Certification – EcoVadis | Organization: EcoVadis SAS | Year: 2025 | Recognized Product/Category: Environmental, Social, Governance | Description: Scored in the top 5% globally for sustainability and ethical business practices. | Country: France
+- Award / Recognition: Editor’s Choice – Best Premium Smartphone | Organization: TechRadar Global Awards | Year: 2025 | Recognized Product/Category: Velvera One Ultra | Description: Selected for build quality, software longevity, and privacy-first features amid fierce competition. | Country: UK/Global
+- Award / Recognition: Outstanding Contribution to Circular Tech | Organization: Sustainable Tech Foundation | Year: 2025 | Recognized Product/Category: Device Longevity & Material Recovery | Description: Recognized for achieving 90%+ recyclable materials across all product lines. | Country: Switzerland
+- Award / Recognition: Top Startup Employer – Consumer Technology | Organization: LinkedIn / Digital India Chamber | Year: 2024 | Recognized Product/Category: Corporate Culture & Employee Growth | Description: Named for progressive workplace policies, upskilling, and strong employee retention rates. | Country: India
+--- [4] Company: Velvera Technologies | Document: phone_catalog | Section: Velvera Phones Catalog 2025 > Flagship Series — Velvera One
+The Velvera One series represents the pinnacle of performance and craftsmanship. Built with advanced materials, tuned for efficiency, and supported for years.
+--- [5] Company: Velvera Technologies | Document: velvra_expanded_catalog | Section: Velvera Complete Product Catalog 2025 > Flagship Series — Velvera One
+The Velvera One series represents the pinnacle of performance and craftsmanship. Built with advanced materials, tuned for efficiency, and supported for years.
+
+======================================================================
+QUESTION q0729: Why might a customer choose the ZX trim of the Bolt Sedan over the Base trim?
+EXPECTED PASSAGES:
+  [P1] (file: Aventro Bolt Sedan.md) The ZX trim offers enhanced features such as a 360° surround view camera, premium audio, higher-level ADAS, leather seats, and a sunroof, providing more luxury and technology compared to the Base trim, which includes standard safety and infotainment features.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Aventro Motors | Document: aventro bolt sedan | Section: Aventro Motors Pvt. Ltd. > Bolt Sedan
+Aventro Bolt Sedan is a premium mid-size sedan from Aventro Motors, designed for comfort, performance, and innovation. It is available in four fuel types—Petrol, Diesel, Electric, and Hybrid—each offered in three trims: Base, X, and ZX.
+--- [2] Company: Aventro Motors | Document: aventro bolt sedan | Section: Aventro Motors Pvt. Ltd. > Why Choose Bolt Sedan?
+- Performance: Available with best-in-segment petrol, diesel, electric, and hybrid engines.
+- Technology: State-of-the-art infotainment and safety features with ADAS.
+- Luxury: Top trims offer leather seats, premium audio, and connected technology.
+- Value: Feature-rich across all variants.
+--- [3] Company: Aventro Motors | Document: aventro motors variants & pricing | Section: Aventro Motors Pvt. Ltd. > Aventro Car Models – Variants & Pricing > 2. Bolt (Sedan)
+- Variant: Petrol | Trim: Base | Price (Lakh): 8.2
+- Variant: Petrol | Trim: X | Price (Lakh): 8.7
+- Variant: Petrol | Trim: ZX | Price (Lakh): 9.2
+- Variant: Diesel | Trim: Base | Price (Lakh): 10.2
+- Variant: Diesel | Trim: X | Price (Lakh): 10.7
+- Variant: Diesel | Trim: ZX | Price (Lakh): 11.2
+- Variant: Electric | Trim: Base | Price (Lakh): 15.2
+- Variant: Electric | Trim: X | Price (Lakh): 15.7
+- Variant: Electric | Trim: ZX | Price (Lakh): 16.2
+- Variant: Hybrid | Trim: Base | Price (Lakh): 11.7
+- Variant: Hybrid | Trim: X | Price (Lakh): 12.2
+- Variant: Hybrid | Trim: ZX | Price (Lakh): 12.7
+--- [4] Company: Aventro Motors | Document: aventro bolt sedan | Section: Aventro Motors Pvt. Ltd. > Available Variants & Prices
+- Fuel Type: Petrol | Trim: Base | Notable Features: Touchscreen infotainment, ABS, Airbags, Fabric seats | Ex-Showroom Price (Lakh ₹): 8.2
+- Fuel Type: Petrol | Trim: X | Notable Features: 11-inch Infotainment, ADAS Level 1, Enhanced Styling, Fabric seats | Ex-Showroom Price (Lakh ₹): 8.7
+- Fuel Type: Petrol | Trim: ZX | Notable Features: 360° Camera, 11-inch Infotainment, Harmon Audio, ADAS Level 2, Leather seats, Sunroof | Ex-Showroom Price (Lakh ₹): 9.2
+- Fuel Type: Diesel | Trim: Base | Notable Features: Same as Petrol Base, Diesel engine | Ex-Showroom Price (Lakh ₹): 10.2
+- Fuel Type: Diesel | Trim: X | Notable Features: Same as Petrol X, Diesel engine | Ex-Showroom Price (Lakh ₹): 10.7
+- Fuel Type: Diesel | Trim: ZX | Notable Features: Same as Petrol ZX, Diesel engine | Ex-Showroom Price (Lakh ₹): 11.2
+- Fuel Type: Electric | Trim: Base | Notable Features: Standard features, EV powertrain, Fast charging support | Ex-Showroom Price (Lakh ₹): 15.2
+- Fuel Type: Electric | Trim: X | Notable Features: 11-inch Infotainment, ADAS Level 1, EV powertrain | Ex-Showroom Price (Lakh ₹): 15.7
+- Fuel Type: Electric | Trim: ZX | Notable Features: All ZX features, Electric powertrain, Fast charging, Harmon audio | Ex-Showroom Price (Lakh ₹): 16.2
+- Fuel Type: Hybrid | Trim: Base | Notable Features: Standard features, Hybrid tech, high efficiency | Ex-Showroom Price (Lakh ₹): 11.7
+- Fuel Type: Hybrid | Trim: X | Notable Features: 11-inch Infotainment, ADAS Level 1, Hybrid tech | Ex-Showroom Price (Lakh ₹): 12.2
+- Fuel Type: Hybrid | Trim: ZX | Notable Features: All ZX features, Hybrid tech, Harmon audio | Ex-Showroom Price (Lakh ₹): 12.7
+--- [5] Company: Aventro Motors | Document: aventro bolt sedan | Section: Aventro Motors Pvt. Ltd. > Why Choose Bolt Sedan?
+Aventro Bolt Sedan is designed for buyers seeking a blend of performance, advanced technology, comfort, and safety—all at an accessible price point.
+
+======================================================================
+QUESTION q0756: How can I purchase Velvera audio products online?
+EXPECTED PASSAGES:
+  [P1] (file: audio_catalog.md) Immersive sound experiences crafted for audiophiles and everyday users alike.
+  [P2] (file: audio_catalog.md) **Velvera** — *Technology, Refined. Life, Elevated.*
+****
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Velvera Technologies | Document: purchasing | Section: Availability & Purchase Options > Where to Buy
+- Official Website:
+  - Purchase directly from Velvera.com (https://Velvera.com) and enjoy exclusive online-only deals, custom configurations, and early access to new releases.
+- Retail Partners:
+  - Available across 2,500+ authorized stores in India including Croma, Reliance Digital, Vijay Sales, and select Apple Premium Resellers.
+- Flagship Experience Centers:
+  - Try before you buy at our premium showrooms in:
+  - Mumbai – Phoenix Palladium, Lower Parel
+  - Delhi – Select Citywalk, Saket
+  - Bangalore – UB City
+  - Chennai – Express Avenue
+  - Hyderabad – Jubilee Hills
+  - Pune – Phoenix Market City
+  - Kolkata – South City Mall
+- Express Delivery:
+  - Same-Day: Available in 45 major metro cities including Mumbai, Delhi, Bengaluru, and Hyderabad.
+  - Next-Day: Delivered in 120+ tier-2 and tier-3 cities with real-time tracking.
+--- [2] Company: Velvera Technologies | Document: purchasing | Section: Availability & Purchase Options
+Velvera devices are accessible through a wide network of online and offline channels, supported by a variety of financing, exchange, and promotional programs to suit every kind of buyer — from individual consumers to corporate clients.
+--- [3] Company: Velvera Technologies | Document: velvera_plus | Section: Velvera Plus — Extended Protection & Accidental Damage Plan > Eligibility & Enrollment
+- Eligible Devices: All new Velvera smartphones, tablets, watches, and audio products purchased from authorized sales channels.
+- Enrollment Window: Within 120 days of original purchase date.
+- Plan Transfer: Coverage transfers automatically if device ownership changes via Velvera’s official transfer portal.
+- Coverage Start: Begins on the date of original device purchase.
+- Proof of Purchase: Required at time of service request.
+--- [4] Company: Velvera Technologies | Document: purchasing | Section: Availability & Purchase Options > 📞 Purchase Assistance
+Need help choosing the right Velvera device?
+- Live Chat: 9 AM – 10 PM IST on Velvera.com (https://velvera.com)
+- Phone Support: 1800-123-VELVERA (toll-free)
+- WhatsApp: Message us at +91 91234 56789
+--- [5] Company: Velvera Technologies | Document: velvera_audio | Section: Velvera Audio Series — Product Specification Document > Common Specifications
+- Warranty: 1 Year Limited Warranty (all models)
+- Customer Support: 24/7 Online and Phone Support
+- Companion App: Velvera Audio (iOS & Android)
+- Firmware Updates: Supported (via App)
+
+======================================================================
+QUESTION q0750: What features make the Velvera Nexus 1 Series suitable for productivity-oriented users?
+EXPECTED PASSAGES:
+  [P1] (file: velvera_nexus.md) The Velvera Nexus 1 Series is built for creators, developers, and productivity-first users, featuring AI-first architecture powered by Velvera NeuralCore for real-time offline intelligence, immersive visuals, and Velvera Studio — a complete AI productivity suite preinstalled on every device. The Pro variant also includes AI enhancements for docs, code, and media.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Velvera Technologies | Document: velvera_nexus | Section: Velvera Nexus 1 Series — Specifications
+The Velvera Nexus 1 Series is built for creators, developers, and productivity-first users. Featuring AI-first architecture powered by Velvera NeuralCore, this series delivers real-time offline intelligence, immersive visuals, and Velvera Studio — a complete AI productivity suite — preinstalled on every device.
+--- [2] Company: Velvera Technologies | Document: velvera_nexus | Section: Velvera Nexus 1 Series — Specifications > Velvera Nexus 1 Pro Series
+Built for professionals, engineers, and creatives, the Nexus 1 Pro Series delivers top-tier specs, advanced AI, and pro-grade performance for productivity, photography, and development tasks.
+--- [3] Company: Velvera Technologies | Document: velvera_nexus | Section: Velvera Nexus 1 Series — Specifications > Velvera Nexus 1 (Standard Series) > Shared Specifications
+- Component: Launch Year | Specification: 2024
+- Component: Display | Specification: 6.6" OLED, Full HD+ (2400 × 1080), HDR10, 120Hz, Gorilla Glass Victus
+- Component: Chipset | Specification: Velvera PrimeChip v2.7 (Octa-core, 3.1GHz)
+- Component: Neural Engine | Specification: Velvera NeuralCore X
+- Component: GPU | Specification: Custom AI-optimized
+- Component: OS | Specification: Velvera OS 3.0 (Android 14-based)
+- Component: Rear Cameras | Specification: 50MP (wide) + 16MP (ultra-wide) + 8MP (telephoto 3x OIS)
+- Component: Front Camera | Specification: 32MP f/2.0
+- Component: Video Recording | Specification: Up to 4K @ 60fps
+- Component: Battery | Specification: 5000mAh, 65W wired / 30W wireless / 10W reverse
+- Component: Connectivity | Specification: 5G SA/NSA, Wi-Fi 6E, BT 5.3, NFC, USB-C 3.2, Nano + eSIM
+- Component: Audio | Specification: Stereo Speakers, Dolby Atmos, Hi-Res audio formats supported
+- Component: Security | Specification: In-display optical fingerprint, AI Face Unlock
+- Component: Build | Specification: Aluminum frame, matte Gorilla Glass 6 back, IP68
+- Component: Sensors | Specification: Accelerometer, Gyro, Proximity, Compass, Barometer
+- Component: Colors | Specification: Obsidian Black, Aurora Blue, Ivory White
+--- [4] Company: Velvera Technologies | Document: velvera_nexus | Section: Velvera Nexus 1 Series — Specifications > Velvera Nexus 1 Pro Series > Shared Specifications
+- Component: Launch Year | Specification: 2024
+- Component: Display | Specification: 6.8" LTPO OLED, Quad HD+ (3200 × 1440), HDR10+, 1–120Hz, Gorilla Glass Victus 2
+- Component: Chipset | Specification: Velvera PrimeChip Ultra (Octa-core, 3.4GHz)
+- Component: Neural Engine | Specification: Velvera NeuralCore X+ (Dual-Core AI accelerator)
+- Component: GPU | Specification: Custom AI-accelerated graphics
+- Component: OS | Specification: Velvera OS 3.0 Pro (Android 14-based)
+- Component: Rear Cameras | Specification: 108MP (wide) + 24MP (ultra-wide) + 12MP (5x periscope OIS)
+- Component: Front Camera | Specification: 40MP f/1.8 AI Beauty Pro
+- Component: Video Recording | Specification: Up to 8K @ 30fps, 4K @ 120fps
+- Component: Battery | Specification: 5200mAh, 80W wired / 50W wireless / 15W reverse
+- Component: Connectivity | Specification: 5G (mmWave + sub-6), Wi-Fi 7, BT 5.4, USB-C 4.0 (Thunderbolt), NFC, Nano + eSIM
+- Component: Audio | Specification: Quad stereo speakers, Dolby Atmos Extreme, AptX Adaptive
+- Component: Security | Specification: Ultrasonic fingerprint sensor, NeuralCore Face Unlock
+- Component: Build | Specification: Aerospace-grade Titanium frame, IP69, Textured Gorilla Glass Victus 2
+- Component: Sensors | Specification: Accelerometer, Gyro, Proximity, Compass, Barometer, Thermometer, UWB
+- Component: Colors | Specification: Shadow Black, Arctic Silver, Solar Gold
+--- [5] Company: Velvera Technologies | Document: phone_usage_guide | Section: Velvera Smartphone Usage Guide > Understanding Your Model > AI-Centric Series ― Velvera Nexus
+- AI First: Powerful NeuralCore X/X+ engines. Real-time transcription, captioning, translation, and auto-summary.
+- Velvera Studio: Pre-installed productivity suite: notes, smart edit, code inference.
+- Best Use: Creators, students, frequent note-takers, multilingual users.
+
+======================================================================
+QUESTION q0745: Does Velvera include taxes in its listed prices?
+EXPECTED PASSAGES:
+  [P1] (file: terms_and_conditions.md) Inclusive Pricing: All listed prices include **GST and other applicable taxes**.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Velvera Technologies | Document: terms_and_conditions | Section: Important Notes & Terms > General Terms
+- Inclusive Pricing: All listed prices include GST and other applicable taxes.
+- Currency Disclaimer: Any USD or foreign currency prices are approximate conversions, calculated using real-time exchange rates at time of publication. Final billing may differ slightly based on payment provider rates.
+- Product Availability:
+  - Stock levels may vary by region, model, and color variant.
+  - Online availability may not reflect in-store inventory.
+- Specification Policy:
+  - Product features and technical specifications are subject to change without prior notice to improve performance, safety, or compliance.
+  - Images shown on the website and marketing materials are for illustrative purposes only.
+- Promotional Offers:
+  - Limited-time offers may include pricing, cashback, or bundles.
+  - Cannot be combined with other discounts unless explicitly stated.
+  - All promotions are governed by Velvera's Promotional Terms (https://velvera.com/terms#promotions).
+--- [2] Company: Velvera Technologies | Document: velvra_expanded_catalog | Section: Velvera Complete Product Catalog 2025 > Important Notes & Terms > General Terms
+- All prices are inclusive of GST and applicable taxes
+- USD conversions are approximate and subject to exchange rate fluctuations
+- Product availability may vary by region and stock levels
+- Specifications subject to change without prior notice
+- All promotional offers are for limited time and subject to terms & conditions
+--- [3] Company: Velvera Technologies | Document: tablet_catalog | Section: Velvera Tablets Catalog 2025 > Tablet Series — Velvera Pad > Velvera Pad Models & Pricing
+- Model: Velvera Pad 11" 128GB | Display Size: 11" IPS LCD | Processor: Snapdragon 870 | Storage/RAM: 128GB / 8GB | Features: Wi-Fi, Stereo Speakers | Price (INR): ₹32,999 | Price (USD): $399
+- Model: Velvera Pad 11" 256GB | Display Size: 11" IPS LCD | Processor: Snapdragon 870 | Storage/RAM: 256GB / 8GB | Features: Wi-Fi, Stereo Speakers | Price (INR): ₹37,999 | Price (USD): $459
+- Model: Velvera Pad Pro 12.9" 256GB | Display Size: 12.9" OLED | Processor: Snapdragon 8+ Gen 1 | Storage/RAM: 256GB / 12GB | Features: Wi-Fi + 5G, Quad Speakers | Price (INR): ₹54,999 | Price (USD): $659
+- Model: Velvera Pad Pro 12.9" 512GB | Display Size: 12.9" OLED | Processor: Snapdragon 8+ Gen 1 | Storage/RAM: 512GB / 12GB | Features: Wi-Fi + 5G, Quad Speakers | Price (INR): ₹64,999 | Price (USD): $779
+- Model: Velvera Pad Pro 12.9" 1TB | Display Size: 12.9" OLED | Processor: Snapdragon 8+ Gen 1 | Storage/RAM: 1TB / 16GB | Features: Wi-Fi + 5G, Quad Speakers | Price (INR): ₹79,999 | Price (USD): $959
+--- [4] Company: Velvera Technologies | Document: velvra_expanded_catalog | Section: Velvera Complete Product Catalog 2025 > Tablet Series — Velvera Pad > Velvera Pad Models & Pricing
+- Model: Velvera Pad 11" 128GB | Display Size: 11" IPS LCD | Processor: Snapdragon 870 | Storage/RAM: 128GB / 8GB | Features: Wi-Fi, Stereo Speakers | Price (INR): ₹32,999 | Price (USD): $399
+- Model: Velvera Pad 11" 256GB | Display Size: 11" IPS LCD | Processor: Snapdragon 870 | Storage/RAM: 256GB / 8GB | Features: Wi-Fi, Stereo Speakers | Price (INR): ₹37,999 | Price (USD): $459
+- Model: Velvera Pad Pro 12.9" 256GB | Display Size: 12.9" OLED | Processor: Snapdragon 8+ Gen 1 | Storage/RAM: 256GB / 12GB | Features: Wi-Fi + 5G, Quad Speakers | Price (INR): ₹54,999 | Price (USD): $659
+- Model: Velvera Pad Pro 12.9" 512GB | Display Size: 12.9" OLED | Processor: Snapdragon 8+ Gen 1 | Storage/RAM: 512GB / 12GB | Features: Wi-Fi + 5G, Quad Speakers | Price (INR): ₹64,999 | Price (USD): $779
+- Model: Velvera Pad Pro 12.9" 1TB | Display Size: 12.9" OLED | Processor: Snapdragon 8+ Gen 1 | Storage/RAM: 1TB / 16GB | Features: Wi-Fi + 5G, Quad Speakers | Price (INR): ₹79,999 | Price (USD): $959
+Compatible with Velvera Pencil and Velvera Keyboard (sold separately)
+--- [5] Company: Velvera Technologies | Document: velvra_expanded_catalog | Section: Velvera Complete Product Catalog 2025 > Audio — Velvera Audio Series > Velvera Audio Models & Pricing
+- Model: Velvera Buds | Type: True Wireless | Features: ANC, Spatial Audio | Battery Life: 24hrs total | Price (INR): ₹8,999 | Price (USD): $109
+- Model: Velvera Buds Deluxe | Type: True Wireless | Features: Advanced ANC, Wireless Charging | Battery Life: 30hrs total | Price (INR): ₹14,999 | Price (USD): $179
+- Model: Velvera Buds Premium | Type: True Wireless | Features: Adaptive ANC, Premium Drivers | Battery Life: 36hrs total | Price (INR): ₹19,999 | Price (USD): $239
+- Model: Velvera Headphones Deluxe | Type: Over-ear | Features: Studio-grade ANC, Hi-Res Audio | Battery Life: 40hrs | Price (INR): ₹24,999 | Price (USD): $299
+- Model: Velvera Headphones Premium | Type: Over-ear | Features: Planar Magnetic, Audiophile | Battery Life: 50hrs | Price (INR): ₹39,999 | Price (USD): $479
+
+======================================================================
+QUESTION q0753: Is the year 2024 the launch year for both Velvera Nexus 1 and Nexus 1 Pro?
+EXPECTED PASSAGES:
+  [P1] (file: velvera_nexus.md) Yes, both the Velvera Nexus 1 and Nexus 1 Pro are launched in the year 2024.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Velvera Technologies | Document: velvera_nexus | Section: Velvera Nexus 1 Series — Specifications > Velvera Nexus 1 Pro Series > Shared Specifications
+- Component: Launch Year | Specification: 2024
+- Component: Display | Specification: 6.8" LTPO OLED, Quad HD+ (3200 × 1440), HDR10+, 1–120Hz, Gorilla Glass Victus 2
+- Component: Chipset | Specification: Velvera PrimeChip Ultra (Octa-core, 3.4GHz)
+- Component: Neural Engine | Specification: Velvera NeuralCore X+ (Dual-Core AI accelerator)
+- Component: GPU | Specification: Custom AI-accelerated graphics
+- Component: OS | Specification: Velvera OS 3.0 Pro (Android 14-based)
+- Component: Rear Cameras | Specification: 108MP (wide) + 24MP (ultra-wide) + 12MP (5x periscope OIS)
+- Component: Front Camera | Specification: 40MP f/1.8 AI Beauty Pro
+- Component: Video Recording | Specification: Up to 8K @ 30fps, 4K @ 120fps
+- Component: Battery | Specification: 5200mAh, 80W wired / 50W wireless / 15W reverse
+- Component: Connectivity | Specification: 5G (mmWave + sub-6), Wi-Fi 7, BT 5.4, USB-C 4.0 (Thunderbolt), NFC, Nano + eSIM
+- Component: Audio | Specification: Quad stereo speakers, Dolby Atmos Extreme, AptX Adaptive
+- Component: Security | Specification: Ultrasonic fingerprint sensor, NeuralCore Face Unlock
+- Component: Build | Specification: Aerospace-grade Titanium frame, IP69, Textured Gorilla Glass Victus 2
+- Component: Sensors | Specification: Accelerometer, Gyro, Proximity, Compass, Barometer, Thermometer, UWB
+- Component: Colors | Specification: Shadow Black, Arctic Silver, Solar Gold
+--- [2] Company: Velvera Technologies | Document: awards_and_recognition | Section: 
+- Award / Recognition: Red Dot Product Design Award – Winner | Organization: Red Dot GmbH & Co. KG | Year: 2025 | Recognized Product/Category: Velvera One Pro | Description: Honored for exceptional product design harmonizing ergonomics, aesthetics, and sustainability. | Country: Germany
+- Award / Recognition: Global 100 Most Ethical Companies | Organization: Ethisphere Institute | Year: 2025 | Recognized Product/Category: Corporate Ethics & Responsibility | Description: Awarded for transparent supply chain, fair labor, and industry-leading privacy standards. | Country: USA
+- Award / Recognition: Privacy Innovation Award – Mobile | Organization: European Data Protection Authority | Year: 2024 | Recognized Product/Category: Hardware-level Privacy & Security | Description: Recognized for world-class device encryption and hardware-embedded privacy on all Velvera devices. | Country: EU
+- Award / Recognition: Best Green Consumer Electronics Brand | Organization: GreenTech World Awards | Year: 2025 | Recognized Product/Category: Sustainability & Circular Economy | Description: Cited for carbon-neutral manufacturing, recyclable packaging, and take-back/e-waste programs. | Country: UK
+- Award / Recognition: IF Design Award – Communication Technology | Organization: International Forum Design (iF) | Year: 2025 | Recognized Product/Category: Velvera Nexus 1 Pro | Description: Honored for minimalist interface and seamless AI integration enhancing productivity and accessibility. | Country: Germany
+- Award / Recognition: Mobile Security Leadership Award | Organization: Frost & Sullivan | Year: 2024 | Recognized Product/Category: Enterprise Mobile Security | Description: Awarded for pioneering secure boot architecture and device management for enterprise clients. | Country: USA
+- Award / Recognition: Gold Certification – EcoVadis | Organization: EcoVadis SAS | Year: 2025 | Recognized Product/Category: Environmental, Social, Governance | Description: Scored in the top 5% globally for sustainability and ethical business practices. | Country: France
+- Award / Recognition: Editor’s Choice – Best Premium Smartphone | Organization: TechRadar Global Awards | Year: 2025 | Recognized Product/Category: Velvera One Ultra | Description: Selected for build quality, software longevity, and privacy-first features amid fierce competition. | Country: UK/Global
+- Award / Recognition: Outstanding Contribution to Circular Tech | Organization: Sustainable Tech Foundation | Year: 2025 | Recognized Product/Category: Device Longevity & Material Recovery | Description: Recognized for achieving 90%+ recyclable materials across all product lines. | Country: Switzerland
+- Award / Recognition: Top Startup Employer – Consumer Technology | Organization: LinkedIn / Digital India Chamber | Year: 2024 | Recognized Product/Category: Corporate Culture & Employee Growth | Description: Named for progressive workplace policies, upskilling, and strong employee retention rates. | Country: India
+--- [3] Company: Velvera Technologies | Document: velvera_nexus | Section: Velvera Nexus 1 Series — Specifications > Velvera Nexus 1 (Standard Series) > Shared Specifications
+- Component: Launch Year | Specification: 2024
+- Component: Display | Specification: 6.6" OLED, Full HD+ (2400 × 1080), HDR10, 120Hz, Gorilla Glass Victus
+- Component: Chipset | Specification: Velvera PrimeChip v2.7 (Octa-core, 3.1GHz)
+- Component: Neural Engine | Specification: Velvera NeuralCore X
+- Component: GPU | Specification: Custom AI-optimized
+- Component: OS | Specification: Velvera OS 3.0 (Android 14-based)
+- Component: Rear Cameras | Specification: 50MP (wide) + 16MP (ultra-wide) + 8MP (telephoto 3x OIS)
+- Component: Front Camera | Specification: 32MP f/2.0
+- Component: Video Recording | Specification: Up to 4K @ 60fps
+- Component: Battery | Specification: 5000mAh, 65W wired / 30W wireless / 10W reverse
+- Component: Connectivity | Specification: 5G SA/NSA, Wi-Fi 6E, BT 5.3, NFC, USB-C 3.2, Nano + eSIM
+- Component: Audio | Specification: Stereo Speakers, Dolby Atmos, Hi-Res audio formats supported
+- Component: Security | Specification: In-display optical fingerprint, AI Face Unlock
+- Component: Build | Specification: Aluminum frame, matte Gorilla Glass 6 back, IP68
+- Component: Sensors | Specification: Accelerometer, Gyro, Proximity, Compass, Barometer
+- Component: Colors | Specification: Obsidian Black, Aurora Blue, Ivory White
+--- [4] Company: Velvera Technologies | Document: phone_catalog | Section: Velvera Phones Catalog 2025 > AI-Centric Series — Velvera Nexus > Velvera Nexus Models & Pricing
+- Model: Velvera Nexus 1 256GB | Neural Engine: NeuralCore X | Display: 6.6" HDR10 OLED | Storage/RAM: 256GB / 12GB | AI Features Included: On-device transcription, Auto-summary, Smart Edit | Price (INR): ₹59,999 | Price (USD): $719
+- Model: Velvera Nexus 1 512GB | Neural Engine: NeuralCore X | Display: 6.6" HDR10 OLED | Storage/RAM: 512GB / 12GB | AI Features Included: On-device transcription, Auto-summary, Smart Edit | Price (INR): ₹67,999 | Price (USD): $819
+- Model: Velvera Nexus 1 Pro 512GB | Neural Engine: NeuralCore X+ | Display: 6.8" HDR10+ LTPO | Storage/RAM: 512GB / 16GB | AI Features Included: Adds multi-language translation and code inference | Price (INR): ₹74,999 | Price (USD): $899
+- Model: Velvera Nexus 1 Pro 1TB | Neural Engine: NeuralCore X+ | Display: 6.8" HDR10+ LTPO | Storage/RAM: 1TB / 16GB | AI Features Included: Adds multi-language translation and code inference | Price (INR): ₹86,999 | Price (USD): $1,049
+--- [5] Company: Velvera Technologies | Document: velvra_expanded_catalog | Section: Velvera Complete Product Catalog 2025 > AI-Centric Series — Velvera Nexus > Velvera Nexus Models & Pricing
+- Model: Velvera Nexus 1 256GB | Neural Engine: NeuralCore X | Display: 6.6" HDR10 OLED | Storage/RAM: 256GB / 12GB | AI Features Included: On-device transcription, Auto-summary, Smart Edit | Price (INR): ₹59,999 | Price (USD): $719
+- Model: Velvera Nexus 1 512GB | Neural Engine: NeuralCore X | Display: 6.6" HDR10 OLED | Storage/RAM: 512GB / 12GB | AI Features Included: On-device transcription, Auto-summary, Smart Edit | Price (INR): ₹67,999 | Price (USD): $819
+- Model: Velvera Nexus 1 Pro 512GB | Neural Engine: NeuralCore X+ | Display: 6.8" HDR10+ LTPO | Storage/RAM: 512GB / 16GB | AI Features Included: Adds multi-language translation and code inference | Price (INR): ₹74,999 | Price (USD): $899
+- Model: Velvera Nexus 1 Pro 1TB | Neural Engine: NeuralCore X+ | Display: 6.8" HDR10+ LTPO | Storage/RAM: 1TB / 16GB | AI Features Included: Adds multi-language translation and code inference | Price (INR): ₹86,999 | Price (USD): $1,049
+
+======================================================================
+QUESTION q0749: How does the Velvera Nexus 1 compare to the Nexus 1 Pro in terms of camera specifications?
+EXPECTED PASSAGES:
+  [P1] (file: velvera_nexus.md) The Velvera Nexus 1 features rear cameras with 50MP (wide) + 16MP (ultra-wide) + 8MP (telephoto 3x OIS) and a 32MP front camera. The Nexus 1 Pro offers 108MP (wide) + 24MP (ultra-wide) + 12MP (5x periscope OIS) rear cameras and a 40MP AI Beauty Pro front camera.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Velvera Technologies | Document: velvera_nexus | Section: Velvera Nexus 1 Series — Specifications > Velvera Nexus 1 Pro Series > Shared Specifications
+- Component: Launch Year | Specification: 2024
+- Component: Display | Specification: 6.8" LTPO OLED, Quad HD+ (3200 × 1440), HDR10+, 1–120Hz, Gorilla Glass Victus 2
+- Component: Chipset | Specification: Velvera PrimeChip Ultra (Octa-core, 3.4GHz)
+- Component: Neural Engine | Specification: Velvera NeuralCore X+ (Dual-Core AI accelerator)
+- Component: GPU | Specification: Custom AI-accelerated graphics
+- Component: OS | Specification: Velvera OS 3.0 Pro (Android 14-based)
+- Component: Rear Cameras | Specification: 108MP (wide) + 24MP (ultra-wide) + 12MP (5x periscope OIS)
+- Component: Front Camera | Specification: 40MP f/1.8 AI Beauty Pro
+- Component: Video Recording | Specification: Up to 8K @ 30fps, 4K @ 120fps
+- Component: Battery | Specification: 5200mAh, 80W wired / 50W wireless / 15W reverse
+- Component: Connectivity | Specification: 5G (mmWave + sub-6), Wi-Fi 7, BT 5.4, USB-C 4.0 (Thunderbolt), NFC, Nano + eSIM
+- Component: Audio | Specification: Quad stereo speakers, Dolby Atmos Extreme, AptX Adaptive
+- Component: Security | Specification: Ultrasonic fingerprint sensor, NeuralCore Face Unlock
+- Component: Build | Specification: Aerospace-grade Titanium frame, IP69, Textured Gorilla Glass Victus 2
+- Component: Sensors | Specification: Accelerometer, Gyro, Proximity, Compass, Barometer, Thermometer, UWB
+- Component: Colors | Specification: Shadow Black, Arctic Silver, Solar Gold
+--- [2] Company: Velvera Technologies | Document: velvera_nexus | Section: Velvera Nexus 1 Series — Specifications > Velvera Nexus 1 (Standard Series) > Shared Specifications
+- Component: Launch Year | Specification: 2024
+- Component: Display | Specification: 6.6" OLED, Full HD+ (2400 × 1080), HDR10, 120Hz, Gorilla Glass Victus
+- Component: Chipset | Specification: Velvera PrimeChip v2.7 (Octa-core, 3.1GHz)
+- Component: Neural Engine | Specification: Velvera NeuralCore X
+- Component: GPU | Specification: Custom AI-optimized
+- Component: OS | Specification: Velvera OS 3.0 (Android 14-based)
+- Component: Rear Cameras | Specification: 50MP (wide) + 16MP (ultra-wide) + 8MP (telephoto 3x OIS)
+- Component: Front Camera | Specification: 32MP f/2.0
+- Component: Video Recording | Specification: Up to 4K @ 60fps
+- Component: Battery | Specification: 5000mAh, 65W wired / 30W wireless / 10W reverse
+- Component: Connectivity | Specification: 5G SA/NSA, Wi-Fi 6E, BT 5.3, NFC, USB-C 3.2, Nano + eSIM
+- Component: Audio | Specification: Stereo Speakers, Dolby Atmos, Hi-Res audio formats supported
+- Component: Security | Specification: In-display optical fingerprint, AI Face Unlock
+- Component: Build | Specification: Aluminum frame, matte Gorilla Glass 6 back, IP68
+- Component: Sensors | Specification: Accelerometer, Gyro, Proximity, Compass, Barometer
+- Component: Colors | Specification: Obsidian Black, Aurora Blue, Ivory White
+--- [3] Company: Velvera Technologies | Document: velvera_nexus | Section: Velvera Nexus 1 Series — Specifications > Velvera Nexus 1 Pro Series
+Built for professionals, engineers, and creatives, the Nexus 1 Pro Series delivers top-tier specs, advanced AI, and pro-grade performance for productivity, photography, and development tasks.
+--- [4] Company: Velvera Technologies | Document: velvra_expanded_catalog | Section: Velvera Complete Product Catalog 2025 > AI-Centric Series — Velvera Nexus > Velvera Nexus Models & Pricing
+- Model: Velvera Nexus 1 256GB | Neural Engine: NeuralCore X | Display: 6.6" HDR10 OLED | Storage/RAM: 256GB / 12GB | AI Features Included: On-device transcription, Auto-summary, Smart Edit | Price (INR): ₹59,999 | Price (USD): $719
+- Model: Velvera Nexus 1 512GB | Neural Engine: NeuralCore X | Display: 6.6" HDR10 OLED | Storage/RAM: 512GB / 12GB | AI Features Included: On-device transcription, Auto-summary, Smart Edit | Price (INR): ₹67,999 | Price (USD): $819
+- Model: Velvera Nexus 1 Pro 512GB | Neural Engine: NeuralCore X+ | Display: 6.8" HDR10+ LTPO | Storage/RAM: 512GB / 16GB | AI Features Included: Adds multi-language translation and code inference | Price (INR): ₹74,999 | Price (USD): $899
+- Model: Velvera Nexus 1 Pro 1TB | Neural Engine: NeuralCore X+ | Display: 6.8" HDR10+ LTPO | Storage/RAM: 1TB / 16GB | AI Features Included: Adds multi-language translation and code inference | Price (INR): ₹86,999 | Price (USD): $1,049
+--- [5] Company: Velvera Technologies | Document: phone_catalog | Section: Velvera Phones Catalog 2025 > AI-Centric Series — Velvera Nexus > Velvera Nexus Models & Pricing
+- Model: Velvera Nexus 1 256GB | Neural Engine: NeuralCore X | Display: 6.6" HDR10 OLED | Storage/RAM: 256GB / 12GB | AI Features Included: On-device transcription, Auto-summary, Smart Edit | Price (INR): ₹59,999 | Price (USD): $719
+- Model: Velvera Nexus 1 512GB | Neural Engine: NeuralCore X | Display: 6.6" HDR10 OLED | Storage/RAM: 512GB / 12GB | AI Features Included: On-device transcription, Auto-summary, Smart Edit | Price (INR): ₹67,999 | Price (USD): $819
+- Model: Velvera Nexus 1 Pro 512GB | Neural Engine: NeuralCore X+ | Display: 6.8" HDR10+ LTPO | Storage/RAM: 512GB / 16GB | AI Features Included: Adds multi-language translation and code inference | Price (INR): ₹74,999 | Price (USD): $899
+- Model: Velvera Nexus 1 Pro 1TB | Neural Engine: NeuralCore X+ | Display: 6.8" HDR10+ LTPO | Storage/RAM: 1TB / 16GB | AI Features Included: Adds multi-language translation and code inference | Price (INR): ₹86,999 | Price (USD): $1,049
+
+======================================================================
+QUESTION q0751: How can I purchase the Velvera Nexus 1 Pro?
+EXPECTED PASSAGES:
+  [P1] (file: velvera_nexus.md) The Velvera Nexus 1 Pro can be purchased in different storage variants: 512GB and 1TB, priced at ₹74,999 / $899 and ₹89,999 / $1,049 respectively. It is likely available through authorized retailers or Velvera's official outlets and online platforms.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Velvera Technologies | Document: phone_catalog | Section: Velvera Phones Catalog 2025 > AI-Centric Series — Velvera Nexus > Velvera Nexus Models & Pricing
+- Model: Velvera Nexus 1 256GB | Neural Engine: NeuralCore X | Display: 6.6" HDR10 OLED | Storage/RAM: 256GB / 12GB | AI Features Included: On-device transcription, Auto-summary, Smart Edit | Price (INR): ₹59,999 | Price (USD): $719
+- Model: Velvera Nexus 1 512GB | Neural Engine: NeuralCore X | Display: 6.6" HDR10 OLED | Storage/RAM: 512GB / 12GB | AI Features Included: On-device transcription, Auto-summary, Smart Edit | Price (INR): ₹67,999 | Price (USD): $819
+- Model: Velvera Nexus 1 Pro 512GB | Neural Engine: NeuralCore X+ | Display: 6.8" HDR10+ LTPO | Storage/RAM: 512GB / 16GB | AI Features Included: Adds multi-language translation and code inference | Price (INR): ₹74,999 | Price (USD): $899
+- Model: Velvera Nexus 1 Pro 1TB | Neural Engine: NeuralCore X+ | Display: 6.8" HDR10+ LTPO | Storage/RAM: 1TB / 16GB | AI Features Included: Adds multi-language translation and code inference | Price (INR): ₹86,999 | Price (USD): $1,049
+--- [2] Company: Velvera Technologies | Document: velvra_expanded_catalog | Section: Velvera Complete Product Catalog 2025 > AI-Centric Series — Velvera Nexus > Velvera Nexus Models & Pricing
+- Model: Velvera Nexus 1 256GB | Neural Engine: NeuralCore X | Display: 6.6" HDR10 OLED | Storage/RAM: 256GB / 12GB | AI Features Included: On-device transcription, Auto-summary, Smart Edit | Price (INR): ₹59,999 | Price (USD): $719
+- Model: Velvera Nexus 1 512GB | Neural Engine: NeuralCore X | Display: 6.6" HDR10 OLED | Storage/RAM: 512GB / 12GB | AI Features Included: On-device transcription, Auto-summary, Smart Edit | Price (INR): ₹67,999 | Price (USD): $819
+- Model: Velvera Nexus 1 Pro 512GB | Neural Engine: NeuralCore X+ | Display: 6.8" HDR10+ LTPO | Storage/RAM: 512GB / 16GB | AI Features Included: Adds multi-language translation and code inference | Price (INR): ₹74,999 | Price (USD): $899
+- Model: Velvera Nexus 1 Pro 1TB | Neural Engine: NeuralCore X+ | Display: 6.8" HDR10+ LTPO | Storage/RAM: 1TB / 16GB | AI Features Included: Adds multi-language translation and code inference | Price (INR): ₹86,999 | Price (USD): $1,049
+--- [3] Company: Velvera Technologies | Document: build_your_own | Section: Velvera Build Your Own Product Plan — Configure Your Custom Device > Example Customization Configurations > 3. AI Productivity Enthusiast
+- Attribute: Series | Configuration: Velvera Nexus
+- Attribute: Model | Configuration: Velvera Nexus 1 Pro 1TB
+- Attribute: Display | Configuration: 6.8" HDR10+ LTPO
+- Attribute: Processor | Configuration: NeuralCore X+
+- Attribute: Storage / RAM | Configuration: 1TB / 16GB
+- Attribute: Camera System | Configuration: Triple Lens + Macro (64MP), AI Smart Capture
+- Attribute: Color | Configuration: Deep Ocean Blue
+- Attribute: Battery | Configuration: 5000mAh
+- Attribute: Special Features | Configuration: Multi-language Translation, Code Inference, AI Studio
+- Attribute: Operating System | Configuration: VelveraOS
+- Attribute: Accessories | Configuration: Leather Case, Screen Protector, 100W Desktop Hub
+- Attribute: Warranty | Configuration: 3 Years Premium
+- Attribute: Total Price (INR) | Configuration: ₹97,996 (Device + selected accessories)
+--- [4] Company: Velvera Technologies | Document: build_your_own | Section: Velvera Build Your Own Product Plan — Configure Your Custom Device > Device Customization Options
+- Attribute: Series | Available Choices: Velvera One, Velvera One Pro, Velvera One Ultra, Velvera Edge, Velvera Edge Pro, Velvera Nexus, Velvera Core, Velvera Start
+- Attribute: Display | Available Choices: 6.1" OLED (Edge), 6.5" AMOLED 120Hz (One), 6.7" AMOLED HDR10+ (One Pro), 6.9" LTPO 2.0 144Hz (Ultra), 6.6"/6.8" HDR10 OLED (Nexus)
+- Attribute: Processor | Available Choices: Octa-core V5 Chip, V5+ AI-Tuned SoC, NeuralCore X/X+, Snapdragon 695, Snapdragon 720G, Helio G85
+- Attribute: Storage | Available Choices: 64GB, 128GB, 256GB, 512GB, 1TB, 2TB
+- Attribute: RAM | Available Choices: 3GB, 4GB, 6GB, 8GB, 12GB, 16GB, 20GB
+- Attribute: Camera System | Available Choices: 13MP Single, 16MP Dual, 50MP+12MP Dual AI, 64MP Triple + Macro, Quad Camera + Periscope Zoom
+- Attribute: Colors | Available Choices: Titanium Gray, Deep Ocean Blue, Rose Gold, Midnight Black, Cloud Gray, Sage Green, Arctic White, Coral Pink, Classic Black, Pearl White, Sky Blue, Forest Green
+- Attribute: Battery | Available Choices: 4000mAh, 4400mAh, 4500mAh, 4600mAh, 5000mAh, 6000mAh, 6500mAh
+- Attribute: Special Features | Available Choices: Fast Charging, Wireless Charging, AI Studio, On-device Transcription, Multi-language Translation, Diving Mode (Watch), IP69K
+- Attribute: Operating System | Available Choices: VelveraOS, VelveraOS Lite
+- Attribute: Accessories | Available Choices: Leather Case, Clear Case, Rugged Case, Screen Protector, Velvera Pencil, Velvera Keyboard, 65W GaN Charger, Wireless Dock, SuperSafe Battery, Stand Pro
+- Attribute: Warranty | Available Choices: 1 Year Standard, 2 Years Extended, 3 Years Premium
+--- [5] Company: Velvera Technologies | Document: velvera_nexus | Section: Velvera Nexus 1 Series — Specifications > Velvera Nexus 1 Pro Series
+Built for professionals, engineers, and creatives, the Nexus 1 Pro Series delivers top-tier specs, advanced AI, and pro-grade performance for productivity, photography, and development tasks.

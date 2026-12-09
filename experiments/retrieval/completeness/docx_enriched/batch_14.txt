@@ -1,0 +1,915 @@
+JUDGE BATCH 14: 22 questions
+
+QUESTION q0270: How can I find the IFSC code for ZX Bank's North Ludhiana branches?
+EXPECTED PASSAGES:
+  [P1] (file: Network in Ludhiana.md) Branch addresses in North Ludhiana include SCO 45, Model Town Extension (IFSC: ZXIN0000301), 2nd Floor, GT Road, Miller Ganj (IFSC: ZXIN0000302), and Plot 32, Chandigarh Road, Vishal Nagar (IFSC: ZXIN0000303).
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: ZX Bank | Document: network in ludhiana | Section: ZX Bank Branch Network in Ludhiana > North Ludhiana
+- Branch Address: SCO 45, Model Town Extension, North Ludhiana | IFSC Code: ZXIN0000301 | Contact Number: 0161-4011239
+- Branch Address: 2nd Floor, GT Road, Miller Ganj, North Ludhiana | IFSC Code: ZXIN0000302 | Contact Number: 0161-4087654
+- Branch Address: Plot 32, Chandigarh Road, Vishal Nagar | IFSC Code: ZXIN0000303 | Contact Number: 0161-4207744
+--- [2] Company: ZX Bank | Document: network in ludhiana | Section: ZX Bank Branch Network in Ludhiana > Central Ludhiana
+- Branch Address: Ground Floor, Clock Tower Road, Chaura Bazar | IFSC Code: ZXIN0000340 | Contact Number: 0161-4001199
+- Branch Address: 15, Near Bharat Nagar Chowk, Central Market | IFSC Code: ZXIN0000341 | Contact Number: 0161-4022200
+--- [3] Company: ZX Bank | Document: network in ludhiana | Section: ZX Bank Branch Network in Ludhiana > East Ludhiana
+- Branch Address: 22, Samrala Chowk, Civil Lines, Old Ludhiana | IFSC Code: ZXIN0000320 | Contact Number: 0161-4285621
+- Branch Address: Shop 6, Sherpur Chowk, Shingaar Cinema Road | IFSC Code: ZXIN0000321 | Contact Number: 0161-4264420
+--- [4] Company: ZX Bank | Document: network in ludhiana | Section: ZX Bank Branch Network in Ludhiana > West Ludhiana
+- Branch Address: 72, Aggar Nagar, Main Market, West Ludhiana | IFSC Code: ZXIN0000330 | Contact Number: 0161-4133387
+- Branch Address: SCO 10, Sukhdev Market, Haibowal Kalan | IFSC Code: ZXIN0000331 | Contact Number: 0161-4234568
+- Branch Address: Plot 9, Atam Park, Jagraon Bridge Road | IFSC Code: ZXIN0000332 | Contact Number: 0161-4156511
+--- [5] Company: ZX Bank | Document: network in ludhiana | Section: ZX Bank Branch Network in Ludhiana > South Ludhiana
+- Branch Address: Shop 8, Gill Road, South City, South Ludhiana | IFSC Code: ZXIN0000310 | Contact Number: 0161-4123321
+- Branch Address: 1st Floor, Ferozepur Road, Rajguru Nagar | IFSC Code: ZXIN0000311 | Contact Number: 0161-4178899
+- Branch Address: 117, Pakhowal Road, Bhai Randhir Singh Nagar | IFSC Code: ZXIN0000312 | Contact Number: 0161-4100017
+
+======================================================================
+QUESTION q0262: Why might women-led agri ventures choose ZX Bank for loans?
+EXPECTED PASSAGES:
+  [P1] (file: Agriculture Loan.md) ZX Bank offers special women farmer schemes, including an extra 1% interest rate discount for women-led agri ventures, which can provide significant savings and support for these ventures. Additionally, the bank provides flexible terms and a diverse range of loan amounts that cater to various needs.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: ZX Bank | Document: zx bank - business loans | Section: ZX Bank – Business Loans > Why Choose ZX Bank for Business Loans?
+- Pan-South Asia Presence: Access loan solutions in India, Sri Lanka, Bangladesh, Bhutan, and Nepal.
+- Fast Approvals: Streamlined e-KYC and digital application process.
+- Customized Solutions: Products tailored for SMEs, corporates, exporters, and women-led businesses.
+- Flexible Repayment: Options designed to match your cash flow cycles.
+- Digital Banking: Manage your loan through the ZX Bank Asia app or NetBanking.
+--- [2] Company: ZX Bank | Document: agriculture loan | Section: ZX Bank Agriculture Loan > Key Features
+- Flexible Loan Amounts: From ₹25,000 up to ₹50 lakhs (or local equivalent)
+- Attractive Interest Rates: Competitive and affordable for farmers
+- Flexible Repayment: Seasonal EMI or bullet repayment options
+- Quick Disbursement: Fast-tracked application & approval process
+- No Prepayment Penalty: Repay early at no additional cost
+- Collateral Options: Available as secured or partially secured loans
+- Special Women Farmer Schemes: Extra 1% interest rate discount for women-led agri ventures
+--- [3] Company: ZX Bank | Document: zx bank agriculture loan | Section: ZX Bank Agriculture Loan > Key Features
+- Flexible Loan Amounts: From ₹25,000 up to ₹50 lakhs (or local equivalent)
+- Attractive Interest Rates: Competitive and affordable for farmers
+- Flexible Repayment: Seasonal EMI or bullet repayment options
+- Quick Disbursement: Fast-tracked application & approval process
+- No Prepayment Penalty: Repay early at no additional cost
+- Collateral Options: Available as secured or partially secured loans
+- Special Women Farmer Schemes: Extra 1% interest rate discount for women-led agri ventures
+--- [4] Company: ZX Bank | Document: zx bank agriculture loan | Section: ZX Bank Agriculture Loan
+ZX Bank offers specialized Agriculture Loans to empower farmers and agribusinesses across South Asia. Designed to support crop production, equipment purchase, irrigation solutions, dairy, and allied activities, our Agriculture Loan aims to fuel rural prosperity with flexible terms and low interest rates.
+--- [5] Company: ZX Bank | Document: agriculture loan | Section: ZX Bank Agriculture Loan
+ZX Bank offers specialized Agriculture Loans to empower farmers and agribusinesses across South Asia. Designed to support crop production, equipment purchase, irrigation solutions, dairy, and allied activities, our Agriculture Loan aims to fuel rural prosperity with flexible terms and low interest rates.
+
+======================================================================
+QUESTION q0265: Does Delhi have ZX Bank ATMs at major petrol pumps?
+EXPECTED PASSAGES:
+  [P1] (file: ATM Locations at Major Petrol Pumps.md) 1. **Indian Oil, Connaught Place** 
+ Outer Circle, CP, New Delhi – 110001
+
+2. **HPCL, South Extension** 
+ Ring Road, South Extension, New Delhi – 110049
+
+3. **BPCL, Lajpat Nagar** 
+ Lajpat Nagar IV, New Delhi – 110024
+
+4. **Indian Oil, Dwarka Sector 12** 
+ Near Metro Station, Dwarka, New Delhi – 110075
+
+5. **HPCL, Karol Bagh** 
+ Ajmal Khan Road, Karol Bagh, New Delhi – 110005
+
+6. **BPCL, Vasant Kunj** 
+ Nelson Mandela Road, Vasant Kunj, New Delhi – 110070
+
+7. **HPCL, Preet Vihar** 
+ Main Vikas Marg, Preet Vihar, New Delhi – 110092
+
+8. **Indian Oil, Rohini Sector 7** 
+ Sector 7, Rohini, New Delhi – 110085
+
+9. **BPCL, Saket** 
+ Saket Metro Station, Press Enclave Road, New Delhi – 110017
+
+10. **HPCL, Janakpuri** 
+ Block-A, C4E Market, Janakpuri, New Delhi – 110058
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: ZX Bank | Document: zx bank atm network at major parks - india | Section: ZX Bank ATM Network at Major Parks – India > Delhi – National Capital Territory
+1. Lodhi Gardens ATM
+  - Address: Gate 1, Lodhi Road, New Delhi, 110003
+2. Deer Park ATM
+  - Address: Near Main Entrance, Hauz Khas, New Delhi, 110016
+3. Nehru Park ATM
+  - Address: Vinay Marg Entry, Chanakyapuri, New Delhi, 110021
+4. Central Park ATM
+  - Address: Connaught Place, Rajiv Chowk Metro Exit 4, New Delhi, 110001
+5. Japanese Park ATM
+  - Address: Gate 2, Sector 11, Rohini, New Delhi, 110085
+6. Indraprastha Park ATM
+  - Address: Main Entry, Ring Road, Sarai Kale Khan, New Delhi, 110013
+--- [2] Company: ZX Bank | Document: atm locations at major petrol pumps | Section: ZX Bank ATM Locations at Major Petrol Pumps (By City) > Delhi – NCT
+1. Indian Oil, Connaught Place
+  - Outer Circle, CP, New Delhi – 110001
+2. HPCL, South Extension
+  - Ring Road, South Extension, New Delhi – 110049
+3. BPCL, Lajpat Nagar
+  - Lajpat Nagar IV, New Delhi – 110024
+4. Indian Oil, Dwarka Sector 12
+  - Near Metro Station, Dwarka, New Delhi – 110075
+5. HPCL, Karol Bagh
+  - Ajmal Khan Road, Karol Bagh, New Delhi – 110005
+6. BPCL, Vasant Kunj
+  - Nelson Mandela Road, Vasant Kunj, New Delhi – 110070
+7. HPCL, Preet Vihar
+  - Main Vikas Marg, Preet Vihar, New Delhi – 110092
+8. Indian Oil, Rohini Sector 7
+  - Sector 7, Rohini, New Delhi – 110085
+9. BPCL, Saket
+  - Saket Metro Station, Press Enclave Road, New Delhi – 110017
+10. HPCL, Janakpuri
+  - Block-A, C4E Market, Janakpuri, New Delhi – 110058
+--- [3] Company: ZX Bank | Document: zx bank atms at major bus stands (india) | Section: ZX Bank ATMs at Major Bus Stands (India) > Delhi – National Capital Territory
+1. ISBT Kashmere Gate Bus Stand ATM
+  - Address: ISBT Kashmere Gate, Maharana Pratap ISBT, Delhi, 110006
+2. Sarai Kale Khan Bus Stand ATM
+  - Address: Sarai Kale Khan Bus Stand, Ring Road, Delhi, 110013
+3. Anand Vihar ISBT Bus Stand ATM
+  - Address: Anand Vihar Terminal, Delhi, 110092
+4. Dwarka Sector 21 Bus Stand ATM
+  - Address: Dwarka Sector 21, Metro Station Bus Stand, Delhi, 110077
+5. Maharana Pratap ISBT ATM
+  - Address: Maharana Pratap ISBT, GT Road, Kashmere Gate, Delhi, 110006
+6. Delhi Gate Bus Stand ATM
+  - Address: Delhi Gate, Daryaganj, Delhi, 110002
+--- [4] Company: ZX Bank | Document: atm locations at major petrol pumps | Section: ZX Bank ATM Locations at Major Petrol Pumps (By City)
+Find the nearest ZX Bank ATM at major petrol pumps across India’s largest cities.
+--- [5] Company: ZX Bank | Document: zx bank atms at major bus stands (india) | Section: ZX Bank ATMs at Major Bus Stands (India)
+ZX Bank ensures easy cash access for commuters by providing ATM services at major bus stands across the following cities:
+
+======================================================================
+QUESTION q0267: How can I use the website to find the nearest ZX Bank ATM?
+EXPECTED PASSAGES:
+  [P1] (file: ATM Locations at Major Petrol Pumps.md) *Data is for reference purposes only. For real-time updates, use ZX Bank Asia Mobile App or visit [www.zxbank.asia](https://www.zxbank.asia).*
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: ZX Bank | Document: atms at railway stations and airports | Section: ZX Bank ATM Locations at Major Railway Stations and Airports > 20. Coimbatore, Tamil Nadu
+Find the nearest ZX Bank ATM using the ZX Bank Asia Mobile App (https://www.zxbank.asia) or ZX Bank ATM Locator (https://www.zxbank.asia/atm-locator).
+--- [2] Company: ZX Bank | Document: nepal atm locations | Section: ZX Bank: Nepal ATM Locations > Additional Locations
+ZX Bank ATMs are also operational at several shopping malls, airports, hospitals, and university campuses across Nepal. For the most updated list or to find the nearest ATM, use the ZX Bank Asia Mobile App (https://www.zxbank.asia/mobile-app).
+--- [3] Company: ZX Bank | Document: bangladesh atm locations | Section: ZX Bank – Bangladesh ATM Locations
+ZX Bank provides convenient banking access across Bangladesh through its growing ATM network. Below is a list of our ATM locations and addresses:
+- No.: 1 | City: Dhaka | Address: Plot 12, Gulshan Avenue, Gulshan-2, Dhaka-1212
+- No.: 2 | City: Dhaka | Address: 101 Motijheel Commercial Area, Dhaka-1000
+- No.: 3 | City: Chattogram | Address: 33 Agrabad C/A, Chattogram-4100
+- No.: 4 | City: Sylhet | Address: 15 Zindabazar, Sylhet-3100
+- No.: 5 | City: Khulna | Address: 55 Upper Jessore Road, Khulna-9100
+- No.: 6 | City: Rajshahi | Address: 8 Boalia, Rajshahi-6000
+- No.: 7 | City: Barisal | Address: 21 Sadar Road, Barisal-8200
+- No.: 8 | City: Rangpur | Address: 40 Station Road, Rangpur-5400
+- No.: 9 | City: Mymensingh | Address: 73 Kachijhuli, Mymensingh-2200
+- No.: 10 | City: Cumilla | Address: 92 Kandirpar, Cumilla-3500
+- No.: 11 | City: Narayanganj | Address: 7 Tanbazar, Narayanganj-1400
+- No.: 12 | City: Gazipur | Address: 65 Joydebpur, Gazipur-1700
+- No.: 13 | City: Bogura | Address: 20 Sherpur Road, Bogura-5800
+- No.: 14 | City: Jessore | Address: 13 Monihar More, Jessore-7400
+- No.: 15 | City: Savar | Address: 44 Thana Road, Savar, Dhaka-1340
+- No.: 16 | City: Sirajganj | Address: 77 Station Road, Sirajganj-6700
+- No.: 17 | City: Tangail | Address: 11 Pouroshova Road, Tangail-1900
+- No.: 18 | City: Pabna | Address: 29 Hazi Ahmed Road, Pabna-6600
+Need Help? Locate your nearest ATM with the ZX Bank Asia App or visit www.zxbank.asia (http://www.zxbank.asia)
+--- [4] Company: ZX Bank | Document: open a locker | Section: How to Open a Locker at ZX Bank Branch > For Assistance
+- Visit: Nearest ZX Bank branch
+- Website: www.zxbank.asia (https://www.zxbank.asia)
+- Customer Care: Check the contact section on the official website or mobile app
+Secure your valuables with peace of mind at ZX Bank!
+--- [5] Company: ZX Bank | Document: atm locations in sri lanka | Section: ZX Bank – ATM Locations in Sri Lanka > Trincomalee
+- ZX Bank – Market Road ATM
+  - Address: 17 Market Road, Trincomalee
+Note: Many more ATMs are available in cities and rural towns across Sri Lanka. For the latest and exact location, please visit ZX Bank’s ATM Locator (https://www.zxbank.asia/atm-locator) or use the “ATM Finder” in the ZX Bank Asia Mobile App.
+
+======================================================================
+QUESTION q0274: What are the main features and benefits of ZX Bank's car loan?
+EXPECTED PASSAGES:
+  [P1] (file: ZX Bank Car Loan.md) - **Loan Amount:** Up to ₹80 lakhs (India); equivalent amounts in other regions
+- **Tenure:** 12 to 84 months
+- **Attractive Interest Rates:** Starting from 8.25% p.a.*
+- **Quick Disbursal:** Get funds within 48 hours of approval
+- **Flexible Repayment:** EMI options tailored to your budget
+- **All Vehicle Types:** New & pre-owned cars, electric vehicles eligible
+- **No Hidden Charges:** Transparent processing fees and foreclosure terms
+- **Pre-approved Offers:** For select ZX Bank customers
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: ZX Bank | Document: zx bank car loan | Section: ZX Bank Car Loan > Features & Benefits
+- Loan Amount: Up to ₹80 lakhs (India); equivalent amounts in other regions
+- Tenure: 12 to 84 months
+- Attractive Interest Rates: Starting from 8.25% p.a.*
+- Quick Disbursal: Get funds within 48 hours of approval
+- Flexible Repayment: EMI options tailored to your budget
+- All Vehicle Types: New & pre-owned cars, electric vehicles eligible
+- No Hidden Charges: Transparent processing fees and foreclosure terms
+- Pre-approved Offers: For select ZX Bank customers
+--- [2] Company: ZX Bank | Document: zx bank car loan | Section: ZX Bank Car Loan
+Get your dream ride with ZX Bank’s easy and affordable Car Loan!
+Whether you’re buying a new or used vehicle, ZX Bank’s flexible car loan solutions make it simple to drive away with competitive rates, fast approval, and hassle-free documentation.
+--- [3] Company: ZX Bank | Document: salary saving account | Section: ZX Bank Ltd. – Salary Saving Account > Salary Saving Account Features
+- Zero Balance Facility: No need to maintain a minimum balance — enjoy complete convenience.
+- Instant Account Opening: Open your account instantly via digital onboarding or at any branch.
+- Free Debit Card: Complimentary international debit card for secure and easy transactions.
+- Auto Sweep Fixed Deposit: Automatic transfer of surplus funds into Fixed Deposits for higher returns.
+- Unlimited Fund Transfers: Free and unlimited fund transfers via IMPS, NEFT, RTGS, and UPI.
+- Preferential Loan Rates: Special interest rates on personal loans, home loans, and car loans.
+- Bill Payments & Recharge: Pay utility bills and recharge mobile/DTH instantly via the ZX Bank app.
+- AI-powered Banking Assistant: 24x7 help from Zia, your smart banking assistant.
+--- [4] Company: ZX Bank | Document: zx bank gold loan | Section: ZX Bank Gold Loan > Features of ZX Bank Gold Loan
+- Fast Processing: Walk-in disbursal, minimal paperwork, and instant approval.
+- Secure Storage: Your gold jewelry is stored securely in bank vaults.
+- Flexible Repayment: Choice of tenure and repayment options.
+- Digital Tracking: Manage and repay your loan via the ZX Bank Asia Mobile App.
+--- [5] Company: ZX Bank | Document: zx bank fixed deposits | Section: ZX Bank Fixed Deposits > Why Choose ZX Bank Fixed Deposits?
+- Competitive Interest Rates: Enjoy higher returns compared to regular savings accounts.
+- Flexible Tenures: Tenure options ranging from 7 days to 10 years.
+- Safe & Secure: Backed by ZX Bank’s sound financial position and regulatory compliance.
+- Loan Against FD: Avail instant overdraft or loans up to 90% of your FD value.
+- Premature Withdrawal: Facility available (premature closure charges may apply).
+- Digital Opening: Open, renew, or close FDs instantly through ZX Bank Asia mobile app or NetBanking.
+
+======================================================================
+QUESTION q0277: How can I apply for a bike loan at ZX Bank?
+EXPECTED PASSAGES:
+  [P1] (file: ZX Bank Bike Loan.md) ### How to Apply for a Bike Loan
+
+### 1. **Online via ZX Bank Asia App or Website**
+ - **Step 1:** Download the **ZX Bank Asia** App (Android/iOS) or visit [www.zxbank.asia](https://www.zxbank.asia)
+ - **Step 2:** Select “Apply for Bike Loan” under the Loans section
+ - **Step 3:** Fill in your details and upload required documents (e-KYC, income proof, quotation of bike)
+ - **Step 4:** Get instant approval and track your status via app
+
+### 2. **At Your Nearest ZX Bank Branch**
+ - Visit any ZX Bank branch with basic KYC documents and bike quotation
+ - Complete the application form with assistance from our staff
+ - Get approval and documentation assistance
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: ZX Bank | Document: zx bank bike loan | Section: ZX Bank Bike Loan > ## How to Apply for a Bike Loan > 1. Online via ZX Bank Asia App or Website
+- Step 1: Download the ZX Bank Asia App (Android/iOS) or visit www.zxbank.asia (https://www.zxbank.asia)
+- Step 2: Select “Apply for Bike Loan” under the Loans section
+- Step 3: Fill in your details and upload required documents (e-KYC, income proof, quotation of bike)
+- Step 4: Get instant approval and track your status via app
+--- [2] Company: ZX Bank | Document: zx bank bike loan | Section: ZX Bank Bike Loan > ## How to Apply for a Bike Loan > 2. At Your Nearest ZX Bank Branch
+- Visit any ZX Bank branch with basic KYC documents and bike quotation
+- Complete the application form with assistance from our staff
+- Get approval and documentation assistance
+--- [3] Company: ZX Bank | Document: zx bank bike loan | Section: ZX Bank Bike Loan > ## Required Documents
+- Identity Proof (Aadhaar/Passport/PAN)
+- Address Proof
+- Recent Photograph
+- Income Proof (Salary slip/ITR/bank statement)
+- Bike Quotation/Invoice
+--- [4] Company: ZX Bank | Document: zx bank bike loan | Section: ZX Bank Bike Loan
+Whether it’s your first ride or an upgrade for your commute, ZX Bank Bike Loan makes owning your dream bike simple, fast, and affordable. With competitive rates, easy documentation, and swift approvals, we help you get on the road quicker than ever.
+--- [5] Company: ZX Bank | Document: zx bank bike loan | Section: ZX Bank Bike Loan > ## Why Choose ZX Bank Bike Loan?
+- Attractive Interest Rates – Starting from 9.49% p.a.
+- Loan Amount – Up to 100% of on-road bike price
+- Flexible Repayment Tenure – 12 to 48 months
+- Quick Disbursal – Get your loan sanctioned in as little as 24 hours
+- Minimal Documentation – Paperless process via net banking & mobile app
+- No Hidden Charges – Transparent processing
+
+======================================================================
+QUESTION q0272: How does ZX Bank's branch presence compare between West and East Ludhiana?
+EXPECTED PASSAGES:
+  [P1] (file: Network in Ludhiana.md) West Ludhiana has branches at 72, Aggar Nagar, Main Market, SCO 10, Sukhdev Market, and Plot 9, Atam Park. East Ludhiana has branches at 22, Samrala Chowk, Civil Lines, and Shop 6, Sherpur Chowk, Shingaar Cinema Road.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: ZX Bank | Document: network in ludhiana | Section: ZX Bank Branch Network in Ludhiana
+ZX Bank Ltd. strengthens financial inclusion and ease of banking access in Ludhiana, one of Punjab’s largest commercial hubs, through its well-distributed branch network. With 13 strategically located branches, the bank caters to both residential and commercial customers across North, South, East, West, and Central Ludhiana. These branches are equipped to provide comprehensive banking services, supporting retail customers, SMEs, and urban households alike.
+--- [2] Company: ZX Bank | Document: network in ludhiana | Section: ZX Bank Branch Network in Ludhiana > West Ludhiana
+- Branch Address: 72, Aggar Nagar, Main Market, West Ludhiana | IFSC Code: ZXIN0000330 | Contact Number: 0161-4133387
+- Branch Address: SCO 10, Sukhdev Market, Haibowal Kalan | IFSC Code: ZXIN0000331 | Contact Number: 0161-4234568
+- Branch Address: Plot 9, Atam Park, Jagraon Bridge Road | IFSC Code: ZXIN0000332 | Contact Number: 0161-4156511
+--- [3] Company: ZX Bank | Document: network in ludhiana | Section: ZX Bank Branch Network in Ludhiana > East Ludhiana
+- Branch Address: 22, Samrala Chowk, Civil Lines, Old Ludhiana | IFSC Code: ZXIN0000320 | Contact Number: 0161-4285621
+- Branch Address: Shop 6, Sherpur Chowk, Shingaar Cinema Road | IFSC Code: ZXIN0000321 | Contact Number: 0161-4264420
+--- [4] Company: ZX Bank | Document: kanpur branch network | Section: ZX Bank Ltd. – Kanpur Branch Network Overview
+ZX Bank Ltd. maintains a robust and accessible network across Kanpur, ensuring quality banking services are readily available to residents in every part of the city. The bank’s strategic presence spans North, South, East, West, and Central Kanpur, providing retail and corporate services as well as convenient digital banking touchpoints. With well-distributed branches, Kanpur citizens benefit from modern banking infrastructure, financial advisory, and customer support in their localities.
+--- [5] Company: ZX Bank | Document: pune branch network | Section: ZX Bank Ltd. – Pune Branch Network Directory
+Pune, a vibrant metropolis and commercial hub of Maharashtra, is well-served by ZX Bank Ltd.’s comprehensive branch network. The bank’s presence is strategically distributed across North, South, East, West, and Central Pune, ensuring convenient access to retail, SME, and digital banking solutions for individuals and businesses alike. This regional spread demonstrates ZX Bank’s commitment to accessibility, customer service, and financial inclusion throughout the city. Below, you’ll find the detailed listings of 40 ZX Bank branches categorized by region, with branch addresses, IFSC codes, and contact numbers.
+
+======================================================================
+QUESTION q0245: How can I find the nearest ZX Bank ATM to my location?
+EXPECTED PASSAGES:
+  [P1] (file: ATM Locations in Sri Lanka.md) For the latest and exact location, please visit [ZX Bank’s ATM Locator](https://www.zxbank.asia/atm-locator) or use the “ATM Finder” in the ZX Bank Asia Mobile App.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: ZX Bank | Document: atms at railway stations and airports | Section: ZX Bank ATM Locations at Major Railway Stations and Airports > 20. Coimbatore, Tamil Nadu
+Find the nearest ZX Bank ATM using the ZX Bank Asia Mobile App (https://www.zxbank.asia) or ZX Bank ATM Locator (https://www.zxbank.asia/atm-locator).
+--- [2] Company: ZX Bank | Document: bangladesh atm locations | Section: ZX Bank – Bangladesh ATM Locations
+ZX Bank provides convenient banking access across Bangladesh through its growing ATM network. Below is a list of our ATM locations and addresses:
+- No.: 1 | City: Dhaka | Address: Plot 12, Gulshan Avenue, Gulshan-2, Dhaka-1212
+- No.: 2 | City: Dhaka | Address: 101 Motijheel Commercial Area, Dhaka-1000
+- No.: 3 | City: Chattogram | Address: 33 Agrabad C/A, Chattogram-4100
+- No.: 4 | City: Sylhet | Address: 15 Zindabazar, Sylhet-3100
+- No.: 5 | City: Khulna | Address: 55 Upper Jessore Road, Khulna-9100
+- No.: 6 | City: Rajshahi | Address: 8 Boalia, Rajshahi-6000
+- No.: 7 | City: Barisal | Address: 21 Sadar Road, Barisal-8200
+- No.: 8 | City: Rangpur | Address: 40 Station Road, Rangpur-5400
+- No.: 9 | City: Mymensingh | Address: 73 Kachijhuli, Mymensingh-2200
+- No.: 10 | City: Cumilla | Address: 92 Kandirpar, Cumilla-3500
+- No.: 11 | City: Narayanganj | Address: 7 Tanbazar, Narayanganj-1400
+- No.: 12 | City: Gazipur | Address: 65 Joydebpur, Gazipur-1700
+- No.: 13 | City: Bogura | Address: 20 Sherpur Road, Bogura-5800
+- No.: 14 | City: Jessore | Address: 13 Monihar More, Jessore-7400
+- No.: 15 | City: Savar | Address: 44 Thana Road, Savar, Dhaka-1340
+- No.: 16 | City: Sirajganj | Address: 77 Station Road, Sirajganj-6700
+- No.: 17 | City: Tangail | Address: 11 Pouroshova Road, Tangail-1900
+- No.: 18 | City: Pabna | Address: 29 Hazi Ahmed Road, Pabna-6600
+Need Help? Locate your nearest ATM with the ZX Bank Asia App or visit www.zxbank.asia (http://www.zxbank.asia)
+--- [3] Company: ZX Bank | Document: nepal atm locations | Section: ZX Bank: Nepal ATM Locations > Additional Locations
+ZX Bank ATMs are also operational at several shopping malls, airports, hospitals, and university campuses across Nepal. For the most updated list or to find the nearest ATM, use the ZX Bank Asia Mobile App (https://www.zxbank.asia/mobile-app).
+--- [4] Company: ZX Bank | Document: atm locations at major petrol pumps | Section: ZX Bank ATM Locations at Major Petrol Pumps (By City)
+Find the nearest ZX Bank ATM at major petrol pumps across India’s largest cities.
+--- [5] Company: ZX Bank | Document: beach road atms list (major indian cities) | Section: ZX Bank – Beach Road ATMs List (Major Indian Cities) > Kolkata – West Bengal
+1. ZX Bank ATM – Digha Beach (nearest major beach to Kolkata; Digha is a few hours from Kolkata)
+  - Marine Aquarium Road, New Digha, Purba Medinipur, West Bengal 721428
+2. ZX Bank ATM – Mandarmani Beach
+  - Mandarmani Beach Road, Mandarmani, Purba Medinipur, West Bengal 721455
+3. ZX Bank ATM – Tajpur Beach
+  - Tajpur Beach Road, Purba Medinipur, West Bengal 721423
+4. ZX Bank ATM – Shankarpur Beach
+  - Shankarpur Beach Road, Purba Medinipur, West Bengal 721441
+5. ZX Bank ATM – Bakkhali Beach
+  - Bakkhali Beach Road, South 24 Pgs, West Bengal 743357
+6. ZX Bank ATM – Henry’s Island Beach
+  - Henry Island Beach Road, Bakkhali, South 24 Pgs, West Bengal 743357
+7. ZX Bank ATM – Sagardwip Beach
+  - Sagar Island Beach Road, South 24 Pgs, West Bengal 743373
+
+======================================================================
+QUESTION q0264: Where can I find ZX Bank ATMs located at petrol pumps in Mumbai?
+EXPECTED PASSAGES:
+  [P1] (file: ATM Locations at Major Petrol Pumps.md) 1. **Indian Oil, Bandra Kurla Complex** 
+ BKC Road, Bandra East, Mumbai – 400051
+
+2. **HPCL, Cuffe Parade** 
+ Wodehouse Road, Cuffe Parade, Mumbai – 400005
+
+3. **BPCL, Andheri West** 
+ Veera Desai Road, Andheri West, Mumbai – 400053
+
+4. **Indian Oil, Worli** 
+ Dr. Annie Besant Road, Worli, Mumbai – 400018
+
+5. **HPCL, Sion Circle** 
+ Sion Circle, Sion (E), Mumbai – 400022
+
+6. **BPCL, Powai** 
+ JVLR, Near IIT Main Gate, Powai, Mumbai – 400076
+
+7. **HPCL, Chembur** 
+ Sion Trombay Road, Chembur, Mumbai – 400071
+
+8. **Indian Oil, Colaba** 
+ Shahid Bhagat Singh Road, Colaba, Mumbai – 400005
+
+9. **BPCL, Borivali East** 
+ Western Express Highway, Borivali (E), Mumbai – 400066
+
+10. **HPCL, Dadar** 
+ Gokhale Road, Dadar (W), Mumbai – 400028
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: ZX Bank | Document: atm locations at major petrol pumps | Section: ZX Bank ATM Locations at Major Petrol Pumps (By City)
+- ## Mumbai – Maharashtra: 1. Indian Oil, Bandra Kurla Complex BKC Road, Bandra East, Mumbai – 400051
+- ## Mumbai – Maharashtra: 2. HPCL, Cuffe Parade Wodehouse Road, Cuffe Parade, Mumbai – 400005
+- ## Mumbai – Maharashtra: 3. BPCL, Andheri West Veera Desai Road, Andheri West, Mumbai – 400053
+- ## Mumbai – Maharashtra: 4. Indian Oil, Worli Dr. Annie Besant Road, Worli, Mumbai – 400018
+- ## Mumbai – Maharashtra: 5. HPCL, Sion Circle Sion Circle, Sion (E), Mumbai – 400022
+- ## Mumbai – Maharashtra: 6. BPCL, Powai JVLR, Near IIT Main Gate, Powai, Mumbai – 400076
+- ## Mumbai – Maharashtra: 7. HPCL, Chembur Sion Trombay Road, Chembur, Mumbai – 400071
+- ## Mumbai – Maharashtra: 8. Indian Oil, Colaba Shahid Bhagat Singh Road, Colaba, Mumbai – 400005
+- ## Mumbai – Maharashtra: 9. BPCL, Borivali East Western Express Highway, Borivali (E), Mumbai – 400066
+- ## Mumbai – Maharashtra: 10. HPCL, Dadar Gokhale Road, Dadar (W), Mumbai – 400028
+--- [2] Company: ZX Bank | Document: zx bank atm network at major parks - india | Section: ZX Bank ATM Network at Major Parks – India > Mumbai – Maharashtra
+1. Shivaji Park ATM
+  - Address: Near Entry Gate, Shivaji Park, Dadar West, Mumbai, 400028
+2. Jijamata Udyan (Byculla Zoo) ATM
+  - Address: Main Entrance, Dr. Babasaheb Ambedkar Road, Byculla East, Mumbai, 400027
+3. Sanjay Gandhi National Park ATM
+  - Address: Main Gate, Borivali East, Mumbai, 400066
+4. Hanging Gardens ATM
+  - Address: Entry Pavilion, Malabar Hill, Mumbai, 400006
+5. Priyadarshini Park ATM
+  - Address: Near Jogging Track, Nepean Sea Road, Mumbai, 400036
+6. Five Gardens ATM
+  - Address: Near Garden 2, Matunga, Mumbai, 400019
+--- [3] Company: ZX Bank | Document: zx bank atms at major bus stands (india) | Section: ZX Bank ATMs at Major Bus Stands (India) > Mumbai – Maharashtra
+1. Mumbai Central Bus Depot ATM
+  - Address: Mumbai Central Bus Stand, Dr. Anandrao Nair Rd, Mumbai, 400008
+2. Dadar TT Bus Stand ATM
+  - Address: Dadar TT Circle, Dadar East, Mumbai, 400014
+3. Borivali Bus Stand ATM
+  - Address: Borivali (W) ST Bus Depot, S.V. Road, Borivali, Mumbai, 400092
+4. Kurla Nehru Nagar Bus Stand ATM
+  - Address: Nehru Nagar, Kurla East, Mumbai, 400024
+5. Chembur Diamond Garden Bus Depot ATM
+  - Address: Diamond Garden Bus Stand, Chembur East, Mumbai, 400071
+6. Andheri East Bus Stand ATM
+  - Address: Andheri Kurla Road, Andheri East, Mumbai, 400069
+--- [4] Company: ZX Bank | Document: beach road atms list (major indian cities) | Section: ZX Bank – Beach Road ATMs List (Major Indian Cities) > Mumbai – Maharashtra
+1. ZX Bank ATM – Marine Drive
+  - Marine Drive, Chowpatty End, Mumbai, Maharashtra 400002
+2. ZX Bank ATM – Juhu Beach
+  - Juhu Tara Road, near Juhu Beach Entrance, Mumbai, Maharashtra 400049
+3. ZX Bank ATM – Girgaum Chowpatty
+  - Girgaum Chowpatty, Chowpatty Seaface Road, Mumbai, Maharashtra 400007
+4. ZX Bank ATM – Versova Beach
+  - Versova Beach Road, Andheri West, Mumbai, Maharashtra 400061
+5. ZX Bank ATM – Carter Road Promenade
+  - Carter Road, Bandra West, Mumbai, Maharashtra 400050
+6. ZX Bank ATM – Aksa Beach
+  - Aksa Beach Road, Malad West, Mumbai, Maharashtra 400095
+7. ZX Bank ATM – Dadar Chowpatty
+  - Dadar Chowpatty, Swatantrya Veer Savarkar Marg, Mumbai, Maharashtra 400028
+--- [5] Company: ZX Bank | Document: network in mumbai | Section: ZX Bank Branch Network in Mumbai > Central Mumbai Branches
+- Branch Address: 65, Dr Ambedkar Road, Parel, Mumbai 400012 | IFSC Code: ZXIN0000501 | Contact Number: 022-24127700
+- Branch Address: Phoenix Mall, Lower Parel, Mumbai 400013 | IFSC Code: ZXIN0000502 | Contact Number: 022-24905566
+- Branch Address: 88, LBS Marg, Kurla (West), Mumbai 400070 | IFSC Code: ZXIN0000503 | Contact Number: 022-26519990
+- Branch Address: Dadar TT Circle, Dadar (East), Mumbai 400014 | IFSC Code: ZXIN0000504 | Contact Number: 022-24155322
+- Branch Address: 18, Lalbaug Market, Mumbai 400033 | IFSC Code: ZXIN0000505 | Contact Number: 022-24715586
+- Branch Address: Sion East, Sion Circle, Mumbai 400022 | IFSC Code: ZXIN0000506 | Contact Number: 022-24035511
+- Branch Address: Matunga (East), Road No 2, Mumbai 400019 | IFSC Code: ZXIN0000507 | Contact Number: 022-24088909
+- Branch Address: Prabhadevi Road, Prabhadevi, Mumbai 400025 | IFSC Code: ZXIN0000508 | Contact Number: 022-24214455
+Total Branches Listed: 34 across Mumbai.
+
+======================================================================
+QUESTION q0266: What are the available ZX Bank ATM locations in Bangalore?
+EXPECTED PASSAGES:
+  [P1] (file: ATM Locations at Major Petrol Pumps.md) 1. **Indian Oil, MG Road** 
+ Trinity Circle, MG Road, Bengaluru – 560001
+
+2. **HPCL, Koramangala** 
+ 80 Feet Road, Koramangala, Bengaluru – 560034
+
+3. **BPCL, Jayanagar** 
+ 4th Block, Jayanagar, Bengaluru – 560041
+
+4. **Indian Oil, Whitefield** 
+ ITPL Main Road, Whitefield, Bengaluru – 560066
+
+5. **HPCL, Indiranagar** 
+ 100 Feet Road, Indiranagar, Bengaluru – 560038
+
+6. **BPCL, Rajajinagar** 
+ Dr. Rajkumar Road, Rajajinagar, Bengaluru – 560010
+
+7. **HPCL, Malleshwaram** 
+ Sampige Road, Malleshwaram, Bengaluru – 560003
+
+8. **Indian Oil, Bannerghatta Road** 
+ Near IIM, Bannerghatta Road, Bengaluru – 560076
+
+9. **BPCL, HSR Layout** 
+ 27th Main, Sector 1, HSR Layout, Bengaluru – 560102
+
+10. **HPCL, Yeshwanthpur** 
+ Tumkur Road, Yeshwanthpur, Bengaluru – 560022
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: ZX Bank | Document: zx bank atm network at major parks - india | Section: ZX Bank ATM Network at Major Parks – India > Bangalore (Bengaluru) – Karnataka
+1. Cubbon Park ATM
+  - Address: Opp. Vijay Residency, Kasturba Road Entrance, Bengaluru, 560001
+2. Lalbagh Botanical Garden ATM
+  - Address: West Gate, Doddamavalli, Lalbagh Road, Bengaluru, 560004
+3. JP Park ATM
+  - Address: Near Playground, Mathikere, Bengaluru, 560054
+4. Bannerghatta Biological Park ATM
+  - Address: Zoo Entrance, Bannerghatta Road, Bengaluru, 560083
+5. Freedom Park ATM
+  - Address: G.T. Roadside, Seshadri Rd, Gandhi Nagar, Bengaluru, 560009
+6. Bugle Rock Park ATM
+  - Address: Main Entry, N.R. Colony, Basavanagudi, Bengaluru, 560004
+--- [2] Company: ZX Bank | Document: zx bank atms at major bus stands (india) | Section: ZX Bank ATMs at Major Bus Stands (India) > Bangalore (Bengaluru) – Karnataka
+1. Kempegowda Majestic Bus Station ATM
+  - Address: Majestic, Near KSRTC Bus Stand, Bangalore, 560009
+2. Shanthinagar Bus Stand ATM
+  - Address: BMTC Bus Stand, Shanthinagar, Bangalore, 560027
+3. Mysore Road Satellite Bus Station ATM
+  - Address: Mysore Road Satellite Bus Stop, Bangalore, 560026
+4. Peenya Bus Depot ATM
+  - Address: Peenya Industrial Area, Near KSRTC Bus Stand, Bangalore, 560058
+5. Yeshwantpur Bus Stand ATM
+  - Address: Yeshwantpur Bus Stand, Tumkur Road, Bangalore, 560022
+6. Banashankari TTMC Bus Stand ATM
+  - Address: Banashankari Bus Terminal, Kanakapura Road, Bangalore, 560085
+--- [3] Company: ZX Bank | Document: atm locations at major shopping malls | Section: ZX Bank ATM Locations at Major Shopping Malls > Bangalore (Bengaluru) – Karnataka
+- Phoenix Marketcity
+  - Address: Whitefield Main Road, Mahadevapura, Bangalore, Karnataka 560048
+- Orion Mall
+  - Address: Brigade Gateway, Dr Rajkumar Rd, Malleshwaram West, Bangalore, Karnataka 560055
+- Mantri Square Mall
+  - Address: Sampige Road, Malleshwaram, Bangalore, Karnataka 560003
+--- [4] Company: ZX Bank | Document: atm locations at major movie theaters | Section: ZX Bank – ATM Locations at Major Movie Theaters (2024) > Bangalore (Bengaluru) – Karnataka
+1. PVR, Orion Mall
+  - Address: No. 26/1, Dr Rajkumar Rd, Malleshwaram West, Bangalore 560055
+2. INOX, Garuda Mall
+  - Address: Magrath Road, Ashok Nagar, Bangalore 560025
+3. Cinepolis, Forum Mall
+  - Address: Hosur Road, Koramangala, Bangalore 560095
+4. Gopalan Cinemas, Old Madras Road
+  - Address: Gopalan Grand Mall, CV Raman Nagar, Bangalore 560093
+5. INOX, Mantri Square Mall
+  - Address: Sampige Road, Malleswaram, Bangalore 560003
+6. Carnival Cinemas, Rockline Mall
+  - Address: Jalahalli, Bangalore 560013
+--- [5] Company: ZX Bank | Document: zx bank atm network at major parks - india | Section: ZX Bank ATM Network at Major Parks – India > Kolkata – West Bengal
+1. Maidan ATM
+  - Address: Near Victoria Memorial Gate, Maidan, Kolkata, 700071
+2. Eco Park ATM
+  - Address: Gate 1, Action Area II, New Town, Kolkata, 700156
+3. Rabindra Sarobar Park ATM
+  - Address: Southern Avenue Gate, Lake Gardens, Kolkata, 700029
+4. Millennium Park ATM
+  - Address: Main Entry, Strand Road, Kolkata, 700001
+5. Deshapriya Park ATM
+  - Address: Southern Entry, Ballygunge, Kolkata, 700026
+6. Hedge Park ATM
+  - Address: Saltlake Central Park, Sector I, Kolkata, 700064
+
+======================================================================
+QUESTION q0258: Why might ZX Bank have chosen to distribute its branches across different areas of Hyderabad?
+EXPECTED PASSAGES:
+  [P1] (file: Hyderabad Branch Network.md) The strategic distribution of branches across North, South, East, West, and Central Hyderabad allows ZX Bank to cater to a diverse and growing population, ensuring accessibility and convenience for customers. This approach reinforces ZX Bank’s commitment to customer access and financial inclusion within an urban hub, allowing the bank to serve retail, business, and digital banking needs effectively.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: ZX Bank | Document: hyderabad branch network | Section: ZX Bank: Hyderabad Branch Network
+ZX Bank boasts a robust and strategically distributed branch network throughout Hyderabad, catering to the city’s diverse and growing population. With convenient locations across North, South, East, West, and Central Hyderabad, customers can access a full suite of banking services close to home or work. Each branch is equipped to serve retail, business, and digital banking needs, reinforcing ZX Bank’s commitment to customer access and financial inclusion within this urban hub.
+--- [2] Company: ZX Bank | Document: visakhapatnam branch network | Section: ZX Bank Ltd. – Visakhapatnam Branch Network
+ZX Bank Ltd. maintains a robust footprint in Visakhapatnam, ensuring accessible and modern banking solutions for residents across the city’s diverse regions. With a focus on customer-centric service and digital integration, the bank’s strategically located branches provide retail, corporate, and digital banking services to meet the financial needs of individuals and businesses alike. The distribution of branches guarantees convenient access in all major areas, fostering financial inclusion and economic growth within Visakhapatnam.
+--- [3] Company: ZX Bank | Document: branches in kolkata | Section: ZX Bank Branches in Kolkata
+Kolkata, the cultural and financial hub of Eastern India, enjoys robust banking infrastructure supported by ZX Bank’s expanding network. To serve the diverse needs of individuals and businesses, ZX Bank has strategically distributed its branches across the city’s major regions—North, South, East, West, and Central Kolkata. This facilitates convenient access to retail, digital, and corporate banking services for residents, business owners, and visitors throughout the metropolitan area.
+--- [4] Company: ZX Bank | Document: branch network in indore | Section: ZX Bank Branch Network in Indore
+Indore, as a commercial and educational hub in Central India, benefits from an extensive banking infrastructure designed to ensure convenient access and seamless financial services for its residents. ZX Bank has established a robust presence in the city, distributing its branches strategically across prominent regions such as Rau, Vijay Nagar, Palasia, Annapurna, and Sudama Nagar. This network supports personal, corporate, and digital banking needs for both individuals and businesses throughout Indore.
+--- [5] Company: ZX Bank | Document: kanpur branch network | Section: ZX Bank Ltd. – Kanpur Branch Network Overview
+ZX Bank Ltd. maintains a robust and accessible network across Kanpur, ensuring quality banking services are readily available to residents in every part of the city. The bank’s strategic presence spans North, South, East, West, and Central Kanpur, providing retail and corporate services as well as convenient digital banking touchpoints. With well-distributed branches, Kanpur citizens benefit from modern banking infrastructure, financial advisory, and customer support in their localities.
+
+======================================================================
+QUESTION q0278: What are the key features of the ZX Bank Bike Loan?
+EXPECTED PASSAGES:
+  [P1] (file: ZX Bank Bike Loan.md) ## ## Key Features
+
+- **Up to ₹2 Lakhs** for two-wheelers (including electric bikes)
+- **10-minute e-KYC** and instant eligibility check
+- **Zero Prepayment Charges** after 12 EMIs
+- **Special Interest Rate** for women applicants and rural borrowers
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: ZX Bank | Document: zx bank bike loan | Section: ZX Bank Bike Loan > ## Key Features
+- Up to ₹2 Lakhs for two-wheelers (including electric bikes)
+- 10-minute e-KYC and instant eligibility check
+- Zero Prepayment Charges after 12 EMIs
+- Special Interest Rate for women applicants and rural borrowers
+--- [2] Company: ZX Bank | Document: zx bank bike loan | Section: ZX Bank Bike Loan > ## Why Choose ZX Bank Bike Loan?
+- Attractive Interest Rates – Starting from 9.49% p.a.
+- Loan Amount – Up to 100% of on-road bike price
+- Flexible Repayment Tenure – 12 to 48 months
+- Quick Disbursal – Get your loan sanctioned in as little as 24 hours
+- Minimal Documentation – Paperless process via net banking & mobile app
+- No Hidden Charges – Transparent processing
+--- [3] Company: ZX Bank | Document: zx bank bike loan | Section: ZX Bank Bike Loan
+Whether it’s your first ride or an upgrade for your commute, ZX Bank Bike Loan makes owning your dream bike simple, fast, and affordable. With competitive rates, easy documentation, and swift approvals, we help you get on the road quicker than ever.
+--- [4] Company: ZX Bank | Document: zx bank gold loan | Section: ZX Bank Gold Loan > Features of ZX Bank Gold Loan
+- Fast Processing: Walk-in disbursal, minimal paperwork, and instant approval.
+- Secure Storage: Your gold jewelry is stored securely in bank vaults.
+- Flexible Repayment: Choice of tenure and repayment options.
+- Digital Tracking: Manage and repay your loan via the ZX Bank Asia Mobile App.
+--- [5] Company: ZX Bank | Document: about zx bank ltd | Section: ZX Bank Ltd. > Mobile App: ZX Bank Asia
+- Available on: Android, iOS
+- Key Features:
+  - Balance check & fund transfer
+  - Bill payments & loan tracking
+  - Biometric login & QR scan pay
+  - AI-based financial assistant: Zia
+
+======================================================================
+QUESTION q0271: Does ZX Bank have a branch in South Ludhiana?
+EXPECTED PASSAGES:
+  [P1] (file: Network in Ludhiana.md) Yes, ZX Bank has branches in South Ludhiana at Shop 8, Gill Road, South City, and 1st Floor, Ferozepur Road, Rajguru Nagar, and 117, Pakhowal Road, Bhai Randhir Singh Nagar.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: ZX Bank | Document: network in ludhiana | Section: ZX Bank Branch Network in Ludhiana > South Ludhiana
+- Branch Address: Shop 8, Gill Road, South City, South Ludhiana | IFSC Code: ZXIN0000310 | Contact Number: 0161-4123321
+- Branch Address: 1st Floor, Ferozepur Road, Rajguru Nagar | IFSC Code: ZXIN0000311 | Contact Number: 0161-4178899
+- Branch Address: 117, Pakhowal Road, Bhai Randhir Singh Nagar | IFSC Code: ZXIN0000312 | Contact Number: 0161-4100017
+--- [2] Company: ZX Bank | Document: network in ludhiana | Section: ZX Bank Branch Network in Ludhiana
+ZX Bank Ltd. strengthens financial inclusion and ease of banking access in Ludhiana, one of Punjab’s largest commercial hubs, through its well-distributed branch network. With 13 strategically located branches, the bank caters to both residential and commercial customers across North, South, East, West, and Central Ludhiana. These branches are equipped to provide comprehensive banking services, supporting retail customers, SMEs, and urban households alike.
+--- [3] Company: ZX Bank | Document: network in ludhiana | Section: ZX Bank Branch Network in Ludhiana > West Ludhiana
+- Branch Address: 72, Aggar Nagar, Main Market, West Ludhiana | IFSC Code: ZXIN0000330 | Contact Number: 0161-4133387
+- Branch Address: SCO 10, Sukhdev Market, Haibowal Kalan | IFSC Code: ZXIN0000331 | Contact Number: 0161-4234568
+- Branch Address: Plot 9, Atam Park, Jagraon Bridge Road | IFSC Code: ZXIN0000332 | Contact Number: 0161-4156511
+--- [4] Company: ZX Bank | Document: network in ludhiana | Section: ZX Bank Branch Network in Ludhiana > East Ludhiana
+- Branch Address: 22, Samrala Chowk, Civil Lines, Old Ludhiana | IFSC Code: ZXIN0000320 | Contact Number: 0161-4285621
+- Branch Address: Shop 6, Sherpur Chowk, Shingaar Cinema Road | IFSC Code: ZXIN0000321 | Contact Number: 0161-4264420
+--- [5] Company: ZX Bank | Document: network in ludhiana | Section: ZX Bank Branch Network in Ludhiana > Central Ludhiana
+- Branch Address: Ground Floor, Clock Tower Road, Chaura Bazar | IFSC Code: ZXIN0000340 | Contact Number: 0161-4001199
+- Branch Address: 15, Near Bharat Nagar Chowk, Central Market | IFSC Code: ZXIN0000341 | Contact Number: 0161-4022200
+
+======================================================================
+QUESTION q0268: What is the branch network of ZX Bank in Ludhiana?
+EXPECTED PASSAGES:
+  [P1] (file: Network in Ludhiana.md) ZX Bank Ltd. strengthens financial inclusion and ease of banking access in Ludhiana, one of Punjab’s largest commercial hubs, through its well-distributed branch network. With 13 strategically located branches, the bank caters to both residential and commercial customers across North, South, East, West, and Central Ludhiana.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: ZX Bank | Document: network in ludhiana | Section: ZX Bank Branch Network in Ludhiana
+ZX Bank Ltd. strengthens financial inclusion and ease of banking access in Ludhiana, one of Punjab’s largest commercial hubs, through its well-distributed branch network. With 13 strategically located branches, the bank caters to both residential and commercial customers across North, South, East, West, and Central Ludhiana. These branches are equipped to provide comprehensive banking services, supporting retail customers, SMEs, and urban households alike.
+--- [2] Company: ZX Bank | Document: network in ludhiana | Section: ZX Bank Branch Network in Ludhiana > Central Ludhiana
+- Branch Address: Ground Floor, Clock Tower Road, Chaura Bazar | IFSC Code: ZXIN0000340 | Contact Number: 0161-4001199
+- Branch Address: 15, Near Bharat Nagar Chowk, Central Market | IFSC Code: ZXIN0000341 | Contact Number: 0161-4022200
+--- [3] Company: ZX Bank | Document: network in ludhiana | Section: ZX Bank Branch Network in Ludhiana > East Ludhiana
+- Branch Address: 22, Samrala Chowk, Civil Lines, Old Ludhiana | IFSC Code: ZXIN0000320 | Contact Number: 0161-4285621
+- Branch Address: Shop 6, Sherpur Chowk, Shingaar Cinema Road | IFSC Code: ZXIN0000321 | Contact Number: 0161-4264420
+--- [4] Company: ZX Bank | Document: network in ludhiana | Section: ZX Bank Branch Network in Ludhiana > North Ludhiana
+- Branch Address: SCO 45, Model Town Extension, North Ludhiana | IFSC Code: ZXIN0000301 | Contact Number: 0161-4011239
+- Branch Address: 2nd Floor, GT Road, Miller Ganj, North Ludhiana | IFSC Code: ZXIN0000302 | Contact Number: 0161-4087654
+- Branch Address: Plot 32, Chandigarh Road, Vishal Nagar | IFSC Code: ZXIN0000303 | Contact Number: 0161-4207744
+--- [5] Company: ZX Bank | Document: network in ludhiana | Section: ZX Bank Branch Network in Ludhiana > West Ludhiana
+- Branch Address: 72, Aggar Nagar, Main Market, West Ludhiana | IFSC Code: ZXIN0000330 | Contact Number: 0161-4133387
+- Branch Address: SCO 10, Sukhdev Market, Haibowal Kalan | IFSC Code: ZXIN0000331 | Contact Number: 0161-4234568
+- Branch Address: Plot 9, Atam Park, Jagraon Bridge Road | IFSC Code: ZXIN0000332 | Contact Number: 0161-4156511
+
+======================================================================
+QUESTION q0273: How do I apply for a car loan at ZX Bank?
+EXPECTED PASSAGES:
+  [P1] (file: ZX Bank Car Loan.md) ### Online (Recommended)
+1. **Download** the [ZX Bank Asia App](https://www.zxbank.asia/app) or log in to [ZX NetBanking](https://www.zxbank.asia/netbanking)
+2. Go to **“Loans” → “Car Loan”**
+3. **Fill the application** with your personal and vehicle details
+4. **Upload documents** using e-KYC (Aadhaar/Passport), salary slips, etc.
+5. **Check instant eligibility** and available offers
+6. **Submit application** for quick processing and approval updates
+  [P2] (file: ZX Bank Car Loan.md) ### Offline / Branch
+1. Visit your nearest [ZX Bank Branch](https://www.zxbank.asia/branches)
+2. Meet a relationship manager for personalized assistance
+3. Submit completed car loan application and documents
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: ZX Bank | Document: zx bank car loan | Section: ZX Bank Car Loan > How to Apply > Online (Recommended)
+1. Download the ZX Bank Asia App (https://www.zxbank.asia/app) or log in to ZX NetBanking (https://www.zxbank.asia/netbanking)
+2. Go to “Loans” → “Car Loan”
+3. Fill the application with your personal and vehicle details
+4. Upload documents using e-KYC (Aadhaar/Passport), salary slips, etc.
+5. Check instant eligibility and available offers
+6. Submit application for quick processing and approval updates
+--- [2] Company: ZX Bank | Document: zx bank car loan | Section: ZX Bank Car Loan > How to Apply > Offline / Branch
+1. Visit your nearest ZX Bank Branch (https://www.zxbank.asia/branches)
+2. Meet a relationship manager for personalized assistance
+3. Submit completed car loan application and documents
+--- [3] Company: ZX Bank | Document: personal loan | Section: ZX Bank Ltd. – Personal Loan Information > How to Apply
+1. Visit: Any ZX Bank branch in your country
+2. Online: Through ZX Bank Asia Mobile App (https://www.zxbank.asia/app) or NetBanking (https://www.zxbank.asia/netbanking)
+3. Call: 24x7 Customer Care or use AI Assistant “Zia” on the app
+--- [4] Company: ZX Bank | Document: personal loan information | Section: ZX Bank Ltd. – Personal Loan Information > How to Apply
+1. Visit: Any ZX Bank branch in your country
+2. Online: Through ZX Bank Asia Mobile App (https://www.zxbank.asia/app) or NetBanking (https://www.zxbank.asia/netbanking)
+3. Call: 24x7 Customer Care or use AI Assistant “Zia” on the app
+--- [5] Company: ZX Bank | Document: zx bank - business loans | Section: ZX Bank – Business Loans > How to Apply?
+1. Visit: Any ZX Bank branch in your country, or apply online via ZX Bank Asia App (https://www.zxbank.asia).
+2. Eligibility: The following may apply—
+  - Proprietorships, Partnerships, Private/Public Limited Companies, Start-ups, Women Entrepreneurs
+  - Meets bank’s KYC and credit criteria
+3. Documents: Easy digital submission:
+  - Business proof, Financial statements, KYC documents, Project report (if applicable)
+4. Approval & Disbursal: Fast-track approval with door-step service for eligible applicants.
+5. Manage: Track disbursal, EMI, and statements with the ZX Bank Asia app.
+
+======================================================================
+QUESTION q0279: How does ZX Bank's bike loan compare in interest rates to other typical loans?
+EXPECTED PASSAGES:
+  [P1] (file: ZX Bank Bike Loan.md) ## ## Why Choose ZX Bank Bike Loan?
+
+- **Attractive Interest Rates** – Starting from *9.49% p.a.*
+- **Loan Amount** – Up to 100% of on-road bike price
+- **Flexible Repayment Tenure** – 12 to 48 months
+- **Quick Disbursal** – Get your loan sanctioned in as little as 24 hours
+- **Minimal Documentation** – Paperless process via net banking & mobile app
+- **No Hidden Charges** – Transparent processing
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: ZX Bank | Document: zx bank bike loan | Section: ZX Bank Bike Loan > ## Why Choose ZX Bank Bike Loan?
+- Attractive Interest Rates – Starting from 9.49% p.a.
+- Loan Amount – Up to 100% of on-road bike price
+- Flexible Repayment Tenure – 12 to 48 months
+- Quick Disbursal – Get your loan sanctioned in as little as 24 hours
+- Minimal Documentation – Paperless process via net banking & mobile app
+- No Hidden Charges – Transparent processing
+--- [2] Company: ZX Bank | Document: zx bank bike loan | Section: ZX Bank Bike Loan
+Whether it’s your first ride or an upgrade for your commute, ZX Bank Bike Loan makes owning your dream bike simple, fast, and affordable. With competitive rates, easy documentation, and swift approvals, we help you get on the road quicker than ever.
+--- [3] Company: ZX Bank | Document: zx bank bike loan | Section: ZX Bank Bike Loan > ## Key Features
+- Up to ₹2 Lakhs for two-wheelers (including electric bikes)
+- 10-minute e-KYC and instant eligibility check
+- Zero Prepayment Charges after 12 EMIs
+- Special Interest Rate for women applicants and rural borrowers
+--- [4] Company: ZX Bank | Document: personal loan information | Section: ZX Bank Ltd. – Personal Loan Information > Interest Rate
+- Customer Category: Salaried (India, Sri Lanka) | Interest Rate (per annum): 11.75% – 17.99%
+- Customer Category: Self-Employed (India, Sri Lanka) | Interest Rate (per annum): 13.25% – 19.99%
+- Customer Category: Bangladesh, Bhutan, Nepal | Interest Rate (per annum): 13.50% – 21.00%*
+--- [5] Company: ZX Bank | Document: personal loan | Section: ZX Bank Ltd. – Personal Loan Information > Interest Rate
+- Customer Category: Salaried (India, Sri Lanka) | Interest Rate (per annum): 11.75% – 17.99%
+- Customer Category: Self-Employed (India, Sri Lanka) | Interest Rate (per annum): 13.25% – 19.99%
+- Customer Category: Bangladesh, Bhutan, Nepal | Interest Rate (per annum): 13.50% – 21.00%*
+
+======================================================================
+QUESTION q0269: Why does ZX Bank focus on Ludhiana for its branch network?
+EXPECTED PASSAGES:
+  [P1] (file: Network in Ludhiana.md) ZX Bank Ltd. strengthens financial inclusion and ease of banking access in Ludhiana, one of Punjab’s largest commercial hubs, through its well-distributed branch network.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: ZX Bank | Document: network in ludhiana | Section: ZX Bank Branch Network in Ludhiana
+ZX Bank Ltd. strengthens financial inclusion and ease of banking access in Ludhiana, one of Punjab’s largest commercial hubs, through its well-distributed branch network. With 13 strategically located branches, the bank caters to both residential and commercial customers across North, South, East, West, and Central Ludhiana. These branches are equipped to provide comprehensive banking services, supporting retail customers, SMEs, and urban households alike.
+--- [2] Company: ZX Bank | Document: branch network in nepal | Section: ZX Bank Branch Network in Nepal
+ZX Bank has established a robust and customer-focused branch network across Nepal, ensuring that both urban and semi-urban populations have easy access to modern banking services. With a strategic focus on digital onboarding, remittance corridors, and personalized service, ZX Bank’s 20 branches are thoughtfully distributed across key provinces. This broad presence enables efficient banking experiences, remittances, and financial inclusion in all major regions of the country.
+--- [3] Company: ZX Bank | Document: network in ludhiana | Section: ZX Bank Branch Network in Ludhiana > West Ludhiana
+- Branch Address: 72, Aggar Nagar, Main Market, West Ludhiana | IFSC Code: ZXIN0000330 | Contact Number: 0161-4133387
+- Branch Address: SCO 10, Sukhdev Market, Haibowal Kalan | IFSC Code: ZXIN0000331 | Contact Number: 0161-4234568
+- Branch Address: Plot 9, Atam Park, Jagraon Bridge Road | IFSC Code: ZXIN0000332 | Contact Number: 0161-4156511
+--- [4] Company: ZX Bank | Document: network in ludhiana | Section: ZX Bank Branch Network in Ludhiana > East Ludhiana
+- Branch Address: 22, Samrala Chowk, Civil Lines, Old Ludhiana | IFSC Code: ZXIN0000320 | Contact Number: 0161-4285621
+- Branch Address: Shop 6, Sherpur Chowk, Shingaar Cinema Road | IFSC Code: ZXIN0000321 | Contact Number: 0161-4264420
+--- [5] Company: ZX Bank | Document: branch network in delhi | Section: ZX Bank Ltd. – Branch Network in Delhi
+ZX Bank Ltd. is committed to providing seamless and accessible banking services across Delhi, ensuring customer convenience through a robust network of physical branches. Serving the vibrant capital city, ZX Bank branches are strategically distributed across North, South, East, West, and Central Delhi. With a focus on customer-centric operations, each branch delivers the full suite of retail, corporate, and digital banking services, supported by modern infrastructure and a dedicated team.
+
+======================================================================
+QUESTION q0275: What are the eligibility criteria for ZX Bank’s car loan?
+EXPECTED PASSAGES:
+  [P1] (file: ZX Bank Car Loan.md) - **Salaried individuals:** Age 21–60 | Minimum monthly income: ₹20,000 (varies by region)
+- **Self-employed/professionals:** Age 21–65 | Minimum business vintage: 2 years
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: ZX Bank | Document: open a locker | Section: How to Open a Locker at ZX Bank Branch > Step 2: Eligibility Criteria
+- Existing ZX Bank customer: You must have (or open) a savings or current account.
+- KYC Compliance: Ensure your KYC (Know Your Customer) details are updated.
+  - Valid photo ID (Aadhaar/Passport/Driving License)
+  - Address proof
+  - Recent passport-sized photo
+--- [2] Company: ZX Bank | Document: zx bank car loan | Section: ZX Bank Car Loan > Need Help?
+Rates and eligibility criteria are indicative and may vary by region & applicant profile.
+For detailed terms & conditions, visit ZX Bank Car Loan (https://www.zxbank.asia/car-loan).
+--- [3] Company: ZX Bank | Document: zx bank - business loans | Section: ZX Bank – Business Loans > How to Apply?
+1. Visit: Any ZX Bank branch in your country, or apply online via ZX Bank Asia App (https://www.zxbank.asia).
+2. Eligibility: The following may apply—
+  - Proprietorships, Partnerships, Private/Public Limited Companies, Start-ups, Women Entrepreneurs
+  - Meets bank’s KYC and credit criteria
+3. Documents: Easy digital submission:
+  - Business proof, Financial statements, KYC documents, Project report (if applicable)
+4. Approval & Disbursal: Fast-track approval with door-step service for eligible applicants.
+5. Manage: Track disbursal, EMI, and statements with the ZX Bank Asia app.
+--- [4] Company: ZX Bank | Document: zx bank car loan | Section: ZX Bank Car Loan > How to Apply > Online (Recommended)
+1. Download the ZX Bank Asia App (https://www.zxbank.asia/app) or log in to ZX NetBanking (https://www.zxbank.asia/netbanking)
+2. Go to “Loans” → “Car Loan”
+3. Fill the application with your personal and vehicle details
+4. Upload documents using e-KYC (Aadhaar/Passport), salary slips, etc.
+5. Check instant eligibility and available offers
+6. Submit application for quick processing and approval updates
+--- [5] Company: ZX Bank | Document: zx bank car loan | Section: ZX Bank Car Loan > Features & Benefits
+- Loan Amount: Up to ₹80 lakhs (India); equivalent amounts in other regions
+- Tenure: 12 to 84 months
+- Attractive Interest Rates: Starting from 8.25% p.a.*
+- Quick Disbursal: Get funds within 48 hours of approval
+- Flexible Repayment: EMI options tailored to your budget
+- All Vehicle Types: New & pre-owned cars, electric vehicles eligible
+- No Hidden Charges: Transparent processing fees and foreclosure terms
+- Pre-approved Offers: For select ZX Bank customers
+
+======================================================================
+QUESTION q0280: Does ZX Bank Bike Loan have any prepayment charges?
+EXPECTED PASSAGES:
+  [P1] (file: ZX Bank Bike Loan.md) ## ## Key Features
+
+- **Zero Prepayment Charges** after 12 EMIs
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: ZX Bank | Document: zx bank bike loan | Section: ZX Bank Bike Loan > ## Key Features
+- Up to ₹2 Lakhs for two-wheelers (including electric bikes)
+- 10-minute e-KYC and instant eligibility check
+- Zero Prepayment Charges after 12 EMIs
+- Special Interest Rate for women applicants and rural borrowers
+--- [2] Company: ZX Bank | Document: zx bank bike loan | Section: ZX Bank Bike Loan > ## Why Choose ZX Bank Bike Loan?
+- Attractive Interest Rates – Starting from 9.49% p.a.
+- Loan Amount – Up to 100% of on-road bike price
+- Flexible Repayment Tenure – 12 to 48 months
+- Quick Disbursal – Get your loan sanctioned in as little as 24 hours
+- Minimal Documentation – Paperless process via net banking & mobile app
+- No Hidden Charges – Transparent processing
+--- [3] Company: ZX Bank | Document: zx bank house loan | Section: ZX Bank House Loan > Why Choose ZX Bank House Loan?
+- Attractive Interest Rates: Competitive rates to keep your EMIs low
+- Flexible Repayment Tenure: Up to 30 years for maximum comfort
+- Quick Approvals: Minimal documentation and fast processing
+- Loan Amount: Up to 90% of property cost (subject to conditions)
+- Zero Prepayment Charges: Part-pay or foreclose anytime
+--- [4] Company: ZX Bank | Document: zx bank agriculture loan | Section: ZX Bank Agriculture Loan > Key Features
+- Flexible Loan Amounts: From ₹25,000 up to ₹50 lakhs (or local equivalent)
+- Attractive Interest Rates: Competitive and affordable for farmers
+- Flexible Repayment: Seasonal EMI or bullet repayment options
+- Quick Disbursement: Fast-tracked application & approval process
+- No Prepayment Penalty: Repay early at no additional cost
+- Collateral Options: Available as secured or partially secured loans
+- Special Women Farmer Schemes: Extra 1% interest rate discount for women-led agri ventures
+--- [5] Company: ZX Bank | Document: agriculture loan | Section: ZX Bank Agriculture Loan > Key Features
+- Flexible Loan Amounts: From ₹25,000 up to ₹50 lakhs (or local equivalent)
+- Attractive Interest Rates: Competitive and affordable for farmers
+- Flexible Repayment: Seasonal EMI or bullet repayment options
+- Quick Disbursement: Fast-tracked application & approval process
+- No Prepayment Penalty: Repay early at no additional cost
+- Collateral Options: Available as secured or partially secured loans
+- Special Women Farmer Schemes: Extra 1% interest rate discount for women-led agri ventures
+
+======================================================================
+QUESTION q0276: What documents are required to apply for a car loan at ZX Bank?
+EXPECTED PASSAGES:
+  [P1] (file: ZX Bank Car Loan.md) - **KYC Documents:** Aadhaar/Passport/Driving License, PAN, photograph
+- **Income Proof:** Salary slips/ITR/Bank statements (Past 6 months)
+- **Employment/Business Proof:** Offer letter/Business registration
+- **Vehicle Quotation/Invoice**
+  [P2] (file: ZX Bank Car Loan.md) _All documents can be uploaded digitally via the ZX Bank Asia app/NetBanking_
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: ZX Bank | Document: zx bank car loan | Section: ZX Bank Car Loan > How to Apply > Online (Recommended)
+1. Download the ZX Bank Asia App (https://www.zxbank.asia/app) or log in to ZX NetBanking (https://www.zxbank.asia/netbanking)
+2. Go to “Loans” → “Car Loan”
+3. Fill the application with your personal and vehicle details
+4. Upload documents using e-KYC (Aadhaar/Passport), salary slips, etc.
+5. Check instant eligibility and available offers
+6. Submit application for quick processing and approval updates
+--- [2] Company: ZX Bank | Document: personal loan information | Section: ZX Bank Ltd. – Personal Loan Information > Documentation Required
+For Salaried Individuals:
+- Completed Personal Loan Application Form
+- Photo Identity Proof (Aadhaar Card, Passport, Voter ID, etc.)
+- Address Proof (Utility bill, Passport, Aadhar, etc.)
+- Latest 3 months’ Salary Slips
+- Last 6 months’ Bank Statements
+- 1 Passport-size Photograph
+- PAN Card (for Indian applicants)
+--- [3] Company: ZX Bank | Document: personal loan | Section: ZX Bank Ltd. – Personal Loan Information > Documentation Required
+For Salaried Individuals:
+- Completed Personal Loan Application Form
+- Photo Identity Proof (Aadhaar Card, Passport, Voter ID, etc.)
+- Address Proof (Utility bill, Passport, Aadhar, etc.)
+- Latest 3 months’ Salary Slips
+- Last 6 months’ Bank Statements
+- 1 Passport-size Photograph
+- PAN Card (for Indian applicants)
+--- [4] Company: ZX Bank | Document: zx bank car loan | Section: ZX Bank Car Loan > Documentation Required
+All documents can be uploaded digitally via the ZX Bank Asia app/NetBanking
+--- [5] Company: ZX Bank | Document: zx bank car loan | Section: ZX Bank Car Loan > How to Apply > Offline / Branch
+1. Visit your nearest ZX Bank Branch (https://www.zxbank.asia/branches)
+2. Meet a relationship manager for personalized assistance
+3. Submit completed car loan application and documents
+
+======================================================================
+QUESTION q0261: How can one apply for the ZX Bank Agriculture Loan online?
+EXPECTED PASSAGES:
+  [P1] (file: Agriculture Loan.md) 1. Download the ZX Bank Asia Mobile App (Android / iOS)
+2. Login/Register with mobile number and e-KYC
+3. Go to Loans > Agriculture Loan
+4. Fill out the application form & upload documents
+5. Track your application status in real-time
+6. Use the “Zia” AI assistant for help
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: ZX Bank | Document: zx bank agriculture loan | Section: ZX Bank Agriculture Loan > How to Apply? > 1. Online Application (Recommended)
+- Download the ZX Bank Asia Mobile App (Android / iOS)
+- Login/Register with mobile number and e-KYC
+- Go to Loans > Agriculture Loan
+- Fill out the application form & upload documents
+- Track your application status in real-time
+- Use the “Zia” AI assistant for help
+--- [2] Company: ZX Bank | Document: agriculture loan | Section: ZX Bank Agriculture Loan > How to Apply? > 1. Online Application (Recommended)
+- Download the ZX Bank Asia Mobile App (Android / iOS)
+- Login/Register with mobile number and e-KYC
+- Go to Loans > Agriculture Loan
+- Fill out the application form & upload documents
+- Track your application status in real-time
+- Use the “Zia” AI assistant for help
+--- [3] Company: ZX Bank | Document: zx bank agriculture loan | Section: ZX Bank Agriculture Loan > How to Apply? > 2. Visit a Branch or Digital Kiosk
+- Visit your nearest ZX Bank branch or digital banking kiosk
+- Collect & fill the Agriculture Loan Application form
+- Submit required documents for verification
+- Get assistance from dedicated Agri-Loan officers
+--- [4] Company: ZX Bank | Document: agriculture loan | Section: ZX Bank Agriculture Loan > How to Apply? > 2. Visit a Branch or Digital Kiosk
+- Visit your nearest ZX Bank branch or digital banking kiosk
+- Collect & fill the Agriculture Loan Application form
+- Submit required documents for verification
+- Get assistance from dedicated Agri-Loan officers
+--- [5] Company: ZX Bank | Document: zx bank - business loans | Section: ZX Bank – Business Loans > How to Apply?
+1. Visit: Any ZX Bank branch in your country, or apply online via ZX Bank Asia App (https://www.zxbank.asia).
+2. Eligibility: The following may apply—
+  - Proprietorships, Partnerships, Private/Public Limited Companies, Start-ups, Women Entrepreneurs
+  - Meets bank’s KYC and credit criteria
+3. Documents: Easy digital submission:
+  - Business proof, Financial statements, KYC documents, Project report (if applicable)
+4. Approval & Disbursal: Fast-track approval with door-step service for eligible applicants.
+5. Manage: Track disbursal, EMI, and statements with the ZX Bank Asia app.
+
+======================================================================
+QUESTION q0263: Can individual farmers apply for the ZX Bank Agriculture Loan?
+EXPECTED PASSAGES:
+  [P1] (file: Agriculture Loan.md) Yes, individual farmers can apply for the ZX Bank Agriculture Loan. Other eligible applicants include joint landholders, Self Help Groups (SHGs), and agribusinesses and cooperatives.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: ZX Bank | Document: agriculture loan | Section: ZX Bank Agriculture Loan > Who Can Apply?
+- Individual farmers
+- Joint landholders
+- Self Help Groups (SHGs)
+- Agribusinesses and cooperatives
+--- [2] Company: ZX Bank | Document: zx bank agriculture loan | Section: ZX Bank Agriculture Loan > Who Can Apply?
+- Individual farmers
+- Joint landholders
+- Self Help Groups (SHGs)
+- Agribusinesses and cooperatives
+--- [3] Company: ZX Bank | Document: agriculture loan | Section: ZX Bank Agriculture Loan
+ZX Bank offers specialized Agriculture Loans to empower farmers and agribusinesses across South Asia. Designed to support crop production, equipment purchase, irrigation solutions, dairy, and allied activities, our Agriculture Loan aims to fuel rural prosperity with flexible terms and low interest rates.
+--- [4] Company: ZX Bank | Document: zx bank agriculture loan | Section: ZX Bank Agriculture Loan
+ZX Bank offers specialized Agriculture Loans to empower farmers and agribusinesses across South Asia. Designed to support crop production, equipment purchase, irrigation solutions, dairy, and allied activities, our Agriculture Loan aims to fuel rural prosperity with flexible terms and low interest rates.
+--- [5] Company: ZX Bank | Document: zx bank agriculture loan | Section: ZX Bank Agriculture Loan > Key Features
+- Flexible Loan Amounts: From ₹25,000 up to ₹50 lakhs (or local equivalent)
+- Attractive Interest Rates: Competitive and affordable for farmers
+- Flexible Repayment: Seasonal EMI or bullet repayment options
+- Quick Disbursement: Fast-tracked application & approval process
+- No Prepayment Penalty: Repay early at no additional cost
+- Collateral Options: Available as secured or partially secured loans
+- Special Women Farmer Schemes: Extra 1% interest rate discount for women-led agri ventures

@@ -1,0 +1,670 @@
+JUDGE BATCH 17: 22 questions
+
+QUESTION q0325: How does PHIL 101 differ from PHIL 120 in content?
+EXPECTED PASSAGES:
+  [P1] (file: dept_of_Philosophy_catalog.md) PHIL 101: Introduction to Philosophy is a broad introduction to central questions in philosophy, including reality, knowledge, morality, and free will. It includes readings from classical and contemporary philosophers.
+  [P2] (file: dept_of_Philosophy_catalog.md) PHIL 120: Introduction to Logic covers the fundamentals of formal reasoning and logical argument, including categorical and propositional logic, logical fallacies, and evaluating arguments in philosophical and real-world contexts.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Cendara University | Document: dept_of_philosophy_catalog | Section: Cendara University > Summary Table
+- Course: PHIL 101 | Title: Introduction to Philosophy | Credits: 3 | Prerequisites: None
+- Course: PHIL 120 | Title: Introduction to Logic | Credits: 3 | Prerequisites: None
+- Course: PHIL 201 | Title: Ancient Greek Philosophy | Credits: 4 | Prerequisites: PHIL 101 or consent of instructor
+- Course: PHIL 210 | Title: Introduction to Ethics | Credits: 3 | Prerequisites: None
+- Course: PHIL 218 | Title: Philosophy of Mind | Credits: 3 | Prerequisites: PHIL 101 or sophomore standing
+- Course: PHIL 247 | Title: Epistemology | Credits: 3 | Prerequisites: PHIL 101
+- Course: PHIL 260 | Title: Philosophy of Science | Credits: 3 | Prerequisites: PHIL 101 or one science course
+- Course: PHIL 302 | Title: Modern Philosophy | Credits: 4 | Prerequisites: PHIL 201
+- Course: PHIL 325 | Title: Ethics of Technology | Credits: 3 | Prerequisites: PHIL 210 or junior standing
+- Course: PHIL 341 | Title: Existentialism | Credits: 3 | Prerequisites: PHIL 101
+- Course: PHIL 370 | Title: Asian Philosophies | Credits: 3 | Prerequisites: PHIL 101 or consent of instructor
+- Course: PHIL 385 | Title: Political Philosophy | Credits: 3 | Prerequisites: PHIL 101 and PHIL 201
+- Course: PHIL 400 | Title: Senior Seminar | Credits: 3 | Prerequisites: Senior standing in Philosophy major
+- Course: PHIL 410 | Title: Advanced Topics in | Credits: 3 | Prerequisites: PHIL 210 and junior
+- Course: PHIL 445 | Title: Contemporary Ethics Graduate Proseminar in | Credits: 3 | Prerequisites: standing Admission to M.A. or
+- Course: PHIL 503 | Title: Philosophy Seminar in Analytic | Credits: 3 | Prerequisites: permission Graduate standing or
+- Course: PHIL 514 | Title: Philosophy Seminar in Phenomenology and Hermeneutics | Credits: 3 | Prerequisites: consent of instructor Graduate standing
+- Course: PHIL 560 | Title: Research in Philosophy | Credits: 3–6 | Prerequisites: Graduate standing and department approval
+--- [2] Company: Cendara University | Document: dept_of_public_health | Section: Cendara University > B.Sc. in Public Health > Core Required Courses
+PH 120 – Health Policy and Management Credits: 4 Prerequisites: PH 101 Description: Analysis of policy-making processes, organizational structure of healthcare systems, and principles of management in public health settings. Students will evaluate the effectiveness of local, national, and global health policies.
+--- [3] Company: Cendara University | Document: dept_of_philosophy_catalog | Section: Cendara University > Course Listings > PHIL 120: Introduction to Logic
+- Credits: 3
+- Prerequisites: None
+- Description: Covers the fundamentals of formal reasoning and logical argument. Topics include categorical and propositional logic, logical fallacies, and techniques for evaluating arguments in philosophical and real-world contexts.
+--- [4] Company: Cendara University | Document: dept_of_philosophy_catalog | Section: Cendara University > Course Listings > PHIL 247: Epistemology
+- Credits: 3
+- Prerequisites: PHIL 101
+- Description: An examination of the theory of knowledge, focusing on justification, skepticism, the sources of belief, and the definition of knowledge. Classical and contemporary readings are assigned.
+--- [5] Company: Cendara University | Document: dept_of_philosophy_catalog | Section: Cendara University > Course Listings > PHIL 370: Asian Philosophies
+- Credits: 3
+- Prerequisites: PHIL 101 or consent of instructor
+- Description: A survey of major philosophical traditions in India, China, and Japan. Examines texts from the Upanishads, Confucius, Laozi, Nagarjuna, Dogen, and others, emphasizing cross-cultural philosophical exchange.
+
+======================================================================
+QUESTION q0320: How many branches does ZX Bank have in Bhopal?
+EXPECTED PASSAGES:
+  [P1] (file: Branch Network in Bhopal.md) ZX Bank Ltd. maintains a strong presence in Bhopal... With a carefully distributed network of eight branches...
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: ZX Bank | Document: branch network in bhopal | Section: ZX Bank Branch Network in Bhopal
+ZX Bank Ltd. maintains a strong presence in Bhopal, ensuring convenient access to its services for customers across the city’s diverse neighbourhoods. With a carefully distributed network of eight branches throughout North, South, East, West, and Central Bhopal, customers benefit from seamless banking facilities
+--- [2] Company: ZX Bank | Document: network in mumbai | Section: ZX Bank Branch Network in Mumbai
+Mumbai, as a financial powerhouse of India, is central to ZX Bank’s operations and service delivery. To ensure citywide coverage and facilitate ease of banking, ZX Bank has established a robust presence across all major regions—South, North, East, West, and Central Mumbai. With a network of 34 well-placed branches, customers can access retail, corporate, and digital banking services seamlessly from any part of the metropolis. Each branch is equipped with advanced infrastructure and knowledgeable staff, underlining ZX Bank’s commitment to accessibility, convenience, and quality banking for all Mumbaikars.
+--- [3] Company: ZX Bank | Document: network in mumbai | Section: ZX Bank Branch Network in Mumbai > Central Mumbai Branches
+- Branch Address: 65, Dr Ambedkar Road, Parel, Mumbai | IFSC Code: ZXIN0000501 | Contact Number: 022-24127700
+- Branch Address: 400012 | IFSC Code:  | Contact Number: 
+- Branch Address: Phoenix Mall, Lower Parel, Mumbai 400013 | IFSC Code: ZXIN0000502 | Contact Number: 022-24905566
+- Branch Address: 88, LBS Marg, Kurla (West), Mumbai | IFSC Code: ZXIN0000503 | Contact Number: 022-26519990
+- Branch Address: 400070 Dadar TT Circle, Dadar (East), Mumbai | IFSC Code: ZXIN0000504 | Contact Number: 022-24155322
+- Branch Address: 400014 | IFSC Code:  | Contact Number: 
+- Branch Address: 18, Lalbaug Market, Mumbai 400033 | IFSC Code: ZXIN0000505 | Contact Number: 022-24715586
+- Branch Address: Sion East, Sion Circle, Mumbai 400022 | IFSC Code: ZXIN0000506 | Contact Number: 022-24035511
+- Branch Address: Matunga (East), Road No 2, Mumbai 400019 | IFSC Code: ZXIN0000507 | Contact Number: 022-24088909
+- Branch Address: Prabhadevi Road, Prabhadevi, Mumbai | IFSC Code: ZXIN0000508 | Contact Number: 022-24214455
+- Branch Address: 400025 | IFSC Code:  | Contact Number: 
+Total Branches Listed: 34 across Mumbai.
+--- [4] Company: ZX Bank | Document: bangladesh branch network | Section: ZX Bank Bangladesh Branch Network
+ZX Bank maintains a robust presence in Bangladesh, facilitating financial inclusion and growth through a network of strategically located branches. With a total of 18 branches distributed across major regions—Dhaka, Chittagong, Khulna, Rajshahi, and Sylhet—the bank ensures accessible banking services for individuals and businesses alike. Each branch offers comprehensive banking facilities, from retail and corporate banking to digital onboarding and remittance support.
+--- [5] Company: ZX Bank | Document: branch network in nepal | Section: ZX Bank Branch Network in Nepal
+ZX Bank has established a robust and customer-focused branch network across Nepal, ensuring that both urban and semi-urban populations have easy access to modern banking services. With a strategic focus on digital onboarding, remittance corridors, and personalized service, ZX Bank’s 20 branches are thoughtfully distributed across key provinces. This broad presence enables efficient banking experiences, remittances, and financial inclusion in all major regions of the country.
+
+======================================================================
+QUESTION q0331: Why does Cendara University encourage participation in regional alumni chapters?
+EXPECTED PASSAGES:
+  [P1] (file: alumni_directory.md) Cendara University encourages participation in regional alumni chapters to foster community and network building among graduates. These chapters, such as the Cendara Bay Area Club, Cendara London Society, and the Southeast Asia Alumni Network, offer events like mixers, seminars, and leadership summits that provide valuable opportunities for professional development and social engagement.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Cendara University | Document: alumni_directory | Section: Cendara University Alumni Directory > Alumni Networking Resources > Regional Alumni Chapters
+- Cendara Bay Area Club: Quarterly mixers and tech seminars in San Francisco
+- Cendara London Society: Cultural evenings and guest speaker panels
+- Southeast Asia Alumni Network: Annual leadership summit in Kuala Lumpur
+--- [2] Company: Cendara University | Document: employee_handbook | Section: Cendara University Employee Handbook > Company Culture > 5.4 Community Engagement
+- Employee Volunteer Day each spring, supporting local nonprofits.
+- Encouragement of staff participation in community lectures, outreach, and K-12 mentoring programs.
+- Cendara’s annual Open Campus Festival invites neighbors, alumni, and civic partners to campus.
+--- [3] Company: Cendara University | Document: alumni_directory | Section: Cendara University Alumni Directory > Alumni Networking Resources
+Cendara University fosters lifelong connections through a variety of exclusive resources available to alumni and current students:
+--- [4] Company: Cendara University | Document: diversity_and_inclusion | Section: Cendara University Diversity and Inclusion Statement > Commitment to Equity
+From its inception, Cendara University has viewed diversity as integral to academic excellence and institutional vitality. The adoption of the Inclusivity Pact in 1985 solidified our role as a leader among regional universities in fostering equity. The Pact mandates ongoing evaluation and action in the following areas:
+- Equitable recruitment, retention, and advancement of students, faculty, and staff from underrepresented groups.
+- Active identification and removal of institutional barriers.
+- Comprehensive support systems to enable personal and academic achievement for all.
+- Transparent and inclusive policy development that reflects a range of perspectives.
+--- [5] Company: Cendara University | Document: alumni_directory | Section: Cendara University Alumni Directory > Connecting Current Students with Alumni
+Students are encouraged to:
+- Register for Alumni Mentors: Sign up at mentoring.cendara.edu
+- Attend Networking Nights: Scheduled monthly in the Student Union Ballroom
+- Access the Online Directory: Contact alumni for informational interviews and internship opportunities
+
+======================================================================
+QUESTION q0339: What is the history of Cendara University's commitment to diversity and inclusion?
+EXPECTED PASSAGES:
+  [P1] (file: diversity_and_inclusion.md) Cendara University is steadfast in its dedication to nurturing an academic community where equity, access, and belonging are woven into the fabric of campus life. From its inception, Cendara University has viewed diversity as integral to academic excellence and institutional vitality.
+  [P2] (file: diversity_and_inclusion.md) The adoption of the *Inclusivity Pact* in 1985 solidified their role as a leader among regional universities in fostering equity. The Pact mandates ongoing evaluation and action in areas such as equitable recruitment, retention, and advancement of underrepresented groups.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Cendara University | Document: diversity_and_inclusion | Section: Cendara University Diversity and Inclusion Statement > Commitment to Equity
+From its inception, Cendara University has viewed diversity as integral to academic excellence and institutional vitality. The adoption of the Inclusivity Pact in 1985 solidified our role as a leader among regional universities in fostering equity. The Pact mandates ongoing evaluation and action in the following areas:
+- Equitable recruitment, retention, and advancement of students, faculty, and staff from underrepresented groups.
+- Active identification and removal of institutional barriers.
+- Comprehensive support systems to enable personal and academic achievement for all.
+- Transparent and inclusive policy development that reflects a range of perspectives.
+--- [2] Company: Cendara University | Document: diversity_and_inclusion | Section: Cendara University Diversity and Inclusion Statement > Commitment to Equity
+Cendara University is steadfast in its dedication to nurturing an academic community where equity, access, and belonging are woven into the fabric of campus life. Our commitment goes beyond compliance; it is an enduring pledge to champion fairness, confront barriers to opportunity, and assure that every community member is empowered to thrive.
+--- [3] Company: Cendara University | Document: student_handbook | Section: Cendara University Student Handbook > Diversity & Inclusion
+Cendara University is committed to building a welcoming and equitable community. The Office of Diversity, Equity, & Inclusion (ODEI) leads campus-wide efforts in:
+- Bias incident reporting and response
+- Support for affinity groups (LGBTQ+, cultural groups, firstgeneration students)
+- Workshops on cultural competence and allyship
+- Scholarships and mentoring for underrepresented students
+--- [4] Company: Cendara University | Document: diversity_and_inclusion | Section: Cendara University Diversity and Inclusion Statement > Message from the President
+“At Cendara University, diversity and inclusion are not supplementary—
+they are central to our mission. We celebrate the vibrancy that difference brings and hold ourselves accountable for creating the conditions in which every student, faculty member, and staff colleague may flourish. Our progress is ongoing, and our commitment, unwavering.” — President Marisol Ortega
+--- [5] Company: Cendara University | Document: diversity_and_inclusion | Section: Cendara University Diversity and Inclusion Statement > Inclusive Campus Culture Initiatives
+Cendara University believes that true inclusion is a collective endeavor requiring intention, creativity, and accountability. Our comprehensive strategy includes:
+
+======================================================================
+QUESTION q0321: Does ZX Bank have a branch in South Bhopal?
+EXPECTED PASSAGES:
+  [P1] (file: Branch Network in Bhopal.md) South Bhopal
+
+| Branch Address | IFSC Code | Contact Number |
+|-----------------------------------------------------|----------------|-------------------|
+| 25/1 Malviya Nagar, Nehru Nagar, Bhopal | ZXIN0001203 | 0755-2872555 |
+| Shop 3, Fortune Plaza, Kolar Road, South Bhopal | ZXIN0001204 | 0755-2891820 |
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: ZX Bank | Document: branch network in bhopal | Section: ZX Bank Branch Network in Bhopal > South Bhopal
+- Branch Address: 25/1 Malviya Nagar, Nehru Nagar, Bhopal | IFSC Code: ZXIN0001203 | Contact Number: 0755-2872555
+- Branch Address: Shop 3, Fortune Plaza, Kolar Road, South | IFSC Code: ZXIN0001204 | Contact Number: 0755-2891820
+- Branch Address: Bhopal | IFSC Code:  | Contact Number: 
+--- [2] Company: ZX Bank | Document: branch network in bhopal | Section: ZX Bank Branch Network in Bhopal
+ZX Bank Ltd. maintains a strong presence in Bhopal, ensuring convenient access to its services for customers across the city’s diverse neighbourhoods. With a carefully distributed network of eight branches throughout North, South, East, West, and Central Bhopal, customers benefit from seamless banking facilities
+--- [3] Company: ZX Bank | Document: branch network in bhopal | Section: ZX Bank Branch Network in Bhopal > Central Bhopal
+- Branch Address: Ground Floor, MX Tower, T.T. Nagar, | IFSC Code: ZXIN0001207 | Contact Number: 0755-2447722
+- Branch Address: Bhopal | IFSC Code:  | Contact Number: 
+- Branch Address: 201, New Market, Link Road No. 1, Bhopal | IFSC Code: ZXIN0001208 | Contact Number: 0755-2555110
+--- [4] Company: ZX Bank | Document: branch network in bhopal | Section: ZX Bank Branch Network in Bhopal > West Bhopal
+- Branch Address: 102, Shyamla Hills Main Road, Bhopal | IFSC Code: ZXIN0001206 | Contact Number: 0755-2761070
+--- [5] Company: ZX Bank | Document: branch network in bhopal | Section: ZX Bank Branch Network in Bhopal
+in both residential and commercial hubs. Each branch is equipped to offer comprehensive retail, corporate, and digital banking solutions tailored to local needs.
+
+======================================================================
+QUESTION q0322: How can I contact the ZX Bank branch in West Bhopal?
+EXPECTED PASSAGES:
+  [P1] (file: Branch Network in Bhopal.md) West Bhopal
+
+| Branch Address | IFSC Code | Contact Number |
+|-------------------------------------------------|----------------|-------------------|
+| 102, Shyamla Hills Main Road, Bhopal | ZXIN0001206 | 0755-2761070 |
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: ZX Bank | Document: branch network in bhopal | Section: ZX Bank Branch Network in Bhopal > West Bhopal
+- Branch Address: 102, Shyamla Hills Main Road, Bhopal | IFSC Code: ZXIN0001206 | Contact Number: 0755-2761070
+--- [2] Company: ZX Bank | Document: branch network in bhopal | Section: ZX Bank Branch Network in Bhopal > Central Bhopal
+- Branch Address: Ground Floor, MX Tower, T.T. Nagar, | IFSC Code: ZXIN0001207 | Contact Number: 0755-2447722
+- Branch Address: Bhopal | IFSC Code:  | Contact Number: 
+- Branch Address: 201, New Market, Link Road No. 1, Bhopal | IFSC Code: ZXIN0001208 | Contact Number: 0755-2555110
+--- [3] Company: ZX Bank | Document: branch network in bhopal | Section: ZX Bank Branch Network in Bhopal > South Bhopal
+- Branch Address: 25/1 Malviya Nagar, Nehru Nagar, Bhopal | IFSC Code: ZXIN0001203 | Contact Number: 0755-2872555
+- Branch Address: Shop 3, Fortune Plaza, Kolar Road, South | IFSC Code: ZXIN0001204 | Contact Number: 0755-2891820
+- Branch Address: Bhopal | IFSC Code:  | Contact Number: 
+--- [4] Company: ZX Bank | Document: branch network in bhopal | Section: ZX Bank Branch Network in Bhopal
+ZX Bank Ltd. maintains a strong presence in Bhopal, ensuring convenient access to its services for customers across the city’s diverse neighbourhoods. With a carefully distributed network of eight branches throughout North, South, East, West, and Central Bhopal, customers benefit from seamless banking facilities
+--- [5] Company: ZX Bank | Document: network in mumbai | Section: ZX Bank Branch Network in Mumbai > West Mumbai Branches
+- Branch Address: 101, Juhu Tara Road, Santacruz (West), | IFSC Code: ZXIN0000401 | Contact Number: 022-26605510
+- Branch Address: Mumbai 400049 501, SV Road, Andheri (West), Mumbai | IFSC Code: ZXIN0000402 | Contact Number: 022-26773355
+- Branch Address: 400058 Carter Road, Bandra (West), Mumbai | IFSC Code: ZXIN0000403 | Contact Number: 022-26487577
+- Branch Address: 400050 Lokhandwala Complex, Andheri (West), | IFSC Code: ZXIN0000404 | Contact Number: 022-26361188
+- Branch Address: Mumbai 400053 Oshiwara, Jogeshwari (West), Mumbai | IFSC Code: ZXIN0000405 | Contact Number: 022-28756612
+- Branch Address: 400102 | IFSC Code:  | Contact Number: 
+- Branch Address: Yari Road, Versova, Andheri (West), | IFSC Code: ZXIN0000406 | Contact Number: 022-26338891
+- Branch Address: Mumbai 400061 S.V. Patel Nagar, Kandivali (West), | IFSC Code: ZXIN0000407 | Contact Number: 022-28093971
+- Branch Address: Mumbai 400067 | IFSC Code:  | Contact Number: 
+
+======================================================================
+QUESTION q0336: Why is the GreenTech Building significant for Cendara University's sustainability efforts?
+EXPECTED PASSAGES:
+  [P1] (file: campus_overview.md) In 2023, the completion of the GreenTech Building, which achieved LEED Platinum certification, demonstrated Cendara University’s commitment to environmental sustainability. It houses Environmental Sustainability Programs and reflects the university's priority on sustainable practices and infrastructure.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Cendara University | Document: campus_overview | Section: Cendara University Campus Overview > Recent and Planned Improvements
+- 2023: Completion of the GreenTech Building (LEED Platinum, houses Environmental Sustainability Programs)
+- 2024: Expansion of outdoor Wi-Fi coverage and replacement of all campus lighting with LED fixtures
+- 2025: Planned construction of the Dr. Maya Singh Health and Wellness Center (mental health, counseling, medical clinic)
+--- [2] Company: Cendara University | Document: campus_overview | Section: Cendara University Campus Overview > Recent and Planned Improvements
+Cendara University’s campus infrastructure supports a thriving academic and extracurricular community, prioritizing both technological advancement and sustainability in all future developments.
+--- [3] Company: Cendara University | Document: awards_and_recognition | Section: Cendara University > Awards and Recognition > 2023–2024 University Honors
+Staff Service Recognition Recipient: Mr. James O. Felix Department: Facilities & Operations Years of Service: 25 Presented on: December 10, 2023 Citation: Mr. Felix’s long-standing dedication has been vital to campus safety and sustainability initiatives. His efforts have contributed to Cendara attaining a regional Green Campus certification.
+--- [4] Company: Cendara University | Document: cocurricular_acitivities | Section: Cendara University Co-Curricular and Extra-Curricular Activities > Student Clubs and Organizations > 4. Environmental Action Network
+- President: Daniel Okoye (daniel.okoye@cendara.edu)
+- Faculty Advisor: Dr. Mira Antoun
+- Founded: 2010
+- Description: Students collaborate to promote sustainability, organize campus clean-ups, and educate peers about environmental issues. The group partners with local non-profits for tree planting and river restoration.
+- Ongoing Initiative: “Green Cendara” campus composting project.
+--- [5] Company: Cendara University | Document: accreditation_status | Section: Cendara University Accreditation Status > 1. Regional Accreditation > Evaluation Comments (2022 Report)
+- “Cendara University demonstrates sustained excellence in academic rigor, faculty qualifications, and student-centered support. The Commission commends the university’s commitment to continuous improvement and community engagement.”
+
+======================================================================
+QUESTION q0338: Does Cendara University offer facilities for varsity sports?
+EXPECTED PASSAGES:
+  [P1] (file: campus_overview.md) Yes, Cendara University offers facilities for varsity sports, including Pinecrest Stadium with a seating capacity of 4,200, primarily used for soccer and track and field, and the Varsity Sports Hall, which includes locker rooms, training suites, and offices for 11 varsity teams.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Cendara University | Document: sports_programs | Section: Cendara University Sports Overview
+Cendara University is proud to offer a vibrant sports program that encourages student engagement, teamwork, and excellence both on and off the field. Our university hosts a wide range of competitive varsity teams, popular intramural leagues, and accessible recreational opportunities for the entire campus community.
+--- [2] Company: Cendara University | Document: student_handbook | Section: Cendara University Student Handbook > Campus Life > Athletics & Recreation
+- Varsity Teams: Falcons (Basketball, Soccer, Volleyball, Track & Field)
+- Intramural Sports: Flag Football, Ultimate Frisbee, Table Tennis, Badminton
+- Fitness Classes: Yoga, Zumba, HIIT, Aqua Aerobics offered at Cendara Athletics Pavilion.
+- Outdoor Trails: 3 miles of walking and jogging paths through Cendara Arboretum.
+--- [3] Company: Cendara University | Document: campus_overview | Section: Cendara University Campus Overview > Physical Description of Facilities > Athletics
+- Pinecrest Stadium Seating: 4,200 Primary Uses: Soccer, track and field
+- Varsity Sports Hall Facilities: Locker rooms, training suites, and offices for 11 varsity teams
+--- [4] Company: Cendara University | Document: infrastructure | Section: Cendara University Infrastructure Overview > 2. Sports Facilities > a. Hawkcrest Athletic Complex
+- Location: West Field, adjacent to Residence Halls
+- Key Features:
+  - Multi-sport stadium (capacity: 3,600)
+  - 8-lane outdoor running track
+  - Two FIBA-regulation basketball courts
+  - Four all-weather tennis courts
+  - Eight-lane bowling green
+  - Field house with locker rooms and team meeting areas
+- Home Teams:
+  - Cendara Hawks (Men’s & Women’s Soccer)
+  - Cendara Track Club
+- Programs Offered:
+  - Intercollegiate and Intramural Leagues (Soccer, Tennis, Basketball)
+  - Staff & Faculty Sports Evenings (monthly)
+  - Youth Sports Camps (summer)
+- Operating Hours: 6am–10pm daily
+--- [5] Company: Cendara University | Document: sports_programs | Section: Cendara University Sports Overview > Intramural Sports
+Cendara University offers an active intramural program, providing friendly, oncampus competition for students, faculty, and staff of all skill levels.
+
+======================================================================
+QUESTION q0337: How can students utilize the resources at Samuelson Library?
+EXPECTED PASSAGES:
+  [P1] (file: campus_overview.md) Students at Cendara University can utilize the Samuelson Library's extensive resources, including three floors of print collections and digital media rooms, 200 personal study carrels, and 24 group study rooms. The library also features a makerspace with 3D printers and VR suites, as well as a café and quiet reading atrium.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Cendara University | Document: campus_overview | Section: Cendara University Campus Overview > Physical Description of Facilities > Libraries
+- Samuelson Library Size: 150,000 volumes, 23,000 sq. ft. Facilities:
+  - Three floors of print collections & digital media rooms
+  - 200 personal study carrels and 24 group study rooms
+  - Makerspace (3D printers, VR suites)
+  - Café and quiet reading atrium
+--- [2] Company: Cendara University | Document: campus_overview | Section: Cendara University Campus Overview > Grounds and Outdoor Spaces
+- Cendara Arboretum (20 acres): Managed collection of native and exotic plants, walking trails, and an outdoor classroom amphitheater.
+- East Lake: Man-made, 3-acre lake with surrounding picnic and study areas.
+- Reflection Garden: Dedicated quiet zone adjacent to Samuelson Library, used for meditation and outdoor study.
+- Bike & Pedestrian Paths: Five miles of interconnected, ADA-accessible trails linking all campus sectors.
+--- [3] Company: Cendara University | Document: student_handbook | Section: Cendara University Student Handbook > Student Resources > Library Services
+- Silverleaf Library: 120,000 print volumes, 400,000 digital items, 100 study carrels.
+- Hours: 8:00 AM – midnight (Mon–Thurs), closes at 10:00 PM Fri–Sun.
+- Services:
+  - Research consultations
+  - Laptop loans
+  - Group study rooms (reserve online)
+  - Printing and scanning
+--- [4] Company: Cendara University | Document: campus_map | Section: Cendara University Campus Map Guide > 1. Academic Buildings
+- Name Ivory Academic: Hall Harrow Science | AbbreviatioLnocation IVH: HSC | Central: Quad Science | Departments/Offices Mathematics, Philosophy,: Academic Advising Biology, Chemistry, Physics,
+- Name Ivory Academic: Complex | AbbreviatioLnocation IVH:  | Central: Drive | Departments/Offices Mathematics, Philosophy,: Science Labs
+- Name Ivory Academic: Calderwood | AbbreviatioLnocation IVH: CEC | Central: West | Departments/Offices Mathematics, Philosophy,: Civil, Mechanical, Electrical
+- Name Ivory Academic: Engineering | AbbreviatioLnocation IVH:  | Central: Avenue | Departments/Offices Mathematics, Philosophy,: Engineering
+- Name Ivory Academic: Center Sylvan Library & | AbbreviatioLnocation IVH: SLA | Central: Library | Departments/Offices Mathematics, Philosophy,: Library Services, Special
+- Name Ivory Academic: Archives | AbbreviatioLnocation IVH:  | Central: Lane | Departments/Offices Mathematics, Philosophy,: Collections, Study Spaces
+- Name Ivory Academic: Lorraine Arts & | AbbreviatioLnocation IVH: LAM | Central: East | Departments/Offices Mathematics, Philosophy,: Fine Arts, Media Studies, Art
+- Name Ivory Academic: Media Building | AbbreviatioLnocation IVH:  | Central: Prome- | Departments/Offices Mathematics, Philosophy,: Galleries
+- Name Ivory Academic: Farrow Business | AbbreviatioLnocation IVH: FBP | Central: nade Commerce | Departments/Offices Mathematics, Philosophy,: Business, Marketing, Finance,
+- Name Ivory Academic: Pavilion | AbbreviatioLnocation IVH:  | Central: Circle | Departments/Offices Mathematics, Philosophy,: Student Entrepreneur Hub
+- Name Ivory Academic: Bramley Social Sciences Block | AbbreviatioLnocation IVH: BSS | Central: North Quad | Departments/Offices Mathematics, Philosophy,: Psychology, Sociology, Political Science
+--- [5] Company: Cendara University | Document: student_handbook | Section: Cendara University Student Handbook > Student Resources > Technology Support
+- IT Help Desk: helpdesk@cendara.edu, (473) 555-0197
+- Services:
+  - Free campus Wi-Fi (use login: studentID@cendara.edu)
+  - Computer labs in Academic Complex and Library
+  - Software downloads (Microsoft 365, Matlab, Adobe Creative Suite)
+  - 24/7 emergency tech support
+
+======================================================================
+QUESTION q0340: Why does Cendara University consider diversity integral to its mission?
+EXPECTED PASSAGES:
+  [P1] (file: diversity_and_inclusion.md) Cendara University's commitment goes beyond compliance; it is an enduring pledge to champion fairness, confront barriers to opportunity, and assure that every community member is empowered to thrive. They believe diversity is integral to academic excellence and institutional vitality.
+  [P2] (file: diversity_and_inclusion.md) “Our progress is ongoing, and our commitment, unwavering.” — President Marisol Ortega emphasizes that diversity and inclusion are not supplementary but central to the university's mission, celebrating the vibrancy that difference brings.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Cendara University | Document: diversity_and_inclusion | Section: Cendara University Diversity and Inclusion Statement > Commitment to Equity
+From its inception, Cendara University has viewed diversity as integral to academic excellence and institutional vitality. The adoption of the Inclusivity Pact in 1985 solidified our role as a leader among regional universities in fostering equity. The Pact mandates ongoing evaluation and action in the following areas:
+- Equitable recruitment, retention, and advancement of students, faculty, and staff from underrepresented groups.
+- Active identification and removal of institutional barriers.
+- Comprehensive support systems to enable personal and academic achievement for all.
+- Transparent and inclusive policy development that reflects a range of perspectives.
+--- [2] Company: Cendara University | Document: diversity_and_inclusion | Section: Cendara University Diversity and Inclusion Statement > Message from the President
+“At Cendara University, diversity and inclusion are not supplementary—
+they are central to our mission. We celebrate the vibrancy that difference brings and hold ourselves accountable for creating the conditions in which every student, faculty member, and staff colleague may flourish. Our progress is ongoing, and our commitment, unwavering.” — President Marisol Ortega
+--- [3] Company: Cendara University | Document: diversity_and_inclusion | Section: Cendara University Diversity and Inclusion Statement > Commitment to Equity
+Cendara University is steadfast in its dedication to nurturing an academic community where equity, access, and belonging are woven into the fabric of campus life. Our commitment goes beyond compliance; it is an enduring pledge to champion fairness, confront barriers to opportunity, and assure that every community member is empowered to thrive.
+--- [4] Company: Cendara University | Document: research_overview | Section: Cendara University Research Overview > Notable Recent Events
+Cendara University’s research enterprise is propelled by a culture of curiosity, diversity, and community-focused innovation. As it continues to expand its research footprint, the university remains steadfast in its goal: translating knowledge into real-world impact for the 21st century and beyond.
+--- [5] Company: Cendara University | Document: diversity_and_inclusion | Section: Cendara University Diversity and Inclusion Statement > Demographic Information
+Cendara University’s diverse population is evidence of sustained outreach, support, and engagement efforts. The following data represent a snapshot of our campus community for the 2023–2024 academic year.
+
+======================================================================
+QUESTION q0332: How do the professional interest groups at Cendara differ from traditional alumni chapters?
+EXPECTED PASSAGES:
+  [P1] (file: alumni_directory.md) Professional interest groups at Cendara University, such as the Women in STEM Network and the Cendara Entrepreneurs Collective, focus on specific fields or professional interests, providing targeted networking and resource sharing. In contrast, traditional alumni chapters are organized geographically and focus on broader community and networking activities, offering events like cultural evenings and guest speaker panels.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Cendara University | Document: alumni_directory | Section: Cendara University Alumni Directory > Alumni Networking Resources > Professional Interest Groups
+- Women in STEM Network: Supporting gender equity in science and engineering
+- Cendara Entrepreneurs Collective: Start-up networking and resource sharing
+- Arts & Letters Circle: Alumni in creative fields meet for virtual and live salons
+--- [2] Company: Cendara University | Document: diversity_and_inclusion | Section: Cendara University Diversity and Inclusion Statement > Inclusive Campus Culture Initiatives > 3. Support Networks and Advocacy
+- Cultural Student Organizations: Over 30 active student groups, including the Black Student Union, Latinx Collective, Asian Pacific Students Association, Cendara Pride Alliance, and International Students Association.
+- Faculty & Staff Affinity Groups: Professional development and peer-support networks for staff and faculty of color, LGBTQ+ colleagues, and first-generation professionals.
+--- [3] Company: Cendara University | Document: cocurricular_acitivities | Section: Cendara University Co-Curricular and Extra-Curricular Activities
+Cendara University is home to a vibrant array of student clubs and organizations, providing opportunities for leadership, creativity, community involvement, and personal growth. The Office of Student Life supports more than 40 active organizations spanning academic interests, cultural groups, community service, arts, sports, and more. Below is an overview of featured clubs and related activities for the 2023–2024 academic year.
+--- [4] Company: Cendara University | Document: university_overview | Section: Cendara University Institutional Overview > Educational Philosophy
+Cendara University’s educational philosophy is founded upon a liberal arts tradition balanced with a progressive focus on research, professional readiness, and global citizenship. Our approach emphasizes:
+- Interdisciplinary Collaboration Crossing traditional academic boundaries to solve contemporary challenges through integrated learning.
+- Active Learning Engaging students with experiential educational methods, including collaborative projects, service learning, and research opportunities from the first year onward.
+- Personalized Guidance
+--- [5] Company: Cendara University | Document: alumni_directory | Section: Cendara University Alumni Directory > Featured Alumni Listings > 3. Lauren Pembridge
+- Graduation Year: 2009
+- Degree: BA History
+- Current Position: Assistant Curator, New Haven History Museum
+- Location: New Haven, CT
+- Email: l.pembridge@alumni.cendara.edu
+- Twitter: @lphistory
+- Networking Interests: Arts and Culture, Historical research collaborations
+
+======================================================================
+QUESTION q0328: Is there a course on Existentialism offered in this catalog?
+EXPECTED PASSAGES:
+  [P1] (file: dept_of_Philosophy_catalog.md) Yes, PHIL 341: Existentialism focuses on existentialist thinkers like Kierkegaard, Nietzsche, Sartre, and de Beauvoir, exploring topics such as authenticity, freedom, absurdity, and the meaning of life.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Cendara University | Document: dept_of_philosophy_catalog | Section: Cendara University > Course Listings > PHIL 341: Existentialism
+- Credits: 3
+- Prerequisites: PHIL 101
+- Description: Focuses on existentialist thinkers like Kierkegaard, Nietzsche, Sartre, and de Beauvoir. Topics include authenticity, freedom, absurdity, and the meaning of life.
+--- [2] Company: Cendara University | Document: dept_of_philosophy_catalog | Section: Cendara University > Summary Table
+- Course: PHIL 101 | Title: Introduction to Philosophy | Credits: 3 | Prerequisites: None
+- Course: PHIL 120 | Title: Introduction to Logic | Credits: 3 | Prerequisites: None
+- Course: PHIL 201 | Title: Ancient Greek Philosophy | Credits: 4 | Prerequisites: PHIL 101 or consent of instructor
+- Course: PHIL 210 | Title: Introduction to Ethics | Credits: 3 | Prerequisites: None
+- Course: PHIL 218 | Title: Philosophy of Mind | Credits: 3 | Prerequisites: PHIL 101 or sophomore standing
+- Course: PHIL 247 | Title: Epistemology | Credits: 3 | Prerequisites: PHIL 101
+- Course: PHIL 260 | Title: Philosophy of Science | Credits: 3 | Prerequisites: PHIL 101 or one science course
+- Course: PHIL 302 | Title: Modern Philosophy | Credits: 4 | Prerequisites: PHIL 201
+- Course: PHIL 325 | Title: Ethics of Technology | Credits: 3 | Prerequisites: PHIL 210 or junior standing
+- Course: PHIL 341 | Title: Existentialism | Credits: 3 | Prerequisites: PHIL 101
+- Course: PHIL 370 | Title: Asian Philosophies | Credits: 3 | Prerequisites: PHIL 101 or consent of instructor
+- Course: PHIL 385 | Title: Political Philosophy | Credits: 3 | Prerequisites: PHIL 101 and PHIL 201
+- Course: PHIL 400 | Title: Senior Seminar | Credits: 3 | Prerequisites: Senior standing in Philosophy major
+- Course: PHIL 410 | Title: Advanced Topics in | Credits: 3 | Prerequisites: PHIL 210 and junior
+- Course: PHIL 445 | Title: Contemporary Ethics Graduate Proseminar in | Credits: 3 | Prerequisites: standing Admission to M.A. or
+- Course: PHIL 503 | Title: Philosophy Seminar in Analytic | Credits: 3 | Prerequisites: permission Graduate standing or
+- Course: PHIL 514 | Title: Philosophy Seminar in Phenomenology and Hermeneutics | Credits: 3 | Prerequisites: consent of instructor Graduate standing
+- Course: PHIL 560 | Title: Research in Philosophy | Credits: 3–6 | Prerequisites: Graduate standing and department approval
+--- [3] Company: Cendara University | Document: dept_of_management_catalog | Section: Course Catalog 2024–2025 > Graduate Courses (M.B.A.) > MGMT 598: Special Topics in Management
+- Credits: 1–3 (variable)
+- Description: Selected advanced topics in management offered on a rotating basis. Recent topics include sustainable business models, digital transformation, and agile organizations.
+- Prerequisites: As announced per offering
+--- [4] Company: Cendara University | Document: dept_of_curriclumn_catalog | Section: Cendara University Course Catalog > Undergraduate Courses > Bachelor of Education (B.Ed.) in Elementary Education > EDUC 4201: Student Teaching Seminar
+- Description: Capstone seminar to support students completing their student teaching experience. Emphasizes reflective practice, professional development, and portfolio creation.
+- Prerequisites: Completion of all prior B.Ed. coursework; approval of Department Chair
+- Credit Hours: 3
+--- [5] Company: Cendara University | Document: dept_of_economics_catalog | Section: Cendara University > Graduate Courses > ECON 599: Thesis in Economics > Graduate Electives
+For additional information, please contact the Department of Economics at economics@cendara.edu, or consult the full course catalog at www.cendara.edu/economics/courses.
+
+======================================================================
+QUESTION q0304: How can I find the IFSC code for ZX Bank's Gomti Nagar branch?
+EXPECTED PASSAGES:
+  [P1] (file: Lucknow Branch Network.md) Refer to the provided East Lucknow branch section where you can find the details for ZX Bank's Gomti Nagar branch, including the IFSC code (ZXIN0001031) alongside the branch address and contact number.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: ZX Bank | Document: lucknow branch network | Section: ZX Bank Lucknow Branch Network > East Lucknow Branches
+- Branch Address: 1. Gomti Nagar, Viraj Khand | IFSC Code: ZXIN0001031 | Contact Number: 0522-2550452
+- Branch Address: 2. Indira Nagar, Sector 12 | IFSC Code: ZXIN0001032 | Contact Number: 0522-2560741
+- Branch Address: 3. Chinhat Market, Faizabad Road | IFSC Code: ZXIN0001033 | Contact Number: 0522-2570547
+- Branch Address: 4. Polytechnic Crossing, Near Lekhraj | IFSC Code: ZXIN0001034 | Contact Number: 0522-2580649
+- Branch Address: Metro | IFSC Code:  | Contact Number: 
+--- [2] Company: ZX Bank | Document: branch network in indore | Section: ZX Bank Branch Network in Indore > Annapurna Region
+- Branch Address: 10 Annapurna Main Road, Annapurna | IFSC Code: ZXIN0002402 | Contact Number: 0731-6028152
+- Branch Address: Nagar, Indore | IFSC Code:  | Contact Number: 
+--- [3] Company: ZX Bank | Document: bangalore branch network | Section: ZX Bank Ltd. – Bangalore Branch Network > South Bangalore
+- Branch Address: 88/5, Bannerghatta Main Road, JP Nagar | IFSC Code: ZXIN0002201 | Contact Number: 080-41002201
+- Branch Address: 12, 7th Main, Jayanagar 4th Block | IFSC Code: ZXIN0002202 | Contact Number: 080-41002202
+- Branch Address: #271, Kanakapura Main Road, Banashankari | IFSC Code: ZXIN0002203 | Contact Number: 080-41002203
+- Branch Address: 54, BTM Layout 2nd Stage, 100 ft Ring Road | IFSC Code: ZXIN0002204 | Contact Number: 080-41002204
+- Branch Address: 302, Electronic City Phase 1, Neeladri Nagar | IFSC Code: ZXIN0002205 | Contact Number: 080-41002205
+- Branch Address: 148, HSR Layout Sector 2, Agara Main Road | IFSC Code: ZXIN0002206 | Contact Number: 080-41002206
+- Branch Address: 41/9, Sarakki Gate, Uttarahalli Road | IFSC Code: ZXIN0002207 | Contact Number: 080-41002207
+- Branch Address: 23, Kumaraswamy Layout, 1st Stage | IFSC Code: ZXIN0002208 | Contact Number: 080-41002208
+--- [4] Company: ZX Bank | Document: branches in nagpur | Section: ZX Bank Branches in Nagpur > East Nagpur
+- Branch Address: Shop No. 5, Heritage Square, Wardhaman | IFSC Code: ZXIN0000341 | Contact Number: 0712-2651881
+- Branch Address: Nagar | IFSC Code:  | Contact Number: 
+--- [5] Company: ZX Bank | Document: branch network in delhi | Section: ZX Bank Ltd. – Branch Network in Delhi > East Delhi Branches
+- Branch Address: D-56, Preet Vihar, Delhi-110092 | IFSC Code: ZXIN0000121 | Contact Number: 011-43234560
+- Branch Address: Plot 35, Mayur Vihar Phase 1, Pocket 1, | IFSC Code: ZXIN0000122 | Contact Number: 011-43234561
+- Branch Address: Delhi-110091 | IFSC Code:  | Contact Number: 
+- Branch Address: 101, Laxmi Nagar Main Market, | IFSC Code: ZXIN0000123 | Contact Number: 011-43234562
+- Branch Address: Delhi-110092 C-21, Anand Vihar, Delhi-110092 | IFSC Code: ZXIN0000124 | Contact Number: 011-43234563
+- Branch Address: Shop 114, Krishna Nagar, Delhi-110051 | IFSC Code: ZXIN0000125 | Contact Number: 011-43234564
+- Branch Address: B-33, Vivek Vihar, Delhi-110095 | IFSC Code: ZXIN0000126 | Contact Number: 011-43234565
+- Branch Address: A-6/12, Karkardooma, Delhi-110092 | IFSC Code: ZXIN0000127 | Contact Number: 011-43234566
+- Branch Address: 67, Shahdara Main Road, Delhi-110032 | IFSC Code: ZXIN0000128 | Contact Number: 011-43234567
+- Branch Address: C-101, Jhilmil Colony, Delhi-110095 | IFSC Code: ZXIN0000129 | Contact Number: 011-43234568
+- Branch Address: 76, Patparganj, I.P. Extension, Delhi-110092 | IFSC Code: ZXIN0000130 | Contact Number: 011-43234569
+
+======================================================================
+QUESTION q0333: When does Cendara University hold its Annual Career Connect event?
+EXPECTED PASSAGES:
+  [P1] (file: alumni_directory.md) Cendara University holds its Annual Career Connect event in April. This event features alumni and student panel discussions, resume workshops, and a job fair, providing opportunities for professional development and career advancement.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Cendara University | Document: alumni_directory | Section: Cendara University Alumni Directory > Alumni Networking Resources > Career Networking Events
+- Annual Career Connect (April): Alumni and student panel discussions, resume workshops, job fair
+- Mentorship Week (September): Alumni pairing with final-year students for career advice
+- Webinar Series: Monthly online forums on topics ranging from entrepreneurship to nonprofit leadership
+--- [2] Company: Cendara University | Document: employee_handbook | Section: Cendara University Employee Handbook > Company Culture > 5.3 Collaboration and Communication
+- Open-door policy among departments and leadership.
+- Annual university retreat (“Connections Day”) each August for crosscampus networking and team building.
+- Use of CendaraConnect, an internal communications platform, for updates, discussion, and feedback.
+--- [3] Company: Cendara University | Document: placement_report | Section: Cendara University Placement Report > Recent Placement Events
+- Cendara Career Fair 2023: 97 employers, 864 students participated; 312 immediate pending offers.
+- Women in STEM Networking Night: Sponsored by Stratovault Solutions, 90+ female students connected with industry mentors.
+- Education Opportunities Day: Area schools and educational organizations recruited 60 teaching candidates.
+--- [4] Company: Cendara University | Document: cocurricular_acitivities | Section: Cendara University Co-Curricular and Extra-Curricular Activities > Student Clubs and Organizations > 6. International Students’ Association
+- President: Hyun-Jae Lee (hyunjae.lee@cendara.edu)
+- Faculty Advisor: Prof. Nadira Munroe
+- Founded: 1992
+- Description: Fosters cross-cultural exchange and provides support for international students through cultural nights, language conversation tables, and visa guidance sessions.
+- Annual Event: “Cultures of Cendara” Festival (April 19, 2024).
+--- [5] Company: Cendara University | Document: cocurricular_acitivities | Section: Cendara University Co-Curricular and Extra-Curricular Activities > Student Clubs and Organizations > 2. Engineering Makers Club
+- President: Elliott Chandler (elliott.chandler@cendara.edu)
+- Faculty Advisor: Dr. Fariha D’Souza
+- Founded: 2012
+- Description: The Makers Club supports student-led engineering projects, hackathons, and innovation challenges. Projects span robotics, renewable energy prototypes, and software development.
+- Flagship Event: Annual 48-hour “Cendara HackFest” (March 8–10, 2024).
+
+======================================================================
+QUESTION q0326: How can I enroll in PHIL 201: Ancient Greek Philosophy?
+EXPECTED PASSAGES:
+  [P1] (file: dept_of_Philosophy_catalog.md) PHIL 201: Ancient Greek Philosophy requires either PHIL 101 or the consent of the instructor as a prerequisite. Students interested in enrolling should ensure they meet these requirements and consult the department or academic adviser for further guidance on enrollment procedures.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Cendara University | Document: dept_of_philosophy_catalog | Section: Cendara University > Course Listings > PHIL 201: Ancient Greek Philosophy
+- Credits: 4
+- Prerequisites: PHIL 101 or consent of instructor
+- Description: A study of the major philosophers of ancient Greece, such as Socrates, Plato, and Aristotle. Emphasis is placed on their approaches to metaphysics, political philosophy, and ethics within their historical context.
+--- [2] Company: Cendara University | Document: dept_of_philosophy_catalog | Section: Cendara University > Summary Table
+- Course: PHIL 101 | Title: Introduction to Philosophy | Credits: 3 | Prerequisites: None
+- Course: PHIL 120 | Title: Introduction to Logic | Credits: 3 | Prerequisites: None
+- Course: PHIL 201 | Title: Ancient Greek Philosophy | Credits: 4 | Prerequisites: PHIL 101 or consent of instructor
+- Course: PHIL 210 | Title: Introduction to Ethics | Credits: 3 | Prerequisites: None
+- Course: PHIL 218 | Title: Philosophy of Mind | Credits: 3 | Prerequisites: PHIL 101 or sophomore standing
+- Course: PHIL 247 | Title: Epistemology | Credits: 3 | Prerequisites: PHIL 101
+- Course: PHIL 260 | Title: Philosophy of Science | Credits: 3 | Prerequisites: PHIL 101 or one science course
+- Course: PHIL 302 | Title: Modern Philosophy | Credits: 4 | Prerequisites: PHIL 201
+- Course: PHIL 325 | Title: Ethics of Technology | Credits: 3 | Prerequisites: PHIL 210 or junior standing
+- Course: PHIL 341 | Title: Existentialism | Credits: 3 | Prerequisites: PHIL 101
+- Course: PHIL 370 | Title: Asian Philosophies | Credits: 3 | Prerequisites: PHIL 101 or consent of instructor
+- Course: PHIL 385 | Title: Political Philosophy | Credits: 3 | Prerequisites: PHIL 101 and PHIL 201
+- Course: PHIL 400 | Title: Senior Seminar | Credits: 3 | Prerequisites: Senior standing in Philosophy major
+- Course: PHIL 410 | Title: Advanced Topics in | Credits: 3 | Prerequisites: PHIL 210 and junior
+- Course: PHIL 445 | Title: Contemporary Ethics Graduate Proseminar in | Credits: 3 | Prerequisites: standing Admission to M.A. or
+- Course: PHIL 503 | Title: Philosophy Seminar in Analytic | Credits: 3 | Prerequisites: permission Graduate standing or
+- Course: PHIL 514 | Title: Philosophy Seminar in Phenomenology and Hermeneutics | Credits: 3 | Prerequisites: consent of instructor Graduate standing
+- Course: PHIL 560 | Title: Research in Philosophy | Credits: 3–6 | Prerequisites: Graduate standing and department approval
+--- [3] Company: Cendara University | Document: dept_of_philosophy_catalog | Section: Cendara University > Course Listings > PHIL 385: Political Philosophy
+- Credits: 3
+- Prerequisites: PHIL 101 and PHIL 201
+- Description: Investigates theories of justice, rights, and social contract from Plato to Rawls. Considers foundational debates about authority, freedom, and civic responsibility.
+--- [4] Company: Cendara University | Document: dept_of_philosophy_catalog | Section: Cendara University > Course Listings > PHIL 302: Modern Philosophy
+- Credits: 4
+- Prerequisites: PHIL 201
+- Description: Examines the period from Descartes to Kant, including Hobbes, Locke, Hume, and Rousseau. Focuses on rationalism and empiricism, and the Enlightenment’s impact on contemporary thought.
+--- [5] Company: Cendara University | Document: dept_of_philosophy_catalog | Section: Cendara University > Course Listings > PHIL 445: Graduate Proseminar in Philosophy
+- Credits: 3
+- Prerequisites: Admission to M.A. in Philosophy or permission
+- Description: Required seminar for new M.A. students introducing research methodologies, advanced philosophical writing, and professional development. Includes supervised discussion of classic texts across philosophical subfields.
+
+======================================================================
+QUESTION q0324: What is the focus of the philosophy department at Cendara University?
+EXPECTED PASSAGES:
+  [P1] (file: dept_of_Philosophy_catalog.md) The Department of Philosophy at Cendara University offers a rich curriculum for B.A. and M.A. students, emphasizing rigorous analysis in logic, ethics, epistemology, and the history of philosophy. Our program is designed to prepare students for graduate study, teaching, or careers requiring critical thought, communication, and ethical reasoning.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Cendara University | Document: dept_of_philosophy_catalog | Section: Cendara University > Overview
+The Department of Philosophy at Cendara University offers a rich curriculum for B.A. and M.A. students, emphasizing rigorous analysis in logic, ethics, epistemology, and the history of philosophy. Our program is designed to prepare students for graduate study, teaching, or careers requiring critical thought, communication, and ethical reasoning.
+--- [2] Company: Cendara University | Document: university_overview | Section: Cendara University Institutional Overview > Educational Philosophy
+Cendara University’s educational philosophy is founded upon a liberal arts tradition balanced with a progressive focus on research, professional readiness, and global citizenship. Our approach emphasizes:
+- Interdisciplinary Collaboration Crossing traditional academic boundaries to solve contemporary challenges through integrated learning.
+- Active Learning Engaging students with experiential educational methods, including collaborative projects, service learning, and research opportunities from the first year onward.
+- Personalized Guidance
+--- [3] Company: Cendara University | Document: program_catalog | Section: Cendara University Program Catalog > School of Arts & Humanities > Department of Philosophy
+B.A./M.A. in Philosophy Training in logic, ethics, epistemology, and the history of philosophy.
+--- [4] Company: Cendara University | Document: faculty_directory | Section: Cendara University Faculty Directory > School of Arts & Humanities > Department of Philosophy
+- Prof. Martina L. Farrow Assistant Professor, Epistemology
+farrow.martina@cendara.edu
+- Dr. Chandan Nair Associate Professor, Eastern Philosophy
+nair.chandan@cendara.edu
+--- [5] Company: Cendara University | Document: dept_of_philosophy_catalog | Section: Cendara University > Course Listings > PHIL 302: Modern Philosophy
+- Credits: 4
+- Prerequisites: PHIL 201
+- Description: Examines the period from Descartes to Kant, including Hobbes, Locke, Hume, and Rousseau. Focuses on rationalism and empiricism, and the Enlightenment’s impact on contemporary thought.
+
+======================================================================
+QUESTION q0323: What services do ZX Bank branches in Bhopal offer?
+EXPECTED PASSAGES:
+  [P1] (file: Branch Network in Bhopal.md) Each branch is equipped to offer comprehensive retail, corporate, and digital banking solutions tailored to local needs.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: ZX Bank | Document: branch network in bhopal | Section: ZX Bank Branch Network in Bhopal
+ZX Bank Ltd. maintains a strong presence in Bhopal, ensuring convenient access to its services for customers across the city’s diverse neighbourhoods. With a carefully distributed network of eight branches throughout North, South, East, West, and Central Bhopal, customers benefit from seamless banking facilities
+--- [2] Company: ZX Bank | Document: branch network in bhopal | Section: ZX Bank Branch Network in Bhopal
+in both residential and commercial hubs. Each branch is equipped to offer comprehensive retail, corporate, and digital banking solutions tailored to local needs.
+--- [3] Company: ZX Bank | Document: network in mumbai | Section: ZX Bank Branch Network in Mumbai
+Mumbai, as a financial powerhouse of India, is central to ZX Bank’s operations and service delivery. To ensure citywide coverage and facilitate ease of banking, ZX Bank has established a robust presence across all major regions—South, North, East, West, and Central Mumbai. With a network of 34 well-placed branches, customers can access retail, corporate, and digital banking services seamlessly from any part of the metropolis. Each branch is equipped with advanced infrastructure and knowledgeable staff, underlining ZX Bank’s commitment to accessibility, convenience, and quality banking for all Mumbaikars.
+--- [4] Company: ZX Bank | Document: bangladesh branch network | Section: ZX Bank Bangladesh Branch Network
+ZX Bank maintains a robust presence in Bangladesh, facilitating financial inclusion and growth through a network of strategically located branches. With a total of 18 branches distributed across major regions—Dhaka, Chittagong, Khulna, Rajshahi, and Sylhet—the bank ensures accessible banking services for individuals and businesses alike. Each branch offers comprehensive banking facilities, from retail and corporate banking to digital onboarding and remittance support.
+--- [5] Company: ZX Bank | Document: bangalore branch network | Section: ZX Bank Ltd. – Bangalore Branch Network
+ZX Bank is committed to providing comprehensive and accessible financial services across Bangalore, one of India’s most dynamic metropolitan cities. With a robust branch network distributed throughout North, South, East, West, and Central Bangalore, customers enjoy seamless banking solutions close to their neighborhoods. The branches are strategically located to cater to residential, commercial, and emerging tech districts, ensuring a convenient banking experience for every customer.
+
+======================================================================
+QUESTION q0327: Why might a student choose to take PHIL 325: Ethics of Technology?
+EXPECTED PASSAGES:
+  [P1] (file: dept_of_Philosophy_catalog.md) PHIL 325 explores ethical issues surrounding current and emerging technologies, such as artificial intelligence, privacy, and biotechnology. It involves critical discussion and policy analysis, making it ideal for students interested in analyzing the intersection of ethics and technology and understanding its impact on society.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Cendara University | Document: dept_of_philosophy_catalog | Section: Cendara University > Course Listings > PHIL 325: Ethics of Technology
+- Credits: 3
+- Prerequisites: PHIL 210 or junior standing
+- Description: Explores ethical issues surrounding current and emerging technologies, such as artificial intelligence, privacy, and biotechnology. Students engage in critical discussion and policy analysis.
+--- [2] Company: Cendara University | Document: dept_of_philosophy_catalog | Section: Cendara University > Summary Table
+- Course: PHIL 101 | Title: Introduction to Philosophy | Credits: 3 | Prerequisites: None
+- Course: PHIL 120 | Title: Introduction to Logic | Credits: 3 | Prerequisites: None
+- Course: PHIL 201 | Title: Ancient Greek Philosophy | Credits: 4 | Prerequisites: PHIL 101 or consent of instructor
+- Course: PHIL 210 | Title: Introduction to Ethics | Credits: 3 | Prerequisites: None
+- Course: PHIL 218 | Title: Philosophy of Mind | Credits: 3 | Prerequisites: PHIL 101 or sophomore standing
+- Course: PHIL 247 | Title: Epistemology | Credits: 3 | Prerequisites: PHIL 101
+- Course: PHIL 260 | Title: Philosophy of Science | Credits: 3 | Prerequisites: PHIL 101 or one science course
+- Course: PHIL 302 | Title: Modern Philosophy | Credits: 4 | Prerequisites: PHIL 201
+- Course: PHIL 325 | Title: Ethics of Technology | Credits: 3 | Prerequisites: PHIL 210 or junior standing
+- Course: PHIL 341 | Title: Existentialism | Credits: 3 | Prerequisites: PHIL 101
+- Course: PHIL 370 | Title: Asian Philosophies | Credits: 3 | Prerequisites: PHIL 101 or consent of instructor
+- Course: PHIL 385 | Title: Political Philosophy | Credits: 3 | Prerequisites: PHIL 101 and PHIL 201
+- Course: PHIL 400 | Title: Senior Seminar | Credits: 3 | Prerequisites: Senior standing in Philosophy major
+- Course: PHIL 410 | Title: Advanced Topics in | Credits: 3 | Prerequisites: PHIL 210 and junior
+- Course: PHIL 445 | Title: Contemporary Ethics Graduate Proseminar in | Credits: 3 | Prerequisites: standing Admission to M.A. or
+- Course: PHIL 503 | Title: Philosophy Seminar in Analytic | Credits: 3 | Prerequisites: permission Graduate standing or
+- Course: PHIL 514 | Title: Philosophy Seminar in Phenomenology and Hermeneutics | Credits: 3 | Prerequisites: consent of instructor Graduate standing
+- Course: PHIL 560 | Title: Research in Philosophy | Credits: 3–6 | Prerequisites: Graduate standing and department approval
+--- [3] Company: Cendara University | Document: dept_of_public_health | Section: Cendara University > B.Sc. in Public Health > Elective Courses
+PH 325 – Chronic Disease Epidemiology Credits: 3 Prerequisites: PH 201 Description: Addresses epidemiology of non-communicable diseases including cardiovascular disease, diabetes, and cancer. Focus on surveillance, risk factor analysis, and prevention strategies.
+--- [4] Company: Cendara University | Document: dept_of_philosophy_catalog | Section: Cendara University > Course Listings > PHIL 210: Introduction to Ethics
+- Credits: 3
+- Prerequisites: None
+- Description: An exploration of fundamental theories in moral philosophy including utilitarianism, Kantian deontology, and virtue ethics. Students will apply ethical frameworks to contemporary moral dilemmas.
+--- [5] Company: Cendara University | Document: awards_and_recognition | Section: Cendara University > Awards and Recognition > Student Achievement Highlights
+- Intercollegiate Ethics Bowl Champions The Cendara Debate Society triumphed in the Northeast Intercollegiate Ethics Bowl, defeating nine regional universities, March 2024.
+- Meridian Technology Prize Finalist Team AquaAdapt (Katherine Su, Omar Bedeir, Linh Phan) reached the finals for their development of an affordable portable water purifier, April 2024.
+- First Place, National Short Film Festival “Reflections of Tomorrow,” directed by senior media studies student Elena
+DiLuca, won top honors for original screenplay, November 2023.
+
+======================================================================
+QUESTION q0334: What is the history and founding of Cendara University?
+EXPECTED PASSAGES:
+  [P1] (file: campus_overview.md) Cendara University was founded in 1972 and spans a 180-acre campus nestled on the eastern edge of Windham City. The campus combines modern innovation with a respect for natural landscapes, offering an environment conducive to academic excellence and community engagement.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Cendara University | Document: university_overview | Section: Founding History & Milestones > Founding
+Cendara University was established in the spring of 1956 by Dr. Franklin M. Avery, an educator and philanthropist with a vision to create a center of learning that combined academic rigor with social responsibility. Initially founded as Cendara College with just 87 students and 12 faculty members, the institution was housed in a restored municipal building on East Willow Avenue.
+--- [2] Company: Cendara University | Document: student_handbook | Section: Cendara University Student Handbook > Campus Overview
+Cendara University is located in the thriving city of Larkspur, blending urban energy with the serenity of a landscaped, modern campus. Founded in 1927, Cendara is home to over 8,000 undergraduate and graduate students. Our campus includes:
+- Arches Academic Complex: Home to the Faculty of Sciences and lecture halls.
+- Silverleaf Library: Centrally located with extensive study spaces and digital resources.
+- Aspen Residence Hall: A state-of-the-art dormitory for first-year students.
+- Willows Student Center: Hub for student organizations and recreational activities.
+- Cendara Athletics Pavilion: Fitness center, swimming pool, and courts.
+--- [3] Company: Cendara University | Document: campus_overview | Section: Cendara University Campus Overview > Introduction
+Founded in 1972, Cendara University spans a 180-acre campus nestled on the eastern edge of Windham City. The campus combines modern innovation with a respect for natural landscapes, offering an environment conducive to academic excellence and community engagement.
+--- [4] Company: Cendara University | Document: university_overview | Section: Founding History & Milestones > Key Milestones > 1964: University Charter Granted
+- Achieved status as Cendara University by state legislature recognition.
+- Expanded campus with the construction of Yale Hall, the first purposebuilt academic building.
+--- [5] Company: Cendara University | Document: university_overview | Section: Founding History & Milestones > Key Milestones > 1956: Founding & Inaugural Class
+- Cendara College opens its doors to students in August.
+- First academic programs offered in Humanities, Natural Sciences, and Teacher Education.
+
+======================================================================
+QUESTION q0335: How does the Morgan Academic Complex differ from the Rosenfeld Science Center?
+EXPECTED PASSAGES:
+  [P1] (file: campus_overview.md) The Morgan Academic Complex, constructed in 1974 and renovated in 2017, houses 60 classrooms, 7 computer labs, and 15 faculty offices, supporting the College of Arts & Humanities. It features multimedia-enabled lecture halls with a maximum capacity of 250 students each. On the other hand, the Rosenfeld Science Center, constructed in 1983 and expanded in 2015, is a four-story structure dedicated to the Departments of Biology, Chemistry, and Environmental Sciences. It includes 8 research laboratories, 2 lecture auditoriums, a rooftop greenhouse, and a microscopy imaging core.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Cendara University | Document: campus_overview | Section: Cendara University Campus Overview > Physical Description of Facilities > Academic Buildings
+- Morgan Academic Complex Constructed: 1974, Renovated 2017 Description: Three interconnected wings house 60 classrooms, 7 computer
+--- [2] Company: Cendara University | Document: campus_overview | Section: Cendara University Campus Overview > Physical Description of Facilities > Academic Buildings
+- Rosenfeld Science Center Constructed: 1983, Expanded 2015 Description: A four-story structure dedicated to the Departments of Biol-
+--- [3] Company: Cendara University | Document: campus_map | Section: Cendara University Campus Map Guide > 1. Academic Buildings
+- Name Ivory Academic: Hall Harrow Science | AbbreviatioLnocation IVH: HSC | Central: Quad Science | Departments/Offices Mathematics, Philosophy,: Academic Advising Biology, Chemistry, Physics,
+- Name Ivory Academic: Complex | AbbreviatioLnocation IVH:  | Central: Drive | Departments/Offices Mathematics, Philosophy,: Science Labs
+- Name Ivory Academic: Calderwood | AbbreviatioLnocation IVH: CEC | Central: West | Departments/Offices Mathematics, Philosophy,: Civil, Mechanical, Electrical
+- Name Ivory Academic: Engineering | AbbreviatioLnocation IVH:  | Central: Avenue | Departments/Offices Mathematics, Philosophy,: Engineering
+- Name Ivory Academic: Center Sylvan Library & | AbbreviatioLnocation IVH: SLA | Central: Library | Departments/Offices Mathematics, Philosophy,: Library Services, Special
+- Name Ivory Academic: Archives | AbbreviatioLnocation IVH:  | Central: Lane | Departments/Offices Mathematics, Philosophy,: Collections, Study Spaces
+- Name Ivory Academic: Lorraine Arts & | AbbreviatioLnocation IVH: LAM | Central: East | Departments/Offices Mathematics, Philosophy,: Fine Arts, Media Studies, Art
+- Name Ivory Academic: Media Building | AbbreviatioLnocation IVH:  | Central: Prome- | Departments/Offices Mathematics, Philosophy,: Galleries
+- Name Ivory Academic: Farrow Business | AbbreviatioLnocation IVH: FBP | Central: nade Commerce | Departments/Offices Mathematics, Philosophy,: Business, Marketing, Finance,
+- Name Ivory Academic: Pavilion | AbbreviatioLnocation IVH:  | Central: Circle | Departments/Offices Mathematics, Philosophy,: Student Entrepreneur Hub
+- Name Ivory Academic: Bramley Social Sciences Block | AbbreviatioLnocation IVH: BSS | Central: North Quad | Departments/Offices Mathematics, Philosophy,: Psychology, Sociology, Political Science
+--- [4] Company: Cendara University | Document: student_handbook | Section: Cendara University Student Handbook > Important Contacts
+- Office: Student Affairs | Location: Willows Student | Phone: (473) | Email: student.affairs@cendara.edu
+- Office: Academic Advising | Location: Center, 2nd Fl. Arches Complex, Room 104 | Phone: 555-0150 (473) 555-0172 | Email: advising@cendara.edu
+- Office: Residence Life | Location: Birch Hall, Lobby | Phone: (473) 555-0166 | Email: reslife@cendara.edu
+- Office: Health & Wellness | Location: Arches Complex, | Phone: (473) | Email: healthcenter@cendara.edu
+- Office: Counseling Services | Location: West End Willows Student | Phone: 555-0184 (473) | Email: counseling@cendara.edu
+- Office: Campus Safety | Location: Center, 3rd Fl. Willows Student | Phone: 555-0135 (473) | Email: safety@cendara.edu
+- Office: Diversity, Equity & | Location: Center, 1st Fl. Willows Student | Phone: 555-0111 (473) | Email: odei@cendara.edu
+- Office: Inclusion | Location: Center, 1st Fl. | Phone: 555-0243 | Email: 
+- Office: Library | Location: Silverleaf Library, | Phone: (473) | Email: library@cendara.edu
+- Office: IT Help Desk | Location: Main Desk Academic Complex, Room 017 | Phone: 555-0142 (473) 555-0197 | Email: helpdesk@cendara.edu
+--- [5] Company: Cendara University | Document: campus_map | Section: Cendara University Campus Map Guide > 4. Parking Areas
+- Name: Red Maple | Location: Science | Type: Student/Facul3ty50 HSC, IVH | Capacity Nearby Buildings: 
+- Name: Lot (P1) Cedar Row | Location: Drive Cedar Walk | Type: Visitor | Capacity Nearby Buildings: 100 MDH, SLA
+- Name: Parking (P2) South Gate | Location: Main | Type: All Permit | Capacity Nearby Buildings: 450 WAB, CEC, USU
+- Name: Garage (P3) | Location: Entrance | Type:  | Capacity Nearby Buildings: 
+- Name: Residence Lot | Location: North | Type: Residents | Capacity Nearby Buildings: 180 Evergreen, Willow
+- Name: (P4) Commerce Deck (P5) | Location: Crescent Commerce Circle | Type: Only Faculty/Staff | Capacity Nearby Buildings: Hall 120 FBP, BSS
+
+======================================================================
+QUESTION q0329: What resources does Cendara University offer to its alumni?
+EXPECTED PASSAGES:
+  [P1] (file: alumni_directory.md) Cendara University fosters lifelong connections through a variety of exclusive resources available to alumni and current students. These include the Cendara Alumni Portal, regional alumni chapters, career networking events, and professional interest groups. Alumni can participate in events like the Annual Career Connect, Mentorship Week, and monthly webinar series, in addition to having access to a secure online directory for networking and mentorship opportunities.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Cendara University | Document: alumni_directory | Section: Cendara University Alumni Directory > Alumni Networking Resources
+Cendara University fosters lifelong connections through a variety of exclusive resources available to alumni and current students:
+--- [2] Company: Cendara University | Document: student_handbook | Section: Cendara University Student Handbook > Student Resources > Career Development
+- Resources:
+  - Resume and cover letter reviews
+  - Mock interviews
+  - Alumni networking events
+  - On-campus career fairs (Fall and Spring)
+- Internship and job search portal available at careers.cendara.edu
+--- [3] Company: Cendara University | Document: alumni_directory | Section: Cendara University Alumni Directory > Alumni Networking Resources > Regional Alumni Chapters
+- Cendara Bay Area Club: Quarterly mixers and tech seminars in San Francisco
+- Cendara London Society: Cultural evenings and guest speaker panels
+- Southeast Asia Alumni Network: Annual leadership summit in Kuala Lumpur
+--- [4] Company: Cendara University | Document: alumni_directory | Section: Cendara University Alumni Directory > Alumni Networking Resources > Cendara Alumni Portal
+- Website: alumni.cendara.edu
+- Secure directory for searching graduates by city, discipline, or profession
+- Profile updates and career achievements sharing
+--- [5] Company: Cendara University | Document: alumni_directory | Section: Cendara University Alumni Directory > Connecting Current Students with Alumni
+Students are encouraged to:
+- Register for Alumni Mentors: Sign up at mentoring.cendara.edu
+- Attend Networking Nights: Scheduled monthly in the Student Union Ballroom
+- Access the Online Directory: Contact alumni for informational interviews and internship opportunities
+
+======================================================================
+QUESTION q0330: How can students connect with alumni mentors at Cendara University?
+EXPECTED PASSAGES:
+  [P1] (file: alumni_directory.md) Students are encouraged to register for alumni mentors by signing up at [mentoring.cendara.edu](https://mentoring.cendara.edu). They can also attend Networking Nights scheduled monthly or access the Online Directory to contact alumni for informational interviews and internship opportunities.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Cendara University | Document: alumni_directory | Section: Cendara University Alumni Directory > Connecting Current Students with Alumni
+Students are encouraged to:
+- Register for Alumni Mentors: Sign up at mentoring.cendara.edu
+- Attend Networking Nights: Scheduled monthly in the Student Union Ballroom
+- Access the Online Directory: Contact alumni for informational interviews and internship opportunities
+--- [2] Company: Cendara University | Document: alumni_directory | Section: Cendara University Alumni Directory > Alumni Networking Resources
+Cendara University fosters lifelong connections through a variety of exclusive resources available to alumni and current students:
+--- [3] Company: Cendara University | Document: alumni_directory | Section: Cendara University Alumni Directory > Alumni Networking Resources > Career Networking Events
+- Annual Career Connect (April): Alumni and student panel discussions, resume workshops, job fair
+- Mentorship Week (September): Alumni pairing with final-year students for career advice
+- Webinar Series: Monthly online forums on topics ranging from entrepreneurship to nonprofit leadership
+--- [4] Company: Cendara University | Document: alumni_directory | Section: Cendara University Alumni Directory > Contact the Cendara University Alumni Relations Office
+If you would like to update your information or have questions about alumni resources, please contact the Alumni Relations Office or visit our main portal.
+Building Connections. Celebrating Success. Enhancing Cendara Pride.
+--- [5] Company: Cendara University | Document: alumni_directory | Section: Cendara University Alumni Directory
+Welcome to the Cendara University Alumni Directory, your gateway to connect-

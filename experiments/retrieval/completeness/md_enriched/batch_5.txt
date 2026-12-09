@@ -1,0 +1,754 @@
+JUDGE BATCH 5: 22 questions
+
+QUESTION q0083: Does ZX Bank Ltd. have a branch on C.G. Road in Ahmedabad?
+EXPECTED PASSAGES:
+  [P1] (file: Ahmedabad Branch Network.md) Yes, ZX Bank Ltd. has a branch on C.G. Road in Ahmedabad, located at 1st Floor, City Heart, Navrangpura, with the contact number 079-29811051.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: ZX Bank | Document: ahmedabad branch network | Section: ZX Bank Ltd. – Ahmedabad Branch Network > Central Ahmedabad
+- Branch Address: 1st Floor, City Heart, C.G. Road, Navrangpura | IFSC Code: ZXIN0001051 | Contact Number: 079-29811051
+- Branch Address: Shop 17, Relief Road, Lal Darwaza | IFSC Code: ZXIN0001052 | Contact Number: 079-29811052
+- Branch Address: Ground Floor, Lotus Plaza, Ashram Road | IFSC Code: ZXIN0001053 | Contact Number: 079-29811053
+--- [2] Company: ZX Bank | Document: ahmedabad branch network | Section: ZX Bank Ltd. – Ahmedabad Branch Network
+Ahmedabad stands as a major financial and commercial hub in Western India, and ZX Bank Ltd. ensures robust banking accessibility throughout the city. With a strategically distributed network, ZX Bank branches serve retail, corporate, and digital banking customers across North, South, East, West, and Central Ahmedabad. The following tables list our 17 branches, making world-class banking services and seamless financial solutions easily accessible to all residents and businesses in Ahmedabad.
+--- [3] Company: ZX Bank | Document: ahmedabad branch network | Section: ZX Bank Ltd. – Ahmedabad Branch Network > West Ahmedabad
+- Branch Address: 23, Anandnagar Main Road, Satellite | IFSC Code: ZXIN0001041 | Contact Number: 079-29811041
+- Branch Address: 711, Shyamal Cross Road, Vasna | IFSC Code: ZXIN0001042 | Contact Number: 079-29811042
+- Branch Address: 14, Aryaman Complex, Bodakdev | IFSC Code: ZXIN0001043 | Contact Number: 079-29811043
+- Branch Address: Shop 3, S. G. Highway, Thaltej | IFSC Code: ZXIN0001044 | Contact Number: 079-29811044
+--- [4] Company: ZX Bank | Document: ahmedabad branch network | Section: ZX Bank Ltd. – Ahmedabad Branch Network > East Ahmedabad
+- Branch Address: 7, Naroda Road, Hansol | IFSC Code: ZXIN0001031 | Contact Number: 079-29811031
+- Branch Address: 112, Chintamani Nagar, Bapunagar | IFSC Code: ZXIN0001032 | Contact Number: 079-29811032
+- Branch Address: Shop 2, Swaminarayan Avenue, Nikol | IFSC Code: ZXIN0001033 | Contact Number: 079-29811033
+- Branch Address: Shop 45, Nava Naroda Circle, Nava Naroda | IFSC Code: ZXIN0001034 | Contact Number: 079-29811034
+--- [5] Company: ZX Bank | Document: ahmedabad branch network | Section: ZX Bank Ltd. – Ahmedabad Branch Network > South Ahmedabad
+- Branch Address: 101, Maninagar Station Road, Maninagar | IFSC Code: ZXIN0001021 | Contact Number: 079-29811021
+- Branch Address: Shop 8, GIDC Estate, Vatva | IFSC Code: ZXIN0001022 | Contact Number: 079-29811022
+- Branch Address: 15, Avni Arcade, Isanpur Cross Road, Isanpur | IFSC Code: ZXIN0001023 | Contact Number: 079-29811023
+
+======================================================================
+QUESTION q0099: Does ZX Bank have a branch in Dwarakanagar?
+EXPECTED PASSAGES:
+  [P1] (file: Visakhapatnam Branch Network.md) East Visakhapatnam
+
+| Branch Address | IFSC Code | Contact Number |
+|-------------------------------------------------|---------------|------------------|
+| 38-44-7, Near Jagadamba Centre, Dwarakanagar | ZXIN0001300 | 0891-2592300 |
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: ZX Bank | Document: visakhapatnam branch network | Section: ZX Bank Ltd. – Visakhapatnam Branch Network > East Visakhapatnam
+- Branch Address: 38-44-7, Near Jagadamba Centre, Dwarakanagar | IFSC Code: ZXIN0001300 | Contact Number: 0891-2592300
+--- [2] Company: ZX Bank | Document: branch network in indore | Section: ZX Bank Branch Network in Indore
+Indore, as a commercial and educational hub in Central India, benefits from an extensive banking infrastructure designed to ensure convenient access and seamless financial services for its residents. ZX Bank has established a robust presence in the city, distributing its branches strategically across prominent regions such as Rau, Vijay Nagar, Palasia, Annapurna, and Sudama Nagar. This network supports personal, corporate, and digital banking needs for both individuals and businesses throughout Indore.
+--- [3] Company: ZX Bank | Document: jaipur branch network | Section: ZX Bank Ltd. – Branch Network in Jaipur
+ZX Bank Ltd. maintains a robust banking presence across Jaipur, providing comprehensive financial services through an extensive branch distribution. With dedicated branches in North, South, East, West, and Central Jaipur, customers can conveniently access retail banking, digital services, loans, and wealth management close to their neighborhoods. This regional network ensures financial inclusion and customer support throughout all major zones of the city.
+--- [4] Company: ZX Bank | Document: bangalore branch network | Section: ZX Bank Ltd. – Bangalore Branch Network > West Bangalore
+- Branch Address: #15, Rajajinagar Industrial Town, 2nd Block | IFSC Code: ZXIN0004201 | Contact Number: 080-41004201
+- Branch Address: 88, Basaveshwaranagar Main Road | IFSC Code: ZXIN0004202 | Contact Number: 080-41004202
+- Branch Address: 70, Vijayanagar 1st Stage, Hosahalli Main Rd | IFSC Code: ZXIN0004203 | Contact Number: 080-41004203
+- Branch Address: 99C, Malleshwaram 8th Cross | IFSC Code: ZXIN0004204 | Contact Number: 080-41004204
+- Branch Address: 17, Magadi Main Road, Kamakshipalya | IFSC Code: ZXIN0004205 | Contact Number: 080-41004205
+- Branch Address: 11, Yeshwanthpur Industrial Suburb | IFSC Code: ZXIN0004206 | Contact Number: 080-41004206
+- Branch Address: 42, Govindarajnagar, Vijayanagar Extension | IFSC Code: ZXIN0004207 | Contact Number: 080-41004207
+--- [5] Company: ZX Bank | Document: bangalore branch network | Section: ZX Bank Ltd. – Bangalore Branch Network > North Bangalore
+- Branch Address: No.14, Bellary Road, Hebbal, North Bangalore | IFSC Code: ZXIN0001201 | Contact Number: 080-41001201
+- Branch Address: 7th Mile, Jakkur Main Road, Yelahanka | IFSC Code: ZXIN0001202 | Contact Number: 080-41001202
+- Branch Address: 21/3, Hennur Cross, Kalyan Nagar | IFSC Code: ZXIN0001203 | Contact Number: 080-41001203
+- Branch Address: 102, Amruthahalli Main Rd, Sahakara Nagar | IFSC Code: ZXIN0001204 | Contact Number: 080-41001204
+- Branch Address: G-8, Ganga Nagar, R.T. Nagar Post | IFSC Code: ZXIN0001205 | Contact Number: 080-41001205
+- Branch Address: 28, Vidyaranyapura Main Road, Nagenahalli | IFSC Code: ZXIN0001206 | Contact Number: 080-41001206
+- Branch Address: 105, Thanisandra Road, Nagawara | IFSC Code: ZXIN0001207 | Contact Number: 080-41001207
+- Branch Address: Shop 5, HBR Layout 5th Block, Outer Ring Road | IFSC Code: ZXIN0001208 | Contact Number: 080-41001208
+
+======================================================================
+QUESTION q0096: Is collateral required for obtaining a personal loan from ZX Bank?
+EXPECTED PASSAGES:
+  [P1] (file: Personal Loan Information.md) Features & Benefits
+- **Zero Collateral:** No need for security or guarantor
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: ZX Bank | Document: personal loan information | personal loan | Section: ZX Bank Ltd. – Personal Loan Information > Features & Benefits
+- Loan Amount: Up to ₹30,00,000 (INR) or equivalent in local currency
+- Flexible Tenure: 12 to 60 months
+- Quick Approval: Instant eligibility check & digital application
+- Zero Collateral: No need for security or guarantor
+- Part-Payment & Foreclosure: Convenient repayment options
+--- [2] Company: ZX Bank | Document: zx bank gold loan | Section: ZX Bank Gold Loan
+ZX Bank offers flexible Gold Loans, providing customers with quick access to funds using their gold jewelry as collateral. Our Gold Loan products are designed for individuals seeking instant liquidity for business needs, emergencies, education, or any personal requirement.
+--- [3] Company: ZX Bank | Document: agriculture loan | zx bank agriculture loan | Section: ZX Bank Agriculture Loan > Key Features
+- Flexible Loan Amounts: From ₹25,000 up to ₹50 lakhs (or local equivalent)
+- Attractive Interest Rates: Competitive and affordable for farmers
+- Flexible Repayment: Seasonal EMI or bullet repayment options
+- Quick Disbursement: Fast-tracked application & approval process
+- No Prepayment Penalty: Repay early at no additional cost
+- Collateral Options: Available as secured or partially secured loans
+- Special Women Farmer Schemes: Extra 1% interest rate discount for women-led agri ventures
+--- [4] Company: ZX Bank | Document: personal loan information | personal loan | Section: ZX Bank Ltd. – Personal Loan Information
+ZX Bank Ltd. offers flexible Personal Loans designed to meet your financial needs—whether it’s for weddings, education, travel, medical emergencies, or personal projects—with competitive rates and simple documentation.
+--- [5] Company: ZX Bank | Document: personal loan information | personal loan | Section: ZX Bank Ltd. – Personal Loan Information > Documentation Required
+For Salaried Individuals:
+- Completed Personal Loan Application Form
+- Photo Identity Proof (Aadhaar Card, Passport, Voter ID, etc.)
+- Address Proof (Utility bill, Passport, Aadhar, etc.)
+- Latest 3 months’ Salary Slips
+- Last 6 months’ Bank Statements
+- 1 Passport-size Photograph
+- PAN Card (for Indian applicants)
+
+======================================================================
+QUESTION q0098: What services does ZX Bank provide in Visakhapatnam?
+EXPECTED PASSAGES:
+  [P1] (file: Visakhapatnam Branch Network.md) ZX Bank Ltd. maintains a robust footprint in Visakhapatnam, ensuring accessible and modern banking solutions for residents across the city’s diverse regions. With a focus on customer-centric service and digital integration, the bank’s strategically located branches provide retail, corporate, and digital banking services to meet the financial needs of individuals and businesses alike.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: ZX Bank | Document: visakhapatnam branch network | Section: ZX Bank Ltd. – Visakhapatnam Branch Network
+ZX Bank Ltd. maintains a robust footprint in Visakhapatnam, ensuring accessible and modern banking solutions for residents across the city’s diverse regions. With a focus on customer-centric service and digital integration, the bank’s strategically located branches provide retail, corporate, and digital banking services to meet the financial needs of individuals and businesses alike. The distribution of branches guarantees convenient access in all major areas, fostering financial inclusion and economic growth within Visakhapatnam.
+--- [2] Company: ZX Bank | Document: zx bank atm network at major parks - india | Section: ZX Bank ATM Network at Major Parks – India > Visakhapatnam – Andhra Pradesh
+1. Kailasagiri Park ATM
+  - Address: Main Entry, Kailasagiri Road, Visakhapatnam, 530043
+2. VUDA City Central Park ATM
+  - Address: Dwaraka Nagar, Visakhapatnam, 530016
+3. Indira Gandhi Zoological Park ATM
+  - Address: Near Main Gate, Kambalakonda, Visakhapatnam, 530041
+4. Tenneti Park ATM
+  - Address: Beach Road Entry, Jodugullapalem, Visakhapatnam, 530017
+5. Matsyadarshini Aquarium Park ATM
+  - Address: RK Beach Road, Visakhapatnam, 530003
+6. Bheemili Beach Park ATM
+  - Address: Main Gate, Bheemunipatnam, Visakhapatnam, 531163
+--- [3] Company: ZX Bank | Document: beach road atms list (major indian cities) | Section: ZX Bank – Beach Road ATMs List (Major Indian Cities) > Visakhapatnam – Andhra Pradesh
+1. ZX Bank ATM – RK Beach
+  - Beach Road, near RK Beach, Visakhapatnam, Andhra Pradesh 530017
+2. ZX Bank ATM – Rushikonda Beach
+  - Rushikonda Beach Road, Visakhapatnam, Andhra Pradesh 531163
+3. ZX Bank ATM – Lawsons Bay Colony
+  - Beach Road, Lawsons Bay Colony, Visakhapatnam, Andhra Pradesh 530017
+4. ZX Bank ATM – Tenneti Park Beach
+  - Tenneti Park Beach, Beach Road, Visakhapatnam, Andhra Pradesh 530017
+5. ZX Bank ATM – Yarada Beach
+  - Yarada Beach Road, Gajuwaka, Visakhapatnam, Andhra Pradesh 530005
+6. ZX Bank ATM – Sagar Nagar Beach
+  - Beach Road, Sagar Nagar, Visakhapatnam, Andhra Pradesh 530045
+7. ZX Bank ATM – Bheemili Beach
+  - Beach Road, Bheemili, Visakhapatnam, Andhra Pradesh 531163
+--- [4] Company: ZX Bank | Document: zx bank atms at major bus stands (india) | Section: ZX Bank ATMs at Major Bus Stands (India) > Visakhapatnam – Andhra Pradesh
+1. RTC Complex Bus Stand ATM
+  - Address: RTC Complex, Dwaraka Nagar, Visakhapatnam, 530016
+2. Maddilapalem Bus Stand ATM
+  - Address: Maddilapalem Bus Stand, Visakhapatnam, 530013
+3. Gajuwaka Bus Stand ATM
+  - Address: Gajuwaka Junction, Visakhapatnam, 530026
+4. NAD Kotha Road Bus Stand ATM
+  - Address: NAD Junction, Visakhapatnam, 530009
+5. Kurmannapalem Bus Stand ATM
+  - Address: Kurmannapalem, Visakhapatnam, 530046
+6. Simhachalam Bus Stand ATM
+  - Address: Simhachalam Road, Visakhapatnam, 530028
+--- [5] Company: ZX Bank | Document: zx bank fixed deposits | Section: ZX Bank Fixed Deposits
+ZX Bank offers attractive and secure Fixed Deposit (FD) solutions tailored for individuals, businesses, and Non-Resident Indians (NRIs) across its operating countries. With ZX Bank's robust digital services and reliable branch presence, customers can enjoy seamless booking, management, and maturity payouts of fixed deposits.
+
+======================================================================
+QUESTION q0092: Does ZX Bank Ltd. have a branch in Central Jaipur?
+EXPECTED PASSAGES:
+  [P1] (file: Jaipur Branch Network.md) Yes, ZX Bank Ltd. has several branches in Central Jaipur, including:
+- 101, MI Road, Near Panch Batti: ZXIN0001601, 0141-2271601
+- 306, Bapu Bazar: ZXIN0001602, 0141-2271602
+- 88, C-Scheme, Ashok Marg: ZXIN0001603, 0141-2271603
+- SB-25, Civil Lines: ZXIN0001604, 0141-2271604
+- E-54, Sindhi Camp, Station Road: ZXIN0001605, 0141-2271605
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: ZX Bank | Document: jaipur branch network | Section: ZX Bank Ltd. – Branch Network in Jaipur
+ZX Bank Ltd. maintains a robust banking presence across Jaipur, providing comprehensive financial services through an extensive branch distribution. With dedicated branches in North, South, East, West, and Central Jaipur, customers can conveniently access retail banking, digital services, loans, and wealth management close to their neighborhoods. This regional network ensures financial inclusion and customer support throughout all major zones of the city.
+--- [2] Company: ZX Bank | Document: jaipur branch network | Section: ZX Bank Ltd. – Branch Network in Jaipur > Central Jaipur Branches
+- Branch Address: 101, MI Road, Near Panch Batti, Central Jaipur | IFSC Code: ZXIN0001601 | Contact Number: 0141-2271601
+- Branch Address: 306, Bapu Bazar, Central Jaipur | IFSC Code: ZXIN0001602 | Contact Number: 0141-2271602
+- Branch Address: 88, C-Scheme, Ashok Marg, Central Jaipur | IFSC Code: ZXIN0001603 | Contact Number: 0141-2271603
+- Branch Address: SB-25, Civil Lines, Central Jaipur | IFSC Code: ZXIN0001604 | Contact Number: 0141-2271604
+- Branch Address: E-54, Sindhi Camp, Station Road, Central Jaipur | IFSC Code: ZXIN0001605 | Contact Number: 0141-2271605
+--- [3] Company: ZX Bank | Document: jaipur branch network | Section: ZX Bank Ltd. – Branch Network in Jaipur > North Jaipur Branches
+- Branch Address: Plot 12, Amba Bari, Sikar Road, North Jaipur | IFSC Code: ZXIN0001201 | Contact Number: 0141-2231201
+- Branch Address: 74, Hanuman Nagar, KH Road, North Jaipur | IFSC Code: ZXIN0001202 | Contact Number: 0141-2231202
+- Branch Address: 25, Kedia Palace, Khatipura Road, North Jaipur | IFSC Code: ZXIN0001203 | Contact Number: 0141-2231203
+- Branch Address: SB-66, Jhotwara Industrial Area, North Jaipur | IFSC Code: ZXIN0001204 | Contact Number: 0141-2231204
+- Branch Address: A-17, Shastri Nagar Main, North Jaipur | IFSC Code: ZXIN0001205 | Contact Number: 0141-2231205
+--- [4] Company: ZX Bank | Document: jaipur branch network | Section: ZX Bank Ltd. – Branch Network in Jaipur > East Jaipur Branches
+- Branch Address: 15, Raja Park, Govind Marg, East Jaipur | IFSC Code: ZXIN0001401 | Contact Number: 0141-2251401
+- Branch Address: C-56, Transport Nagar, East Jaipur | IFSC Code: ZXIN0001402 | Contact Number: 0141-2251402
+- Branch Address: SB-207, Surya Nagar, Agra Road, East Jaipur | IFSC Code: ZXIN0001403 | Contact Number: 0141-2251403
+- Branch Address: 8/12, Jawahar Nagar, East Jaipur | IFSC Code: ZXIN0001404 | Contact Number: 0141-2251404
+- Branch Address: A-39, Adarsh Nagar, Near Pink Square, East Jaipur | IFSC Code: ZXIN0001405 | Contact Number: 0141-2251405
+--- [5] Company: ZX Bank | Document: jaipur branch network | Section: ZX Bank Ltd. – Branch Network in Jaipur > West Jaipur Branches
+- Branch Address: Plot 9, Vaishali Nagar, Queens Road, West Jaipur | IFSC Code: ZXIN0001501 | Contact Number: 0141-2261501
+- Branch Address: 100/10, Kanakpura, Sirsi Road, West Jaipur | IFSC Code: ZXIN0001502 | Contact Number: 0141-2261502
+- Branch Address: 12-A, Ajmer Road, Shyam Nagar, West Jaipur | IFSC Code: ZXIN0001503 | Contact Number: 0141-2261503
+- Branch Address: 51, Chitrakoot, Vaishali Extension, West Jaipur | IFSC Code: ZXIN0001504 | Contact Number: 0141-2261504
+- Branch Address: B-298, Nirman Nagar, Brijlal Road, West Jaipur | IFSC Code: ZXIN0001505 | Contact Number: 0141-2261505
+
+======================================================================
+QUESTION q0086: How do the branches in East Coimbatore differ from those in West Coimbatore for ZX Bank?
+EXPECTED PASSAGES:
+  [P1] (file: Network in Coimbatore.md) East Coimbatore has two branches: 
+- 101, Avinashi Road, Peelamedu 
+- 75, Singanallur Main Road 
+
+West Coimbatore has three branches:
+- No. 3, Thadagam Road, RS Puram 
+- 68, Marudhamalai Road, Vadavalli 
+- 11, Perur Main Road, Selvapuram
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: ZX Bank | Document: network in coimbatore | Section: ZX Bank Ltd. – Branch Network in Coimbatore
+Coimbatore, known for its thriving industrial sector and vibrant urban communities, is served by a robust banking network from ZX Bank Ltd. The bank ensures comprehensive financial access through a well-planned distribution of branches across all major regions of the city. Customers can access full-service banking—ranging from personal finance to digital transactions—at conveniently located branches in North, South, East, West, and Central Coimbatore.
+--- [2] Company: ZX Bank | Document: network in mumbai | Section: ZX Bank Branch Network in Mumbai
+Mumbai, as a financial powerhouse of India, is central to ZX Bank's operations and service delivery. To ensure citywide coverage and facilitate ease of banking, ZX Bank has established a robust presence across all major regions—South, North, East, West, and Central Mumbai. With a network of 34 well-placed branches, customers can access retail, corporate, and digital banking services seamlessly from any part of the metropolis. Each branch is equipped with advanced infrastructure and knowledgeable staff, underlining ZX Bank’s commitment to accessibility, convenience, and quality banking for all Mumbaikars.
+--- [3] Company: ZX Bank | Document: branches in kolkata | Section: ZX Bank Branches in Kolkata
+Kolkata, the cultural and financial hub of Eastern India, enjoys robust banking infrastructure supported by ZX Bank’s expanding network. To serve the diverse needs of individuals and businesses, ZX Bank has strategically distributed its branches across the city’s major regions—North, South, East, West, and Central Kolkata. This facilitates convenient access to retail, digital, and corporate banking services for residents, business owners, and visitors throughout the metropolitan area.
+--- [4] Company: ZX Bank | Document: bangalore branch network | Section: ZX Bank Ltd. – Bangalore Branch Network
+ZX Bank is committed to providing comprehensive and accessible financial services across Bangalore, one of India’s most dynamic metropolitan cities. With a robust branch network distributed throughout North, South, East, West, and Central Bangalore, customers enjoy seamless banking solutions close to their neighborhoods. The branches are strategically located to cater to residential, commercial, and emerging tech districts, ensuring a convenient banking experience for every customer.
+--- [5] Company: ZX Bank | Document: bangladesh branch network | Section: ZX Bank Bangladesh Branch Network
+ZX Bank maintains a robust presence in Bangladesh, facilitating financial inclusion and growth through a network of strategically located branches. With a total of 18 branches distributed across major regions—Dhaka, Chittagong, Khulna, Rajshahi, and Sylhet—the bank ensures accessible banking services for individuals and businesses alike. Each branch offers comprehensive banking facilities, from retail and corporate banking to digital onboarding and remittance support.
+
+======================================================================
+QUESTION q0094: How does the personal loan interest rate for salaried individuals compare between India and Nepal?
+EXPECTED PASSAGES:
+  [P1] (file: Personal Loan Information.md) Interest Rate
+| Customer Category | Interest Rate (per annum) |
+|----------------------------------|:----------------------------------------:|
+| Salaried (India, Sri Lanka) | 11.75% – 17.99% |
+| Bangladesh, Bhutan, Nepal | 13.50% – 21.00%* |
+\*Subject to local market review and may vary by branch/country.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: ZX Bank | Document: personal loan information | personal loan | Section: ZX Bank Ltd. – Personal Loan Information > Interest Rate
+- Customer Category: Salaried (India, Sri Lanka) | Interest Rate (per annum): 11.75% – 17.99%
+- Customer Category: Self-Employed (India, Sri Lanka) | Interest Rate (per annum): 13.25% – 19.99%
+- Customer Category: Bangladesh, Bhutan, Nepal | Interest Rate (per annum): 13.50% – 21.00%*
+--- [2] Company: ZX Bank | Document: personal loan information | personal loan | Section: ZX Bank Ltd. – Personal Loan Information > Maximum Loan Amount
+- India: Up to ₹30,00,000
+- Sri Lanka: Up to LKR 60,00,000
+- Bangladesh: Up to BDT 35,00,000
+- Bhutan: Up to BTN 15,00,000
+- Nepal: Up to NPR 40,00,000
+Note: Final loan amount and eligibility are subject to bank policy, applicant profile, and credit assessment.
+--- [3] Company: ZX Bank | Document: personal loan information | personal loan | Section: ZX Bank Ltd. – Personal Loan Information > Documentation Required
+For Salaried Individuals:
+- Completed Personal Loan Application Form
+- Photo Identity Proof (Aadhaar Card, Passport, Voter ID, etc.)
+- Address Proof (Utility bill, Passport, Aadhar, etc.)
+- Latest 3 months’ Salary Slips
+- Last 6 months’ Bank Statements
+- 1 Passport-size Photograph
+- PAN Card (for Indian applicants)
+--- [4] Company: ZX Bank | Document: zx bank fixed deposits | Section: ZX Bank Fixed Deposits > Features & Benefits
+- Minimum Deposit: ₹5,000 (India), LKR 10,000 (Sri Lanka), BDT 10,000 (Bangladesh), BTN 1,000 (Bhutan), NPR 1,500 (Nepal)
+- Interest Payout: Choose from monthly, quarterly, or on maturity payout options
+- Special Schemes: Senior citizen extra interest, tax-saver FDs, recurring deposit variants
+- Joint Deposits: Facility for joint holding and nomination
+- Auto-renewal: Hassle-free renewal option available
+--- [5] Company: ZX Bank | Document: zx bank house loan | Section: ZX Bank House Loan > Key Features
+- Feature: Eligible Applicants | Details: Salaried, Self-employed, NRIs
+- Feature: Loan Amount | Details: ₹ 5 lakhs – ₹ 10 crores
+- Feature: Tenure | Details: Up to 30 years
+- Feature: Processing Fee | Details: Starting at 0.25%* of loan amount
+- Feature: Interest Type | Details: Fixed / Floating
+- Feature: Top-up Loans | Details: Available
+- Feature: Balance Transfer | Details: Easy switch from other banks
+*Terms & conditions apply
+
+======================================================================
+QUESTION q0070: What are the key features of health insurance?
+EXPECTED PASSAGES:
+  [P1] (file: Health Insurance.md) Key Features of Health Insurance include coverage for medical expenses such as hospitalization, surgeries, outpatient care, prescription drugs, diagnostics, and preventive services. Many insurers offer cashless treatment, pre- and post-hospitalization coverage, family floater plans, and optional add-ons like critical illness cover and maternity benefits.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: ZX Bank | Document: health insurance | Section: Health Insurance > Key Features
+- Coverage for Medical Expenses: Includes hospitalization, surgeries, outpatient care, prescription drugs, diagnostics, and preventive services.
+- Cashless Treatment: Many insurers offer cashless claim settlement at network hospitals, eliminating upfront payments by the policyholder.
+- Pre- and Post-Hospitalization: Expenses incurred before and after hospitalization are often covered.
+- Family Floater Plans: A single policy that covers the entire family under one sum insured.
+- Optional Add-ons: Critical illness cover, maternity benefits, accidental benefits, and top-ups for enhanced protection.
+--- [2] Company: ZX Bank | Document: health insurance | Section: Health Insurance
+Health insurance is a type of insurance coverage that pays for medical and surgical expenses incurred by the insured. It is designed to protect individuals and families from high healthcare costs and offer access to quality medical services.
+--- [3] Company: ZX Bank | Document: health insurance | Section: Health Insurance > Benefits
+- Financial Protection: Shields against expensive medical treatments.
+- Access to Quality Healthcare: Facilitates timely and quality healthcare services.
+- Tax Benefits: Premiums paid are eligible for tax deductions (e.g., under Section 80D in India).
+- Peace of Mind: Reduces the stress of unexpected medical emergencies.
+--- [4] Company: ZX Bank | Document: health insurance | Section: Health Insurance > How to Choose a Health Insurance Plan
+1. Assess Your Needs: Consider age, family size, health conditions.
+2. Compare Plans: Look for coverage, exclusions, claim process, and premium.
+3. Check Network Hospitals: Wide network ensures better access.
+4. Understand Exclusions: Know what isn’t covered.
+5. Look for Add-ons: Customize the policy for better protection.
+6. Review Claim Settlement Ratio: Indicates reliability of insurer.
+--- [5] Company: ZX Bank | Document: health insurance | Section: Health Insurance > Types of Health Insurance
+- Individual Health Insurance: Covers a single person.
+- Family Floater Health Insurance: Covers the entire family under one policy.
+- Senior Citizen Health Insurance: Customized for individuals above a certain age (typically 60+).
+- Critical Illness Insurance: Lump sum payout on diagnosis of specific illnesses like cancer, heart attack, etc.
+- Group Health Insurance: Provided by employers for their employees.
+
+======================================================================
+QUESTION q0085: How can I contact the North Coimbatore branch of ZX Bank at Saibaba Colony?
+EXPECTED PASSAGES:
+  [P1] (file: Network in Coimbatore.md) | Branch Address | Contact Number |
+|------------------------------------------------|------------------|
+| 12 MG Road, Saibaba Colony | 0422-2425851 |
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: ZX Bank | Document: network in coimbatore | Section: ZX Bank Ltd. – Branch Network in Coimbatore > North Coimbatore
+- Branch Address: 12 MG Road, Saibaba Colony | IFSC Code: ZXIN0001421 | Contact Number: 0422-2425851
+- Branch Address: 5-B, V.K.K. Menon Road, New Siddhapudur | IFSC Code: ZXIN0001422 | Contact Number: 0422-2451222
+- Branch Address: No. 77, Sathy Main Road, Ganapathy | IFSC Code: ZXIN0001423 | Contact Number: 0422-2653500
+--- [2] Company: ZX Bank | Document: network in coimbatore | Section: ZX Bank Ltd. – Branch Network in Coimbatore > Central Coimbatore
+- Branch Address: 15, Oppanakara Street | IFSC Code: ZXIN0001461 | Contact Number: 0422-2393393
+- Branch Address: No. 22, D.B. Road, RS Puram Central | IFSC Code: ZXIN0001462 | Contact Number: 0422-2470050
+--- [3] Company: ZX Bank | Document: bangalore branch network | Section: ZX Bank Ltd. – Bangalore Branch Network > North Bangalore
+- Branch Address: No.14, Bellary Road, Hebbal, North Bangalore | IFSC Code: ZXIN0001201 | Contact Number: 080-41001201
+- Branch Address: 7th Mile, Jakkur Main Road, Yelahanka | IFSC Code: ZXIN0001202 | Contact Number: 080-41001202
+- Branch Address: 21/3, Hennur Cross, Kalyan Nagar | IFSC Code: ZXIN0001203 | Contact Number: 080-41001203
+- Branch Address: 102, Amruthahalli Main Rd, Sahakara Nagar | IFSC Code: ZXIN0001204 | Contact Number: 080-41001204
+- Branch Address: G-8, Ganga Nagar, R.T. Nagar Post | IFSC Code: ZXIN0001205 | Contact Number: 080-41001205
+- Branch Address: 28, Vidyaranyapura Main Road, Nagenahalli | IFSC Code: ZXIN0001206 | Contact Number: 080-41001206
+- Branch Address: 105, Thanisandra Road, Nagawara | IFSC Code: ZXIN0001207 | Contact Number: 080-41001207
+- Branch Address: Shop 5, HBR Layout 5th Block, Outer Ring Road | IFSC Code: ZXIN0001208 | Contact Number: 080-41001208
+--- [4] Company: ZX Bank | Document: network in coimbatore | Section: ZX Bank Ltd. – Branch Network in Coimbatore
+Coimbatore, known for its thriving industrial sector and vibrant urban communities, is served by a robust banking network from ZX Bank Ltd. The bank ensures comprehensive financial access through a well-planned distribution of branches across all major regions of the city. Customers can access full-service banking—ranging from personal finance to digital transactions—at conveniently located branches in North, South, East, West, and Central Coimbatore.
+--- [5] Company: ZX Bank | Document: network in mumbai | Section: ZX Bank Branch Network in Mumbai > North Mumbai Branches
+- Branch Address: 224, Link Road, Malad (West), Mumbai 400064 | IFSC Code: ZXIN0000201 | Contact Number: 022-28607744
+- Branch Address: Off Highway, Borivali (East), Mumbai 400066 | IFSC Code: ZXIN0000202 | Contact Number: 022-28953398
+- Branch Address: Sai Complex, Mira Road (East), Mumbai 401107 | IFSC Code: ZXIN0000203 | Contact Number: 022-28121234
+- Branch Address: Shanti Nagar, Dahisar (East), Mumbai 400068 | IFSC Code: ZXIN0000204 | Contact Number: 022-28988810
+- Branch Address: Western Express Hwy, Kandivali (East), 400101 | IFSC Code: ZXIN0000205 | Contact Number: 022-28056742
+- Branch Address: 45, SV Road, Goregaon (West), Mumbai 400104 | IFSC Code: ZXIN0000206 | Contact Number: 022-28792211
+- Branch Address: Chincholi Bunder, Malad (West), Mumbai 400064 | IFSC Code: ZXIN0000207 | Contact Number: 022-28812255
+
+======================================================================
+QUESTION q0082: How do I contact ZX Bank Ltd.'s branch in Naranpura, North Ahmedabad?
+EXPECTED PASSAGES:
+  [P1] (file: Ahmedabad Branch Network.md) For contacting ZX Bank Ltd.'s branch in Naranpura, North Ahmedabad, the address is 21, Naranpura Main Road, and the contact number is 079-29811011. Alternatively, you can visit the branch or check additional details on their website.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: ZX Bank | Document: ahmedabad branch network | Section: ZX Bank Ltd. – Ahmedabad Branch Network > North Ahmedabad
+- Branch Address: 21, Naranpura Main Road, Naranpura | IFSC Code: ZXIN0001011 | Contact Number: 079-29811011
+- Branch Address: GF, Surya Plaza, Sola Road, Chandlodia | IFSC Code: ZXIN0001012 | Contact Number: 079-29811012
+- Branch Address: 5, Shukan City, Ranip Bridge, Ranip | IFSC Code: ZXIN0001013 | Contact Number: 079-29811013
+--- [2] Company: ZX Bank | Document: ahmedabad branch network | Section: ZX Bank Ltd. – Ahmedabad Branch Network > Central Ahmedabad
+- Branch Address: 1st Floor, City Heart, C.G. Road, Navrangpura | IFSC Code: ZXIN0001051 | Contact Number: 079-29811051
+- Branch Address: Shop 17, Relief Road, Lal Darwaza | IFSC Code: ZXIN0001052 | Contact Number: 079-29811052
+- Branch Address: Ground Floor, Lotus Plaza, Ashram Road | IFSC Code: ZXIN0001053 | Contact Number: 079-29811053
+--- [3] Company: ZX Bank | Document: ahmedabad branch network | Section: ZX Bank Ltd. – Ahmedabad Branch Network > East Ahmedabad
+- Branch Address: 7, Naroda Road, Hansol | IFSC Code: ZXIN0001031 | Contact Number: 079-29811031
+- Branch Address: 112, Chintamani Nagar, Bapunagar | IFSC Code: ZXIN0001032 | Contact Number: 079-29811032
+- Branch Address: Shop 2, Swaminarayan Avenue, Nikol | IFSC Code: ZXIN0001033 | Contact Number: 079-29811033
+- Branch Address: Shop 45, Nava Naroda Circle, Nava Naroda | IFSC Code: ZXIN0001034 | Contact Number: 079-29811034
+--- [4] Company: ZX Bank | Document: ahmedabad branch network | Section: ZX Bank Ltd. – Ahmedabad Branch Network
+Ahmedabad stands as a major financial and commercial hub in Western India, and ZX Bank Ltd. ensures robust banking accessibility throughout the city. With a strategically distributed network, ZX Bank branches serve retail, corporate, and digital banking customers across North, South, East, West, and Central Ahmedabad. The following tables list our 17 branches, making world-class banking services and seamless financial solutions easily accessible to all residents and businesses in Ahmedabad.
+--- [5] Company: ZX Bank | Document: ahmedabad branch network | Section: ZX Bank Ltd. – Ahmedabad Branch Network > West Ahmedabad
+- Branch Address: 23, Anandnagar Main Road, Satellite | IFSC Code: ZXIN0001041 | Contact Number: 079-29811041
+- Branch Address: 711, Shyamal Cross Road, Vasna | IFSC Code: ZXIN0001042 | Contact Number: 079-29811042
+- Branch Address: 14, Aryaman Complex, Bodakdev | IFSC Code: ZXIN0001043 | Contact Number: 079-29811043
+- Branch Address: Shop 3, S. G. Highway, Thaltej | IFSC Code: ZXIN0001044 | Contact Number: 079-29811044
+
+======================================================================
+QUESTION q0089: How is the branch network of ZX Bank Ltd. distributed in Jaipur?
+EXPECTED PASSAGES:
+  [P1] (file: Jaipur Branch Network.md) ZX Bank Ltd. maintains a robust banking presence across Jaipur, providing comprehensive financial services through an extensive branch distribution. With dedicated branches in North, South, East, West, and Central Jaipur, customers can conveniently access retail banking, digital services, loans, and wealth management close to their neighborhoods. This regional network ensures financial inclusion and customer support throughout all major zones of the city.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: ZX Bank | Document: jaipur branch network | Section: ZX Bank Ltd. – Branch Network in Jaipur
+ZX Bank Ltd. maintains a robust banking presence across Jaipur, providing comprehensive financial services through an extensive branch distribution. With dedicated branches in North, South, East, West, and Central Jaipur, customers can conveniently access retail banking, digital services, loans, and wealth management close to their neighborhoods. This regional network ensures financial inclusion and customer support throughout all major zones of the city.
+--- [2] Company: ZX Bank | Document: jaipur branch network | Section: ZX Bank Ltd. – Branch Network in Jaipur > Central Jaipur Branches
+- Branch Address: 101, MI Road, Near Panch Batti, Central Jaipur | IFSC Code: ZXIN0001601 | Contact Number: 0141-2271601
+- Branch Address: 306, Bapu Bazar, Central Jaipur | IFSC Code: ZXIN0001602 | Contact Number: 0141-2271602
+- Branch Address: 88, C-Scheme, Ashok Marg, Central Jaipur | IFSC Code: ZXIN0001603 | Contact Number: 0141-2271603
+- Branch Address: SB-25, Civil Lines, Central Jaipur | IFSC Code: ZXIN0001604 | Contact Number: 0141-2271604
+- Branch Address: E-54, Sindhi Camp, Station Road, Central Jaipur | IFSC Code: ZXIN0001605 | Contact Number: 0141-2271605
+--- [3] Company: ZX Bank | Document: jaipur branch network | Section: ZX Bank Ltd. – Branch Network in Jaipur > North Jaipur Branches
+- Branch Address: Plot 12, Amba Bari, Sikar Road, North Jaipur | IFSC Code: ZXIN0001201 | Contact Number: 0141-2231201
+- Branch Address: 74, Hanuman Nagar, KH Road, North Jaipur | IFSC Code: ZXIN0001202 | Contact Number: 0141-2231202
+- Branch Address: 25, Kedia Palace, Khatipura Road, North Jaipur | IFSC Code: ZXIN0001203 | Contact Number: 0141-2231203
+- Branch Address: SB-66, Jhotwara Industrial Area, North Jaipur | IFSC Code: ZXIN0001204 | Contact Number: 0141-2231204
+- Branch Address: A-17, Shastri Nagar Main, North Jaipur | IFSC Code: ZXIN0001205 | Contact Number: 0141-2231205
+--- [4] Company: ZX Bank | Document: jaipur branch network | Section: ZX Bank Ltd. – Branch Network in Jaipur > East Jaipur Branches
+- Branch Address: 15, Raja Park, Govind Marg, East Jaipur | IFSC Code: ZXIN0001401 | Contact Number: 0141-2251401
+- Branch Address: C-56, Transport Nagar, East Jaipur | IFSC Code: ZXIN0001402 | Contact Number: 0141-2251402
+- Branch Address: SB-207, Surya Nagar, Agra Road, East Jaipur | IFSC Code: ZXIN0001403 | Contact Number: 0141-2251403
+- Branch Address: 8/12, Jawahar Nagar, East Jaipur | IFSC Code: ZXIN0001404 | Contact Number: 0141-2251404
+- Branch Address: A-39, Adarsh Nagar, Near Pink Square, East Jaipur | IFSC Code: ZXIN0001405 | Contact Number: 0141-2251405
+--- [5] Company: ZX Bank | Document: jaipur branch network | Section: ZX Bank Ltd. – Branch Network in Jaipur > South Jaipur Branches
+- Branch Address: 102, Malviya Nagar, Near Gaurav Tower, South Jaipur | IFSC Code: ZXIN0001301 | Contact Number: 0141-2241301
+- Branch Address: S-44, Jawahar Circle, Tonk Road, South Jaipur | IFSC Code: ZXIN0001302 | Contact Number: 0141-2241302
+- Branch Address: 88, Pratap Nagar, Sanganer, South Jaipur | IFSC Code: ZXIN0001303 | Contact Number: 0141-2241303
+- Branch Address: F-420, Durgapura, Main Tonk Road, South Jaipur | IFSC Code: ZXIN0001304 | Contact Number: 0141-2241304
+- Branch Address: 219, Mansarovar, Sector 1, South Jaipur | IFSC Code: ZXIN0001305 | Contact Number: 0141-2241305
+
+======================================================================
+QUESTION q0081: How does the branch distribution in North Ahmedabad differ from Central Ahmedabad for ZX Bank Ltd.?
+EXPECTED PASSAGES:
+  [P1] (file: Ahmedabad Branch Network.md) North Ahmedabad has three branches located at Naranpura, Chandlodia, and Ranip. Central Ahmedabad also has three branches but in different areas: Navrangpura, Lal Darwaza, and Ashram Road. Both regions provide access to world-class banking services, though the specific branch locations differ.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: ZX Bank | Document: ahmedabad branch network | Section: ZX Bank Ltd. – Ahmedabad Branch Network
+Ahmedabad stands as a major financial and commercial hub in Western India, and ZX Bank Ltd. ensures robust banking accessibility throughout the city. With a strategically distributed network, ZX Bank branches serve retail, corporate, and digital banking customers across North, South, East, West, and Central Ahmedabad. The following tables list our 17 branches, making world-class banking services and seamless financial solutions easily accessible to all residents and businesses in Ahmedabad.
+--- [2] Company: ZX Bank | Document: hyderabad branch network | Section: ZX Bank: Hyderabad Branch Network
+ZX Bank boasts a robust and strategically distributed branch network throughout Hyderabad, catering to the city's diverse and growing population. With convenient locations across North, South, East, West, and Central Hyderabad, customers can access a full suite of banking services close to home or work. Each branch is equipped to serve retail, business, and digital banking needs, reinforcing ZX Bank’s commitment to customer access and financial inclusion within this urban hub.
+--- [3] Company: ZX Bank | Document: branch network in delhi | Section: ZX Bank Ltd. – Branch Network in Delhi
+ZX Bank Ltd. is committed to providing seamless and accessible banking services across Delhi, ensuring customer convenience through a robust network of physical branches. Serving the vibrant capital city, ZX Bank branches are strategically distributed across North, South, East, West, and Central Delhi. With a focus on customer-centric operations, each branch delivers the full suite of retail, corporate, and digital banking services, supported by modern infrastructure and a dedicated team.
+--- [4] Company: ZX Bank | Document: agra branch network overview | Section: ZX Bank – Agra Branch Network Overview
+Agra, a dynamic hub in Uttar Pradesh, benefits from the extensive presence of ZX Bank, which offers comprehensive banking services through a well-planned network. ZX Bank ensures broad coverage by strategically placing branches across North, South, East, West, and Central Agra. This distribution provides convenient access to retail, corporate, and digital banking for residents, businesses, and visitors in every part of the city.
+--- [5] Company: ZX Bank | Document: pune branch network | Section: ZX Bank Ltd. – Pune Branch Network Directory
+Pune, a vibrant metropolis and commercial hub of Maharashtra, is well-served by ZX Bank Ltd.'s comprehensive branch network. The bank's presence is strategically distributed across North, South, East, West, and Central Pune, ensuring convenient access to retail, SME, and digital banking solutions for individuals and businesses alike. This regional spread demonstrates ZX Bank's commitment to accessibility, customer service, and financial inclusion throughout the city. Below, you’ll find the detailed listings of 40 ZX Bank branches categorized by region, with branch addresses, IFSC codes, and contact numbers.
+
+======================================================================
+QUESTION q0093: How do I apply for a personal loan at ZX Bank?
+EXPECTED PASSAGES:
+  [P1] (file: Personal Loan Information.md) 1. **Visit:** Any ZX Bank branch in your country
+2. **Online:** Through [ZX Bank Asia Mobile App](https://www.zxbank.asia/app) or [NetBanking](https://www.zxbank.asia/netbanking)
+3. **Call:** 24x7 Customer Care or use AI Assistant "Zia" on the app
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: ZX Bank | Document: personal loan information | personal loan | Section: ZX Bank Ltd. – Personal Loan Information > How to Apply
+1. Visit: Any ZX Bank branch in your country
+2. Online: Through ZX Bank Asia Mobile App (https://www.zxbank.asia/app) or NetBanking (https://www.zxbank.asia/netbanking)
+3. Call: 24x7 Customer Care or use AI Assistant "Zia" on the app
+--- [2] Company: ZX Bank | Document: personal loan information | personal loan | Section: ZX Bank Ltd. – Personal Loan Information > Documentation Required
+For Salaried Individuals:
+- Completed Personal Loan Application Form
+- Photo Identity Proof (Aadhaar Card, Passport, Voter ID, etc.)
+- Address Proof (Utility bill, Passport, Aadhar, etc.)
+- Latest 3 months’ Salary Slips
+- Last 6 months’ Bank Statements
+- 1 Passport-size Photograph
+- PAN Card (for Indian applicants)
+--- [3] Company: ZX Bank | Document: zx bank car loan | Section: ZX Bank Car Loan > How to Apply > Online (Recommended)
+1. Download the ZX Bank Asia App (https://www.zxbank.asia/app) or log in to ZX NetBanking (https://www.zxbank.asia/netbanking)
+2. Go to “Loans” → “Car Loan”
+3. Fill the application with your personal and vehicle details
+4. Upload documents using e-KYC (Aadhaar/Passport), salary slips, etc.
+5. Check instant eligibility and available offers
+6. Submit application for quick processing and approval updates
+--- [4] Company: ZX Bank | Document: zx bank - business loans | Section: ZX Bank – Business Loans > How to Apply?
+1. Visit: Any ZX Bank branch in your country, or apply online via ZX Bank Asia App (https://www.zxbank.asia).
+2. Eligibility: The following may apply—
+  - Proprietorships, Partnerships, Private/Public Limited Companies, Start-ups, Women Entrepreneurs
+  - Meets bank’s KYC and credit criteria
+3. Documents: Easy digital submission:
+  - Business proof, Financial statements, KYC documents, Project report (if applicable)
+4. Approval & Disbursal: Fast-track approval with door-step service for eligible applicants.
+5. Manage: Track disbursal, EMI, and statements with the ZX Bank Asia app.
+--- [5] Company: ZX Bank | Document: zx bank house loan | Section: ZX Bank House Loan > How to Apply
+1. Online:
+  - Visit ZX Bank Home Loan Portal (https://www.zxbank.asia/homeloans)
+2. Mobile App:
+  - Download ZX Bank Asia app on Android (https://play.google.com/) or iOS (https://apps.apple.com/)
+3. Branch:
+  - Walk into any ZX Bank branch across India, Sri Lanka, Bangladesh, Bhutan, or Nepal
+
+======================================================================
+QUESTION q0097: What documentation is required for self-employed individuals to apply for a personal loan with ZX Bank?
+EXPECTED PASSAGES:
+  [P1] (file: Personal Loan Information.md) Documentation Required
+
+**For Self-Employed Individuals:**
+- Completed Application Form
+- Photo Identity & Address Proof
+- Last 2 years’ Income Tax Returns
+- Business Continuity Proof (Trade license, GST certificate, etc.)
+- Last 6 months’ Bank Statements
+- PAN Card (for Indian applicants)
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: ZX Bank | Document: personal loan information | personal loan | Section: ZX Bank Ltd. – Personal Loan Information > Documentation Required
+For Self-Employed Individuals:
+- Completed Application Form
+- Photo Identity & Address Proof
+- Last 2 years’ Income Tax Returns
+- Business Continuity Proof (Trade license, GST certificate, etc.)
+- Last 6 months’ Bank Statements
+- PAN Card (for Indian applicants)
+--- [2] Company: ZX Bank | Document: personal loan information | personal loan | Section: ZX Bank Ltd. – Personal Loan Information > Documentation Required
+For Salaried Individuals:
+- Completed Personal Loan Application Form
+- Photo Identity Proof (Aadhaar Card, Passport, Voter ID, etc.)
+- Address Proof (Utility bill, Passport, Aadhar, etc.)
+- Latest 3 months’ Salary Slips
+- Last 6 months’ Bank Statements
+- 1 Passport-size Photograph
+- PAN Card (for Indian applicants)
+--- [3] Company: ZX Bank | Document: zx bank car loan | Section: ZX Bank Car Loan > Documentation Required
+- KYC Documents: Aadhaar/Passport/Driving License, PAN, photograph
+- Income Proof: Salary slips/ITR/Bank statements (Past 6 months)
+- Employment/Business Proof: Offer letter/Business registration
+- Vehicle Quotation/Invoice
+--- [4] Company: ZX Bank | Document: zx bank - business loans | Section: ZX Bank – Business Loans > How to Apply?
+1. Visit: Any ZX Bank branch in your country, or apply online via ZX Bank Asia App (https://www.zxbank.asia).
+2. Eligibility: The following may apply—
+  - Proprietorships, Partnerships, Private/Public Limited Companies, Start-ups, Women Entrepreneurs
+  - Meets bank’s KYC and credit criteria
+3. Documents: Easy digital submission:
+  - Business proof, Financial statements, KYC documents, Project report (if applicable)
+4. Approval & Disbursal: Fast-track approval with door-step service for eligible applicants.
+5. Manage: Track disbursal, EMI, and statements with the ZX Bank Asia app.
+--- [5] Company: ZX Bank | Document: zx bank bike loan | Section: ZX Bank Bike Loan > ## Required Documents
+- Identity Proof (Aadhaar/Passport/PAN)
+- Address Proof
+- Recent Photograph
+- Income Proof (Salary slip/ITR/bank statement)
+- Bike Quotation/Invoice
+
+======================================================================
+QUESTION q0088: Why is having a branch network in Coimbatore important for ZX Bank Ltd.?
+EXPECTED PASSAGES:
+  [P1] (file: Network in Coimbatore.md) Coimbatore is known for its thriving industrial sector and vibrant urban communities. The presence of a robust banking network ensures comprehensive financial access and supports both personal finance and business transactions, contributing to the region's economic growth.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: ZX Bank | Document: network in coimbatore | Section: ZX Bank Ltd. – Branch Network in Coimbatore
+Coimbatore, known for its thriving industrial sector and vibrant urban communities, is served by a robust banking network from ZX Bank Ltd. The bank ensures comprehensive financial access through a well-planned distribution of branches across all major regions of the city. Customers can access full-service banking—ranging from personal finance to digital transactions—at conveniently located branches in North, South, East, West, and Central Coimbatore.
+--- [2] Company: ZX Bank | Document: bangalore branch network | Section: ZX Bank Ltd. – Bangalore Branch Network
+ZX Bank is committed to providing comprehensive and accessible financial services across Bangalore, one of India’s most dynamic metropolitan cities. With a robust branch network distributed throughout North, South, East, West, and Central Bangalore, customers enjoy seamless banking solutions close to their neighborhoods. The branches are strategically located to cater to residential, commercial, and emerging tech districts, ensuring a convenient banking experience for every customer.
+--- [3] Company: ZX Bank | Document: network in mumbai | Section: ZX Bank Branch Network in Mumbai
+Mumbai, as a financial powerhouse of India, is central to ZX Bank's operations and service delivery. To ensure citywide coverage and facilitate ease of banking, ZX Bank has established a robust presence across all major regions—South, North, East, West, and Central Mumbai. With a network of 34 well-placed branches, customers can access retail, corporate, and digital banking services seamlessly from any part of the metropolis. Each branch is equipped with advanced infrastructure and knowledgeable staff, underlining ZX Bank’s commitment to accessibility, convenience, and quality banking for all Mumbaikars.
+--- [4] Company: ZX Bank | Document: branch network in bhutan | Section: ZX Bank – Branch Network in Bhutan
+ZX Bank Ltd. has established a robust and accessible banking infrastructure across Bhutan, supporting both urban and semi-urban communities. The branch network ensures that customers in key regions — Thimphu, Paro, Punakha, Phuentsholing, and Gelephu — have convenient access to retail banking, digital services, and remittance facilities. Below, find region-wise details of branch locations, IFSC codes, and contact numbers to assist customers in connecting with our local banking offices.
+--- [5] Company: ZX Bank | Document: branch network in nepal | Section: ZX Bank Branch Network in Nepal
+ZX Bank has established a robust and customer-focused branch network across Nepal, ensuring that both urban and semi-urban populations have easy access to modern banking services. With a strategic focus on digital onboarding, remittance corridors, and personalized service, ZX Bank's 20 branches are thoughtfully distributed across key provinces. This broad presence enables efficient banking experiences, remittances, and financial inclusion in all major regions of the country.
+
+======================================================================
+QUESTION q0091: How does the branch distribution of ZX Bank Ltd. in East Jaipur compare to West Jaipur?
+EXPECTED PASSAGES:
+  [P1] (file: Jaipur Branch Network.md) East Jaipur Branches:
+- 15, Raja Park, Govind Marg: ZXIN0001401, 0141-2251401
+- C-56, Transport Nagar: ZXIN0001402, 0141-2251402
+- SB-207, Surya Nagar, Agra Road: ZXIN0001403, 0141-2251403
+- 8/12, Jawahar Nagar: ZXIN0001404, 0141-2251404
+- A-39, Adarsh Nagar, Near Pink Square: ZXIN0001405, 0141-2251405
+
+West Jaipur Branches:
+- Plot 9, Vaishali Nagar, Queens Road: ZXIN0001501, 0141-2261501
+- 100/10, Kanakpura, Sirsi Road: ZXIN0001502, 0141-2261502
+- 12-A, Ajmer Road, Shyam Nagar: ZXIN0001503, 0141-2261503
+- 51, Chitrakoot, Vaishali Extension: ZXIN0001504, 0141-2261504
+- B-298, Nirman Nagar, Brijlal Road: ZXIN0001505, 0141-2261505
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: ZX Bank | Document: jaipur branch network | Section: ZX Bank Ltd. – Branch Network in Jaipur
+ZX Bank Ltd. maintains a robust banking presence across Jaipur, providing comprehensive financial services through an extensive branch distribution. With dedicated branches in North, South, East, West, and Central Jaipur, customers can conveniently access retail banking, digital services, loans, and wealth management close to their neighborhoods. This regional network ensures financial inclusion and customer support throughout all major zones of the city.
+--- [2] Company: ZX Bank | Document: jaipur branch network | Section: ZX Bank Ltd. – Branch Network in Jaipur > East Jaipur Branches
+- Branch Address: 15, Raja Park, Govind Marg, East Jaipur | IFSC Code: ZXIN0001401 | Contact Number: 0141-2251401
+- Branch Address: C-56, Transport Nagar, East Jaipur | IFSC Code: ZXIN0001402 | Contact Number: 0141-2251402
+- Branch Address: SB-207, Surya Nagar, Agra Road, East Jaipur | IFSC Code: ZXIN0001403 | Contact Number: 0141-2251403
+- Branch Address: 8/12, Jawahar Nagar, East Jaipur | IFSC Code: ZXIN0001404 | Contact Number: 0141-2251404
+- Branch Address: A-39, Adarsh Nagar, Near Pink Square, East Jaipur | IFSC Code: ZXIN0001405 | Contact Number: 0141-2251405
+--- [3] Company: ZX Bank | Document: jaipur branch network | Section: ZX Bank Ltd. – Branch Network in Jaipur > West Jaipur Branches
+- Branch Address: Plot 9, Vaishali Nagar, Queens Road, West Jaipur | IFSC Code: ZXIN0001501 | Contact Number: 0141-2261501
+- Branch Address: 100/10, Kanakpura, Sirsi Road, West Jaipur | IFSC Code: ZXIN0001502 | Contact Number: 0141-2261502
+- Branch Address: 12-A, Ajmer Road, Shyam Nagar, West Jaipur | IFSC Code: ZXIN0001503 | Contact Number: 0141-2261503
+- Branch Address: 51, Chitrakoot, Vaishali Extension, West Jaipur | IFSC Code: ZXIN0001504 | Contact Number: 0141-2261504
+- Branch Address: B-298, Nirman Nagar, Brijlal Road, West Jaipur | IFSC Code: ZXIN0001505 | Contact Number: 0141-2261505
+--- [4] Company: ZX Bank | Document: branch network in delhi | Section: ZX Bank Ltd. – Branch Network in Delhi
+ZX Bank Ltd. is committed to providing seamless and accessible banking services across Delhi, ensuring customer convenience through a robust network of physical branches. Serving the vibrant capital city, ZX Bank branches are strategically distributed across North, South, East, West, and Central Delhi. With a focus on customer-centric operations, each branch delivers the full suite of retail, corporate, and digital banking services, supported by modern infrastructure and a dedicated team.
+--- [5] Company: ZX Bank | Document: jaipur branch network | Section: ZX Bank Ltd. – Branch Network in Jaipur > Central Jaipur Branches
+- Branch Address: 101, MI Road, Near Panch Batti, Central Jaipur | IFSC Code: ZXIN0001601 | Contact Number: 0141-2271601
+- Branch Address: 306, Bapu Bazar, Central Jaipur | IFSC Code: ZXIN0001602 | Contact Number: 0141-2271602
+- Branch Address: 88, C-Scheme, Ashok Marg, Central Jaipur | IFSC Code: ZXIN0001603 | Contact Number: 0141-2271603
+- Branch Address: SB-25, Civil Lines, Central Jaipur | IFSC Code: ZXIN0001604 | Contact Number: 0141-2271604
+- Branch Address: E-54, Sindhi Camp, Station Road, Central Jaipur | IFSC Code: ZXIN0001605 | Contact Number: 0141-2271605
+
+======================================================================
+QUESTION q0100: How can I contact the ZX Bank branch at Siripuram Junction?
+EXPECTED PASSAGES:
+  [P1] (file: Visakhapatnam Branch Network.md) Central Visakhapatnam
+
+| Branch Address | IFSC Code | Contact Number |
+|-----------------------------------------------------|---------------|------------------|
+| Door No. 17-1-23, Siripuram Junction, Main Road | ZXIN0001500 | 0891-2730114 |
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: ZX Bank | Document: visakhapatnam branch network | Section: ZX Bank Ltd. – Visakhapatnam Branch Network > Central Visakhapatnam
+- Branch Address: Door No. 17-1-23, Siripuram Junction, Main Road | IFSC Code: ZXIN0001500 | Contact Number: 0891-2730114
+- Branch Address: 4th Floor, RK Beach Towers, Beach Road | IFSC Code: ZXIN0001501 | Contact Number: 0891-2568871
+--- [2] Company: ZX Bank | Document: branch network in delhi | Section: ZX Bank Ltd. – Branch Network in Delhi > South Delhi Branches
+- Branch Address: C-14, South Extension-II, Delhi-110049 | IFSC Code: ZXIN0000111 | Contact Number: 011-42234560
+- Branch Address: 187, Greater Kailash Part 2, Delhi-110048 | IFSC Code: ZXIN0000112 | Contact Number: 011-42234561
+- Branch Address: G-7, Green Park Main, Delhi-110016 | IFSC Code: ZXIN0000113 | Contact Number: 011-42234562
+- Branch Address: 29, Vasant Vihar, Basant Lok, Delhi-110057 | IFSC Code: ZXIN0000114 | Contact Number: 011-42234563
+- Branch Address: Shop No. 78, Malviya Nagar Market, Delhi-110017 | IFSC Code: ZXIN0000115 | Contact Number: 011-42234564
+- Branch Address: S-212, Panchsheel Park South, Delhi-110017 | IFSC Code: ZXIN0000116 | Contact Number: 011-42234565
+- Branch Address: C-28, Lajpat Nagar 2, Delhi-110024 | IFSC Code: ZXIN0000117 | Contact Number: 011-42234566
+- Branch Address: Shop 8, Sarojini Nagar Market, Delhi-110023 | IFSC Code: ZXIN0000118 | Contact Number: 011-42234567
+- Branch Address: B-100, Kalkaji, Near Nehru Place, Delhi-110019 | IFSC Code: ZXIN0000119 | Contact Number: 011-42234568
+- Branch Address: 10B/9, Safdarjung Enclave, Delhi-110029 | IFSC Code: ZXIN0000120 | Contact Number: 011-42234569
+--- [3] Company: ZX Bank | Document: network in chennai | Section: ZX Bank Branch Network in Chennai > Central Chennai Branches
+- Branch Address: 10, Nungambakkam High Road, Nungambakkam | IFSC Code: ZXIN0001501 | Contact Number: 044-28278829
+- Branch Address: 40, Egmore High Road, Egmore | IFSC Code: ZXIN0001502 | Contact Number: 044-28191405
+- Branch Address: 92, Mount Road, Teynampet | IFSC Code: ZXIN0001503 | Contact Number: 044-28531754
+- Branch Address: 7, Cathedral Road, Gopalapuram | IFSC Code: ZXIN0001504 | Contact Number: 044-28114111
+- Branch Address: 36, Pantheon Road, Egmore | IFSC Code: ZXIN0001505 | Contact Number: 044-28532545
+- Branch Address: 123, Anna Salai, Thousand Lights | IFSC Code: ZXIN0001506 | Contact Number: 044-28294437
+- Branch Address: 21, Greams Road, Thousand Lights | IFSC Code: ZXIN0001507 | Contact Number: 044-28201907
+- Branch Address: 85, College Road, Nungambakkam | IFSC Code: ZXIN0001508 | Contact Number: 044-28270146
+--- [4] Company: ZX Bank | Document: visakhapatnam branch network | Section: ZX Bank Ltd. – Visakhapatnam Branch Network > South Visakhapatnam
+- Branch Address: 5-72-1, Gajuwaka Junction, Opp. RTC Complex | IFSC Code: ZXIN0001200 | Contact Number: 0891-2563342
+- Branch Address: Door No. 101, Kurmannapalem Main Road | IFSC Code: ZXIN0001201 | Contact Number: 0891-2578846
+--- [5] Company: ZX Bank | Document: personal relationship manager assistant program | Section: ZX Bank – Personal Relationship Manager Assistant Program > How to Reach Your PRM Assistant
+- Via ZX Bank Asia App: Tap ‘PRM Assistant’ for secure messaging or video calls.
+- By Phone: Call your dedicated relationship manager directly (contact found in the app or welcome kit).
+- In Branch: Schedule a face-to-face meeting at your nearest ZX Bank branch.
+
+======================================================================
+QUESTION q0095: Can you describe the features and benefits of ZX Bank's personal loan?
+EXPECTED PASSAGES:
+  [P1] (file: Personal Loan Information.md) Features & Benefits
+- **Loan Amount:** Up to ₹30,00,000 (INR) or equivalent in local currency 
+- **Flexible Tenure:** 12 to 60 months 
+- **Quick Approval:** Instant eligibility check & digital application 
+- **Zero Collateral:** No need for security or guarantor 
+- **Part-Payment & Foreclosure:** Convenient repayment options
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: ZX Bank | Document: personal loan information | personal loan | Section: ZX Bank Ltd. – Personal Loan Information
+ZX Bank Ltd. offers flexible Personal Loans designed to meet your financial needs—whether it’s for weddings, education, travel, medical emergencies, or personal projects—with competitive rates and simple documentation.
+--- [2] Company: ZX Bank | Document: zx bank gold loan | Section: ZX Bank Gold Loan > Features of ZX Bank Gold Loan
+- Fast Processing: Walk-in disbursal, minimal paperwork, and instant approval.
+- Secure Storage: Your gold jewelry is stored securely in bank vaults.
+- Flexible Repayment: Choice of tenure and repayment options.
+- Digital Tracking: Manage and repay your loan via the ZX Bank Asia Mobile App.
+--- [3] Company: ZX Bank | Document: zx bank car loan | Section: ZX Bank Car Loan > Features & Benefits
+- Loan Amount: Up to ₹80 lakhs (India); equivalent amounts in other regions
+- Tenure: 12 to 84 months
+- Attractive Interest Rates: Starting from 8.25% p.a.*
+- Quick Disbursal: Get funds within 48 hours of approval
+- Flexible Repayment: EMI options tailored to your budget
+- All Vehicle Types: New & pre-owned cars, electric vehicles eligible
+- No Hidden Charges: Transparent processing fees and foreclosure terms
+- Pre-approved Offers: For select ZX Bank customers
+--- [4] Company: ZX Bank | Document: personal relationship manager assistant program | Section: ZX Bank – Personal Relationship Manager Assistant Program > Key Features and Benefits
+- Dedicated Support
+  - Get a named manager as your single point of contact for all banking queries.
+  - Receive priority assistance for account-related concerns, service requests, and troubleshooting.
+- Efficient Account Management
+  - Assistance with day-to-day transactions: fund transfers, deposits, withdrawals, and more.
+  - Personalized help with cheque books, debit/credit card management, and loan tracking.
+- Personalized Services
+  - Account usage insights, budgeting tips, and notification of important account activities.
+  - Tailored recommendations on banking products and investment opportunities to suit your goals.
+- On-Demand Engagement
+  - Connect with your PRM via phone, email, scheduled video calls, or secure chat through ZX Bank Asia mobile app.
+  - Direct appointment booking for in-branch meetings.
+- Proactive Updates
+  - Timely notifications about offers, maturity dates, and upcoming payments.
+  - Regulatory and compliance alerts to keep you compliant and informed.
+--- [5] Company: ZX Bank | Document: zx bank house loan | Section: ZX Bank House Loan > Key Features
+- Feature: Eligible Applicants | Details: Salaried, Self-employed, NRIs
+- Feature: Loan Amount | Details: ₹ 5 lakhs – ₹ 10 crores
+- Feature: Tenure | Details: Up to 30 years
+- Feature: Processing Fee | Details: Starting at 0.25%* of loan amount
+- Feature: Interest Type | Details: Fixed / Floating
+- Feature: Top-up Loans | Details: Available
+- Feature: Balance Transfer | Details: Easy switch from other banks
+*Terms & conditions apply
+
+======================================================================
+QUESTION q0084: How does ZX Bank Ltd. serve the Coimbatore area?
+EXPECTED PASSAGES:
+  [P1] (file: Network in Coimbatore.md) Coimbatore, known for its thriving industrial sector and vibrant urban communities, is served by a robust banking network from ZX Bank Ltd. The bank ensures comprehensive financial access through a well-planned distribution of branches across all major regions of the city. Customers can access full-service banking—ranging from personal finance to digital transactions—at conveniently located branches in North, South, East, West, and Central Coimbatore.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: ZX Bank | Document: network in coimbatore | Section: ZX Bank Ltd. – Branch Network in Coimbatore
+Coimbatore, known for its thriving industrial sector and vibrant urban communities, is served by a robust banking network from ZX Bank Ltd. The bank ensures comprehensive financial access through a well-planned distribution of branches across all major regions of the city. Customers can access full-service banking—ranging from personal finance to digital transactions—at conveniently located branches in North, South, East, West, and Central Coimbatore.
+--- [2] Company: ZX Bank | Document: network in coimbatore | Section: ZX Bank Ltd. – Branch Network in Coimbatore > Central Coimbatore
+- Branch Address: 15, Oppanakara Street | IFSC Code: ZXIN0001461 | Contact Number: 0422-2393393
+- Branch Address: No. 22, D.B. Road, RS Puram Central | IFSC Code: ZXIN0001462 | Contact Number: 0422-2470050
+--- [3] Company: ZX Bank | Document: atms at railway stations and airports | Section: ZX Bank ATM Locations at Major Railway Stations and Airports > 20. Coimbatore, Tamil Nadu
+- Railway Stations:
+  - Coimbatore Junction (CBE)
+- Airports:
+  - Coimbatore International Airport
+All ZX Bank ATMs at these locations support: Cash Withdrawal, Balance Enquiry, Mini Statements, Fund Transfer (card-to-card), Fast Pay, and Recharge Services. Many ATMs have 24x7 security and multi-language interface.
+--- [4] Company: ZX Bank | Document: ahmedabad branch network | Section: ZX Bank Ltd. – Ahmedabad Branch Network
+Ahmedabad stands as a major financial and commercial hub in Western India, and ZX Bank Ltd. ensures robust banking accessibility throughout the city. With a strategically distributed network, ZX Bank branches serve retail, corporate, and digital banking customers across North, South, East, West, and Central Ahmedabad. The following tables list our 17 branches, making world-class banking services and seamless financial solutions easily accessible to all residents and businesses in Ahmedabad.
+--- [5] Company: ZX Bank | Document: branch network in delhi | Section: ZX Bank Ltd. – Branch Network in Delhi
+ZX Bank Ltd. is committed to providing seamless and accessible banking services across Delhi, ensuring customer convenience through a robust network of physical branches. Serving the vibrant capital city, ZX Bank branches are strategically distributed across North, South, East, West, and Central Delhi. With a focus on customer-centric operations, each branch delivers the full suite of retail, corporate, and digital banking services, supported by modern infrastructure and a dedicated team.
+
+======================================================================
+QUESTION q0087: What services can I access at ZX Bank branches in Coimbatore?
+EXPECTED PASSAGES:
+  [P1] (file: Network in Coimbatore.md) The bank ensures comprehensive financial access through a well-planned distribution of branches across all major regions of the city. Customers can access full-service banking—ranging from personal finance to digital transactions—at conveniently located branches.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: ZX Bank | Document: network in coimbatore | Section: ZX Bank Ltd. – Branch Network in Coimbatore
+Coimbatore, known for its thriving industrial sector and vibrant urban communities, is served by a robust banking network from ZX Bank Ltd. The bank ensures comprehensive financial access through a well-planned distribution of branches across all major regions of the city. Customers can access full-service banking—ranging from personal finance to digital transactions—at conveniently located branches in North, South, East, West, and Central Coimbatore.
+--- [2] Company: ZX Bank | Document: atms at railway stations and airports | Section: ZX Bank ATM Locations at Major Railway Stations and Airports > 20. Coimbatore, Tamil Nadu
+- Railway Stations:
+  - Coimbatore Junction (CBE)
+- Airports:
+  - Coimbatore International Airport
+All ZX Bank ATMs at these locations support: Cash Withdrawal, Balance Enquiry, Mini Statements, Fund Transfer (card-to-card), Fast Pay, and Recharge Services. Many ATMs have 24x7 security and multi-language interface.
+--- [3] Company: ZX Bank | Document: bangalore branch network | Section: ZX Bank Ltd. – Bangalore Branch Network
+ZX Bank is committed to providing comprehensive and accessible financial services across Bangalore, one of India’s most dynamic metropolitan cities. With a robust branch network distributed throughout North, South, East, West, and Central Bangalore, customers enjoy seamless banking solutions close to their neighborhoods. The branches are strategically located to cater to residential, commercial, and emerging tech districts, ensuring a convenient banking experience for every customer.
+--- [4] Company: ZX Bank | Document: zx bank atm network at major parks - india | Section: ZX Bank ATM Network at Major Parks – India > Coimbatore – Tamil Nadu
+1. VOC Park ATM
+  - Address: Park Main Gate, Jail Road, Coimbatore, 641018
+2. Singanallur Lake Eco Park ATM
+  - Address: Ring Road Entry, Singanallur, Coimbatore, 641005
+3. TNAU Botanical Garden ATM
+  - Address: Marudhamalai Road Entry, TNAU Campus, Coimbatore, 641003
+4. Race Course Park ATM
+  - Address: Main Gate, Race Course Road, Coimbatore, 641018
+5. Gandhipuram Children’s Park ATM
+  - Address: Near Bus Stand, Gandhipuram, Coimbatore, 641012
+6. R.S. Puram Lake View Park ATM
+  - Address: Main Entrance, R.S. Puram, Coimbatore, 641002
+--- [5] Company: ZX Bank | Document: bangladesh branch network | Section: ZX Bank Bangladesh Branch Network
+ZX Bank maintains a robust presence in Bangladesh, facilitating financial inclusion and growth through a network of strategically located branches. With a total of 18 branches distributed across major regions—Dhaka, Chittagong, Khulna, Rajshahi, and Sylhet—the bank ensures accessible banking services for individuals and businesses alike. Each branch offers comprehensive banking facilities, from retail and corporate banking to digital onboarding and remittance support.
+
+======================================================================
+QUESTION q0073: How can I choose the right health insurance plan?
+EXPECTED PASSAGES:
+  [P1] (file: Health Insurance.md) To choose the right health insurance plan, assess your needs by considering age, family size, and health conditions. Compare plans based on coverage, exclusions, claim process, and premium. Check the network of hospitals, understand exclusions, look for add-ons, and review the claim settlement ratio to ensure you select the best plan.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: ZX Bank | Document: health insurance | Section: Health Insurance > How to Choose a Health Insurance Plan
+1. Assess Your Needs: Consider age, family size, health conditions.
+2. Compare Plans: Look for coverage, exclusions, claim process, and premium.
+3. Check Network Hospitals: Wide network ensures better access.
+4. Understand Exclusions: Know what isn’t covered.
+5. Look for Add-ons: Customize the policy for better protection.
+6. Review Claim Settlement Ratio: Indicates reliability of insurer.
+--- [2] Company: ZX Bank | Document: health insurance | Section: Health Insurance
+Health insurance is a type of insurance coverage that pays for medical and surgical expenses incurred by the insured. It is designed to protect individuals and families from high healthcare costs and offer access to quality medical services.
+--- [3] Company: ZX Bank | Document: health insurance | Section: Health Insurance > Key Features
+- Coverage for Medical Expenses: Includes hospitalization, surgeries, outpatient care, prescription drugs, diagnostics, and preventive services.
+- Cashless Treatment: Many insurers offer cashless claim settlement at network hospitals, eliminating upfront payments by the policyholder.
+- Pre- and Post-Hospitalization: Expenses incurred before and after hospitalization are often covered.
+- Family Floater Plans: A single policy that covers the entire family under one sum insured.
+- Optional Add-ons: Critical illness cover, maternity benefits, accidental benefits, and top-ups for enhanced protection.
+--- [4] Company: ZX Bank | Document: health insurance | Section: Health Insurance > Types of Health Insurance
+- Individual Health Insurance: Covers a single person.
+- Family Floater Health Insurance: Covers the entire family under one policy.
+- Senior Citizen Health Insurance: Customized for individuals above a certain age (typically 60+).
+- Critical Illness Insurance: Lump sum payout on diagnosis of specific illnesses like cancer, heart attack, etc.
+- Group Health Insurance: Provided by employers for their employees.
+--- [5] Company: ZX Bank | Document: health insurance | Section: Health Insurance > Benefits
+- Financial Protection: Shields against expensive medical treatments.
+- Access to Quality Healthcare: Facilitates timely and quality healthcare services.
+- Tax Benefits: Premiums paid are eligible for tax deductions (e.g., under Section 80D in India).
+- Peace of Mind: Reduces the stress of unexpected medical emergencies.
+
+======================================================================
+QUESTION q0090: How can I contact ZX Bank's branch in North Jaipur?
+EXPECTED PASSAGES:
+  [P1] (file: Jaipur Branch Network.md) You can contact ZX Bank's North Jaipur branches at the following numbers:
+- Plot 12, Amba Bari, Sikar Road: 0141-2231201
+- 74, Hanuman Nagar, KH Road: 0141-2231202
+- 25, Kedia Palace, Khatipura Road: 0141-2231203
+- SB-66, Jhotwara Industrial Area: 0141-2231204
+- A-17, Shastri Nagar Main: 0141-2231205
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: ZX Bank | Document: jaipur branch network | Section: ZX Bank Ltd. – Branch Network in Jaipur > North Jaipur Branches
+- Branch Address: Plot 12, Amba Bari, Sikar Road, North Jaipur | IFSC Code: ZXIN0001201 | Contact Number: 0141-2231201
+- Branch Address: 74, Hanuman Nagar, KH Road, North Jaipur | IFSC Code: ZXIN0001202 | Contact Number: 0141-2231202
+- Branch Address: 25, Kedia Palace, Khatipura Road, North Jaipur | IFSC Code: ZXIN0001203 | Contact Number: 0141-2231203
+- Branch Address: SB-66, Jhotwara Industrial Area, North Jaipur | IFSC Code: ZXIN0001204 | Contact Number: 0141-2231204
+- Branch Address: A-17, Shastri Nagar Main, North Jaipur | IFSC Code: ZXIN0001205 | Contact Number: 0141-2231205
+--- [2] Company: ZX Bank | Document: jaipur branch network | Section: ZX Bank Ltd. – Branch Network in Jaipur > Central Jaipur Branches
+- Branch Address: 101, MI Road, Near Panch Batti, Central Jaipur | IFSC Code: ZXIN0001601 | Contact Number: 0141-2271601
+- Branch Address: 306, Bapu Bazar, Central Jaipur | IFSC Code: ZXIN0001602 | Contact Number: 0141-2271602
+- Branch Address: 88, C-Scheme, Ashok Marg, Central Jaipur | IFSC Code: ZXIN0001603 | Contact Number: 0141-2271603
+- Branch Address: SB-25, Civil Lines, Central Jaipur | IFSC Code: ZXIN0001604 | Contact Number: 0141-2271604
+- Branch Address: E-54, Sindhi Camp, Station Road, Central Jaipur | IFSC Code: ZXIN0001605 | Contact Number: 0141-2271605
+--- [3] Company: ZX Bank | Document: jaipur branch network | Section: ZX Bank Ltd. – Branch Network in Jaipur
+ZX Bank Ltd. maintains a robust banking presence across Jaipur, providing comprehensive financial services through an extensive branch distribution. With dedicated branches in North, South, East, West, and Central Jaipur, customers can conveniently access retail banking, digital services, loans, and wealth management close to their neighborhoods. This regional network ensures financial inclusion and customer support throughout all major zones of the city.
+--- [4] Company: ZX Bank | Document: jaipur branch network | Section: ZX Bank Ltd. – Branch Network in Jaipur > East Jaipur Branches
+- Branch Address: 15, Raja Park, Govind Marg, East Jaipur | IFSC Code: ZXIN0001401 | Contact Number: 0141-2251401
+- Branch Address: C-56, Transport Nagar, East Jaipur | IFSC Code: ZXIN0001402 | Contact Number: 0141-2251402
+- Branch Address: SB-207, Surya Nagar, Agra Road, East Jaipur | IFSC Code: ZXIN0001403 | Contact Number: 0141-2251403
+- Branch Address: 8/12, Jawahar Nagar, East Jaipur | IFSC Code: ZXIN0001404 | Contact Number: 0141-2251404
+- Branch Address: A-39, Adarsh Nagar, Near Pink Square, East Jaipur | IFSC Code: ZXIN0001405 | Contact Number: 0141-2251405
+--- [5] Company: ZX Bank | Document: jaipur branch network | Section: ZX Bank Ltd. – Branch Network in Jaipur > South Jaipur Branches
+- Branch Address: 102, Malviya Nagar, Near Gaurav Tower, South Jaipur | IFSC Code: ZXIN0001301 | Contact Number: 0141-2241301
+- Branch Address: S-44, Jawahar Circle, Tonk Road, South Jaipur | IFSC Code: ZXIN0001302 | Contact Number: 0141-2241302
+- Branch Address: 88, Pratap Nagar, Sanganer, South Jaipur | IFSC Code: ZXIN0001303 | Contact Number: 0141-2241303
+- Branch Address: F-420, Durgapura, Main Tonk Road, South Jaipur | IFSC Code: ZXIN0001304 | Contact Number: 0141-2241304
+- Branch Address: 219, Mansarovar, Sector 1, South Jaipur | IFSC Code: ZXIN0001305 | Contact Number: 0141-2241305

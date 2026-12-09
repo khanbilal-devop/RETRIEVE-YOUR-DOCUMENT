@@ -1,0 +1,849 @@
+JUDGE BATCH 12: 22 questions
+
+QUESTION q0226: How do I find an ATM near a park in Ahmedabad?
+EXPECTED PASSAGES:
+  [P1] (file: ZX Bank ATM Network at Major Parks – India.md) 1. Law Garden ATM - Main Entrance, Ellisbridge, Ahmedabad, 380006
+2. Parimal Garden ATM - Entry Gate, Parimal Society, Ahmedabad, 380006
+3. Kankaria Lake Park ATM - Gate 3, Maninagar, Ahmedabad, 380008
+4. Riverfront Park ATM - West Entry, Sabarmati River, Ahmedabad, 380001
+5. Vastrapur Lake Park ATM - Main Gate, Vastrapur, Ahmedabad, 380052
+6. Sundarvan Nature Discovery Centre ATM - Main Entrance, Satellite, Ahmedabad, 380015
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: ZX Bank | Document: zx bank atm network at major parks - india | Section: ZX Bank ATM Network at Major Parks – India > Ahmedabad – Gujarat
+1. Law Garden ATM
+  - Address: Main Entrance, Ellisbridge, Ahmedabad, 380006
+2. Parimal Garden ATM
+  - Address: Entry Gate, Parimal Society, Ahmedabad, 380006
+3. Kankaria Lake Park ATM
+  - Address: Gate 3, Maninagar, Ahmedabad, 380008
+4. Riverfront Park ATM
+  - Address: West Entry, Sabarmati River, Ahmedabad, 380001
+5. Vastrapur Lake Park ATM
+  - Address: Main Gate, Vastrapur, Ahmedabad, 380052
+6. Sundarvan Nature Discovery Centre ATM
+  - Address: Main Entrance, Satellite, Ahmedabad, 380015
+--- [2] Company: ZX Bank | Document: atm locations at tech parks in major indian cities | Section: ZX Bank – ATM Locations at Tech Parks in Major Indian Cities > Ahmedabad – Gujarat
+1. Infocity Gandhinagar IT Park Infocity, Sector 34, Gandhinagar, Ahmedabad, Gujarat 382421
+2. 2. Navratna Business Park Iscon-Ambli Road, Ahmedabad, Gujarat 380058
+3. 3. Mondeal Square S.G. Highway, Ahmedabad, Gujarat 380054
+--- [3] Company: ZX Bank | Document: zx bank atms at major bus stands (india) | Section: ZX Bank ATMs at Major Bus Stands (India) > Ahmedabad – Gujarat
+1. Gita Mandir Bus Stand ATM
+  - Address: Gita Mandir Bus Terminal, Ahmedabad, 380022
+2. RTO Circle Bus Stand ATM
+  - Address: RTO Circle, Subhash Bridge, Ahmedabad, 380027
+3. Maninagar Bus Stand ATM
+  - Address: Maninagar East, Ahmedabad, 380008
+4. Nehrunagar Cross Road Bus Stand ATM
+  - Address: Nehrunagar, Satellite Road, Ahmedabad, 380015
+5. Kalupur Bus Station ATM
+  - Address: Relief Road, Kalupur, Ahmedabad, 380001
+6. Paldi Bus Stand ATM
+  - Address: Paldi Char Rasta, Ahmedabad, 380007
+--- [4] Company: ZX Bank | Document: atm locations at major shopping malls | Section: ZX Bank ATM Locations at Major Shopping Malls > Ahmedabad – Gujarat
+- Ahmedabad One Mall
+  - Address: Near Vastrapur Lake, Vastrapur, Ahmedabad, Gujarat 380006
+- AlphaOne Mall
+  - Address: Sarkhej - Gandhinagar Hwy, Vastrapur, Ahmedabad, Gujarat 380054
+- Himalaya Mall
+  - Address: Drive-In Road, Memnagar, Ahmedabad, Gujarat 380052
+--- [5] Company: ZX Bank | Document: atm locations at major petrol pumps | Section: ZX Bank ATM Locations at Major Petrol Pumps (By City) > Ahmedabad – Gujarat
+1. 1. Indian Oil, CG Road Chimanlal Girdharlal Road, Ahmedabad - 380009
+2. 2. HPCL, Satellite Road Satellite, Ahmedabad - 380015
+3. 3. BPCL, Ashram Road Ashram Road, Ahmedabad - 380009
+4. 4. Indian Oil, Maninagar Maninagar East, Ahmedabad - 380008
+5. 5. HPCL, SG Highway Sarkhej-Gandhinagar Hwy, Ahmedabad - 380054
+6. 6. BPCL, Navrangpura Navrangpura, Ahmedabad - 380009
+7. 7. HPCL, Bopal Bopal Road, Ahmedabad - 380058
+8. 8. Indian Oil, Vastrapur Vastrapur, Ahmedabad - 380015
+9. 9. BPCL, Paldi Paldi Cross Road, Ahmedabad - 380007
+10. 10. HPCL, Naroda Naroda Patia, Ahmedabad - 382330
+
+======================================================================
+QUESTION q0240: Why might ZX Bank have chosen to establish branches in all cardinal regions of Nagpur?
+EXPECTED PASSAGES:
+  [P1] (file: Branches in Nagpur.md) Nagpur stands as a key urban and commercial hub in central India, and ZX Bank has strategically established its branch network across the city to support individuals, businesses, and digital-first banking. This ensures convenience, extended reach, and seamless banking for all residents by distributing branches across North, South, East, West, and Central Nagpur.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: ZX Bank | Document: branches in nagpur | Section: ZX Bank Branches in Nagpur
+Nagpur stands as a key urban and commercial hub in central India, and ZX Bank has strategically established its branch network across the city to support individuals, businesses, and digital-first banking. Customers in Nagpur benefit from well-distributed access to financial services, with branches spanning all cardinal regions-North, South, East, West, and Central Nagpur-ensuring convenience, extended reach, and seamless banking for all residents.
+--- [2] Company: ZX Bank | Document: branch network in nepal | Section: ZX Bank Branch Network in Nepal
+ZX Bank has established a robust and customer-focused branch network across Nepal, ensuring that both urban and semi-urban populations have easy access to modern banking services. With a strategic focus on digital onboarding, remittance corridors, and personalized service, ZX Bank's 20 branches are thoughtfully distributed across key provinces. This broad presence enables efficient banking experiences, remittances, and financial inclusion in all major regions of the country.
+--- [3] Company: ZX Bank | Document: network in mumbai | Section: ZX Bank Branch Network in Mumbai
+Mumbai, as a financial powerhouse of India, is central to ZX Bank's operations and service delivery. To ensure citywide coverage and facilitate ease of banking, ZX Bank has established a robust presence across all major regions-South, North, East, West, and Central Mumbai. With a network of 34 well-placed branches, customers can access retail, corporate, and digital banking services seamlessly from any part of the metropolis. Each branch is equipped with advanced infrastructure and knowledgeable staff, underlining ZX Bank's commitment to accessibility, convenience, and quality banking for all Mumbaikars.
+--- [4] Company: ZX Bank | Document: kanpur branch network | Section: ZX Bank Ltd. – Kanpur Branch Network Overview
+ZX Bank Ltd. maintains a robust and accessible network across Kanpur, ensuring quality banking services are readily available to residents in every part of the city. The bank's strategic presence spans North, South, East, West, and Central Kanpur, providing retail and corporate services as well as convenient digital banking touchpoints. With well-distributed branches, Kanpur citizens benefit from modern banking infrastructure, financial advisory, and customer support in their localities.
+--- [5] Company: ZX Bank | Document: branch network in indore | Section: ZX Bank Branch Network in Indore
+Indore, as a commercial and educational hub in Central India, benefits from an extensive banking infrastructure designed to ensure convenient access and seamless financial services for its residents. ZX Bank has established a robust presence in the city, distributing its branches strategically across prominent regions such as Rau, Vijay Nagar, Palasia, Annapurna, and Sudama Nagar. This network supports personal, corporate, and digital banking needs for both individuals and businesses throughout Indore.
+
+======================================================================
+QUESTION q0223: Where are ZX Bank's main ATM locations in Biratnagar?
+EXPECTED PASSAGES:
+  [P1] (file: Nepal ATM Locations.md) In Biratnagar, ZX Bank has its main ATM located at 112 Bhrikuti Chowk, Biratnagar 56613.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: ZX Bank | Document: nepal atm locations | Section: ZX Bank: Nepal ATM Locations > Biratnagar
+- Main Market ATM
+  - Address: 112 Bhrikuti Chowk, Biratnagar 56613
+--- [2] Company: ZX Bank | Document: branch network in nepal | Section: ZX Bank Branch Network in Nepal > Province No. 1
+- Branch Address: 1. | Branch Address: Biratnagar Main Road, Biratnagar-9 | IFSC Code: ZXIN0001001 | Contact Number: +977-21-570001
+- Branch Address: 2. | Branch Address: Mechi Highway, Birtamode-3 | IFSC Code: ZXIN0001002 | Contact Number: +977-23-530776
+- Branch Address: 3. | Branch Address: Damak Bazaar, Damak-5, Jhapa | IFSC Code: ZXIN0001003 | Contact Number: +977-23-582334
+- Branch Address: 4. | Branch Address: Koshi Rajmarg, Itahari-2, Sunsari | IFSC Code: ZXIN0001004 | Contact Number: +977-25-586211
+--- [3] Company: ZX Bank | Document: bangladesh atm locations | Section: ZX Bank – Bangladesh ATM Locations
+ZX Bank provides convenient banking access across Bangladesh through its growing ATM network. Below is a list of our ATM locations and addresses:
+- No.: 1 | City: Dhaka | Address: Plot 12, Gulshan Avenue, Gulshan-2, Dhaka-1212
+- No.: 2 | City: Dhaka | Address: 101 Motijheel Commercial Area, Dhaka-1000
+- No.: 3 | City: Chattogram | Address: 33 Agrabad C/A, Chattogram-4100
+- No.: 4 | City: Sylhet | Address: 15 Zindabazar, Sylhet-3100
+- No.: 5 | City: Khulna | Address: 55 Upper Jessore Road, Khulna-9100
+- No.: 6 | City: Rajshahi | Address: 8 Boalia, Rajshahi-6000
+- No.: 7 | City: Barisal | Address: 21 Sadar Road, Barisal-8200
+- No.: 8 | City: Rangpur | Address: 40 Station Road, Rangpur-5400
+- No.: 9 | City: Mymensingh | Address: 73 Kachijhuli, Mymensingh-2200
+- No.: 10 | City: Cumilla | Address: 92 Kandirpar, Cumilla-3500
+- No.: 11 | City: Narayanganj | Address: 7 Tanbazar, Narayanganj-1400
+- No.: 12 | City: Gazipur | Address: 65 Joydebpur, Gazipur-1700
+- No.: 13 | City: Bogura | Address: 20 Sherpur Road, Bogura-5800
+- No.: 14 | City: Jessore | Address: 13 Monihar More, Jessore-7400
+- No.: 15 | City: Savar | Address: 44 Thana Road, Savar, Dhaka-1340
+- No.: 16 | City: Sirajganj | Address: 77 Station Road, Sirajganj-6700
+- No.: 17 | City: Tangail | Address: 11 Pouroshova Road, Tangail-1900
+- No.: 18 | City: Pabna | Address: 29 Hazi Ahmed Road, Pabna-6600
+--- [4] Company: ZX Bank | Document: atm locations in sri lanka | Section: ZX Bank – ATM Locations in Sri Lanka > Colombo
+- ZX Bank - Main Branch ATM
+  - Address: 100 Galle Road, Colombo 03, Colombo District
+- ZX Bank - Borella Branch ATM
+  - Address: 45 Baseline Road, Borella, Colombo 08
+- ZX Bank - Pettah ATM
+  - Address: 77 Main Street, Pettah, Colombo 11
+--- [5] Company: ZX Bank | Document: nepal atm locations | Section: ZX Bank: Nepal ATM Locations > Birgunj
+- Adarsh Nagar ATM
+  - Address: 59 Adarsh Nagar, Birgunj 44300
+
+======================================================================
+QUESTION q0222: How can I find the nearest ZX Bank ATM location in Nepal?
+EXPECTED PASSAGES:
+  [P1] (file: Nepal ATM Locations.md) ZX Bank ATMs are also operational at several shopping malls, airports, hospitals, and university campuses across Nepal. For the most updated list or to find the nearest ATM, use the [ZX Bank Asia Mobile App](https://www.zxbank.asia/mobile-app).
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: ZX Bank | Document: nepal atm locations | Section: ZX Bank: Nepal ATM Locations > Additional Locations
+ZX Bank ATMs are also operational at several shopping malls, airports, hospitals, and university campuses across Nepal. For the most updated list or to find the nearest ATM, use the ZX Bank Asia Mobile App.
+--- [2] Company: ZX Bank | Document: nepal atm locations | Section: ZX Bank: Nepal ATM Locations > Additional Locations
+Contact us: For assistance or feedback, contact ZX Bank Nepal Customer Care at 01-5551234 or visit your nearest branch.
+--- [3] Company: ZX Bank | Document: nepal atm locations | Section: ZX Bank: Nepal ATM Locations > Kathmandu
+- Thamel Branch ATM
+  - Address: 123 JP Road, Thamel, Kathmandu 44600
+- Patan Durbar Square ATM
+  - Address: Mangal Bazaar Road, Lalitpur, Kathmandu 44700
+- New Baneshwor ATM
+  - Address: 45 New Baneshwor Road, Kathmandu 44621
+--- [4] Company: ZX Bank | Document: nepal atm locations | Section: ZX Bank: Nepal ATM Locations > Bhaktapur
+- Bhaktapur Durbar Square ATM
+  - Address: Durbar Square, Bhaktapur 44800
+--- [5] Company: ZX Bank | Document: nepal atm locations | Section: ZX Bank: Nepal ATM Locations > Birgunj
+- Adarsh Nagar ATM
+  - Address: 59 Adarsh Nagar, Birgunj 44300
+
+======================================================================
+QUESTION q0204: How do the number of branches in East Chennai compare to West Chennai?
+EXPECTED PASSAGES:
+  [P1] (file: Network in Chennai.md) East Chennai Branches include:
+- 212, Luz Church Road, Mylapore
+- 56, Dr. Radhakrishnan Salai, Mylapore
+- 11, Royapettah High Road, Royapettah
+- 71, Chamiers Road, Teynampet
+- 205, Santhome High Road, Santhome
+- 33, Besant Avenue, Adyar
+- 85, Eldams Road, Alwarpet
+- 12, RK Mutt Road, Mandaveli
+  [P2] (file: Network in Chennai.md) West Chennai Branches include:
+- 385, Arcot Road, Vadapalani
+- 22, Koyambedu Market Road, Koyambedu
+- 15, Mugalivakkam Main Road, Porur
+- 170, Poonamallee High Road, Kumananchavadi
+- 14, Jawaharlal Nehru Main Road, Anna Nagar
+- 69, 100 Feet Road, Ashok Nagar
+- 120, Arcot Road, Valasaravakkam
+- 46, Avadi Main Road, Avadi
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: ZX Bank | Document: network in chennai | Section: ZX Bank Branch Network in Chennai
+ZX Bank Ltd. has established a robust banking network within Chennai, providing convenient access to financial services across all key regions of the city: North, South, East, West, and Central Chennai. With a widespread presence, ZX Bank branches cater to the diverse needs of personal, business, and digital banking customers, ensuring seamless service delivery and support throughout the metropolitan area. Below is a comprehensive listing of branches segregated by region, allowing you to easily locate your nearest ZX Bank branch in Chennai.
+--- [2] Company: ZX Bank | Document: network in chennai | Section: ZX Bank Branch Network in Chennai > East Chennai Branches
+- Branch Address: 212, Luz Church Road, Mylapore | IFSC Code: ZXIN0001301 | Contact Number: 044-24994412
+- Branch Address: 56, Dr. Radhakrishnan Salai, Mylapore | IFSC Code: ZXIN0001302 | Contact Number: 044-28112588
+- Branch Address: 11, Royapettah High Road, Royapettah | IFSC Code: ZXIN0001303 | Contact Number: 044-28111062
+- Branch Address: 71, Chamiers Road, Teynampet | IFSC Code: ZXIN0001304 | Contact Number: 044-24337071
+- Branch Address: 205, Santhome High Road, Santhome | IFSC Code: ZXIN0001305 | Contact Number: 044-24987719
+- Branch Address: 33, Besant Avenue, Adyar | IFSC Code: ZXIN0001306 | Contact Number: 044-24414791
+- Branch Address: 85, Eldams Road, Alwarpet | IFSC Code: ZXIN0001307 | Contact Number: 044-24998120
+- Branch Address: 12, RK Mutt Road, Mandaveli | IFSC Code: ZXIN0001308 | Contact Number: 044-24938088
+--- [3] Company: ZX Bank | Document: network in chennai | Section: ZX Bank Branch Network in Chennai > West Chennai Branches
+- Branch Address: 385, Arcot Road, Vadapalani | IFSC Code: ZXIN0001401 | Contact Number: 044-23750661
+- Branch Address: 22, Koyambedu Market Road, | IFSC Code: ZXIN0001402 | Contact Number: 044-24795533
+- Branch Address: Koyambedu | IFSC Code:  | Contact Number: 
+- Branch Address: 15, Mugalivakkam Main Road, Porur | IFSC Code: ZXIN0001403 | Contact Number: 044-24866109
+- Branch Address: 170, Poonamallee High Road, | IFSC Code: ZXIN0001404 | Contact Number: 044-26274972
+- Branch Address: Kumananchavadi | IFSC Code:  | Contact Number: 
+- Branch Address: 14, Jawaharlal Nehru Main Road, Anna | IFSC Code: ZXIN0001405 | Contact Number: 044-26210389
+- Branch Address: Nagar | IFSC Code:  | Contact Number: 
+- Branch Address: 69, 100 Feet Road, Ashok Nagar | IFSC Code: ZXIN0001406 | Contact Number: 044-24718654
+- Branch Address: 120, Arcot Road, Valasaravakkam | IFSC Code: ZXIN0001407 | Contact Number: 044-24865231
+- Branch Address: 46, Avadi Main Road, Avadi | IFSC Code: ZXIN0001408 | Contact Number: 044-26551785
+--- [4] Company: ZX Bank | Document: network in chennai | Section: ZX Bank Branch Network in Chennai > South Chennai Branches
+- Branch Address: 1, Velachery Main Road, Velachery | IFSC Code: ZXIN0001201 | Contact Number: 044-22433889
+- Branch Address: 5, GST Road, Tambaram | IFSC Code: ZXIN0001202 | Contact Number: 044-22360313
+- Branch Address: 31, OMR, Sholinganallur | IFSC Code: ZXIN0001203 | Contact Number: 044-24506334
+- Branch Address: 76, Medavakkam Main Road, | IFSC Code: ZXIN0001204 | Contact Number: 044-22584525
+- Branch Address: Madipakkam | IFSC Code:  | Contact Number: 
+- Branch Address: 14, Thiruvanmiyur Main Road, | IFSC Code: ZXIN0001205 | Contact Number: 044-24916308
+- Branch Address: Thiruvanmiyur | IFSC Code:  | Contact Number: 
+- Branch Address: 89, Mount Road, Guindy | IFSC Code: ZXIN0001206 | Contact Number: 044-22342198
+- Branch Address: 23, GST Road, Chromepet | IFSC Code: ZXIN0001207 | Contact Number: 044-22651290
+- Branch Address: 99, East Coast Road, Neelankarai | IFSC Code: ZXIN0001208 | Contact Number: 044-24492241
+--- [5] Company: ZX Bank | Document: network in chennai | Section: ZX Bank Branch Network in Chennai > North Chennai Branches
+- Branch Address: No. 25, Jawahar Nagar, Perambur | IFSC Code: ZXIN0001101 | Contact Number: 044-24055700
+- Branch Address: 142, MTH Road, Ambattur | IFSC Code: ZXIN0001102 | Contact Number: 044-26262282
+- Branch Address: 50, GNT Road, Madhavaram | IFSC Code: ZXIN0001103 | Contact Number: 044-25901442
+- Branch Address: 7, Tollgate, Thiruvottiyur | IFSC Code: ZXIN0001104 | Contact Number: 044-25733399
+- Branch Address: 18A, R.K. Nagar Main Road, Vyasarpadi | IFSC Code: ZXIN0001105 | Contact Number: 044-26715610
+- Branch Address: 2, Mint Street, Kondithope | IFSC Code: ZXIN0001106 | Contact Number: 044-25214074
+- Branch Address: Old No.21, New No.48, Ennore High | IFSC Code: ZXIN0001107 | Contact Number: 044-25737491
+- Branch Address: Road, Ennore 63, Tondiarpet High Road, Tondiarpet | IFSC Code: ZXIN0001108 | Contact Number: 044-25981827
+
+======================================================================
+QUESTION q0228: What is ZX Bank NetBanking?
+EXPECTED PASSAGES:
+  [P1] (file: NetBanking Guide.md) ZX Bank NetBanking is a secure online banking platform for individuals and businesses to manage accounts, perform transactions, pay bills, and access banking services anytime, anywhere.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: ZX Bank | Document: netbanking guide | Section: ZX Bank – NetBanking Guide > What is NetBanking?
+ZX Bank NetBanking is a secure online banking platform for individuals and businesses to manage accounts, perform transactions, pay bills, and access banking services anytime, anywhere.
+--- [2] Company: ZX Bank | Document: bill payments | Section: ZX Bank – Bill Payments & Auto Debit Feature
+ZX Bank aims to simplify your bill management experience with its robust Bill Payments and Auto Debit features, accessible via the ZX Bank Asia Mobile App, NetBanking, and branch network.
+--- [3] Company: ZX Bank | Document: netbanking guide | Section: ZX Bank – NetBanking Guide > How to Activate ZX Bank NetBanking > 1. Self-Registration (Online)
+1. Visit ZX Bank Asia Website
+2. Click on 'NetBanking Login' and select 'New User/Register'
+3. Enter:
+  - Customer ID (from passbook/account statement)
+  - Registered mobile number
+  - Verification via OTP
+4. Set your NetBanking username and password.
+5. Login and set transactional password & security questions.
+--- [4] Company: ZX Bank | Document: zx bank - business loans | Section: ZX Bank – Business Loans > Why Choose ZX Bank for Business Loans?
+- Pan-South Asia Presence: Access loan solutions in India, Sri Lanka, Bangladesh, Bhutan, and Nepal.
+- Fast Approvals: Streamlined e-KYC and digital application process.
+- Customized Solutions: Products tailored for SMEs, corporates, exporters, and women-led businesses.
+- Flexible Repayment: Options designed to match your cash flow cycles.
+- Digital Banking: Manage your loan through the ZX Bank Asia app or NetBanking.
+--- [5] Company: ZX Bank | Document: netbanking guide | Section: ZX Bank – NetBanking Guide > Support
+- Helpdesk:
+  - Toll-Free India: 1800-123-4567
+  - Sri Lanka: +94-11-2345678
+  - Bangladesh: +880-17-12345678
+  - Bhutan: +975-2-123456
+  - Nepal: +977-1-1234567
+- Email: netbanking.support@zxbank.asia
+- Chat: 24×7 Zia AI Assistant via app/website
+- Branch Support: Visit any branch for in-person assistance. For more information visit: www.zxbank.asia/netbanking
+
+======================================================================
+QUESTION q0237: How are ZX Bank branches distributed in Nagpur?
+EXPECTED PASSAGES:
+  [P1] (file: Branches in Nagpur.md) Nagpur stands as a key urban and commercial hub in central India, and ZX Bank has strategically established its branch network across the city to support individuals, businesses, and digital-first banking. Customers in Nagpur benefit from well-distributed access to financial services, with branches spanning all cardinal regions—North, South, East, West, and Central Nagpur—ensuring convenience, extended reach, and seamless banking for all residents.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: ZX Bank | Document: branches in nagpur | Section: ZX Bank Branches in Nagpur
+Nagpur stands as a key urban and commercial hub in central India, and ZX Bank has strategically established its branch network across the city to support individuals, businesses, and digital-first banking. Customers in Nagpur benefit from well-distributed access to financial services, with branches spanning all cardinal regions-North, South, East, West, and Central Nagpur-ensuring convenience, extended reach, and seamless banking for all residents.
+--- [2] Company: ZX Bank | Document: branch network in nepal | Section: ZX Bank Branch Network in Nepal
+ZX Bank has established a robust and customer-focused branch network across Nepal, ensuring that both urban and semi-urban populations have easy access to modern banking services. With a strategic focus on digital onboarding, remittance corridors, and personalized service, ZX Bank's 20 branches are thoughtfully distributed across key provinces. This broad presence enables efficient banking experiences, remittances, and financial inclusion in all major regions of the country.
+--- [3] Company: ZX Bank | Document: branches in nagpur | Section: ZX Bank Branches in Nagpur > North Nagpur
+- Branch Address: Shop No. 8-10, Millennium Plaza, Kamptee Road | IFSC Code: ZXIN0000321 | Contact Number: 0712-2748821
+- Branch Address: Plot 15, Gurudev Nagar, Near Rajpeth Chowk | IFSC Code: ZXIN0000322 | Contact Number: 0712-2709858
+--- [4] Company: ZX Bank | Document: branches in nagpur | Section: ZX Bank Branches in Nagpur > West Nagpur
+- Branch Address: 1st Floor, Harmony Towers, Hingna Road | IFSC Code: ZXIN0000351 | Contact Number: 0712-2462188
+- Branch Address: Plot 33, Pratap Nagar Square, Amravati Road | IFSC Code: ZXIN0000352 | Contact Number: 0712-2293302
+--- [5] Company: ZX Bank | Document: branches in nagpur | Section: ZX Bank Branches in Nagpur > East Nagpur
+- Branch Address: Shop No. 5, Heritage Square, Wardhaman Nagar | IFSC Code: ZXIN0000341 | Contact Number: 0712-2651881
+
+======================================================================
+QUESTION q0235: What is included in the ZX Bank Salary Saving Account Welcome Kit?
+EXPECTED PASSAGES:
+  [P1] (file: Salary Saving Account.md) - ZX Bank Branded Travel Bag: Sturdy and stylish for trips.
+- International Travel Adapter: 4 Plugs, suitable for 150 countries.
+- Welcome Letter & Account Documents: Contains account number, debit card, and net banking credentials.
+- Debit Card: International validity and contactless features.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: ZX Bank | Document: salary saving account | Section: ZX Bank Ltd. – Salary Saving Account > Savings Account Welcome Kit
+All new Salary Saving Account holders receive an exclusive Savings Account Kit, which includes:
+- ZX Bank Branded Travel Bag
+  - Sturdy, stylish, and perfect for business or leisure trips.
+- International Travel Adapter (4 Plugs, 150 Countries)
+  - Seamlessly connect your devices worldwide
+  - Includes EU, UK, US, and AUS plugs
+  - USB charging ports for convenience
+- Welcome Letter & Account Documents
+  - Account number, debit card, and net banking credentials
+- Debit Card
+  - International validity and contactless features
+--- [2] Company: ZX Bank | Document: savings account overview | Section: ZX Bank Ltd. – Savings Account Overview > ZX Bank Savings Account Kit > Kit Includes:
+- Welcome Travel Bag: Stylish, durable bag perfect for daily commutes or travel
+- 4 Plugs 150 Countries Travel Adapter: A universal adapter supporting plug points in 150 countries - just right for your international adventures!
+- Debit Card: Globally accepted EMV chip debit card
+- Passbook & Cheque Book: Physical passbook and personalized cheque book (optional in some digital accounts)
+- User Guide: Instructions for activating mobile/internet banking, card use, and customer support
+--- [3] Company: ZX Bank | Document: salary saving account | Section: ZX Bank Ltd. – Salary Saving Account
+Welcome to the ZX Bank Salary Saving Account! This specially designed account brings salaried professionals a host of features, flexibility, and exclusive benefits. Discover everything you need to know about account features, the application process, minimum balance requirements, and the exclusive Savings Account Kit you receive upon opening your account.
+--- [4] Company: ZX Bank | Document: salary saving account | Section: ZX Bank Ltd. – Salary Saving Account > Salary Saving Account Features
+- Zero Balance Facility: No need to maintain a minimum balance - enjoy complete convenience.
+- Instant Account Opening: Open your account instantly via digital onboarding or at any branch.
+- Free Debit Card: Complimentary international debit card for secure and easy transactions.
+- Auto Sweep Fixed Deposit: Automatic transfer of surplus funds into Fixed Deposits for higher returns.
+- Unlimited Fund Transfers: Free and unlimited fund transfers via IMPS, NEFT, RTGS, and UPI.
+- Preferential Loan Rates: Special interest rates on personal loans, home loans, and car loans.
+- Bill Payments & Recharge: Pay utility bills and recharge mobile/DTH instantly via the ZX Bank app.
+- AI-powered Banking Assistant: 24x7 help from Zia, your smart banking assistant.
+--- [5] Company: ZX Bank | Document: savings account overview | Section: ZX Bank Ltd. – Savings Account Overview > ZX Bank Savings Account Kit
+All new ZX Bank Savings Account holders receive an exclusive Savings Account Kit, enhancing your banking and travel experiences.
+
+======================================================================
+QUESTION q0224: What services does ZX Bank offer to ensure convenient banking for customers in Nepal?
+EXPECTED PASSAGES:
+  [P1] (file: Nepal ATM Locations.md) ZX Bank provides a robust ATM network across Nepal, ensuring convenient banking access for local residents and NRI customers. Additionally, ZX Bank ATMs are operational in various convenient locations such as shopping malls, airports, hospitals, and university campuses.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: ZX Bank | Document: branch network in nepal | Section: ZX Bank Branch Network in Nepal
+ZX Bank has established a robust and customer-focused branch network across Nepal, ensuring that both urban and semi-urban populations have easy access to modern banking services. With a strategic focus on digital onboarding, remittance corridors, and personalized service, ZX Bank's 20 branches are thoughtfully distributed across key provinces. This broad presence enables efficient banking experiences, remittances, and financial inclusion in all major regions of the country.
+--- [2] Company: ZX Bank | Document: nepal atm locations | Section: ZX Bank: Nepal ATM Locations
+ZX Bank provides a robust ATM network across Nepal, ensuring convenient banking access for local residents and NRI customers. Below is a list of major ATM locations with their addresses in Nepal.
+--- [3] Company: ZX Bank | Document: cross-border payments | Section: Fast Cross-Border Payments with ZX Bank > Seamless Transfers Across South Asia
+ZX Bank provides fast, secure cross-border payment services between India, Sri Lanka, Nepal, and Bhutan. Whether you're sending money home, paying for business imports, or supporting family across the region, ZX Bank guarantees a seamless remittance experience.
+--- [4] Company: ZX Bank | Document: branch network in bhopal | Section: ZX Bank Branch Network in Bhopal
+ZX Bank Ltd. maintains a strong presence in Bhopal, ensuring convenient access to its services for customers across the city's diverse neighbourhoods. With a carefully distributed network of eight branches throughout North, South, East, West, and Central Bhopal, customers benefit from seamless banking facilities in both residential and commercial hubs. Each branch is equipped to offer comprehensive retail, corporate, and digital banking solutions tailored to local needs.
+--- [5] Company: ZX Bank | Document: about zx bank ltd | Section: ZX Bank Ltd. > Operating Countries
+- India
+  - Full-service operations: retail, corporate, and digital banking.
+- Sri Lanka
+  - 25+ branches focused on SME, personal banking, and remittance corridors.
+- Bangladesh
+  - Regional partner for mobile banking services and microfinance.
+- Bhutan
+  - Cross-border banking, digital onboarding, and NRI support.
+- Nepal
+  - Strategic presence via digital kiosks and remittance services.
+
+======================================================================
+QUESTION q0231: Why might ZX Bank offer higher transaction limits to corporate customers?
+EXPECTED PASSAGES:
+  [P1] (file: NetBanking Guide.md) Corporate/priority customers may request for higher limits. Limits can be customized via branch or customer support, subject to approval and enhanced security.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: ZX Bank | Document: netbanking guide | Section: ZX Bank – NetBanking Guide > Daily Transaction Limits (Indicative)
+- Service: NEFT/RTGS (Fund transfer) | Per day Limit: ₹10,00,000
+- Service: IMPS/UPI | Per day Limit: ₹2,00,000
+- Service: Bill Payments | Per day Limit: ₹1,00,000
+- Service: Own ZX Bank account Txns | Per day Limit: ₹20,00,000
+Note: Corporate/priority customers may request for higher limits. Limits can be customized via branch or customer support, subject to approval and enhanced security.
+--- [2] Company: ZX Bank | Document: current account overview | Section: ZX Bank Ltd. – Current Account Overview > Current Account Features
+- Zero Initial Deposit: Flexible opening policies with no hefty deposit requirements (as per eligibility).
+- Seamless Transactions: High monthly cash deposit/withdrawal limits.
+- Multi-Location Banking: Access to 560+ branches and 1,200+ ATMs across India and South Asia.
+- Digital Banking Suite: Instant fund transfers (IMPS/NEFT/RTGS), UPI payments, bill payments, mobile and net banking.
+- Personalised Cheque Book & Debit Card: Complimentary with every account.
+- Overdraft Facility: Business overdraft (subject to eligibility).
+- Dedicated Relationship Manager: For priority servicing.
+- Exclusive Offers: Discounted trade finance, corporate credit cards, and priority remittance.
+--- [3] Company: ZX Bank | Document: safety features | Section: ZX Bank – Safety Features Against Online Threats > 5. Secure Fund Transfer Controls
+- Transaction Limits: Daily/transaction limits for transfers, especially for new payees or high-risk transactions.
+- Beneficiary Verification: Adding new beneficiaries requires additional authentication.
+--- [4] Company: ZX Bank | Document: (upi) - zx bank asia | Section: Unified Payments Interface (UPI) – ZX Bank Asia > 🏦 UPI Daily Limits with ZX Bank
+- Transaction Type: Per Transaction Per Day (total) Max Transactions/Day | Limit: ₹1,00,000* ₹1,00,000* across all UPI transactions 20 transfers**
+--- [5] Company: ZX Bank | Document: network in mumbai | Section: ZX Bank Branch Network in Mumbai
+Mumbai, as a financial powerhouse of India, is central to ZX Bank's operations and service delivery. To ensure citywide coverage and facilitate ease of banking, ZX Bank has established a robust presence across all major regions-South, North, East, West, and Central Mumbai. With a network of 34 well-placed branches, customers can access retail, corporate, and digital banking services seamlessly from any part of the metropolis. Each branch is equipped with advanced infrastructure and knowledgeable staff, underlining ZX Bank's commitment to accessibility, convenience, and quality banking for all Mumbaikars.
+
+======================================================================
+QUESTION q0219: What services do ZX Bank ATMs offer?
+EXPECTED PASSAGES:
+  [P1] (file: ATMs at Railway Stations and Airports.md) **All ZX Bank ATMs at these locations support:** Cash Withdrawal, Balance Enquiry, Mini Statements, Fund Transfer (card-to-card), Fast Pay, and Recharge Services. Many ATMs have 24x7 security and multi-language interface.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: ZX Bank | Document: atms at railway stations and airports | Section: ZX Bank ATM Locations at Major Railway Stations and Airports > 20. Coimbatore, Tamil Nadu
+- Railway Stations:
+  - Coimbatore Junction (CBE)
+- Airports:
+  - Coimbatore International Airport
+All ZX Bank ATMs at these locations support: Cash Withdrawal, Balance Enquiry, Mini Statements, Fund Transfer (card-to-card), Fast Pay, and Recharge Services. Many ATMs have 24x7 security and multi-language interface.
+--- [2] Company: ZX Bank | Document: bank atms in bhutan | Section: ZX Bank ATMs in Bhutan
+Total ZX Bank ATMs in Bhutan: 15
+All ZX Bank ATMs offer: - 24/7 cash withdrawal - Balance inquiry - Ministatement printing - Cardless QR withdrawals (supported by ZX Bank Asia app)
+--- [3] Company: ZX Bank | Document: zx bank atms at major bus stands (india) | Section: ZX Bank ATMs at Major Bus Stands (India)
+ZX Bank ensures easy cash access for commuters by providing ATM services at major bus stands across the following cities:
+--- [4] Company: ZX Bank | Document: bank atms in bhutan | Section: ZX Bank ATMs in Bhutan
+ZX Bank offers convenient access to its digital banking services in Bhutan through a network of ATM locations. Below are the details of our available ATMs across the country (dummy addresses for representative purposes).
+--- [5] Company: ZX Bank | Document: bangladesh atm locations | Section: ZX Bank – Bangladesh ATM Locations
+ZX Bank provides convenient banking access across Bangladesh through its growing ATM network. Below is a list of our ATM locations and addresses:
+- No.: 1 | City: Dhaka | Address: Plot 12, Gulshan Avenue, Gulshan-2, Dhaka-1212
+- No.: 2 | City: Dhaka | Address: 101 Motijheel Commercial Area, Dhaka-1000
+- No.: 3 | City: Chattogram | Address: 33 Agrabad C/A, Chattogram-4100
+- No.: 4 | City: Sylhet | Address: 15 Zindabazar, Sylhet-3100
+- No.: 5 | City: Khulna | Address: 55 Upper Jessore Road, Khulna-9100
+- No.: 6 | City: Rajshahi | Address: 8 Boalia, Rajshahi-6000
+- No.: 7 | City: Barisal | Address: 21 Sadar Road, Barisal-8200
+- No.: 8 | City: Rangpur | Address: 40 Station Road, Rangpur-5400
+- No.: 9 | City: Mymensingh | Address: 73 Kachijhuli, Mymensingh-2200
+- No.: 10 | City: Cumilla | Address: 92 Kandirpar, Cumilla-3500
+- No.: 11 | City: Narayanganj | Address: 7 Tanbazar, Narayanganj-1400
+- No.: 12 | City: Gazipur | Address: 65 Joydebpur, Gazipur-1700
+- No.: 13 | City: Bogura | Address: 20 Sherpur Road, Bogura-5800
+- No.: 14 | City: Jessore | Address: 13 Monihar More, Jessore-7400
+- No.: 15 | City: Savar | Address: 44 Thana Road, Savar, Dhaka-1340
+- No.: 16 | City: Sirajganj | Address: 77 Station Road, Sirajganj-6700
+- No.: 17 | City: Tangail | Address: 11 Pouroshova Road, Tangail-1900
+- No.: 18 | City: Pabna | Address: 29 Hazi Ahmed Road, Pabna-6600
+
+======================================================================
+QUESTION q0233: What benefits does the ZX Bank Salary Saving Account offer?
+EXPECTED PASSAGES:
+  [P1] (file: Salary Saving Account.md) - Zero Balance Facility: No need to maintain a minimum balance.
+- Instant Account Opening: Open via digital onboarding or at any branch.
+- Free Debit Card: Complimentary international card for transactions.
+- Auto Sweep Fixed Deposit: Surplus funds transfer for higher returns.
+- Unlimited Fund Transfers: Free via IMPS, NEFT, RTGS, and UPI.
+- Preferential Loan Rates: Special rates on loans.
+- Bill Payments & Recharge: Pay bills and recharge instantly via the app.
+- AI-powered Banking Assistant: 24x7 help from Zia, your smart assistant.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: ZX Bank | Document: salary saving account | Section: ZX Bank Ltd. – Salary Saving Account
+Welcome to the ZX Bank Salary Saving Account! This specially designed account brings salaried professionals a host of features, flexibility, and exclusive benefits. Discover everything you need to know about account features, the application process, minimum balance requirements, and the exclusive Savings Account Kit you receive upon opening your account.
+--- [2] Company: ZX Bank | Document: salary saving account | Section: ZX Bank Ltd. – Salary Saving Account > Salary Saving Account Features
+- Zero Balance Facility: No need to maintain a minimum balance - enjoy complete convenience.
+- Instant Account Opening: Open your account instantly via digital onboarding or at any branch.
+- Free Debit Card: Complimentary international debit card for secure and easy transactions.
+- Auto Sweep Fixed Deposit: Automatic transfer of surplus funds into Fixed Deposits for higher returns.
+- Unlimited Fund Transfers: Free and unlimited fund transfers via IMPS, NEFT, RTGS, and UPI.
+- Preferential Loan Rates: Special interest rates on personal loans, home loans, and car loans.
+- Bill Payments & Recharge: Pay utility bills and recharge mobile/DTH instantly via the ZX Bank app.
+- AI-powered Banking Assistant: 24x7 help from Zia, your smart banking assistant.
+--- [3] Company: ZX Bank | Document: savings account overview | Section: ZX Bank Ltd. – Savings Account Overview
+ZX Bank's Savings Account is designed to give you a blend of convenience, security, and rewarding benefits, with a focus on easy access and digital-first banking. Below you'll find detailed information on features, application process, minimum balance, and the exclusive Savings Account Kit offered to new account holders.
+--- [4] Company: ZX Bank | Document: salary saving account | Section: ZX Bank Ltd. – Salary Saving Account > Savings Account Welcome Kit
+All new Salary Saving Account holders receive an exclusive Savings Account Kit, which includes:
+- ZX Bank Branded Travel Bag
+  - Sturdy, stylish, and perfect for business or leisure trips.
+- International Travel Adapter (4 Plugs, 150 Countries)
+  - Seamlessly connect your devices worldwide
+  - Includes EU, UK, US, and AUS plugs
+  - USB charging ports for convenience
+- Welcome Letter & Account Documents
+  - Account number, debit card, and net banking credentials
+- Debit Card
+  - International validity and contactless features
+--- [5] Company: ZX Bank | Document: salary saving account | Section: ZX Bank Ltd. – Salary Saving Account > Minimum Balance Requirement
+- Zero Minimum Balance!
+  - Salary Saving Account holders enjoy a true zero-balance facility, with no penalties for non-maintenance.
+
+======================================================================
+QUESTION q0225: How many ATMs are located in Delhi compared to Chennai?
+EXPECTED PASSAGES:
+  [P1] (file: ZX Bank ATM Network at Major Parks – India.md) Delhi ATMs:
+1. Lodhi Gardens ATM
+2. Deer Park ATM
+3. Nehru Park ATM
+4. Central Park ATM
+5. Japanese Park ATM
+6. Indraprastha Park ATM
+  [P2] (file: ZX Bank ATM Network at Major Parks – India.md) Chennai ATMs:
+1. Semmozhi Poonga ATM
+2. Guindy National Park ATM
+3. Anna Nagar Tower Park ATM
+4. Natesan Park ATM
+5. Tholkappia Poonga (Adyar Eco Park) ATM
+6. Chetpet EcoPark ATM
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: ZX Bank | Document: zx bank atms at major bus stands (india) | Section: ZX Bank ATMs at Major Bus Stands (India) > Delhi – National Capital Territory
+1. ISBT Kashmere Gate Bus Stand ATM
+  - Address: ISBT Kashmere Gate, Maharana Pratap ISBT, Delhi, 110006
+2. Sarai Kale Khan Bus Stand ATM
+  - Address: Sarai Kale Khan Bus Stand, Ring Road, Delhi, 110013
+3. Anand Vihar ISBT Bus Stand ATM
+  - Address: Anand Vihar Terminal, Delhi, 110092
+4. Dwarka Sector 21 Bus Stand ATM
+  - Address: Dwarka Sector 21, Metro Station Bus Stand, Delhi, 110077
+5. Maharana Pratap ISBT ATM
+  - Address: Maharana Pratap ISBT, GT Road, Kashmere Gate, Delhi, 110006
+6. Delhi Gate Bus Stand ATM
+  - Address: Delhi Gate, Daryaganj, Delhi, 110002
+--- [2] Company: ZX Bank | Document: zx bank atm network at major parks - india | Section: ZX Bank ATM Network at Major Parks – India > Delhi – National Capital Territory
+1. Lodhi Gardens ATM
+  - Address: Gate 1, Lodhi Road, New Delhi, 110003
+2. Deer Park ATM
+  - Address: Near Main Entrance, Hauz Khas, New Delhi, 110016
+3. Nehru Park ATM
+  - Address: Vinay Marg Entry, Chanakyapuri, New Delhi, 110021
+4. Central Park ATM
+  - Address: Connaught Place, Rajiv Chowk Metro Exit 4, New Delhi, 110001
+5. Japanese Park ATM
+  - Address: Gate 2, Sector 11, Rohini, New Delhi, 110085
+6. Indraprastha Park ATM
+  - Address: Main Entry, Ring Road, Sarai Kale Khan, New Delhi, 110013
+--- [3] Company: ZX Bank | Document: atms at famous restaurants | Section: ZX Bank: ATMs at Famous Restaurants (India’s Major Cities) > Delhi – National Capital Territory
+1. 1. Karim's 16, Jama Masjid, Chandni Chowk, Delhi 110006
+2. 2. Bukhara ITC Maurya, Sardar Patel Marg, Delhi 110021
+3. 3. Indian Accent The Lodhi, Lodhi Road, New Delhi 110003
+--- [4] Company: ZX Bank | Document: zx bank atms at major bus stands (india) | Section: ZX Bank ATMs at Major Bus Stands (India) > Chennai – Tamil Nadu
+1. Chennai Mofussil Bus Terminus (CMBT) ATM
+  - Address: CMBT, Koyambedu, Chennai, 600107
+2. Tambaram Bus Stand ATM
+  - Address: East Tambaram, GST Road, Chennai, 600059
+3. Broadway Bus Stand ATM
+  - Address: Broadway Bus Terminus, Parrys, Chennai, 600108
+4. Adyar Bus Depot ATM
+  - Address: Adyar Bus Stand, Sardar Patel Road, Chennai, 600020
+5. T Nagar Bus Stand ATM
+  - Address: Pondy Bazaar, T Nagar, Chennai, 600017
+6. Anna Nagar West Bus Depot ATM
+  - Address: 15th Main Road, Anna Nagar West, Chennai, 600040
+--- [5] Company: ZX Bank | Document: zx bank atm network at major parks - india | Section: ZX Bank ATM Network at Major Parks – India > Chennai – Tamil Nadu
+1. Semmozhi Poonga ATM
+  - Address: Cathedral Road Entrance, Teynampet, Chennai, 600086
+2. Guindy National Park ATM
+  - Address: Near Main Gate, Rangeguindy, Chennai, 600022
+3. Anna Nagar Tower Park ATM
+  - Address: Park Entry, 2nd Ave, Anna Nagar, Chennai, 600040
+4. Natesan Park ATM
+  - Address: North Boag Road, T. Nagar, Chennai, 600017
+5. Tholkappia Poonga (Adyar Eco Park) ATM
+  - Address: Greenways Road Entry, Raja Annamalai Puram, Chennai, 600028
+6. Chetpet EcoPark ATM
+  - Address: Main Entry, Chetpet, Chennai, 600031
+
+======================================================================
+QUESTION q0234: How can I apply for a ZX Bank Salary Saving Account online?
+EXPECTED PASSAGES:
+  [P1] (file: Salary Saving Account.md) 1. Visit [www.zxbank.asia](https://www.zxbank.asia) or download the ZX Bank Asia Mobile App.
+2. Click on “Open Salary Saving Account”.
+3. Complete e-KYC verification by uploading Aadhaar, PAN, and salary slip.
+4. Fill out the application form with basic and employment details.
+5. Review and submit the application to receive the account number instantly.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: ZX Bank | Document: salary saving account | Section: ZX Bank Ltd. – Salary Saving Account > How to Apply for a Salary Saving Account > Online Steps
+1. Visit www.zxbank.asia or Download the ZX Bank Asia Mobile App.
+2. Click on "Open Salary Saving Account".
+3. Complete e-KYC verification: Upload Aadhaar, PAN, and latest salary slip.
+4. Fill out the application form: Provide basic and employment details.
+5. Review and submit: Verify details and submit application. Receive account number instantly.
+--- [2] Company: ZX Bank | Document: salary saving account | Section: ZX Bank Ltd. – Salary Saving Account > How to Apply for a Salary Saving Account > Branch Process
+1. Visit your nearest ZX Bank branch.
+2. Ask for the Salary Saving Account Opening Form.
+3. Submit documents: ID proof, address proof, PAN card, and salary slip.
+4. Complete biometric/KYC process with bank representative.
+5. Receive account kit and activation confirmation.
+--- [3] Company: ZX Bank | Document: savings account overview | Section: ZX Bank Ltd. – Savings Account Overview > How to Apply for a ZX Bank Savings Account > 1. Via Mobile App or Website
+- Download the ZX Bank Asia app (Android/iOS) or visit www.zxbank.asia
+- Click "Open Savings Account"
+- Fill in your details and upload necessary documents (PAN/ID, Address Proof)
+- Complete e-KYC via video or Aadhaar OTP
+- Account activation is done within minutes!
+--- [4] Company: ZX Bank | Document: current account overview | Section: ZX Bank Ltd. – Current Account Overview > How to Apply for a Current Account
+Online Process: 1. Visit www.zxbank.asia. 2. Click on 'Open Current Account'. 3. Complete digital e-KYC with Aadhaar and PAN. 4. Upload business documents (as applicable). 5. Choose branch & verify mobile/email via OTP. 6. Receive instant account number and digital onboarding kit.
+--- [5] Company: ZX Bank | Document: savings account overview | Section: ZX Bank Ltd. – Savings Account Overview > How to Apply for a ZX Bank Savings Account > 2. At Branch
+- Visit your nearest ZX Bank branch
+- Submit KYC documents with a duly filled application form
+- Staff will assist you with on-the-spot e-KYC
+- Collect your Welcome Kit instantly
+
+======================================================================
+QUESTION q0229: How can I activate ZX Bank NetBanking online?
+EXPECTED PASSAGES:
+  [P1] (file: NetBanking Guide.md) 1. Visit [ZX Bank Asia Website](https://www.zxbank.asia)
+2. Click on **‘NetBanking Login’** and select **‘New User/Register’**
+3. Enter:
+ - Customer ID (from passbook/account statement)
+ - Registered mobile number
+ - Verification via OTP
+4. Set your NetBanking username and password.
+5. Login and set transactional password & security questions.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: ZX Bank | Document: netbanking guide | Section: ZX Bank – NetBanking Guide > How to Activate ZX Bank NetBanking > 1. Self-Registration (Online)
+1. Visit ZX Bank Asia Website
+2. Click on 'NetBanking Login' and select 'New User/Register'
+3. Enter:
+  - Customer ID (from passbook/account statement)
+  - Registered mobile number
+  - Verification via OTP
+4. Set your NetBanking username and password.
+5. Login and set transactional password & security questions.
+--- [2] Company: ZX Bank | Document: netbanking guide | Section: ZX Bank – NetBanking Guide > How to Activate ZX Bank NetBanking > 2. Activation via Branch
+- Visit any ZX Bank branch.
+- Fill NetBanking registration form.
+- Receive welcome kit/activation link on mobile/email.
+- Set your login and transaction password.
+--- [3] Company: ZX Bank | Document: netbanking guide | Section: ZX Bank – NetBanking Guide > How to Activate ZX Bank NetBanking > 3. Activation via Mobile App
+- Download the ZX Bank Asia app (Android/iOS).
+- Select 'Register for NetBanking'.
+- Follow in-app instructions (similar to online self-registration).
+--- [4] Company: ZX Bank | Document: zx bank asia mobile app guide | Section: ZX Bank Asia Mobile App Guide > 2. How to Activate Mobile Banking
+1. Open the ZX Bank Asia App.
+2. Tap on Register / Activate.
+3. Enter your registered mobile number & customer ID/account number.
+4. Authenticate via OTP sent to your mobile.
+5. Set your preferred login PIN or configure biometric authentication (fingerprint/Face ID).
+6. Complete e-KYC verification if prompted.
+--- [5] Company: ZX Bank | Document: current account overview | Section: ZX Bank Ltd. – Current Account Overview > How to Apply for a Current Account
+Online Process: 1. Visit www.zxbank.asia. 2. Click on 'Open Current Account'. 3. Complete digital e-KYC with Aadhaar and PAN. 4. Upload business documents (as applicable). 5. Choose branch & verify mobile/email via OTP. 6. Receive instant account number and digital onboarding kit.
+
+======================================================================
+QUESTION q0239: How can I contact the South Nagpur ZX Bank branch at Hanuman Nagar?
+EXPECTED PASSAGES:
+  [P1] (file: Branches in Nagpur.md) ## South Nagpur
+
+| Branch Address | IFSC Code | Contact Number |
+|----------------------------------------------------|---------------|------------------|
+| House No. 98, Hanuman Nagar, Near Balaji Temple | ZXIN0000332 | 0712-2504777 |
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: ZX Bank | Document: branches in nagpur | Section: ZX Bank Branches in Nagpur > South Nagpur
+- Branch Address: Ground Floor, Amar Complex, Manewada | IFSC Code: ZXIN0000331 | Contact Number: 0712-2224911
+- Branch Address: Main Road House No. 98, Hanuman Nagar, Near Balaji Temple | IFSC Code: ZXIN0000332 | Contact Number: 0712-2504777
+--- [2] Company: ZX Bank | Document: kanpur branch network | Section: ZX Bank Ltd. – Kanpur Branch Network Overview > South Kanpur
+- Branch Address: 401 Kidwai Nagar, South Kanpur-208011 | IFSC Code: ZXIN0002001 | Contact Number: 0512-2540944
+- Branch Address: 17/8 Barra Main Road, South Kanpur-208027 | IFSC Code: ZXIN0002002 | Contact Number: 0512-2697483
+- Branch Address: LIG-405, Yashoda Nagar, Kanpur-208011 | IFSC Code: ZXIN0002003 | Contact Number: 0512-2550023
+- Branch Address: 172 Krishna Nagar, South Kanpur-208007 | IFSC Code: ZXIN0002004 | Contact Number: 0512-2534166
+- Branch Address: 9A Ratanlal Nagar, South Kanpur-208022 | IFSC Code: ZXIN0002005 | Contact Number: 0512-2658765
+--- [3] Company: ZX Bank | Document: branches in nagpur | Section: ZX Bank Branches in Nagpur
+Nagpur stands as a key urban and commercial hub in central India, and ZX Bank has strategically established its branch network across the city to support individuals, businesses, and digital-first banking. Customers in Nagpur benefit from well-distributed access to financial services, with branches spanning all cardinal regions-North, South, East, West, and Central Nagpur-ensuring convenience, extended reach, and seamless banking for all residents.
+--- [4] Company: ZX Bank | Document: jaipur branch network | Section: ZX Bank Ltd. – Branch Network in Jaipur > North Jaipur Branches
+- Branch Address: Plot 12, Amba Bari, Sikar Road, North Jaipur | IFSC Code: ZXIN0001201 | Contact Number: 0141-2231201
+- Branch Address: 74, Hanuman Nagar, KH Road, North Jaipur | IFSC Code: ZXIN0001202 | Contact Number: 0141-2231202
+- Branch Address: 25, Kedia Palace, Khatipura Road, North Jaipur | IFSC Code: ZXIN0001203 | Contact Number: 0141-2231203
+- Branch Address: SB-66, Jhotwara Industrial Area, North Jaipur | IFSC Code: ZXIN0001204 | Contact Number: 0141-2231204
+- Branch Address: A-17, Shastri Nagar Main, North Jaipur | IFSC Code: ZXIN0001205 | Contact Number: 0141-2231205
+--- [5] Company: ZX Bank | Document: branches in nagpur | Section: ZX Bank Branches in Nagpur > West Nagpur
+- Branch Address: 1st Floor, Harmony Towers, Hingna Road | IFSC Code: ZXIN0000351 | Contact Number: 0712-2462188
+- Branch Address: Plot 33, Pratap Nagar Square, Amravati Road | IFSC Code: ZXIN0000352 | Contact Number: 0712-2293302
+
+======================================================================
+QUESTION q0230: What are the different ways to activate ZX Bank NetBanking?
+EXPECTED PASSAGES:
+  [P1] (file: NetBanking Guide.md) 1. **Self-Registration (Online)**
+2. **Activation via Branch**
+3. **Activation via Mobile App**
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: ZX Bank | Document: netbanking guide | Section: ZX Bank – NetBanking Guide > How to Activate ZX Bank NetBanking > 1. Self-Registration (Online)
+1. Visit ZX Bank Asia Website
+2. Click on 'NetBanking Login' and select 'New User/Register'
+3. Enter:
+  - Customer ID (from passbook/account statement)
+  - Registered mobile number
+  - Verification via OTP
+4. Set your NetBanking username and password.
+5. Login and set transactional password & security questions.
+--- [2] Company: ZX Bank | Document: netbanking guide | Section: ZX Bank – NetBanking Guide > How to Activate ZX Bank NetBanking > 2. Activation via Branch
+- Visit any ZX Bank branch.
+- Fill NetBanking registration form.
+- Receive welcome kit/activation link on mobile/email.
+- Set your login and transaction password.
+--- [3] Company: ZX Bank | Document: netbanking guide | Section: ZX Bank – NetBanking Guide > How to Activate ZX Bank NetBanking > 3. Activation via Mobile App
+- Download the ZX Bank Asia app (Android/iOS).
+- Select 'Register for NetBanking'.
+- Follow in-app instructions (similar to online self-registration).
+--- [4] Company: ZX Bank | Document: zx bank asia mobile app guide | Section: ZX Bank Asia Mobile App Guide > 2. How to Activate Mobile Banking
+1. Open the ZX Bank Asia App.
+2. Tap on Register / Activate.
+3. Enter your registered mobile number & customer ID/account number.
+4. Authenticate via OTP sent to your mobile.
+5. Set your preferred login PIN or configure biometric authentication (fingerprint/Face ID).
+6. Complete e-KYC verification if prompted.
+--- [5] Company: ZX Bank | Document: cross-border payments | Section: Fast Cross-Border Payments with ZX Bank > How It Works
+1. Initiate Transfer
+  - Visit a ZX Bank branch, use our mobile app, or log in to NetBanking.
+2. Choose Your Recipient
+  - Send to ZX Bank or partner bank accounts in India, Sri Lanka, Nepal, or Bhutan.
+3. Select Amount & Currency
+  - Multi-currency options help recipients get the best value.
+4. Pay & Confirm
+  - Transparent, upfront fees shown before you pay.
+5. Track in Real-Time
+  - Monitor your transfer's status from start to finish.
+
+======================================================================
+QUESTION q0236: Does ZX Bank Salary Saving Account require maintaining a minimum balance?
+EXPECTED PASSAGES:
+  [P1] (file: Salary Saving Account.md) No, the Salary Saving Account holders enjoy a true zero-balance facility, with no penalties for non-maintenance.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: ZX Bank | Document: salary saving account | Section: ZX Bank Ltd. – Salary Saving Account > Minimum Balance Requirement
+- Zero Minimum Balance!
+  - Salary Saving Account holders enjoy a true zero-balance facility, with no penalties for non-maintenance.
+--- [2] Company: ZX Bank | Document: salary saving account | Section: ZX Bank Ltd. – Salary Saving Account > Salary Saving Account Features
+- Zero Balance Facility: No need to maintain a minimum balance - enjoy complete convenience.
+- Instant Account Opening: Open your account instantly via digital onboarding or at any branch.
+- Free Debit Card: Complimentary international debit card for secure and easy transactions.
+- Auto Sweep Fixed Deposit: Automatic transfer of surplus funds into Fixed Deposits for higher returns.
+- Unlimited Fund Transfers: Free and unlimited fund transfers via IMPS, NEFT, RTGS, and UPI.
+- Preferential Loan Rates: Special interest rates on personal loans, home loans, and car loans.
+- Bill Payments & Recharge: Pay utility bills and recharge mobile/DTH instantly via the ZX Bank app.
+- AI-powered Banking Assistant: 24x7 help from Zia, your smart banking assistant.
+--- [3] Company: ZX Bank | Document: salary saving account | Section: ZX Bank Ltd. – Salary Saving Account
+Welcome to the ZX Bank Salary Saving Account! This specially designed account brings salaried professionals a host of features, flexibility, and exclusive benefits. Discover everything you need to know about account features, the application process, minimum balance requirements, and the exclusive Savings Account Kit you receive upon opening your account.
+--- [4] Company: ZX Bank | Document: salary account to a savings account | Section: How to Convert Your Salary Account to a Savings Account at ZX Bank > Steps to Convert Salary Account to Savings Account > 4. Maintain Minimum Balance
+- Ensure you maintain the required minimum balance for Savings Accounts as per ZX Bank guidelines, to avoid charges.
+--- [5] Company: ZX Bank | Document: savings account overview | Section: ZX Bank Ltd. – Savings Account Overview > Minimum Balance Requirements
+- Account Type: Regular Savings | Minimum Balance: ₹5,000 (India) / LKR 3,000 (Sri Lanka)
+- Account Type: Digital Zero Balance | Minimum Balance: Nil (No minimum balance)
+- Account Type: Senior Citizens/Students | Minimum Balance: ₹1,000 (India)
+Note: Minimum balance varies by country and account variant. Please check with your local branch or the website for details.
+
+======================================================================
+QUESTION q0238: Does ZX Bank have a branch in East Nagpur?
+EXPECTED PASSAGES:
+  [P1] (file: Branches in Nagpur.md) ## East Nagpur
+
+| Branch Address | IFSC Code | Contact Number |
+|----------------------------------------------------|---------------|------------------|
+| Shop No. 5, Heritage Square, Wardhaman Nagar | ZXIN0000341 | 0712-2651881 |
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: ZX Bank | Document: branches in nagpur | Section: ZX Bank Branches in Nagpur
+Nagpur stands as a key urban and commercial hub in central India, and ZX Bank has strategically established its branch network across the city to support individuals, businesses, and digital-first banking. Customers in Nagpur benefit from well-distributed access to financial services, with branches spanning all cardinal regions-North, South, East, West, and Central Nagpur-ensuring convenience, extended reach, and seamless banking for all residents.
+--- [2] Company: ZX Bank | Document: branches in nagpur | Section: ZX Bank Branches in Nagpur > East Nagpur
+- Branch Address: Shop No. 5, Heritage Square, Wardhaman Nagar | IFSC Code: ZXIN0000341 | Contact Number: 0712-2651881
+--- [3] Company: ZX Bank | Document: branches in nagpur | Section: ZX Bank Branches in Nagpur > West Nagpur
+- Branch Address: 1st Floor, Harmony Towers, Hingna Road | IFSC Code: ZXIN0000351 | Contact Number: 0712-2462188
+- Branch Address: Plot 33, Pratap Nagar Square, Amravati Road | IFSC Code: ZXIN0000352 | Contact Number: 0712-2293302
+--- [4] Company: ZX Bank | Document: branches in nagpur | Section: ZX Bank Branches in Nagpur > North Nagpur
+- Branch Address: Shop No. 8-10, Millennium Plaza, Kamptee Road | IFSC Code: ZXIN0000321 | Contact Number: 0712-2748821
+- Branch Address: Plot 15, Gurudev Nagar, Near Rajpeth Chowk | IFSC Code: ZXIN0000322 | Contact Number: 0712-2709858
+--- [5] Company: ZX Bank | Document: kanpur branch network | Section: ZX Bank Ltd. – Kanpur Branch Network Overview
+ZX Bank Ltd. maintains a robust and accessible network across Kanpur, ensuring quality banking services are readily available to residents in every part of the city. The bank's strategic presence spans North, South, East, West, and Central Kanpur, providing retail and corporate services as well as convenient digital banking touchpoints. With well-distributed branches, Kanpur citizens benefit from modern banking infrastructure, financial advisory, and customer support in their localities.
+
+======================================================================
+QUESTION q0232: What are the daily transaction limits for ZX Bank NetBanking?
+EXPECTED PASSAGES:
+  [P1] (file: NetBanking Guide.md) | **Service** | **Per day Limit** |
+|---------------------------|-------------------------|
+| NEFT/RTGS (Fund transfer) | ₹10,00,000 |
+| IMPS/UPI | ₹2,00,000 |
+| Bill Payments | ₹1,00,000 |
+| Own ZX Bank account Txns | ₹20,00,000 |
+
+> **Note:** Corporate/priority customers may request for higher limits. Limits can be customized via branch or customer support, subject to approval and enhanced security.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: ZX Bank | Document: netbanking guide | Section: ZX Bank – NetBanking Guide > Daily Transaction Limits (Indicative)
+- Service: NEFT/RTGS (Fund transfer) | Per day Limit: ₹10,00,000
+- Service: IMPS/UPI | Per day Limit: ₹2,00,000
+- Service: Bill Payments | Per day Limit: ₹1,00,000
+- Service: Own ZX Bank account Txns | Per day Limit: ₹20,00,000
+Note: Corporate/priority customers may request for higher limits. Limits can be customized via branch or customer support, subject to approval and enhanced security.
+--- [2] Company: ZX Bank | Document: (upi) - zx bank asia | Section: Unified Payments Interface (UPI) – ZX Bank Asia > 🏦 UPI Daily Limits with ZX Bank
+- Transaction Type: Per Transaction Per Day (total) Max Transactions/Day | Limit: ₹1,00,000* ₹1,00,000* across all UPI transactions 20 transfers**
+--- [3] Company: ZX Bank | Document: safety features | Section: ZX Bank – Safety Features Against Online Threats > 5. Secure Fund Transfer Controls
+- Transaction Limits: Daily/transaction limits for transfers, especially for new payees or high-risk transactions.
+- Beneficiary Verification: Adding new beneficiaries requires additional authentication.
+--- [4] Company: ZX Bank | Document: current account overview | Section: ZX Bank Ltd. – Current Account Overview > Current Account Features
+- Zero Initial Deposit: Flexible opening policies with no hefty deposit requirements (as per eligibility).
+- Seamless Transactions: High monthly cash deposit/withdrawal limits.
+- Multi-Location Banking: Access to 560+ branches and 1,200+ ATMs across India and South Asia.
+- Digital Banking Suite: Instant fund transfers (IMPS/NEFT/RTGS), UPI payments, bill payments, mobile and net banking.
+- Personalised Cheque Book & Debit Card: Complimentary with every account.
+- Overdraft Facility: Business overdraft (subject to eligibility).
+- Dedicated Relationship Manager: For priority servicing.
+- Exclusive Offers: Discounted trade finance, corporate credit cards, and priority remittance.
+--- [5] Company: ZX Bank | Document: savings account overview | Section: ZX Bank Ltd. – Savings Account Overview > Savings Account Features
+- Attractive Interest Rates: Earn competitive interest on your daily balance.
+- Zero or Low Minimum Balance Options: Choose accounts that suit your needs and avoid penalties.
+- Instant Account Activation: Through fully digital onboarding (e-KYC) and AI-powered support.
+- Free International Debit Card: Accepted worldwide for shopping, travel, and online payments.
+- Seamless Digital Access: Manage your account via ZX Bank Asia mobile app and NetBanking.
+- UPI & QR Payments: Fast money transfers and secure payments on the go.
+- Reward Points: Earn rewards on all debit transactions.
+- Safe & Secure: Biometric login, card controls, and transaction alerts for peace of mind.
+- Nomination Facility: Assign a nominee for account safety.
+
+======================================================================
+QUESTION q0221: How is ZX Bank's ATM network distributed in Kathmandu compared to Pokhara?
+EXPECTED PASSAGES:
+  [P1] (file: Nepal ATM Locations.md) In Kathmandu, ZX Bank has ATMs at Thamel Branch, Patan Durbar Square, and New Baneshwor. In Pokhara, the ATMs are located at Lakeside and Mahendrapul.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: ZX Bank | Document: branch network in nepal | Section: ZX Bank Branch Network in Nepal
+ZX Bank has established a robust and customer-focused branch network across Nepal, ensuring that both urban and semi-urban populations have easy access to modern banking services. With a strategic focus on digital onboarding, remittance corridors, and personalized service, ZX Bank's 20 branches are thoughtfully distributed across key provinces. This broad presence enables efficient banking experiences, remittances, and financial inclusion in all major regions of the country.
+--- [2] Company: ZX Bank | Document: nepal atm locations | Section: ZX Bank: Nepal ATM Locations > Kathmandu
+- Thamel Branch ATM
+  - Address: 123 JP Road, Thamel, Kathmandu 44600
+- Patan Durbar Square ATM
+  - Address: Mangal Bazaar Road, Lalitpur, Kathmandu 44700
+- New Baneshwor ATM
+  - Address: 45 New Baneshwor Road, Kathmandu 44621
+--- [3] Company: ZX Bank | Document: about zx bank ltd | Section: ZX Bank Ltd. > Branch & ATM Network
+- Country: India | Branches: 560+ | ATMs: 1,200+
+- Country: Sri Lanka | Branches: 32 | ATMs: 40
+- Country: Bangladesh | Branches: 18 | ATMs: 30
+- Country: Bhutan | Branches: 8 | ATMs: 15
+- Country: Nepal | Branches: 20 | ATMs: 35
+--- [4] Company: ZX Bank | Document: branch network in nepal | Section: ZX Bank Branch Network in Nepal > Bagmati Province
+- Branch Address: 1. New Road, Kathmandu | IFSC Code: ZXIN0003001 | Contact Number: +977-1-4256011
+- Branch Address: 2. Lagankhel Chowk, Lalitpur | IFSC Code: ZXIN0003002 | Contact Number: +977-1-5531033
+- Branch Address: 3. Banepa Main Road, Kavre | IFSC Code: ZXIN0003003 | Contact Number: +977-11-661748
+- Branch Address: 4. Hetauda Bazar, Makwanpur | IFSC Code: ZXIN0003004 | Contact Number: +977-57-520848
+--- [5] Company: ZX Bank | Document: nepal atm locations | Section: ZX Bank: Nepal ATM Locations > Pokhara
+- Lakeside ATM
+  - Address: Phewa Lake Side, Gauri Ghat, Pokhara 33700
+- Mahendrapul ATM
+  - Address: Mahendrapul Road, Pokhara 33700
+
+======================================================================
+QUESTION q0227: When were the ATMs installed in major parks of Surat?
+EXPECTED PASSAGES:
+  [P1] (file: ZX Bank ATM Network at Major Parks – India.md) 1. Gopi Talav Park ATM - Entry Plaza, Rustampura, Surat, 395002
+2. Sarthana Nature Park ATM - Main Gate, Sarthana Jakatnaka, Surat, 395006
+3. VR Mall Garden ATM - VR Mall Entry, Dumas Road, Magdalla, Surat, 395007
+4. Indira Gandhi Garden ATM - Main Entrance, Athwalines, Surat, 395001
+5. Science Centre Park ATM - City Light Road, Surat, 395007
+6. Pal Lake Garden ATM - Garden Gate, Pal, Surat, 395009
+(Note: Installation dates not provided in the document.)
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: ZX Bank | Document: zx bank atm network at major parks - india | Section: ZX Bank ATM Network at Major Parks – India > Surat – Gujarat
+1. Gopi Talav Park ATM
+  - Address: Entry Plaza, Rustampura, Surat, 395002
+2. Sarthana Nature Park ATM
+  - Address: Main Gate, Sarthana Jakatnaka, Surat, 395006
+3. VR Mall Garden ATM
+  - Address: VR Mall Entry, Dumas Road, Magdalla, Surat, 395007
+4. Indira Gandhi Garden ATM
+  - Address: Main Entrance, Athwalines, Surat, 395001
+5. Science Centre Park ATM
+  - Address: City Light Road, Surat, 395007
+6. Pal Lake Garden ATM
+  - Address: Garden Gate, Pal, Surat, 395009
+--- [2] Company: ZX Bank | Document: atm locations at tech parks in major indian cities | Section: ZX Bank – ATM Locations at Tech Parks in Major Indian Cities > Surat – Gujarat
+1. 1. iTower IT Park Vesu Main Road, Vesu, Surat, Gujarat 395007
+2. 2. Surat Diamond Bourse (SDB IT Park) DREAM City, Khajod, Surat, Gujarat 394550
+3. 3. International Trade & Technology Park Udhna, Surat, Gujarat 394210
+--- [3] Company: ZX Bank | Document: zx bank atms at major bus stands (india) | Section: ZX Bank ATMs at Major Bus Stands (India) > Surat – Gujarat
+1. Surat Central ST Bus Stand ATM
+  - Address: Sardar Vallabhbhai Patel Market, Surat, 395003
+2. Adajan Bus Stand ATM
+  - Address: Adajan Patia Road, Adajan, Surat, 395009
+3. Udhna Bus Stand ATM
+  - Address: Udhna Main Road, Surat, 394210
+4. Varachha Bus Stand ATM
+  - Address: Varachha Main Road, Surat, 395006
+5. Ring Road Bus Stand ATM
+  - Address: Textile Market, Ring Road, Surat, 395002
+6. Athwa Gate Bus Stand ATM
+  - Address: Athwa Gate, Surat, 395001
+--- [4] Company: ZX Bank | Document: zx bank atm network at major parks - india | Section: ZX Bank ATM Network at Major Parks – India > Indore – Madhya Pradesh
+1. Pipliyapala Regional Park ATM
+  - Address: Main Entrance, Pipliyapala, Indore, 452001
+2. Meghdoot Garden ATM
+  - Address: Garden Entry, Vijay Nagar, Indore, 452010
+3. Sirpur Lake Park ATM
+  - Address: Bird Sanctuary Entry, Sirpur, Indore, 452020
+4. Nehru Park ATM
+  - Address: White Church Road, Indore, 452001
+5. Gommatgiri Park ATM
+  - Address: Main Entry, Airport Road, Indore, 452005
+6. Chhatri Bagh ATM
+  - Address: Main Gate, Navlakha, Indore, 452001
+--- [5] Company: ZX Bank | Document: zx bank atm network at major parks - india | Section: ZX Bank ATM Network at Major Parks – India > Bhopal – Madhya Pradesh
+1. Van Vihar National Park ATM
+  - Address: Main Gate, Lake View Road, Bhopal, 462003
+2. Kamla Park ATM
+  - Address: VIP Road Side, Prempura, Bhopal, 462003
+3. Rose Garden ATM
+  - Address: Entry Plaza, Shymala Hills, Bhopal, 462002
+4. Sair Sapata Park ATM
+  - Address: Main Entry, Van Vihar Road, Bhopal, 462003
+5. Kerwa Dam Park ATM
+  - Address: Near Forest Park, Mendora, Bhopal, 462001
+6. Shahpura Lake Garden ATM
+  - Address: Main Entrance, Shahpura, Bhopal, 462039

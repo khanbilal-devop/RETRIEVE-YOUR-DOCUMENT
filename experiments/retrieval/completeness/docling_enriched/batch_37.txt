@@ -1,0 +1,676 @@
+JUDGE BATCH 37: 22 questions
+
+QUESTION q0724: Why was Aventro Motors awarded the "Eco-Friendly Automaker of the Year" in 2023?
+EXPECTED PASSAGES:
+  [P1] (file: Aventro Awards & Recognitions.md) - **“Eco-Friendly Automaker of the Year”** 
+ *Clean Mobility India Awards 2023* 
+ For introducing sustainable manufacturing practices and electric drivetrains.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Aventro Motors | Document: aventro awards & recognitions | Section: Aventro Motors Pvt. Ltd. - Awards & Recognitions > Awards & Achievements > 2023
+- "Innovation in Hybrid Technology" Indian Automobile Innovation Forum 2023 For developing advanced hybrid powertrains across multiple models.
+- "Safety Award - Passenger Segment"
+  - SafeDrive India Conference 2023 Recognizing Aventro Bolt's industry-leading safety and crash-test ratings.
+- "Eco-Friendly Automaker of the Year" Clean Mobility India Awards 2023 For introducing sustainable manufacturing practices and electric drivetrains.
+--- [2] Company: Aventro Motors | Document: aventro awards & recognitions | Section: Aventro Motors Pvt. Ltd. - Awards & Recognitions > Overview
+Aventro Motors Pvt. Ltd. has been recognized for its excellence in research, innovation, customer satisfaction, and commitment to sustainability within the automotive industry. The company's state-of-the-art vehicles and services have earned several prestigious awards and industry recognitions.
+--- [3] Company: Aventro Motors | Document: aventro awards & recognitions | Section: Aventro Motors Pvt. Ltd. - Awards & Recognitions > Other Recognitions
+- Featured in "Most Trusted Brands in India" survey, 2023, by Business Insight Weekly.
+- Consistent 5-star ratings for multiple models in Global New Car Assessment Programme (Global NCAP), 2022-2024.
+- Recognized for CSR Initiatives in Automotive Sustainability, 2023.
+--- [4] Company: Aventro Motors | Document: aventro awards & recognitions | Section: Aventro Motors Pvt. Ltd. - Awards & Recognitions > Awards & Achievements > 2024
+- "Car Manufacturer of the Year" AutoTech India Awards 2024 For consistent innovation and leadership in India's passenger vehicle market.
+- "Best Electric Vehicle Launch" Green Wheels Expo 2024 Awarded for the successful launch of the Aventro Aero Electric variant.
+- "Best Customer Service Experience" National Auto Customer Choice Awards 2024 For outstanding after-sales and service center network across India.
+--- [5] Company: Aventro Motors | Document: about aventro motors | Section: Aventro Motors Pvt. Ltd. > Company History
+Aventro Motors was founded in 2011 in Gurugram, Haryana, with a vision to redefine the automotive landscape in India by offering a perfect blend of technology, affordability, and sustainability. Starting with a compact team of automobile enthusiasts, Aventro made its market debut in 2013 with the launch of the Aventro Aero.
+
+======================================================================
+QUESTION q0729: Why might a customer choose the ZX trim of the Bolt Sedan over the Base trim?
+EXPECTED PASSAGES:
+  [P1] (file: Aventro Bolt Sedan.md) The ZX trim offers enhanced features such as a 360° surround view camera, premium audio, higher-level ADAS, leather seats, and a sunroof, providing more luxury and technology compared to the Base trim, which includes standard safety and infotainment features.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Aventro Motors | Document: aventro bolt sedan | Section: Aventro Motors Pvt. Ltd. > Bolt Sedan
+Aventro Bolt Sedan is a premium mid-size sedan from Aventro Motors, designed for comfort, performance, and innovation. It is available in four fuel types-Petrol, Diesel, Electric, and Hybrid-each offered in three trims: Base, X, and ZX.
+--- [2] Company: Aventro Motors | Document: aventro bolt sedan | Section: Aventro Motors Pvt. Ltd. > Why Choose Bolt Sedan?
+- Performance: Available with best-in-segment petrol, diesel, electric, and hybrid engines.
+- Technology: State-of-the-art infotainment and safety features with ADAS.
+- Luxury: Top trims offer leather seats, premium audio, and connected technology.
+- Value: Feature-rich across all variants.
+--- [3] Company: Aventro Motors | Document: aventro motors variants & pricing | Section: Aventro Motors Pvt. Ltd. > Aventro Car Models – Variants & Pricing > 2. Bolt (Sedan)
+- Variant: Petrol | Trim: Base | Price (Lakh): 12.0
+- Variant: Petrol | Trim: X | Price (Lakh): 12.5
+- Variant: Petrol | Trim: ZX | Price (Lakh): 13.0
+- Variant: Diesel | Trim: Base | Price (Lakh): 16.0
+- Variant: Diesel | Trim: X | Price (Lakh): 16.5
+- Variant: Diesel | Trim: ZX | Price (Lakh): 17.0
+- Variant: Electric | Trim: Base | Price (Lakh): 19.0
+- Variant: Electric | Trim: X | Price (Lakh): 19.5
+- Variant: Electric | Trim: ZX | Price (Lakh): 20.0
+- Variant: Hybrid | Trim: Base | Price (Lakh): 15.5
+- Variant: Hybrid | Trim: X | Price (Lakh): 16.0
+- Variant: Hybrid | Trim: ZX | Price (Lakh): 16.5
+--- [4] Company: Aventro Motors | Document: aventro bolt sedan | Section: Aventro Motors Pvt. Ltd. > Available Variants & Prices
+- Fuel Type: Petrol | Trim: Base | Notable Features: Touchscreen infotainment, ABS, Airbags, Fabric seats | Ex- Showroom Price (Lakh ₹): 8.2
+- Fuel Type: Petrol | Trim: X | Notable Features: 11-inch Infotainment, ADAS Level 1, Enhanced Styling, Fabric seats | Ex- Showroom Price (Lakh ₹): 8.7
+- Fuel Type: Petrol | Trim: ZX | Notable Features: 360° Camera, 11-inch Infotainment, Harmon Audio, ADAS Level 2, Leather seats, Sunroof | Ex- Showroom Price (Lakh ₹): 9.2
+- Fuel Type: Diesel | Trim: Base | Notable Features: Same as Petrol Base, Diesel engine | Ex- Showroom Price (Lakh ₹): 10.2
+- Fuel Type: Diesel | Trim: X | Notable Features: Same as Petrol X, Diesel engine | Ex- Showroom Price (Lakh ₹): 10.7
+- Fuel Type: Diesel | Trim: ZX | Notable Features: Same as Petrol ZX, Diesel engine | Ex- Showroom Price (Lakh ₹): 11.2
+- Fuel Type: Electric | Trim: Base | Notable Features: Standard features, EV powertrain, Fast charging support | Ex- Showroom Price (Lakh ₹): 15.2
+- Fuel Type: Electric | Trim: X | Notable Features: 11-inch Infotainment, ADAS Level 1, EV powertrain | Ex- Showroom Price (Lakh ₹): 15.7
+- Fuel Type: Electric | Trim: ZX | Notable Features: All ZX features, Electric powertrain, Fast charging, Harmon audio | Ex- Showroom Price (Lakh ₹): 16.2
+- Fuel Type: Hybrid | Trim: Base | Notable Features: Standard features, Hybrid tech, high efficiency | Ex- Showroom Price (Lakh ₹): 11.7
+- Fuel Type: Hybrid | Trim: X | Notable Features: 11-inch Infotainment, ADAS Level 1, Hybrid tech | Ex- Showroom Price (Lakh ₹): 12.2
+- Fuel Type: Hybrid | Trim: ZX | Notable Features: All ZX features, Hybrid tech, Harmon audio | Ex- Showroom Price (Lakh ₹): 12.7
+--- [5] Company: Aventro Motors | Document: aventro bolt sedan | Section: Aventro Motors Pvt. Ltd. > Why Choose Bolt Sedan?
+Aventro Bolt Sedan is designed for buyers seeking a blend of performance, advanced technology, comfort, and safety-all at an accessible price point.
+
+======================================================================
+QUESTION q0731: What are Velvera's sustainability initiatives?
+EXPECTED PASSAGES:
+  [P1] (file: environmental_policy.md) At Velvera, sustainability is not an afterthought — it's part of our design philosophy. From ethical sourcing to green logistics, every step is optimized to minimize environmental impact without compromising performance or innovation.
+  [P2] (file: environmental_policy.md) Sustainability Initiatives include Carbon Neutral Packaging, a Plastic-Free Experience, a Trade-In & Recycling Program, Energy Efficiency, Conflict-Free Materials, and Eco-Friendly Accessories.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Velvera Technologies | Document: environmental_policy | Section: Environmental Commitment > Sustainability Initiatives
+- Carbon Neutral Packaging All Velvera packaging is made from 100% recycled paper, printed with soy-based inks, and manufactured in carbon-neutral facilities.
+- ** Plastic-Free Experience**
+  - Zero plastic across packaging - including tapes, wraps, and trays. In-
+--- [2] Company: Velvera Technologies | Document: environmental_policy | Section: Environmental Commitment > Sustainability Initiatives
+stead, we use biodegradable fiber-based cushioning and compostable seals.
+- ** Trade-In & Recycling Program** Recycle your old Velvera or any brand's device responsibly through our TakeBack+ program.
+  - Instant trade-in value at velvera.com/trade-in
+  - Certified e-waste recycling partners
+  - Earn up to ₹1,500 in green credits
+--- [3] Company: Velvera Technologies | Document: environmental_policy | Section: Environmental Commitment
+At Velvera, sustainability is not an afterthought - it's part of our design philosophy. From ethical sourcing to green logistics, every step is optimized to minimize environmental impact without compromising performance or innovation.
+--- [4] Company: Velvera Technologies | Document: velevra_company | Section: Velvera COMPANY OVERVIEW > EXECUTIVE SUMMARY
+Velvera represents a paradigm shift in mobile technology, positioning itself as the premium alternative to mass-market smartphone manufacturers. Founded on the principle that technology should enhance human potential rather than exploit it, we deliver meticulously crafted mobile devices that prioritize user agency, privacy, and sustainable innovation. Our differentiated approach combines enterprise-grade security with consumerfriendly design, targeting discerning users who demand both performance and principles from their technology investments.
+--- [5] Company: Velvera Technologies | Document: awards_and_recognition | Section: Velvera: Awards and Recognition
+- Award / Recognition: Red Dot Product Design Award - Winner | OrganizationYear Recognized Prod- uct/CategoryDescription: Red Dot GmbH & Co. KG | OrganizationYear Recognized Prod- uct/CategoryDescription: 2025Velvera One Pro | OrganizationYear Recognized Prod- uct/CategoryDescription: Honored for exceptional product design harmonizing ergonomics, aesthetics, and sustainability. | Country: Germany
+- Award / Recognition: Global 100 Most Ethical Companies | OrganizationYear Recognized Prod- uct/CategoryDescription: Ethisphere Institute | OrganizationYear Recognized Prod- uct/CategoryDescription: 2025Corporate Ethics & Responsi- bility | OrganizationYear Recognized Prod- uct/CategoryDescription: Awarded for transparent supply chain, fair labor, and industry-leading privacy standards. | Country: USA
+- Award / Recognition: Privacy Innovation Award - Mobile | OrganizationYear Recognized Prod- uct/CategoryDescription: European Data Pro- tection Authority | OrganizationYear Recognized Prod- uct/CategoryDescription: 2024Hardware- level Privacy & Security | OrganizationYear Recognized Prod- uct/CategoryDescription: Recognized for world-class device encryption and hardware-embedded privacy on all Velvera devices. | Country: EU
+- Award / Recognition: Best Green Consumer Electronics Brand | OrganizationYear Recognized Prod- uct/CategoryDescription: GreenTech World Awards | OrganizationYear Recognized Prod- uct/CategoryDescription: 2025Sustainability & Circular Economy Cited for carbon-neutral | OrganizationYear Recognized Prod- uct/CategoryDescription: manufacturing, recyclable packaging, and take-back/e-waste | Country: UK
+- Award / Recognition: IF Design Award - Communica- | OrganizationYear Recognized Prod- uct/CategoryDescription: International Forum Design (iF) | OrganizationYear Recognized Prod- uct/CategoryDescription: 2025Velvera Nexus 1 Pro | OrganizationYear Recognized Prod- uct/CategoryDescription: programs. Honored for minimalist interface and seamless AI integration enhancing productivity and | Country: Germany
+- Award / Recognition: tion Technology Mobile Security Leadership Award Gold Certification - EcoVadis | OrganizationYear Recognized Prod- uct/CategoryDescription: Frost & Sullivan EcoVadis SAS | OrganizationYear Recognized Prod- uct/CategoryDescription: 2024Enterprise Mobile Security Social, Gover- nance | OrganizationYear Recognized Prod- uct/CategoryDescription: accessibility. Awarded for pioneering secure boot architecture and device management for enterprise clients. 2025Environmental, Scored in the top 5% globally for sustainability and ethical business practices. | Country: USA France
+- Award / Recognition: Editor's Choice - Best Premium Smartphone | OrganizationYear Recognized Prod- uct/CategoryDescription: TechRadar Global Awards | OrganizationYear Recognized Prod- uct/CategoryDescription: 2025Velvera One Ultra | OrganizationYear Recognized Prod- uct/CategoryDescription: Selected for build quality, software longevity, and privacy-first features amid fierce competition. | Country: UK/Global
+- Award / Recognition: Outstanding Contribution to Circular Tech | OrganizationYear Recognized Prod- uct/CategoryDescription: Sustainable Tech Founda- tion | OrganizationYear Recognized Prod- uct/CategoryDescription: 2025Device Longevity & Material Recovery | OrganizationYear Recognized Prod- uct/CategoryDescription: Recognized for achieving 90%+ recyclable materials across all product lines. | Country: Switzerland
+- Award / Recognition: Top Startup Employer - Consumer Technology | OrganizationYear Recognized Prod- uct/CategoryDescription: LinkedIn / Digital India Chamber | OrganizationYear Recognized Prod- uct/CategoryDescription: 2024Corporate Culture & Em- ployee Growth | OrganizationYear Recognized Prod- uct/CategoryDescription: Named for progressive workplace policies, upskilling, and strong employee retention rates. | Country: India
+
+======================================================================
+QUESTION q0701: What should a pregnant woman do in case of a car accident?
+EXPECTED PASSAGES:
+  [P1] (file: Advice for Pregnant Women While in a Car.md) - You are in a car accident, no matter how minor.
+- You notice any vaginal bleeding, contractions, loss of fluid, or abnormal pain after travel.
+  [P2] (file: Advice for Pregnant Women While in a Car.md) **Stay Safe – Your comfort and your baby’s safety come first! If in doubt, consult your physician before traveling.**
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Aventro Motors | Document: advice for pregnant women while in a car | Section: Advice for Pregnant Women While in a Car > 6. Emergency Preparedness
+- Phone Charged: Keep your phone fully charged and within reach.
+- Emergency Numbers: Have emergency contact and hospital numbers saved.
+- Medical Records: Carry a copy of your pregnancy-related medical records, especially for long trips.
+--- [2] Company: Aventro Motors | Document: advice for pregnant women while in a car | Section: Advice for Pregnant Women While in a Car > 9. Get Immediate Medical Attention If:
+- You are in a car accident, no matter how minor.
+- You notice any vaginal bleeding, contractions, loss of fluid, or abnormal pain after travel.
+--- [3] Company: Aventro Motors | Document: advice for pregnant women while in a car | Section: Advice for Pregnant Women While in a Car > 9. Get Immediate Medical Attention If:
+Stay Safe - Your comfort and your baby's safety come first! If in doubt, consult your physician before traveling.
+--- [4] Company: Aventro Motors | Document: advice for pregnant women while in a car | Section: Advice for Pregnant Women While in a Car > 1. Always Wear Your Seat Belt Properly
+- Three-Point Seat Belt: Use both lap and shoulder belts.
+- Lap Belt: Position it under the belly, low on the hips, and across the upper thighs. It should never go across your stomach.
+- Shoulder Belt: Place it between the breasts and to the side of your belly.
+- Never Place Belt Behind Back or Under Arm: This reduces its effectiveness and can be dangerous.
+--- [5] Company: Aventro Motors | Document: advice for pregnant women while in a car | Section: Advice for Pregnant Women While in a Car
+Traveling by car is common during pregnancy, but it's important to prioritize safety and comfort for both mother and baby. Here's a quick guide with essential advice:
+
+======================================================================
+QUESTION q0730: How can I book a test drive for the Bolt Sedan?
+EXPECTED PASSAGES:
+  [P1] (file: Aventro Bolt Sedan.md) To book a test drive or for more information, contact your nearest Aventro dealership or visit [aventromotors.com](http://aventromotors.com).
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Aventro Motors | Document: aventro bolt sedan | Section: Aventro Motors Pvt. Ltd. > Why Choose Bolt Sedan?
+To book a test drive or for more information, contact your nearest Aventro dealership or visit aventromotors.com.
+--- [2] Company: Aventro Motors | Document: test drive at your doorstep | Section: Request a Test Drive at Your Doorstep > How It Works
+1. Choose Your Car Select from 20 models across Hatchback, Sedan, and SUV categories, with Petrol, Diesel, Electric, and Hybrid variants.
+2. Pick a Convenient Time Let us know your preferred date and time for the test drive.
+3. We Bring the Car to You Our representative will arrive at your location for the test drive at the scheduled time.
+4. Explore & Experience Take your time to explore features, ask questions, and experience the drive.
+--- [3] Company: Aventro Motors | Document: test drive at your doorstep | Section: Request a Test Drive at Your Doorstep > Book a Test Drive
+Required Details: - Full Name - Mobile Number - Email Address - Preferred Model & Variant (e.g., Aventro Zoom Petrol ZX) - Preferred Date & Time - Complete Address for Test Drive - Any Special Requests/Comments
+--- [4] Company: Aventro Motors | Document: aventro bolt sedan | Section: Aventro Motors Pvt. Ltd. > Bolt Sedan
+Aventro Bolt Sedan is a premium mid-size sedan from Aventro Motors, designed for comfort, performance, and innovation. It is available in four fuel types-Petrol, Diesel, Electric, and Hybrid-each offered in three trims: Base, X, and ZX.
+--- [5] Company: Aventro Motors | Document: test drive at your doorstep | Section: Request a Test Drive at Your Doorstep > Book a Test Drive
+Fill in the form below or contact us directly:
+- Phone: +91 124 1234567
+- Email: info@aventromotors.com
+
+======================================================================
+QUESTION q0739: How does the Custom Device Configuration feature differ from standard configurations in Velvera's Corporate Booking Plan?
+EXPECTED PASSAGES:
+  [P1] (file: corporate_booking.md) The Custom Device Configuration feature allows devices to be pre-loaded with enterprise software, security settings, and company branding, unlike standard configurations which may not include personalized settings or software tailored to corporate needs.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Velvera Technologies | Document: corporate_booking | Section: Corporate Booking Plan — Customizability Documentation > Standard Plan Inclusions
+- Feature: Bulk Device Booking Dedicated Account Manager Custom Device Configuration Flexible Delivery Scheduling Priority Support & SLAs Device Lifecycle Management Enterprise Dashboard Access Flexible Payment Options E-waste & Upgrade Programs | Description: Order smartphones, tablets, wearables, and accessories in customizable bundles Single point-of-contact for all business queries and escalation Pre-load corporate apps, Wi-Fi credentials, device policies, and asset tags before dispatch Staggered or consolidated shipments according to business milestones or regional rollouts Priority resolution timelines, 24/7 remote tech support, and site visit scheduling on request Advance-replacement service, warranty & accidental damage upgrade options Real-time tracking of order progress, device inventory, and service tickets Credit terms up to 60 days, staged payments, and consolidated invoicing Reverse logistics for retired devices, discounted upgrade paths for existing fleet
+--- [2] Company: Velvera Technologies | Document: corporate_booking_faqs | Section: Velvera Technologies > Corporate Booking Plan — Frequently Asked Questions > Can I customize device configurations for different departments?
+Yes, configurations (apps, settings, asset tags) can be department or regionspecific, managed via the booking portal or through your Account Manager.
+--- [3] Company: Velvera Technologies | Document: build_your_own | Section: Velvera Build Your Own Product Plan — Configure Your Custom Device > Device Customization Options
+- Attribute: Series | Available Choices: Velvera One, Velvera One Pro, Velvera One Ultra, Velvera Edge, Velvera Edge Pro, Velvera Nexus, Velvera Core, Velvera Start
+- Attribute: Display | Available Choices: 6.1" OLED (Edge), 6.5" AMOLED 120Hz (One), 6.7" AMOLED HDR10+ (One Pro), 6.9" LTPO 2.0 144Hz (Ultra), 6.6"/6.8" HDR10 OLED (Nexus)
+- Attribute: Processor | Available Choices: Octa-core V5 Chip, V5+ AI-Tuned SoC, NeuralCore X/X+, Snapdragon 695, Snapdragon 720G, Helio G85
+- Attribute: Storage | Available Choices: 64GB, 128GB, 256GB, 512GB, 1TB, 2TB
+- Attribute: RAM | Available Choices: 3GB, 4GB, 6GB, 8GB, 12GB, 16GB, 20GB
+- Attribute: Camera | Available Choices: 13MP Single, 16MP Dual, 50MP+12MP Dual AI, 64MP Triple
+- Attribute: System | Available Choices: + Macro, Quad Camera + Periscope Zoom
+- Attribute: Colors | Available Choices: Titanium Gray, Deep Ocean Blue, Rose Gold, Midnight Black, Cloud Gray, Sage Green, Arctic White, Coral Pink, Classic
+- Attribute: Battery | Available Choices: Black, Pearl White, Sky Blue, Forest Green 4000mAh, 4400mAh, 4500mAh, 4600mAh, 5000mAh, 6000mAh, 6500mAh
+- Attribute: Special | Available Choices: Fast Charging, Wireless Charging, AI Studio, On-device
+- Attribute: Features | Available Choices: Transcription, Multi-language Translation, Diving Mode (Watch), IP69K
+- Attribute: Operating System | Available Choices: VelveraOS, VelveraOS Lite
+- Attribute: Accessories | Available Choices: Leather Case, Clear Case, Rugged Case, Screen Protector, Velvera Pencil, Velvera Keyboard, 65W GaN Charger, Wireless Dock, SuperSafe Battery, Stand Pro
+- Attribute: Warranty | Available Choices: 1 Year Standard, 2 Years Extended, 3 Years Premium
+--- [4] Company: Velvera Technologies | Document: corporate_booking | Section: Corporate Booking Plan — Customizability Documentation
+Velvera offers a flexible, enterprise-ready Corporate Booking Plan designed for organizations seeking tailored procurement, deployment, and management of Velvera products at scale. The plan emphasizes customizability, volume-based benefits, and dedicated support to align with diverse corporate needs.
+--- [5] Company: Velvera Technologies | Document: build_your_own | Section: Velvera Build Your Own Product Plan — Configure Your Custom Device > Notes
+- All customized plans are eligible for free shipping and priority technical support.
+- Devices are delivered pre-configured and fully functional, with userselected accessories included in the package.
+- Each configuration undergoes comprehensive quality control and performance tuning prior to shipment.
+
+======================================================================
+QUESTION q0737: How do I initiate a corporate booking with Velvera?
+EXPECTED PASSAGES:
+  [P1] (file: corporate_booking.md) To initiate a corporate booking, contact Velvera's Corporate Sales Desk at corpbusiness@velvera.com or call +91-22-4800-7541. A Dedicated Account Manager will be assigned within 48 hours of inquiry receipt.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Velvera Technologies | Document: corporate_booking | Section: Corporate Booking Plan — Customizability Documentation > Contact & Next Steps
+To initiate a corporate booking or request a demonstration: - Corporate Sales Desk: corpbusiness@velvera.com - Phone (Business Support): +91-
+--- [2] Company: Velvera Technologies | Document: corporate_booking | Section: Corporate Booking Plan — Customizability Documentation
+Velvera offers a flexible, enterprise-ready Corporate Booking Plan designed for organizations seeking tailored procurement, deployment, and management of Velvera products at scale. The plan emphasizes customizability, volume-based benefits, and dedicated support to align with diverse corporate needs.
+--- [3] Company: Velvera Technologies | Document: servicing_details | Section: Servicing Details
+Service Process Overview: - Service booking: Initiate via Velvera App, website, or by contacting the nearest service center. - Diagnosis: Certified engineers assess reported issues, typically within 24 hours of product receipt. - Quote & Approval: Estimate shared for any non-warranty services or accidental damage; repairs begin post-approval. - Status Tracking: Transparent updates through app, SMS, and email notifications. - Delivery & Feedback: Products can be collected in person or delivered to the customer's address upon request.
+--- [4] Company: Velvera Technologies | Document: corporate_booking | Section: Corporate Booking Plan — Customizability Documentation > Contact & Next Steps
+For full schedule of plan benefits and options, log in to the Velvera Enterprise Portal.
+Velvera Corporate Booking Plan - Scalable, Secure, Personalized.
+--- [5] Company: Velvera Technologies | Document: corporate_booking | Section: Corporate Booking Plan — Customizability Documentation > Customizability Options > 1. Product Selection Flexibility
+Example: A corporate customer books 350 devices:
+- 200 × Velvera One Pro 256GB (Deep Ocean Blue)
+- 90 × Velvera Pad Pro 12.9" 256GB (with Velvera Keyboard & Pencil)
+- 60 × Velvera Watch Deluxe 46mm (Silver)
+
+======================================================================
+QUESTION q0726: How does the Bolt Sedan compare to other Aventro models?
+EXPECTED PASSAGES:
+  [P1] (file: Aventro Bolt Sedan.md) Aventro Bolt Sedan is a premium mid-size sedan from Aventro Motors, designed for comfort, performance, and innovation. It offers a variety of fuel options, seating capacity, and advanced technology features, which might differ from other Aventro models that could focus on different segments.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Aventro Motors | Document: aventro bolt sedan | Section: Aventro Motors Pvt. Ltd. > Bolt Sedan
+Aventro Bolt Sedan is a premium mid-size sedan from Aventro Motors, designed for comfort, performance, and innovation. It is available in four fuel types-Petrol, Diesel, Electric, and Hybrid-each offered in three trims: Base, X, and ZX.
+--- [2] Company: Aventro Motors | Document: aventro bolt sedan | Section: Aventro Motors Pvt. Ltd. > Why Choose Bolt Sedan?
+Aventro Bolt Sedan is designed for buyers seeking a blend of performance, advanced technology, comfort, and safety-all at an accessible price point.
+--- [3] Company: Aventro Motors | Document: aventro bolt sedan | Section: Aventro Motors Pvt. Ltd. > Why Choose Bolt Sedan?
+- Performance: Available with best-in-segment petrol, diesel, electric, and hybrid engines.
+- Technology: State-of-the-art infotainment and safety features with ADAS.
+- Luxury: Top trims offer leather seats, premium audio, and connected technology.
+- Value: Feature-rich across all variants.
+--- [4] Company: Aventro Motors | Document: aventro motors variants & pricing | Section: Aventro Motors Pvt. Ltd. > Aventro Car Models – Variants & Pricing > 2. Bolt (Sedan)
+- Variant: Petrol | Trim: Base | Price (Lakh): 12.0
+- Variant: Petrol | Trim: X | Price (Lakh): 12.5
+- Variant: Petrol | Trim: ZX | Price (Lakh): 13.0
+- Variant: Diesel | Trim: Base | Price (Lakh): 16.0
+- Variant: Diesel | Trim: X | Price (Lakh): 16.5
+- Variant: Diesel | Trim: ZX | Price (Lakh): 17.0
+- Variant: Electric | Trim: Base | Price (Lakh): 19.0
+- Variant: Electric | Trim: X | Price (Lakh): 19.5
+- Variant: Electric | Trim: ZX | Price (Lakh): 20.0
+- Variant: Hybrid | Trim: Base | Price (Lakh): 15.5
+- Variant: Hybrid | Trim: X | Price (Lakh): 16.0
+- Variant: Hybrid | Trim: ZX | Price (Lakh): 16.5
+--- [5] Company: Aventro Motors | Document: aventro motors variants & pricing | Section: Aventro Motors Pvt. Ltd. > Aventro Car Models – Variants & Pricing > 2. Bolt (Sedan)
+- Variant: Electric | Trim: ZX | Price (Lakh): 16.2
+- Variant: Hybrid | Trim: Base | Price (Lakh): 11.7
+- Variant: Hybrid | Trim: X | Price (Lakh): 12.2
+- Variant: Hybrid | Trim: ZX | Price (Lakh): 12.7
+
+======================================================================
+QUESTION q0723: Has Aventro Motors been recognized for innovation in hybrid technology?
+EXPECTED PASSAGES:
+  [P1] (file: Aventro Awards & Recognitions.md) - **“Innovation in Hybrid Technology”** 
+ *Indian Automobile Innovation Forum 2023* 
+ For developing advanced hybrid powertrains across multiple models.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Aventro Motors | Document: aventro awards & recognitions | Section: Aventro Motors Pvt. Ltd. - Awards & Recognitions > Awards & Achievements > 2023
+- "Innovation in Hybrid Technology" Indian Automobile Innovation Forum 2023 For developing advanced hybrid powertrains across multiple models.
+- "Safety Award - Passenger Segment"
+  - SafeDrive India Conference 2023 Recognizing Aventro Bolt's industry-leading safety and crash-test ratings.
+- "Eco-Friendly Automaker of the Year" Clean Mobility India Awards 2023 For introducing sustainable manufacturing practices and electric drivetrains.
+--- [2] Company: Aventro Motors | Document: about aventro motors | Section: Aventro Motors Pvt. Ltd. > Company Overview
+Aventro Motors Pvt. Ltd. is one of India's rapidly growing automobile manufacturers, renowned for its innovation in both conventional and alternative powertrain technologies. The company offers a comprehensive lineup of passenger cars that includes petrol, diesel, electric, and hybrid variants.
+--- [3] Company: Aventro Motors | Document: aventro awards & recognitions | Section: Aventro Motors Pvt. Ltd. - Awards & Recognitions > Overview
+Aventro Motors Pvt. Ltd. has been recognized for its excellence in research, innovation, customer satisfaction, and commitment to sustainability within the automotive industry. The company's state-of-the-art vehicles and services have earned several prestigious awards and industry recognitions.
+--- [4] Company: Aventro Motors | Document: aventro awards & recognitions | Section: Aventro Motors Pvt. Ltd. - Awards & Recognitions > Awards & Achievements > 2024
+- "Car Manufacturer of the Year" AutoTech India Awards 2024 For consistent innovation and leadership in India's passenger vehicle market.
+- "Best Electric Vehicle Launch" Green Wheels Expo 2024 Awarded for the successful launch of the Aventro Aero Electric variant.
+- "Best Customer Service Experience" National Auto Customer Choice Awards 2024 For outstanding after-sales and service center network across India.
+--- [5] Company: Aventro Motors | Document: about aventro motors | Section: Aventro Motors Pvt. Ltd. > Growth Journey (Year-wise Highlights)
+- Year: 2011 | Milestone: Company Founded in Gurugram, Haryana | Annual Employees: 10 | Notable Milestone: R&D setup
+- Year: 2013 | Milestone: Launched Aventro Aero (Petrol & Diesel) | Annual Employees: 100 | Notable Milestone: First model released
+- Year: 2015 | Milestone: Inaugurated manufacturing plant in Haryana | Annual Employees: 300 | Notable Milestone: Factory operational
+- Year: 2017 | Milestone: Rolled out Electric & Hybrid Variants | Annual Employees: 500 | Notable Milestone: Entered EVs/Hybrids
+- Year: 2019 | Milestone: 10th dealership opened; 1,000th car on road | Annual Employees: 1200 | Notable Milestone: Market expansion
+- Year: 2020 | Milestone: Green-tech investor funding | Annual Employees: 1500 | Notable Milestone: EV development boost
+- Year: 2021 | Milestone: Launched advanced infotainment & connected car features | Annual Employees: 1700 | Notable Milestone: Digital innovation
+- Year: 2023 | Milestone: 20+ service centers across India; launched "Aventro Zen" | Annual Employees: 2000 | Notable Milestone: National footprint
+- Year: 2024 | Milestone: Crossed 50,000 cumulative vehicle sales | Annual Employees: 2100 | Notable Milestone: Sales milestone
+
+======================================================================
+QUESTION q0728: Tell me about the features available in the ZX trim of Bolt Sedan.
+EXPECTED PASSAGES:
+  [P1] (file: Aventro Bolt Sedan.md) The ZX trim of the Aventro Bolt Sedan offers features like a 360° surround view camera, an 11-inch infotainment system with Harmon premium audio, ADAS Level 2, powered leather seats, and a powered sunroof.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Aventro Motors | Document: aventro bolt sedan | Section: Aventro Motors Pvt. Ltd. > Key Specifications
+- Body Type: Sedan
+- Seating Capacity: 5
+- Boot Space: 470 litres (approx.)
+- Transmission: Manual / Automatic (varies by variant)
+- Fuel Options: Petrol, Diesel, Electric, Hybrid
+- Infotainment System: Up to 11-inch touchscreen (X & ZX)
+- ADAS: Level 1 (X), Level 2 (ZX)
+- Sunroof: Available in ZX trim
+- Upholstery: Fabric (Base & X), Leather (ZX)
+- Speakers: Premium Harmon System (ZX)
+- Safety: ABS, EBD, Multiple Airbags (Standard across all variants)
+--- [2] Company: Aventro Motors | Document: aventro bolt sedan | Section: Aventro Motors Pvt. Ltd. > Available Variants & Prices
+- Fuel Type: Petrol | Trim: Base | Notable Features: Touchscreen infotainment, ABS, Airbags, Fabric seats | Ex- Showroom Price (Lakh ₹): 8.2
+- Fuel Type: Petrol | Trim: X | Notable Features: 11-inch Infotainment, ADAS Level 1, Enhanced Styling, Fabric seats | Ex- Showroom Price (Lakh ₹): 8.7
+- Fuel Type: Petrol | Trim: ZX | Notable Features: 360° Camera, 11-inch Infotainment, Harmon Audio, ADAS Level 2, Leather seats, Sunroof | Ex- Showroom Price (Lakh ₹): 9.2
+- Fuel Type: Diesel | Trim: Base | Notable Features: Same as Petrol Base, Diesel engine | Ex- Showroom Price (Lakh ₹): 10.2
+- Fuel Type: Diesel | Trim: X | Notable Features: Same as Petrol X, Diesel engine | Ex- Showroom Price (Lakh ₹): 10.7
+- Fuel Type: Diesel | Trim: ZX | Notable Features: Same as Petrol ZX, Diesel engine | Ex- Showroom Price (Lakh ₹): 11.2
+- Fuel Type: Electric | Trim: Base | Notable Features: Standard features, EV powertrain, Fast charging support | Ex- Showroom Price (Lakh ₹): 15.2
+- Fuel Type: Electric | Trim: X | Notable Features: 11-inch Infotainment, ADAS Level 1, EV powertrain | Ex- Showroom Price (Lakh ₹): 15.7
+- Fuel Type: Electric | Trim: ZX | Notable Features: All ZX features, Electric powertrain, Fast charging, Harmon audio | Ex- Showroom Price (Lakh ₹): 16.2
+- Fuel Type: Hybrid | Trim: Base | Notable Features: Standard features, Hybrid tech, high efficiency | Ex- Showroom Price (Lakh ₹): 11.7
+- Fuel Type: Hybrid | Trim: X | Notable Features: 11-inch Infotainment, ADAS Level 1, Hybrid tech | Ex- Showroom Price (Lakh ₹): 12.2
+- Fuel Type: Hybrid | Trim: ZX | Notable Features: All ZX features, Hybrid tech, Harmon audio | Ex- Showroom Price (Lakh ₹): 12.7
+--- [3] Company: Aventro Motors | Document: aventro bolt sedan | Section: Aventro Motors Pvt. Ltd. > Highlighted Features by Trim > ZX (adds over X)
+- 360° surround view camera
+- 11-inch infotainment system with Harmon premium audio
+- ADAS Level 2 (Auto Emergency Braking, Enhanced Lane Keep Assist, Adaptive Cruise)
+- Powered leather seats
+- Powered sunroof
+--- [4] Company: Aventro Motors | Document: aventro bolt sedan | Section: Aventro Motors Pvt. Ltd. > Bolt Sedan
+Aventro Bolt Sedan is a premium mid-size sedan from Aventro Motors, designed for comfort, performance, and innovation. It is available in four fuel types-Petrol, Diesel, Electric, and Hybrid-each offered in three trims: Base, X, and ZX.
+--- [5] Company: Aventro Motors | Document: aventro bolt sedan | Section: Aventro Motors Pvt. Ltd. > Why Choose Bolt Sedan?
+- Performance: Available with best-in-segment petrol, diesel, electric, and hybrid engines.
+- Technology: State-of-the-art infotainment and safety features with ADAS.
+- Luxury: Top trims offer leather seats, premium audio, and connected technology.
+- Value: Feature-rich across all variants.
+
+======================================================================
+QUESTION q0734: What are Velvera's future sustainability goals for 2025–2030?
+EXPECTED PASSAGES:
+  [P1] (file: environmental_policy.md) Velvera aims for Net Zero Manufacturing by 2028, plans to launch modular smartphones and tablets with user-replaceable parts by 2026, and will offer certified carbon offset programs for purchases to contribute to reforestation and clean energy projects.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Velvera Technologies | Document: awards_and_recognition | Section: Velvera: Awards and Recognition
+- Award / Recognition: Red Dot Product Design Award - Winner | OrganizationYear Recognized Prod- uct/CategoryDescription: Red Dot GmbH & Co. KG | OrganizationYear Recognized Prod- uct/CategoryDescription: 2025Velvera One Pro | OrganizationYear Recognized Prod- uct/CategoryDescription: Honored for exceptional product design harmonizing ergonomics, aesthetics, and sustainability. | Country: Germany
+- Award / Recognition: Global 100 Most Ethical Companies | OrganizationYear Recognized Prod- uct/CategoryDescription: Ethisphere Institute | OrganizationYear Recognized Prod- uct/CategoryDescription: 2025Corporate Ethics & Responsi- bility | OrganizationYear Recognized Prod- uct/CategoryDescription: Awarded for transparent supply chain, fair labor, and industry-leading privacy standards. | Country: USA
+- Award / Recognition: Privacy Innovation Award - Mobile | OrganizationYear Recognized Prod- uct/CategoryDescription: European Data Pro- tection Authority | OrganizationYear Recognized Prod- uct/CategoryDescription: 2024Hardware- level Privacy & Security | OrganizationYear Recognized Prod- uct/CategoryDescription: Recognized for world-class device encryption and hardware-embedded privacy on all Velvera devices. | Country: EU
+- Award / Recognition: Best Green Consumer Electronics Brand | OrganizationYear Recognized Prod- uct/CategoryDescription: GreenTech World Awards | OrganizationYear Recognized Prod- uct/CategoryDescription: 2025Sustainability & Circular Economy Cited for carbon-neutral | OrganizationYear Recognized Prod- uct/CategoryDescription: manufacturing, recyclable packaging, and take-back/e-waste | Country: UK
+- Award / Recognition: IF Design Award - Communica- | OrganizationYear Recognized Prod- uct/CategoryDescription: International Forum Design (iF) | OrganizationYear Recognized Prod- uct/CategoryDescription: 2025Velvera Nexus 1 Pro | OrganizationYear Recognized Prod- uct/CategoryDescription: programs. Honored for minimalist interface and seamless AI integration enhancing productivity and | Country: Germany
+- Award / Recognition: tion Technology Mobile Security Leadership Award Gold Certification - EcoVadis | OrganizationYear Recognized Prod- uct/CategoryDescription: Frost & Sullivan EcoVadis SAS | OrganizationYear Recognized Prod- uct/CategoryDescription: 2024Enterprise Mobile Security Social, Gover- nance | OrganizationYear Recognized Prod- uct/CategoryDescription: accessibility. Awarded for pioneering secure boot architecture and device management for enterprise clients. 2025Environmental, Scored in the top 5% globally for sustainability and ethical business practices. | Country: USA France
+- Award / Recognition: Editor's Choice - Best Premium Smartphone | OrganizationYear Recognized Prod- uct/CategoryDescription: TechRadar Global Awards | OrganizationYear Recognized Prod- uct/CategoryDescription: 2025Velvera One Ultra | OrganizationYear Recognized Prod- uct/CategoryDescription: Selected for build quality, software longevity, and privacy-first features amid fierce competition. | Country: UK/Global
+- Award / Recognition: Outstanding Contribution to Circular Tech | OrganizationYear Recognized Prod- uct/CategoryDescription: Sustainable Tech Founda- tion | OrganizationYear Recognized Prod- uct/CategoryDescription: 2025Device Longevity & Material Recovery | OrganizationYear Recognized Prod- uct/CategoryDescription: Recognized for achieving 90%+ recyclable materials across all product lines. | Country: Switzerland
+- Award / Recognition: Top Startup Employer - Consumer Technology | OrganizationYear Recognized Prod- uct/CategoryDescription: LinkedIn / Digital India Chamber | OrganizationYear Recognized Prod- uct/CategoryDescription: 2024Corporate Culture & Em- ployee Growth | OrganizationYear Recognized Prod- uct/CategoryDescription: Named for progressive workplace policies, upskilling, and strong employee retention rates. | Country: India
+--- [2] Company: Velvera Technologies | Document: environmental_policy | Section: Environmental Commitment > Future Goals (2025–2030)
+For more on our sustainability roadmap, visit: velvera.com/sustainability
+Velvera - Technology, Refined. Life, Elevated.
+Crafted with precision. Powered by innovation. Designed for tomorrow.
+--- [3] Company: Velvera Technologies | Document: velevra_company | Section: Velvera COMPANY OVERVIEW > PRODUCT ROADMAP OVERVIEW
+- Timeline: 2025-2026 | Priority Area: Core Device Portfolio | Key Deliverables: Velvera Pro, Standard, Compact models | Strategic Impact: Market entry and brand establishment
+- Timeline: 2025-2026 | Priority Area: Ecosystem Foundation | Key Deliverables: Wireless charging, audio accessories, cloud services | Strategic Impact: Revenue diversification and user retention
+- Timeline: 2025-2026 | Priority Area: Market Expansion | Key Deliverables: European Union, Canada, Australia launch | Strategic Impact: Geographic revenue growth
+- Timeline: 2026-2028 | Priority Area: Product Diversification | Key Deliverables: Tablets, wearables, smart home devices | Strategic Impact: Portfolio expansion and market leadership
+- Timeline: 2026-2028 | Priority Area: Technology Leadership | Key Deliverables: Advanced AI processing, next-gen connectivity | Strategic Impact: Innovation positioning and IP development
+- Timeline: 2028+ | Priority Area: Industry Leadership | Key Deliverables: Premium market leadership position | Strategic Impact: Sustainable competitive advantage
+--- [4] Company: Velvera Technologies | Document: environmental_policy | Section: Environmental Commitment > Future Goals (2025–2030)
+- Net Zero Manufacturing by 2028 Fully transition to renewable energy in all manufacturing sites globally.
+- Circular Design Commitment Launch modular smartphones and tablets with user-replaceable parts by 2026.
+- Certified Carbon Offset Program Offer opt-in offsets for all online purchases, contributing to reforestation and clean energy projects.
+--- [5] Company: Velvera Technologies | Document: velevra_company | Section: Velvera COMPANY OVERVIEW > CORE VALUES FRAMEWORK > COMPETITIVE DIFFERENTIATION
+Packaging Innovation eliminates single-use plastics in favor of biodegradable or reusable alternatives for all product protection and presentation materials. This initiative will achieve 100% plastic-free packaging by 2025.
+
+======================================================================
+QUESTION q0725: How does Aventro Nova compare with other entry-level hatchbacks?
+EXPECTED PASSAGES:
+  [P1] (file: Aventro Awards & Recognitions.md) - **“Best Entry-level Hatchback”** 
+ *Car Reviewers Guild of India 2021* 
+ For Aventro Nova’s class-leading value, mileage, and features.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Aventro Motors | Document: aventro awards & recognitions | Section: Aventro Motors Pvt. Ltd. - Awards & Recognitions > Awards & Achievements > 2021
+- "Best Entry-level Hatchback" Car Reviewers Guild of India 2021 For Aventro Nova's class-leading value, mileage, and features.
+- "Top Auto Employer" India Great Place to Work Survey 2021 Recognizing industry-best workplace culture and employee development.
+--- [2] Company: Aventro Motors | Document: aventro bolt sedan | Section: Aventro Motors Pvt. Ltd. > Available Variants & Prices
+- Fuel Type: Petrol | Trim: Base | Notable Features: Touchscreen infotainment, ABS, Airbags, Fabric seats | Ex- Showroom Price (Lakh ₹): 8.2
+- Fuel Type: Petrol | Trim: X | Notable Features: 11-inch Infotainment, ADAS Level 1, Enhanced Styling, Fabric seats | Ex- Showroom Price (Lakh ₹): 8.7
+- Fuel Type: Petrol | Trim: ZX | Notable Features: 360° Camera, 11-inch Infotainment, Harmon Audio, ADAS Level 2, Leather seats, Sunroof | Ex- Showroom Price (Lakh ₹): 9.2
+- Fuel Type: Diesel | Trim: Base | Notable Features: Same as Petrol Base, Diesel engine | Ex- Showroom Price (Lakh ₹): 10.2
+- Fuel Type: Diesel | Trim: X | Notable Features: Same as Petrol X, Diesel engine | Ex- Showroom Price (Lakh ₹): 10.7
+- Fuel Type: Diesel | Trim: ZX | Notable Features: Same as Petrol ZX, Diesel engine | Ex- Showroom Price (Lakh ₹): 11.2
+- Fuel Type: Electric | Trim: Base | Notable Features: Standard features, EV powertrain, Fast charging support | Ex- Showroom Price (Lakh ₹): 15.2
+- Fuel Type: Electric | Trim: X | Notable Features: 11-inch Infotainment, ADAS Level 1, EV powertrain | Ex- Showroom Price (Lakh ₹): 15.7
+- Fuel Type: Electric | Trim: ZX | Notable Features: All ZX features, Electric powertrain, Fast charging, Harmon audio | Ex- Showroom Price (Lakh ₹): 16.2
+- Fuel Type: Hybrid | Trim: Base | Notable Features: Standard features, Hybrid tech, high efficiency | Ex- Showroom Price (Lakh ₹): 11.7
+- Fuel Type: Hybrid | Trim: X | Notable Features: 11-inch Infotainment, ADAS Level 1, Hybrid tech | Ex- Showroom Price (Lakh ₹): 12.2
+- Fuel Type: Hybrid | Trim: ZX | Notable Features: All ZX features, Hybrid tech, Harmon audio | Ex- Showroom Price (Lakh ₹): 12.7
+--- [3] Company: Aventro Motors | Document: aventro spark hatchback | Section: Aventro Spark Hatchback > Variants & Pricing
+- Variant: Base | Fuel Type: Petrol | Price (Lakh, Ex- Showroom): 4.9 | Major Features: Standard Infotainment, Manual AC, Dual Airbags, Central Locking
+- Variant: X | Fuel Type: Petrol | Price (Lakh, Ex- Showroom): 5.4 | Major Features: 11-inch Infotainment, ADAS Level 1, Automatic Climate, Alloy Wheels, Reverse Parking Camera
+- Variant: ZX | Fuel Type: Petrol | Price (Lakh, Ex- Showroom): 5.9 | Major Features: 11-inch Infotainment, Harman System, 360° Camera, ADAS Level 2, Leather Seats, LED Lights
+- Variant: Base | Fuel Type: Diesel | Price (Lakh, Ex- Showroom): 6.9 | Major Features: Standard Infotainment, Manual AC, Dual Airbags, Central Locking
+- Variant: X | Fuel Type: Diesel | Price (Lakh, Ex- Showroom): 7.4 | Major Features: 11-inch Infotainment, ADAS Level 1, Automatic Climate, Alloy Wheels, Reverse Parking Camera
+- Variant: ZX | Fuel Type: Diesel | Price (Lakh, Ex- Showroom): 7.9 | Major Features: 11-inch Infotainment, Harman System, 360° Camera, ADAS Level 2, Leather Seats, LED Lights
+- Variant: Base | Fuel Type: Electric 11.9 | Price (Lakh, Ex- Showroom): Electric 11.9 | Major Features: Standard Infotainment, E-ABS, Regenerative Brakes, Dual Airbags
+- Variant: X | Fuel Type: Electric 12.4 | Price (Lakh, Ex- Showroom): Electric 12.4 | Major Features: 11-inch Infotainment, ADAS Level 1, Automatic Climate, Alloy Wheels, Fast Charging
+- Variant: ZX | Fuel Type: Electric 12.9 | Price (Lakh, Ex- Showroom): Electric 12.9 | Major Features: 11-inch Infotainment, Harman System, 360° Camera, ADAS Level 2, Leather Seats, Fast Charging, LED Lights
+- Variant: Base | Fuel Type: Hybrid | Price (Lakh, Ex- Showroom): 8.4 | Major Features: Standard Infotainment, Dual Airbags, Central Locking
+- Variant: X | Fuel Type: Hybrid | Price (Lakh, Ex- Showroom): 8.9 | Major Features: 11-inch Infotainment, ADAS Level 1, Automatic Climate, Alloy Wheels
+- Variant: ZX | Fuel Type: Hybrid | Price (Lakh, Ex- Showroom): 9.4 | Major Features: 11-inch Infotainment, Harman System, 360° Camera, ADAS Level 2, Leather Seats, LED Lights
+--- [4] Company: Aventro Motors | Document: aventro glory suv | Section: Aventro Motors Pvt. Ltd. > Variants & Prices
+- Variant: Glory Petrol | Fuel Type: Petrol | Trim: Base | Price (Lakh): 13.5 | Notable Features: Basic infotainment, standard safety features
+- Variant:  | Fuel Type:  | Trim: X | Price (Lakh): 14.0 | Notable Features: 11-inch Infotainment, ADAS Level 1
+- Variant:  | Fuel Type:  | Trim: ZX | Price (Lakh): 14.5 | Notable Features: 360 Camera, 11-inch Infotainment with Harman System, ADAS Level 2, Leather Seats
+- Variant: Glory Diesel | Fuel Type: Diesel | Trim: Base | Price (Lakh): 19.0 | Notable Features: Basic infotainment, standard safety features
+- Variant: Glory Diesel | Fuel Type:  | Trim: X | Price (Lakh): 19.5 | Notable Features: 11-inch Infotainment, ADAS Level 1
+- Variant: Glory Diesel | Fuel Type:  | Trim: ZX | Price (Lakh): 20.0 | Notable Features: 360 Camera, 11-inch Infotainment with Harman System, ADAS Level 2, Leather Seats
+- Variant: Glory Electric | Fuel Type: Electric | Trim: Base | Price (Lakh): 20.5 | Notable Features: Basic infotainment, standard safety features
+- Variant: Glory Electric | Fuel Type:  | Trim: X | Price (Lakh): 21.0 | Notable Features: 11-inch Infotainment, ADAS Level 1
+- Variant: Glory Electric | Fuel Type:  | Trim: ZX | Price (Lakh): 21.5 | Notable Features: 360 Camera, 11-inch Infotainment with Harman System, ADAS Level 2, Leather Seats
+- Variant: Glory Hybrid | Fuel Type: Hybrid | Trim: Base | Price (Lakh): 17.0 | Notable Features: Basic infotainment, standard safety features
+- Variant: Glory Hybrid | Fuel Type:  | Trim: X | Price (Lakh): 17.5 | Notable Features: 11-inch Infotainment, ADAS Level 1
+- Variant: Glory Hybrid | Fuel Type:  | Trim: ZX | Price (Lakh): 18.0 | Notable Features: 360 Camera, 11-inch Infotainment with Harman System, ADAS Level 2, Leather Seats
+--- [5] Company: Aventro Motors | Document: aventro aero | Section: Aventro Aero – Model Overview > Introduction
+The Aventro Aero is a versatile and dynamic hatchback designed for the urban commuter and small families. With cutting-edge technology, futuristic design, multiple drivetrain options, and rich features across variants, the Aero caters to every need-whether fuel efficiency, ecology, or performance.
+
+======================================================================
+QUESTION q0738: What are the customizability options available for Velvera's Corporate Booking Plan?
+EXPECTED PASSAGES:
+  [P1] (file: corporate_booking.md) Velvera's Corporate Booking Plan offers customizability options such as Product Selection Flexibility, Custom Firmware & Profile Installation, Asset Tagging & Packaging, Staged Rollout & Replacement, Support Level Customization, and Invoice & Documentation Customization.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Velvera Technologies | Document: corporate_booking | Section: Corporate Booking Plan — Customizability Documentation > Customizability Options > 1. Product Selection Flexibility
+- Mix and match any combination of smartphones, tablets, watches, and accessories.
+- Support for model-specific or color-specific bookings (e.g., 75 × Velvera One Ultra 1TB in Titanium Gray, 120 × Edge Pro 256GB in Sage Green).
+- Option to include ecosystem bundles-e.g., pairing Velvera Pad Pro units with Pencil/Keyboard add-ons.
+--- [2] Company: Velvera Technologies | Document: corporate_booking | Section: Corporate Booking Plan — Customizability Documentation
+Velvera offers a flexible, enterprise-ready Corporate Booking Plan designed for organizations seeking tailored procurement, deployment, and management of Velvera products at scale. The plan emphasizes customizability, volume-based benefits, and dedicated support to align with diverse corporate needs.
+--- [3] Company: Velvera Technologies | Document: corporate_booking | Section: Corporate Booking Plan — Customizability Documentation > Customizability Options > 1. Product Selection Flexibility
+Example: A corporate customer books 350 devices:
+- 200 × Velvera One Pro 256GB (Deep Ocean Blue)
+- 90 × Velvera Pad Pro 12.9" 256GB (with Velvera Keyboard & Pencil)
+- 60 × Velvera Watch Deluxe 46mm (Silver)
+--- [4] Company: Velvera Technologies | Document: corporate_booking | Section: Corporate Booking Plan — Customizability Documentation > Customizability Options > 5. Support Level Customization
+- SLA upgrades (6hr or next-business-day replacement)
+- Dedicated tele-support lines for IT administrators.
+- Optional training workshops (virtual or on-site) for device onboarding.
+--- [5] Company: Velvera Technologies | Document: corporate_booking | Section: Corporate Booking Plan — Customizability Documentation > Contact & Next Steps
+For full schedule of plan benefits and options, log in to the Velvera Enterprise Portal.
+Velvera Corporate Booking Plan - Scalable, Secure, Personalized.
+
+======================================================================
+QUESTION q0733: Why is Velvera committed to sourcing conflict-free materials?
+EXPECTED PASSAGES:
+  [P1] (file: environmental_policy.md) All key components (tantalum, tin, tungsten, and gold) are sourced from **conflict-free and ethically audited** supply chains, aligning with Velvera's commitment to ethical sourcing and minimizing negative social impact.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Velvera Technologies | Document: environmental_policy | Section: Environmental Commitment
+At Velvera, sustainability is not an afterthought - it's part of our design philosophy. From ethical sourcing to green logistics, every step is optimized to minimize environmental impact without compromising performance or innovation.
+--- [2] Company: Velvera Technologies | Document: environmental_policy | Section: Environmental Commitment > Sustainability Initiatives
+- Conflict-Free Materials All key components (tantalum, tin, tungsten, and gold) are sourced from conflict-free and ethically audited supply chains.
+- Eco-Friendly Accessories Accessories like phone cases and watch bands made from bio-polymer, plant-based leather, and recycled ocean plastic.
+--- [3] Company: Velvera Technologies | Document: warranty_and_service | Section: Warranty & Service
+Velvera is committed to delivering a worry-free ownership experience with transparent warranty coverage, nationwide service access, and AI-powered diagnostics. Whether you're in a metro city or a smaller town, support is always within reach.
+--- [4] Company: Velvera Technologies | Document: velevra_company | Section: Velvera COMPANY OVERVIEW > CORE VALUES FRAMEWORK > COMPETITIVE DIFFERENTIATION
+Transparency sets Velvera apart through full disclosure of supply chain practices, manufacturing processes, and data handling policies. While industry standards maintain opacity around these practices, our commitment to transparency builds trust and enables informed purchasing decisions.
+--- [5] Company: Velvera Technologies | Document: environmental_policy | Section: Environmental Commitment > Green Certifications
+- Certification: EPEAT Gold | Description: Awarded to all Velvera tablets for meeting highest environmental criteria
+- Certification: Energy Star | Description: Certified on all Velvera chargers, power banks, and audio devices
+- Certification: RoHS Compliant | Description: Restricts use of hazardous substances in manufacturing
+- Certification: ISO 14001 | Description: Environmental management systems certified across all production facilities
+- Certification: RE100 Member | Description: Committed to sourcing 100% renewable electricity by 2027
+
+======================================================================
+QUESTION q0735: How do Velvera's Green Certifications compare to industry standards?
+EXPECTED PASSAGES:
+  [P1] (file: environmental_policy.md) Green Certifications include EPEAT Gold for tablets, Energy Star on chargers, RoHS Compliance, ISO 14001 for environmental management, and RE100 membership for sourcing 100% renewable electricity by 2027. These certifications indicate Velvera's commitment to high environmental standards and sustainable practices.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Velvera Technologies | Document: awards_and_recognition | Section: Velvera: Awards and Recognition
+- Award / Recognition: Red Dot Product Design Award - Winner | OrganizationYear Recognized Prod- uct/CategoryDescription: Red Dot GmbH & Co. KG | OrganizationYear Recognized Prod- uct/CategoryDescription: 2025Velvera One Pro | OrganizationYear Recognized Prod- uct/CategoryDescription: Honored for exceptional product design harmonizing ergonomics, aesthetics, and sustainability. | Country: Germany
+- Award / Recognition: Global 100 Most Ethical Companies | OrganizationYear Recognized Prod- uct/CategoryDescription: Ethisphere Institute | OrganizationYear Recognized Prod- uct/CategoryDescription: 2025Corporate Ethics & Responsi- bility | OrganizationYear Recognized Prod- uct/CategoryDescription: Awarded for transparent supply chain, fair labor, and industry-leading privacy standards. | Country: USA
+- Award / Recognition: Privacy Innovation Award - Mobile | OrganizationYear Recognized Prod- uct/CategoryDescription: European Data Pro- tection Authority | OrganizationYear Recognized Prod- uct/CategoryDescription: 2024Hardware- level Privacy & Security | OrganizationYear Recognized Prod- uct/CategoryDescription: Recognized for world-class device encryption and hardware-embedded privacy on all Velvera devices. | Country: EU
+- Award / Recognition: Best Green Consumer Electronics Brand | OrganizationYear Recognized Prod- uct/CategoryDescription: GreenTech World Awards | OrganizationYear Recognized Prod- uct/CategoryDescription: 2025Sustainability & Circular Economy Cited for carbon-neutral | OrganizationYear Recognized Prod- uct/CategoryDescription: manufacturing, recyclable packaging, and take-back/e-waste | Country: UK
+- Award / Recognition: IF Design Award - Communica- | OrganizationYear Recognized Prod- uct/CategoryDescription: International Forum Design (iF) | OrganizationYear Recognized Prod- uct/CategoryDescription: 2025Velvera Nexus 1 Pro | OrganizationYear Recognized Prod- uct/CategoryDescription: programs. Honored for minimalist interface and seamless AI integration enhancing productivity and | Country: Germany
+- Award / Recognition: tion Technology Mobile Security Leadership Award Gold Certification - EcoVadis | OrganizationYear Recognized Prod- uct/CategoryDescription: Frost & Sullivan EcoVadis SAS | OrganizationYear Recognized Prod- uct/CategoryDescription: 2024Enterprise Mobile Security Social, Gover- nance | OrganizationYear Recognized Prod- uct/CategoryDescription: accessibility. Awarded for pioneering secure boot architecture and device management for enterprise clients. 2025Environmental, Scored in the top 5% globally for sustainability and ethical business practices. | Country: USA France
+- Award / Recognition: Editor's Choice - Best Premium Smartphone | OrganizationYear Recognized Prod- uct/CategoryDescription: TechRadar Global Awards | OrganizationYear Recognized Prod- uct/CategoryDescription: 2025Velvera One Ultra | OrganizationYear Recognized Prod- uct/CategoryDescription: Selected for build quality, software longevity, and privacy-first features amid fierce competition. | Country: UK/Global
+- Award / Recognition: Outstanding Contribution to Circular Tech | OrganizationYear Recognized Prod- uct/CategoryDescription: Sustainable Tech Founda- tion | OrganizationYear Recognized Prod- uct/CategoryDescription: 2025Device Longevity & Material Recovery | OrganizationYear Recognized Prod- uct/CategoryDescription: Recognized for achieving 90%+ recyclable materials across all product lines. | Country: Switzerland
+- Award / Recognition: Top Startup Employer - Consumer Technology | OrganizationYear Recognized Prod- uct/CategoryDescription: LinkedIn / Digital India Chamber | OrganizationYear Recognized Prod- uct/CategoryDescription: 2024Corporate Culture & Em- ployee Growth | OrganizationYear Recognized Prod- uct/CategoryDescription: Named for progressive workplace policies, upskilling, and strong employee retention rates. | Country: India
+--- [2] Company: Velvera Technologies | Document: environmental_policy | Section: Environmental Commitment > Green Certifications
+- Certification: EPEAT Gold | Description: Awarded to all Velvera tablets for meeting highest environmental criteria
+- Certification: Energy Star | Description: Certified on all Velvera chargers, power banks, and audio devices
+- Certification: RoHS Compliant | Description: Restricts use of hazardous substances in manufacturing
+- Certification: ISO 14001 | Description: Environmental management systems certified across all production facilities
+- Certification: RE100 Member | Description: Committed to sourcing 100% renewable electricity by 2027
+--- [3] Company: Velvera Technologies | Document: velevra_company | Section: Velvera COMPANY OVERVIEW > CORE VALUES FRAMEWORK > COMPETITIVE DIFFERENTIATION
+Transparency sets Velvera apart through full disclosure of supply chain practices, manufacturing processes, and data handling policies. While industry standards maintain opacity around these practices, our commitment to transparency builds trust and enables informed purchasing decisions.
+--- [4] Company: Velvera Technologies | Document: environmental_policy | Section: Environmental Commitment > Green Certifications
+Did You Know? Every Velvera One unit ships with 30% less packaging volume than the previous generation - reducing shipping emissions by 18% per unit.
+--- [5] Company: Velvera Technologies | Document: velevra_company | Section: Velvera COMPANY OVERVIEW > COMPANY MISSION STATEMENT
+Vision Statement: To become the globally recognized leader in ethical mobile technology, setting new industry standards for user privacy, device longevity, and sustainable manufacturing practices while maintaining uncompromising performance standards.
+
+======================================================================
+QUESTION q0740: Why might a company choose Velvera’s Corporate Booking Plan for device management?
+EXPECTED PASSAGES:
+  [P1] (file: corporate_booking.md) A company might choose Velvera’s Corporate Booking Plan for its flexibility, customizability, volume-based benefits, and dedicated support, which align with diverse corporate needs. The plan allows for tailored procurement, deployment, and management of devices at scale.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Velvera Technologies | Document: corporate_booking | Section: Corporate Booking Plan — Customizability Documentation
+Velvera offers a flexible, enterprise-ready Corporate Booking Plan designed for organizations seeking tailored procurement, deployment, and management of Velvera products at scale. The plan emphasizes customizability, volume-based benefits, and dedicated support to align with diverse corporate needs.
+--- [2] Company: Velvera Technologies | Document: awards_and_recognition | Section: Velvera: Awards and Recognition
+- Award / Recognition: Red Dot Product Design Award - Winner | OrganizationYear Recognized Prod- uct/CategoryDescription: Red Dot GmbH & Co. KG | OrganizationYear Recognized Prod- uct/CategoryDescription: 2025Velvera One Pro | OrganizationYear Recognized Prod- uct/CategoryDescription: Honored for exceptional product design harmonizing ergonomics, aesthetics, and sustainability. | Country: Germany
+- Award / Recognition: Global 100 Most Ethical Companies | OrganizationYear Recognized Prod- uct/CategoryDescription: Ethisphere Institute | OrganizationYear Recognized Prod- uct/CategoryDescription: 2025Corporate Ethics & Responsi- bility | OrganizationYear Recognized Prod- uct/CategoryDescription: Awarded for transparent supply chain, fair labor, and industry-leading privacy standards. | Country: USA
+- Award / Recognition: Privacy Innovation Award - Mobile | OrganizationYear Recognized Prod- uct/CategoryDescription: European Data Pro- tection Authority | OrganizationYear Recognized Prod- uct/CategoryDescription: 2024Hardware- level Privacy & Security | OrganizationYear Recognized Prod- uct/CategoryDescription: Recognized for world-class device encryption and hardware-embedded privacy on all Velvera devices. | Country: EU
+- Award / Recognition: Best Green Consumer Electronics Brand | OrganizationYear Recognized Prod- uct/CategoryDescription: GreenTech World Awards | OrganizationYear Recognized Prod- uct/CategoryDescription: 2025Sustainability & Circular Economy Cited for carbon-neutral | OrganizationYear Recognized Prod- uct/CategoryDescription: manufacturing, recyclable packaging, and take-back/e-waste | Country: UK
+- Award / Recognition: IF Design Award - Communica- | OrganizationYear Recognized Prod- uct/CategoryDescription: International Forum Design (iF) | OrganizationYear Recognized Prod- uct/CategoryDescription: 2025Velvera Nexus 1 Pro | OrganizationYear Recognized Prod- uct/CategoryDescription: programs. Honored for minimalist interface and seamless AI integration enhancing productivity and | Country: Germany
+- Award / Recognition: tion Technology Mobile Security Leadership Award Gold Certification - EcoVadis | OrganizationYear Recognized Prod- uct/CategoryDescription: Frost & Sullivan EcoVadis SAS | OrganizationYear Recognized Prod- uct/CategoryDescription: 2024Enterprise Mobile Security Social, Gover- nance | OrganizationYear Recognized Prod- uct/CategoryDescription: accessibility. Awarded for pioneering secure boot architecture and device management for enterprise clients. 2025Environmental, Scored in the top 5% globally for sustainability and ethical business practices. | Country: USA France
+- Award / Recognition: Editor's Choice - Best Premium Smartphone | OrganizationYear Recognized Prod- uct/CategoryDescription: TechRadar Global Awards | OrganizationYear Recognized Prod- uct/CategoryDescription: 2025Velvera One Ultra | OrganizationYear Recognized Prod- uct/CategoryDescription: Selected for build quality, software longevity, and privacy-first features amid fierce competition. | Country: UK/Global
+- Award / Recognition: Outstanding Contribution to Circular Tech | OrganizationYear Recognized Prod- uct/CategoryDescription: Sustainable Tech Founda- tion | OrganizationYear Recognized Prod- uct/CategoryDescription: 2025Device Longevity & Material Recovery | OrganizationYear Recognized Prod- uct/CategoryDescription: Recognized for achieving 90%+ recyclable materials across all product lines. | Country: Switzerland
+- Award / Recognition: Top Startup Employer - Consumer Technology | OrganizationYear Recognized Prod- uct/CategoryDescription: LinkedIn / Digital India Chamber | OrganizationYear Recognized Prod- uct/CategoryDescription: 2024Corporate Culture & Em- ployee Growth | OrganizationYear Recognized Prod- uct/CategoryDescription: Named for progressive workplace policies, upskilling, and strong employee retention rates. | Country: India
+--- [3] Company: Velvera Technologies | Document: corporate_booking | Section: Corporate Booking Plan — Customizability Documentation > Standard Plan Inclusions
+- Feature: Bulk Device Booking Dedicated Account Manager Custom Device Configuration Flexible Delivery Scheduling Priority Support & SLAs Device Lifecycle Management Enterprise Dashboard Access Flexible Payment Options E-waste & Upgrade Programs | Description: Order smartphones, tablets, wearables, and accessories in customizable bundles Single point-of-contact for all business queries and escalation Pre-load corporate apps, Wi-Fi credentials, device policies, and asset tags before dispatch Staggered or consolidated shipments according to business milestones or regional rollouts Priority resolution timelines, 24/7 remote tech support, and site visit scheduling on request Advance-replacement service, warranty & accidental damage upgrade options Real-time tracking of order progress, device inventory, and service tickets Credit terms up to 60 days, staged payments, and consolidated invoicing Reverse logistics for retired devices, discounted upgrade paths for existing fleet
+--- [4] Company: Velvera Technologies | Document: corporate_booking | Section: Corporate Booking Plan — Customizability Documentation > Contact & Next Steps
+For full schedule of plan benefits and options, log in to the Velvera Enterprise Portal.
+Velvera Corporate Booking Plan - Scalable, Secure, Personalized.
+--- [5] Company: Velvera Technologies | Document: corporate_booking | Section: Corporate Booking Plan — Customizability Documentation > Customizability Options > 1. Product Selection Flexibility
+Example: A corporate customer books 350 devices:
+- 200 × Velvera One Pro 256GB (Deep Ocean Blue)
+- 90 × Velvera Pad Pro 12.9" 256GB (with Velvera Keyboard & Pencil)
+- 60 × Velvera Watch Deluxe 46mm (Silver)
+
+======================================================================
+QUESTION q0711: How can I contact Aventro Motors for roadside assistance?
+EXPECTED PASSAGES:
+  [P1] (file: How to Open the Door When the Car Key Remote Battery is Dead.md) Contact Aventro Motors Support:
+- Email: info@aventromotors.com
+- Roadside Assistance: Available via customer care or your local service center.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Aventro Motors | Document: how to tow your aventro car | Section: How to Tow Your Aventro Car > Contact Aventro Motors Roadside Assistance
+- Phone: +91 124 1234567
+- Email: info@aventromotors.com
+For model-specific instructions, always refer to your Aventro Owner's Manual.
+--- [2] Company: Aventro Motors | Document: how to open the door when the car key remote battery is dead | Section: How to Open the Door When the Car Key Remote Battery is Dead > Need Assistance?
+Contact Aventro Motors Support: - Email: info@aventromotors.com - Roadside Assistance: Available via customer care or your local service center
+--- [3] Company: Aventro Motors | Document: how to handle engine wont start issue | Section: How to Handle “Engine Won’t Start” Issue > 8. Call Aventro Roadside Assistance
+- If the car still won't start after these checks, contact Aventro Roadside Assistance:
+  - Location: Find nearest Aventro Service Center.
+  - Helpline: +91 124 1234567
+--- [4] Company: Aventro Motors | Document: aventro motors- how to change a tyre | Section: Aventro Motors: How to Change a Tyre > Need Help?
+Aventro offers Roadside Assistance across India. If you are unable to change the tyre, please contact your nearest:
+- Aventro Service Center
+- Or call Aventro Roadside Assistance (see main service manual/contact card in your glove box)
+--- [5] Company: Aventro Motors | Document: best ways to use your headlamps | Section: Best Ways to Use Your headlamps Based on Road, Traffic, and Climate > Contact Aventro Motors for Lighting System Service
+If you have issues with your car's headlamps, visit any Aventro Service Center or contact:
+- Email: info@aventromotors.com
+- Phone: +91 124 1234567
+Drive safe and see farther, with Aventro Motors!
+
+======================================================================
+QUESTION q0732: How can I participate in Velvera’s Trade-In & Recycling Program?
+EXPECTED PASSAGES:
+  [P1] (file: environmental_policy.md) Recycle your old Velvera or any brand’s device responsibly through our **TakeBack+** program. You can earn up to ₹1,500 in green credits by visiting [velvera.com/trade-in](https://velvera.com/trade-in).
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Velvera Technologies | Document: environmental_policy | Section: Environmental Commitment > Sustainability Initiatives
+stead, we use biodegradable fiber-based cushioning and compostable seals.
+- ** Trade-In & Recycling Program** Recycle your old Velvera or any brand's device responsibly through our TakeBack+ program.
+  - Instant trade-in value at velvera.com/trade-in
+  - Certified e-waste recycling partners
+  - Earn up to ₹1,500 in green credits
+--- [2] Company: Velvera Technologies | Document: usage_guide | Section: Do’s & Don’ts — Velvera Usage Guide > DO’s
+agents. Ensure ports remain dry and lint-free.
+- Use Privacy Features Explore and customize your VelveraOS Privacy Dashboard for complete control over permissions and tracking.
+- Utilize Velvera Trade-in & Recycling
+  - When upgrading, recycle your old device through Velvera's TakeBack+ program to earn green credits and reduce e-waste.
+- Contact Authorized Support
+  - Always reach out to Velvera-authorized service centers or customer
+support for diagnostics, repairs, or technical issues.
+--- [3] Company: Velvera Technologies | Document: awards_and_recognition | Section: Velvera: Awards and Recognition
+- Award / Recognition: Red Dot Product Design Award - Winner | OrganizationYear Recognized Prod- uct/CategoryDescription: Red Dot GmbH & Co. KG | OrganizationYear Recognized Prod- uct/CategoryDescription: 2025Velvera One Pro | OrganizationYear Recognized Prod- uct/CategoryDescription: Honored for exceptional product design harmonizing ergonomics, aesthetics, and sustainability. | Country: Germany
+- Award / Recognition: Global 100 Most Ethical Companies | OrganizationYear Recognized Prod- uct/CategoryDescription: Ethisphere Institute | OrganizationYear Recognized Prod- uct/CategoryDescription: 2025Corporate Ethics & Responsi- bility | OrganizationYear Recognized Prod- uct/CategoryDescription: Awarded for transparent supply chain, fair labor, and industry-leading privacy standards. | Country: USA
+- Award / Recognition: Privacy Innovation Award - Mobile | OrganizationYear Recognized Prod- uct/CategoryDescription: European Data Pro- tection Authority | OrganizationYear Recognized Prod- uct/CategoryDescription: 2024Hardware- level Privacy & Security | OrganizationYear Recognized Prod- uct/CategoryDescription: Recognized for world-class device encryption and hardware-embedded privacy on all Velvera devices. | Country: EU
+- Award / Recognition: Best Green Consumer Electronics Brand | OrganizationYear Recognized Prod- uct/CategoryDescription: GreenTech World Awards | OrganizationYear Recognized Prod- uct/CategoryDescription: 2025Sustainability & Circular Economy Cited for carbon-neutral | OrganizationYear Recognized Prod- uct/CategoryDescription: manufacturing, recyclable packaging, and take-back/e-waste | Country: UK
+- Award / Recognition: IF Design Award - Communica- | OrganizationYear Recognized Prod- uct/CategoryDescription: International Forum Design (iF) | OrganizationYear Recognized Prod- uct/CategoryDescription: 2025Velvera Nexus 1 Pro | OrganizationYear Recognized Prod- uct/CategoryDescription: programs. Honored for minimalist interface and seamless AI integration enhancing productivity and | Country: Germany
+- Award / Recognition: tion Technology Mobile Security Leadership Award Gold Certification - EcoVadis | OrganizationYear Recognized Prod- uct/CategoryDescription: Frost & Sullivan EcoVadis SAS | OrganizationYear Recognized Prod- uct/CategoryDescription: 2024Enterprise Mobile Security Social, Gover- nance | OrganizationYear Recognized Prod- uct/CategoryDescription: accessibility. Awarded for pioneering secure boot architecture and device management for enterprise clients. 2025Environmental, Scored in the top 5% globally for sustainability and ethical business practices. | Country: USA France
+- Award / Recognition: Editor's Choice - Best Premium Smartphone | OrganizationYear Recognized Prod- uct/CategoryDescription: TechRadar Global Awards | OrganizationYear Recognized Prod- uct/CategoryDescription: 2025Velvera One Ultra | OrganizationYear Recognized Prod- uct/CategoryDescription: Selected for build quality, software longevity, and privacy-first features amid fierce competition. | Country: UK/Global
+- Award / Recognition: Outstanding Contribution to Circular Tech | OrganizationYear Recognized Prod- uct/CategoryDescription: Sustainable Tech Founda- tion | OrganizationYear Recognized Prod- uct/CategoryDescription: 2025Device Longevity & Material Recovery | OrganizationYear Recognized Prod- uct/CategoryDescription: Recognized for achieving 90%+ recyclable materials across all product lines. | Country: Switzerland
+- Award / Recognition: Top Startup Employer - Consumer Technology | OrganizationYear Recognized Prod- uct/CategoryDescription: LinkedIn / Digital India Chamber | OrganizationYear Recognized Prod- uct/CategoryDescription: 2024Corporate Culture & Em- ployee Growth | OrganizationYear Recognized Prod- uct/CategoryDescription: Named for progressive workplace policies, upskilling, and strong employee retention rates. | Country: India
+--- [4] Company: Velvera Technologies | Document: purchasing | Section: Availability & Purchase Options > Payment & Financing Options > Exchange Program
+- Get up to ₹15,000 off when exchanging your old smartphone.
+- Instant quote available via Velvera Trade-in Portal.
+- Eligible for both doorstep pickup and in-store drop-off.
+--- [5] Company: Velvera Technologies | Document: purchasing | Section: Availability & Purchase Options
+Velvera devices are accessible through a wide network of online and offline channels, supported by a variety of financing, exchange, and promotional programs to suit every kind of buyer - from individual consumers to corporate clients.
+
+======================================================================
+QUESTION q0722: What awards did Aventro Motors receive in 2024?
+EXPECTED PASSAGES:
+  [P1] (file: Aventro Awards & Recognitions.md) - **“Car Manufacturer of the Year”** 
+ *AutoTech India Awards 2024* 
+ For consistent innovation and leadership in India’s passenger vehicle market.
+
+- **“Best Electric Vehicle Launch”** 
+ *Green Wheels Expo 2024* 
+ Awarded for the successful launch of the Aventro Aero Electric variant.
+
+- **“Best Customer Service Experience”** 
+ *National Auto Customer Choice Awards 2024* 
+ For outstanding after-sales and service center network across India.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Aventro Motors | Document: aventro awards & recognitions | Section: Aventro Motors Pvt. Ltd. - Awards & Recognitions > Awards & Achievements > 2024
+- "Car Manufacturer of the Year" AutoTech India Awards 2024 For consistent innovation and leadership in India's passenger vehicle market.
+- "Best Electric Vehicle Launch" Green Wheels Expo 2024 Awarded for the successful launch of the Aventro Aero Electric variant.
+- "Best Customer Service Experience" National Auto Customer Choice Awards 2024 For outstanding after-sales and service center network across India.
+--- [2] Company: Aventro Motors | Document: aventro awards & recognitions | Section: Aventro Motors Pvt. Ltd. - Awards & Recognitions > Awards & Achievements > 2022
+- "Best New SUV" Top Cars Magazine Awards 2022 For the successful launch of the Aventro Zoom SUV.
+- "Outstanding Design & Aesthetics" India Design Awards 2022 Awarded for unique, functional, and stylish vehicle design language.
+- "Dealer Satisfaction Award" Automotive Dealer Forum 2022 For transparent, supportive, and effective dealer programs.
+--- [3] Company: Aventro Motors | Document: aventro awards & recognitions | Section: Aventro Motors Pvt. Ltd. - Awards & Recognitions > Other Recognitions
+- Featured in "Most Trusted Brands in India" survey, 2023, by Business Insight Weekly.
+- Consistent 5-star ratings for multiple models in Global New Car Assessment Programme (Global NCAP), 2022-2024.
+- Recognized for CSR Initiatives in Automotive Sustainability, 2023.
+--- [4] Company: Aventro Motors | Document: aventro awards & recognitions | Section: Aventro Motors Pvt. Ltd. - Awards & Recognitions > Awards & Achievements > 2023
+- "Innovation in Hybrid Technology" Indian Automobile Innovation Forum 2023 For developing advanced hybrid powertrains across multiple models.
+- "Safety Award - Passenger Segment"
+  - SafeDrive India Conference 2023 Recognizing Aventro Bolt's industry-leading safety and crash-test ratings.
+- "Eco-Friendly Automaker of the Year" Clean Mobility India Awards 2023 For introducing sustainable manufacturing practices and electric drivetrains.
+--- [5] Company: Aventro Motors | Document: aventro awards & recognitions | Section: Aventro Motors Pvt. Ltd. - Awards & Recognitions > Awards & Achievements > 2021
+- "Best Entry-level Hatchback" Car Reviewers Guild of India 2021 For Aventro Nova's class-leading value, mileage, and features.
+- "Top Auto Employer" India Great Place to Work Survey 2021 Recognizing industry-best workplace culture and employee development.
+
+======================================================================
+QUESTION q0721: Is the Lane Keeping Assist System fully autonomous?
+EXPECTED PASSAGES:
+  [P1] (file: Lane Keeping Assist System.md) Lane Keeping Assist System is a valuable safety technology that helps prevent unintentional lane departures, reducing the risk of side-swipe collisions and road departure accidents. While it offers significant safety benefits, it is not an autonomous driving system—driver vigilance and control remain essential.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Aventro Motors | Document: lane keeping assist system | Section: Lane Keeping Assist System (LKAS): Overview & Functionality > Conclusion
+Lane Keeping Assist System is a valuable safety technology that helps prevent unintentional lane departures, reducing the risk of side-swipe collisions and road departure accidents. While it offers significant safety benefits, it is not an autonomous driving system-driver vigilance and control remain essential.
+--- [2] Company: Aventro Motors | Document: lane keeping assist system | Section: Lane Keeping Assist System (LKAS): Overview & Functionality > What is Lane Keeping Assist System (LKAS)?
+Lane Keeping Assist System (LKAS) is an advanced driver assistance system (ADAS) designed to enhance road safety by helping drivers keep their vehicles within marked lane boundaries. LKAS is commonly found in modern vehicles and acts as a semi-autonomous feature, working alongside the driver to prevent unintentional lane departure.
+--- [3] Company: Aventro Motors | Document: lane keeping assist system | Section: Lane Keeping Assist System (LKAS): Overview & Functionality > Key Features
+- Automatic Steering Correction: Minor, smooth counter-steering to stay centered in the lane.
+- Customizable Sensitivity: Most systems allow drivers to adjust the responsiveness or can be switched off.
+- Integrated with Other Systems: Often works alongside Lane Departure Warning (LDW) and Adaptive Cruise Control (ACC).
+--- [4] Company: Aventro Motors | Document: lane keeping assist system | Section: Lane Keeping Assist System (LKAS): Overview & Functionality > How Does Lane Keeping Assist System Work? > 4. Active Assistance
+- If the driver doesn't respond to the warnings, LKAS can automatically provide gentle steering input to guide the car back toward the center of the lane.
+- Some systems may also use selective braking on one side of the vehicle to assist in correcting the course.
+--- [5] Company: Aventro Motors | Document: lane keeping assist system | Section: Lane Keeping Assist System (LKAS): Overview & Functionality > Limitations & Considerations
+- Reliant on Lane Markings: LKAS requires clear, visible lane lines; performance may degrade in poor weather, faded markings, or during road construction.
+- Not a Substitute for Attention: LKAS assists, but the driver must keep hands on the wheel and remain attentive at all times.
+- May Not Operate at All Speeds: Some systems only work above certain speeds (e.g., above 60 km/h).
+
+======================================================================
+QUESTION q0736: What are the features included in Velvera's Standard Corporate Booking Plan?
+EXPECTED PASSAGES:
+  [P1] (file: corporate_booking.md) Velvera offers a Standard Corporate Booking Plan that includes features such as Bulk Device Booking, Dedicated Account Manager, Custom Device Configuration, Flexible Delivery Scheduling, Priority Support & SLAs, Device Lifecycle Management, Enterprise Dashboard Access, Flexible Payment Options, and E-waste & Upgrade Programs.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Velvera Technologies | Document: corporate_booking | Section: Corporate Booking Plan — Customizability Documentation
+Velvera offers a flexible, enterprise-ready Corporate Booking Plan designed for organizations seeking tailored procurement, deployment, and management of Velvera products at scale. The plan emphasizes customizability, volume-based benefits, and dedicated support to align with diverse corporate needs.
+--- [2] Company: Velvera Technologies | Document: corporate_booking | Section: Corporate Booking Plan — Customizability Documentation > Standard Plan Inclusions
+- Feature: Bulk Device Booking Dedicated Account Manager Custom Device Configuration Flexible Delivery Scheduling Priority Support & SLAs Device Lifecycle Management Enterprise Dashboard Access Flexible Payment Options E-waste & Upgrade Programs | Description: Order smartphones, tablets, wearables, and accessories in customizable bundles Single point-of-contact for all business queries and escalation Pre-load corporate apps, Wi-Fi credentials, device policies, and asset tags before dispatch Staggered or consolidated shipments according to business milestones or regional rollouts Priority resolution timelines, 24/7 remote tech support, and site visit scheduling on request Advance-replacement service, warranty & accidental damage upgrade options Real-time tracking of order progress, device inventory, and service tickets Credit terms up to 60 days, staged payments, and consolidated invoicing Reverse logistics for retired devices, discounted upgrade paths for existing fleet
+--- [3] Company: Velvera Technologies | Document: corporate_booking | Section: Corporate Booking Plan — Customizability Documentation > Illustrative Booking Scenarios
+Scenario 3: Manufacturing Enterprise, Field Operations Kit - 300 × Velvera Core Max 256GB (Rugged Case + Screen Protector included in package) - 120 × Velvera Watch Premium 49mm (Ocean Blue) - Barcode asset tagging compatible with enterprise inventory - Shipment consolidated to central warehouse, with express support SLA
+--- [4] Company: Velvera Technologies | Document: corporate_booking | Section: Corporate Booking Plan — Customizability Documentation > Customizability Options > 1. Product Selection Flexibility
+- Mix and match any combination of smartphones, tablets, watches, and accessories.
+- Support for model-specific or color-specific bookings (e.g., 75 × Velvera One Ultra 1TB in Titanium Gray, 120 × Edge Pro 256GB in Sage Green).
+- Option to include ecosystem bundles-e.g., pairing Velvera Pad Pro units with Pencil/Keyboard add-ons.
+--- [5] Company: Velvera Technologies | Document: corporate_booking | Section: Corporate Booking Plan — Customizability Documentation > Illustrative Booking Scenarios
+Scenario 1: Financial Services Firm, Pan-India Deployment - 500 × Velvera Nexus 1 Pro 512GB (company logo on boot screen, pre-loaded with secured banking apps) - 250 × Velvera Watch Standard 42mm (batteryoptimized firmware) - Delivery to 25 regional offices, with asset tagging mapped to branch codes - Invoice split by region with GST compliance
+
+======================================================================
+QUESTION q0727: What are the different fuel types available for the Bolt Sedan?
+EXPECTED PASSAGES:
+  [P1] (file: Aventro Bolt Sedan.md) **Aventro Bolt Sedan** is available in four fuel types—Petrol, Diesel, Electric, and Hybrid—each offered in three trims: Base, X, and ZX.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Aventro Motors | Document: aventro bolt sedan | Section: Aventro Motors Pvt. Ltd. > Bolt Sedan
+Aventro Bolt Sedan is a premium mid-size sedan from Aventro Motors, designed for comfort, performance, and innovation. It is available in four fuel types-Petrol, Diesel, Electric, and Hybrid-each offered in three trims: Base, X, and ZX.
+--- [2] Company: Aventro Motors | Document: aventro bolt sedan | Section: Aventro Motors Pvt. Ltd. > Why Choose Bolt Sedan?
+- Performance: Available with best-in-segment petrol, diesel, electric, and hybrid engines.
+- Technology: State-of-the-art infotainment and safety features with ADAS.
+- Luxury: Top trims offer leather seats, premium audio, and connected technology.
+- Value: Feature-rich across all variants.
+--- [3] Company: Aventro Motors | Document: aventro motors variants & pricing | Section: Aventro Motors Pvt. Ltd. > Aventro Car Models – Variants & Pricing > 2. Bolt (Sedan)
+- Variant: Petrol | Trim: Base | Price (Lakh): 12.0
+- Variant: Petrol | Trim: X | Price (Lakh): 12.5
+- Variant: Petrol | Trim: ZX | Price (Lakh): 13.0
+- Variant: Diesel | Trim: Base | Price (Lakh): 16.0
+- Variant: Diesel | Trim: X | Price (Lakh): 16.5
+- Variant: Diesel | Trim: ZX | Price (Lakh): 17.0
+- Variant: Electric | Trim: Base | Price (Lakh): 19.0
+- Variant: Electric | Trim: X | Price (Lakh): 19.5
+- Variant: Electric | Trim: ZX | Price (Lakh): 20.0
+- Variant: Hybrid | Trim: Base | Price (Lakh): 15.5
+- Variant: Hybrid | Trim: X | Price (Lakh): 16.0
+- Variant: Hybrid | Trim: ZX | Price (Lakh): 16.5
+--- [4] Company: Aventro Motors | Document: aventro bolt sedan | Section: Aventro Motors Pvt. Ltd. > Available Variants & Prices
+- Fuel Type: Petrol | Trim: Base | Notable Features: Touchscreen infotainment, ABS, Airbags, Fabric seats | Ex- Showroom Price (Lakh ₹): 8.2
+- Fuel Type: Petrol | Trim: X | Notable Features: 11-inch Infotainment, ADAS Level 1, Enhanced Styling, Fabric seats | Ex- Showroom Price (Lakh ₹): 8.7
+- Fuel Type: Petrol | Trim: ZX | Notable Features: 360° Camera, 11-inch Infotainment, Harmon Audio, ADAS Level 2, Leather seats, Sunroof | Ex- Showroom Price (Lakh ₹): 9.2
+- Fuel Type: Diesel | Trim: Base | Notable Features: Same as Petrol Base, Diesel engine | Ex- Showroom Price (Lakh ₹): 10.2
+- Fuel Type: Diesel | Trim: X | Notable Features: Same as Petrol X, Diesel engine | Ex- Showroom Price (Lakh ₹): 10.7
+- Fuel Type: Diesel | Trim: ZX | Notable Features: Same as Petrol ZX, Diesel engine | Ex- Showroom Price (Lakh ₹): 11.2
+- Fuel Type: Electric | Trim: Base | Notable Features: Standard features, EV powertrain, Fast charging support | Ex- Showroom Price (Lakh ₹): 15.2
+- Fuel Type: Electric | Trim: X | Notable Features: 11-inch Infotainment, ADAS Level 1, EV powertrain | Ex- Showroom Price (Lakh ₹): 15.7
+- Fuel Type: Electric | Trim: ZX | Notable Features: All ZX features, Electric powertrain, Fast charging, Harmon audio | Ex- Showroom Price (Lakh ₹): 16.2
+- Fuel Type: Hybrid | Trim: Base | Notable Features: Standard features, Hybrid tech, high efficiency | Ex- Showroom Price (Lakh ₹): 11.7
+- Fuel Type: Hybrid | Trim: X | Notable Features: 11-inch Infotainment, ADAS Level 1, Hybrid tech | Ex- Showroom Price (Lakh ₹): 12.2
+- Fuel Type: Hybrid | Trim: ZX | Notable Features: All ZX features, Hybrid tech, Harmon audio | Ex- Showroom Price (Lakh ₹): 12.7
+--- [5] Company: Aventro Motors | Document: aventro bolt sedan | Section: Aventro Motors Pvt. Ltd. > Key Specifications
+- Body Type: Sedan
+- Seating Capacity: 5
+- Boot Space: 470 litres (approx.)
+- Transmission: Manual / Automatic (varies by variant)
+- Fuel Options: Petrol, Diesel, Electric, Hybrid
+- Infotainment System: Up to 11-inch touchscreen (X & ZX)
+- ADAS: Level 1 (X), Level 2 (ZX)
+- Sunroof: Available in ZX trim
+- Upholstery: Fabric (Base & X), Leather (ZX)
+- Speakers: Premium Harmon System (ZX)
+- Safety: ABS, EBD, Multiple Airbags (Standard across all variants)
