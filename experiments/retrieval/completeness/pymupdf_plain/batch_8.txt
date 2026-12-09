@@ -1,0 +1,627 @@
+JUDGE BATCH 8: 22 questions
+
+QUESTION q0154: When were the most recent ZX Bank branches opened in Central Surat?
+EXPECTED PASSAGES:
+  [P1] (file: Surat Branch Network.md) The markdown does not specify the opening dates of the branches. However, the addresses of the Central Surat branches are provided: 
+- 1st Floor, Sagar Building, Chowk Bazar 
+- Shop 7, Surya Towers, Ring Road 
+- F-3, Sukhsagar Complex, Nanpura 
+- Ground Floor, Mehul Nagar, Railway Station Area
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: ZX Bank | Document: surat branch network | Section: ZX Bank Surat Branch Network
+ZX Bank Ltd. is committed to delivering accessible and reliable banking services across Surat, one of Gujarat’s fastest-growing urban centers. With a robust network spanning the city’s North, South, East, West, and Central regions, ZX Bank ensures that individuals and businesses can conveniently access modern financial solutions close to home. Each branch offers a full suite of retail, corporate, and digital services—supported by experienced staff and state-of-the-art banking infrastructure.
+--- [2] Company: ZX Bank | Document: about zx bank ltd | Section: ZX Bank Ltd.
+Headquarters: Mumbai, Maharashtra, India Founded: 1998 Bank Type: Private Sector, Commercial Banking SWIFT Code: ZXININBB IFSC Example: ZXIN0000123 Website: www.zxbank.asia
+--- [3] Company: ZX Bank | Document: branch network in delhi | Section: ZX Bank Ltd. – Branch Network in Delhi
+ZX Bank Ltd. is committed to providing seamless and accessible banking services across Delhi, ensuring customer convenience through a robust network of physical branches. Serving the vibrant capital city, ZX Bank branches are strategically distributed across North, South, East, West, and Central Delhi. With a focus on customer-centric operations, each branch delivers the full suite of retail, corporate, and digital banking services, supported by modern infrastructure and a dedicated team.
+--- [4] Company: ZX Bank | Document: surat branch network | Section: ZX Bank Surat Branch Network > North Surat
+- Branch Address: Shop 12-14, North Plaza, Adajan Road, | IFSC Code: ZXIN0001011 | Contact Number: 0261-2980111
+- Branch Address: Adajan 2nd Floor, Vrundavan Complex, Pal Gam, | IFSC Code: ZXIN0001012 | Contact Number: 0261-2980222
+- Branch Address: North Surat G-6, Golden Arcade, L.P. Savani Road, | IFSC Code: ZXIN0001013 | Contact Number: 0261-2980333
+- Branch Address: Surat F-5, Shree Hallmark, Nana Varachha Main | IFSC Code: ZXIN0001014 | Contact Number: 0261-2980444
+- Branch Address: Road | IFSC Code:  | Contact Number: 
+--- [5] Company: ZX Bank | Document: branch network in indore | Section: ZX Bank Branch Network in Indore
+Indore, as a commercial and educational hub in Central India, benefits from an extensive banking infrastructure designed to ensure convenient access and seamless financial services for its residents. ZX Bank has established a robust presence in the city, distributing its branches strategically across prominent regions such as Rau, Vijay Nagar, Palasia, Annapurna, and Sudama Nagar. This network supports personal, corporate, and digital banking needs for both individuals and businesses throughout Indore.
+
+======================================================================
+QUESTION q0148: Is collateral required for personal loans at ZX Bank Ltd.?
+EXPECTED PASSAGES:
+  [P1] (file: Personal Loan.md) Features & Benefits: Zero Collateral: No need for security or guarantor.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: ZX Bank | Document: personal loan information | Section: ZX Bank Ltd. – Personal Loan Information
+ZX Bank Ltd. offers flexible Personal Loans designed to meet your financial needs—whether it’s for weddings, education, travel, medical emergencies, or personal projects—with competitive rates and simple documentation.
+--- [2] Company: ZX Bank | Document: personal loan | Section: ZX Bank Ltd. – Personal Loan Information
+ZX Bank Ltd. offers flexible Personal Loans designed to meet your financial needs—whether it’s for weddings, education, travel, medical emergencies, or personal projects—with competitive rates and simple documentation.
+--- [3] Company: ZX Bank | Document: open a locker | Section: How to Open a Locker at ZX Bank Branch > For Assistance
+Secure your valuables with peace of mind at ZX Bank!
+--- [4] Company: ZX Bank | Document: zx bank gold loan | Section: ZX Bank Gold Loan > Contact Us
+Terms and conditions apply. Loan approval at the sole discretion of ZX Bank
+Ltd. Subject to gold assay, purity, and documentation verification.
+--- [5] Company: ZX Bank | Document: personal loan | Section: ZX Bank Ltd. – Personal Loan Information > How to Apply
+For more details, visit www.zxbank.asia/personal-loan
+Note: Interest rates, documentation and product features are subject to change as per regulatory guidelines and at the discretion of ZX Bank Ltd.
+
+======================================================================
+QUESTION q0159: Are there Carnival Cinemas with ZX Bank ATMs in Hyderabad?
+EXPECTED PASSAGES:
+  [P1] (file: ATM Locations at Major Movie Theaters.md) 1. **Carnival Cinemas, Erragadda** 
+ Address: MRC Centre Mall, Erragadda, Hyderabad 500018
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: ZX Bank | Document: atm locations at major movie theaters | Section: ZX Bank – ATM Locations at Major Movie Theaters (2024) > Hyderabad – Telangana
+1. PVR Cinemas, Forum Sujana Mall Address: KPHB Phase 9, Kukatpally, Hyderabad 500072
+2. INOX, GVK One Mall Address: Rd Number 1, Banjara Hills, Hyderabad 500034
+3. Asian Radhika Multiplex Address: ECIL ‘X’ Roads, Secunderabad, Hyderabad 500062
+4. Cinepolis, Manjeera Mall Address: JNTU Road, Kukatpally Housing Board Colony, Hyderabad 500072
+5. Prasads Multiplex Address: Necklace Road, Hyderabad 500063
+6. Carnival Cinemas, Erragadda Address: MRC Centre Mall, Erragadda, Hyderabad 500018
+--- [2] Company: ZX Bank | Document: atm locations at major petrol pumps | Section: ZX Bank ATM Locations at Major Petrol Pumps (By City)
+Find the nearest ZX Bank ATM at major petrol pumps across India’s largest cities.
+--- [3] Company: ZX Bank | Document: bangladesh atm locations | Section: ZX Bank – Bangladesh ATM Locations
+ZX Bank provides convenient banking access across Bangladesh through its growing ATM network. Below is a list of our ATM locations and addresses:
+- No.: 1 | City: Dhaka | Address: Plot 12, Gulshan Avenue, Gulshan-2, Dhaka-1212
+- No.: 2 | City: Dhaka | Address: 101 Motijheel Commercial Area, Dhaka-1000
+- No.: 3 | City: Chattogram | Address: 33 Agrabad C/A, Chattogram-4100
+- No.: 4 | City: Sylhet | Address: 15 Zindabazar, Sylhet-3100
+- No.: 5 | City: Khulna | Address: 55 Upper Jessore Road, Khulna-9100
+- No.: 6 | City: Rajshahi | Address: 8 Boalia, Rajshahi-6000
+- No.: 7 | City: Barisal | Address: 21 Sadar Road, Barisal-8200
+- No.: 8 | City: Rangpur | Address: 40 Station Road, Rangpur-5400
+- No.: 9 | City: Mymensingh | Address: 73 Kachijhuli, Mymensingh-2200
+- No.: 10 | City: Cumilla | Address: 92 Kandirpar, Cumilla-3500
+- No.: 11 | City: Narayanganj | Address: 7 Tanbazar, Narayanganj-1400
+- No.: 12 | City: Gazipur | Address: 65 Joydebpur, Gazipur-1700
+- No.: 13 | City: Bogura | Address: 20 Sherpur Road, Bogura-5800
+- No.: 14 | City: Jessore | Address: 13 Monihar More, Jessore-7400
+- No.: 15 | City: Savar | Address: 44 Thana Road, Savar, Dhaka-1340
+- No.: 16 | City: Sirajganj | Address: 77 Station Road, Sirajganj-6700
+- No.: 17 | City: Tangail | Address: 11 Pouroshova Road, Tangail-1900
+- No.: 18 | City: Pabna | Address: 29 Hazi Ahmed Road, Pabna-6600
+--- [4] Company: ZX Bank | Document: beach road atms list (major indian cities) | Section: ZX Bank – Beach Road ATMs List (Major Indian Cities) > Visakhapatnam – Andhra Pradesh
+1. ZX Bank ATM – RK Beach
+  - Beach Road, near RK Beach, Visakhapatnam, Andhra Pradesh 530017
+2. ZX Bank ATM – Rushikonda Beach
+  - Rushikonda Beach Road, Visakhapatnam, Andhra Pradesh 531163
+3. ZX Bank ATM – Lawsons Bay Colony
+  - Beach Road, Lawsons Bay Colony, Visakhapatnam, Andhra Pradesh 530017
+4. ZX Bank ATM – Tenneti Park Beach
+  - Tenneti Park Beach, Beach Road, Visakhapatnam, Andhra Pradesh 530017
+5. ZX Bank ATM – Yarada Beach
+  - Yarada Beach Road, Gajuwaka, Visakhapatnam, Andhra Pradesh 530005
+6. ZX Bank ATM – Sagar Nagar Beach
+  - Beach Road, Sagar Nagar, Visakhapatnam, Andhra Pradesh 530045
+7. ZX Bank ATM – Bheemili Beach
+  - Beach Road, Bheemili, Visakhapatnam, Andhra Pradesh 531163
+--- [5] Company: ZX Bank | Document: beach road atms list (major indian cities) | Section: ZX Bank – Beach Road ATMs List (Major Indian Cities) > Chennai – Tamil Nadu
+1. ZX Bank ATM – Marina Beach (Near Gandhi Statue)
+  - Kamarajar Salai, Triplicane, Chennai, Tamil Nadu 600005
+2. ZX Bank ATM – Elliot’s Beach (Besant Nagar)
+  - Elliot’s Promenade, Besant Nagar, Chennai, Tamil Nadu 600090
+3. ZX Bank ATM – Thiruvanmiyur Beach
+  - Thiruvanmiyur Beach Road, Thiruvanmiyur, Chennai, Tamil Nadu 600041
+4. ZX Bank ATM – Neelankarai Beach
+  - East Coast Road, Neelankarai, Chennai, Tamil Nadu 600115
+5. ZX Bank ATM – Palavakkam Beach
+  - SH 49, Palavakkam Beach Road, Chennai, Tamil Nadu 600041
+6. ZX Bank ATM – Santhome Beach
+  - Santhome High Road, Santhome, Chennai, Tamil Nadu 600004
+7. ZX Bank ATM – Kovalam Beach (Chennai Suburb)
+  - Kovalam Beach Road, Kovalam, Chennai, Tamil Nadu 603112
+
+======================================================================
+QUESTION q0157: How can I find an ATM location for ZX Bank in Jaipur movie theaters?
+EXPECTED PASSAGES:
+  [P1] (file: ATM Locations at Major Movie Theaters.md) 1. **INOX, Crystal Palm Mall** 
+ Address: Bais Godam Circle, Jaipur 302001
+
+2. **Raj Mandir Cinema** 
+ Address: Bhagwan Das Road, Ashok Nagar, Jaipur 302001
+  [P2] (file: ATM Locations at Major Movie Theaters.md) 3. **PVR, GT Central Mall** 
+ Address: Malviya Nagar, Jaipur 302017
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: ZX Bank | Document: atm locations at major petrol pumps | Section: ZX Bank ATM Locations at Major Petrol Pumps (By City)
+Find the nearest ZX Bank ATM at major petrol pumps across India’s largest cities.
+--- [2] Company: ZX Bank | Document: atm locations in sri lanka | Section: ZX Bank – ATM Locations in Sri Lanka > Anuradhapura
+- ZX Bank – New Town ATM
+  - Address: 25 Mihindu Mawatha, Anuradhapura
+--- [3] Company: ZX Bank | Document: bangladesh atm locations | Section: ZX Bank – Bangladesh ATM Locations
+ZX Bank provides convenient banking access across Bangladesh through its growing ATM network. Below is a list of our ATM locations and addresses:
+- No.: 1 | City: Dhaka | Address: Plot 12, Gulshan Avenue, Gulshan-2, Dhaka-1212
+- No.: 2 | City: Dhaka | Address: 101 Motijheel Commercial Area, Dhaka-1000
+- No.: 3 | City: Chattogram | Address: 33 Agrabad C/A, Chattogram-4100
+- No.: 4 | City: Sylhet | Address: 15 Zindabazar, Sylhet-3100
+- No.: 5 | City: Khulna | Address: 55 Upper Jessore Road, Khulna-9100
+- No.: 6 | City: Rajshahi | Address: 8 Boalia, Rajshahi-6000
+- No.: 7 | City: Barisal | Address: 21 Sadar Road, Barisal-8200
+- No.: 8 | City: Rangpur | Address: 40 Station Road, Rangpur-5400
+- No.: 9 | City: Mymensingh | Address: 73 Kachijhuli, Mymensingh-2200
+- No.: 10 | City: Cumilla | Address: 92 Kandirpar, Cumilla-3500
+- No.: 11 | City: Narayanganj | Address: 7 Tanbazar, Narayanganj-1400
+- No.: 12 | City: Gazipur | Address: 65 Joydebpur, Gazipur-1700
+- No.: 13 | City: Bogura | Address: 20 Sherpur Road, Bogura-5800
+- No.: 14 | City: Jessore | Address: 13 Monihar More, Jessore-7400
+- No.: 15 | City: Savar | Address: 44 Thana Road, Savar, Dhaka-1340
+- No.: 16 | City: Sirajganj | Address: 77 Station Road, Sirajganj-6700
+- No.: 17 | City: Tangail | Address: 11 Pouroshova Road, Tangail-1900
+- No.: 18 | City: Pabna | Address: 29 Hazi Ahmed Road, Pabna-6600
+--- [4] Company: ZX Bank | Document: atms at railway stations and airports | Section: ZX Bank ATM Locations at Major Railway Stations and Airports
+ZX Bank Ltd. provides 24x7 ATM access at the busiest travel hubs across India for your convenience. Here’s a list of our ATM presence at leading railway stations and airports in top cities:
+--- [5] Company: ZX Bank | Document: beach road atms list (major indian cities) | Section: ZX Bank – Beach Road ATMs List (Major Indian Cities) > Mumbai – Maharashtra
+1. ZX Bank ATM – Marine Drive
+  - Marine Drive, Chowpatty End, Mumbai, Maharashtra 400002
+2. ZX Bank ATM – Juhu Beach
+  - Juhu Tara Road, near Juhu Beach Entrance, Mumbai, Maharashtra 400049
+3. ZX Bank ATM – Girgaum Chowpatty
+  - Girgaum Chowpatty, Chowpatty Seaface Road, Mumbai, Maharashtra 400007
+4. ZX Bank ATM – Versova Beach
+  - Versova Beach Road, Andheri West, Mumbai, Maharashtra 400061
+5. ZX Bank ATM – Carter Road Promenade
+  - Carter Road, Bandra West, Mumbai, Maharashtra 400050
+6. ZX Bank ATM – Aksa Beach
+  - Aksa Beach Road, Malad West, Mumbai, Maharashtra 400095
+7. ZX Bank ATM – Dadar Chowpatty
+  - Dadar Chowpatty, Swatantrya Veer Savarkar Marg, Mumbai, Maharashtra 400028
+
+======================================================================
+QUESTION q0153: How can I contact the ZX Bank branch on Vesu Main Road?
+EXPECTED PASSAGES:
+  [P1] (file: Surat Branch Network.md) | Branch Address | IFSC Code | Contact Number |
+|-------------------------------------|-------------|----------------|
+| Shop 101, Suryadaya Complex, Vesu Main Road | ZXIN0004012 | 0261-2210222 |
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: ZX Bank | Document: open a locker | Section: How to Open a Locker at ZX Bank Branch > For Assistance
+Secure your valuables with peace of mind at ZX Bank!
+--- [2] Company: ZX Bank | Document: ahmedabad branch network | Section: ZX Bank Ltd. – Ahmedabad Branch Network > Central Ahmedabad
+For more information, visit ZX Bank Ltd. or contact your nearest branch from the list above.
+--- [3] Company: ZX Bank | Document: apply for a cheque book | Section: How to Apply for a Cheque Book at ZX Bank > 5. ZX Bank Customer Care > ℹ️ Frequently Asked Questions
+For more assistance, visit www.zxbank.asia or contact your nearest ZX Bank branch.
+--- [4] Company: ZX Bank | Document: atms at famous restaurants | Section: ZX Bank: ATMs at Famous Restaurants (India’s Major Cities) > Coimbatore – Tamil Nadu
+For up-to-date addresses and services, visit the ZX Bank Website.
+--- [5] Company: ZX Bank | Document: branch network in bhutan | Section: ZX Bank – Branch Network in Bhutan > Gelephu Region
+- Branch Address: Samtenling Road, Near BCCI Offci e, Gelephu | IFSC Code: ZXIN000BG01 | Contact Number: +975-6- 251885
+
+======================================================================
+QUESTION q0152: How does the branch network of ZX Bank in West Surat compare to South Surat?
+EXPECTED PASSAGES:
+  [P1] (file: Surat Branch Network.md) West Surat branches: 
+- Shop 21, Raj Residency, Ghod Dod Road 
+- Shop 101, Suryadaya Complex, Vesu Main Road 
+- FF-10, Crystal Arcade, Piplod
+
+South Surat branches: 
+- Shop 3-5, Shubham Plaza, Udhna Main Road, Udhna 
+- 1st Floor, Aryaman Mall, Godadara Road 
+- Plot 22, Shiv Nagar Society, Bhestan
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: ZX Bank | Document: surat branch network | Section: ZX Bank Surat Branch Network
+ZX Bank Ltd. is committed to delivering accessible and reliable banking services across Surat, one of Gujarat’s fastest-growing urban centers. With a robust network spanning the city’s North, South, East, West, and Central regions, ZX Bank ensures that individuals and businesses can conveniently access modern financial solutions close to home. Each branch offers a full suite of retail, corporate, and digital services—supported by experienced staff and state-of-the-art banking infrastructure.
+--- [2] Company: ZX Bank | Document: cross-border payments | Section: Fast Cross-Border Payments with ZX Bank > Ready to Get Started?
+Experience the power of effortless cross-border banking in South Asia with ZX Bank!
+--- [3] Company: ZX Bank | Document: bank branches in patna | Section: ZX Bank Branches in Patna – Regional Directory
+Patna, one of eastern India’s major urban centers, is well-served by the extensive branch network of ZX Bank. With a robust presence spread evenly across all major regions of the city — North, South, East, West, and Central Patna — customers benefit from convenient access to comprehensive banking facilities. The following directory enumerates ZX Bank’s 13 branches, distributed to ensure seamless service throughout Patna’s diverse neighborhoods.
+--- [4] Company: ZX Bank | Document: about zx bank ltd | Section: ZX Bank Ltd. > CSR & ESG Focus
+ZX Bank – Shaping tomorrow’s banking across South Asia ₹
+--- [5] Company: ZX Bank | Document: branches in kolkata | Section: ZX Bank Branches in Kolkata
+Kolkata, the cultural and financial hub of Eastern India, enjoys robust banking infrastructure supported by ZX Bank’s expanding network. To serve the diverse needs of individuals and businesses, ZX Bank has strategically distributed its branches across the city’s major regions—North, South, East, West, and Central Kolkata. This facilitates convenient access to retail, digital, and corporate banking services for residents, business owners, and visitors throughout the metropolitan area.
+
+======================================================================
+QUESTION q0141: How does ZX Bank's payment service differ from traditional banks in South Asia?
+EXPECTED PASSAGES:
+  [P1] (file: Cross-Border Payments.md) ZX Bank provides fast, secure cross-border payment services between India, Sri Lanka, Nepal, and Bhutan. Whether you’re sending money home, paying for business imports, or supporting family across the region, ZX Bank guarantees a seamless remittance experience.
+  [P2] (file: Cross-Border Payments.md) Instant Transfers: Most transfers are processed within minutes using ZX Bank’s advanced payment rails and SWIFT capabilities.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: ZX Bank | Document: cross-border payments | Section: Fast Cross-Border Payments with ZX Bank > Ready to Get Started?
+Experience the power of effortless cross-border banking in South Asia with ZX Bank!
+--- [2] Company: ZX Bank | Document: zx bank asia mobile app guide | Section: ZX Bank Asia Mobile App Guide > 7. Customer Support
+Download & start banking smarter with the ZX Bank Asia App!
+--- [3] Company: ZX Bank | Document: about zx bank ltd | Section: ZX Bank Ltd. > CSR & ESG Focus
+ZX Bank – Shaping tomorrow’s banking across South Asia ₹
+--- [4] Company: ZX Bank | Document: bill payments | Section: ZX Bank – Bill Payments & Auto Debit Feature > How To Get Started > Need Help?
+Experience seamless bill payments – simplify your financial life with ZX Bank!
+--- [5] Company: ZX Bank | Document: cross-border payments | Section: Fast Cross-Border Payments with ZX Bank > Key Features
+- Instant Transfers: Most transfers are processed within minutes using ZX Bank’s advanced payment rails and SWIFT capabilities.
+- Transparent Fees: Competitive, upfront charges with no hidden costs.
+- Multi-Currency Support: Send and receive funds in INR, LKR, NPR, BTN, and more.
+- Real-Time Tracking: Track your payments via the ZX Bank Asia mobile app and get instant notifications.
+- Branch & Digital Access: Initiate remittances through 600+ branches/ATMs or remotely using internet and mobile banking.
+- Regulatory Compliance: Fully compliant with all local and international guidelines. Your transactions are protected!
+
+======================================================================
+QUESTION q0143: What benefits does ZX Bank offer for students studying abroad?
+EXPECTED PASSAGES:
+  [P1] (file: Cross-Border Payments.md) Students Abroad: Hassle-free tuition or living expense payments to Nepal, Bhutan, Sri Lanka, or India.
+  [P2] (file: Cross-Border Payments.md) ZX Bank provides multi-currency support, enabling students to get the best value and offers digital access for convenience.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: ZX Bank | Document: cross-border payments | Section: Fast Cross-Border Payments with ZX Bank > Ready to Get Started?
+Experience the power of effortless cross-border banking in South Asia with ZX Bank!
+--- [2] Company: ZX Bank | Document: open a locker | Section: How to Open a Locker at ZX Bank Branch > For Assistance
+Secure your valuables with peace of mind at ZX Bank!
+--- [3] Company: ZX Bank | Document: savings account overview | Section: ZX Bank Ltd. – Savings Account Overview > Need Help?
+Open your ZX Bank Savings Account today to enjoy effortless banking, exciting rewards, and exclusive travel perks!
+--- [4] Company: ZX Bank | Document: bill payments | Section: ZX Bank – Bill Payments & Auto Debit Feature > How To Get Started > Need Help?
+Experience seamless bill payments – simplify your financial life with ZX Bank!
+--- [5] Company: ZX Bank | Document: zx bank asia mobile app guide | Section: ZX Bank Asia Mobile App Guide > 7. Customer Support
+Download & start banking smarter with the ZX Bank Asia App!
+
+======================================================================
+QUESTION q0137: What is the structure of ZX Bank's branch network in Indore?
+EXPECTED PASSAGES:
+  [P1] (file: Branch Network in Indore.md) Indore, as a commercial and educational hub in Central India, benefits from an extensive banking infrastructure designed to ensure convenient access and seamless financial services for its residents. ZX Bank has established a robust presence in the city, distributing its branches strategically across prominent regions such as Rau, Vijay Nagar, Palasia, Annapurna, and Sudama Nagar.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: ZX Bank | Document: branch network in indore | Section: ZX Bank Branch Network in Indore
+Indore, as a commercial and educational hub in Central India, benefits from an extensive banking infrastructure designed to ensure convenient access and seamless financial services for its residents. ZX Bank has established a robust presence in the city, distributing its branches strategically across prominent regions such as Rau, Vijay Nagar, Palasia, Annapurna, and Sudama Nagar. This network supports personal, corporate, and digital banking needs for both individuals and businesses throughout Indore.
+--- [2] Company: ZX Bank | Document: branch network in delhi | Section: ZX Bank Ltd. – Branch Network in Delhi
+ZX Bank Ltd. is committed to providing seamless and accessible banking services across Delhi, ensuring customer convenience through a robust network of physical branches. Serving the vibrant capital city, ZX Bank branches are strategically distributed across North, South, East, West, and Central Delhi. With a focus on customer-centric operations, each branch delivers the full suite of retail, corporate, and digital banking services, supported by modern infrastructure and a dedicated team.
+--- [3] Company: ZX Bank | Document: bangladesh branch network | Section: ZX Bank Bangladesh Branch Network
+ZX Bank maintains a robust presence in Bangladesh, facilitating financial inclusion and growth through a network of strategically located branches. With a total of 18 branches distributed across major regions—Dhaka, Chittagong, Khulna, Rajshahi, and Sylhet—the bank ensures accessible banking services for individuals and businesses alike. Each branch offers comprehensive banking facilities, from retail and corporate banking to digital onboarding and remittance support.
+--- [4] Company: ZX Bank | Document: network in mumbai | Section: ZX Bank Branch Network in Mumbai
+Mumbai, as a financial powerhouse of India, is central to ZX Bank’s operations and service delivery. To ensure citywide coverage and facilitate ease of banking, ZX Bank has established a robust presence across all major regions—South, North, East, West, and Central Mumbai. With a network of 34 well-placed branches, customers can access retail, corporate, and digital banking services seamlessly from any part of the metropolis. Each branch is equipped with advanced infrastructure and knowledgeable staff, underlining ZX Bank’s commitment to accessibility, convenience, and quality banking for all Mumbaikars.
+--- [5] Company: ZX Bank | Document: bangalore branch network | Section: ZX Bank Ltd. – Bangalore Branch Network
+ZX Bank is committed to providing comprehensive and accessible financial services across Bangalore, one of India’s most dynamic metropolitan cities. With a robust branch network distributed throughout North, South, East, West, and Central Bangalore, customers enjoy seamless banking solutions close to their neighborhoods. The branches are strategically located to cater to residential, commercial, and emerging tech districts, ensuring a convenient banking experience for every customer.
+
+======================================================================
+QUESTION q0156: How does the presence of INOX cinemas in Mumbai compare to that in Delhi?
+EXPECTED PASSAGES:
+  [P1] (file: ATM Locations at Major Movie Theaters.md) Mumbai:
+- **INOX, CR2 Mall** 
+ Address: Nariman Point, Backbay Reclamation, Mumbai 400021
+
+- **Cinepolis, Viviana Mall** 
+ Address: Eastern Express Hwy, Thane West, Thane 400610
+
+Delhi:
+- **INOX, Nehru Place** 
+ Address: Eros International, Nehru Place, New Delhi 110019
+
+- **Wave Cinemas, Kaushambi** 
+ Address: EDM Mall, Kaushambi, Ghaziabad, Delhi NCR 201012
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: ZX Bank | Document: atm locations at major movie theaters | Section: ZX Bank – ATM Locations at Major Movie Theaters (2024) > Mumbai – Maharashtra
+1. PVR ICON, Phoenix Mills Address: High Street Phoenix, Lower Parel, Mumbai 400013
+2. INOX, CR2 Mall Address: Nariman Point, Backbay Reclamation, Mumbai 400021
+3. Carnival Cinemas, Wadala Address: IMAX Dome, Bhakti Park, Wadala East, Mumbai 400037
+4. Cinepolis, Viviana Mall Address: Eastern Express Hwy, Thane West, Thane 400610
+5. Regal Cinemas Address: Colaba Causeway, Colaba, Mumbai 400001
+6. Movietime, Malad Address: Infiniti Mall, Malad West, Mumbai 400064
+--- [2] Company: ZX Bank | Document: atm locations at major movie theaters | Section: ZX Bank – ATM Locations at Major Movie Theaters (2024) > Kolkata – West Bengal
+1. INOX, South City Mall Address: Prince Anwar Shah Road, Jadavpur, Kolkata 700068
+2. PVR, Mani Square Mall Address: 164/1, Maniktala Main Road, Kolkata 700054
+3. Cinepolis, Acropolis Mall Address: 1858, Rajdanga Main Road, Kasba, Kolkata 700107
+4. Nandan Cinema Address: AJC Bose Road, Sreepally, Bhowanipore, Kolkata 700020
+5. Carnival Cinemas, Howrah Address: Avani Riverside Mall, 32, Jagat Banerjee Ghat Road, Howrah 711102
+6. INOX, Quest Mall Address: 33, Syed Amir Ali Avenue, Ballygunge, Kolkata 700017
+--- [3] Company: ZX Bank | Document: atm locations at major movie theaters | Section: ZX Bank – ATM Locations at Major Movie Theaters (2024) > Bangalore (Bengaluru) – Karnataka
+560055
+1. INOX, Garuda Mall Address: Magrath Road, Ashok Nagar, Bangalore 560025
+2. Cinepolis, Forum Mall Address: Hosur Road, Koramangala, Bangalore 560095
+3. Gopalan Cinemas, Old Madras Road Address: Gopalan Grand Mall, CV Raman Nagar, Bangalore 560093
+4. INOX, Mantri Square Mall Address: Sampige Road, Malleswaram, Bangalore 560003
+5. Carnival Cinemas, Rockline Mall Address: Jalahalli, Bangalore 560013
+--- [4] Company: ZX Bank | Document: atm locations at major movie theaters | Section: ZX Bank – ATM Locations at Major Movie Theaters (2024) > Indore – Madhya Pradesh
+1. INOX, Central Mall Address: RNT Marg, Indore 452001
+2. PVR, Treasure Island Mall Address: MG Road, South Tukoganj, Indore 452001
+3. Carnival Cinemas, C21 Mall Address: AB Road, Vijay Nagar, Indore 452010
+4. Cinepolis, Mangal City Mall Address: Vijay Nagar, Indore 452010
+5. INOX, Sapna Sangeeta Address: Sapna Sangeeta Road, Indore 452001
+6. Velocity 3, Transport Nagar Address: Dewas Naka, Indore 452010
+--- [5] Company: ZX Bank | Document: atm locations at major movie theaters | Section: ZX Bank – ATM Locations at Major Movie Theaters (2024) > Delhi – National Capital Territory
+1. PVR Plaza, Connaught Place Address: H Block, Connaught Place, New Delhi 110001
+2. INOX, Nehru Place Address: Eros International, Nehru Place, New Delhi 110019
+3. Cinepolis, DLF Place Saket Address: DLF Place Mall, Saket, New Delhi 110017
+4. Carnival Cinemas, NSP Address: Netaji Subhash Place, Pitampura, New Delhi 110034
+5. PVR Priya, Vasant Vihar Address: Community Centre, Basant Lok, Vasant Vihar, New Delhi 110057
+6. Wave Cinemas, Kaushambi Address: EDM Mall, Kaushambi, Ghaziabad, Delhi NCR 201012
+
+======================================================================
+QUESTION q0144: Is ZX Bank compliant with international financial regulations?
+EXPECTED PASSAGES:
+  [P1] (file: Cross-Border Payments.md) Regulatory Compliance: Fully compliant with all local and international guidelines. Your transactions are protected!
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: ZX Bank | Document: open a locker | Section: How to Open a Locker at ZX Bank Branch > For Assistance
+Secure your valuables with peace of mind at ZX Bank!
+--- [2] Company: ZX Bank | Document: zx bank credit card | Section: ZX Bank Credit Card Options > How to Apply > For More Information
+All fees and eligibility requirements are indicative and subject to change as per ZX Bank policy and regulatory guidelines.
+--- [3] Company: ZX Bank | Document: ask zia - your 24:7 banking assistant | Section: ASK Zia – Your 24/7 Banking Assistant > Safe & Private
+All actions performed via Zia comply with ZX Bank’s privacy and security policies.
+--- [4] Company: ZX Bank | Document: zx bank gold loan | Section: ZX Bank Gold Loan > Contact Us
+Terms and conditions apply. Loan approval at the sole discretion of ZX Bank
+Ltd. Subject to gold assay, purity, and documentation verification.
+--- [5] Company: ZX Bank | Document: zx bank asia mobile app guide | Section: ZX Bank Asia Mobile App Guide > 7. Customer Support
+Download & start banking smarter with the ZX Bank Asia App!
+
+======================================================================
+QUESTION q0158: Why might ZX Bank choose to locate ATMs in major movie theaters?
+EXPECTED PASSAGES:
+  [P1] (file: ATM Locations at Major Movie Theaters.md) Movie theaters attract high foot traffic, providing visibility and convenience for transactions. Additionally, moviegoers may require cash for concessions, parking, and other expenses, increasing the likelihood of ATM use.
+  [P2] (file: ATM Locations at Major Movie Theaters.md) This strategic placement can enhance brand presence and customer convenience, aligning with locations of leisure and spending.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: ZX Bank | Document: atms at famous restaurants | Section: ZX Bank: ATMs at Famous Restaurants (India’s Major Cities)
+Below is a list of ZX Bank ATMs conveniently located at or near popular, hightraffic restaurants in each major city. This list is ideal for travelers, foodies, and city-dwellers who love to dine out and need quick banking and cash withdrawal access. Each location includes the restaurant name and full address. (Note: Addresses are examples for demonstration.)
+--- [2] Company: ZX Bank | Document: atm locations at major petrol pumps | Section: ZX Bank ATM Locations at Major Petrol Pumps (By City)
+Find the nearest ZX Bank ATM at major petrol pumps across India’s largest cities.
+--- [3] Company: ZX Bank | Document: zx bank atms at major bus stands (india) | Section: ZX Bank ATMs at Major Bus Stands (India)
+ZX Bank ensures easy cash access for commuters by providing ATM services at major bus stands across the following cities:
+--- [4] Company: ZX Bank | Document: atms at railway stations and airports | Section: ZX Bank ATM Locations at Major Railway Stations and Airports
+ZX Bank Ltd. provides 24x7 ATM access at the busiest travel hubs across India for your convenience. Here’s a list of our ATM presence at leading railway stations and airports in top cities:
+--- [5] Company: ZX Bank | Document: atm locations at major hospitals | Section: ZX Bank ATM Locations at Major Hospitals
+Below is a list of ZX Bank ATMs located at major hospitals across key cities in India. (Addresses are provided as realistic examples and may be used as placeholders.)
+
+======================================================================
+QUESTION q0149: What documents are required for salaried individuals to get a personal loan at ZX Bank Ltd.?
+EXPECTED PASSAGES:
+  [P1] (file: Personal Loan.md) Documentation Required for Salaried Individuals:
+- Completed Personal Loan Application Form
+- Photo Identity Proof (Aadhaar Card, Passport, Voter ID, etc.)
+- Address Proof (Utility bill, Passport, Aadhar, etc.)
+- Latest 3 months’ Salary Slips
+- Last 6 months’ Bank Statements
+- 1 Passport-size Photograph
+- PAN Card (for Indian applicants)
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: ZX Bank | Document: salary account to a savings account | Section: How to Convert Your Salary Account to a Savings Account at ZX Bank > Steps to Convert Salary Account to Savings Account > 1. Visit Your Home Branch
+- Locate your nearest ZX Bank branch (especially the one where you opened your salary account).
+- Carry valid proof of identity (Aadhaar, PAN Card, Passport, etc.) and account passbook/debit card.
+--- [2] Company: ZX Bank | Document: personal loan information | Section: ZX Bank Ltd. – Personal Loan Information
+ZX Bank Ltd. offers flexible Personal Loans designed to meet your financial needs—whether it’s for weddings, education, travel, medical emergencies, or personal projects—with competitive rates and simple documentation.
+--- [3] Company: ZX Bank | Document: personal loan | Section: ZX Bank Ltd. – Personal Loan Information
+ZX Bank Ltd. offers flexible Personal Loans designed to meet your financial needs—whether it’s for weddings, education, travel, medical emergencies, or personal projects—with competitive rates and simple documentation.
+--- [4] Company: ZX Bank | Document: personal loan information | Section: ZX Bank Ltd. – Personal Loan Information > How to Apply
+For more details, visit www.zxbank.asia/personal-loan
+Note: Interest rates, documentation and product features are subject to change as per regulatory guidelines and at the discretion of ZX Bank Ltd.
+--- [5] Company: ZX Bank | Document: personal loan | Section: ZX Bank Ltd. – Personal Loan Information > How to Apply
+For more details, visit www.zxbank.asia/personal-loan
+Note: Interest rates, documentation and product features are subject to change as per regulatory guidelines and at the discretion of ZX Bank Ltd.
+
+======================================================================
+QUESTION q0142: How do I initiate a cross-border transfer using ZX Bank?
+EXPECTED PASSAGES:
+  [P1] (file: Cross-Border Payments.md) Initiate Transfer: Visit a ZX Bank branch, use our mobile app, or log in to NetBanking.
+  [P2] (file: Cross-Border Payments.md) Choose Your Recipient: Send to ZX Bank or partner bank accounts in India, Sri Lanka, Nepal, or Bhutan.
+  [P3] (file: Cross-Border Payments.md) Select Amount & Currency: Multi-currency options help recipients get the best value.
+  [P4] (file: Cross-Border Payments.md) Pay & Confirm: Transparent, upfront fees shown before you pay.
+  [P5] (file: Cross-Border Payments.md) Track in Real-Time: Monitor your transfer’s status from start to finish.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: ZX Bank | Document: cross-border payments | Section: Fast Cross-Border Payments with ZX Bank > Ready to Get Started?
+Experience the power of effortless cross-border banking in South Asia with ZX Bank!
+--- [2] Company: ZX Bank | Document: cross-border payments | Section: Fast Cross-Border Payments with ZX Bank > How It Works
+1. Initiate Transfer
+  - Visit a ZX Bank branch, use our mobile app, or log in to NetBanking.
+2. Choose Your Recipient
+  - Send to ZX Bank or partner bank accounts in India, Sri Lanka, Nepal, or Bhutan.
+3. Select Amount & Currency
+  - Multi-currency options help recipients get the best value.
+4. Pay & Confirm
+  - Transparent, upfront fees shown before you pay.
+5. Track in Real-Time
+  - Monitor your transfer’s status from start to finish.
+--- [3] Company: ZX Bank | Document: cross-border payments | Section: Fast Cross-Border Payments with ZX Bank > Seamless Transfers Across South Asia
+ZX Bank provides fast, secure cross-border payment services between India, Sri Lanka, Nepal, and Bhutan. Whether you’re sending money home, paying for business imports, or supporting family across the region, ZX Bank guarantees a seamless remittance experience.
+--- [4] Company: ZX Bank | Document: savings account to a salary account | Section: How to Convert Your ZX Bank Savings Account to a Salary Account > Steps to Convert Savings Account to Salary Account at ZX Bank > 2. Visit Your Home Branch or Use ZX Bank Asia App
+- You can initiate the conversion:
+  - By visiting your ZX Bank home branch, OR
+  - Through the “Account Services” section in the ZX Bank Asia app
+--- [5] Company: ZX Bank | Document: current account overview | Section: ZX Bank Ltd. – Current Account Overview > Why Choose ZX Bank for Your Current Account?
+Start your success journey with ZX Bank’s Current Account.
+Open Your Account Now
+
+======================================================================
+QUESTION q0146: How can I apply for a personal loan from ZX Bank Ltd.?
+EXPECTED PASSAGES:
+  [P1] (file: Personal Loan.md) How to Apply: 
+1. **Visit:** Any ZX Bank branch in your country
+2. **Online:** Through [ZX Bank Asia Mobile App](https://www.zxbank.asia/app) or [NetBanking](https://www.zxbank.asia/netbanking)
+3. **Call:** 24x7 Customer Care or use AI Assistant "Zia" on the app
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: ZX Bank | Document: personal loan information | Section: ZX Bank Ltd. – Personal Loan Information > How to Apply
+For more details, visit www.zxbank.asia/personal-loan
+Note: Interest rates, documentation and product features are subject to change as per regulatory guidelines and at the discretion of ZX Bank Ltd.
+--- [2] Company: ZX Bank | Document: personal loan | Section: ZX Bank Ltd. – Personal Loan Information > How to Apply
+For more details, visit www.zxbank.asia/personal-loan
+Note: Interest rates, documentation and product features are subject to change as per regulatory guidelines and at the discretion of ZX Bank Ltd.
+--- [3] Company: ZX Bank | Document: personal loan information | Section: ZX Bank Ltd. – Personal Loan Information
+ZX Bank Ltd. offers flexible Personal Loans designed to meet your financial needs—whether it’s for weddings, education, travel, medical emergencies, or personal projects—with competitive rates and simple documentation.
+--- [4] Company: ZX Bank | Document: personal loan | Section: ZX Bank Ltd. – Personal Loan Information
+ZX Bank Ltd. offers flexible Personal Loans designed to meet your financial needs—whether it’s for weddings, education, travel, medical emergencies, or personal projects—with competitive rates and simple documentation.
+--- [5] Company: ZX Bank | Document: zx bank agriculture loan | Section: ZX Bank Agriculture Loan > ZX Bank Supporting Rural Dreams
+Apply today and let ZX Bank help you grow! Learn More & Apply Online
+
+======================================================================
+QUESTION q0145: Why does ZX Bank Ltd. offer personal loans without collateral?
+EXPECTED PASSAGES:
+  [P1] (file: Personal Loan.md) ZX Bank Ltd. offers flexible Personal Loans designed to meet your financial needs—whether it’s for weddings, education, travel, medical emergencies, or personal projects—with competitive rates and simple documentation.
+  [P2] (file: Personal Loan.md) Features & Benefits: Zero Collateral: No need for security or guarantor means ZX Bank Ltd. aims to make loans accessible, reducing the barrier to entry for borrowers who may not have assets to pledge.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: ZX Bank | Document: open a locker | Section: How to Open a Locker at ZX Bank Branch > For Assistance
+Secure your valuables with peace of mind at ZX Bank!
+--- [2] Company: ZX Bank | Document: personal loan information | Section: ZX Bank Ltd. – Personal Loan Information
+ZX Bank Ltd. offers flexible Personal Loans designed to meet your financial needs—whether it’s for weddings, education, travel, medical emergencies, or personal projects—with competitive rates and simple documentation.
+--- [3] Company: ZX Bank | Document: personal loan | Section: ZX Bank Ltd. – Personal Loan Information
+ZX Bank Ltd. offers flexible Personal Loans designed to meet your financial needs—whether it’s for weddings, education, travel, medical emergencies, or personal projects—with competitive rates and simple documentation.
+--- [4] Company: ZX Bank | Document: bill payments | Section: ZX Bank – Bill Payments & Auto Debit Feature > How To Get Started > Need Help?
+Experience seamless bill payments – simplify your financial life with ZX Bank!
+--- [5] Company: ZX Bank | Document: cross-border payments | Section: Fast Cross-Border Payments with ZX Bank > Ready to Get Started?
+Experience the power of effortless cross-border banking in South Asia with ZX Bank!
+
+======================================================================
+QUESTION q0151: How many branches does ZX Bank have in North Surat?
+EXPECTED PASSAGES:
+  [P1] (file: Surat Branch Network.md) | Branch Address | IFSC Code | Contact Number |
+|--------------------------------------------------------|----------------|--------------------|
+| Shop 12-14, North Plaza, Adajan Road, Adajan | ZXIN0001011 | 0261-2980111 |
+| 2nd Floor, Vrundavan Complex, Pal Gam, North Surat | ZXIN0001012 | 0261-2980222 |
+| G-6, Golden Arcade, L.P. Savani Road, Surat | ZXIN0001013 | 0261-2980333 |
+| F-5, Shree Hallmark, Nana Varachha Main Road | ZXIN0001014 | 0261-2980444 |
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: ZX Bank | Document: surat branch network | Section: ZX Bank Surat Branch Network
+ZX Bank Ltd. is committed to delivering accessible and reliable banking services across Surat, one of Gujarat’s fastest-growing urban centers. With a robust network spanning the city’s North, South, East, West, and Central regions, ZX Bank ensures that individuals and businesses can conveniently access modern financial solutions close to home. Each branch offers a full suite of retail, corporate, and digital services—supported by experienced staff and state-of-the-art banking infrastructure.
+--- [2] Company: ZX Bank | Document: bank branches in patna | Section: ZX Bank Branches in Patna – Regional Directory
+Patna, one of eastern India’s major urban centers, is well-served by the extensive branch network of ZX Bank. With a robust presence spread evenly across all major regions of the city — North, South, East, West, and Central Patna — customers benefit from convenient access to comprehensive banking facilities. The following directory enumerates ZX Bank’s 13 branches, distributed to ensure seamless service throughout Patna’s diverse neighborhoods.
+--- [3] Company: ZX Bank | Document: bangladesh branch network | Section: ZX Bank Bangladesh Branch Network
+ZX Bank maintains a robust presence in Bangladesh, facilitating financial inclusion and growth through a network of strategically located branches. With a total of 18 branches distributed across major regions—Dhaka, Chittagong, Khulna, Rajshahi, and Sylhet—the bank ensures accessible banking services for individuals and businesses alike. Each branch offers comprehensive banking facilities, from retail and corporate banking to digital onboarding and remittance support.
+--- [4] Company: ZX Bank | Document: surat branch network | Section: ZX Bank Surat Branch Network > North Surat
+- Branch Address: Shop 12-14, North Plaza, Adajan Road, | IFSC Code: ZXIN0001011 | Contact Number: 0261-2980111
+- Branch Address: Adajan 2nd Floor, Vrundavan Complex, Pal Gam, | IFSC Code: ZXIN0001012 | Contact Number: 0261-2980222
+- Branch Address: North Surat G-6, Golden Arcade, L.P. Savani Road, | IFSC Code: ZXIN0001013 | Contact Number: 0261-2980333
+- Branch Address: Surat F-5, Shree Hallmark, Nana Varachha Main | IFSC Code: ZXIN0001014 | Contact Number: 0261-2980444
+- Branch Address: Road | IFSC Code:  | Contact Number: 
+--- [5] Company: ZX Bank | Document: network in mumbai | Section: ZX Bank Branch Network in Mumbai
+Mumbai, as a financial powerhouse of India, is central to ZX Bank’s operations and service delivery. To ensure citywide coverage and facilitate ease of banking, ZX Bank has established a robust presence across all major regions—South, North, East, West, and Central Mumbai. With a network of 34 well-placed branches, customers can access retail, corporate, and digital banking services seamlessly from any part of the metropolis. Each branch is equipped with advanced infrastructure and knowledgeable staff, underlining ZX Bank’s commitment to accessibility, convenience, and quality banking for all Mumbaikars.
+
+======================================================================
+QUESTION q0128: How many ZX Bank ATMs are there in Bangalore compared to Hyderabad?
+EXPECTED PASSAGES:
+  [P1] (file: ATMs at Major Colleges & Universities.md) ## Bangalore (Bengaluru), Karnataka
+- **Indian Institute of Science (IISc)**
+ - Address: Near Main Canteen, IISc Campus, Malleshwaram, Bangalore, KA 560012
+
+- **Christ University**
+ - Address: Main Entrance Gate, Hosur Road, Bangalore, KA 560029
+  [P2] (file: ATMs at Major Colleges & Universities.md) ## Hyderabad, Telangana
+- **Indian Institute of Technology (IIT Hyderabad)**
+ - Address: Hostel Block, Kandi, Sangareddy, Hyderabad, TS 502285
+
+- **Osmania University**
+ - Address: Arts College Road, Osmania University Campus, Hyderabad, TS 500007
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: ZX Bank | Document: bangladesh atm locations | Section: ZX Bank – Bangladesh ATM Locations
+ZX Bank provides convenient banking access across Bangladesh through its growing ATM network. Below is a list of our ATM locations and addresses:
+- No.: 1 | City: Dhaka | Address: Plot 12, Gulshan Avenue, Gulshan-2, Dhaka-1212
+- No.: 2 | City: Dhaka | Address: 101 Motijheel Commercial Area, Dhaka-1000
+- No.: 3 | City: Chattogram | Address: 33 Agrabad C/A, Chattogram-4100
+- No.: 4 | City: Sylhet | Address: 15 Zindabazar, Sylhet-3100
+- No.: 5 | City: Khulna | Address: 55 Upper Jessore Road, Khulna-9100
+- No.: 6 | City: Rajshahi | Address: 8 Boalia, Rajshahi-6000
+- No.: 7 | City: Barisal | Address: 21 Sadar Road, Barisal-8200
+- No.: 8 | City: Rangpur | Address: 40 Station Road, Rangpur-5400
+- No.: 9 | City: Mymensingh | Address: 73 Kachijhuli, Mymensingh-2200
+- No.: 10 | City: Cumilla | Address: 92 Kandirpar, Cumilla-3500
+- No.: 11 | City: Narayanganj | Address: 7 Tanbazar, Narayanganj-1400
+- No.: 12 | City: Gazipur | Address: 65 Joydebpur, Gazipur-1700
+- No.: 13 | City: Bogura | Address: 20 Sherpur Road, Bogura-5800
+- No.: 14 | City: Jessore | Address: 13 Monihar More, Jessore-7400
+- No.: 15 | City: Savar | Address: 44 Thana Road, Savar, Dhaka-1340
+- No.: 16 | City: Sirajganj | Address: 77 Station Road, Sirajganj-6700
+- No.: 17 | City: Tangail | Address: 11 Pouroshova Road, Tangail-1900
+- No.: 18 | City: Pabna | Address: 29 Hazi Ahmed Road, Pabna-6600
+--- [2] Company: ZX Bank | Document: atm locations at major petrol pumps | Section: ZX Bank ATM Locations at Major Petrol Pumps (By City)
+Find the nearest ZX Bank ATM at major petrol pumps across India’s largest cities.
+--- [3] Company: ZX Bank | Document: atms at railway stations and airports | Section: ZX Bank ATM Locations at Major Railway Stations and Airports
+ZX Bank Ltd. provides 24x7 ATM access at the busiest travel hubs across India for your convenience. Here’s a list of our ATM presence at leading railway stations and airports in top cities:
+--- [4] Company: ZX Bank | Document: beach road atms list (major indian cities) | Section: ZX Bank – Beach Road ATMs List (Major Indian Cities) > Kolkata – West Bengal
+1. ZX Bank ATM – Digha Beach (nearest major beach to Kolkata; Digha is a few hours from Kolkata)
+  - Marine Aquarium Road, New Digha, Purba Medinipur, West Bengal 721428
+2. ZX Bank ATM – Mandarmani Beach
+  - Mandarmani Beach Road, Mandarmani, Purba Medinipur, West Bengal 721455
+3. ZX Bank ATM – Tajpur Beach
+  - Tajpur Beach Road, Purba Medinipur, West Bengal 721423
+4. ZX Bank ATM – Shankarpur Beach
+  - Shankarpur Beach Road, Purba Medinipur, West Bengal 721441
+5. ZX Bank ATM – Bakkhali Beach
+  - Bakkhali Beach Road, South 24 Pgs, West Bengal 743357
+6. ZX Bank ATM – Henry’s Island Beach
+  - Henry Island Beach Road, Bakkhali, South 24 Pgs, West Bengal 743357
+7. ZX Bank ATM – Sagardwip Beach
+  - Sagar Island Beach Road, South 24 Pgs, West Bengal 743373
+--- [5] Company: ZX Bank | Document: atm locations at major hospitals | Section: ZX Bank ATM Locations at Major Hospitals
+Below is a list of ZX Bank ATMs located at major hospitals across key cities in India. (Addresses are provided as realistic examples and may be used as placeholders.)
+
+======================================================================
+QUESTION q0150: What services does ZX Bank offer in Surat?
+EXPECTED PASSAGES:
+  [P1] (file: Surat Branch Network.md) ZX Bank Ltd. is committed to delivering accessible and reliable banking services across Surat. Each branch offers a full suite of retail, corporate, and digital services—supported by experienced staff and state-of-the-art banking infrastructure.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: ZX Bank | Document: surat branch network | Section: ZX Bank Surat Branch Network
+ZX Bank Ltd. is committed to delivering accessible and reliable banking services across Surat, one of Gujarat’s fastest-growing urban centers. With a robust network spanning the city’s North, South, East, West, and Central regions, ZX Bank ensures that individuals and businesses can conveniently access modern financial solutions close to home. Each branch offers a full suite of retail, corporate, and digital services—supported by experienced staff and state-of-the-art banking infrastructure.
+--- [2] Company: ZX Bank | Document: open a locker | Section: How to Open a Locker at ZX Bank Branch > For Assistance
+Secure your valuables with peace of mind at ZX Bank!
+--- [3] Company: ZX Bank | Document: cross-border payments | Section: Fast Cross-Border Payments with ZX Bank > Ready to Get Started?
+Experience the power of effortless cross-border banking in South Asia with ZX Bank!
+--- [4] Company: ZX Bank | Document: cross-border payments | Section: Fast Cross-Border Payments with ZX Bank > Seamless Transfers Across South Asia
+ZX Bank provides fast, secure cross-border payment services between India, Sri Lanka, Nepal, and Bhutan. Whether you’re sending money home, paying for business imports, or supporting family across the region, ZX Bank guarantees a seamless remittance experience.
+--- [5] Company: ZX Bank | Document: zx bank - business loans | Section: ZX Bank – Business Loans > Empower Your Business With ZX Bank
+From startups to established corporates, ZX Bank is your partner for responsible, rapid, and robust business financing across India, Sri Lanka, Bangladesh, Bhutan, and Nepal.
+
+======================================================================
+QUESTION q0155: Where are the PVR Cinemas located in Mumbai?
+EXPECTED PASSAGES:
+  [P1] (file: ATM Locations at Major Movie Theaters.md) 1. **PVR ICON, Phoenix Mills** 
+ Address: High Street Phoenix, Lower Parel, Mumbai 400013
+  [P2] (file: ATM Locations at Major Movie Theaters.md) 6. **Movietime, Malad** 
+ Address: Infiniti Mall, Malad West, Mumbai 400064
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: ZX Bank | Document: atm locations at major movie theaters | Section: ZX Bank – ATM Locations at Major Movie Theaters (2024) > Mumbai – Maharashtra
+1. PVR ICON, Phoenix Mills Address: High Street Phoenix, Lower Parel, Mumbai 400013
+2. INOX, CR2 Mall Address: Nariman Point, Backbay Reclamation, Mumbai 400021
+3. Carnival Cinemas, Wadala Address: IMAX Dome, Bhakti Park, Wadala East, Mumbai 400037
+4. Cinepolis, Viviana Mall Address: Eastern Express Hwy, Thane West, Thane 400610
+5. Regal Cinemas Address: Colaba Causeway, Colaba, Mumbai 400001
+6. Movietime, Malad Address: Infiniti Mall, Malad West, Mumbai 400064
+--- [2] Company: ZX Bank | Document: atm locations at major movie theaters | Section: ZX Bank – ATM Locations at Major Movie Theaters (2024) > Bangalore (Bengaluru) – Karnataka
+1. PVR, Orion Mall Address: No. 26/1, Dr Rajkumar Rd, Malleshwaram West, Bangalore
+--- [3] Company: ZX Bank | Document: atm locations at major movie theaters | Section: ZX Bank – ATM Locations at Major Movie Theaters (2024) > Delhi – National Capital Territory
+1. PVR Plaza, Connaught Place Address: H Block, Connaught Place, New Delhi 110001
+2. INOX, Nehru Place Address: Eros International, Nehru Place, New Delhi 110019
+3. Cinepolis, DLF Place Saket Address: DLF Place Mall, Saket, New Delhi 110017
+4. Carnival Cinemas, NSP Address: Netaji Subhash Place, Pitampura, New Delhi 110034
+5. PVR Priya, Vasant Vihar Address: Community Centre, Basant Lok, Vasant Vihar, New Delhi 110057
+6. Wave Cinemas, Kaushambi Address: EDM Mall, Kaushambi, Ghaziabad, Delhi NCR 201012
+--- [4] Company: ZX Bank | Document: atm locations at major movie theaters | Section: ZX Bank – ATM Locations at Major Movie Theaters (2024) > Nagpur – Maharashtra
+1. PVR, Empress City Mall Address: Empress Mall, Gandhibagh, Nagpur 440018
+2. Cinepolis, Eternity Mall Address: Variety Square, Sitabuldi, Nagpur 440012
+3. INOX, Jaswant Tuli Mall Address: Kamptee Road, Nagpur 440026
+4. Cineplex, Sadar Address: Sadar Bazar, Nagpur 440001
+5. PVR, Trillium Mall Address: Medical Square, Nagpur 440003
+6. Big Cinemas, Poonam Address: Central Avenue, Nagpur 440008
+--- [5] Company: ZX Bank | Document: atm locations at major movie theaters | Section: ZX Bank – ATM Locations at Major Movie Theaters (2024) > Pune – Maharashtra
+1. PVR, Phoenix Market City Address: Viman Nagar, Pune 411014
+2. INOX, Camp Address: SGS Mall, Moledina Road, Pune 411001
+3. Cinepolis, Seasons Mall Address: Magarpatta, Hadapsar, Pune 411028
+4. E-Square Cinemas Address: Ganeshkhind Road, Shivaji Nagar, Pune 411007
+5. Carnival Cinemas, Chinchwad Address: City One Mall, Chinchwad, Pune 411019
+6. INOX, Westend Mall Address: Aundh, Pune 411007
+
+======================================================================
+QUESTION q0160: How is ZX Bank's branch network distributed in Kolkata?
+EXPECTED PASSAGES:
+  [P1] (file: Branches in Kolkata.md) Kolkata, the cultural and financial hub of Eastern India, enjoys robust banking infrastructure supported by ZX Bank’s expanding network. To serve the diverse needs of individuals and businesses, ZX Bank has strategically distributed its branches across the city’s major regions—North, South, East, West, and Central Kolkata. This facilitates convenient access to retail, digital, and corporate banking services for residents, business owners, and visitors throughout the metropolitan area.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: ZX Bank | Document: branches in kolkata | Section: ZX Bank Branches in Kolkata
+Kolkata, the cultural and financial hub of Eastern India, enjoys robust banking infrastructure supported by ZX Bank’s expanding network. To serve the diverse needs of individuals and businesses, ZX Bank has strategically distributed its branches across the city’s major regions—North, South, East, West, and Central Kolkata. This facilitates convenient access to retail, digital, and corporate banking services for residents, business owners, and visitors throughout the metropolitan area.
+--- [2] Company: ZX Bank | Document: bangladesh branch network | Section: ZX Bank Bangladesh Branch Network
+ZX Bank maintains a robust presence in Bangladesh, facilitating financial inclusion and growth through a network of strategically located branches. With a total of 18 branches distributed across major regions—Dhaka, Chittagong, Khulna, Rajshahi, and Sylhet—the bank ensures accessible banking services for individuals and businesses alike. Each branch offers comprehensive banking facilities, from retail and corporate banking to digital onboarding and remittance support.
+--- [3] Company: ZX Bank | Document: branch network in delhi | Section: ZX Bank Ltd. – Branch Network in Delhi
+ZX Bank Ltd. is committed to providing seamless and accessible banking services across Delhi, ensuring customer convenience through a robust network of physical branches. Serving the vibrant capital city, ZX Bank branches are strategically distributed across North, South, East, West, and Central Delhi. With a focus on customer-centric operations, each branch delivers the full suite of retail, corporate, and digital banking services, supported by modern infrastructure and a dedicated team.
+--- [4] Company: ZX Bank | Document: bangalore branch network | Section: ZX Bank Ltd. – Bangalore Branch Network
+ZX Bank is committed to providing comprehensive and accessible financial services across Bangalore, one of India’s most dynamic metropolitan cities. With a robust branch network distributed throughout North, South, East, West, and Central Bangalore, customers enjoy seamless banking solutions close to their neighborhoods. The branches are strategically located to cater to residential, commercial, and emerging tech districts, ensuring a convenient banking experience for every customer.
+--- [5] Company: ZX Bank | Document: network in chennai | Section: ZX Bank Branch Network in Chennai
+ZX Bank Ltd. has established a robust banking network within Chennai, providing convenient access to financial services across all key regions of the city: North, South, East, West, and Central Chennai. With a widespread presence, ZX Bank branches cater to the diverse needs of personal, business, and digital banking customers, ensuring seamless service delivery and support throughout the metropolitan area. Below is a comprehensive listing of branches segregated by region, allowing you to easily locate your nearest ZX Bank branch in Chennai.
+
+======================================================================
+QUESTION q0147: What are the interest rates for personal loans for salaried versus self-employed individuals in India?
+EXPECTED PASSAGES:
+  [P1] (file: Personal Loan.md) Interest Rate: 
+| Customer Category | Interest Rate (per annum) |
+|----------------------------------|:----------------------------------------:|
+| Salaried (India, Sri Lanka) | 11.75% – 17.99% |
+| Self-Employed (India, Sri Lanka) | 13.25% – 19.99% |
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: ZX Bank | Document: personal loan information | Section: ZX Bank Ltd. – Personal Loan Information > Interest Rate
+- Customer Category: Salaried (India, Sri Lanka) Self-Employed (India, Sri Lanka) | Interest Rate (per annum): 11.75% – 17.99% 13.25% – 19.99%
+- Customer Category: Bangladesh, Bhutan, Nepal | Interest Rate (per annum): 13.50% – 21.00%*
+--- [2] Company: ZX Bank | Document: personal loan | Section: ZX Bank Ltd. – Personal Loan Information > Interest Rate
+- Customer Category: Salaried (India, Sri Lanka) Self-Employed (India, Sri Lanka) | Interest Rate (per annum): 11.75% – 17.99% 13.25% – 19.99%
+- Customer Category: Bangladesh, Bhutan, Nepal | Interest Rate (per annum): 13.50% – 21.00%*
+--- [3] Company: ZX Bank | Document: zx bank bike loan | Section: ZX Bank Bike Loan > ## Eligibility
+- Age: 21–60 years
+- Salaried/Self-employed individuals & business owners
+- Minimum Income: ₹8,000/month (varies by region)
+- CIBIL Score: Above 650 preferred
+--- [4] Company: ZX Bank | Document: zx bank house loan | Section: ZX Bank House Loan > Key Features
+- Feature: Eligible Applicants | Details: Salaried, Self-employed, NRIs
+- Feature: Loan Amount | Details: ₹ 5 lakhs – ₹ 10 crores
+- Feature: Tenure | Details: Up to 30 years
+- Feature: Processing Fee | Details: Starting at 0.25%* of loan amount
+- Feature: Interest Type | Details: Fixed / Floating
+- Feature: Top-up Loans Balance Transfer | Details: Available Easy switch from other banks
+--- [5] Company: ZX Bank | Document: zx bank car loan | Section: ZX Bank Car Loan > Eligibility
+- Salaried individuals: Age 21–60 | Minimum monthly income: ₹20,000 (varies by region)
+- Self-employed/professionals: Age 21–65 | Minimum business vintage: 2 years

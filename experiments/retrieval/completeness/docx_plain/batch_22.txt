@@ -1,0 +1,618 @@
+JUDGE BATCH 22: 22 questions
+
+QUESTION q0439: Is Cendara University closed on Martin Luther King Jr. Day in 2025?
+EXPECTED PASSAGES:
+  [P1] (file: academic_calendar.md) **Martin Luther King Jr. Day:** January 20, 2025 (Closed)
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Cendara University | Document: academic_calendar | Section: Cendara University Academic Calendar 2024–2025 > Official University Holidays (2024–2025)
+- Labor Day: September 2, 2024 (Closed)
+- Thanksgiving: November 28–29, 2024 (Closed)
+- Winter Break: December 21, 2024 – January 1, 2025 (Closed)
+- Martin Luther King Jr. Day: January 20, 2025 (Closed)
+- President’s Day: February 17, 2025 (Closed)
+- Juneteenth: June 19, 2025 (Closed)
+- Independence Day: July 4, 2025 (Closed)
+--- [2] Company: Cendara University | Document: employee_handbook | Section: Cendara University Employee Handbook > Company Culture > 5.4 Community Engagement
+Thank you for being a part of Cendara University’s vibrant academic community!
+--- [3] Company: Cendara University | Document: academic_calendar | Section: Cendara University Academic Calendar 2024–2025
+Welcome to the official Cendara University Academic Calendar for the 2024–2025 academic year. Below you will find detailed semester dates, registration periods, holidays, and important academic deadlines for undergraduate and graduate students.
+--- [4] Company: Cendara University | Document: fee_structure | Section: Cendara University Undergraduate and Graduate Fee Structure
+Cendara University is committed to providing a transparent overview of the expected costs associated with enrollment. The fee ranges outlined below are for the academic year 2024–2025 and apply to both domestic and international students. Actual charges may vary based on chosen program, housing selection, dining preference, and individual course loads.
+--- [5] Company: Cendara University | Document: sports_programs | Section: Cendara University Sports Overview > Intramural Sports > Seasonal Intramural Leagues
+All intramural finals are celebrated during the Cendara Sports Festival in April.
+
+======================================================================
+QUESTION q0426: Why might the Environmental Action Network partner with local non-profits for tree planting and river restoration?
+EXPECTED PASSAGES:
+  [P1] (file: cocurricular_acitivities.md) The Environmental Action Network collaborates to promote sustainability and educate peers about environmental issues. Partnering with local non-profits for tree planting and river restoration aligns with their mission to engage students in impactful environmental action and community service.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Cendara University | Document: awards_and_recognition | Section: Cendara University > Awards and Recognition > 2023–2024 University Honors > Undergraduate Research Excellence Award
+Recipient: Maya Elise Greene
+Major: Environmental Science
+Presented on: May 2, 2024
+Citation:
+Maya’s project on river pollution and restoration in the Cendara Valley garnered publication in the Northeast Ecology Review and shaped local environmental policy recommendations.
+--- [2] Company: Cendara University | Document: cocurricular_acitivities | Section: Cendara University Co-Curricular and Extra-Curricular Activities > Student Clubs and Organizations > 4. Environmental Action Network
+- President: Daniel Okoye (daniel.okoye@cendara.edu)
+- Faculty Advisor: Dr. Mira Antoun
+- Founded: 2010
+- Description: Students collaborate to promote sustainability, organize campus clean-ups, and educate peers about environmental issues. The group partners with local non-profits for tree planting and river restoration.
+- Ongoing Initiative: “Green Cendara” campus composting project.
+--- [3] Company: Cendara University | Document: research_overview | Section: Cendara University Research Overview > Major Research Centers > Center for Interdisciplinary Innovation (CII)
+Established: 2023
+Director: Dr. Lucia Benton
+Mission: Fostering entrepreneurship and cross-disciplinary solutions to challenges such as climate change, urban development, and digital transformation.
+Current Projects:
+- Urban Resilience Initiative (collaborative project with the City of Riverdale) - Adaptive Learning Technologies in Higher Education - Community-Based Clean Water Solutions
+--- [4] Company: Cendara University | Document: campus_overview | Section: Cendara University Campus Overview > Grounds and Outdoor Spaces
+- Cendara Arboretum (20 acres): Managed collection of native and exotic plants, walking trails, and an outdoor classroom amphitheater.
+- East Lake: Man-made, 3-acre lake with surrounding picnic and study areas.
+- Reflection Garden: Dedicated quiet zone adjacent to Samuelson Library, used for meditation and outdoor study.
+- Bike & Pedestrian Paths: Five miles of interconnected, ADA-accessible trails linking all campus sectors.
+--- [5] Company: Cendara University | Document: alumni_directory | Section: Cendara University Alumni Directory > Alumni Networking Resources > Professional Interest Groups
+- Women in STEM Network: Supporting gender equity in science and engineering
+- Cendara Entrepreneurs Collective: Start-up networking and resource sharing
+- Arts & Letters Circle: Alumni in creative fields meet for virtual and live salons
+
+======================================================================
+QUESTION q0438: What is the winter break schedule for Cendara University in 2024-2025?
+EXPECTED PASSAGES:
+  [P1] (file: academic_calendar.md) | December 14, 2024 – January 5, 2025 | Winter Break (University Offices Closed December 21 – January 1) |
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Cendara University | Document: academic_calendar | Section: Cendara University Academic Calendar 2024–2025
+Welcome to the official Cendara University Academic Calendar for the 2024–2025 academic year. Below you will find detailed semester dates, registration periods, holidays, and important academic deadlines for undergraduate and graduate students.
+--- [2] Company: Cendara University | Document: fee_structure | Section: Cendara University Undergraduate and Graduate Fee Structure
+Cendara University is committed to providing a transparent overview of the expected costs associated with enrollment. The fee ranges outlined below are for the academic year 2024–2025 and apply to both domestic and international students. Actual charges may vary based on chosen program, housing selection, dining preference, and individual course loads.
+--- [3] Company: Cendara University | Document: diversity_and_inclusion | Section: Cendara University Diversity and Inclusion Statement > Demographic Information
+Cendara University’s diverse population is evidence of sustained outreach, support, and engagement efforts. The following data represent a snapshot of our campus community for the 2023–2024 academic year.
+--- [4] Company: Cendara University | Document: academic_calendar | Section: Cendara University Academic Calendar 2024–2025 > Winter Break
+- Date: December 14, 2024 – January 5, 2025 | Event: Winter Break (University Offices Closed December 21 – January 1)
+--- [5] Company: Cendara University | Document: faculty_directory | Section: Cendara University Faculty Directory
+Below is the current faculty directory for Cendara University, organized by school and department. This directory includes full-time professors, associate professors, assistant professors, and senior lecturers actively teaching and conducting research as of Spring 2024.
+
+======================================================================
+QUESTION q0435: How do the facilities in Evergreen Residence Hall differ from Willow Hall?
+EXPECTED PASSAGES:
+  [P1] (file: campus_map.md) | Name | Location | Capacity | Features |
+|--------------------------|-------------------|----------|------------------------------------------|
+| Evergreen Residence Hall | North Crescent | 400 | Double rooms, communal kitchen, study lounge |
+| Willow Hall | East Lawn | 350 | Suite-style, fitness center, laundry |
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Cendara University | Document: campus_map | Section: Cendara University Campus Map Guide > 3. Residential Halls
+- Name: Evergreen Residence Hall | Location: North Crescent | Capacity: 400 | Features: Double rooms, communal kitchen, study lounge
+- Name: Willow Hall | Location: East Lawn | Capacity: 350 | Features: Suite-style, fitness center, laundry
+- Name: Aspen Apartments | Location: South Grounds | Capacity: 200 | Features: Apartment-style, on-site parking, garden
+--- [2] Company: Cendara University | Document: student_handbook | Section: Cendara University Student Handbook > Campus Life > Residence Life
+- Residence Halls: Aspen, Birch, Linden, and Juniper Halls.
+- Room Assignment: Incoming first-years guaranteed housing; upperclass students apply via housing lottery.
+- Resident Advisors (RAs): Each floor has an RA for support and community events.
+- Quiet Hours: 10:00 PM – 8:00 AM weekdays; midnight – 9:00 AM weekends.
+--- [3] Company: Cendara University | Document: international_student_guide | Section: Cendara University International Student Guide > 4. Campus Life and Community > Living On Campus
+- Residence Halls: On-campus housing for undergraduates; meal plans available.
+  - Typical Room: Double occupancy, shared bathroom, Wi-Fi, communal kitchens.
+  - International Living Community (ILC): Cultural programming and peer support.
+- Graduate Housing: Limited apartments available; apply early.
+--- [4] Company: Cendara University | Document: student_handbook | Section: Cendara University Student Handbook > Campus Life > Dining Services
+- Dining Halls: Oakleaf Commons and Willow Café. Vegetarian, vegan, and gluten-free meal options available.
+- Meal Plans: All resident students must purchase a meal plan (Silver, Gold, Platinum).
+- Hours: 7:00 AM – 10:00 PM weekdays; 8:00 AM – 9:00 PM weekends.
+--- [5] Company: Cendara University | Document: campus_overview | Section: Cendara University Campus Overview > Physical Description of Facilities > Residential Life
+- Maple Residence Hall
+  - Capacity: 385 undergraduate students
+  - Structure: Eight floors, co-ed, suite-style living with communal kitchens and lounges per level
+- Sequoia Apartments
+  - Capacity: 164 postgraduates and family housing units (2- and 4-bedroom units)
+  - Amenities: Onsite laundry, daycare facility, and fitness center
+- Aspen Commons
+  - Capacity: 190 first-year residents
+  - Features: Double rooms, learning communities, faculty-in-residence apartment
+
+======================================================================
+QUESTION q0430: How does ECON 221: Introduction to Econometrics differ from ECON 530: Econometric Theory and Methods?
+EXPECTED PASSAGES:
+  [P1] (file: dept_of_Economics_Catalog.md) ECON 221: Introduction to Econometrics offers statistical techniques in estimating economic models with regression analysis, hypothesis testing, and forecasting, with practical applications. It requires ECON 210 as a prerequisite.
+  [P2] (file: dept_of_Economics_Catalog.md) ECON 530: Econometric Theory and Methods involves advanced methods in estimation, hypothesis testing, time series analysis, and panel data models. It requires ECON 221 and undergraduate-level statistics as prerequisites, indicating a more advanced, theory-driven approach tailored for graduate students.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Cendara University | Document: dept_of_economics_catalog | Section: Cendara University > Graduate Courses > ECON 599: Thesis in Economics > Graduate Electives
+- ECON 582: Topics in Development Economics (3 credits, Prerequisites: ECON 510)
+  - In-depth study of advanced issues in economic development, including field experiments and policy interventions.
+- ECON 584: Advanced Econometrics (3 credits, Prerequisites: ECON 530)
+  - Advanced topics: limited dependent variables, instrumental variables, and nonlinear models.
+--- [2] Company: Cendara University | Document: dept_of_economics_catalog | Section: Cendara University > Graduate Courses > ECON 530: Econometric Theory and Methods
+Credits: 4
+Description:
+Advanced methods in estimation, hypothesis testing, time series analysis, and panel data models. Implementation using econometric software.
+Prerequisites: ECON 221, undergraduate-level statistics
+--- [3] Company: Cendara University | Document: dept_of_economics_catalog | Section: Cendara University > Graduate Courses > ECON 570: Applied Policy Analysis
+Credits: 3
+Description:
+Methodologies for evaluating the economic impact of public policies in areas such as health, education, and taxation. Emphasis on cost-benefit analysis and real-world case studies.
+Prerequisites: ECON 510, ECON 530
+--- [4] Company: Cendara University | Document: dept_of_economics_catalog | Section: Cendara University > Undergraduate Courses > ECON 399: Research Methods in Economics
+Credits: 3
+Description:
+Training in empirical research design, data collection, and interpretation of results. Preparation for honors thesis or upper-level research projects.
+Prerequisites: ECON 221, Junior standing
+--- [5] Company: Cendara University | Document: dept_of_economics_catalog | Section: Cendara University > Undergraduate Courses > ECON 410: Senior Seminar in Economics > Additional Undergraduate Electives
+- ECON 273: Economics of Inequality (3 credits, Prerequisite: ECON 201)
+  - Focuses on measurement and determinants of economic inequality within and across countries.
+- ECON 280: Behavioral Economics (3 credits, Prerequisite: ECON 201)
+  - Explores how psychological factors influence economic decision-making.
+
+======================================================================
+QUESTION q0433: How can I access the campus map for Cendara University?
+EXPECTED PASSAGES:
+  [P1] (file: campus_map.md) For a detailed illustrated map, printed copies are available at the Admissions Office (Walker Administration Building, Room 102), or download the interactive campus map from [www.cendara.edu/campusmap](http://www.cendara.edu/campusmap).
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Cendara University | Document: campus_map | Section: Cendara University Campus Map Guide > 9. Quick Reference Table
+For a detailed illustrated map, printed copies are available at the Admissions Office (Walker Administration Building, Room 102), or download the interactive campus map from www.cendara.edu/campusmap (http://www.cendara.edu/campusmap).
+For emergencies, dial campus security: (732) 555-4000
+--- [2] Company: Cendara University | Document: campus_map | Section: Cendara University Campus Map Guide
+Welcome to Cendara University! This guide provides a detailed overview of our main campus, highlighting building locations, parking areas, emergency stations, and essential facilities. For your convenience, refer to the descriptions below to navigate and familiarize yourself with campus resources.
+--- [3] Company: Cendara University | Document: contact_information | Section: Cendara University Contact Information > University Main Contacts
+- Main Campus Address:
+  - Cendara University
+    - 410 University Crescent
+    - Silverbridge, MA 02489
+    - United States
+- Main Switchboard:
+  - 555-1000
+- General Email Inquiries:
+  - info@cendara.edu
+- Website:
+  - www.cendara.edu (http://www.cendara.edu)
+--- [4] Company: Cendara University | Document: employee_handbook | Section: Cendara University Employee Handbook > Company Culture > 5.4 Community Engagement
+Thank you for being a part of Cendara University’s vibrant academic community!
+--- [5] Company: Cendara University | Document: academic_calendar | Section: Cendara University Academic Calendar 2024–2025 > Contact Information
+This calendar is subject to change. The most up-to-date information is always available on the Cendara University website or through the Office of the Registrar.
+
+======================================================================
+QUESTION q0422: What is the history of the Cendara Debate Society?
+EXPECTED PASSAGES:
+  [P1] (file: cocurricular_acitivities.md) The Cendara Debate Society was founded in 1995 and provides a forum for students passionate about argumentation, rhetoric, and current affairs. Members participate in inter-university competitions and host annual debate workshops for local high schools.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Cendara University | Document: cocurricular_acitivities | Section: Cendara University Co-Curricular and Extra-Curricular Activities > Student Clubs and Organizations > 1. Cendara Debate Society
+- President: Maya Farouk (maya.farouk@cendara.edu)
+- Faculty Advisor: Prof. Lionel Hsu
+- Founded: 1995
+- Description: The Debate Society provides a forum for students passionate about argumentation, rhetoric, and current affairs. Members participate in inter-university competitions and host annual debate workshops for local high schools.
+- Recent Achievement: Champions, 2023 Central Collegiate Invitational.
+--- [2] Company: Cendara University | Document: employee_handbook | Section: Cendara University Employee Handbook > Company Culture > 5.4 Community Engagement
+Thank you for being a part of Cendara University’s vibrant academic community!
+--- [3] Company: Cendara University | Document: student_handbook | Section: Cendara University Student Handbook > Campus Life > Student Organizations
+Cendara students pursue passions through 90+ clubs and societies, including:
+- Cendara Debate Society
+- Women in Robotics
+- Black Student Union
+- Green Thumb (Environmental Club)
+- International Students Association
+- Chess and Go Club
+--- [4] Company: Cendara University | Document: cocurricular_acitivities | Section: Cendara University Co-Curricular and Extra-Curricular Activities > Student Clubs and Organizations > 3. Literary Arts Collective
+- President: Linnea Bergstrom (linnea.bergstrom@cendara.edu)
+- Faculty Advisor: Prof. Samuel Dilworth
+- Founded: 2006
+- Description: This group nurtures creative writers, poets, and artists. Activities include weekly writing prompts, open mic nights, and publication of “The Cendara Review”—an annual student literary journal.
+- Featured Program: Spring “Writers’ Retreat” at Millbank Estate.
+--- [5] Company: Cendara University | Document: student_handbook | Section: Cendara University Student Handbook > Campus Overview
+Cendara University is located in the thriving city of Larkspur, blending urban energy with the serenity of a landscaped, modern campus. Founded in 1927, Cendara is home to over 8,000 undergraduate and graduate students. Our campus includes:
+- Arches Academic Complex: Home to the Faculty of Sciences and lecture halls.
+- Silverleaf Library: Centrally located with extensive study spaces and digital resources.
+- Aspen Residence Hall: A state-of-the-art dormitory for first-year students.
+- Willows Student Center: Hub for student organizations and recreational activities.
+- Cendara Athletics Pavilion: Fitness center, swimming pool, and courts.
+
+======================================================================
+QUESTION q0410: What are the prerequisites for enrolling in CHEM 202: Organic Chemistry II?
+EXPECTED PASSAGES:
+  [P1] (file: dept_of_Chemistry_Catalog.md) To enroll in CHEM 202: Organic Chemistry II, students must have completed CHEM 201: Organic Chemistry I.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Cendara University | Document: dept_of_chemistry_catalog | Section: Cendara University Course Catalog > Undergraduate Courses (B.Sc. in Chemistry) > CHEM 202: Organic Chemistry II
+- Credits: 3
+- Description:
+  - A deeper exploration of organic chemistry covering carbonyl compounds, amines, biomolecules, and advanced reaction mechanisms. Laboratory components focus on multi-step syntheses, spectroscopy, and qualitative organic analysis.
+- Prerequisites: CHEM 201
+--- [2] Company: Cendara University | Document: dept_of_chemistry_catalog | Section: Cendara University Course Catalog > Undergraduate Courses (B.Sc. in Chemistry) > CHEM 205: Analytical Chemistry
+- Credits: 4
+- Description:
+  - Comprehensive examination of quantitative chemical analysis, including gravimetric, volumetric, and instrumental methods. Laboratory experience with titrations, spectrophotometry, and chromatography.
+- Prerequisites: CHEM 102
+--- [3] Company: Cendara University | Document: dept_of_chemistry_catalog | Section: Cendara University Course Catalog > Graduate Courses (M.Sc. in Chemistry) > CHEM 511: Advanced Organic Synthesis
+- Credits: 4
+- Description:
+  - Synthesis of complex organic molecules, asymmetric catalysis, and retrosynthetic analysis. Emphasis on literature review and advanced reaction mechanisms. Laboratory involves multi-step synthetic routes and purification.
+- Prerequisites: Admission to M.Sc. program; undergraduate Organic Chemistry
+--- [4] Company: Cendara University | Document: dept_of_chemistry_catalog | Section: Cendara University Course Catalog > Undergraduate Courses (B.Sc. in Chemistry) > CHEM 350: Biochemistry
+- Credits: 3
+- Description:
+  - Principles of biochemistry focusing on proteins, enzymes, metabolism, and nucleic acids. Laboratory component includes enzyme assays and molecular techniques.
+- Prerequisites: CHEM 202
+--- [5] Company: Cendara University | Document: dept_of_chemistry_catalog | Section: Cendara University Course Catalog > Undergraduate Courses (B.Sc. in Chemistry) > CHEM 210: Inorganic Chemistry I
+- Credits: 3
+- Description:
+  - Fundamentals of inorganic chemistry: atomic structure, periodic trends, bonding theories, acid-base chemistry, coordination compounds. Laboratory includes synthesis and characterization of inorganic complexes.
+- Prerequisites: CHEM 102
+
+======================================================================
+QUESTION q0429: Why might a student choose to take ECON 270: Development Economics?
+EXPECTED PASSAGES:
+  [P1] (file: dept_of_Economics_Catalog.md) ECON 270: Development Economics focuses on economic development in low- and middle-income countries. The course emphasizes poverty, inequality, population growth, and policy strategies for promoting sustainable development. It requires ECON 102 as a prerequisite, making it an insightful choice for those interested in understanding and addressing global development challenges.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Cendara University | Document: dept_of_economics_catalog | Section: Cendara University > Undergraduate Courses > ECON 410: Senior Seminar in Economics > Additional Undergraduate Electives
+- ECON 273: Economics of Inequality (3 credits, Prerequisite: ECON 201)
+  - Focuses on measurement and determinants of economic inequality within and across countries.
+- ECON 280: Behavioral Economics (3 credits, Prerequisite: ECON 201)
+  - Explores how psychological factors influence economic decision-making.
+--- [2] Company: Cendara University | Document: dept_of_economics_catalog | Section: Cendara University > Graduate Courses > ECON 599: Thesis in Economics > Graduate Electives
+- ECON 582: Topics in Development Economics (3 credits, Prerequisites: ECON 510)
+  - In-depth study of advanced issues in economic development, including field experiments and policy interventions.
+- ECON 584: Advanced Econometrics (3 credits, Prerequisites: ECON 530)
+  - Advanced topics: limited dependent variables, instrumental variables, and nonlinear models.
+--- [3] Company: Cendara University | Document: dept_of_economics_catalog | Section: Cendara University > Graduate Courses > ECON 520: Advanced Macroeconomic Theory
+Credits: 4
+Description:
+Explores advanced models of economic growth, expectations, and policy analysis. Topics include real business cycle theory and dynamic stochastic general equilibrium.
+Prerequisites: ECON 202 or equivalent
+--- [4] Company: Cendara University | Document: dept_of_economics_catalog | Section: Cendara University > Undergraduate Courses > ECON 360: Environmental Economics
+Credits: 3
+Description:
+Study of the economics of environmental policy, natural resource management, and sustainability. Discussion of market-based solutions to environmental challenges.
+Prerequisites: ECON 201
+--- [5] Company: Cendara University | Document: dept_of_economics_catalog | Section: Cendara University > Undergraduate Courses > ECON 270: Development Economics
+Credits: 3
+Description:
+Examination of economic development in low- and middle-income countries. Focus on poverty, inequality, population growth, and policy strategies for promoting sustainable development.
+Prerequisites: ECON 102
+
+======================================================================
+QUESTION q0421: “Why might FINA 480 be considered a vital course for finance majors?”
+EXPECTED PASSAGES:
+  [P1] (file: dept_of_Finance_Catalog.md) ### FINA 480: Seminar in Contemporary Financial Issues
+Capstone seminar critically examining current topics and emerging trends in finance, including fintech, environmental finance, and market regulation. Includes guest speakers and case studies.
+
+- **Prerequisites:** FINA 401 or Instructor Approval 
+- **Credit Hours:** 3
+  [P2] (file: dept_of_Finance_Catalog.md) This course is crucial as it provides students with up-to-date knowledge on emerging trends, enhancing their understanding of real-world financial issues.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Cendara University | Document: dept_of_finance_catalog | Section: Cendara University Course Catalog > Department of Finance and Accounting > FINA 225: Financial Markets and Institutions
+Description:
+In-depth study of financial instruments and markets, including money markets, capital markets, and derivatives. Analysis of the functions and operations of financial institutions such as banks, insurance companies, and mutual funds.
+- Prerequisites: FINA 101
+- Credit Hours: 3
+--- [2] Company: Cendara University | Document: dept_of_finance_catalog | Section: Cendara University Course Catalog > Department of Finance and Accounting > FINA 480: Seminar in Contemporary Financial Issues
+Description:
+Capstone seminar critically examining current topics and emerging trends in finance, including fintech, environmental finance, and market regulation. Includes guest speakers and case studies.
+- Prerequisites: FINA 401 or Instructor Approval
+- Credit Hours: 3
+--- [3] Company: Cendara University | Document: dept_of_finance_catalog | Section: Cendara University Course Catalog > Department of Finance and Accounting > FINA 340: Ethics and Professional Standards in Finance
+Description:
+Examination of ethical issues and professional responsibilities in the finance profession. Topics include conflicts of interest, fiduciary duty, regulatory compliance, and global standards for ethical conduct.
+- Prerequisites: FINA 201
+- Credit Hours: 2
+--- [4] Company: Cendara University | Document: dept_of_finance_catalog | Section: Cendara University Course Catalog > Department of Finance and Accounting > FINA 101: Introduction to Financial Systems
+Description:
+An overview of foundational concepts in finance, including the structure of financial systems, types of financial markets, and the role of financial institutions. Students will explore the basic functions of financial intermediaries and the regulatory environment.
+- Prerequisites: None
+- Credit Hours: 3
+--- [5] Company: Cendara University | Document: dept_of_finance_catalog | Section: Cendara University Course Catalog > Department of Finance and Accounting > FINA 210: Investment Analysis
+Description:
+Examination of investment vehicles, portfolio construction, securities analysis, and risk management strategies. Students will conduct applied valuation of equities and fixed-income securities.
+- Prerequisites: FINA 201
+- Credit Hours: 3
+
+======================================================================
+QUESTION q0425: When is the “Cultures of Cendara” Festival scheduled to occur?
+EXPECTED PASSAGES:
+  [P1] (file: cocurricular_acitivities.md) The “Cultures of Cendara” Festival is an annual event organized by the International Students’ Association, scheduled for April 19, 2024.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Cendara University | Document: sports_programs | Section: Cendara University Sports Overview > Intramural Sports > Seasonal Intramural Leagues
+All intramural finals are celebrated during the Cendara Sports Festival in April.
+--- [2] Company: Cendara University | Document: cocurricular_acitivities | Section: Cendara University Co-Curricular and Extra-Curricular Activities > Student Clubs and Organizations > 6. International Students’ Association
+- President: Hyun-Jae Lee (hyunjae.lee@cendara.edu)
+- Faculty Advisor: Prof. Nadira Munroe
+- Founded: 1992
+- Description: Fosters cross-cultural exchange and provides support for international students through cultural nights, language conversation tables, and visa guidance sessions.
+- Annual Event: “Cultures of Cendara” Festival (April 19, 2024).
+--- [3] Company: Cendara University | Document: employee_handbook | Section: Cendara University Employee Handbook > Company Culture > 5.4 Community Engagement
+Thank you for being a part of Cendara University’s vibrant academic community!
+--- [4] Company: Cendara University | Document: international_student_guide | Section: Cendara University International Student Guide > 4. Campus Life and Community > Cultural Programs
+- International Night (October): Music, dance, and food from around the world.
+- Lunar New Year Festival (February), Diwali Celebration (November), Eid Gathering (April).
+- Cendara Unity Dialogues: Dialogue series on belonging, identity, and intercultural understanding.
+--- [5] Company: Cendara University | Document: cocurricular_acitivities | Section: Cendara University Co-Curricular and Extra-Curricular Activities > Student Clubs and Organizations > 10. Performing Arts Society
+- President: Zoe Calderon (zoe.calderon@cendara.edu)
+- Faculty Advisor: Prof. Gregor De Lacy
+- Founded: 1990
+- Description: Brings together students interested in theatre, dance, and music. Produces one major stage production and multiple student showcases each semester.
+- Current Production: “A Midsummer Night’s Dream” (Opening Night: March 22, 2024).
+
+======================================================================
+QUESTION q0423: How can a student join a club at Cendara University?
+EXPECTED PASSAGES:
+  [P1] (file: cocurricular_acitivities.md) Interested students can sign up via the Office of Student Life portal or at the Club Fair. Most clubs welcome new members year-round. For details, contact studentlife@cendara.edu or visit the Student Center Room 102.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Cendara University | Document: cocurricular_acitivities | Section: Cendara University Co-Curricular and Extra-Curricular Activities > How to Join a Club
+Interested students can sign up via the Office of Student Life portal or at the Club Fair. Most clubs welcome new members year-round. For details, contact studentlife@cendara.edu or visit the Student Center Room 102.
+--- [2] Company: Cendara University | Document: employee_handbook | Section: Cendara University Employee Handbook > Company Culture > 5.4 Community Engagement
+Thank you for being a part of Cendara University’s vibrant academic community!
+--- [3] Company: Cendara University | Document: student_handbook | Section: Cendara University Student Handbook > Campus Life > Student Organizations
+Cendara students pursue passions through 90+ clubs and societies, including:
+- Cendara Debate Society
+- Women in Robotics
+- Black Student Union
+- Green Thumb (Environmental Club)
+- International Students Association
+- Chess and Go Club
+--- [4] Company: Cendara University | Document: cocurricular_acitivities | Section: Cendara University Co-Curricular and Extra-Curricular Activities
+Cendara University is home to a vibrant array of student clubs and organizations, providing opportunities for leadership, creativity, community involvement, and personal growth. The Office of Student Life supports more than 40 active organizations spanning academic interests, cultural groups, community service, arts, sports, and more. Below is an overview of featured clubs and related activities for the 2023–2024 academic year.
+--- [5] Company: Cendara University | Document: cocurricular_acitivities | Section: Cendara University Co-Curricular and Extra-Curricular Activities > How to Join a Club
+For a full list of active organizations and upcoming events, see:
+www.cendara.edu/studentlife/clubs (http://www.cendara.edu/studentlife/clubs)
+
+======================================================================
+QUESTION q0413: What is the professional development policy at Cendara University?
+EXPECTED PASSAGES:
+  [P1] (file: professional_development_policy.md) Cendara University's Professional Development Policy focuses on the ongoing professional and academic growth of its faculty and staff, outlining training opportunities, conference attendance, and support for continuing education to foster a skilled workforce. It applies to all full-time and part-time staff.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Cendara University | Document: professional_development_policy | Section: Cendara University > Professional Development Policy > 1. Purpose
+Cendara University is committed to the ongoing professional and academic growth of its faculty and staff. This policy outlines the university’s provisions for training opportunities, conference attendance, and support for continuing education. It aims to foster a vibrant, informed, and highly skilled workforce aligned with the university’s mission of educational excellence.
+--- [2] Company: Cendara University | Document: employee_handbook | Section: Cendara University Employee Handbook > Company Culture > 5.4 Community Engagement
+Thank you for being a part of Cendara University’s vibrant academic community!
+--- [3] Company: Cendara University | Document: placement_report | Section: Cendara University Placement Report > Overview
+Cendara University is committed to bridging academic excellence with meaningful career opportunities for its graduates. Our robust campus placement program leverages strong industry connections, comprehensive career services, and dedicated faculty mentorship to ensure that students from all academic backgrounds transition successfully into the workforce, further study, or entrepreneurial ventures.
+--- [4] Company: Cendara University | Document: professional_development_policy | Section: Cendara University > Professional Development Policy > 2. Scope
+This policy applies to all full-time and part-time academic staff, administrative personnel, and professional staff employed by Cendara University.
+--- [5] Company: Cendara University | Document: university_overview | Section: Cendara University Institutional Overview > Educational Philosophy
+Cendara University’s educational philosophy is founded upon a liberal arts tradition balanced with a progressive focus on research, professional readiness, and global citizenship. Our approach emphasizes:
+- Interdisciplinary Collaboration
+  - Crossing traditional academic boundaries to solve contemporary challenges through integrated learning.
+- Active Learning
+  - Engaging students with experiential educational methods, including collaborative projects, service learning, and research opportunities from the first year onward.
+- Personalized Guidance
+  - Emphasizing small class sizes, individualized advising, and faculty mentorship to maximize student potential.
+- Lifelong Learning and Adaptability
+  - Equipping graduates to navigate rapid societal changes with confidence, resilience, and a passion for continuous self-improvement.
+
+======================================================================
+QUESTION q0437: How do I apply for graduation in Spring 2025 at Cendara University?
+EXPECTED PASSAGES:
+  [P1] (file: academic_calendar.md) | January 17, 2025 | Last Day to Apply for Spring 2025 Graduation |
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Cendara University | Document: academic_calendar | Section: Cendara University Academic Calendar 2024–2025
+Welcome to the official Cendara University Academic Calendar for the 2024–2025 academic year. Below you will find detailed semester dates, registration periods, holidays, and important academic deadlines for undergraduate and graduate students.
+--- [2] Company: Cendara University | Document: student_exchange_program | Section: Cendara University Affiliations & Exchange Programs > 5. How to Apply
+For Cendara University Students:
+- Attend a mandatory Exchange Program Information Session (monthly, OIA Conference Room).
+- Consult with academic advisors for course and credit transfer planning.
+- Submit complete application and supporting materials (transcript, personal statement, recommendation letter) by March 1 (Fall) or October 1 (Spring).
+--- [3] Company: Cendara University | Document: employee_handbook | Section: Cendara University Employee Handbook > Company Culture > 5.4 Community Engagement
+Thank you for being a part of Cendara University’s vibrant academic community!
+--- [4] Company: Cendara University | Document: international_student_guide | Section: Final Tips for Success
+We are delighted you chose Cendara University. Welcome to your new academic home!
+--- [5] Company: Cendara University | Document: program_catalog | Section: Cendara University Program Catalog > Additional Academic Opportunities
+For full program details, course descriptions, admissions prerequisites, and application deadlines, please refer to the Cendara University Academic Catalog (https://catalog.cendara.edu) or contact the Office of Admissions at admissions@cendara.edu.
+
+======================================================================
+QUESTION q0427: What undergraduate specializations are offered in the Department of Economics at Cendara University?
+EXPECTED PASSAGES:
+  [P1] (file: dept_of_Economics_Catalog.md) Specializations: Macroeconomics, Econometrics, International Economics
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Cendara University | Document: dept_of_economics_catalog | Section: Cendara University > Graduate Courses > ECON 599: Thesis in Economics > Graduate Electives
+For additional information, please contact the Department of Economics at economics@cendara.edu, or consult the full course catalog at www.cendara.edu/economics/courses (http://www.cendara.edu/economics/courses).
+--- [2] Company: Cendara University | Document: employee_handbook | Section: Cendara University Employee Handbook > Company Culture > 5.4 Community Engagement
+Thank you for being a part of Cendara University’s vibrant academic community!
+--- [3] Company: Cendara University | Document: program_catalog | Section: Cendara University Academic Programs Summary > Overview
+Cendara University offers a comprehensive range of academic programs through its constituent schools and departments. Our commitment to fostering innovation, leadership, and critical inquiry is reflected in the diversity and rigor of our degree offerings. Below is a summary of all degrees, schools, departments, and specialized programs currently available at Cendara University.
+--- [4] Company: Cendara University | Document: university_overview | Section: Founding History & Milestones > Key Milestones > 1956: Founding & Inaugural Class
+- Cendara College opens its doors to students in August.
+- First academic programs offered in Humanities, Natural Sciences, and Teacher Education.
+--- [5] Company: Cendara University | Document: dept_of_philosophy_catalog | Section: Cendara University > Overview
+The Department of Philosophy at Cendara University offers a rich curriculum for B.A. and M.A. students, emphasizing rigorous analysis in logic, ethics, epistemology, and the history of philosophy. Our program is designed to prepare students for graduate study, teaching, or careers requiring critical thought, communication, and ethical reasoning.
+
+======================================================================
+QUESTION q0434: Is there an emergency phone station outside the Sylvan Library & Archives?
+EXPECTED PASSAGES:
+  [P1] (file: campus_map.md) Blue Light Emergency Telephones are strategically installed across campus.
+| Station ID | Location | Nearby Landmark |
+|------------|--------------------|-----------------------|
+| E-1 | Library Entrance | SLA |
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Cendara University | Document: campus_map | Section: Cendara University Campus Map Guide > 1. Academic Buildings
+- Name: Ivory Academic Hall | Abbreviation: IVH | Location: Central Quad | Departments/Offices: Mathematics, Philosophy, Academic Advising
+- Name: Harrow Science Complex | Abbreviation: HSC | Location: Science Drive | Departments/Offices: Biology, Chemistry, Physics, Science Labs
+- Name: Calderwood Engineering Center | Abbreviation: CEC | Location: West Avenue | Departments/Offices: Civil, Mechanical, Electrical Engineering
+- Name: Sylvan Library & Archives | Abbreviation: SLA | Location: Library Lane | Departments/Offices: Library Services, Special Collections, Study Spaces
+- Name: Lorraine Arts & Media Building | Abbreviation: LAM | Location: East Promenade | Departments/Offices: Fine Arts, Media Studies, Art Galleries
+- Name: Farrow Business Pavilion | Abbreviation: FBP | Location: Commerce Circle | Departments/Offices: Business, Marketing, Finance, Student Entrepreneur Hub
+- Name: Bramley Social Sciences Block | Abbreviation: BSS | Location: North Quad | Departments/Offices: Psychology, Sociology, Political Science
+--- [2] Company: Cendara University | Document: campus_map | Section: Cendara University Campus Map Guide > 6. Key Facilities & Points of Interest
+- Athletic & Recreation Center (ARC)
+  - Location: South Grounds
+  - Features: Indoor pool, basketball courts, cardio/weights, group fitness studios
+- Sylvan Library Rooftop Garden
+  - Location: SLA, 4th Floor
+  - Features: Outdoor study lounge, WiFi, green spaces
+- Fine Arts Amphitheatre
+  - Location: East Promenade, behind LAM
+  - Capacity: 250 seats, open-air
+- Reflection Lake
+  - Location: Central Quad
+  - Features: Walking paths, benches, annual Springfest site
+- Campus Shuttle Stop
+  - Locations: Main Entrance (South Gate), North Crescent, Commerce Circle
+  - Service: On-campus and off-campus routes (M-F, 7am–11pm)
+--- [3] Company: Cendara University | Document: international_student_guide | Section: Cendara University International Student Guide > 5. Health, Wellness, and Safety > Campus Safety
+For emergencies, dial 911 from any phone.
+Non-emergency Campus Security: (747) 229-6500
+--- [4] Company: Cendara University | Document: campus_map | Section: Cendara University Campus Map Guide > 9. Quick Reference Table
+- Facility Type: Academic Buildings | Notable Locations: IVH, HSC, CEC, LAM, BSS, FBP
+- Facility Type: Dining | Notable Locations: MDH, Coffee Shop @ SLA
+- Facility Type: Bookstore | Notable Locations: CBK
+- Facility Type: Student Union | Notable Locations: USU
+- Facility Type: Recreation | Notable Locations: ARC, Sylvan Garden
+- Facility Type: Parking | Notable Locations: P1–P5
+- Facility Type: Emergency Stations | Notable Locations: E-1 to E-7
+- Facility Type: Health/Wellness | Notable Locations: HWC
+- Facility Type: Shuttle Stops | Notable Locations: Main Entrance, North Crescent, Commerce Circle
+--- [5] Company: Cendara University | Document: student_handbook | Section: Cendara University Student Handbook > Safety & Security
+- Campus Safety Office: Located in Willows Student Center (open 24/7)
+- Emergency Contacts: (473) 555-0111 (emergency), (473) 555-0120 (non-emergency)
+- Safe Ride Program: Free rides from 6:00 PM to 2:00 AM daily
+- Blue Light Phones: 25 locations across campus for immediate assistance
+- Fire Drills & Emergency Procedures: Conducted each semester—see posted instructions.
+- Personal Property Tips:
+  - Lock doors and bikes at all times.
+  - Report suspicious activity.
+  - Register laptops and valuables with Campus Safety.
+
+======================================================================
+QUESTION q0432: What buildings make up the academic area of Cendara University?
+EXPECTED PASSAGES:
+  [P1] (file: campus_map.md) | Name | Abbreviation | Location | Departments/Offices |
+|-------------------------------|--------------|-----------------|-------------------------------------------------------|
+| Ivory Academic Hall | IVH | Central Quad | Mathematics, Philosophy, Academic Advising |
+| Harrow Science Complex | HSC | Science Drive | Biology, Chemistry, Physics, Science Labs |
+| Calderwood Engineering Center | CEC | West Avenue | Civil, Mechanical, Electrical Engineering |
+| Sylvan Library & Archives | SLA | Library Lane | Library Services, Special Collections, Study Spaces |
+| Lorraine Arts & Media Building | LAM | East Promenade | Fine Arts, Media Studies, Art Galleries |
+| Farrow Business Pavilion | FBP | Commerce Circle | Business, Marketing, Finance, Student Entrepreneur Hub|
+| Bramley Social Sciences Block | BSS | North Quad | Psychology, Sociology, Political Science |
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Cendara University | Document: employee_handbook | Section: Cendara University Employee Handbook > Company Culture > 5.4 Community Engagement
+Thank you for being a part of Cendara University’s vibrant academic community!
+--- [2] Company: Cendara University | Document: student_handbook | Section: Cendara University Student Handbook > Campus Overview
+Cendara University is located in the thriving city of Larkspur, blending urban energy with the serenity of a landscaped, modern campus. Founded in 1927, Cendara is home to over 8,000 undergraduate and graduate students. Our campus includes:
+- Arches Academic Complex: Home to the Faculty of Sciences and lecture halls.
+- Silverleaf Library: Centrally located with extensive study spaces and digital resources.
+- Aspen Residence Hall: A state-of-the-art dormitory for first-year students.
+- Willows Student Center: Hub for student organizations and recreational activities.
+- Cendara Athletics Pavilion: Fitness center, swimming pool, and courts.
+--- [3] Company: Cendara University | Document: campus_overview | Section: Cendara University Campus Overview > Introduction
+Founded in 1972, Cendara University spans a 180-acre campus nestled on the eastern edge of Windham City. The campus combines modern innovation with a respect for natural landscapes, offering an environment conducive to academic excellence and community engagement.
+--- [4] Company: Cendara University | Document: campus_map | Section: Cendara University Campus Map Guide
+Welcome to Cendara University! This guide provides a detailed overview of our main campus, highlighting building locations, parking areas, emergency stations, and essential facilities. For your convenience, refer to the descriptions below to navigate and familiarize yourself with campus resources.
+--- [5] Company: Cendara University | Document: university_overview | Section: Founding History & Milestones > Key Milestones > 1964: University Charter Granted
+- Achieved status as Cendara University by state legislature recognition.
+- Expanded campus with the construction of Yale Hall, the first purpose-built academic building.
+
+======================================================================
+QUESTION q0436: When do the Fall 2024 classes officially start at Cendara University?
+EXPECTED PASSAGES:
+  [P1] (file: academic_calendar.md) | August 26, 2024 | First Day of Classes |
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Cendara University | Document: academic_calendar | Section: Cendara University Academic Calendar 2024–2025
+Welcome to the official Cendara University Academic Calendar for the 2024–2025 academic year. Below you will find detailed semester dates, registration periods, holidays, and important academic deadlines for undergraduate and graduate students.
+--- [2] Company: Cendara University | Document: fee_structure | Section: Cendara University Undergraduate and Graduate Fee Structure
+Cendara University is committed to providing a transparent overview of the expected costs associated with enrollment. The fee ranges outlined below are for the academic year 2024–2025 and apply to both domestic and international students. Actual charges may vary based on chosen program, housing selection, dining preference, and individual course loads.
+--- [3] Company: Cendara University | Document: university_overview | Section: Founding History & Milestones > Key Milestones > 1956: Founding & Inaugural Class
+- Cendara College opens its doors to students in August.
+- First academic programs offered in Humanities, Natural Sciences, and Teacher Education.
+--- [4] Company: Cendara University | Document: international_student_guide | Section: Final Tips for Success
+We are delighted you chose Cendara University. Welcome to your new academic home!
+--- [5] Company: Cendara University | Document: diversity_and_inclusion | Section: Cendara University Diversity and Inclusion Statement > Demographic Information
+Cendara University’s diverse population is evidence of sustained outreach, support, and engagement efforts. The following data represent a snapshot of our campus community for the 2023–2024 academic year.
+
+======================================================================
+QUESTION q0440: How does the spring break duration compare to the midterm break at Cendara University in 2025?
+EXPECTED PASSAGES:
+  [P1] (file: academic_calendar.md) | October 11 – 13, 2024 | Midterm Break (No Classes) |
+| March 17 – 21, 2025 | Spring Break (No Classes, University Offices Open March 17–19) |
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Cendara University | Document: academic_calendar | Section: Cendara University Academic Calendar 2024–2025
+Welcome to the official Cendara University Academic Calendar for the 2024–2025 academic year. Below you will find detailed semester dates, registration periods, holidays, and important academic deadlines for undergraduate and graduate students.
+--- [2] Company: Cendara University | Document: fee_structure | Section: Cendara University Undergraduate and Graduate Fee Structure
+Cendara University is committed to providing a transparent overview of the expected costs associated with enrollment. The fee ranges outlined below are for the academic year 2024–2025 and apply to both domestic and international students. Actual charges may vary based on chosen program, housing selection, dining preference, and individual course loads.
+--- [3] Company: Cendara University | Document: diversity_and_inclusion | Section: Cendara University Diversity and Inclusion Statement > Demographic Information
+Cendara University’s diverse population is evidence of sustained outreach, support, and engagement efforts. The following data represent a snapshot of our campus community for the 2023–2024 academic year.
+--- [4] Company: Cendara University | Document: sports_programs | Section: Cendara University Sports Overview > Intramural Sports > Seasonal Intramural Leagues
+All intramural finals are celebrated during the Cendara Sports Festival in April.
+--- [5] Company: Cendara University | Document: academic_calendar | Section: Cendara University Academic Calendar 2024–2025 > Winter Break
+- Date: December 14, 2024 – January 5, 2025 | Event: Winter Break (University Offices Closed December 21 – January 1)
+
+======================================================================
+QUESTION q0428: How can I find more information about the courses offered by the Department of Economics?
+EXPECTED PASSAGES:
+  [P1] (file: dept_of_Economics_Catalog.md) For additional information, please contact the Department of Economics at economics@cendara.edu, or consult the full course catalog at [www.cendara.edu/economics/courses](http://www.cendara.edu/economics/courses).
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Cendara University | Document: dept_of_economics_catalog | Section: Cendara University > Graduate Courses > ECON 599: Thesis in Economics > Graduate Electives
+For additional information, please contact the Department of Economics at economics@cendara.edu, or consult the full course catalog at www.cendara.edu/economics/courses (http://www.cendara.edu/economics/courses).
+--- [2] Company: Cendara University | Document: program_catalog | Section: Cendara University Academic Programs Summary > Schools and Departments > 4. School of Social Sciences
+- Department of Psychology
+- Department of Political Science
+- Department of Sociology and Anthropology
+- Department of Economics
+--- [3] Company: Cendara University | Document: dept_of_economics_catalog | Section: Cendara University > Graduate Courses > ECON 590: Research Seminar
+Credits: 3
+Description:
+Weekly seminar addressing current research topics in economics. Presentations by faculty, visiting scholars, and students.
+Prerequisites: Enrollment in M.Sc. program
+--- [4] Company: Cendara University | Document: program_catalog | Section: Cendara University Academic Programs Summary > Schools and Departments > 5. School of Business
+- Department of Management
+- Department of Finance and Accounting
+- Department of Marketing
+- Department of Entrepreneurship
+--- [5] Company: Cendara University | Document: dept_of_mechanical_catalog | Section: Cendara University > Graduate Courses (M.Eng.) > MECH 599: Graduate Thesis
+For further information and course planning, please consult the Academic Advising Office or the Department of Mechanical Engineering at mecheng@cendara.edu.
+
+======================================================================
+QUESTION q0431: Does ECON 310: Public Finance require ECON 201 as a prerequisite?
+EXPECTED PASSAGES:
+  [P1] (file: dept_of_Economics_Catalog.md) Yes, ECON 310: Public Finance requires ECON 201 as a prerequisite.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Cendara University | Document: dept_of_economics_catalog | Section: Cendara University > Graduate Courses > ECON 510: Advanced Microeconomic Theory
+Credits: 4
+Description:
+Rigorous analysis of consumer and producer behavior, market equilibrium, general equilibrium, and welfare economics.
+Prerequisites: ECON 201 or equivalent
+--- [2] Company: Cendara University | Document: dept_of_economics_catalog | Section: Cendara University > Undergraduate Courses > ECON 410: Senior Seminar in Economics > Additional Undergraduate Electives
+- ECON 273: Economics of Inequality (3 credits, Prerequisite: ECON 201)
+  - Focuses on measurement and determinants of economic inequality within and across countries.
+- ECON 280: Behavioral Economics (3 credits, Prerequisite: ECON 201)
+  - Explores how psychological factors influence economic decision-making.
+--- [3] Company: Cendara University | Document: dept_of_economics_catalog | Section: Cendara University > Graduate Courses > ECON 561: International Trade and Finance
+Credits: 3
+Description:
+Contemporary theory and practice of international trade, capital flows, exchange rates, and the global financial system.
+Prerequisites: ECON 240 or equivalent
+--- [4] Company: Cendara University | Document: dept_of_economics_catalog | Section: Cendara University > Undergraduate Courses > ECON 360: Environmental Economics
+Credits: 3
+Description:
+Study of the economics of environmental policy, natural resource management, and sustainability. Discussion of market-based solutions to environmental challenges.
+Prerequisites: ECON 201
+--- [5] Company: Cendara University | Document: dept_of_economics_catalog | Section: Cendara University > Graduate Courses > ECON 599: Thesis in Economics > Graduate Electives
+- ECON 582: Topics in Development Economics (3 credits, Prerequisites: ECON 510)
+  - In-depth study of advanced issues in economic development, including field experiments and policy interventions.
+- ECON 584: Advanced Econometrics (3 credits, Prerequisites: ECON 530)
+  - Advanced topics: limited dependent variables, instrumental variables, and nonlinear models.
+
+======================================================================
+QUESTION q0424: How does the Engineering Makers Club differ from the Literary Arts Collective at Cendara University?
+EXPECTED PASSAGES:
+  [P1] (file: cocurricular_acitivities.md) The Engineering Makers Club supports student-led engineering projects, hackathons, and innovation challenges, focusing on robotics, renewable energy, and software development.
+  [P2] (file: cocurricular_acitivities.md) The Literary Arts Collective nurtures creative writers, poets, and artists with activities like weekly writing prompts, open mic nights, and the publication of “The Cendara Review.”
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Cendara University | Document: cocurricular_acitivities | Section: Cendara University Co-Curricular and Extra-Curricular Activities > Student Clubs and Organizations > 2. Engineering Makers Club
+- President: Elliott Chandler (elliott.chandler@cendara.edu)
+- Faculty Advisor: Dr. Fariha D’Souza
+- Founded: 2012
+- Description: The Makers Club supports student-led engineering projects, hackathons, and innovation challenges. Projects span robotics, renewable energy prototypes, and software development.
+- Flagship Event: Annual 48-hour “Cendara HackFest” (March 8–10, 2024).
+--- [2] Company: Cendara University | Document: employee_handbook | Section: Cendara University Employee Handbook > Company Culture > 5.4 Community Engagement
+Thank you for being a part of Cendara University’s vibrant academic community!
+--- [3] Company: Cendara University | Document: alumni_directory | Section: Cendara University Alumni Directory > Alumni Networking Resources > Professional Interest Groups
+- Women in STEM Network: Supporting gender equity in science and engineering
+- Cendara Entrepreneurs Collective: Start-up networking and resource sharing
+- Arts & Letters Circle: Alumni in creative fields meet for virtual and live salons
+--- [4] Company: Cendara University | Document: student_handbook | Section: Cendara University Student Handbook > Campus Life > Student Organizations
+Cendara students pursue passions through 90+ clubs and societies, including:
+- Cendara Debate Society
+- Women in Robotics
+- Black Student Union
+- Green Thumb (Environmental Club)
+- International Students Association
+- Chess and Go Club
+--- [5] Company: Cendara University | Document: cocurricular_acitivities | Section: Cendara University Co-Curricular and Extra-Curricular Activities > Student Clubs and Organizations > 3. Literary Arts Collective
+- President: Linnea Bergstrom (linnea.bergstrom@cendara.edu)
+- Faculty Advisor: Prof. Samuel Dilworth
+- Founded: 2006
+- Description: This group nurtures creative writers, poets, and artists. Activities include weekly writing prompts, open mic nights, and publication of “The Cendara Review”—an annual student literary journal.
+- Featured Program: Spring “Writers’ Retreat” at Millbank Estate.

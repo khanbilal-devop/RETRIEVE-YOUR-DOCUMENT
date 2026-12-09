@@ -13,14 +13,15 @@ A company tag on every chunk and on every question keeps retrieval inside the ri
 
 Future work: tag the question without being given the company, with a classifier or from the source (for example the user's login).
 
-### 2. With plain chunks, the top 5 often miss part or all of the answer (Markdown)
+### 2. With plain chunks, the top 5 often miss part or all of the answer
 
 All 1,071 questions, judged against the benchmark's supporting facts.
 
-| Top 5 chunks | Questions |
-|---|---|
-| Hold the full answer | 453 (42.3%) |
-| Hold part of it | 259 (24.2%) |
-| Hold none of it | 359 (33.5%) |
+| Source | Top 5 hold the full answer | Hold part of it | Hold none of it |
+|---|---|---|---|
+| Markdown | 453 (42.3%) | 259 (24.2%) | 359 (33.5%) |
+| DOCX | 468 (43.7%) | 266 (24.8%) | 337 (31.5%) |
+| PDF, PyMuPDF | 418 (39.0%) | 270 (25.2%) | 383 (35.8%) |
+| PDF, Docling | 444 (41.5%) | 271 (25.3%) | 356 (33.2%) |
 
-Questions that need more than one fact do worst: 48% complete with 1 fact, 21% with 2.
+Questions that need more than one fact do worst: 44 to 50% complete with 1 fact, about 20% with 2.

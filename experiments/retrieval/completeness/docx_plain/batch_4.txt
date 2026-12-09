@@ -1,0 +1,897 @@
+JUDGE BATCH 4: 22 questions
+
+QUESTION q0078: Are there more than 7 ATM locations listed for any city?
+EXPECTED PASSAGES:
+  [P1] (file: Beach Road ATMs List (Major Indian Cities).md) No city listed has more than 7 ATM locations. Each qualifying city includes exactly 7 ATM locations as per the provided information.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: ZX Bank | Document: beach road atms list (major indian cities) | Section: ZX Bank – Beach Road ATMs List (Major Indian Cities)
+Below is a list of ZX Bank ATM locations situated at or near Beach Roads in selected Indian cities. Cities without a prominent beach or beach road have been skipped, as requested.
+Each qualifying city includes at least 7 ATM locations, with addresses for clarity.
+--- [2] Company: ZX Bank | Document: about zx bank ltd | Section: ZX Bank Ltd. > Branch & ATM Network
+- Country: India | Branches: 560+ | ATMs: 1,200+
+- Country: Sri Lanka | Branches: 32 | ATMs: 40
+- Country: Bangladesh | Branches: 18 | ATMs: 30
+- Country: Bhutan | Branches: 8 | ATMs: 15
+- Country: Nepal | Branches: 20 | ATMs: 35
+--- [3] Company: ZX Bank | Document: bank atms in bhutan | Section: ZX Bank ATMs in Bhutan
+- City: Thimphu | Location/Branch: Thimphu Main Branch | Address: 12 Chorten Lam, Norzin, Thimphu 11001
+- City: Thimphu | Location/Branch: City Center Mall | Address: 2nd Floor, Norzin Lam, Thimphu 11001
+- City: Paro | Location/Branch: Paro Town Branch | Address: Main Street, Tshongdue, Paro 12001
+- City: Punakha | Location/Branch: Punakha Dzong Area | Address: Punakha-Trongsa Hwy, Punakha 13001
+- City: Phuentsholing | Location/Branch: Phuentsholing Gate Branch | Address: Bank Road, Opp. Main Gate, Phuentsholing
+- City: Phuentsholing | Location/Branch: Royal Market Square ATM | Address: 33/2 Shopping Ctr, Phuentsholing 21001
+- City: Wangdue | Location/Branch: Wangdue Branch | Address: Lobesa Bypass, Wangdue Phodrang 14001
+- City: Bumthang | Location/Branch: Bumthang Township Branch | Address: Cheokhor, Jakar, Bumthang 32001
+- City: Samdrup Jongkhar | Location/Branch: Samdrup Jongkhar Branch | Address: Dungsam Lam, Samdrup Jongkhar 42001
+- City: Trongsa | Location/Branch: Trongsa Shopping Complex | Address: Main Bazaar Rd, Trongsa 16001
+- City: Trashigang | Location/Branch: Trashigang Main Branch | Address: Khangkhu Complex, Trashigang 42001
+- City: Mongar | Location/Branch: Mongar Bazaar Branch | Address: Mongar Lower Market, Mongar 43001
+- City: Gelephu | Location/Branch: Gelephu Central Branch | Address: Pelrithang Area, Gelephu 15001
+- City: Paro | Location/Branch: Paro Airport ATM | Address: Terminal Building, Paro Intl. Airport
+- City: Haa | Location/Branch: Haa Town Point | Address: Haa Dzong Area, Haa 13001
+--- [4] Company: ZX Bank | Document: zx bank atm network at major parks - india | Section: ZX Bank ATM Network at Major Parks – India > Kolkata – West Bengal
+1. Maidan ATM
+  - Address: Near Victoria Memorial Gate, Maidan, Kolkata, 700071
+2. Eco Park ATM
+  - Address: Gate 1, Action Area II, New Town, Kolkata, 700156
+3. Rabindra Sarobar Park ATM
+  - Address: Southern Avenue Gate, Lake Gardens, Kolkata, 700029
+4. Millennium Park ATM
+  - Address: Main Entry, Strand Road, Kolkata, 700001
+5. Deshapriya Park ATM
+  - Address: Southern Entry, Ballygunge, Kolkata, 700026
+6. Hedge Park ATM
+  - Address: Saltlake Central Park, Sector I, Kolkata, 700064
+--- [5] Company: ZX Bank | Document: atms at famous restaurants | Section: ZX Bank: ATMs at Famous Restaurants (India’s Major Cities)
+Below is a list of ZX Bank ATMs conveniently located at or near popular, high-traffic restaurants in each major city. This list is ideal for travelers, foodies, and city-dwellers who love to dine out and need quick banking and cash withdrawal access. Each location includes the restaurant name and full address. (Note: Addresses are examples for demonstration.)
+
+======================================================================
+QUESTION q0066: Where are ZX Bank ATMs located in Mumbai?
+EXPECTED PASSAGES:
+  [P1] (file: ATM Locations at Major Hospitals.md) Below is a list of ZX Bank ATMs located at major hospitals across key cities in India.
+  [P2] (file: ATM Locations at Major Hospitals.md) Mumbai, Maharashtra
+- **Lilavati Hospital & Research Centre** 
+ A-791, Bandra Reclamation, Bandra West, Mumbai, Maharashtra 400050
+- **Kokilaben Dhirubhai Ambani Hospital** 
+ Rao Saheb Achutrao Patwardhan Marg, Four Bungalows, Andheri West, Mumbai, Maharashtra 400053
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: ZX Bank | Document: beach road atms list (major indian cities) | Section: ZX Bank – Beach Road ATMs List (Major Indian Cities) > Mumbai – Maharashtra
+1. ZX Bank ATM – Marine Drive
+  - Marine Drive, Chowpatty End, Mumbai, Maharashtra 400002
+2. ZX Bank ATM – Juhu Beach
+  - Juhu Tara Road, near Juhu Beach Entrance, Mumbai, Maharashtra 400049
+3. ZX Bank ATM – Girgaum Chowpatty
+  - Girgaum Chowpatty, Chowpatty Seaface Road, Mumbai, Maharashtra 400007
+4. ZX Bank ATM – Versova Beach
+  - Versova Beach Road, Andheri West, Mumbai, Maharashtra 400061
+5. ZX Bank ATM – Carter Road Promenade
+  - Carter Road, Bandra West, Mumbai, Maharashtra 400050
+6. ZX Bank ATM – Aksa Beach
+  - Aksa Beach Road, Malad West, Mumbai, Maharashtra 400095
+7. ZX Bank ATM – Dadar Chowpatty
+  - Dadar Chowpatty, Swatantrya Veer Savarkar Marg, Mumbai, Maharashtra 400028
+--- [2] Company: ZX Bank | Document: atm locations at major shopping malls | Section: ZX Bank ATM Locations at Major Shopping Malls > Coimbatore – Tamil Nadu
+- Brookefields Mall
+  - Address: 67–71, Krishnaswamy Road, RS Puram, Coimbatore, Tamil Nadu 641001
+- Prozone Mall
+  - Address: Sathy Rd, Saravanampatty, Coimbatore, Tamil Nadu 641035
+Note: Availability of ZX Bank ATMs subject to change. Please check on the ZX Bank Asia mobile app or www.zxbank.asia (https://www.zxbank.asia) for the latest locations.
+--- [3] Company: ZX Bank | Document: bangladesh atm locations | Section: ZX Bank – Bangladesh ATM Locations
+ZX Bank provides convenient banking access across Bangladesh through its growing ATM network. Below is a list of our ATM locations and addresses:
+- No.: 1 | City: Dhaka | Address: Plot 12, Gulshan Avenue, Gulshan-2, Dhaka-1212
+- No.: 2 | City: Dhaka | Address: 101 Motijheel Commercial Area, Dhaka-1000
+- No.: 3 | City: Chattogram | Address: 33 Agrabad C/A, Chattogram-4100
+- No.: 4 | City: Sylhet | Address: 15 Zindabazar, Sylhet-3100
+- No.: 5 | City: Khulna | Address: 55 Upper Jessore Road, Khulna-9100
+- No.: 6 | City: Rajshahi | Address: 8 Boalia, Rajshahi-6000
+- No.: 7 | City: Barisal | Address: 21 Sadar Road, Barisal-8200
+- No.: 8 | City: Rangpur | Address: 40 Station Road, Rangpur-5400
+- No.: 9 | City: Mymensingh | Address: 73 Kachijhuli, Mymensingh-2200
+- No.: 10 | City: Cumilla | Address: 92 Kandirpar, Cumilla-3500
+- No.: 11 | City: Narayanganj | Address: 7 Tanbazar, Narayanganj-1400
+- No.: 12 | City: Gazipur | Address: 65 Joydebpur, Gazipur-1700
+- No.: 13 | City: Bogura | Address: 20 Sherpur Road, Bogura-5800
+- No.: 14 | City: Jessore | Address: 13 Monihar More, Jessore-7400
+- No.: 15 | City: Savar | Address: 44 Thana Road, Savar, Dhaka-1340
+- No.: 16 | City: Sirajganj | Address: 77 Station Road, Sirajganj-6700
+- No.: 17 | City: Tangail | Address: 11 Pouroshova Road, Tangail-1900
+- No.: 18 | City: Pabna | Address: 29 Hazi Ahmed Road, Pabna-6600
+Need Help? Locate your nearest ATM with the ZX Bank Asia App or visit www.zxbank.asia (http://www.zxbank.asia)
+--- [4] Company: ZX Bank | Document: atm locations at major petrol pumps | Section: ZX Bank ATM Locations at Major Petrol Pumps (By City)
+Find the nearest ZX Bank ATM at major petrol pumps across India’s largest cities.
+--- [5] Company: ZX Bank | Document: atm locations in sri lanka | Section: ZX Bank – ATM Locations in Sri Lanka > Trincomalee
+- ZX Bank – Market Road ATM
+  - Address: 17 Market Road, Trincomalee
+Note: Many more ATMs are available in cities and rural towns across Sri Lanka. For the latest and exact location, please visit ZX Bank’s ATM Locator (https://www.zxbank.asia/atm-locator) or use the “ATM Finder” in the ZX Bank Asia Mobile App.
+
+======================================================================
+QUESTION q0077: Why has ZX Bank only listed ATMs near beach roads in the document?
+EXPECTED PASSAGES:
+  [P1] (file: Beach Road ATMs List (Major Indian Cities).md) The list focuses on ZX Bank ATM locations situated at or near Beach Roads in selected Indian cities. Cities without a prominent beach or beach road have been skipped, as requested.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: ZX Bank | Document: beach road atms list (major indian cities) | Section: ZX Bank – Beach Road ATMs List (Major Indian Cities)
+Below is a list of ZX Bank ATM locations situated at or near Beach Roads in selected Indian cities. Cities without a prominent beach or beach road have been skipped, as requested.
+Each qualifying city includes at least 7 ATM locations, with addresses for clarity.
+--- [2] Company: ZX Bank | Document: atm locations in sri lanka | Section: ZX Bank – ATM Locations in Sri Lanka > Matara
+- ZX Bank – Matara City ATM
+  - Address: 34 Beach Road, Matara
+--- [3] Company: ZX Bank | Document: atms at famous restaurants | Section: ZX Bank: ATMs at Famous Restaurants (India’s Major Cities)
+Below is a list of ZX Bank ATMs conveniently located at or near popular, high-traffic restaurants in each major city. This list is ideal for travelers, foodies, and city-dwellers who love to dine out and need quick banking and cash withdrawal access. Each location includes the restaurant name and full address. (Note: Addresses are examples for demonstration.)
+--- [4] Company: ZX Bank | Document: beach road atms list (major indian cities) | Section: ZX Bank – Beach Road ATMs List (Major Indian Cities) > Kolkata – West Bengal
+1. ZX Bank ATM – Digha Beach (nearest major beach to Kolkata; Digha is a few hours from Kolkata)
+  - Marine Aquarium Road, New Digha, Purba Medinipur, West Bengal 721428
+2. ZX Bank ATM – Mandarmani Beach
+  - Mandarmani Beach Road, Mandarmani, Purba Medinipur, West Bengal 721455
+3. ZX Bank ATM – Tajpur Beach
+  - Tajpur Beach Road, Purba Medinipur, West Bengal 721423
+4. ZX Bank ATM – Shankarpur Beach
+  - Shankarpur Beach Road, Purba Medinipur, West Bengal 721441
+5. ZX Bank ATM – Bakkhali Beach
+  - Bakkhali Beach Road, South 24 Pgs, West Bengal 743357
+6. ZX Bank ATM – Henry’s Island Beach
+  - Henry Island Beach Road, Bakkhali, South 24 Pgs, West Bengal 743357
+7. ZX Bank ATM – Sagardwip Beach
+  - Sagar Island Beach Road, South 24 Pgs, West Bengal 743373
+--- [5] Company: ZX Bank | Document: beach road atms list (major indian cities) | Section: ZX Bank – Beach Road ATMs List (Major Indian Cities) > Chennai – Tamil Nadu
+1. ZX Bank ATM – Marina Beach (Near Gandhi Statue)
+  - Kamarajar Salai, Triplicane, Chennai, Tamil Nadu 600005
+2. ZX Bank ATM – Elliot’s Beach (Besant Nagar)
+  - Elliot’s Promenade, Besant Nagar, Chennai, Tamil Nadu 600090
+3. ZX Bank ATM – Thiruvanmiyur Beach
+  - Thiruvanmiyur Beach Road, Thiruvanmiyur, Chennai, Tamil Nadu 600041
+4. ZX Bank ATM – Neelankarai Beach
+  - East Coast Road, Neelankarai, Chennai, Tamil Nadu 600115
+5. ZX Bank ATM – Palavakkam Beach
+  - SH 49, Palavakkam Beach Road, Chennai, Tamil Nadu 600041
+6. ZX Bank ATM – Santhome Beach
+  - Santhome High Road, Santhome, Chennai, Tamil Nadu 600004
+7. ZX Bank ATM – Kovalam Beach (Chennai Suburb)
+  - Kovalam Beach Road, Kovalam, Chennai, Tamil Nadu 603112
+
+======================================================================
+QUESTION q0068: How do ZX Bank ATM locations in Chennai compare to those in Pune?
+EXPECTED PASSAGES:
+  [P1] (file: ATM Locations at Major Hospitals.md) Chennai, Tamil Nadu
+- **Apollo Hospitals Greams Road** 
+ 21, Greams Lane, Off Greams Road, Chennai, Tamil Nadu 600006
+- **Government General Hospital** 
+ EVR Periyar Salai, Park Town, Chennai, Tamil Nadu 600003
+  [P2] (file: ATM Locations at Major Hospitals.md) Pune, Maharashtra
+- **Ruby Hall Clinic** 
+ 40, Sassoon Road, Pune, Maharashtra 411001
+- **Jehangir Hospital** 
+ 32, Sassoon Road, Pune, Maharashtra 411001
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: ZX Bank | Document: atm locations at major shopping malls | Section: ZX Bank ATM Locations at Major Shopping Malls > Coimbatore – Tamil Nadu
+- Brookefields Mall
+  - Address: 67–71, Krishnaswamy Road, RS Puram, Coimbatore, Tamil Nadu 641001
+- Prozone Mall
+  - Address: Sathy Rd, Saravanampatty, Coimbatore, Tamil Nadu 641035
+Note: Availability of ZX Bank ATMs subject to change. Please check on the ZX Bank Asia mobile app or www.zxbank.asia (https://www.zxbank.asia) for the latest locations.
+--- [2] Company: ZX Bank | Document: atm locations at major petrol pumps | Section: ZX Bank ATM Locations at Major Petrol Pumps (By City)
+Find the nearest ZX Bank ATM at major petrol pumps across India’s largest cities.
+--- [3] Company: ZX Bank | Document: beach road atms list (major indian cities) | Section: ZX Bank – Beach Road ATMs List (Major Indian Cities) > Chennai – Tamil Nadu
+1. ZX Bank ATM – Marina Beach (Near Gandhi Statue)
+  - Kamarajar Salai, Triplicane, Chennai, Tamil Nadu 600005
+2. ZX Bank ATM – Elliot’s Beach (Besant Nagar)
+  - Elliot’s Promenade, Besant Nagar, Chennai, Tamil Nadu 600090
+3. ZX Bank ATM – Thiruvanmiyur Beach
+  - Thiruvanmiyur Beach Road, Thiruvanmiyur, Chennai, Tamil Nadu 600041
+4. ZX Bank ATM – Neelankarai Beach
+  - East Coast Road, Neelankarai, Chennai, Tamil Nadu 600115
+5. ZX Bank ATM – Palavakkam Beach
+  - SH 49, Palavakkam Beach Road, Chennai, Tamil Nadu 600041
+6. ZX Bank ATM – Santhome Beach
+  - Santhome High Road, Santhome, Chennai, Tamil Nadu 600004
+7. ZX Bank ATM – Kovalam Beach (Chennai Suburb)
+  - Kovalam Beach Road, Kovalam, Chennai, Tamil Nadu 603112
+--- [4] Company: ZX Bank | Document: atm locations at major hospitals | Section: ZX Bank ATM Locations at Major Hospitals > Coimbatore, Tamil Nadu
+- Kovai Medical Center and Hospital (KMCH)
+  - Avinashi Road, Coimbatore, Tamil Nadu 641014
+- PSG Hospitals
+  - Peelamedu, Coimbatore, Tamil Nadu 641004
+Note: Availability and locations of ATMs may change. Please check the ZX Bank Asia Branch & ATM Locator (https://www.zxbank.asia/locator) for latest information.
+--- [5] Company: ZX Bank | Document: bangladesh atm locations | Section: ZX Bank – Bangladesh ATM Locations
+ZX Bank provides convenient banking access across Bangladesh through its growing ATM network. Below is a list of our ATM locations and addresses:
+- No.: 1 | City: Dhaka | Address: Plot 12, Gulshan Avenue, Gulshan-2, Dhaka-1212
+- No.: 2 | City: Dhaka | Address: 101 Motijheel Commercial Area, Dhaka-1000
+- No.: 3 | City: Chattogram | Address: 33 Agrabad C/A, Chattogram-4100
+- No.: 4 | City: Sylhet | Address: 15 Zindabazar, Sylhet-3100
+- No.: 5 | City: Khulna | Address: 55 Upper Jessore Road, Khulna-9100
+- No.: 6 | City: Rajshahi | Address: 8 Boalia, Rajshahi-6000
+- No.: 7 | City: Barisal | Address: 21 Sadar Road, Barisal-8200
+- No.: 8 | City: Rangpur | Address: 40 Station Road, Rangpur-5400
+- No.: 9 | City: Mymensingh | Address: 73 Kachijhuli, Mymensingh-2200
+- No.: 10 | City: Cumilla | Address: 92 Kandirpar, Cumilla-3500
+- No.: 11 | City: Narayanganj | Address: 7 Tanbazar, Narayanganj-1400
+- No.: 12 | City: Gazipur | Address: 65 Joydebpur, Gazipur-1700
+- No.: 13 | City: Bogura | Address: 20 Sherpur Road, Bogura-5800
+- No.: 14 | City: Jessore | Address: 13 Monihar More, Jessore-7400
+- No.: 15 | City: Savar | Address: 44 Thana Road, Savar, Dhaka-1340
+- No.: 16 | City: Sirajganj | Address: 77 Station Road, Sirajganj-6700
+- No.: 17 | City: Tangail | Address: 11 Pouroshova Road, Tangail-1900
+- No.: 18 | City: Pabna | Address: 29 Hazi Ahmed Road, Pabna-6600
+Need Help? Locate your nearest ATM with the ZX Bank Asia App or visit www.zxbank.asia (http://www.zxbank.asia)
+
+======================================================================
+QUESTION q0072: Why should one consider the claim settlement ratio when choosing a health insurance plan?
+EXPECTED PASSAGES:
+  [P1] (file: Health Insurance.md) The claim settlement ratio indicates the reliability of an insurer. A higher ratio suggests that the insurer is more likely to settle claims efficiently, providing assurance to policyholders that they can depend on the insurer in times of medical emergencies.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: ZX Bank | Document: health insurance | Section: Health Insurance > How to Choose a Health Insurance Plan
+1. Assess Your Needs: Consider age, family size, health conditions.
+2. Compare Plans: Look for coverage, exclusions, claim process, and premium.
+3. Check Network Hospitals: Wide network ensures better access.
+4. Understand Exclusions: Know what isn’t covered.
+5. Look for Add-ons: Customize the policy for better protection.
+6. Review Claim Settlement Ratio: Indicates reliability of insurer.
+--- [2] Company: ZX Bank | Document: health insurance | Section: Health Insurance > Benefits
+- Financial Protection: Shields against expensive medical treatments.
+- Access to Quality Healthcare: Facilitates timely and quality healthcare services.
+- Tax Benefits: Premiums paid are eligible for tax deductions (e.g., under Section 80D in India).
+- Peace of Mind: Reduces the stress of unexpected medical emergencies.
+--- [3] Company: ZX Bank | Document: health insurance | Section: Health Insurance > Key Features
+- Coverage for Medical Expenses: Includes hospitalization, surgeries, outpatient care, prescription drugs, diagnostics, and preventive services.
+- Cashless Treatment: Many insurers offer cashless claim settlement at network hospitals, eliminating upfront payments by the policyholder.
+- Pre- and Post-Hospitalization: Expenses incurred before and after hospitalization are often covered.
+- Family Floater Plans: A single policy that covers the entire family under one sum insured.
+- Optional Add-ons: Critical illness cover, maternity benefits, accidental benefits, and top-ups for enhanced protection.
+--- [4] Company: ZX Bank | Document: health insurance | Section: Health Insurance
+Health insurance is a type of insurance coverage that pays for medical and surgical expenses incurred by the insured. It is designed to protect individuals and families from high healthcare costs and offer access to quality medical services.
+--- [5] Company: ZX Bank | Document: health insurance | Section: Health Insurance > Types of Health Insurance
+- Individual Health Insurance: Covers a single person.
+- Family Floater Health Insurance: Covers the entire family under one policy.
+- Senior Citizen Health Insurance: Customized for individuals above a certain age (typically 60+).
+- Critical Illness Insurance: Lump sum payout on diagnosis of specific illnesses like cancer, heart attack, etc.
+- Group Health Insurance: Provided by employers for their employees.
+
+======================================================================
+QUESTION q0061: Where are the ZX Bank ATMs located in Bangladesh?
+EXPECTED PASSAGES:
+  [P1] (file: Bangladesh ATM Locations.md) ZX Bank provides convenient banking access across Bangladesh through its growing ATM network. Below is a list of our ATM locations and addresses:
+  [P2] (file: Bangladesh ATM Locations.md) The list of ATM locations includes major cities such as Dhaka, Chattogram, Sylhet, Khulna, and others.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: ZX Bank | Document: bangladesh atm locations | Section: ZX Bank – Bangladesh ATM Locations
+ZX Bank provides convenient banking access across Bangladesh through its growing ATM network. Below is a list of our ATM locations and addresses:
+- No.: 1 | City: Dhaka | Address: Plot 12, Gulshan Avenue, Gulshan-2, Dhaka-1212
+- No.: 2 | City: Dhaka | Address: 101 Motijheel Commercial Area, Dhaka-1000
+- No.: 3 | City: Chattogram | Address: 33 Agrabad C/A, Chattogram-4100
+- No.: 4 | City: Sylhet | Address: 15 Zindabazar, Sylhet-3100
+- No.: 5 | City: Khulna | Address: 55 Upper Jessore Road, Khulna-9100
+- No.: 6 | City: Rajshahi | Address: 8 Boalia, Rajshahi-6000
+- No.: 7 | City: Barisal | Address: 21 Sadar Road, Barisal-8200
+- No.: 8 | City: Rangpur | Address: 40 Station Road, Rangpur-5400
+- No.: 9 | City: Mymensingh | Address: 73 Kachijhuli, Mymensingh-2200
+- No.: 10 | City: Cumilla | Address: 92 Kandirpar, Cumilla-3500
+- No.: 11 | City: Narayanganj | Address: 7 Tanbazar, Narayanganj-1400
+- No.: 12 | City: Gazipur | Address: 65 Joydebpur, Gazipur-1700
+- No.: 13 | City: Bogura | Address: 20 Sherpur Road, Bogura-5800
+- No.: 14 | City: Jessore | Address: 13 Monihar More, Jessore-7400
+- No.: 15 | City: Savar | Address: 44 Thana Road, Savar, Dhaka-1340
+- No.: 16 | City: Sirajganj | Address: 77 Station Road, Sirajganj-6700
+- No.: 17 | City: Tangail | Address: 11 Pouroshova Road, Tangail-1900
+- No.: 18 | City: Pabna | Address: 29 Hazi Ahmed Road, Pabna-6600
+Need Help? Locate your nearest ATM with the ZX Bank Asia App or visit www.zxbank.asia (http://www.zxbank.asia)
+--- [2] Company: ZX Bank | Document: atm locations at major shopping malls | Section: ZX Bank ATM Locations at Major Shopping Malls > Coimbatore – Tamil Nadu
+- Brookefields Mall
+  - Address: 67–71, Krishnaswamy Road, RS Puram, Coimbatore, Tamil Nadu 641001
+- Prozone Mall
+  - Address: Sathy Rd, Saravanampatty, Coimbatore, Tamil Nadu 641035
+Note: Availability of ZX Bank ATMs subject to change. Please check on the ZX Bank Asia mobile app or www.zxbank.asia (https://www.zxbank.asia) for the latest locations.
+--- [3] Company: ZX Bank | Document: nepal atm locations | Section: ZX Bank: Nepal ATM Locations > Additional Locations
+ZX Bank ATMs are also operational at several shopping malls, airports, hospitals, and university campuses across Nepal. For the most updated list or to find the nearest ATM, use the ZX Bank Asia Mobile App (https://www.zxbank.asia/mobile-app).
+--- [4] Company: ZX Bank | Document: atm locations in sri lanka | Section: ZX Bank – ATM Locations in Sri Lanka > Trincomalee
+- ZX Bank – Market Road ATM
+  - Address: 17 Market Road, Trincomalee
+Note: Many more ATMs are available in cities and rural towns across Sri Lanka. For the latest and exact location, please visit ZX Bank’s ATM Locator (https://www.zxbank.asia/atm-locator) or use the “ATM Finder” in the ZX Bank Asia Mobile App.
+--- [5] Company: ZX Bank | Document: atm locations at major petrol pumps | Section: ZX Bank ATM Locations at Major Petrol Pumps (By City)
+Find the nearest ZX Bank ATM at major petrol pumps across India’s largest cities.
+
+======================================================================
+QUESTION q0051: How does ZX Bank's approach to phishing protection compare to its security updates?
+EXPECTED PASSAGES:
+  [P1] (file: Safety Features.md) ZX Bank employs both regular security updates and phishing protection as part of its security measures. Frequent app updates patch vulnerabilities and enhance defenses, while built-in features detect phishing links and sites, alerting users to potential threats.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: ZX Bank | Document: safety features | Section: ZX Bank – Safety Features Against Online Threats > 6. Regular Security Updates
+- App Patching: Frequent updates to the ZX Bank Asia mobile app patch vulnerabilities and enhance defenses.
+- Phishing Protection: Built-in app features detect phishing links and sites, alerting users to potential threats.
+--- [2] Company: ZX Bank | Document: safety features | Section: ZX Bank – Safety Features Against Online Threats
+At ZX Bank, the security of your digital banking experience is our top priority. Here’s how we protect you from online threats:
+--- [3] Company: ZX Bank | Document: ask zia - your 24:7 banking assistant | Section: ASK Zia – Your 24/7 Banking Assistant > Safe & Private
+All actions performed via Zia comply with ZX Bank’s privacy and security policies.
+--- [4] Company: ZX Bank | Document: safety features | Section: ZX Bank – Safety Features Against Online Threats > 9. Secure Remittance Corridors
+Your security is our mission: Stay vigilant, never share your passwords or OTPs, and contact ZX Bank support if you notice any suspicious activity.
+--- [5] Company: ZX Bank | Document: salary account to a savings account | Section: How to Convert Your Salary Account to a Savings Account at ZX Bank > Need Help?
+ZX Bank Ltd. | Your trusted banking partner in South Asia
+
+======================================================================
+QUESTION q0074: Is critical illness insurance part of standard health insurance?
+EXPECTED PASSAGES:
+  [P1] (file: Health Insurance.md) Critical Illness Insurance is not typically part of standard health insurance; it is a separate policy that provides a lump sum payout on the diagnosis of specific illnesses like cancer and heart attack.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: ZX Bank | Document: health insurance | Section: Health Insurance > Types of Health Insurance
+- Individual Health Insurance: Covers a single person.
+- Family Floater Health Insurance: Covers the entire family under one policy.
+- Senior Citizen Health Insurance: Customized for individuals above a certain age (typically 60+).
+- Critical Illness Insurance: Lump sum payout on diagnosis of specific illnesses like cancer, heart attack, etc.
+- Group Health Insurance: Provided by employers for their employees.
+--- [2] Company: ZX Bank | Document: health insurance | Section: Health Insurance
+Health insurance is a type of insurance coverage that pays for medical and surgical expenses incurred by the insured. It is designed to protect individuals and families from high healthcare costs and offer access to quality medical services.
+--- [3] Company: ZX Bank | Document: health insurance | Section: Health Insurance > Key Features
+- Coverage for Medical Expenses: Includes hospitalization, surgeries, outpatient care, prescription drugs, diagnostics, and preventive services.
+- Cashless Treatment: Many insurers offer cashless claim settlement at network hospitals, eliminating upfront payments by the policyholder.
+- Pre- and Post-Hospitalization: Expenses incurred before and after hospitalization are often covered.
+- Family Floater Plans: A single policy that covers the entire family under one sum insured.
+- Optional Add-ons: Critical illness cover, maternity benefits, accidental benefits, and top-ups for enhanced protection.
+--- [4] Company: ZX Bank | Document: health insurance | Section: Health Insurance > Frequently Asked Questions
+Q: Is health insurance mandatory?
+A: Not in most countries, but highly recommended due to rising healthcare costs.
+--- [5] Company: ZX Bank | Document: health insurance | Section: Health Insurance > Benefits
+- Financial Protection: Shields against expensive medical treatments.
+- Access to Quality Healthcare: Facilitates timely and quality healthcare services.
+- Tax Benefits: Premiums paid are eligible for tax deductions (e.g., under Section 80D in India).
+- Peace of Mind: Reduces the stress of unexpected medical emergencies.
+
+======================================================================
+QUESTION q0062: How can I locate the nearest ZX Bank ATM?
+EXPECTED PASSAGES:
+  [P1] (file: Bangladesh ATM Locations.md) Need Help? Locate your nearest ATM with the [ZX Bank Asia App](#) or visit [www.zxbank.asia](http://www.zxbank.asia)
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: ZX Bank | Document: atms at railway stations and airports | Section: ZX Bank ATM Locations at Major Railway Stations and Airports > 20. Coimbatore, Tamil Nadu
+Find the nearest ZX Bank ATM using the ZX Bank Asia Mobile App (https://www.zxbank.asia) or ZX Bank ATM Locator (https://www.zxbank.asia/atm-locator).
+--- [2] Company: ZX Bank | Document: bangladesh atm locations | Section: ZX Bank – Bangladesh ATM Locations
+ZX Bank provides convenient banking access across Bangladesh through its growing ATM network. Below is a list of our ATM locations and addresses:
+- No.: 1 | City: Dhaka | Address: Plot 12, Gulshan Avenue, Gulshan-2, Dhaka-1212
+- No.: 2 | City: Dhaka | Address: 101 Motijheel Commercial Area, Dhaka-1000
+- No.: 3 | City: Chattogram | Address: 33 Agrabad C/A, Chattogram-4100
+- No.: 4 | City: Sylhet | Address: 15 Zindabazar, Sylhet-3100
+- No.: 5 | City: Khulna | Address: 55 Upper Jessore Road, Khulna-9100
+- No.: 6 | City: Rajshahi | Address: 8 Boalia, Rajshahi-6000
+- No.: 7 | City: Barisal | Address: 21 Sadar Road, Barisal-8200
+- No.: 8 | City: Rangpur | Address: 40 Station Road, Rangpur-5400
+- No.: 9 | City: Mymensingh | Address: 73 Kachijhuli, Mymensingh-2200
+- No.: 10 | City: Cumilla | Address: 92 Kandirpar, Cumilla-3500
+- No.: 11 | City: Narayanganj | Address: 7 Tanbazar, Narayanganj-1400
+- No.: 12 | City: Gazipur | Address: 65 Joydebpur, Gazipur-1700
+- No.: 13 | City: Bogura | Address: 20 Sherpur Road, Bogura-5800
+- No.: 14 | City: Jessore | Address: 13 Monihar More, Jessore-7400
+- No.: 15 | City: Savar | Address: 44 Thana Road, Savar, Dhaka-1340
+- No.: 16 | City: Sirajganj | Address: 77 Station Road, Sirajganj-6700
+- No.: 17 | City: Tangail | Address: 11 Pouroshova Road, Tangail-1900
+- No.: 18 | City: Pabna | Address: 29 Hazi Ahmed Road, Pabna-6600
+Need Help? Locate your nearest ATM with the ZX Bank Asia App or visit www.zxbank.asia (http://www.zxbank.asia)
+--- [3] Company: ZX Bank | Document: atm locations at major petrol pumps | Section: ZX Bank ATM Locations at Major Petrol Pumps (By City)
+Find the nearest ZX Bank ATM at major petrol pumps across India’s largest cities.
+--- [4] Company: ZX Bank | Document: atm locations in sri lanka | Section: ZX Bank – ATM Locations in Sri Lanka > Trincomalee
+- ZX Bank – Market Road ATM
+  - Address: 17 Market Road, Trincomalee
+Note: Many more ATMs are available in cities and rural towns across Sri Lanka. For the latest and exact location, please visit ZX Bank’s ATM Locator (https://www.zxbank.asia/atm-locator) or use the “ATM Finder” in the ZX Bank Asia Mobile App.
+--- [5] Company: ZX Bank | Document: nepal atm locations | Section: ZX Bank: Nepal ATM Locations > Additional Locations
+ZX Bank ATMs are also operational at several shopping malls, airports, hospitals, and university campuses across Nepal. For the most updated list or to find the nearest ATM, use the ZX Bank Asia Mobile App (https://www.zxbank.asia/mobile-app).
+
+======================================================================
+QUESTION q0065: Why might ZX Bank have chosen to place an ATM in Gulshan, Dhaka?
+EXPECTED PASSAGES:
+  [P1] (file: Bangladesh ATM Locations.md) One of the locations in Dhaka is Plot 12, Gulshan Avenue, Gulshan-2, Dhaka-1212. Gulshan is a prominent commercial and residential area, making it a strategic location for customer accessibility.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: ZX Bank | Document: bangladesh atm locations | Section: ZX Bank – Bangladesh ATM Locations
+ZX Bank provides convenient banking access across Bangladesh through its growing ATM network. Below is a list of our ATM locations and addresses:
+- No.: 1 | City: Dhaka | Address: Plot 12, Gulshan Avenue, Gulshan-2, Dhaka-1212
+- No.: 2 | City: Dhaka | Address: 101 Motijheel Commercial Area, Dhaka-1000
+- No.: 3 | City: Chattogram | Address: 33 Agrabad C/A, Chattogram-4100
+- No.: 4 | City: Sylhet | Address: 15 Zindabazar, Sylhet-3100
+- No.: 5 | City: Khulna | Address: 55 Upper Jessore Road, Khulna-9100
+- No.: 6 | City: Rajshahi | Address: 8 Boalia, Rajshahi-6000
+- No.: 7 | City: Barisal | Address: 21 Sadar Road, Barisal-8200
+- No.: 8 | City: Rangpur | Address: 40 Station Road, Rangpur-5400
+- No.: 9 | City: Mymensingh | Address: 73 Kachijhuli, Mymensingh-2200
+- No.: 10 | City: Cumilla | Address: 92 Kandirpar, Cumilla-3500
+- No.: 11 | City: Narayanganj | Address: 7 Tanbazar, Narayanganj-1400
+- No.: 12 | City: Gazipur | Address: 65 Joydebpur, Gazipur-1700
+- No.: 13 | City: Bogura | Address: 20 Sherpur Road, Bogura-5800
+- No.: 14 | City: Jessore | Address: 13 Monihar More, Jessore-7400
+- No.: 15 | City: Savar | Address: 44 Thana Road, Savar, Dhaka-1340
+- No.: 16 | City: Sirajganj | Address: 77 Station Road, Sirajganj-6700
+- No.: 17 | City: Tangail | Address: 11 Pouroshova Road, Tangail-1900
+- No.: 18 | City: Pabna | Address: 29 Hazi Ahmed Road, Pabna-6600
+Need Help? Locate your nearest ATM with the ZX Bank Asia App or visit www.zxbank.asia (http://www.zxbank.asia)
+--- [2] Company: ZX Bank | Document: atm locations at major petrol pumps | Section: ZX Bank ATM Locations at Major Petrol Pumps (By City)
+Find the nearest ZX Bank ATM at major petrol pumps across India’s largest cities.
+--- [3] Company: ZX Bank | Document: atms at railway stations and airports | Section: ZX Bank ATM Locations at Major Railway Stations and Airports
+ZX Bank Ltd. provides 24x7 ATM access at the busiest travel hubs across India for your convenience. Here’s a list of our ATM presence at leading railway stations and airports in top cities:
+--- [4] Company: ZX Bank | Document: nepal atm locations | Section: ZX Bank: Nepal ATM Locations > Additional Locations
+ZX Bank ATMs are also operational at several shopping malls, airports, hospitals, and university campuses across Nepal. For the most updated list or to find the nearest ATM, use the ZX Bank Asia Mobile App (https://www.zxbank.asia/mobile-app).
+--- [5] Company: ZX Bank | Document: bangladesh branch network | Section: ZX Bank Bangladesh Branch Network
+ZX Bank maintains a robust presence in Bangladesh, facilitating financial inclusion and growth through a network of strategically located branches. With a total of 18 branches distributed across major regions—Dhaka, Chittagong, Khulna, Rajshahi, and Sylhet—the bank ensures accessible banking services for individuals and businesses alike. Each branch offers comprehensive banking facilities, from retail and corporate banking to digital onboarding and remittance support.
+
+======================================================================
+QUESTION q0050: Does ZX Bank use biometric login for security?
+EXPECTED PASSAGES:
+  [P1] (file: Safety Features.md) Yes, ZX Bank uses biometric login which offers secure access via fingerprint or facial recognition on the ZX Bank Asia app.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: ZX Bank | Document: safety features | Section: ZX Bank – Safety Features Against Online Threats > 1. Multi-Factor Authentication (MFA)
+- Biometric Login: Secure access via fingerprint or facial recognition on the ZX Bank Asia app.
+- OTP Verification: Transactions require a One-Time Password (OTP) sent to your registered mobile/email.
+- Device Registration: New device logins trigger verification steps.
+--- [2] Company: ZX Bank | Document: cross-border payments | Section: Fast Cross-Border Payments with ZX Bank > Digital Convenience
+- ZX Bank Asia Mobile App enables transfers 24/7, backed by secure biometric login, OTP authentication, and instant in-app support via AI assistant “Zia”.
+--- [3] Company: ZX Bank | Document: ask zia - your 24:7 banking assistant | Section: ASK Zia – Your 24/7 Banking Assistant > Safe & Private
+All actions performed via Zia comply with ZX Bank’s privacy and security policies.
+--- [4] Company: ZX Bank | Document: salary account to a savings account | Section: How to Convert Your Salary Account to a Savings Account at ZX Bank > Need Help?
+ZX Bank Ltd. | Your trusted banking partner in South Asia
+--- [5] Company: ZX Bank | Document: safety features | Section: ZX Bank – Safety Features Against Online Threats
+At ZX Bank, the security of your digital banking experience is our top priority. Here’s how we protect you from online threats:
+
+======================================================================
+QUESTION q0080: What is the branch network of ZX Bank Ltd. in Ahmedabad?
+EXPECTED PASSAGES:
+  [P1] (file: Ahmedabad Branch Network.md) ZX Bank Ltd. ensures robust banking accessibility throughout Ahmedabad, a major financial and commercial hub in Western India. The bank has a strategically distributed network serving retail, corporate, and digital banking customers across North, South, East, West, and Central Ahmedabad. ZX Bank operates 17 branches, offering world-class banking services and seamless financial solutions to all residents and businesses in the area.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: ZX Bank | Document: ahmedabad branch network | Section: ZX Bank Ltd. – Ahmedabad Branch Network
+Ahmedabad stands as a major financial and commercial hub in Western India, and ZX Bank Ltd. ensures robust banking accessibility throughout the city. With a strategically distributed network, ZX Bank branches serve retail, corporate, and digital banking customers across North, South, East, West, and Central Ahmedabad. The following tables list our 17 branches, making world-class banking services and seamless financial solutions easily accessible to all residents and businesses in Ahmedabad.
+--- [2] Company: ZX Bank | Document: surat branch network | Section: ZX Bank Surat Branch Network
+ZX Bank Ltd. is committed to delivering accessible and reliable banking services across Surat, one of Gujarat’s fastest-growing urban centers. With a robust network spanning the city’s North, South, East, West, and Central regions, ZX Bank ensures that individuals and businesses can conveniently access modern financial solutions close to home. Each branch offers a full suite of retail, corporate, and digital services—supported by experienced staff and state-of-the-art banking infrastructure.
+--- [3] Company: ZX Bank | Document: salary account to a savings account | Section: How to Convert Your Salary Account to a Savings Account at ZX Bank > Need Help?
+ZX Bank Ltd. | Your trusted banking partner in South Asia
+--- [4] Company: ZX Bank | Document: branch network in delhi | Section: ZX Bank Ltd. – Branch Network in Delhi
+ZX Bank Ltd. is committed to providing seamless and accessible banking services across Delhi, ensuring customer convenience through a robust network of physical branches. Serving the vibrant capital city, ZX Bank branches are strategically distributed across North, South, East, West, and Central Delhi. With a focus on customer-centric operations, each branch delivers the full suite of retail, corporate, and digital banking services, supported by modern infrastructure and a dedicated team.
+--- [5] Company: ZX Bank | Document: zx bank - business loans | Section: ZX Bank – Business Loans > Empower Your Business With ZX Bank
+From startups to established corporates, ZX Bank is your partner for responsible, rapid, and robust business financing across India, Sri Lanka, Bangladesh, Bhutan, and Nepal.
+Ready to grow? Apply Now (https://www.zxbank.asia/business)
+
+======================================================================
+QUESTION q0069: What are the locations of ZX Bank ATMs in Bangalore?
+EXPECTED PASSAGES:
+  [P1] (file: ATM Locations at Major Hospitals.md) Bangalore (Bengaluru), Karnataka
+- **Manipal Hospital** 
+ 98, HAL Old Airport Road, Kodihalli, Bengaluru, Karnataka 560017
+- **St. John’s Medical College Hospital** 
+ Sarjapur Road, Koramangala, Bengaluru, Karnataka 560034
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: ZX Bank | Document: atm locations at major shopping malls | Section: ZX Bank ATM Locations at Major Shopping Malls > Coimbatore – Tamil Nadu
+- Brookefields Mall
+  - Address: 67–71, Krishnaswamy Road, RS Puram, Coimbatore, Tamil Nadu 641001
+- Prozone Mall
+  - Address: Sathy Rd, Saravanampatty, Coimbatore, Tamil Nadu 641035
+Note: Availability of ZX Bank ATMs subject to change. Please check on the ZX Bank Asia mobile app or www.zxbank.asia (https://www.zxbank.asia) for the latest locations.
+--- [2] Company: ZX Bank | Document: bangladesh atm locations | Section: ZX Bank – Bangladesh ATM Locations
+ZX Bank provides convenient banking access across Bangladesh through its growing ATM network. Below is a list of our ATM locations and addresses:
+- No.: 1 | City: Dhaka | Address: Plot 12, Gulshan Avenue, Gulshan-2, Dhaka-1212
+- No.: 2 | City: Dhaka | Address: 101 Motijheel Commercial Area, Dhaka-1000
+- No.: 3 | City: Chattogram | Address: 33 Agrabad C/A, Chattogram-4100
+- No.: 4 | City: Sylhet | Address: 15 Zindabazar, Sylhet-3100
+- No.: 5 | City: Khulna | Address: 55 Upper Jessore Road, Khulna-9100
+- No.: 6 | City: Rajshahi | Address: 8 Boalia, Rajshahi-6000
+- No.: 7 | City: Barisal | Address: 21 Sadar Road, Barisal-8200
+- No.: 8 | City: Rangpur | Address: 40 Station Road, Rangpur-5400
+- No.: 9 | City: Mymensingh | Address: 73 Kachijhuli, Mymensingh-2200
+- No.: 10 | City: Cumilla | Address: 92 Kandirpar, Cumilla-3500
+- No.: 11 | City: Narayanganj | Address: 7 Tanbazar, Narayanganj-1400
+- No.: 12 | City: Gazipur | Address: 65 Joydebpur, Gazipur-1700
+- No.: 13 | City: Bogura | Address: 20 Sherpur Road, Bogura-5800
+- No.: 14 | City: Jessore | Address: 13 Monihar More, Jessore-7400
+- No.: 15 | City: Savar | Address: 44 Thana Road, Savar, Dhaka-1340
+- No.: 16 | City: Sirajganj | Address: 77 Station Road, Sirajganj-6700
+- No.: 17 | City: Tangail | Address: 11 Pouroshova Road, Tangail-1900
+- No.: 18 | City: Pabna | Address: 29 Hazi Ahmed Road, Pabna-6600
+Need Help? Locate your nearest ATM with the ZX Bank Asia App or visit www.zxbank.asia (http://www.zxbank.asia)
+--- [3] Company: ZX Bank | Document: atm locations at major petrol pumps | Section: ZX Bank ATM Locations at Major Petrol Pumps (By City)
+Find the nearest ZX Bank ATM at major petrol pumps across India’s largest cities.
+--- [4] Company: ZX Bank | Document: atms at railway stations and airports | Section: ZX Bank ATM Locations at Major Railway Stations and Airports
+ZX Bank Ltd. provides 24x7 ATM access at the busiest travel hubs across India for your convenience. Here’s a list of our ATM presence at leading railway stations and airports in top cities:
+--- [5] Company: ZX Bank | Document: beach road atms list (major indian cities) | Section: ZX Bank – Beach Road ATMs List (Major Indian Cities) > Kolkata – West Bengal
+1. ZX Bank ATM – Digha Beach (nearest major beach to Kolkata; Digha is a few hours from Kolkata)
+  - Marine Aquarium Road, New Digha, Purba Medinipur, West Bengal 721428
+2. ZX Bank ATM – Mandarmani Beach
+  - Mandarmani Beach Road, Mandarmani, Purba Medinipur, West Bengal 721455
+3. ZX Bank ATM – Tajpur Beach
+  - Tajpur Beach Road, Purba Medinipur, West Bengal 721423
+4. ZX Bank ATM – Shankarpur Beach
+  - Shankarpur Beach Road, Purba Medinipur, West Bengal 721441
+5. ZX Bank ATM – Bakkhali Beach
+  - Bakkhali Beach Road, South 24 Pgs, West Bengal 743357
+6. ZX Bank ATM – Henry’s Island Beach
+  - Henry Island Beach Road, Bakkhali, South 24 Pgs, West Bengal 743357
+7. ZX Bank ATM – Sagardwip Beach
+  - Sagar Island Beach Road, South 24 Pgs, West Bengal 743373
+
+======================================================================
+QUESTION q0063: When was the ATM location information last updated?
+EXPECTED PASSAGES:
+  [P1] (file: Bangladesh ATM Locations.md) *Last updated: June 2024*
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: ZX Bank | Document: nepal atm locations | Section: ZX Bank: Nepal ATM Locations > Dhangadhi
+- Seti Zone Office ATM
+  - Address: 77 Seti Zone Road, Dhangadhi 10900
+--- [2] Company: ZX Bank | Document: nepal atm locations | Section: ZX Bank: Nepal ATM Locations > Butwal
+- Traffic Chowk ATM
+  - Address: 101 Traffic Chowk, Butwal 32907
+--- [3] Company: ZX Bank | Document: nepal atm locations | Section: ZX Bank: Nepal ATM Locations > Biratnagar
+- Main Market ATM
+  - Address: 112 Bhrikuti Chowk, Biratnagar 56613
+--- [4] Company: ZX Bank | Document: atm locations in sri lanka | Section: ZX Bank – ATM Locations in Sri Lanka > Anuradhapura
+- ZX Bank – New Town ATM
+  - Address: 25 Mihindu Mawatha, Anuradhapura
+--- [5] Company: ZX Bank | Document: nepal atm locations | Section: ZX Bank: Nepal ATM Locations > Birgunj
+- Adarsh Nagar ATM
+  - Address: 59 Adarsh Nagar, Birgunj 44300
+
+======================================================================
+QUESTION q0075: What are the locations of ZX Bank ATMs in Mumbai?
+EXPECTED PASSAGES:
+  [P1] (file: Beach Road ATMs List (Major Indian Cities).md) 1. Marine Drive, Chowpatty End, Mumbai, Maharashtra 400002 
+2. Juhu Tara Road, near Juhu Beach Entrance, Mumbai, Maharashtra 400049 
+3. Girgaum Chowpatty, Chowpatty Seaface Road, Mumbai, Maharashtra 400007 
+4. Versova Beach Road, Andheri West, Mumbai, Maharashtra 400061 
+5. Carter Road, Bandra West, Mumbai, Maharashtra 400050 
+6. Aksa Beach Road, Malad West, Mumbai, Maharashtra 400095 
+7. Dadar Chowpatty, Swatantrya Veer Savarkar Marg, Mumbai, Maharashtra 400028
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: ZX Bank | Document: beach road atms list (major indian cities) | Section: ZX Bank – Beach Road ATMs List (Major Indian Cities) > Mumbai – Maharashtra
+1. ZX Bank ATM – Marine Drive
+  - Marine Drive, Chowpatty End, Mumbai, Maharashtra 400002
+2. ZX Bank ATM – Juhu Beach
+  - Juhu Tara Road, near Juhu Beach Entrance, Mumbai, Maharashtra 400049
+3. ZX Bank ATM – Girgaum Chowpatty
+  - Girgaum Chowpatty, Chowpatty Seaface Road, Mumbai, Maharashtra 400007
+4. ZX Bank ATM – Versova Beach
+  - Versova Beach Road, Andheri West, Mumbai, Maharashtra 400061
+5. ZX Bank ATM – Carter Road Promenade
+  - Carter Road, Bandra West, Mumbai, Maharashtra 400050
+6. ZX Bank ATM – Aksa Beach
+  - Aksa Beach Road, Malad West, Mumbai, Maharashtra 400095
+7. ZX Bank ATM – Dadar Chowpatty
+  - Dadar Chowpatty, Swatantrya Veer Savarkar Marg, Mumbai, Maharashtra 400028
+--- [2] Company: ZX Bank | Document: atm locations at major shopping malls | Section: ZX Bank ATM Locations at Major Shopping Malls > Coimbatore – Tamil Nadu
+- Brookefields Mall
+  - Address: 67–71, Krishnaswamy Road, RS Puram, Coimbatore, Tamil Nadu 641001
+- Prozone Mall
+  - Address: Sathy Rd, Saravanampatty, Coimbatore, Tamil Nadu 641035
+Note: Availability of ZX Bank ATMs subject to change. Please check on the ZX Bank Asia mobile app or www.zxbank.asia (https://www.zxbank.asia) for the latest locations.
+--- [3] Company: ZX Bank | Document: bangladesh atm locations | Section: ZX Bank – Bangladesh ATM Locations
+ZX Bank provides convenient banking access across Bangladesh through its growing ATM network. Below is a list of our ATM locations and addresses:
+- No.: 1 | City: Dhaka | Address: Plot 12, Gulshan Avenue, Gulshan-2, Dhaka-1212
+- No.: 2 | City: Dhaka | Address: 101 Motijheel Commercial Area, Dhaka-1000
+- No.: 3 | City: Chattogram | Address: 33 Agrabad C/A, Chattogram-4100
+- No.: 4 | City: Sylhet | Address: 15 Zindabazar, Sylhet-3100
+- No.: 5 | City: Khulna | Address: 55 Upper Jessore Road, Khulna-9100
+- No.: 6 | City: Rajshahi | Address: 8 Boalia, Rajshahi-6000
+- No.: 7 | City: Barisal | Address: 21 Sadar Road, Barisal-8200
+- No.: 8 | City: Rangpur | Address: 40 Station Road, Rangpur-5400
+- No.: 9 | City: Mymensingh | Address: 73 Kachijhuli, Mymensingh-2200
+- No.: 10 | City: Cumilla | Address: 92 Kandirpar, Cumilla-3500
+- No.: 11 | City: Narayanganj | Address: 7 Tanbazar, Narayanganj-1400
+- No.: 12 | City: Gazipur | Address: 65 Joydebpur, Gazipur-1700
+- No.: 13 | City: Bogura | Address: 20 Sherpur Road, Bogura-5800
+- No.: 14 | City: Jessore | Address: 13 Monihar More, Jessore-7400
+- No.: 15 | City: Savar | Address: 44 Thana Road, Savar, Dhaka-1340
+- No.: 16 | City: Sirajganj | Address: 77 Station Road, Sirajganj-6700
+- No.: 17 | City: Tangail | Address: 11 Pouroshova Road, Tangail-1900
+- No.: 18 | City: Pabna | Address: 29 Hazi Ahmed Road, Pabna-6600
+Need Help? Locate your nearest ATM with the ZX Bank Asia App or visit www.zxbank.asia (http://www.zxbank.asia)
+--- [4] Company: ZX Bank | Document: atm locations at major petrol pumps | Section: ZX Bank ATM Locations at Major Petrol Pumps (By City)
+Find the nearest ZX Bank ATM at major petrol pumps across India’s largest cities.
+--- [5] Company: ZX Bank | Document: network in mumbai | Section: ZX Bank Branch Network in Mumbai
+Mumbai, as a financial powerhouse of India, is central to ZX Bank’s operations and service delivery. To ensure citywide coverage and facilitate ease of banking, ZX Bank has established a robust presence across all major regions—South, North, East, West, and Central Mumbai. With a network of 34 well-placed branches, customers can access retail, corporate, and digital banking services seamlessly from any part of the metropolis. Each branch is equipped with advanced infrastructure and knowledgeable staff, underlining ZX Bank’s commitment to accessibility, convenience, and quality banking for all Mumbaikars.
+
+======================================================================
+QUESTION q0070: What are the key features of health insurance?
+EXPECTED PASSAGES:
+  [P1] (file: Health Insurance.md) Key Features of Health Insurance include coverage for medical expenses such as hospitalization, surgeries, outpatient care, prescription drugs, diagnostics, and preventive services. Many insurers offer cashless treatment, pre- and post-hospitalization coverage, family floater plans, and optional add-ons like critical illness cover and maternity benefits.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: ZX Bank | Document: health insurance | Section: Health Insurance
+Health insurance is a type of insurance coverage that pays for medical and surgical expenses incurred by the insured. It is designed to protect individuals and families from high healthcare costs and offer access to quality medical services.
+--- [2] Company: ZX Bank | Document: health insurance | Section: Health Insurance > Types of Health Insurance
+- Individual Health Insurance: Covers a single person.
+- Family Floater Health Insurance: Covers the entire family under one policy.
+- Senior Citizen Health Insurance: Customized for individuals above a certain age (typically 60+).
+- Critical Illness Insurance: Lump sum payout on diagnosis of specific illnesses like cancer, heart attack, etc.
+- Group Health Insurance: Provided by employers for their employees.
+--- [3] Company: ZX Bank | Document: health insurance | Section: Health Insurance > Benefits
+- Financial Protection: Shields against expensive medical treatments.
+- Access to Quality Healthcare: Facilitates timely and quality healthcare services.
+- Tax Benefits: Premiums paid are eligible for tax deductions (e.g., under Section 80D in India).
+- Peace of Mind: Reduces the stress of unexpected medical emergencies.
+--- [4] Company: ZX Bank | Document: health insurance | Section: Health Insurance > How to Choose a Health Insurance Plan
+1. Assess Your Needs: Consider age, family size, health conditions.
+2. Compare Plans: Look for coverage, exclusions, claim process, and premium.
+3. Check Network Hospitals: Wide network ensures better access.
+4. Understand Exclusions: Know what isn’t covered.
+5. Look for Add-ons: Customize the policy for better protection.
+6. Review Claim Settlement Ratio: Indicates reliability of insurer.
+--- [5] Company: ZX Bank | Document: health insurance | Section: Health Insurance > Key Features
+- Coverage for Medical Expenses: Includes hospitalization, surgeries, outpatient care, prescription drugs, diagnostics, and preventive services.
+- Cashless Treatment: Many insurers offer cashless claim settlement at network hospitals, eliminating upfront payments by the policyholder.
+- Pre- and Post-Hospitalization: Expenses incurred before and after hospitalization are often covered.
+- Family Floater Plans: A single policy that covers the entire family under one sum insured.
+- Optional Add-ons: Critical illness cover, maternity benefits, accidental benefits, and top-ups for enhanced protection.
+
+======================================================================
+QUESTION q0064: Is there a ZX Bank ATM in Jessore?
+EXPECTED PASSAGES:
+  [P1] (file: Bangladesh ATM Locations.md) Yes, there is a ZX Bank ATM located at 13 Monihar More, Jessore-7400.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: ZX Bank | Document: bangladesh atm locations | Section: ZX Bank – Bangladesh ATM Locations
+ZX Bank provides convenient banking access across Bangladesh through its growing ATM network. Below is a list of our ATM locations and addresses:
+- No.: 1 | City: Dhaka | Address: Plot 12, Gulshan Avenue, Gulshan-2, Dhaka-1212
+- No.: 2 | City: Dhaka | Address: 101 Motijheel Commercial Area, Dhaka-1000
+- No.: 3 | City: Chattogram | Address: 33 Agrabad C/A, Chattogram-4100
+- No.: 4 | City: Sylhet | Address: 15 Zindabazar, Sylhet-3100
+- No.: 5 | City: Khulna | Address: 55 Upper Jessore Road, Khulna-9100
+- No.: 6 | City: Rajshahi | Address: 8 Boalia, Rajshahi-6000
+- No.: 7 | City: Barisal | Address: 21 Sadar Road, Barisal-8200
+- No.: 8 | City: Rangpur | Address: 40 Station Road, Rangpur-5400
+- No.: 9 | City: Mymensingh | Address: 73 Kachijhuli, Mymensingh-2200
+- No.: 10 | City: Cumilla | Address: 92 Kandirpar, Cumilla-3500
+- No.: 11 | City: Narayanganj | Address: 7 Tanbazar, Narayanganj-1400
+- No.: 12 | City: Gazipur | Address: 65 Joydebpur, Gazipur-1700
+- No.: 13 | City: Bogura | Address: 20 Sherpur Road, Bogura-5800
+- No.: 14 | City: Jessore | Address: 13 Monihar More, Jessore-7400
+- No.: 15 | City: Savar | Address: 44 Thana Road, Savar, Dhaka-1340
+- No.: 16 | City: Sirajganj | Address: 77 Station Road, Sirajganj-6700
+- No.: 17 | City: Tangail | Address: 11 Pouroshova Road, Tangail-1900
+- No.: 18 | City: Pabna | Address: 29 Hazi Ahmed Road, Pabna-6600
+Need Help? Locate your nearest ATM with the ZX Bank Asia App or visit www.zxbank.asia (http://www.zxbank.asia)
+--- [2] Company: ZX Bank | Document: atms at railway stations and airports | Section: ZX Bank ATM Locations at Major Railway Stations and Airports > 20. Coimbatore, Tamil Nadu
+- Railway Stations:
+  - Coimbatore Junction (CBE)
+- Airports:
+  - Coimbatore International Airport
+All ZX Bank ATMs at these locations support: Cash Withdrawal, Balance Enquiry, Mini Statements, Fund Transfer (card-to-card), Fast Pay, and Recharge Services. Many ATMs have 24x7 security and multi-language interface.
+--- [3] Company: ZX Bank | Document: atm locations at major shopping malls | Section: ZX Bank ATM Locations at Major Shopping Malls > Coimbatore – Tamil Nadu
+- Brookefields Mall
+  - Address: 67–71, Krishnaswamy Road, RS Puram, Coimbatore, Tamil Nadu 641001
+- Prozone Mall
+  - Address: Sathy Rd, Saravanampatty, Coimbatore, Tamil Nadu 641035
+Note: Availability of ZX Bank ATMs subject to change. Please check on the ZX Bank Asia mobile app or www.zxbank.asia (https://www.zxbank.asia) for the latest locations.
+--- [4] Company: ZX Bank | Document: atm locations in sri lanka | Section: ZX Bank – ATM Locations in Sri Lanka > Matara
+- ZX Bank – Matara City ATM
+  - Address: 34 Beach Road, Matara
+--- [5] Company: ZX Bank | Document: atm locations in sri lanka | Section: ZX Bank – ATM Locations in Sri Lanka > Trincomalee
+- ZX Bank – Market Road ATM
+  - Address: 17 Market Road, Trincomalee
+Note: Many more ATMs are available in cities and rural towns across Sri Lanka. For the latest and exact location, please visit ZX Bank’s ATM Locator (https://www.zxbank.asia/atm-locator) or use the “ATM Finder” in the ZX Bank Asia Mobile App.
+
+======================================================================
+QUESTION q0067: Does ZX Bank have an ATM at AIIMS in Delhi?
+EXPECTED PASSAGES:
+  [P1] (file: ATM Locations at Major Hospitals.md) Delhi, National Capital Territory
+- **All India Institute of Medical Sciences (AIIMS)** 
+ Sri Aurobindo Marg, Ansari Nagar, New Delhi, Delhi 110029
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: ZX Bank | Document: atm locations at major petrol pumps | Section: ZX Bank ATM Locations at Major Petrol Pumps (By City)
+Find the nearest ZX Bank ATM at major petrol pumps across India’s largest cities.
+--- [2] Company: ZX Bank | Document: atm locations at major hospitals | Section: ZX Bank ATM Locations at Major Hospitals
+Below is a list of ZX Bank ATMs located at major hospitals across key cities in India. (Addresses are provided as realistic examples and may be used as placeholders.)
+--- [3] Company: ZX Bank | Document: atms at railway stations and airports | Section: ZX Bank ATM Locations at Major Railway Stations and Airports
+ZX Bank Ltd. provides 24x7 ATM access at the busiest travel hubs across India for your convenience. Here’s a list of our ATM presence at leading railway stations and airports in top cities:
+--- [4] Company: ZX Bank | Document: bangladesh atm locations | Section: ZX Bank – Bangladesh ATM Locations
+ZX Bank provides convenient banking access across Bangladesh through its growing ATM network. Below is a list of our ATM locations and addresses:
+- No.: 1 | City: Dhaka | Address: Plot 12, Gulshan Avenue, Gulshan-2, Dhaka-1212
+- No.: 2 | City: Dhaka | Address: 101 Motijheel Commercial Area, Dhaka-1000
+- No.: 3 | City: Chattogram | Address: 33 Agrabad C/A, Chattogram-4100
+- No.: 4 | City: Sylhet | Address: 15 Zindabazar, Sylhet-3100
+- No.: 5 | City: Khulna | Address: 55 Upper Jessore Road, Khulna-9100
+- No.: 6 | City: Rajshahi | Address: 8 Boalia, Rajshahi-6000
+- No.: 7 | City: Barisal | Address: 21 Sadar Road, Barisal-8200
+- No.: 8 | City: Rangpur | Address: 40 Station Road, Rangpur-5400
+- No.: 9 | City: Mymensingh | Address: 73 Kachijhuli, Mymensingh-2200
+- No.: 10 | City: Cumilla | Address: 92 Kandirpar, Cumilla-3500
+- No.: 11 | City: Narayanganj | Address: 7 Tanbazar, Narayanganj-1400
+- No.: 12 | City: Gazipur | Address: 65 Joydebpur, Gazipur-1700
+- No.: 13 | City: Bogura | Address: 20 Sherpur Road, Bogura-5800
+- No.: 14 | City: Jessore | Address: 13 Monihar More, Jessore-7400
+- No.: 15 | City: Savar | Address: 44 Thana Road, Savar, Dhaka-1340
+- No.: 16 | City: Sirajganj | Address: 77 Station Road, Sirajganj-6700
+- No.: 17 | City: Tangail | Address: 11 Pouroshova Road, Tangail-1900
+- No.: 18 | City: Pabna | Address: 29 Hazi Ahmed Road, Pabna-6600
+Need Help? Locate your nearest ATM with the ZX Bank Asia App or visit www.zxbank.asia (http://www.zxbank.asia)
+--- [5] Company: ZX Bank | Document: nepal atm locations | Section: ZX Bank: Nepal ATM Locations > Additional Locations
+ZX Bank ATMs are also operational at several shopping malls, airports, hospitals, and university campuses across Nepal. For the most updated list or to find the nearest ATM, use the ZX Bank Asia Mobile App (https://www.zxbank.asia/mobile-app).
+
+======================================================================
+QUESTION q0071: How does family floater health insurance differ from individual health insurance?
+EXPECTED PASSAGES:
+  [P1] (file: Health Insurance.md) Individual Health Insurance covers a single person, whereas Family Floater Health Insurance covers the entire family under one policy. This allows multiple family members to share the sum insured.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: ZX Bank | Document: health insurance | Section: Health Insurance > Types of Health Insurance
+- Individual Health Insurance: Covers a single person.
+- Family Floater Health Insurance: Covers the entire family under one policy.
+- Senior Citizen Health Insurance: Customized for individuals above a certain age (typically 60+).
+- Critical Illness Insurance: Lump sum payout on diagnosis of specific illnesses like cancer, heart attack, etc.
+- Group Health Insurance: Provided by employers for their employees.
+--- [2] Company: ZX Bank | Document: health insurance | Section: Health Insurance > Key Features
+- Coverage for Medical Expenses: Includes hospitalization, surgeries, outpatient care, prescription drugs, diagnostics, and preventive services.
+- Cashless Treatment: Many insurers offer cashless claim settlement at network hospitals, eliminating upfront payments by the policyholder.
+- Pre- and Post-Hospitalization: Expenses incurred before and after hospitalization are often covered.
+- Family Floater Plans: A single policy that covers the entire family under one sum insured.
+- Optional Add-ons: Critical illness cover, maternity benefits, accidental benefits, and top-ups for enhanced protection.
+--- [3] Company: ZX Bank | Document: health insurance | Section: Health Insurance
+Health insurance is a type of insurance coverage that pays for medical and surgical expenses incurred by the insured. It is designed to protect individuals and families from high healthcare costs and offer access to quality medical services.
+--- [4] Company: ZX Bank | Document: health insurance | Section: Health Insurance > Benefits
+- Financial Protection: Shields against expensive medical treatments.
+- Access to Quality Healthcare: Facilitates timely and quality healthcare services.
+- Tax Benefits: Premiums paid are eligible for tax deductions (e.g., under Section 80D in India).
+- Peace of Mind: Reduces the stress of unexpected medical emergencies.
+--- [5] Company: ZX Bank | Document: health insurance | Section: Health Insurance > How to Choose a Health Insurance Plan
+1. Assess Your Needs: Consider age, family size, health conditions.
+2. Compare Plans: Look for coverage, exclusions, claim process, and premium.
+3. Check Network Hospitals: Wide network ensures better access.
+4. Understand Exclusions: Know what isn’t covered.
+5. Look for Add-ons: Customize the policy for better protection.
+6. Review Claim Settlement Ratio: Indicates reliability of insurer.
+
+======================================================================
+QUESTION q0076: How does the number of beach ATMs in Chennai compare to Visakhapatnam?
+EXPECTED PASSAGES:
+  [P1] (file: Beach Road ATMs List (Major Indian Cities).md) Chennai has ATMs at Marina Beach, Elliot's Beach, Thiruvanmiyur Beach, Neelankarai Beach, Palavakkam Beach, Santhome Beach, and Kovalam Beach.
+  [P2] (file: Beach Road ATMs List (Major Indian Cities).md) Visakhapatnam has ATMs at RK Beach, Rushikonda Beach, Lawsons Bay Colony, Tenneti Park Beach, Yarada Beach, Sagar Nagar Beach, and Bheemili Beach.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: ZX Bank | Document: beach road atms list (major indian cities) | Section: ZX Bank – Beach Road ATMs List (Major Indian Cities) > Visakhapatnam – Andhra Pradesh
+1. ZX Bank ATM – RK Beach
+  - Beach Road, near RK Beach, Visakhapatnam, Andhra Pradesh 530017
+2. ZX Bank ATM – Rushikonda Beach
+  - Rushikonda Beach Road, Visakhapatnam, Andhra Pradesh 531163
+3. ZX Bank ATM – Lawsons Bay Colony
+  - Beach Road, Lawsons Bay Colony, Visakhapatnam, Andhra Pradesh 530017
+4. ZX Bank ATM – Tenneti Park Beach
+  - Tenneti Park Beach, Beach Road, Visakhapatnam, Andhra Pradesh 530017
+5. ZX Bank ATM – Yarada Beach
+  - Yarada Beach Road, Gajuwaka, Visakhapatnam, Andhra Pradesh 530005
+6. ZX Bank ATM – Sagar Nagar Beach
+  - Beach Road, Sagar Nagar, Visakhapatnam, Andhra Pradesh 530045
+7. ZX Bank ATM – Bheemili Beach
+  - Beach Road, Bheemili, Visakhapatnam, Andhra Pradesh 531163
+--- [2] Company: ZX Bank | Document: beach road atms list (major indian cities) | Section: ZX Bank – Beach Road ATMs List (Major Indian Cities) > Chennai – Tamil Nadu
+1. ZX Bank ATM – Marina Beach (Near Gandhi Statue)
+  - Kamarajar Salai, Triplicane, Chennai, Tamil Nadu 600005
+2. ZX Bank ATM – Elliot’s Beach (Besant Nagar)
+  - Elliot’s Promenade, Besant Nagar, Chennai, Tamil Nadu 600090
+3. ZX Bank ATM – Thiruvanmiyur Beach
+  - Thiruvanmiyur Beach Road, Thiruvanmiyur, Chennai, Tamil Nadu 600041
+4. ZX Bank ATM – Neelankarai Beach
+  - East Coast Road, Neelankarai, Chennai, Tamil Nadu 600115
+5. ZX Bank ATM – Palavakkam Beach
+  - SH 49, Palavakkam Beach Road, Chennai, Tamil Nadu 600041
+6. ZX Bank ATM – Santhome Beach
+  - Santhome High Road, Santhome, Chennai, Tamil Nadu 600004
+7. ZX Bank ATM – Kovalam Beach (Chennai Suburb)
+  - Kovalam Beach Road, Kovalam, Chennai, Tamil Nadu 603112
+--- [3] Company: ZX Bank | Document: zx bank atm network at major parks - india | Section: ZX Bank ATM Network at Major Parks – India > Visakhapatnam – Andhra Pradesh
+1. Kailasagiri Park ATM
+  - Address: Main Entry, Kailasagiri Road, Visakhapatnam, 530043
+2. VUDA City Central Park ATM
+  - Address: Dwaraka Nagar, Visakhapatnam, 530016
+3. Indira Gandhi Zoological Park ATM
+  - Address: Near Main Gate, Kambalakonda, Visakhapatnam, 530041
+4. Tenneti Park ATM
+  - Address: Beach Road Entry, Jodugullapalem, Visakhapatnam, 530017
+5. Matsyadarshini Aquarium Park ATM
+  - Address: RK Beach Road, Visakhapatnam, 530003
+6. Bheemili Beach Park ATM
+  - Address: Main Gate, Bheemunipatnam, Visakhapatnam, 531163
+--- [4] Company: ZX Bank | Document: zx bank atm network at major parks - india | Section: ZX Bank ATM Network at Major Parks – India > Chennai – Tamil Nadu
+1. Semmozhi Poonga ATM
+  - Address: Cathedral Road Entrance, Teynampet, Chennai, 600086
+2. Guindy National Park ATM
+  - Address: Near Main Gate, Rangeguindy, Chennai, 600022
+3. Anna Nagar Tower Park ATM
+  - Address: Park Entry, 2nd Ave, Anna Nagar, Chennai, 600040
+4. Natesan Park ATM
+  - Address: North Boag Road, T. Nagar, Chennai, 600017
+5. Tholkappia Poonga (Adyar Eco Park) ATM
+  - Address: Greenways Road Entry, Raja Annamalai Puram, Chennai, 600028
+6. Chetpet EcoPark ATM
+  - Address: Main Entry, Chetpet, Chennai, 600031
+--- [5] Company: ZX Bank | Document: beach road atms list (major indian cities) | Section: ZX Bank – Beach Road ATMs List (Major Indian Cities) > Kolkata – West Bengal
+1. ZX Bank ATM – Digha Beach (nearest major beach to Kolkata; Digha is a few hours from Kolkata)
+  - Marine Aquarium Road, New Digha, Purba Medinipur, West Bengal 721428
+2. ZX Bank ATM – Mandarmani Beach
+  - Mandarmani Beach Road, Mandarmani, Purba Medinipur, West Bengal 721455
+3. ZX Bank ATM – Tajpur Beach
+  - Tajpur Beach Road, Purba Medinipur, West Bengal 721423
+4. ZX Bank ATM – Shankarpur Beach
+  - Shankarpur Beach Road, Purba Medinipur, West Bengal 721441
+5. ZX Bank ATM – Bakkhali Beach
+  - Bakkhali Beach Road, South 24 Pgs, West Bengal 743357
+6. ZX Bank ATM – Henry’s Island Beach
+  - Henry Island Beach Road, Bakkhali, South 24 Pgs, West Bengal 743357
+7. ZX Bank ATM – Sagardwip Beach
+  - Sagar Island Beach Road, South 24 Pgs, West Bengal 743373
+
+======================================================================
+QUESTION q0073: How can I choose the right health insurance plan?
+EXPECTED PASSAGES:
+  [P1] (file: Health Insurance.md) To choose the right health insurance plan, assess your needs by considering age, family size, and health conditions. Compare plans based on coverage, exclusions, claim process, and premium. Check the network of hospitals, understand exclusions, look for add-ons, and review the claim settlement ratio to ensure you select the best plan.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: ZX Bank | Document: health insurance | Section: Health Insurance > How to Choose a Health Insurance Plan
+1. Assess Your Needs: Consider age, family size, health conditions.
+2. Compare Plans: Look for coverage, exclusions, claim process, and premium.
+3. Check Network Hospitals: Wide network ensures better access.
+4. Understand Exclusions: Know what isn’t covered.
+5. Look for Add-ons: Customize the policy for better protection.
+6. Review Claim Settlement Ratio: Indicates reliability of insurer.
+--- [2] Company: ZX Bank | Document: health insurance | Section: Health Insurance
+Health insurance is a type of insurance coverage that pays for medical and surgical expenses incurred by the insured. It is designed to protect individuals and families from high healthcare costs and offer access to quality medical services.
+--- [3] Company: ZX Bank | Document: health insurance | Section: Health Insurance > Types of Health Insurance
+- Individual Health Insurance: Covers a single person.
+- Family Floater Health Insurance: Covers the entire family under one policy.
+- Senior Citizen Health Insurance: Customized for individuals above a certain age (typically 60+).
+- Critical Illness Insurance: Lump sum payout on diagnosis of specific illnesses like cancer, heart attack, etc.
+- Group Health Insurance: Provided by employers for their employees.
+--- [4] Company: ZX Bank | Document: health insurance | Section: Health Insurance > Key Features
+- Coverage for Medical Expenses: Includes hospitalization, surgeries, outpatient care, prescription drugs, diagnostics, and preventive services.
+- Cashless Treatment: Many insurers offer cashless claim settlement at network hospitals, eliminating upfront payments by the policyholder.
+- Pre- and Post-Hospitalization: Expenses incurred before and after hospitalization are often covered.
+- Family Floater Plans: A single policy that covers the entire family under one sum insured.
+- Optional Add-ons: Critical illness cover, maternity benefits, accidental benefits, and top-ups for enhanced protection.
+--- [5] Company: ZX Bank | Document: health insurance | Section: Health Insurance > Benefits
+- Financial Protection: Shields against expensive medical treatments.
+- Access to Quality Healthcare: Facilitates timely and quality healthcare services.
+- Tax Benefits: Premiums paid are eligible for tax deductions (e.g., under Section 80D in India).
+- Peace of Mind: Reduces the stress of unexpected medical emergencies.
+
+======================================================================
+QUESTION q0079: Why is Digha Beach included in the Kolkata list of ATMs?
+EXPECTED PASSAGES:
+  [P1] (file: Beach Road ATMs List (Major Indian Cities).md) Digha Beach is included as it is the nearest major beach to Kolkata, despite being a few hours away, making it a significant location for beach-goers from Kolkata.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: ZX Bank | Document: beach road atms list (major indian cities) | Section: ZX Bank – Beach Road ATMs List (Major Indian Cities) > Kolkata – West Bengal
+1. ZX Bank ATM – Digha Beach (nearest major beach to Kolkata; Digha is a few hours from Kolkata)
+  - Marine Aquarium Road, New Digha, Purba Medinipur, West Bengal 721428
+2. ZX Bank ATM – Mandarmani Beach
+  - Mandarmani Beach Road, Mandarmani, Purba Medinipur, West Bengal 721455
+3. ZX Bank ATM – Tajpur Beach
+  - Tajpur Beach Road, Purba Medinipur, West Bengal 721423
+4. ZX Bank ATM – Shankarpur Beach
+  - Shankarpur Beach Road, Purba Medinipur, West Bengal 721441
+5. ZX Bank ATM – Bakkhali Beach
+  - Bakkhali Beach Road, South 24 Pgs, West Bengal 743357
+6. ZX Bank ATM – Henry’s Island Beach
+  - Henry Island Beach Road, Bakkhali, South 24 Pgs, West Bengal 743357
+7. ZX Bank ATM – Sagardwip Beach
+  - Sagar Island Beach Road, South 24 Pgs, West Bengal 743373
+--- [2] Company: ZX Bank | Document: zx bank atm network at major parks - india | Section: ZX Bank ATM Network at Major Parks – India > Kolkata – West Bengal
+1. Maidan ATM
+  - Address: Near Victoria Memorial Gate, Maidan, Kolkata, 700071
+2. Eco Park ATM
+  - Address: Gate 1, Action Area II, New Town, Kolkata, 700156
+3. Rabindra Sarobar Park ATM
+  - Address: Southern Avenue Gate, Lake Gardens, Kolkata, 700029
+4. Millennium Park ATM
+  - Address: Main Entry, Strand Road, Kolkata, 700001
+5. Deshapriya Park ATM
+  - Address: Southern Entry, Ballygunge, Kolkata, 700026
+6. Hedge Park ATM
+  - Address: Saltlake Central Park, Sector I, Kolkata, 700064
+--- [3] Company: ZX Bank | Document: zx bank atms at major bus stands (india) | Section: ZX Bank ATMs at Major Bus Stands (India) > Kolkata – West Bengal
+1. Esplanade Bus Stand ATM
+  - Address: Esplanade Bus Terminus, Kolkata, 700013
+2. Karunamoyee Bus Stand ATM
+  - Address: Karunamoyee Bus Stand, Salt Lake, Kolkata, 700064
+3. Howrah Bus Terminal ATM
+  - Address: Howrah Station Bus Complex, Howrah, Kolkata, 711101
+4. Garia Bus Stand ATM
+  - Address: Garia Bus Stand, Garia Main Road, Kolkata, 700084
+5. Dumdum Nagerbazar Bus Stand ATM
+  - Address: Nagerbazar, Dumdum, Kolkata, 700028
+6. Sealdah Bus Stand ATM
+  - Address: Sealdah South, Bepin Behari Ganguly St, Kolkata, 700014
+--- [4] Company: ZX Bank | Document: beach road atms list (major indian cities) | Section: ZX Bank – Beach Road ATMs List (Major Indian Cities)
+Below is a list of ZX Bank ATM locations situated at or near Beach Roads in selected Indian cities. Cities without a prominent beach or beach road have been skipped, as requested.
+Each qualifying city includes at least 7 ATM locations, with addresses for clarity.
+--- [5] Company: ZX Bank | Document: beach road atms list (major indian cities) | Section: ZX Bank – Beach Road ATMs List (Major Indian Cities) > Chennai – Tamil Nadu
+1. ZX Bank ATM – Marina Beach (Near Gandhi Statue)
+  - Kamarajar Salai, Triplicane, Chennai, Tamil Nadu 600005
+2. ZX Bank ATM – Elliot’s Beach (Besant Nagar)
+  - Elliot’s Promenade, Besant Nagar, Chennai, Tamil Nadu 600090
+3. ZX Bank ATM – Thiruvanmiyur Beach
+  - Thiruvanmiyur Beach Road, Thiruvanmiyur, Chennai, Tamil Nadu 600041
+4. ZX Bank ATM – Neelankarai Beach
+  - East Coast Road, Neelankarai, Chennai, Tamil Nadu 600115
+5. ZX Bank ATM – Palavakkam Beach
+  - SH 49, Palavakkam Beach Road, Chennai, Tamil Nadu 600041
+6. ZX Bank ATM – Santhome Beach
+  - Santhome High Road, Santhome, Chennai, Tamil Nadu 600004
+7. ZX Bank ATM – Kovalam Beach (Chennai Suburb)
+  - Kovalam Beach Road, Kovalam, Chennai, Tamil Nadu 603112
