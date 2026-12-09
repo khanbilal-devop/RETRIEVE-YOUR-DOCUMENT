@@ -293,7 +293,7 @@ three are small. Scripts, prompts and a size-versus-quality chart are in `experi
 
 ## Known gaps and ideas
 
-- The scoring script for the 7-model results (round 6) is not in the repo yet. The labels are (`experiments/answering/judge_answers/round6/`), and `score_answers.py`, `extra_analysis.py` and `winners_by_category.py` cover rounds 1 to 5 (the first four models). Those two analysis scripts also contain an absolute path to the author's machine in `JUDGE` and `ANSWERS`; change it before running.
+- `experiments/answering/judge_answers/score_seven_models.py` scores all 7 models on all 1,071 questions from the labels of rounds 1 to 6 (output: `seven_models_output.txt`, `seven_models.json`). `score_answers.py`, `extra_analysis.py` and `winners_by_category.py` cover rounds 1 to 5 (the first four models only), and the last two contain an absolute path to the author's machine in `JUDGE` and `ANSWERS`; change it before running.
 - `parsing/src/runner.py` and `chunking/src/runner.py` have a `SAMPLE_FILES` switch for trials. It is `None`, which means "everything"; leave it that way.
 - HTML and PPTX documents of the benchmark are not parsed. Adding them means a parser, chunking rules, enrichment, embedding and a rerun of the grid.
 - Not built from the original proposal: a classify/reasoning layer that searches step by step, and an app that wraps the layers.

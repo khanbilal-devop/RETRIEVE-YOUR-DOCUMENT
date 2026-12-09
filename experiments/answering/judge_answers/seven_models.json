@@ -1,0 +1,2311 @@
+{
+ "judge_checks": {
+  "repeats_same": [
+   1533,
+   1652
+  ],
+  "anchors_correct_kept": [
+   1341,
+   1375
+  ],
+  "anchors_other_kept": [
+   587,
+   722
+  ]
+ },
+ "overall": {
+  "Qwen3-32B": {
+   "score": 77.8,
+   "low": 76.1,
+   "high": 79.4
+  },
+  "Qwen3-32B-FP8": {
+   "score": 78.0,
+   "low": 76.4,
+   "high": 79.6
+  },
+  "Qwen3-30B-A3B": {
+   "score": 78.0,
+   "low": 76.5,
+   "high": 79.6
+  },
+  "Qwen3-8B": {
+   "score": 77.9,
+   "low": 76.3,
+   "high": 79.5
+  },
+  "Mistral 24B": {
+   "score": 75.8,
+   "low": 74.1,
+   "high": 77.5
+  },
+  "Qwen2.5-32B": {
+   "score": 72.8,
+   "low": 71.0,
+   "high": 74.5
+  },
+  "Qwen2.5-7B": {
+   "score": 69.8,
+   "low": 67.9,
+   "high": 71.6
+  }
+ },
+ "head_to_head": [
+  {
+   "a": "Qwen3-32B-FP8",
+   "b": "Qwen3-32B",
+   "what": "8-bit weights vs full precision",
+   "gap": 0.3,
+   "low": -0.1,
+   "high": 0.6,
+   "by_chunks": {
+    "plain": [
+     0.2,
+     -0.4,
+     0.7
+    ],
+    "with path": [
+     0.4,
+     -0.1,
+     0.9
+    ],
+    "enriched": [
+     0.3,
+     -0.2,
+     0.8
+    ]
+   }
+  },
+  {
+   "a": "Qwen3-8B",
+   "b": "Qwen2.5-7B",
+   "what": "new vs old generation, small",
+   "gap": 8.2,
+   "low": 7.1,
+   "high": 9.3,
+   "by_chunks": {
+    "plain": [
+     8.2,
+     6.8,
+     9.6
+    ],
+    "with path": [
+     8.1,
+     6.7,
+     9.6
+    ],
+    "enriched": [
+     8.1,
+     6.7,
+     9.7
+    ]
+   }
+  },
+  {
+   "a": "Qwen3-32B",
+   "b": "Qwen2.5-32B",
+   "what": "new vs old generation, large",
+   "gap": 5.0,
+   "low": 4.1,
+   "high": 5.9,
+   "by_chunks": {
+    "plain": [
+     6.2,
+     5.0,
+     7.4
+    ],
+    "with path": [
+     4.5,
+     3.4,
+     5.7
+    ],
+    "enriched": [
+     4.2,
+     3.1,
+     5.3
+    ]
+   }
+  },
+  {
+   "a": "Qwen3-30B-A3B",
+   "b": "Qwen3-32B",
+   "what": "mixture of experts vs dense",
+   "gap": 0.3,
+   "low": -0.5,
+   "high": 1.0,
+   "by_chunks": {
+    "plain": [
+     0.5,
+     -0.5,
+     1.6
+    ],
+    "with path": [
+     0.2,
+     -0.7,
+     1.2
+    ],
+    "enriched": [
+     0.1,
+     -0.8,
+     1.0
+    ]
+   }
+  },
+  {
+   "a": "Qwen3-8B",
+   "b": "Qwen3-32B",
+   "what": "8B vs 32B, same family",
+   "gap": 0.2,
+   "low": -0.5,
+   "high": 0.9,
+   "by_chunks": {
+    "plain": [
+     1.1,
+     0.0,
+     2.1
+    ],
+    "with path": [
+     0.2,
+     -0.7,
+     1.1
+    ],
+    "enriched": [
+     -0.8,
+     -1.7,
+     0.2
+    ]
+   }
+  },
+  {
+   "a": "Qwen3-8B",
+   "b": "Qwen3-30B-A3B",
+   "what": "dense 8B vs MoE",
+   "gap": -0.1,
+   "low": -0.8,
+   "high": 0.5,
+   "by_chunks": {
+    "plain": [
+     0.5,
+     -0.4,
+     1.5
+    ],
+    "with path": [
+     -0.0,
+     -0.9,
+     0.8
+    ],
+    "enriched": [
+     -0.9,
+     -1.7,
+     -0.1
+    ]
+   }
+  },
+  {
+   "a": "Qwen3-30B-A3B",
+   "b": "Mistral 24B",
+   "what": "MoE vs Mistral",
+   "gap": 2.2,
+   "low": 1.3,
+   "high": 3.1,
+   "by_chunks": {
+    "plain": [
+     2.8,
+     1.7,
+     4.0
+    ],
+    "with path": [
+     1.8,
+     0.7,
+     3.0
+    ],
+    "enriched": [
+     2.0,
+     0.9,
+     3.1
+    ]
+   }
+  },
+  {
+   "a": "Qwen3-8B",
+   "b": "Mistral 24B",
+   "what": "8B vs Mistral 24B",
+   "gap": 2.1,
+   "low": 1.2,
+   "high": 3.0,
+   "by_chunks": {
+    "plain": [
+     3.3,
+     2.2,
+     4.5
+    ],
+    "with path": [
+     1.8,
+     0.7,
+     3.0
+    ],
+    "enriched": [
+     1.1,
+     -0.0,
+     2.3
+    ]
+   }
+  },
+  {
+   "a": "Qwen3-8B",
+   "b": "Qwen2.5-32B",
+   "what": "8B vs older 32B",
+   "gap": 5.1,
+   "low": 4.0,
+   "high": 6.3,
+   "by_chunks": {
+    "plain": [
+     7.3,
+     5.9,
+     8.7
+    ],
+    "with path": [
+     4.7,
+     3.4,
+     6.1
+    ],
+    "enriched": [
+     3.4,
+     2.1,
+     4.8
+    ]
+   }
+  }
+ ],
+ "model_x_chunks": {
+  "Qwen3-32B": {
+   "plain": 60.5,
+   "with path": 86.1,
+   "enriched": 86.7
+  },
+  "Qwen3-32B-FP8": {
+   "plain": 60.6,
+   "with path": 86.5,
+   "enriched": 87.0
+  },
+  "Qwen3-30B-A3B": {
+   "plain": 61.0,
+   "with path": 86.3,
+   "enriched": 86.8
+  },
+  "Qwen3-8B": {
+   "plain": 61.5,
+   "with path": 86.3,
+   "enriched": 85.9
+  },
+  "Mistral 24B": {
+   "plain": 58.2,
+   "with path": 84.5,
+   "enriched": 84.8
+  },
+  "Qwen2.5-32B": {
+   "plain": 54.2,
+   "with path": 81.5,
+   "enriched": 82.6
+  },
+  "Qwen2.5-7B": {
+   "plain": 53.3,
+   "with path": 78.2,
+   "enriched": 77.8
+  }
+ },
+ "model_x_format": {
+  "Qwen3-32B": {
+   "md": 78.5,
+   "docx": 78.8,
+   "pdf_pymupdf": 76.0,
+   "pdf_docling": 77.7
+  },
+  "Qwen3-32B-FP8": {
+   "md": 78.8,
+   "docx": 79.2,
+   "pdf_pymupdf": 76.3,
+   "pdf_docling": 77.9
+  },
+  "Qwen3-30B-A3B": {
+   "md": 79.0,
+   "docx": 79.6,
+   "pdf_pymupdf": 75.8,
+   "pdf_docling": 77.7
+  },
+  "Qwen3-8B": {
+   "md": 78.8,
+   "docx": 79.3,
+   "pdf_pymupdf": 76.0,
+   "pdf_docling": 77.5
+  },
+  "Mistral 24B": {
+   "md": 76.8,
+   "docx": 77.2,
+   "pdf_pymupdf": 73.8,
+   "pdf_docling": 75.6
+  },
+  "Qwen2.5-32B": {
+   "md": 74.0,
+   "docx": 74.5,
+   "pdf_pymupdf": 69.7,
+   "pdf_docling": 73.0
+  },
+  "Qwen2.5-7B": {
+   "md": 70.8,
+   "docx": 71.3,
+   "pdf_pymupdf": 67.4,
+   "pdf_docling": 69.6
+  }
+ },
+ "spreads": {
+  "model": 8.3,
+  "chunk_type": 26.0,
+  "format": 3.6
+ },
+ "winners": {
+  "overall": [
+   {
+    "category": "all",
+    "n": 1071,
+    "scores": {
+     "Qwen3-32B": 77.8,
+     "Qwen3-32B-FP8": 78.0,
+     "Qwen3-30B-A3B": 78.0,
+     "Qwen3-8B": 77.9,
+     "Mistral 24B": 75.8,
+     "Qwen2.5-32B": 72.8,
+     "Qwen2.5-7B": 69.8
+    },
+    "winner": "Qwen3-32B-FP8",
+    "runner_up": "Qwen3-30B-A3B",
+    "gap": 0.0,
+    "low": -0.6,
+    "high": 0.6,
+    "clear": false
+   }
+  ],
+  "by chunk type": [
+   {
+    "category": "plain",
+    "n": 1071,
+    "scores": {
+     "Qwen3-32B": 60.5,
+     "Qwen3-32B-FP8": 60.6,
+     "Qwen3-30B-A3B": 61.0,
+     "Qwen3-8B": 61.5,
+     "Mistral 24B": 58.2,
+     "Qwen2.5-32B": 54.2,
+     "Qwen2.5-7B": 53.3
+    },
+    "winner": "Qwen3-8B",
+    "runner_up": "Qwen3-30B-A3B",
+    "gap": 0.5,
+    "low": -0.4,
+    "high": 1.5,
+    "clear": false
+   },
+   {
+    "category": "with path",
+    "n": 1071,
+    "scores": {
+     "Qwen3-32B": 86.1,
+     "Qwen3-32B-FP8": 86.5,
+     "Qwen3-30B-A3B": 86.3,
+     "Qwen3-8B": 86.3,
+     "Mistral 24B": 84.5,
+     "Qwen2.5-32B": 81.5,
+     "Qwen2.5-7B": 78.2
+    },
+    "winner": "Qwen3-32B-FP8",
+    "runner_up": "Qwen3-30B-A3B",
+    "gap": 0.2,
+    "low": -0.7,
+    "high": 1.0,
+    "clear": false
+   },
+   {
+    "category": "enriched",
+    "n": 1071,
+    "scores": {
+     "Qwen3-32B": 86.7,
+     "Qwen3-32B-FP8": 87.0,
+     "Qwen3-30B-A3B": 86.8,
+     "Qwen3-8B": 85.9,
+     "Mistral 24B": 84.8,
+     "Qwen2.5-32B": 82.6,
+     "Qwen2.5-7B": 77.8
+    },
+    "winner": "Qwen3-32B-FP8",
+    "runner_up": "Qwen3-30B-A3B",
+    "gap": 0.2,
+    "low": -0.6,
+    "high": 1.0,
+    "clear": false
+   }
+  ],
+  "by format": [
+   {
+    "category": "md",
+    "n": 1071,
+    "scores": {
+     "Qwen3-32B": 78.5,
+     "Qwen3-32B-FP8": 78.8,
+     "Qwen3-30B-A3B": 79.0,
+     "Qwen3-8B": 78.8,
+     "Mistral 24B": 76.8,
+     "Qwen2.5-32B": 74.0,
+     "Qwen2.5-7B": 70.8
+    },
+    "winner": "Qwen3-30B-A3B",
+    "runner_up": "Qwen3-8B",
+    "gap": 0.2,
+    "low": -0.5,
+    "high": 0.9,
+    "clear": false
+   },
+   {
+    "category": "docx",
+    "n": 1071,
+    "scores": {
+     "Qwen3-32B": 78.8,
+     "Qwen3-32B-FP8": 79.2,
+     "Qwen3-30B-A3B": 79.6,
+     "Qwen3-8B": 79.3,
+     "Mistral 24B": 77.2,
+     "Qwen2.5-32B": 74.5,
+     "Qwen2.5-7B": 71.3
+    },
+    "winner": "Qwen3-30B-A3B",
+    "runner_up": "Qwen3-8B",
+    "gap": 0.3,
+    "low": -0.4,
+    "high": 1.0,
+    "clear": false
+   },
+   {
+    "category": "pdf_pymupdf",
+    "n": 1071,
+    "scores": {
+     "Qwen3-32B": 76.0,
+     "Qwen3-32B-FP8": 76.3,
+     "Qwen3-30B-A3B": 75.8,
+     "Qwen3-8B": 76.0,
+     "Mistral 24B": 73.8,
+     "Qwen2.5-32B": 69.7,
+     "Qwen2.5-7B": 67.4
+    },
+    "winner": "Qwen3-32B-FP8",
+    "runner_up": "Qwen3-32B",
+    "gap": 0.2,
+    "low": -0.2,
+    "high": 0.7,
+    "clear": false
+   },
+   {
+    "category": "pdf_docling",
+    "n": 1071,
+    "scores": {
+     "Qwen3-32B": 77.7,
+     "Qwen3-32B-FP8": 77.9,
+     "Qwen3-30B-A3B": 77.7,
+     "Qwen3-8B": 77.5,
+     "Mistral 24B": 75.6,
+     "Qwen2.5-32B": 73.0,
+     "Qwen2.5-7B": 69.6
+    },
+    "winner": "Qwen3-32B-FP8",
+    "runner_up": "Qwen3-32B",
+    "gap": 0.1,
+    "low": -0.4,
+    "high": 0.6,
+    "clear": false
+   }
+  ],
+  "by question type": [
+   {
+    "category": "Analytical",
+    "n": 158,
+    "scores": {
+     "Qwen3-32B": 84.0,
+     "Qwen3-32B-FP8": 84.2,
+     "Qwen3-30B-A3B": 84.8,
+     "Qwen3-8B": 86.5,
+     "Mistral 24B": 77.8,
+     "Qwen2.5-32B": 73.2,
+     "Qwen2.5-7B": 76.0
+    },
+    "winner": "Qwen3-8B",
+    "runner_up": "Qwen3-30B-A3B",
+    "gap": 1.7,
+    "low": 0.1,
+    "high": 3.3,
+    "clear": true
+   },
+   {
+    "category": "Boolean",
+    "n": 155,
+    "scores": {
+     "Qwen3-32B": 84.4,
+     "Qwen3-32B-FP8": 84.7,
+     "Qwen3-30B-A3B": 83.2,
+     "Qwen3-8B": 82.9,
+     "Mistral 24B": 84.1,
+     "Qwen2.5-32B": 81.6,
+     "Qwen2.5-7B": 76.5
+    },
+    "winner": "Qwen3-32B-FP8",
+    "runner_up": "Qwen3-32B",
+    "gap": 0.3,
+    "low": -0.2,
+    "high": 0.9,
+    "clear": false
+   },
+   {
+    "category": "Comparative",
+    "n": 185,
+    "scores": {
+     "Qwen3-32B": 70.1,
+     "Qwen3-32B-FP8": 70.7,
+     "Qwen3-30B-A3B": 69.5,
+     "Qwen3-8B": 69.6,
+     "Mistral 24B": 66.7,
+     "Qwen2.5-32B": 60.7,
+     "Qwen2.5-7B": 56.4
+    },
+    "winner": "Qwen3-32B-FP8",
+    "runner_up": "Qwen3-32B",
+    "gap": 0.6,
+    "low": -0.5,
+    "high": 1.8,
+    "clear": false
+   },
+   {
+    "category": "Descriptive",
+    "n": 190,
+    "scores": {
+     "Qwen3-32B": 73.5,
+     "Qwen3-32B-FP8": 73.5,
+     "Qwen3-30B-A3B": 72.8,
+     "Qwen3-8B": 72.7,
+     "Mistral 24B": 72.0,
+     "Qwen2.5-32B": 70.6,
+     "Qwen2.5-7B": 66.6
+    },
+    "winner": "Qwen3-32B",
+    "runner_up": "Qwen3-32B-FP8",
+    "gap": -0.0,
+    "low": -0.7,
+    "high": 0.7,
+    "clear": false
+   },
+   {
+    "category": "Open-Ended",
+    "n": 100,
+    "scores": {
+     "Qwen3-32B": 75.5,
+     "Qwen3-32B-FP8": 75.8,
+     "Qwen3-30B-A3B": 76.0,
+     "Qwen3-8B": 75.1,
+     "Mistral 24B": 75.0,
+     "Qwen2.5-32B": 74.3,
+     "Qwen2.5-7B": 69.9
+    },
+    "winner": "Qwen3-30B-A3B",
+    "runner_up": "Qwen3-32B-FP8",
+    "gap": 0.3,
+    "low": -0.7,
+    "high": 1.3,
+    "clear": false
+   },
+   {
+    "category": "Procedural",
+    "n": 248,
+    "scores": {
+     "Qwen3-32B": 82.2,
+     "Qwen3-32B-FP8": 82.5,
+     "Qwen3-30B-A3B": 83.8,
+     "Qwen3-8B": 83.5,
+     "Mistral 24B": 82.4,
+     "Qwen2.5-32B": 79.8,
+     "Qwen2.5-7B": 76.9
+    },
+    "winner": "Qwen3-30B-A3B",
+    "runner_up": "Qwen3-8B",
+    "gap": 0.3,
+    "low": -0.7,
+    "high": 1.4,
+    "clear": false
+   },
+   {
+    "category": "Temporal",
+    "n": 31,
+    "scores": {
+     "Qwen3-32B": 57.4,
+     "Qwen3-32B-FP8": 58.1,
+     "Qwen3-30B-A3B": 63.6,
+     "Qwen3-8B": 56.6,
+     "Mistral 24B": 53.5,
+     "Qwen2.5-32B": 52.4,
+     "Qwen2.5-7B": 46.5
+    },
+    "winner": "Qwen3-30B-A3B",
+    "runner_up": "Qwen3-32B-FP8",
+    "gap": 5.5,
+    "low": -1.7,
+    "high": 14.4,
+    "clear": false
+   }
+  ],
+  "by company": [
+   {
+    "category": "Aventro Motors",
+    "n": 221,
+    "scores": {
+     "Qwen3-32B": 81.8,
+     "Qwen3-32B-FP8": 82.1,
+     "Qwen3-30B-A3B": 81.8,
+     "Qwen3-8B": 82.2,
+     "Mistral 24B": 81.6,
+     "Qwen2.5-32B": 76.1,
+     "Qwen2.5-7B": 74.3
+    },
+    "winner": "Qwen3-8B",
+    "runner_up": "Qwen3-32B-FP8",
+    "gap": 0.2,
+    "low": -1.0,
+    "high": 1.4,
+    "clear": false
+   },
+   {
+    "category": "Cendara University",
+    "n": 186,
+    "scores": {
+     "Qwen3-32B": 72.2,
+     "Qwen3-32B-FP8": 72.9,
+     "Qwen3-30B-A3B": 73.1,
+     "Qwen3-8B": 73.5,
+     "Mistral 24B": 68.9,
+     "Qwen2.5-32B": 66.2,
+     "Qwen2.5-7B": 66.1
+    },
+    "winner": "Qwen3-8B",
+    "runner_up": "Qwen3-30B-A3B",
+    "gap": 0.4,
+    "low": -1.2,
+    "high": 2.0,
+    "clear": false
+   },
+   {
+    "category": "Cloudway 24",
+    "n": 164,
+    "scores": {
+     "Qwen3-32B": 76.0,
+     "Qwen3-32B-FP8": 75.8,
+     "Qwen3-30B-A3B": 76.0,
+     "Qwen3-8B": 76.3,
+     "Mistral 24B": 73.5,
+     "Qwen2.5-32B": 72.0,
+     "Qwen2.5-7B": 66.7
+    },
+    "winner": "Qwen3-8B",
+    "runner_up": "Qwen3-32B",
+    "gap": 0.3,
+    "low": -1.6,
+    "high": 2.3,
+    "clear": false
+   },
+   {
+    "category": "Velvera Technologies",
+    "n": 177,
+    "scores": {
+     "Qwen3-32B": 80.9,
+     "Qwen3-32B-FP8": 81.5,
+     "Qwen3-30B-A3B": 79.7,
+     "Qwen3-8B": 79.8,
+     "Mistral 24B": 78.4,
+     "Qwen2.5-32B": 75.4,
+     "Qwen2.5-7B": 73.0
+    },
+    "winner": "Qwen3-32B-FP8",
+    "runner_up": "Qwen3-32B",
+    "gap": 0.6,
+    "low": -0.4,
+    "high": 1.6,
+    "clear": false
+   },
+   {
+    "category": "ZX Bank",
+    "n": 323,
+    "scores": {
+     "Qwen3-32B": 77.4,
+     "Qwen3-32B-FP8": 77.5,
+     "Qwen3-30B-A3B": 78.5,
+     "Qwen3-8B": 77.3,
+     "Mistral 24B": 75.7,
+     "Qwen2.5-32B": 73.3,
+     "Qwen2.5-7B": 68.5
+    },
+    "winner": "Qwen3-30B-A3B",
+    "runner_up": "Qwen3-32B-FP8",
+    "gap": 1.0,
+    "low": -0.4,
+    "high": 2.4,
+    "clear": false
+   }
+  ]
+ },
+ "cells": [
+  {
+   "format": "md",
+   "chunks": "plain",
+   "Qwen3-32B": 61.5,
+   "Qwen3-32B-FP8": 61.7,
+   "Qwen3-30B-A3B": 62.1,
+   "Qwen3-8B": 62.7,
+   "Mistral 24B": 59.2,
+   "Qwen2.5-32B": 55.6,
+   "Qwen2.5-7B": 54.7
+  },
+  {
+   "format": "md",
+   "chunks": "with path",
+   "Qwen3-32B": 86.5,
+   "Qwen3-32B-FP8": 86.9,
+   "Qwen3-30B-A3B": 87.1,
+   "Qwen3-8B": 86.9,
+   "Mistral 24B": 85.2,
+   "Qwen2.5-32B": 82.6,
+   "Qwen2.5-7B": 78.4
+  },
+  {
+   "format": "md",
+   "chunks": "enriched",
+   "Qwen3-32B": 87.4,
+   "Qwen3-32B-FP8": 87.9,
+   "Qwen3-30B-A3B": 87.9,
+   "Qwen3-8B": 86.9,
+   "Mistral 24B": 86.1,
+   "Qwen2.5-32B": 83.8,
+   "Qwen2.5-7B": 79.2
+  },
+  {
+   "format": "docx",
+   "chunks": "plain",
+   "Qwen3-32B": 62.5,
+   "Qwen3-32B-FP8": 63.2,
+   "Qwen3-30B-A3B": 63.8,
+   "Qwen3-8B": 64.2,
+   "Mistral 24B": 60.4,
+   "Qwen2.5-32B": 56.5,
+   "Qwen2.5-7B": 55.8
+  },
+  {
+   "format": "docx",
+   "chunks": "with path",
+   "Qwen3-32B": 86.6,
+   "Qwen3-32B-FP8": 87.0,
+   "Qwen3-30B-A3B": 86.9,
+   "Qwen3-8B": 87.0,
+   "Mistral 24B": 85.2,
+   "Qwen2.5-32B": 83.0,
+   "Qwen2.5-7B": 78.8
+  },
+  {
+   "format": "docx",
+   "chunks": "enriched",
+   "Qwen3-32B": 87.2,
+   "Qwen3-32B-FP8": 87.4,
+   "Qwen3-30B-A3B": 88.2,
+   "Qwen3-8B": 86.7,
+   "Mistral 24B": 86.0,
+   "Qwen2.5-32B": 84.0,
+   "Qwen2.5-7B": 79.3
+  },
+  {
+   "format": "pdf_pymupdf",
+   "chunks": "plain",
+   "Qwen3-32B": 57.7,
+   "Qwen3-32B-FP8": 57.4,
+   "Qwen3-30B-A3B": 57.4,
+   "Qwen3-8B": 57.8,
+   "Mistral 24B": 54.9,
+   "Qwen2.5-32B": 50.1,
+   "Qwen2.5-7B": 49.8
+  },
+  {
+   "format": "pdf_pymupdf",
+   "chunks": "with path",
+   "Qwen3-32B": 85.2,
+   "Qwen3-32B-FP8": 85.7,
+   "Qwen3-30B-A3B": 85.4,
+   "Qwen3-8B": 85.6,
+   "Mistral 24B": 83.6,
+   "Qwen2.5-32B": 79.4,
+   "Qwen2.5-7B": 77.5
+  },
+  {
+   "format": "pdf_pymupdf",
+   "chunks": "enriched",
+   "Qwen3-32B": 85.3,
+   "Qwen3-32B-FP8": 85.7,
+   "Qwen3-30B-A3B": 84.8,
+   "Qwen3-8B": 84.6,
+   "Mistral 24B": 82.9,
+   "Qwen2.5-32B": 79.6,
+   "Qwen2.5-7B": 75.0
+  },
+  {
+   "format": "pdf_docling",
+   "chunks": "plain",
+   "Qwen3-32B": 60.1,
+   "Qwen3-32B-FP8": 60.1,
+   "Qwen3-30B-A3B": 60.7,
+   "Qwen3-8B": 61.5,
+   "Mistral 24B": 58.4,
+   "Qwen2.5-32B": 54.8,
+   "Qwen2.5-7B": 53.0
+  },
+  {
+   "format": "pdf_docling",
+   "chunks": "with path",
+   "Qwen3-32B": 86.1,
+   "Qwen3-32B-FP8": 86.3,
+   "Qwen3-30B-A3B": 85.9,
+   "Qwen3-8B": 85.6,
+   "Mistral 24B": 84.0,
+   "Qwen2.5-32B": 81.2,
+   "Qwen2.5-7B": 78.0
+  },
+  {
+   "format": "pdf_docling",
+   "chunks": "enriched",
+   "Qwen3-32B": 87.0,
+   "Qwen3-32B-FP8": 87.2,
+   "Qwen3-30B-A3B": 86.4,
+   "Qwen3-8B": 85.5,
+   "Mistral 24B": 84.4,
+   "Qwen2.5-32B": 82.9,
+   "Qwen2.5-7B": 77.7
+  }
+ ],
+ "cell_wins": {
+  "Qwen3-8B": 4,
+  "Qwen3-30B-A3B": 3,
+  "Qwen3-32B-FP8": 5
+ },
+ "label_shares": {
+  "Qwen3-32B": {
+   "all": {
+    "correct": 72.3,
+    "partly": 10.9,
+    "wrong": 6.1,
+    "no_answer": 10.7
+   },
+   "plain": {
+    "correct": 53.7,
+    "partly": 13.4,
+    "wrong": 9.1,
+    "no_answer": 23.7
+   },
+   "with path": {
+    "correct": 81.1,
+    "partly": 9.9,
+    "wrong": 4.8,
+    "no_answer": 4.2
+   },
+   "enriched": {
+    "correct": 82.0,
+    "partly": 9.5,
+    "wrong": 4.5,
+    "no_answer": 4.0
+   }
+  },
+  "Qwen3-32B-FP8": {
+   "all": {
+    "correct": 72.8,
+    "partly": 10.5,
+    "wrong": 6.6,
+    "no_answer": 10.1
+   },
+   "plain": {
+    "correct": 54.2,
+    "partly": 12.7,
+    "wrong": 10.5,
+    "no_answer": 22.6
+   },
+   "with path": {
+    "correct": 81.6,
+    "partly": 9.8,
+    "wrong": 4.6,
+    "no_answer": 4.0
+   },
+   "enriched": {
+    "correct": 82.6,
+    "partly": 8.9,
+    "wrong": 4.7,
+    "no_answer": 3.8
+   }
+  },
+  "Qwen3-30B-A3B": {
+   "all": {
+    "correct": 72.0,
+    "partly": 12.1,
+    "wrong": 5.9,
+    "no_answer": 10.0
+   },
+   "plain": {
+    "correct": 53.9,
+    "partly": 14.1,
+    "wrong": 9.5,
+    "no_answer": 22.5
+   },
+   "with path": {
+    "correct": 80.4,
+    "partly": 11.9,
+    "wrong": 4.2,
+    "no_answer": 3.5
+   },
+   "enriched": {
+    "correct": 81.6,
+    "partly": 10.4,
+    "wrong": 4.1,
+    "no_answer": 3.9
+   }
+  },
+  "Qwen3-8B": {
+   "all": {
+    "correct": 71.9,
+    "partly": 12.1,
+    "wrong": 7.4,
+    "no_answer": 8.7
+   },
+   "plain": {
+    "correct": 54.2,
+    "partly": 14.6,
+    "wrong": 11.9,
+    "no_answer": 19.3
+   },
+   "with path": {
+    "correct": 80.8,
+    "partly": 10.9,
+    "wrong": 5.1,
+    "no_answer": 3.2
+   },
+   "enriched": {
+    "correct": 80.6,
+    "partly": 10.7,
+    "wrong": 5.2,
+    "no_answer": 3.5
+   }
+  },
+  "Mistral 24B": {
+   "all": {
+    "correct": 70.8,
+    "partly": 10.2,
+    "wrong": 5.2,
+    "no_answer": 13.9
+   },
+   "plain": {
+    "correct": 52.2,
+    "partly": 12.0,
+    "wrong": 7.4,
+    "no_answer": 28.4
+   },
+   "with path": {
+    "correct": 79.9,
+    "partly": 9.2,
+    "wrong": 3.9,
+    "no_answer": 7.0
+   },
+   "enriched": {
+    "correct": 80.1,
+    "partly": 9.4,
+    "wrong": 4.3,
+    "no_answer": 6.2
+   }
+  },
+  "Qwen2.5-32B": {
+   "all": {
+    "correct": 68.1,
+    "partly": 9.3,
+    "wrong": 3.8,
+    "no_answer": 18.8
+   },
+   "plain": {
+    "correct": 49.1,
+    "partly": 10.2,
+    "wrong": 5.1,
+    "no_answer": 35.5
+   },
+   "with path": {
+    "correct": 77.0,
+    "partly": 9.1,
+    "wrong": 3.0,
+    "no_answer": 10.9
+   },
+   "enriched": {
+    "correct": 78.2,
+    "partly": 8.7,
+    "wrong": 3.2,
+    "no_answer": 9.9
+   }
+  },
+  "Qwen2.5-7B": {
+   "all": {
+    "correct": 63.1,
+    "partly": 13.4,
+    "wrong": 5.6,
+    "no_answer": 17.9
+   },
+   "plain": {
+    "correct": 46.8,
+    "partly": 13.1,
+    "wrong": 7.7,
+    "no_answer": 32.5
+   },
+   "with path": {
+    "correct": 71.5,
+    "partly": 13.4,
+    "wrong": 4.3,
+    "no_answer": 10.8
+   },
+   "enriched": {
+    "correct": 71.0,
+    "partly": 13.6,
+    "wrong": 4.9,
+    "no_answer": 10.5
+   }
+  }
+ },
+ "answered_only": {
+  "Qwen3-32B": {
+   "answer_rate": 89.3,
+   "score_when_answered": 87.0,
+   "wrong_share_when_answered": 6.8,
+   "no_answer_on_answerable": 5.7
+  },
+  "Qwen3-32B-FP8": {
+   "answer_rate": 89.9,
+   "score_when_answered": 86.8,
+   "wrong_share_when_answered": 7.3,
+   "no_answer_on_answerable": 5.4
+  },
+  "Qwen3-30B-A3B": {
+   "answer_rate": 90.0,
+   "score_when_answered": 86.7,
+   "wrong_share_when_answered": 6.6,
+   "no_answer_on_answerable": 5.6
+  },
+  "Qwen3-8B": {
+   "answer_rate": 91.3,
+   "score_when_answered": 85.3,
+   "wrong_share_when_answered": 8.1,
+   "no_answer_on_answerable": 4.8
+  },
+  "Mistral 24B": {
+   "answer_rate": 86.1,
+   "score_when_answered": 88.1,
+   "wrong_share_when_answered": 6.0,
+   "no_answer_on_answerable": 7.2
+  },
+  "Qwen2.5-32B": {
+   "answer_rate": 81.2,
+   "score_when_answered": 89.6,
+   "wrong_share_when_answered": 4.6,
+   "no_answer_on_answerable": 10.5
+  },
+  "Qwen2.5-7B": {
+   "answer_rate": 82.1,
+   "score_when_answered": 85.0,
+   "wrong_share_when_answered": 6.9,
+   "no_answer_on_answerable": 10.1
+  }
+ },
+ "hedges": {
+  "Qwen3-32B": {
+   "refusal": 7.2,
+   "hedged": 4.5,
+   "hedged_labels": {
+    "correct": 153,
+    "wrong": 44,
+    "no_answer": 274,
+    "partly": 107
+   },
+   "hedged_score": 35.7
+  },
+  "Qwen3-32B-FP8": {
+   "refusal": 7.0,
+   "hedged": 4.3,
+   "hedged_labels": {
+    "no_answer": 251,
+    "wrong": 39,
+    "partly": 109,
+    "correct": 156
+   },
+   "hedged_score": 37.9
+  },
+  "Qwen3-30B-A3B": {
+   "refusal": 1.5,
+   "hedged": 30.4,
+   "hedged_labels": {
+    "partly": 630,
+    "correct": 2072,
+    "no_answer": 961,
+    "wrong": 238
+   },
+   "hedged_score": 61.2
+  },
+  "Qwen3-8B": {
+   "refusal": 3.4,
+   "hedged": 8.6,
+   "hedged_labels": {
+    "correct": 370,
+    "no_answer": 415,
+    "partly": 199,
+    "wrong": 126
+   },
+   "hedged_score": 42.3
+  },
+  "Mistral 24B": {
+   "refusal": 12.8,
+   "hedged": 8.5,
+   "hedged_labels": {
+    "correct": 616,
+    "partly": 281,
+    "wrong": 112,
+    "no_answer": 88
+   },
+   "hedged_score": 69.0
+  },
+  "Qwen2.5-32B": {
+   "refusal": 18.3,
+   "hedged": 4.4,
+   "hedged_labels": {
+    "correct": 335,
+    "partly": 151,
+    "wrong": 29,
+    "no_answer": 51
+   },
+   "hedged_score": 72.5
+  },
+  "Qwen2.5-7B": {
+   "refusal": 17.2,
+   "hedged": 6.7,
+   "hedged_labels": {
+    "correct": 478,
+    "partly": 242,
+    "no_answer": 75,
+    "wrong": 61
+   },
+   "hedged_score": 70.0
+  }
+ },
+ "cut_off": {
+  "Qwen3-32B": {
+   "correct": 5,
+   "wrong": 10,
+   "partly": 3
+  },
+  "Qwen3-32B-FP8": {
+   "correct": 5,
+   "wrong": 13,
+   "partly": 2
+  },
+  "Qwen3-30B-A3B": {
+   "correct": 10,
+   "wrong": 9,
+   "partly": 2
+  },
+  "Qwen3-8B": {
+   "correct": 14,
+   "wrong": 16
+  },
+  "Mistral 24B": {
+   "partly": 3,
+   "correct": 12,
+   "wrong": 2
+  },
+  "Qwen2.5-32B": {
+   "wrong": 12,
+   "correct": 15
+  },
+  "Qwen2.5-7B": {}
+ },
+ "speed": {
+  "Qwen3-32B": {
+   "runs": 12,
+   "gen_seconds": 104.1,
+   "load_seconds_median": 159.9,
+   "prompt_tok_q": 940,
+   "new_tok_q": 66,
+   "score": 77.8,
+   "vllm": [
+    "0.11.2"
+   ]
+  },
+  "Qwen3-32B-FP8": {
+   "runs": 12,
+   "gen_seconds": 82.4,
+   "load_seconds_median": 146.5,
+   "prompt_tok_q": 940,
+   "new_tok_q": 65,
+   "score": 78.0,
+   "vllm": [
+    "0.11.2"
+   ]
+  },
+  "Qwen3-30B-A3B": {
+   "runs": 12,
+   "gen_seconds": 26.0,
+   "load_seconds_median": 287.5,
+   "prompt_tok_q": 940,
+   "new_tok_q": 77,
+   "score": 78.0,
+   "vllm": [
+    "0.11.2"
+   ]
+  },
+  "Qwen3-8B": {
+   "runs": 12,
+   "gen_seconds": 29.2,
+   "load_seconds_median": 252.1,
+   "prompt_tok_q": 940,
+   "new_tok_q": 68,
+   "score": 77.9,
+   "vllm": [
+    "0.11.2"
+   ]
+  },
+  "Mistral 24B": {
+   "runs": 12,
+   "gen_seconds": 89.4,
+   "load_seconds_median": 186.5,
+   "prompt_tok_q": 955,
+   "new_tok_q": 66,
+   "score": 75.8,
+   "vllm": [
+    "0.11.2"
+   ]
+  },
+  "Qwen2.5-32B": {
+   "runs": 12,
+   "gen_seconds": 102.4,
+   "load_seconds_median": 94.9,
+   "prompt_tok_q": 936,
+   "new_tok_q": 63,
+   "score": 72.8,
+   "vllm": [
+    "0.11.2"
+   ]
+  },
+  "Qwen2.5-7B": {
+   "runs": 12,
+   "gen_seconds": 23.8,
+   "load_seconds_median": 80.0,
+   "prompt_tok_q": 936,
+   "new_tok_q": 55,
+   "score": 69.8,
+   "vllm": [
+    "0.11.2"
+   ]
+  }
+ },
+ "pairwise": {
+  "Qwen3-32B vs Qwen3-32B-FP8": {
+   "a_wins": 2.0,
+   "tie": 95.5,
+   "b_wins": 2.4
+  },
+  "Qwen3-32B vs Qwen3-30B-A3B": {
+   "a_wins": 5.3,
+   "tie": 89.2,
+   "b_wins": 5.5
+  },
+  "Qwen3-32B vs Qwen3-8B": {
+   "a_wins": 5.4,
+   "tie": 89.1,
+   "b_wins": 5.6
+  },
+  "Qwen3-32B vs Mistral 24B": {
+   "a_wins": 5.6,
+   "tie": 91.2,
+   "b_wins": 3.2
+  },
+  "Qwen3-32B vs Qwen2.5-32B": {
+   "a_wins": 8.6,
+   "tie": 89.2,
+   "b_wins": 2.1
+  },
+  "Qwen3-32B vs Qwen2.5-7B": {
+   "a_wins": 13.5,
+   "tie": 84.2,
+   "b_wins": 2.3
+  },
+  "Qwen3-32B-FP8 vs Qwen3-30B-A3B": {
+   "a_wins": 4.8,
+   "tie": 90.6,
+   "b_wins": 4.6
+  },
+  "Qwen3-32B-FP8 vs Qwen3-8B": {
+   "a_wins": 4.8,
+   "tie": 90.5,
+   "b_wins": 4.6
+  },
+  "Qwen3-32B-FP8 vs Mistral 24B": {
+   "a_wins": 6.3,
+   "tie": 90.3,
+   "b_wins": 3.4
+  },
+  "Qwen3-32B-FP8 vs Qwen2.5-32B": {
+   "a_wins": 9.4,
+   "tie": 88.1,
+   "b_wins": 2.5
+  },
+  "Qwen3-32B-FP8 vs Qwen2.5-7B": {
+   "a_wins": 14.1,
+   "tie": 83.3,
+   "b_wins": 2.6
+  },
+  "Qwen3-30B-A3B vs Qwen3-8B": {
+   "a_wins": 4.5,
+   "tie": 91.1,
+   "b_wins": 4.5
+  },
+  "Qwen3-30B-A3B vs Mistral 24B": {
+   "a_wins": 7.3,
+   "tie": 88.1,
+   "b_wins": 4.6
+  },
+  "Qwen3-30B-A3B vs Qwen2.5-32B": {
+   "a_wins": 10.3,
+   "tie": 86.1,
+   "b_wins": 3.6
+  },
+  "Qwen3-30B-A3B vs Qwen2.5-7B": {
+   "a_wins": 14.8,
+   "tie": 81.8,
+   "b_wins": 3.4
+  },
+  "Qwen3-8B vs Mistral 24B": {
+   "a_wins": 7.5,
+   "tie": 87.7,
+   "b_wins": 4.8
+  },
+  "Qwen3-8B vs Qwen2.5-32B": {
+   "a_wins": 10.6,
+   "tie": 85.4,
+   "b_wins": 4.0
+  },
+  "Qwen3-8B vs Qwen2.5-7B": {
+   "a_wins": 14.8,
+   "tie": 81.9,
+   "b_wins": 3.4
+  },
+  "Mistral 24B vs Qwen2.5-32B": {
+   "a_wins": 6.6,
+   "tie": 90.8,
+   "b_wins": 2.6
+  },
+  "Mistral 24B vs Qwen2.5-7B": {
+   "a_wins": 12.1,
+   "tie": 84.3,
+   "b_wins": 3.6
+  },
+  "Qwen2.5-32B vs Qwen2.5-7B": {
+   "a_wins": 9.7,
+   "tie": 85.2,
+   "b_wins": 5.2
+  }
+ },
+ "fp8_vs_bf16": {
+  "identical_text": [
+   6607,
+   12852
+  ],
+  "same_label": [
+   12203,
+   12852
+  ]
+ },
+ "hard": {
+  "hard_by_old_sets": 72,
+  "score_on_hard": {
+   "Qwen3-32B": 10.2,
+   "Qwen3-32B-FP8": 11.5,
+   "Qwen3-30B-A3B": 21.1,
+   "Qwen3-8B": 16.3,
+   "Mistral 24B": 6.4,
+   "Qwen2.5-32B": 3.0,
+   "Qwen2.5-7B": 3.5
+  },
+  "model_gets": {
+   "Qwen3-32B": 925,
+   "Qwen3-32B-FP8": 925,
+   "Qwen3-30B-A3B": 931,
+   "Qwen3-8B": 924,
+   "Mistral 24B": 909,
+   "Qwen2.5-32B": 875,
+   "Qwen2.5-7B": 846
+  },
+  "nobody_gets": 108,
+  "only_this_model": {
+   "Qwen3-32B": 1,
+   "Qwen3-32B-FP8": 0,
+   "Qwen3-30B-A3B": 7,
+   "Qwen3-8B": 4,
+   "Mistral 24B": 2,
+   "Qwen2.5-32B": 0,
+   "Qwen2.5-7B": 1
+  }
+ },
+ "retrieval": [
+  {
+   "model": "Qwen3-32B",
+   "chunks": "plain",
+   "yes_n": 64,
+   "score_yes": 89.8,
+   "no_n": 35,
+   "no_labels": {
+    "no_answer": 27,
+    "wrong": 4,
+    "correct": 3,
+    "partly": 1
+   }
+  },
+  {
+   "model": "Qwen3-32B",
+   "chunks": "with path",
+   "yes_n": 95,
+   "score_yes": 92.1,
+   "no_n": 5,
+   "no_labels": {
+    "wrong": 3,
+    "no_answer": 2
+   }
+  },
+  {
+   "model": "Qwen3-32B",
+   "chunks": "enriched",
+   "yes_n": 93,
+   "score_yes": 90.3,
+   "no_n": 7,
+   "no_labels": {
+    "no_answer": 4,
+    "wrong": 1,
+    "correct": 1,
+    "partly": 1
+   }
+  },
+  {
+   "model": "Qwen3-32B-FP8",
+   "chunks": "plain",
+   "yes_n": 64,
+   "score_yes": 88.3,
+   "no_n": 35,
+   "no_labels": {
+    "no_answer": 27,
+    "partly": 3,
+    "correct": 3,
+    "wrong": 2
+   }
+  },
+  {
+   "model": "Qwen3-32B-FP8",
+   "chunks": "with path",
+   "yes_n": 95,
+   "score_yes": 92.1,
+   "no_n": 5,
+   "no_labels": {
+    "wrong": 3,
+    "no_answer": 2
+   }
+  },
+  {
+   "model": "Qwen3-32B-FP8",
+   "chunks": "enriched",
+   "yes_n": 93,
+   "score_yes": 89.8,
+   "no_n": 7,
+   "no_labels": {
+    "no_answer": 4,
+    "wrong": 1,
+    "correct": 1,
+    "partly": 1
+   }
+  },
+  {
+   "model": "Qwen3-30B-A3B",
+   "chunks": "plain",
+   "yes_n": 64,
+   "score_yes": 85.2,
+   "no_n": 35,
+   "no_labels": {
+    "no_answer": 24,
+    "correct": 4,
+    "wrong": 4,
+    "partly": 3
+   }
+  },
+  {
+   "model": "Qwen3-30B-A3B",
+   "chunks": "with path",
+   "yes_n": 95,
+   "score_yes": 91.6,
+   "no_n": 5,
+   "no_labels": {
+    "wrong": 4,
+    "no_answer": 1
+   }
+  },
+  {
+   "model": "Qwen3-30B-A3B",
+   "chunks": "enriched",
+   "yes_n": 93,
+   "score_yes": 89.8,
+   "no_n": 7,
+   "no_labels": {
+    "no_answer": 4,
+    "wrong": 1,
+    "correct": 1,
+    "partly": 1
+   }
+  },
+  {
+   "model": "Qwen3-8B",
+   "chunks": "plain",
+   "yes_n": 64,
+   "score_yes": 86.7,
+   "no_n": 35,
+   "no_labels": {
+    "no_answer": 24,
+    "partly": 3,
+    "wrong": 6,
+    "correct": 2
+   }
+  },
+  {
+   "model": "Qwen3-8B",
+   "chunks": "with path",
+   "yes_n": 95,
+   "score_yes": 93.7,
+   "no_n": 5,
+   "no_labels": {
+    "wrong": 4,
+    "no_answer": 1
+   }
+  },
+  {
+   "model": "Qwen3-8B",
+   "chunks": "enriched",
+   "yes_n": 93,
+   "score_yes": 87.6,
+   "no_n": 7,
+   "no_labels": {
+    "wrong": 1,
+    "no_answer": 2,
+    "partly": 3,
+    "correct": 1
+   }
+  },
+  {
+   "model": "Mistral 24B",
+   "chunks": "plain",
+   "yes_n": 64,
+   "score_yes": 82.8,
+   "no_n": 35,
+   "no_labels": {
+    "no_answer": 29,
+    "wrong": 2,
+    "correct": 3,
+    "partly": 1
+   }
+  },
+  {
+   "model": "Mistral 24B",
+   "chunks": "with path",
+   "yes_n": 95,
+   "score_yes": 86.3,
+   "no_n": 5,
+   "no_labels": {
+    "wrong": 3,
+    "no_answer": 2
+   }
+  },
+  {
+   "model": "Mistral 24B",
+   "chunks": "enriched",
+   "yes_n": 93,
+   "score_yes": 85.5,
+   "no_n": 7,
+   "no_labels": {
+    "no_answer": 4,
+    "wrong": 1,
+    "partly": 2
+   }
+  },
+  {
+   "model": "Qwen2.5-32B",
+   "chunks": "plain",
+   "yes_n": 64,
+   "score_yes": 78.1,
+   "no_n": 35,
+   "no_labels": {
+    "no_answer": 30,
+    "wrong": 2,
+    "correct": 2,
+    "partly": 1
+   }
+  },
+  {
+   "model": "Qwen2.5-32B",
+   "chunks": "with path",
+   "yes_n": 95,
+   "score_yes": 82.1,
+   "no_n": 5,
+   "no_labels": {
+    "wrong": 2,
+    "no_answer": 3
+   }
+  },
+  {
+   "model": "Qwen2.5-32B",
+   "chunks": "enriched",
+   "yes_n": 93,
+   "score_yes": 81.2,
+   "no_n": 7,
+   "no_labels": {
+    "no_answer": 4,
+    "wrong": 1,
+    "partly": 2
+   }
+  },
+  {
+   "model": "Qwen2.5-7B",
+   "chunks": "plain",
+   "yes_n": 64,
+   "score_yes": 73.4,
+   "no_n": 35,
+   "no_labels": {
+    "no_answer": 30,
+    "wrong": 2,
+    "correct": 1,
+    "partly": 2
+   }
+  },
+  {
+   "model": "Qwen2.5-7B",
+   "chunks": "with path",
+   "yes_n": 95,
+   "score_yes": 78.9,
+   "no_n": 5,
+   "no_labels": {
+    "wrong": 3,
+    "no_answer": 2
+   }
+  },
+  {
+   "model": "Qwen2.5-7B",
+   "chunks": "enriched",
+   "yes_n": 93,
+   "score_yes": 81.7,
+   "no_n": 7,
+   "no_labels": {
+    "no_answer": 4,
+    "wrong": 1,
+    "correct": 1,
+    "partly": 1
+   }
+  }
+ ],
+ "answer_sets": [
+  {
+   "score": 88.2,
+   "model": "Qwen3-30B-A3B",
+   "format": "docx",
+   "chunks": "enriched",
+   "name": "docx/Qwen3-30B-A3B/enriched_chunks_docx_filtered_reranked"
+  },
+  {
+   "score": 87.9,
+   "model": "Qwen3-30B-A3B",
+   "format": "md",
+   "chunks": "enriched",
+   "name": "md/Qwen3-30B-A3B/enriched_chunks_filtered_reranked"
+  },
+  {
+   "score": 87.9,
+   "model": "Qwen3-32B-FP8",
+   "format": "md",
+   "chunks": "enriched",
+   "name": "md/Qwen3-32B-FP8/enriched_chunks_filtered_reranked"
+  },
+  {
+   "score": 87.4,
+   "model": "Qwen3-32B",
+   "format": "md",
+   "chunks": "enriched",
+   "name": "md/Qwen3-32B/enriched_chunks_filtered_reranked"
+  },
+  {
+   "score": 87.4,
+   "model": "Qwen3-32B-FP8",
+   "format": "docx",
+   "chunks": "enriched",
+   "name": "docx/Qwen3-32B-FP8/enriched_chunks_docx_filtered_reranked"
+  },
+  {
+   "score": 87.2,
+   "model": "Qwen3-32B",
+   "format": "docx",
+   "chunks": "enriched",
+   "name": "docx/Qwen3-32B/enriched_chunks_docx_filtered_reranked"
+  },
+  {
+   "score": 87.2,
+   "model": "Qwen3-32B-FP8",
+   "format": "pdf_docling",
+   "chunks": "enriched",
+   "name": "pdf_docling/Qwen3-32B-FP8/enriched_chunks_docling_filtered_reranked"
+  },
+  {
+   "score": 87.1,
+   "model": "Qwen3-30B-A3B",
+   "format": "md",
+   "chunks": "with path",
+   "name": "md/Qwen3-30B-A3B/chunks_with_path_filtered"
+  },
+  {
+   "score": 87.0,
+   "model": "Qwen3-32B-FP8",
+   "format": "docx",
+   "chunks": "with path",
+   "name": "docx/Qwen3-32B-FP8/chunks_with_path_docx_filtered"
+  },
+  {
+   "score": 87.0,
+   "model": "Qwen3-8B",
+   "format": "docx",
+   "chunks": "with path",
+   "name": "docx/Qwen3-8B/chunks_with_path_docx_filtered"
+  },
+  {
+   "score": 87.0,
+   "model": "Qwen3-32B",
+   "format": "pdf_docling",
+   "chunks": "enriched",
+   "name": "pdf_docling/Qwen3-32B/enriched_chunks_docling_filtered_reranked"
+  },
+  {
+   "score": 86.9,
+   "model": "Qwen3-32B-FP8",
+   "format": "md",
+   "chunks": "with path",
+   "name": "md/Qwen3-32B-FP8/chunks_with_path_filtered"
+  },
+  {
+   "score": 86.9,
+   "model": "Qwen3-8B",
+   "format": "md",
+   "chunks": "with path",
+   "name": "md/Qwen3-8B/chunks_with_path_filtered"
+  },
+  {
+   "score": 86.9,
+   "model": "Qwen3-30B-A3B",
+   "format": "docx",
+   "chunks": "with path",
+   "name": "docx/Qwen3-30B-A3B/chunks_with_path_docx_filtered"
+  },
+  {
+   "score": 86.9,
+   "model": "Qwen3-8B",
+   "format": "md",
+   "chunks": "enriched",
+   "name": "md/Qwen3-8B/enriched_chunks_filtered_reranked"
+  },
+  {
+   "score": 86.7,
+   "model": "Qwen3-8B",
+   "format": "docx",
+   "chunks": "enriched",
+   "name": "docx/Qwen3-8B/enriched_chunks_docx_filtered_reranked"
+  },
+  {
+   "score": 86.6,
+   "model": "Qwen3-32B",
+   "format": "docx",
+   "chunks": "with path",
+   "name": "docx/Qwen3-32B/chunks_with_path_docx_filtered"
+  },
+  {
+   "score": 86.5,
+   "model": "Qwen3-32B",
+   "format": "md",
+   "chunks": "with path",
+   "name": "md/Qwen3-32B/chunks_with_path_filtered"
+  },
+  {
+   "score": 86.4,
+   "model": "Qwen3-30B-A3B",
+   "format": "pdf_docling",
+   "chunks": "enriched",
+   "name": "pdf_docling/Qwen3-30B-A3B/enriched_chunks_docling_filtered_reranked"
+  },
+  {
+   "score": 86.3,
+   "model": "Qwen3-32B-FP8",
+   "format": "pdf_docling",
+   "chunks": "with path",
+   "name": "pdf_docling/Qwen3-32B-FP8/chunks_with_path_docling_filtered"
+  },
+  {
+   "score": 86.1,
+   "model": "Qwen3-32B",
+   "format": "pdf_docling",
+   "chunks": "with path",
+   "name": "pdf_docling/Qwen3-32B/chunks_with_path_docling_filtered"
+  },
+  {
+   "score": 86.1,
+   "model": "Mistral 24B",
+   "format": "md",
+   "chunks": "enriched",
+   "name": "md/Mistral-Small-3.2-24B-Instruct-2506/enriched_chunks_filtered_reranked"
+  },
+  {
+   "score": 86.0,
+   "model": "Mistral 24B",
+   "format": "docx",
+   "chunks": "enriched",
+   "name": "docx/Mistral-Small-3.2-24B-Instruct-2506/enriched_chunks_docx_filtered_reranked"
+  },
+  {
+   "score": 85.9,
+   "model": "Qwen3-30B-A3B",
+   "format": "pdf_docling",
+   "chunks": "with path",
+   "name": "pdf_docling/Qwen3-30B-A3B/chunks_with_path_docling_filtered"
+  },
+  {
+   "score": 85.7,
+   "model": "Qwen3-32B-FP8",
+   "format": "pdf_pymupdf",
+   "chunks": "with path",
+   "name": "pdf_pymupdf/Qwen3-32B-FP8/chunks_with_path_pymupdf_filtered"
+  },
+  {
+   "score": 85.7,
+   "model": "Qwen3-32B-FP8",
+   "format": "pdf_pymupdf",
+   "chunks": "enriched",
+   "name": "pdf_pymupdf/Qwen3-32B-FP8/enriched_chunks_pymupdf_filtered_reranked"
+  },
+  {
+   "score": 85.6,
+   "model": "Qwen3-8B",
+   "format": "pdf_docling",
+   "chunks": "with path",
+   "name": "pdf_docling/Qwen3-8B/chunks_with_path_docling_filtered"
+  },
+  {
+   "score": 85.6,
+   "model": "Qwen3-8B",
+   "format": "pdf_pymupdf",
+   "chunks": "with path",
+   "name": "pdf_pymupdf/Qwen3-8B/chunks_with_path_pymupdf_filtered"
+  },
+  {
+   "score": 85.5,
+   "model": "Qwen3-8B",
+   "format": "pdf_docling",
+   "chunks": "enriched",
+   "name": "pdf_docling/Qwen3-8B/enriched_chunks_docling_filtered_reranked"
+  },
+  {
+   "score": 85.4,
+   "model": "Qwen3-30B-A3B",
+   "format": "pdf_pymupdf",
+   "chunks": "with path",
+   "name": "pdf_pymupdf/Qwen3-30B-A3B/chunks_with_path_pymupdf_filtered"
+  },
+  {
+   "score": 85.3,
+   "model": "Qwen3-32B",
+   "format": "pdf_pymupdf",
+   "chunks": "enriched",
+   "name": "pdf_pymupdf/Qwen3-32B/enriched_chunks_pymupdf_filtered_reranked"
+  },
+  {
+   "score": 85.2,
+   "model": "Mistral 24B",
+   "format": "docx",
+   "chunks": "with path",
+   "name": "docx/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_docx_filtered"
+  },
+  {
+   "score": 85.2,
+   "model": "Mistral 24B",
+   "format": "md",
+   "chunks": "with path",
+   "name": "md/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_filtered"
+  },
+  {
+   "score": 85.2,
+   "model": "Qwen3-32B",
+   "format": "pdf_pymupdf",
+   "chunks": "with path",
+   "name": "pdf_pymupdf/Qwen3-32B/chunks_with_path_pymupdf_filtered"
+  },
+  {
+   "score": 84.8,
+   "model": "Qwen3-30B-A3B",
+   "format": "pdf_pymupdf",
+   "chunks": "enriched",
+   "name": "pdf_pymupdf/Qwen3-30B-A3B/enriched_chunks_pymupdf_filtered_reranked"
+  },
+  {
+   "score": 84.6,
+   "model": "Qwen3-8B",
+   "format": "pdf_pymupdf",
+   "chunks": "enriched",
+   "name": "pdf_pymupdf/Qwen3-8B/enriched_chunks_pymupdf_filtered_reranked"
+  },
+  {
+   "score": 84.4,
+   "model": "Mistral 24B",
+   "format": "pdf_docling",
+   "chunks": "enriched",
+   "name": "pdf_docling/Mistral-Small-3.2-24B-Instruct-2506/enriched_chunks_docling_filtered_reranked"
+  },
+  {
+   "score": 84.0,
+   "model": "Qwen2.5-32B",
+   "format": "docx",
+   "chunks": "enriched",
+   "name": "docx/Qwen2.5-32B-Instruct/enriched_chunks_docx_filtered_reranked"
+  },
+  {
+   "score": 84.0,
+   "model": "Mistral 24B",
+   "format": "pdf_docling",
+   "chunks": "with path",
+   "name": "pdf_docling/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_docling_filtered"
+  },
+  {
+   "score": 83.8,
+   "model": "Qwen2.5-32B",
+   "format": "md",
+   "chunks": "enriched",
+   "name": "md/Qwen2.5-32B-Instruct/enriched_chunks_filtered_reranked"
+  },
+  {
+   "score": 83.6,
+   "model": "Mistral 24B",
+   "format": "pdf_pymupdf",
+   "chunks": "with path",
+   "name": "pdf_pymupdf/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_pymupdf_filtered"
+  },
+  {
+   "score": 83.0,
+   "model": "Qwen2.5-32B",
+   "format": "docx",
+   "chunks": "with path",
+   "name": "docx/Qwen2.5-32B-Instruct/chunks_with_path_docx_filtered"
+  },
+  {
+   "score": 82.9,
+   "model": "Qwen2.5-32B",
+   "format": "pdf_docling",
+   "chunks": "enriched",
+   "name": "pdf_docling/Qwen2.5-32B-Instruct/enriched_chunks_docling_filtered_reranked"
+  },
+  {
+   "score": 82.9,
+   "model": "Mistral 24B",
+   "format": "pdf_pymupdf",
+   "chunks": "enriched",
+   "name": "pdf_pymupdf/Mistral-Small-3.2-24B-Instruct-2506/enriched_chunks_pymupdf_filtered_reranked"
+  },
+  {
+   "score": 82.6,
+   "model": "Qwen2.5-32B",
+   "format": "md",
+   "chunks": "with path",
+   "name": "md/Qwen2.5-32B-Instruct/chunks_with_path_filtered"
+  },
+  {
+   "score": 81.2,
+   "model": "Qwen2.5-32B",
+   "format": "pdf_docling",
+   "chunks": "with path",
+   "name": "pdf_docling/Qwen2.5-32B-Instruct/chunks_with_path_docling_filtered"
+  },
+  {
+   "score": 79.6,
+   "model": "Qwen2.5-32B",
+   "format": "pdf_pymupdf",
+   "chunks": "enriched",
+   "name": "pdf_pymupdf/Qwen2.5-32B-Instruct/enriched_chunks_pymupdf_filtered_reranked"
+  },
+  {
+   "score": 79.4,
+   "model": "Qwen2.5-32B",
+   "format": "pdf_pymupdf",
+   "chunks": "with path",
+   "name": "pdf_pymupdf/Qwen2.5-32B-Instruct/chunks_with_path_pymupdf_filtered"
+  },
+  {
+   "score": 79.3,
+   "model": "Qwen2.5-7B",
+   "format": "docx",
+   "chunks": "enriched",
+   "name": "docx/Qwen2.5-7B-Instruct/enriched_chunks_docx_filtered_reranked"
+  },
+  {
+   "score": 79.2,
+   "model": "Qwen2.5-7B",
+   "format": "md",
+   "chunks": "enriched",
+   "name": "md/Qwen2.5-7B-Instruct/enriched_chunks_filtered_reranked"
+  },
+  {
+   "score": 78.8,
+   "model": "Qwen2.5-7B",
+   "format": "docx",
+   "chunks": "with path",
+   "name": "docx/Qwen2.5-7B-Instruct/chunks_with_path_docx_filtered"
+  },
+  {
+   "score": 78.4,
+   "model": "Qwen2.5-7B",
+   "format": "md",
+   "chunks": "with path",
+   "name": "md/Qwen2.5-7B-Instruct/chunks_with_path_filtered"
+  },
+  {
+   "score": 78.0,
+   "model": "Qwen2.5-7B",
+   "format": "pdf_docling",
+   "chunks": "with path",
+   "name": "pdf_docling/Qwen2.5-7B-Instruct/chunks_with_path_docling_filtered"
+  },
+  {
+   "score": 77.7,
+   "model": "Qwen2.5-7B",
+   "format": "pdf_docling",
+   "chunks": "enriched",
+   "name": "pdf_docling/Qwen2.5-7B-Instruct/enriched_chunks_docling_filtered_reranked"
+  },
+  {
+   "score": 77.5,
+   "model": "Qwen2.5-7B",
+   "format": "pdf_pymupdf",
+   "chunks": "with path",
+   "name": "pdf_pymupdf/Qwen2.5-7B-Instruct/chunks_with_path_pymupdf_filtered"
+  },
+  {
+   "score": 75.0,
+   "model": "Qwen2.5-7B",
+   "format": "pdf_pymupdf",
+   "chunks": "enriched",
+   "name": "pdf_pymupdf/Qwen2.5-7B-Instruct/enriched_chunks_pymupdf_filtered_reranked"
+  },
+  {
+   "score": 64.2,
+   "model": "Qwen3-8B",
+   "format": "docx",
+   "chunks": "plain",
+   "name": "docx/Qwen3-8B/plain_chunks_docx_filtered"
+  },
+  {
+   "score": 63.8,
+   "model": "Qwen3-30B-A3B",
+   "format": "docx",
+   "chunks": "plain",
+   "name": "docx/Qwen3-30B-A3B/plain_chunks_docx_filtered"
+  },
+  {
+   "score": 63.2,
+   "model": "Qwen3-32B-FP8",
+   "format": "docx",
+   "chunks": "plain",
+   "name": "docx/Qwen3-32B-FP8/plain_chunks_docx_filtered"
+  },
+  {
+   "score": 62.7,
+   "model": "Qwen3-8B",
+   "format": "md",
+   "chunks": "plain",
+   "name": "md/Qwen3-8B/plain_chunks_filtered"
+  },
+  {
+   "score": 62.5,
+   "model": "Qwen3-32B",
+   "format": "docx",
+   "chunks": "plain",
+   "name": "docx/Qwen3-32B/plain_chunks_docx_filtered"
+  },
+  {
+   "score": 62.1,
+   "model": "Qwen3-30B-A3B",
+   "format": "md",
+   "chunks": "plain",
+   "name": "md/Qwen3-30B-A3B/plain_chunks_filtered"
+  },
+  {
+   "score": 61.7,
+   "model": "Qwen3-32B-FP8",
+   "format": "md",
+   "chunks": "plain",
+   "name": "md/Qwen3-32B-FP8/plain_chunks_filtered"
+  },
+  {
+   "score": 61.5,
+   "model": "Qwen3-32B",
+   "format": "md",
+   "chunks": "plain",
+   "name": "md/Qwen3-32B/plain_chunks_filtered"
+  },
+  {
+   "score": 61.5,
+   "model": "Qwen3-8B",
+   "format": "pdf_docling",
+   "chunks": "plain",
+   "name": "pdf_docling/Qwen3-8B/plain_chunks_docling_filtered"
+  },
+  {
+   "score": 60.7,
+   "model": "Qwen3-30B-A3B",
+   "format": "pdf_docling",
+   "chunks": "plain",
+   "name": "pdf_docling/Qwen3-30B-A3B/plain_chunks_docling_filtered"
+  },
+  {
+   "score": 60.4,
+   "model": "Mistral 24B",
+   "format": "docx",
+   "chunks": "plain",
+   "name": "docx/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_docx_filtered"
+  },
+  {
+   "score": 60.1,
+   "model": "Qwen3-32B-FP8",
+   "format": "pdf_docling",
+   "chunks": "plain",
+   "name": "pdf_docling/Qwen3-32B-FP8/plain_chunks_docling_filtered"
+  },
+  {
+   "score": 60.1,
+   "model": "Qwen3-32B",
+   "format": "pdf_docling",
+   "chunks": "plain",
+   "name": "pdf_docling/Qwen3-32B/plain_chunks_docling_filtered"
+  },
+  {
+   "score": 59.2,
+   "model": "Mistral 24B",
+   "format": "md",
+   "chunks": "plain",
+   "name": "md/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_filtered"
+  },
+  {
+   "score": 58.4,
+   "model": "Mistral 24B",
+   "format": "pdf_docling",
+   "chunks": "plain",
+   "name": "pdf_docling/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_docling_filtered"
+  },
+  {
+   "score": 57.8,
+   "model": "Qwen3-8B",
+   "format": "pdf_pymupdf",
+   "chunks": "plain",
+   "name": "pdf_pymupdf/Qwen3-8B/plain_chunks_pymupdf_filtered"
+  },
+  {
+   "score": 57.7,
+   "model": "Qwen3-32B",
+   "format": "pdf_pymupdf",
+   "chunks": "plain",
+   "name": "pdf_pymupdf/Qwen3-32B/plain_chunks_pymupdf_filtered"
+  },
+  {
+   "score": 57.4,
+   "model": "Qwen3-32B-FP8",
+   "format": "pdf_pymupdf",
+   "chunks": "plain",
+   "name": "pdf_pymupdf/Qwen3-32B-FP8/plain_chunks_pymupdf_filtered"
+  },
+  {
+   "score": 57.4,
+   "model": "Qwen3-30B-A3B",
+   "format": "pdf_pymupdf",
+   "chunks": "plain",
+   "name": "pdf_pymupdf/Qwen3-30B-A3B/plain_chunks_pymupdf_filtered"
+  },
+  {
+   "score": 56.5,
+   "model": "Qwen2.5-32B",
+   "format": "docx",
+   "chunks": "plain",
+   "name": "docx/Qwen2.5-32B-Instruct/plain_chunks_docx_filtered"
+  },
+  {
+   "score": 55.8,
+   "model": "Qwen2.5-7B",
+   "format": "docx",
+   "chunks": "plain",
+   "name": "docx/Qwen2.5-7B-Instruct/plain_chunks_docx_filtered"
+  },
+  {
+   "score": 55.6,
+   "model": "Qwen2.5-32B",
+   "format": "md",
+   "chunks": "plain",
+   "name": "md/Qwen2.5-32B-Instruct/plain_chunks_filtered"
+  },
+  {
+   "score": 54.9,
+   "model": "Mistral 24B",
+   "format": "pdf_pymupdf",
+   "chunks": "plain",
+   "name": "pdf_pymupdf/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_pymupdf_filtered"
+  },
+  {
+   "score": 54.8,
+   "model": "Qwen2.5-32B",
+   "format": "pdf_docling",
+   "chunks": "plain",
+   "name": "pdf_docling/Qwen2.5-32B-Instruct/plain_chunks_docling_filtered"
+  },
+  {
+   "score": 54.7,
+   "model": "Qwen2.5-7B",
+   "format": "md",
+   "chunks": "plain",
+   "name": "md/Qwen2.5-7B-Instruct/plain_chunks_filtered"
+  },
+  {
+   "score": 53.0,
+   "model": "Qwen2.5-7B",
+   "format": "pdf_docling",
+   "chunks": "plain",
+   "name": "pdf_docling/Qwen2.5-7B-Instruct/plain_chunks_docling_filtered"
+  },
+  {
+   "score": 50.1,
+   "model": "Qwen2.5-32B",
+   "format": "pdf_pymupdf",
+   "chunks": "plain",
+   "name": "pdf_pymupdf/Qwen2.5-32B-Instruct/plain_chunks_pymupdf_filtered"
+  },
+  {
+   "score": 49.8,
+   "model": "Qwen2.5-7B",
+   "format": "pdf_pymupdf",
+   "chunks": "plain",
+   "name": "pdf_pymupdf/Qwen2.5-7B-Instruct/plain_chunks_pymupdf_filtered"
+  }
+ ]
+}
