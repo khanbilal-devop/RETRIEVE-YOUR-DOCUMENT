@@ -164,7 +164,7 @@ the retrieval check). Each cell: correct / partly / wrong / no answer.
 
 With plain chunks, 1 question has a chunk the retrieval check never judged, so it is left out of this split.
 
-What it says:
+What it says (the step-by-step view, with the points lost at each step, is in `step_by_step.md`):
 
 - The section path is the big step, in every format: +23 to +28.5 points over plain chunks, for every
   model. On md the answers follow retrieval: with the path, the right chunk is in the top 5 for 95
@@ -216,6 +216,7 @@ Notes:
 | `score_answers.py` | checks the judge, scores every answer set over all rounds, writes `scores.json` |
 | `round1/`, `round2/`, `round3/` | `batch_N.txt` (what the judge read), `labels_N.json` (its labels), `key.json` (which answer set wrote which answer; from round 2 on also the answers that kept an earlier label, and the anchors) |
 | `scores.json` | the table, the 41 differences with their 95% intervals, the split by right chunk, and the checks |
+| `step_by_step.md` | the system step by step: retrieval and score at each step, where the points are lost, and what we observed |
 
 ## Run it again
 
