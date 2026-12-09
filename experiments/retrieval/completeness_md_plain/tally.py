@@ -1,0 +1,61 @@
+# Check the completeness labels against the batches and count: how many questions have the top 5 chunks complete / partial / missing.
+import json, sys
+from collections import Counter, defaultdict
+from pathlib import Path
+HERE = Path(__file__).resolve().parent
+SOURCE = HERE.parents[2] / "data/retrieval/company_filter/plain_chunks_filtered_top5.json"
+questions = {q["id"]: q for q in json.loads(SOURCE.read_text(encoding="utf-8"))["questions"]}
+key = json.loads((HERE / "key.json").read_text())["batches"]
+OK = {"full", "part", "none"}
+
+main, repeat = {}, {}          # question -> {P1: label, ...}
+problems = []
+for b in key:
+    n = b["batch"]
+    path = HERE / f"labels_{n}.json"
+    if not path.exists():
+        problems.append(f"batch {n}: no labels file"); continue
+    labels = json.loads(path.read_text())
+    expected = set(b["new"]) | set(b["repeat"])
+    if set(labels) != expected:
+        problems.append(f"batch {n}: questions differ (missing {sorted(expected - set(labels))[:3]}, extra {sorted(set(labels) - expected)[:3]})")
+    for qid, facts in labels.items():
+        want = {f"P{i}" for i in range(1, len(questions[qid]["supporting_facts"]) + 1)}
+        if set(facts) != want:
+            problems.append(f"{qid} (batch {n}): passages {sorted(facts)} instead of {sorted(want)}")
+        if any(v not in OK for v in facts.values()):
+            problems.append(f"{qid} (batch {n}): bad label {facts}")
+        (main if qid in b["new"] else repeat)[qid] = facts
+print("problems:", len(problems)); [print("  ", p) for p in problems[:20]]
+
+def verdict(facts):
+    v = list(facts.values())
+    if all(x == "full" for x in v): return "complete"
+    if all(x == "none" for x in v): return "missing"
+    return "partial"
+
+res = {qid: verdict(f) for qid, f in main.items()}
+print("questions labelled:", len(res), "of", len(questions))
+c = Counter(res.values()); n = len(res)
+print("overall:", {k: f"{c[k]} ({100*c[k]/n:.1f}%)" for k in ("complete", "partial", "missing")})
+
+# repeats: same question judged twice
+same_q = sum(verdict(repeat[q]) == res[q] for q in repeat)
+same_p = sum(repeat[q][p] == main[q][p] for q in repeat for p in repeat[q])
+tot_p = sum(len(repeat[q]) for q in repeat)
+print(f"repeat check: same verdict {same_q} of {len(repeat)} questions; same passage label {same_p} of {tot_p}")
+
+# passages
+pc = Counter(v for f in main.values() for v in f.values()); tp = sum(pc.values())
+print("passages:", {k: f"{pc[k]} ({100*pc[k]/tp:.1f}%)" for k in ("full", "part", "none")})
+
+def table(title, groupkey):
+    g = defaultdict(Counter)
+    for qid, v in res.items(): g[groupkey(questions[qid])][v] += 1
+    print(f"\nby {title}:   n   complete  partial  missing")
+    for k, cc in sorted(g.items(), key=lambda kv: -sum(kv[1].values())):
+        t = sum(cc.values()); print(f"  {k:22}{t:5}  {100*cc['complete']/t:7.1f}% {100*cc['partial']/t:7.1f}% {100*cc['missing']/t:7.1f}%")
+table("company", lambda q: q["company"])
+table("question type", lambda q: q["type"])
+table("number of supporting facts (1, 2, 3+)", lambda q: min(len(q["supporting_facts"]), 3))
+json.dump({"questions": res, "main": main, "repeat": repeat}, open(HERE / "results.json", "w"), indent=1)

@@ -1,0 +1,664 @@
+JUDGE BATCH 26: 22 questions
+
+QUESTION q0501: Who received the Chancellor’s Award for Excellence in Teaching in 2024?
+EXPECTED PASSAGES:
+  [P1] (file: awards_and_recognition.md) Dr. Simone L. Marquez received the Chancellor’s Award for Excellence in Teaching in 2024 for her distinguished teaching and innovative curriculum development in applied mathematics.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Cendara University | Document: sports_programs | Section: Cendara University Sports Overview > Athlete Recognition and Scholarships
+2024 Major Award Winners:
+- Athlete of the Year: Tessa Lim (Swimming)
+- Scholar-Athlete Award: David O’Connor (Tennis; GPA 3.96)
+- Spirit Award: Jalil Sandor (Soccer; Community leadership)
+- Outstanding First-year Athlete: Nina Castillo (Cross Country)
+--- [2] Company: Cendara University | Document: awards_and_recognition | Section: Cendara University > Awards and Recognition > Faculty Recognition (2023–2024)
+- Name: Dr. Mikhail Valenko | Department: Urban Studies | Award: Urban Planning Impact Fellow | Organization: Nat. Planning Inst. | Date: January 2024
+- Name: Prof. Rita Chen | Department: Theater Arts | Award: Outstanding Creative Educator | Organization: State Arts Council | Date: October 2023
+- Name: Dr. Sarah Oluwatunji | Department: Biology | Award: Life Sciences Research Advancement Medal | Organization: BioSociety North | Date: March 2024
+--- [3] Company: Cendara University | Document: research_overview | Section: Cendara University Research Overview > Scholarly Achievements > Recent Highlights (2022–2024):
+- Dr. Haruto Sakamoto awarded the 2023 Lendera Prize in Neuroscience for breakthrough Alzheimer’s research.
+- Urban Resilience Initiative (CII) awarded silver in the American Planning Association’s 2024 Innovation Awards.
+- Dr. Maya Lin named to the National Academy of Engineering, 2024 cohort.
+- Prof. Yasmin Daoud’s book Narrating the Nation selected as a finalist for the 2023 Griffin Literary Award.
+- Center for Sustainable Futures led Cendara to rank #9 in the 2023 Green Campuses Index.
+- Santoro Digital Humanities Lab’s “Mapping Lost Languages” recognized as a 2023 Digital Heritage Project of Distinction by the Digital Humanities Council.
+- Dr. Emily Shong elected President of the Lendera State Psychological Association.
+- Dr. Anika Mbogo appointed to the National Science Foundation’s Renewable Energy Advisory Panel, 2023-26.
+- Patents Awarded:
+  - Rapid Saliva-Based COVID-19 Test Kit (CIBR, 2022)
+  - Microgrid Control Algorithm for Distributed Solar Arrays (2023)
+  - Augmented Reality Fieldwork Platform for Education (Digital Humanities, 2023)
+--- [4] Company: Cendara University | Document: research_overview | Section: Cendara University Research Overview > Notable Recent Events
+- 2023: Inaugural Cendara Interdisciplinary Research Symposium attracted 400+ participants, including representatives from academia, industry, and government.
+- 2024: Launch of the “Global Health Futures Lecture Series” by CGS, featuring Nobel laureate Dr. Maria Sosa.
+- 2023: “Innovation in Action” Hackathon at CII—teams developed solutions addressing urban heat islands, accessible public transit, and disaster recovery communications.
+--- [5] Company: Cendara University | Document: awards_and_recognition | Section: Cendara University > Awards and Recognition > Student Achievement Highlights
+- Intercollegiate Ethics Bowl Champions
+  - The Cendara Debate Society triumphed in the Northeast Intercollegiate Ethics Bowl, defeating nine regional universities, March 2024.
+- Meridian Technology Prize Finalist
+  - Team AquaAdapt (Katherine Su, Omar Bedeir, Linh Phan) reached the finals for their development of an affordable portable water purifier, April 2024.
+- First Place, National Short Film Festival
+  - “Reflections of Tomorrow,” directed by senior media studies student Elena DiLuca, won top honors for original screenplay, November 2023.
+
+======================================================================
+QUESTION q0516: How does Adaptive Cruise Control differ from Traditional Cruise Control?
+EXPECTED PASSAGES:
+  [P1] (file: Adaptive Cruise Control (ACC).md) Traditional Cruise Control maintains a set vehicle speed as chosen by the driver. In contrast, Adaptive Cruise Control uses sensors to detect vehicles ahead and can increase, decrease, or maintain speed based on traffic conditions, including automatic braking and acceleration.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Aventro Motors | Document: adaptive cruise control (acc) | Section: Adaptive Cruise Control (ACC): What is it & How Does it Work? > What is Adaptive Cruise Control?
+- Traditional Cruise Control: Maintains a set vehicle speed as chosen by the driver.
+- Adaptive Cruise Control: Uses sensors to detect vehicles ahead and can increase, decrease, or maintain speed based on traffic conditions.
+--- [2] Company: Aventro Motors | Document: adaptive cruise control (acc) | Section: Adaptive Cruise Control (ACC): What is it & How Does it Work? > Overview
+Adaptive Cruise Control (ACC) is an advanced driver assistance system (ADAS) designed to automatically adjust a vehicle’s cruising speed to maintain a safe following distance from vehicles ahead. It’s an evolution of traditional cruise control, offering greater safety, comfort, and convenience—especially in highway and stop-and-go traffic scenarios.
+--- [3] Company: Aventro Motors | Document: adaptive cruise control (acc) | Section: Adaptive Cruise Control (ACC): What is it & How Does it Work? > Summary Table
+- Feature: Maintains Set Speed | Traditional Cruise Control: Yes | Adaptive Cruise Control: Yes
+- Feature: Senses Vehicles Ahead | Traditional Cruise Control: No | Adaptive Cruise Control: Yes
+- Feature: Adjusts Following Gap | Traditional Cruise Control: No | Adaptive Cruise Control: Yes
+- Feature: Automatic Braking | Traditional Cruise Control: No | Adaptive Cruise Control: Yes
+- Feature: Resumes after Stopping | Traditional Cruise Control: No | Adaptive Cruise Control: In advanced ACC
+--- [4] Company: Aventro Motors | Document: adaptive cruise control (acc) | Section: Adaptive Cruise Control (ACC): What is it & How Does it Work? > Terminology
+- ACC: Adaptive Cruise Control
+- ADAS: Advanced Driver Assistance Systems
+--- [5] Company: Aventro Motors | Document: adaptive cruise control (acc) | Section: Adaptive Cruise Control (ACC): What is it & How Does it Work? > References
+- NHTSA: Adaptive Cruise Control (https://www.nhtsa.gov/equipment/adaptive-cruise-control)
+- SAE International: ADAS Features Guide (https://www.sae.org)
+- Vehicle Owner’s Manuals (Various Manufacturers)
+
+======================================================================
+QUESTION q0510: What are the key features of the Aventro Edge Sedan?
+EXPECTED PASSAGES:
+  [P1] (file: Aventro Edge Sedan.md) The Aventro Edge Sedan is a sophisticated blend of contemporary design, innovative technology, and reliable performance. It includes advanced connectivity and safety features suitable for both city and highway use.
+  [P2] (file: Aventro Edge Sedan.md) Key features include LED DRLs & Headlamps, projector headlamps, cruise control, wireless charging, automatic climate control, rear AC vent, push button start, keyless entry, rear parking sensors, and electrically adjustable ORVMs. Fast charging is available in the electric variant.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Aventro Motors | Document: aventro edge sedan | Section: Aventro Edge Sedan > Overview
+The Aventro Edge Sedan is a sophisticated blend of contemporary design, innovative technology, and reliable performance. Aimed at customers who value comfort, safety, and modern features, the Edge comes in a variety of engine options, packed with advanced connectivity and safety features for city and highway use alike.
+--- [2] Company: Aventro Motors | Document: aventro prime sedan | Section: Aventro Prime Sedan > Overview
+The Aventro Prime is an advanced sedan that blends style, comfort, and technology for the discerning modern driver. Designed for those who seek luxury and performance, the Prime boasts a sleek aerodynamic profile, a spacious interior, and state-of-the-art features across its variants. The Prime is available in four efficient powertrains: Petrol, Diesel, Electric, and Hybrid.
+--- [3] Company: Aventro Motors | Document: aventro swift sedan | Section: Aventro Swift Sedan
+Experience the next level of comfort, technology, and safety with the Aventro Swift Sedan!
+--- [4] Company: Aventro Motors | Document: aventro bolt sedan | Section: Aventro Motors Pvt. Ltd. > Why Choose Bolt Sedan?
+Aventro Bolt Sedan is designed for buyers seeking a blend of performance, advanced technology, comfort, and safety—all at an accessible price point.
+--- [5] Company: Aventro Motors | Document: aventro bolt sedan | Section: Aventro Motors Pvt. Ltd. > Bolt Sedan
+Aventro Bolt Sedan is a premium mid-size sedan from Aventro Motors, designed for comfort, performance, and innovation. It is available in four fuel types—Petrol, Diesel, Electric, and Hybrid—each offered in three trims: Base, X, and ZX.
+
+======================================================================
+QUESTION q0506: How does NURS 221 differ from NURS 220 in the Nursing program?
+EXPECTED PASSAGES:
+  [P1] (file: dept_of_Nursing_Catalog.md) NURS 220: Medical-Surgical Nursing I focuses on common medical and surgical health problems with emphasis on assessment and intervention. NURS 221: Medical-Surgical Nursing II builds on NURS 220 by addressing complex health conditions and advanced intervention techniques.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Cendara University | Document: dept_of_nursing_catalog | Section: Cendara University > Elective Courses > NURS 350: Gerontological Nursing
+- Description:
+  - Explores the unique healthcare needs and challenges in nursing older adults. Addresses chronic disease management, cognitive decline, and elder care advocacy.
+- Prerequisites: NURS 221
+- Credit Hours: 3
+--- [2] Company: Cendara University | Document: dept_of_nursing_catalog | Section: Cendara University > Year 4 Courses > NURS 420: Advanced Clinical Practicum
+- Description:
+  - Provides intensive clinical immersion across multiple specialties, including critical care, emergency, and surgical nursing. Students work closely with assigned preceptors in partner hospitals.
+- Prerequisites: NURS 221, completion of all previous clinical courses
+- Credit Hours: 6
+--- [3] Company: Cendara University | Document: dept_of_nursing_catalog | Section: Cendara University > Elective Courses > NURS 360: Disaster & Emergency Nursing
+- Description:
+  - Prepares students to manage nursing care in disaster, crisis, and mass casualty situations. Focuses on triage, crisis intervention, and readiness planning.
+- Prerequisites: NURS 221
+- Credit Hours: 2
+--- [4] Company: Cendara University | Document: dept_of_nursing_catalog | Section: Cendara University > Year 3 Courses > NURS 312: Maternity & Women’s Health Nursing
+- Description:
+  - Examines nursing roles in prenatal, perinatal, and postpartum care. Addresses family planning, newborn assessment, and reproductive health issues.
+- Prerequisites: NURS 221
+- Credit Hours: 3
+--- [5] Company: Cendara University | Document: dept_of_nursing_catalog | Section: Cendara University > Year 4 Courses > NURS 410: Leadership & Management in Nursing
+- Description:
+  - Explores concepts of leadership, management theory, and interprofessional teamwork in healthcare settings. Includes quality improvement and resource management.
+- Prerequisites: NURS 221, Senior Standing
+- Credit Hours: 3
+
+======================================================================
+QUESTION q0514: What engine options are available for the Aventro Edge Sedan?
+EXPECTED PASSAGES:
+  [P1] (file: Aventro Edge Sedan.md) The Aventro Edge Sedan offers a variety of engine options to cater to different customer preferences: a 1.5L Turbo Petrol with 120 HP, a 1.6L Turbo Diesel with 115 HP, a 55kWh Battery Electric with a 380 km ARAI Range, and a 1.5L Petrol + 48V Mild Hybrid System.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Aventro Motors | Document: aventro edge sedan | Section: Aventro Edge Sedan > Overview
+The Aventro Edge Sedan is a sophisticated blend of contemporary design, innovative technology, and reliable performance. Aimed at customers who value comfort, safety, and modern features, the Edge comes in a variety of engine options, packed with advanced connectivity and safety features for city and highway use alike.
+--- [2] Company: Aventro Motors | Document: aventro prime sedan | Section: Aventro Prime Sedan > Overview
+The Aventro Prime is an advanced sedan that blends style, comfort, and technology for the discerning modern driver. Designed for those who seek luxury and performance, the Prime boasts a sleek aerodynamic profile, a spacious interior, and state-of-the-art features across its variants. The Prime is available in four efficient powertrains: Petrol, Diesel, Electric, and Hybrid.
+--- [3] Company: Aventro Motors | Document: aventro bolt sedan | Section: Aventro Motors Pvt. Ltd. > Bolt Sedan
+Aventro Bolt Sedan is a premium mid-size sedan from Aventro Motors, designed for comfort, performance, and innovation. It is available in four fuel types—Petrol, Diesel, Electric, and Hybrid—each offered in three trims: Base, X, and ZX.
+--- [4] Company: Aventro Motors | Document: aventro edge sedan | Section: Aventro Edge Sedan > Variants & Pricing
+- Variant: Edge Sedan Petrol Base | Engine Type: Petrol | Price (Lakh ₹): 9.8 | Key Features: 8-inch Infotainment, ABS, Dual Airbags, LED DRL
+- Variant: Edge Sedan Petrol X | Engine Type: Petrol | Price (Lakh ₹): 10.3 | Key Features: 11-inch Infotainment System, ADAS Level 1, Rear Camera, Wireless Charging
+- Variant: Edge Sedan Petrol ZX | Engine Type: Petrol | Price (Lakh ₹): 10.8 | Key Features: 360 Camera, 11-inch Infotainment (Harman Audio), ADAS Level 2, Leather Seats, Premium Alloys, Ambient Lighting
+- Variant: Edge Sedan Diesel Base | Engine Type: Diesel | Price (Lakh ₹): 13.8 | Key Features: (Features as per Petrol Base)
+- Variant: Edge Sedan Diesel X | Engine Type: Diesel | Price (Lakh ₹): 14.3 | Key Features: (Features as per Petrol X)
+- Variant: Edge Sedan Diesel ZX | Engine Type: Diesel | Price (Lakh ₹): 14.8 | Key Features: (Features as per Petrol ZX)
+- Variant: Edge Sedan Electric Base | Engine Type: Electric | Price (Lakh ₹): 16.8 | Key Features: (Features as per Petrol Base, Fast Charging Support, EV Range 380km*)
+- Variant: Edge Sedan Electric X | Engine Type: Electric | Price (Lakh ₹): 17.3 | Key Features: (Features as per Petrol X, Fast Charging Support)
+- Variant: Edge Sedan Electric ZX | Engine Type: Electric | Price (Lakh ₹): 17.8 | Key Features: (Features as per Petrol ZX, Fast Charging Support)
+- Variant: Edge Sedan Hybrid Base | Engine Type: Hybrid | Price (Lakh ₹): 13.3 | Key Features: (Features as per Petrol Base)
+- Variant: Edge Sedan Hybrid X | Engine Type: Hybrid | Price (Lakh ₹): 13.8 | Key Features: (Features as per Petrol X)
+- Variant: Edge Sedan Hybrid ZX | Engine Type: Hybrid | Price (Lakh ₹): 14.3 | Key Features: (Features as per Petrol ZX)
+--- [5] Company: Aventro Motors | Document: aventro swift sedan | Section: Aventro Swift Sedan
+Experience the next level of comfort, technology, and safety with the Aventro Swift Sedan!
+
+======================================================================
+QUESTION q0512: Is cruise control available in all variants of the Aventro Edge Sedan?
+EXPECTED PASSAGES:
+  [P1] (file: Aventro Edge Sedan.md) Yes, cruise control is listed as a feature in the Aventro Edge Sedan. The detailed list of features includes cruise control, which suggests its availability across all variants.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Aventro Motors | Document: aventro edge sedan | Section: Aventro Edge Sedan > Overview
+The Aventro Edge Sedan is a sophisticated blend of contemporary design, innovative technology, and reliable performance. Aimed at customers who value comfort, safety, and modern features, the Edge comes in a variety of engine options, packed with advanced connectivity and safety features for city and highway use alike.
+--- [2] Company: Aventro Motors | Document: traction control | Section: Traction Control > Traction Control in Aventro Motors Cars
+Most modern vehicles, including Aventro Motors models across Hatchback, Sedan, and SUV variants, are equipped with traction control as standard or optional, especially in ZX or higher trim levels. This is part of Aventro's commitment to vehicle safety and performance under varied driving conditions.
+--- [3] Company: Aventro Motors | Document: adjusting the seat positions | Section: Adjusting the Seat Positions in Aventro Motors Vehicles
+Drive safe, drive smart with Aventro!
+--- [4] Company: Aventro Motors | Document: aventro prime sedan | Section: Aventro Prime Sedan > Overview
+The Aventro Prime is an advanced sedan that blends style, comfort, and technology for the discerning modern driver. Designed for those who seek luxury and performance, the Prime boasts a sleek aerodynamic profile, a spacious interior, and state-of-the-art features across its variants. The Prime is available in four efficient powertrains: Petrol, Diesel, Electric, and Hybrid.
+--- [5] Company: Aventro Motors | Document: pre-owned certified cars | Section: Aventro Motors Pvt. Ltd. > Buy with Confidence
+Find your dream pre-owned Aventro model — hatchback, sedan, SUV, electric, hybrid & more — with nationwide service support at over 20+ major cities.
+
+======================================================================
+QUESTION q0517: What are the advantages of using Adaptive Cruise Control?
+EXPECTED PASSAGES:
+  [P1] (file: Adaptive Cruise Control (ACC).md) Adaptive Cruise Control offers several advantages, including increased safety by reducing the risk of rear-end collisions, convenience by reducing driver fatigue on long trips and in traffic jams, and improved efficiency through optimized speed and braking, potentially enhancing fuel economy.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Aventro Motors | Document: adaptive cruise control (acc) | Section: Adaptive Cruise Control (ACC): What is it & How Does it Work? > Overview
+Adaptive Cruise Control (ACC) is an advanced driver assistance system (ADAS) designed to automatically adjust a vehicle’s cruising speed to maintain a safe following distance from vehicles ahead. It’s an evolution of traditional cruise control, offering greater safety, comfort, and convenience—especially in highway and stop-and-go traffic scenarios.
+--- [2] Company: Aventro Motors | Document: adaptive cruise control (acc) | Section: Adaptive Cruise Control (ACC): What is it & How Does it Work? > What is Adaptive Cruise Control?
+- Traditional Cruise Control: Maintains a set vehicle speed as chosen by the driver.
+- Adaptive Cruise Control: Uses sensors to detect vehicles ahead and can increase, decrease, or maintain speed based on traffic conditions.
+--- [3] Company: Aventro Motors | Document: adaptive cruise control (acc) | Section: Adaptive Cruise Control (ACC): What is it & How Does it Work? > Terminology
+- ACC: Adaptive Cruise Control
+- ADAS: Advanced Driver Assistance Systems
+--- [4] Company: Aventro Motors | Document: adaptive cruise control (acc) | Section: Adaptive Cruise Control (ACC): What is it & How Does it Work? > Summary Table
+- Feature: Maintains Set Speed | Traditional Cruise Control: Yes | Adaptive Cruise Control: Yes
+- Feature: Senses Vehicles Ahead | Traditional Cruise Control: No | Adaptive Cruise Control: Yes
+- Feature: Adjusts Following Gap | Traditional Cruise Control: No | Adaptive Cruise Control: Yes
+- Feature: Automatic Braking | Traditional Cruise Control: No | Adaptive Cruise Control: Yes
+- Feature: Resumes after Stopping | Traditional Cruise Control: No | Adaptive Cruise Control: In advanced ACC
+--- [5] Company: Aventro Motors | Document: adaptive cruise control (acc) | Section: Adaptive Cruise Control (ACC): What is it & How Does it Work? > References
+- NHTSA: Adaptive Cruise Control (https://www.nhtsa.gov/equipment/adaptive-cruise-control)
+- SAE International: ADAS Features Guide (https://www.sae.org)
+- Vehicle Owner’s Manuals (Various Manufacturers)
+
+======================================================================
+QUESTION q0481: Why might a student choose to use the Wellness & Accessibility Garden at Cendara University?
+EXPECTED PASSAGES:
+  [P1] (file: infrastructure.md) The Wellness & Accessibility Garden near Sterling Academic Library offers sensory gardens with wheelchair-accessible paths, quiet reflection benches, and a mindfulness labyrinth. These features provide a peaceful environment, promoting relaxation, accessibility, and an opportunity to engage in guided walking groups during spring and autumn.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Cendara University | Document: employee_handbook | Section: Cendara University Employee Handbook > Company Culture
+Thank you for being a part of Cendara University’s vibrant academic community!
+--- [2] Company: Cendara University | Document: university_overview | Section: Founding History & Milestones > Key Milestones > 2021: COVID-19 Response and Remote Innovation
+- Rapid transition to hybrid learning models.
+- Launch of the Cendara Health and Wellness Collaborative supporting student and community mental health.
+--- [3] Company: Cendara University | Document: international_student_guide | Section: Final Tips for Success
+We are delighted you chose Cendara University. Welcome to your new academic home!
+--- [4] Company: Cendara University | Document: university_overview | Section: Founding History & Milestones > Key Milestones > 1956: Founding & Inaugural Class
+- Cendara College opens its doors to students in August.
+- First academic programs offered in Humanities, Natural Sciences, and Teacher Education.
+--- [5] Company: Cendara University | Document: campus_overview | Section: Cendara University Campus Overview > Grounds and Outdoor Spaces
+- Cendara Arboretum (20 acres): Managed collection of native and exotic plants, walking trails, and an outdoor classroom amphitheater.
+- East Lake: Man-made, 3-acre lake with surrounding picnic and study areas.
+- Reflection Garden: Dedicated quiet zone adjacent to Samuelson Library, used for meditation and outdoor study.
+- Bike & Pedestrian Paths: Five miles of interconnected, ADA-accessible trails linking all campus sectors.
+
+======================================================================
+QUESTION q0503: Why was Dr. Priyanka Halson recognized with the Distinguished Alumni Achievement Award?
+EXPECTED PASSAGES:
+  [P1] (file: awards_and_recognition.md) Dr. Priyanka Halson was recognized with the Distinguished Alumni Achievement Award for pioneering advancements in heart disease diagnostics and her commitment to global health advocacy, exemplifying Cendara values.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Cendara University | Document: awards_and_recognition | Section: Cendara University > Awards and Recognition > 2023–2024 University Honors > Distinguished Alumni Achievement Award
+Recipient: Dr. Priyanka Halson (Class of 2005)
+Field: Medical Research
+Presented on: March 15, 2024
+Citation:
+Dr. Halson, Director of Cardiology at Meridian General Hospital, has pioneered advancements in heart disease diagnostics, receiving international acclaim. Her commitment to global health advocacy exemplifies Cendara values.
+--- [2] Company: Cendara University | Document: awards_and_recognition | Section: Cendara University > Awards and Recognition > Faculty Recognition (2023–2024)
+- Name: Dr. Mikhail Valenko | Department: Urban Studies | Award: Urban Planning Impact Fellow | Organization: Nat. Planning Inst. | Date: January 2024
+- Name: Prof. Rita Chen | Department: Theater Arts | Award: Outstanding Creative Educator | Organization: State Arts Council | Date: October 2023
+- Name: Dr. Sarah Oluwatunji | Department: Biology | Award: Life Sciences Research Advancement Medal | Organization: BioSociety North | Date: March 2024
+--- [3] Company: Cendara University | Document: awards_and_recognition | Section: Cendara University > Awards and Recognition > 2023–2024 University Honors > Chancellor’s Award for Excellence in Teaching
+Recipient: Dr. Simone L. Marquez
+Department: Mathematics
+Presented on: May 4, 2024
+Citation:
+Dr. Marquez is recognized for distinguished teaching and innovative curriculum development in applied mathematics. Her engaging approach and dedication to student mentorship have significantly improved departmental outcomes.
+--- [4] Company: Cendara University | Document: placement_report | Section: Cendara University Placement Report > Internship Highlights
+Over 480 students completed industry internships during the 2022-2023 academic year.
+Examples include:
+- Isabella Tran (B.Sc. Computer Science): Software Engineering Intern at Quantia Tech
+- James Olafson (B.B.A. Finance): Financial Analyst Intern at Vanguard
+- Priya Das (B.Sc. Biology): Research Intern at GeneVista Labs
+- Miguel Alvarez (B.Eng. Mechanical): Product Design Intern at Stratovault Solutions
+- Sophie Dlamini (B.N.S. Nursing): Clinical Intern at Kinetix Health
+- Anna Zhao (B.A. English): Editorial Intern at Starling Publishing
+--- [5] Company: Cendara University | Document: research_overview | Section: Cendara University Research Overview > Faculty Publications and Scholarly Output
+Recent Notable Publications:
+- Author(s): Dr. Maya Lin & Dr. Sunil Nair | Title: “Adaptive Solar Grid Optimization in Urban Campuses” | Journal/Publisher: Energy & Environment | Year: 2024
+- Author(s): Prof. Yasmin Daoud | Title: Narrating the Nation: Migration Memory in Modern Literature | Journal/Publisher: University of Holden Press | Year: 2023
+- Author(s): Dr. Haruto Sakamoto | Title: “Neuronal Pathways in Early Alzheimer’s: A Longitudinal Study” | Journal/Publisher: Journal of Neuroscience Advances | Year: 2024
+- Author(s): Dr. Lana Okoro & team | Title: “Virtual Reality for Cultural Preservation: A Case Study” | Journal/Publisher: Digital Humanities Quarterly | Year: 2023
+- Author(s): Dr. Felix Olsen | Title: “Understanding Stem Cell Differentiation in Diabetic Models” | Journal/Publisher: Cell Regeneration | Year: 2023
+- Author(s): Prof. Marla Hayes | Title: “The Impact of Microgrid Policies on Regional Energy Markets” | Journal/Publisher: Journal of Policy Research | Year: 2023
+- Author(s): Dr. Emiliano Vidal | Title: “Smart Wearable Sensors for Public Health Surveillance” | Journal/Publisher: Biomedical Engineering Letters | Year: 2024
+
+======================================================================
+QUESTION q0505: What courses are offered in the first year of the B.N.S. program at Cendara University?
+EXPECTED PASSAGES:
+  [P1] (file: dept_of_Nursing_Catalog.md) The first-year courses in the B.N.S. program include: NURS 101: Foundations of Professional Nursing, NURS 111: Human Anatomy & Physiology I, NURS 112: Human Anatomy & Physiology II, NURS 120: Health Assessment, and NURS 130: Introduction to Clinical Practice.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Cendara University | Document: dept_of_nursing_catalog | Section: Cendara University > Department of Nursing > B.N.S. in Nursing — Course Catalog
+The Bachelor of Nursing Science (B.N.S.) program at Cendara University is designed to prepare students for registered nurse licensure and to excel in modern clinical environments. The curriculum blends rigorous academic coursework with hands-on experience in partner hospitals.
+--- [2] Company: Cendara University | Document: university_overview | Section: Founding History & Milestones > Key Milestones > 1956: Founding & Inaugural Class
+- Cendara College opens its doors to students in August.
+- First academic programs offered in Humanities, Natural Sciences, and Teacher Education.
+--- [3] Company: Cendara University | Document: dept_of_nursing_catalog | Section: Cendara University > Elective Courses
+For further information on course sequencing, graduation requirements, and departmental policies, please refer to the B.N.S. Student Handbook or contact the Department of Nursing at nursing@cendara.edu.
+--- [4] Company: Cendara University | Document: employee_handbook | Section: Cendara University Employee Handbook > Benefits Overview > 3.4 Professional Development
+- Annual stipend of $800 for conferences, workshops, or continuing education.
+- Tuition reimbursement for approved coursework at Cendara or partner institutions (up to 50% tuition).
+- Access to on-campus seminars and leadership training.
+--- [5] Company: Cendara University | Document: employee_handbook | Section: Cendara University Employee Handbook > Company Culture
+Thank you for being a part of Cendara University’s vibrant academic community!
+
+======================================================================
+QUESTION q0507: What is the primary focus of the NURS 340: Community Health Nursing course?
+EXPECTED PASSAGES:
+  [P1] (file: dept_of_Nursing_Catalog.md) NURS 340: Community Health Nursing prepares students to employ health promotion and disease prevention strategies, conduct assessments, and plan interventions in community settings.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Cendara University | Document: dept_of_nursing_catalog | Section: Cendara University > Year 3 Courses > NURS 340: Community Health Nursing
+- Description:
+  - Prepares students to employ health promotion and disease prevention strategies, conduct assessments, and plan interventions in community settings.
+- Prerequisites: NURS 231
+- Credit Hours: 3
+--- [2] Company: Cendara University | Document: dept_of_nursing_catalog | Section: Cendara University > Year 3 Courses > NURS 330: Mental Health Nursing
+- Description:
+  - Focuses on therapeutic communication, psychiatric disorders, and evidence-based interventions in mental health settings.
+- Prerequisites: NURS 221
+- Credit Hours: 3
+--- [3] Company: Cendara University | Document: dept_of_nursing_catalog | Section: Cendara University > Year 2 Courses > NURS 220: Medical-Surgical Nursing I
+- Description:
+  - Introduces the care of adults experiencing common medical and surgical health problems. Integrates knowledge across body systems with emphasis on assessment and intervention.
+- Prerequisites: NURS 120, NURS 130
+- Credit Hours: 4
+--- [4] Company: Cendara University | Document: dept_of_nursing_catalog | Section: Cendara University > Year 4 Courses > NURS 440: Capstone Seminar
+- Description:
+  - Integrates learning from all previous coursework and clinical experiences. Preparation for the national licensure exam (NCLEX-RN) and transition to professional practice.
+- Prerequisites: NURS 420 (may be taken concurrently)
+- Credit Hours: 3
+--- [5] Company: Cendara University | Document: dept_of_nursing_catalog | Section: Cendara University > Year 1 Courses > NURS 101: Foundations of Professional Nursing
+- Description:
+  - Introduces the core principles, history, and ethical standards of the nursing profession. Emphasizes patient-centered care, communication skills, and professional conduct.
+- Prerequisites: None
+- Credit Hours: 3
+
+======================================================================
+QUESTION q0493: Is there a prerequisite for ENGL 203: British Literature I?
+EXPECTED PASSAGES:
+  [P1] (file: dept_of_English_and_Comp_Litreature_Catalog.md) Yes, ENGL 203: British Literature I requires the completion of ENGL 101 as a prerequisite.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Cendara University | Document: dept_of_english_and_comp_litreature_catalog | Section: Cendara University > Upper-Level Undergraduate and Graduate Courses > ENGL 451: Senior Seminar in English
+Prerequisites: Senior standing; completion of at least two 300-level ENGL courses
+--- [2] Company: Cendara University | Document: dept_of_english_and_comp_litreature_catalog | Section: Cendara University > Undergraduate Courses > ENGL 204: British Literature II
+Credits: 3
+Description:
+Continuation of ENGL 203, focusing on Romanticism, Victorian literature, and Modernism. Authors include Wordsworth, Tennyson, Woolf, and Joyce.
+Prerequisites: ENGL 101
+--- [3] Company: Cendara University | Document: dept_of_english_and_comp_litreature_catalog | Section: Cendara University > Undergraduate Courses > ENGL 203: British Literature I
+Credits: 3
+Description:
+A survey of British literature from the Anglo-Saxon period through the 18th century, including key texts by Chaucer, Shakespeare, and Milton. Attention to literary traditions, historical contexts, and cultural influence.
+Prerequisites: ENGL 101
+--- [4] Company: Cendara University | Document: dept_of_english_and_comp_litreature_catalog | Section: Cendara University > Upper-Level Undergraduate and Graduate Courses > ENGL 332: Advanced Grammar and Style
+Credits: 3
+Description:
+Detailed examination of English grammar and stylistic conventions, emphasizing practical application in editing and writing.
+Prerequisites: ENGL 231
+--- [5] Company: Cendara University | Document: dept_of_english_and_comp_litreature_catalog | Section: Cendara University > Undergraduate Courses > ENGL 299: Special Topics in English
+Credits: 1–3
+Description:
+Rotating topics of current interest in literature, writing, or linguistics. Recent offerings have included "The Gothic Imagination," "Digital Storytelling," and "Eco-Criticism."
+Prerequisites: At least one prior ENGL course
+
+======================================================================
+QUESTION q0511: How does the Aventro Edge Sedan Electric variant compare to the Petrol variant?
+EXPECTED PASSAGES:
+  [P1] (file: Aventro Edge Sedan.md) The Electric variant offers features similar to the Petrol Base but includes fast charging support and has an EV range of 380 km. The Petrol variant comes with engine options like 1.5L Turbo with 120 HP, depending on the model, and standard features like an 8-inch infotainment system, ABS, Dual Airbags, and LED DRL.
+  [P2] (file: Aventro Edge Sedan.md) Both variants offer different price points and key features based on the customer's preference for engine type and additional technological enhancements.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Aventro Motors | Document: aventro edge sedan | Section: Aventro Edge Sedan > Variants & Pricing
+- Variant: Edge Sedan Petrol Base | Engine Type: Petrol | Price (Lakh ₹): 9.8 | Key Features: 8-inch Infotainment, ABS, Dual Airbags, LED DRL
+- Variant: Edge Sedan Petrol X | Engine Type: Petrol | Price (Lakh ₹): 10.3 | Key Features: 11-inch Infotainment System, ADAS Level 1, Rear Camera, Wireless Charging
+- Variant: Edge Sedan Petrol ZX | Engine Type: Petrol | Price (Lakh ₹): 10.8 | Key Features: 360 Camera, 11-inch Infotainment (Harman Audio), ADAS Level 2, Leather Seats, Premium Alloys, Ambient Lighting
+- Variant: Edge Sedan Diesel Base | Engine Type: Diesel | Price (Lakh ₹): 13.8 | Key Features: (Features as per Petrol Base)
+- Variant: Edge Sedan Diesel X | Engine Type: Diesel | Price (Lakh ₹): 14.3 | Key Features: (Features as per Petrol X)
+- Variant: Edge Sedan Diesel ZX | Engine Type: Diesel | Price (Lakh ₹): 14.8 | Key Features: (Features as per Petrol ZX)
+- Variant: Edge Sedan Electric Base | Engine Type: Electric | Price (Lakh ₹): 16.8 | Key Features: (Features as per Petrol Base, Fast Charging Support, EV Range 380km*)
+- Variant: Edge Sedan Electric X | Engine Type: Electric | Price (Lakh ₹): 17.3 | Key Features: (Features as per Petrol X, Fast Charging Support)
+- Variant: Edge Sedan Electric ZX | Engine Type: Electric | Price (Lakh ₹): 17.8 | Key Features: (Features as per Petrol ZX, Fast Charging Support)
+- Variant: Edge Sedan Hybrid Base | Engine Type: Hybrid | Price (Lakh ₹): 13.3 | Key Features: (Features as per Petrol Base)
+- Variant: Edge Sedan Hybrid X | Engine Type: Hybrid | Price (Lakh ₹): 13.8 | Key Features: (Features as per Petrol X)
+- Variant: Edge Sedan Hybrid ZX | Engine Type: Hybrid | Price (Lakh ₹): 14.3 | Key Features: (Features as per Petrol ZX)
+--- [2] Company: Aventro Motors | Document: aventro edge sedan | Section: Aventro Edge Sedan > Overview
+The Aventro Edge Sedan is a sophisticated blend of contemporary design, innovative technology, and reliable performance. Aimed at customers who value comfort, safety, and modern features, the Edge comes in a variety of engine options, packed with advanced connectivity and safety features for city and highway use alike.
+--- [3] Company: Aventro Motors | Document: aventro prime sedan | Section: Aventro Prime Sedan > Overview
+The Aventro Prime is an advanced sedan that blends style, comfort, and technology for the discerning modern driver. Designed for those who seek luxury and performance, the Prime boasts a sleek aerodynamic profile, a spacious interior, and state-of-the-art features across its variants. The Prime is available in four efficient powertrains: Petrol, Diesel, Electric, and Hybrid.
+--- [4] Company: Aventro Motors | Document: aventro edge sedan | Section: Aventro Edge Sedan > Available Engine Options
+- Petrol: 1.5L Turbo, 120 HP
+- Diesel: 1.6L Turbo, 115 HP
+- Electric: 55kWh Battery, 380 km ARAI Range*
+- Hybrid: 1.5L Petrol + 48V Mild Hybrid System
+--- [5] Company: Aventro Motors | Document: aventro bolt sedan | Section: Aventro Motors Pvt. Ltd. > Bolt Sedan
+Aventro Bolt Sedan is a premium mid-size sedan from Aventro Motors, designed for comfort, performance, and innovation. It is available in four fuel types—Petrol, Diesel, Electric, and Hybrid—each offered in three trims: Base, X, and ZX.
+
+======================================================================
+QUESTION q0508: What are the prerequisites for the NURS 420: Advanced Clinical Practicum?
+EXPECTED PASSAGES:
+  [P1] (file: dept_of_Nursing_Catalog.md) The prerequisites for NURS 420 include NURS 221 and the completion of all previous clinical courses.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Cendara University | Document: dept_of_nursing_catalog | Section: Cendara University > Year 4 Courses > NURS 440: Capstone Seminar
+- Description:
+  - Integrates learning from all previous coursework and clinical experiences. Preparation for the national licensure exam (NCLEX-RN) and transition to professional practice.
+- Prerequisites: NURS 420 (may be taken concurrently)
+- Credit Hours: 3
+--- [2] Company: Cendara University | Document: dept_of_nursing_catalog | Section: Cendara University > Year 2 Courses > NURS 221: Medical-Surgical Nursing II
+- Description:
+  - Builds on NURS 220 by addressing complex health conditions and advanced intervention techniques. Includes simulation and clinical rotations.
+- Prerequisites: NURS 220
+- Credit Hours: 4
+--- [3] Company: Cendara University | Document: dept_of_nursing_catalog | Section: Cendara University > Elective Courses > NURS 350: Gerontological Nursing
+- Description:
+  - Explores the unique healthcare needs and challenges in nursing older adults. Addresses chronic disease management, cognitive decline, and elder care advocacy.
+- Prerequisites: NURS 221
+- Credit Hours: 3
+--- [4] Company: Cendara University | Document: dept_of_nursing_catalog | Section: Cendara University > Year 4 Courses > NURS 420: Advanced Clinical Practicum
+- Description:
+  - Provides intensive clinical immersion across multiple specialties, including critical care, emergency, and surgical nursing. Students work closely with assigned preceptors in partner hospitals.
+- Prerequisites: NURS 221, completion of all previous clinical courses
+- Credit Hours: 6
+--- [5] Company: Cendara University | Document: dept_of_nursing_catalog | Section: Cendara University > Year 2 Courses > NURS 220: Medical-Surgical Nursing I
+- Description:
+  - Introduces the care of adults experiencing common medical and surgical health problems. Integrates knowledge across body systems with emphasis on assessment and intervention.
+- Prerequisites: NURS 120, NURS 130
+- Credit Hours: 4
+
+======================================================================
+QUESTION q0509: Why is the NURS 440: Capstone Seminar vital for nursing students?
+EXPECTED PASSAGES:
+  [P1] (file: dept_of_Nursing_Catalog.md) The NURS 440: Capstone Seminar integrates learning from all previous coursework and clinical experiences, preparing students for the national licensure exam (NCLEX-RN) and transition to professional practice.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Cendara University | Document: dept_of_curriclumn_catalog | Section: Cendara University Course Catalog > Undergraduate Courses > Bachelor of Education (B.Ed.) in Elementary Education > EDUC 4201: Student Teaching Seminar
+- Description:
+  - Capstone seminar to support students completing their student teaching experience. Emphasizes reflective practice, professional development, and portfolio creation.
+- Prerequisites: Completion of all prior B.Ed. coursework; approval of Department Chair
+- Credit Hours: 3
+--- [2] Company: Cendara University | Document: dept_of_history_catalog | Section: Cendara University > Undergraduate Courses (B.A. in History) > HIST 495: Senior Seminar in History
+Credit Hours: 4
+Description:
+Capstone course featuring advanced research, seminar discussion, and the preparation of a substantial thesis. Required for all senior majors.
+Prerequisites: HIST 350 and senior standing
+--- [3] Company: Cendara University | Document: dept_of_finance_catalog | Section: Cendara University Course Catalog > Department of Finance and Accounting > FINA 480: Seminar in Contemporary Financial Issues
+Description:
+Capstone seminar critically examining current topics and emerging trends in finance, including fintech, environmental finance, and market regulation. Includes guest speakers and case studies.
+- Prerequisites: FINA 401 or Instructor Approval
+- Credit Hours: 3
+--- [4] Company: Cendara University | Document: dept_of_chemistry_catalog | Section: Cendara University Course Catalog > Undergraduate Courses (B.Sc. in Chemistry) > CHEM 495: Senior Thesis
+- Credits: 6
+- Description:
+  - Capstone research project undertaken under faculty supervision. Students conduct original research, write a formal thesis, and present their findings to the department.
+- Prerequisites: CHEM 410, Senior standing
+--- [5] Company: Cendara University | Document: dept_of_english_and_comp_litreature_catalog | Section: Cendara University > Upper-Level Undergraduate and Graduate Courses > ENGL 451: Senior Seminar in English
+Credits: 3
+Description:
+Capstone seminar for senior English majors. Students complete independent research projects and present their findings in a public symposium.
+
+======================================================================
+QUESTION q0519: Does Adaptive Cruise Control require continuous driver attention?
+EXPECTED PASSAGES:
+  [P1] (file: Adaptive Cruise Control (ACC).md) Despite its advanced capabilities, Adaptive Cruise Control is not a substitute for driver attention. The driver must remain alert and ready to take control at all times, as sensor limitations and other factors can impact its performance.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Aventro Motors | Document: adaptive cruise control (acc) | Section: Adaptive Cruise Control (ACC): What is it & How Does it Work? > Overview
+Adaptive Cruise Control (ACC) is an advanced driver assistance system (ADAS) designed to automatically adjust a vehicle’s cruising speed to maintain a safe following distance from vehicles ahead. It’s an evolution of traditional cruise control, offering greater safety, comfort, and convenience—especially in highway and stop-and-go traffic scenarios.
+--- [2] Company: Aventro Motors | Document: adaptive cruise control (acc) | Section: Adaptive Cruise Control (ACC): What is it & How Does it Work? > What is Adaptive Cruise Control?
+- Traditional Cruise Control: Maintains a set vehicle speed as chosen by the driver.
+- Adaptive Cruise Control: Uses sensors to detect vehicles ahead and can increase, decrease, or maintain speed based on traffic conditions.
+--- [3] Company: Aventro Motors | Document: adaptive cruise control (acc) | Section: Adaptive Cruise Control (ACC): What is it & How Does it Work? > Summary Table
+- Feature: Maintains Set Speed | Traditional Cruise Control: Yes | Adaptive Cruise Control: Yes
+- Feature: Senses Vehicles Ahead | Traditional Cruise Control: No | Adaptive Cruise Control: Yes
+- Feature: Adjusts Following Gap | Traditional Cruise Control: No | Adaptive Cruise Control: Yes
+- Feature: Automatic Braking | Traditional Cruise Control: No | Adaptive Cruise Control: Yes
+- Feature: Resumes after Stopping | Traditional Cruise Control: No | Adaptive Cruise Control: In advanced ACC
+--- [4] Company: Aventro Motors | Document: adaptive cruise control (acc) | Section: Adaptive Cruise Control (ACC): What is it & How Does it Work? > Terminology
+- ACC: Adaptive Cruise Control
+- ADAS: Advanced Driver Assistance Systems
+--- [5] Company: Aventro Motors | Document: adaptive cruise control (acc) | Section: Adaptive Cruise Control (ACC): What is it & How Does it Work? > Limitations
+- Sensor Limitations: May be affected by weather conditions, dirt, or obstructions.
+- Not a Substitute for Attention: The driver must remain alert and ready to take control at all times.
+
+======================================================================
+QUESTION q0520: How do I change a tyre on an Aventro Motor vehicle?
+EXPECTED PASSAGES:
+  [P1] (file: Aventro Motors- How to Change a Tyre.md) Changing a flat tyre is a basic and essential automotive skill for every Aventro Motor car owner. This guide will walk you through:
+- Steps to change a tyre
+- Where the spare tyre and toolkit is found in all Aventro models
+- General tips and safety instructions
+---
+## Steps to Change a Tyre
+1. Park Safely
+2. Gather Tools
+3. Remove the Wheel Cover/Hubcap
+4. Loosen the Lug Nuts
+5. Lift the Vehicle with the Jack
+6. Remove the Lug Nuts and Tyre
+7. Mount the Spare Tyre
+8. Lower the Vehicle
+9. Tighten the Lug Nuts
+10. Replace the Hubcap or Wheel Cover (if applicable)
+11. Stow Equipment
+--- 
+## Safety & Tips
+- Never change a tyre on a slope or close to traffic.
+- Use hazard warning triangle if available.
+- After installation, drive slowly and get the spare tyre pressure checked at the nearest Aventro Service Center.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Aventro Motors | Document: aventro motors- how to change a tyre | Section: Aventro Motors: How to Change a Tyre
+Changing a flat tyre is a basic and essential automotive skill for every Aventro Motor car owner. This guide will walk you through:
+- Steps to change a tyre
+- Where the spare tyre and toolkit is found in all Aventro models
+- General tips and safety instructions
+--- [2] Company: Aventro Motors | Document: aventro motors- how to change a tyre | Section: Aventro Motors: How to Change a Tyre > Need Help?
+Aventro offers Roadside Assistance across India. If you are unable to change the tyre, please contact your nearest:
+- Aventro Service Center
+- Or call Aventro Roadside Assistance (see main service manual/contact card in your glove box)
+--- [3] Company: Aventro Motors | Document: aventro motors- how to change a tyre | Section: Aventro Motors: How to Change a Tyre > Safety & Tips
+- Never change a tyre on a slope or close to traffic.
+- Use hazard warning triangle if available.
+- After installation, drive slowly and get the spare tyre pressure checked at the nearest Aventro Service Center.
+- Some spare tyres are “space savers” and are not intended for long distances or high speeds.
+--- [4] Company: Aventro Motors | Document: best ways to use your car ac | Section: Best Ways to Use Your Car AC in All Seasons
+For Aventro Motors Car Owners
+--- [5] Company: Aventro Motors | Document: aventro motors- how to change a tyre | Section: Aventro Motors: How to Change a Tyre
+Drive safe with Aventro Motors!
+
+======================================================================
+QUESTION q0504: How does the award received by the Cendara Debate Society differ from the award won by Elena DiLuca?
+EXPECTED PASSAGES:
+  [P1] (file: awards_and_recognition.md) The Cendara Debate Society won the Intercollegiate Ethics Bowl, triumphing over nine regional universities in March 2024. Elena DiLuca won First Place at the National Short Film Festival for her original screenplay in November 2023.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Cendara University | Document: awards_and_recognition | Section: Cendara University > Awards and Recognition > Student Achievement Highlights
+- Intercollegiate Ethics Bowl Champions
+  - The Cendara Debate Society triumphed in the Northeast Intercollegiate Ethics Bowl, defeating nine regional universities, March 2024.
+- Meridian Technology Prize Finalist
+  - Team AquaAdapt (Katherine Su, Omar Bedeir, Linh Phan) reached the finals for their development of an affordable portable water purifier, April 2024.
+- First Place, National Short Film Festival
+  - “Reflections of Tomorrow,” directed by senior media studies student Elena DiLuca, won top honors for original screenplay, November 2023.
+--- [2] Company: Cendara University | Document: cocurricular_acitivities | Section: Cendara University Co-Curricular and Extra-Curricular Activities > Student Clubs and Organizations > 1. Cendara Debate Society
+- President: Maya Farouk (maya.farouk@cendara.edu)
+- Faculty Advisor: Prof. Lionel Hsu
+- Founded: 1995
+- Description: The Debate Society provides a forum for students passionate about argumentation, rhetoric, and current affairs. Members participate in inter-university competitions and host annual debate workshops for local high schools.
+- Recent Achievement: Champions, 2023 Central Collegiate Invitational.
+--- [3] Company: Cendara University | Document: financial_aid | Section: Cendara University Financial Aid Guide > 2. Scholarships > 2.2 Competitive & Special Achievement Scholarships
+- Scholarship Name: Cendara Arts Fellowship | Who Can Apply: First-year or transfer | Value: $4,000 | Criteria: Portfolio review; visual/performing arts majors
+- Scholarship Name: Cendara STEM Scholars | Who Can Apply: First-year | Value: $8,000 | Criteria: Demonstrated excellence in STEM fields; interview required
+- Scholarship Name: Global Diversity Scholarship | Who Can Apply: Int’l & U.S. students | Value: $5,000–$10,000 | Criteria: Promoting campus diversity; essay & recommendation required
+- Scholarship Name: First-Generation Promise | Who Can Apply: First in family to attend college | Value: $3,500 | Criteria: FAFSA/CSS Profile required; preference for Pell-eligible
+- Scholarship Name: Valentina Mateo Leadership Award | Who Can Apply: All undergraduates | Value: $2,000 | Criteria: Outstanding leadership/service during prior studies
+--- [4] Company: Cendara University | Document: alumni_directory | Section: Cendara University Alumni Directory
+Building Connections. Celebrating Success. Enhancing Cendara Pride.
+--- [5] Company: Cendara University | Document: cocurricular_acitivities | Section: Cendara University Co-Curricular and Extra-Curricular Activities > Student Clubs and Organizations > 3. Literary Arts Collective
+- President: Linnea Bergstrom (linnea.bergstrom@cendara.edu)
+- Faculty Advisor: Prof. Samuel Dilworth
+- Founded: 2006
+- Description: This group nurtures creative writers, poets, and artists. Activities include weekly writing prompts, open mic nights, and publication of “The Cendara Review”—an annual student literary journal.
+- Featured Program: Spring “Writers’ Retreat” at Millbank Estate.
+
+======================================================================
+QUESTION q0518: How does Adaptive Cruise Control work in typical driving conditions?
+EXPECTED PASSAGES:
+  [P1] (file: Adaptive Cruise Control (ACC).md) The driver activates ACC and sets a desired speed and following distance. The system continuously scans the road using radar, lidar, and/or cameras. It maintains the set speed if the road is clear and automatically adjusts speed by controlling throttle and brakes when detecting slower vehicles within the pre-set distance.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Aventro Motors | Document: adaptive cruise control (acc) | Section: Adaptive Cruise Control (ACC): What is it & How Does it Work? > Overview
+Adaptive Cruise Control (ACC) is an advanced driver assistance system (ADAS) designed to automatically adjust a vehicle’s cruising speed to maintain a safe following distance from vehicles ahead. It’s an evolution of traditional cruise control, offering greater safety, comfort, and convenience—especially in highway and stop-and-go traffic scenarios.
+--- [2] Company: Aventro Motors | Document: adaptive cruise control (acc) | Section: Adaptive Cruise Control (ACC): What is it & How Does it Work? > What is Adaptive Cruise Control?
+- Traditional Cruise Control: Maintains a set vehicle speed as chosen by the driver.
+- Adaptive Cruise Control: Uses sensors to detect vehicles ahead and can increase, decrease, or maintain speed based on traffic conditions.
+--- [3] Company: Aventro Motors | Document: adaptive cruise control (acc) | Section: Adaptive Cruise Control (ACC): What is it & How Does it Work? > Terminology
+- ACC: Adaptive Cruise Control
+- ADAS: Advanced Driver Assistance Systems
+--- [4] Company: Aventro Motors | Document: adaptive cruise control (acc) | Section: Adaptive Cruise Control (ACC): What is it & How Does it Work? > Summary Table
+- Feature: Maintains Set Speed | Traditional Cruise Control: Yes | Adaptive Cruise Control: Yes
+- Feature: Senses Vehicles Ahead | Traditional Cruise Control: No | Adaptive Cruise Control: Yes
+- Feature: Adjusts Following Gap | Traditional Cruise Control: No | Adaptive Cruise Control: Yes
+- Feature: Automatic Braking | Traditional Cruise Control: No | Adaptive Cruise Control: Yes
+- Feature: Resumes after Stopping | Traditional Cruise Control: No | Adaptive Cruise Control: In advanced ACC
+--- [5] Company: Aventro Motors | Document: adaptive cruise control (acc) | Section: Adaptive Cruise Control (ACC): What is it & How Does it Work? > References
+- NHTSA: Adaptive Cruise Control (https://www.nhtsa.gov/equipment/adaptive-cruise-control)
+- SAE International: ADAS Features Guide (https://www.sae.org)
+- Vehicle Owner’s Manuals (Various Manufacturers)
+
+======================================================================
+QUESTION q0515: What is Adaptive Cruise Control (ACC)?
+EXPECTED PASSAGES:
+  [P1] (file: Adaptive Cruise Control (ACC).md) Adaptive Cruise Control (ACC) is an advanced driver assistance system (ADAS) designed to automatically adjust a vehicle’s cruising speed to maintain a safe following distance from vehicles ahead. It offers greater safety, comfort, and convenience, particularly in highway and stop-and-go traffic scenarios.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Aventro Motors | Document: adaptive cruise control (acc) | Section: Adaptive Cruise Control (ACC): What is it & How Does it Work? > Overview
+Adaptive Cruise Control (ACC) is an advanced driver assistance system (ADAS) designed to automatically adjust a vehicle’s cruising speed to maintain a safe following distance from vehicles ahead. It’s an evolution of traditional cruise control, offering greater safety, comfort, and convenience—especially in highway and stop-and-go traffic scenarios.
+--- [2] Company: Aventro Motors | Document: adaptive cruise control (acc) | Section: Adaptive Cruise Control (ACC): What is it & How Does it Work? > Terminology
+- ACC: Adaptive Cruise Control
+- ADAS: Advanced Driver Assistance Systems
+--- [3] Company: Aventro Motors | Document: adaptive cruise control (acc) | Section: Adaptive Cruise Control (ACC): What is it & How Does it Work? > What is Adaptive Cruise Control?
+- Traditional Cruise Control: Maintains a set vehicle speed as chosen by the driver.
+- Adaptive Cruise Control: Uses sensors to detect vehicles ahead and can increase, decrease, or maintain speed based on traffic conditions.
+--- [4] Company: Aventro Motors | Document: adaptive cruise control (acc) | Section: Adaptive Cruise Control (ACC): What is it & How Does it Work? > Summary Table
+- Feature: Maintains Set Speed | Traditional Cruise Control: Yes | Adaptive Cruise Control: Yes
+- Feature: Senses Vehicles Ahead | Traditional Cruise Control: No | Adaptive Cruise Control: Yes
+- Feature: Adjusts Following Gap | Traditional Cruise Control: No | Adaptive Cruise Control: Yes
+- Feature: Automatic Braking | Traditional Cruise Control: No | Adaptive Cruise Control: Yes
+- Feature: Resumes after Stopping | Traditional Cruise Control: No | Adaptive Cruise Control: In advanced ACC
+--- [5] Company: Aventro Motors | Document: adaptive cruise control (acc) | Section: Adaptive Cruise Control (ACC): What is it & How Does it Work? > How Does Adaptive Cruise Control Work? > Working Principle
+1. Activation
+  - The driver activates ACC and sets a desired speed and following distance (often via steering wheel controls).
+2. Monitoring
+  - The system continuously scans the road ahead using radar, lidar, and/or cameras.
+3. Detection
+  - If the road ahead is clear, ACC maintains the set speed.
+  - If a slower vehicle is detected within the pre-set following distance, ACC automatically reduces vehicle speed by controlling throttle and brakes.
+4. Control
+  - If the vehicle ahead speeds up, ACC accelerates (up to the set speed limit).
+  - If the vehicle ahead slows down or stops, ACC decelerates and—if equipped with stop & go—can bring the car to a halt.
+5. Resuming
+  - The system accelerates back to the set speed once the lane ahead is clear.
+
+======================================================================
+QUESTION q0502: When was the Distinguished Alumni Achievement Award presented to Dr. Priyanka Halson?
+EXPECTED PASSAGES:
+  [P1] (file: awards_and_recognition.md) The Distinguished Alumni Achievement Award was presented to Dr. Priyanka Halson on March 15, 2024.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Cendara University | Document: awards_and_recognition | Section: Cendara University > Awards and Recognition > 2023–2024 University Honors > Distinguished Alumni Achievement Award
+Recipient: Dr. Priyanka Halson (Class of 2005)
+Field: Medical Research
+Presented on: March 15, 2024
+Citation:
+Dr. Halson, Director of Cardiology at Meridian General Hospital, has pioneered advancements in heart disease diagnostics, receiving international acclaim. Her commitment to global health advocacy exemplifies Cendara values.
+--- [2] Company: Cendara University | Document: awards_and_recognition | Section: Cendara University > Awards and Recognition > Faculty Recognition (2023–2024)
+- Name: Dr. Mikhail Valenko | Department: Urban Studies | Award: Urban Planning Impact Fellow | Organization: Nat. Planning Inst. | Date: January 2024
+- Name: Prof. Rita Chen | Department: Theater Arts | Award: Outstanding Creative Educator | Organization: State Arts Council | Date: October 2023
+- Name: Dr. Sarah Oluwatunji | Department: Biology | Award: Life Sciences Research Advancement Medal | Organization: BioSociety North | Date: March 2024
+--- [3] Company: Cendara University | Document: research_overview | Section: Cendara University Research Overview > Faculty Publications and Scholarly Output
+Recent Notable Publications:
+- Author(s): Dr. Maya Lin & Dr. Sunil Nair | Title: “Adaptive Solar Grid Optimization in Urban Campuses” | Journal/Publisher: Energy & Environment | Year: 2024
+- Author(s): Prof. Yasmin Daoud | Title: Narrating the Nation: Migration Memory in Modern Literature | Journal/Publisher: University of Holden Press | Year: 2023
+- Author(s): Dr. Haruto Sakamoto | Title: “Neuronal Pathways in Early Alzheimer’s: A Longitudinal Study” | Journal/Publisher: Journal of Neuroscience Advances | Year: 2024
+- Author(s): Dr. Lana Okoro & team | Title: “Virtual Reality for Cultural Preservation: A Case Study” | Journal/Publisher: Digital Humanities Quarterly | Year: 2023
+- Author(s): Dr. Felix Olsen | Title: “Understanding Stem Cell Differentiation in Diabetic Models” | Journal/Publisher: Cell Regeneration | Year: 2023
+- Author(s): Prof. Marla Hayes | Title: “The Impact of Microgrid Policies on Regional Energy Markets” | Journal/Publisher: Journal of Policy Research | Year: 2023
+- Author(s): Dr. Emiliano Vidal | Title: “Smart Wearable Sensors for Public Health Surveillance” | Journal/Publisher: Biomedical Engineering Letters | Year: 2024
+--- [4] Company: Cendara University | Document: placement_report | Section: Cendara University Placement Report > Internship Highlights
+Over 480 students completed industry internships during the 2022-2023 academic year.
+Examples include:
+- Isabella Tran (B.Sc. Computer Science): Software Engineering Intern at Quantia Tech
+- James Olafson (B.B.A. Finance): Financial Analyst Intern at Vanguard
+- Priya Das (B.Sc. Biology): Research Intern at GeneVista Labs
+- Miguel Alvarez (B.Eng. Mechanical): Product Design Intern at Stratovault Solutions
+- Sophie Dlamini (B.N.S. Nursing): Clinical Intern at Kinetix Health
+- Anna Zhao (B.A. English): Editorial Intern at Starling Publishing
+--- [5] Company: Cendara University | Document: accreditation_status | Section: Cendara University Accreditation Status > 5. Recent Accreditation Milestones
+- 2022: Achieved MCCU reaffirmation with commendation for community-engaged scholarship.
+- 2021: Nursing program awarded “Center of Excellence in Nursing Education” by NCNE.
+- 2019: Awarded “Outstanding Institutional Assessment” by the ABED during engineering re-accreditation review.
+
+======================================================================
+QUESTION q0513: Why does the Aventro Edge ZX Model include a 360-degree camera and ADAS Level 2?
+EXPECTED PASSAGES:
+  [P1] (file: Aventro Edge Sedan.md) The inclusion of a 360-degree camera and ADAS Level 2 in the Edge ZX Model enhances driver assistance and safety. These features provide additional convenience and security by offering advanced technologies like Adaptive Cruise, Lane Change Assist, and Traffic Sign Recognition. This positions the ZX Model as a premium choice for customers seeking enhanced comfort and safety.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Aventro Motors | Document: aventrozoom suv | Section: Aventro Motors Pvt. Ltd. > Key Features & Technology
+- ADAS (Advanced Driver Assistance Systems):
+  - Level 1 (X): Lane departure warning, forward collision warning
+  - Level 2 (ZX): Lane keep assist, adaptive cruise control, emergency braking
+- Infotainment: 7-inch (Base), 11-inch (X & ZX, Harman system on ZX)
+- 360° Camera (ZX only): For effortless parking and tight situations
+- Connected Car Suite: App-based remote commands (lock/unlock, location, diagnostics)
+- Safety: Up to 6 airbags, ESC, ISOfix child seat mounts
+- Luxury: Panoramic sunroof (ZX), leather seats (ZX)
+- Comfort: Rear AC vents, large boot, spacious cabin
+--- [2] Company: Aventro Motors | Document: aventro glory suv | Section: Aventro Motors Pvt. Ltd. > Variants & Prices > Highlighted Features By Variant
+- X Model Highlights:
+  - 11-inch Advanced Touchscreen Infotainment System
+  - ADAS Level 1 (Adaptive Cruise, Lane Assist, Auto Emergency Braking)
+  - Enhanced Connectivity (Android Auto/Apple CarPlay)
+  - Rear Camera & Parking Sensors
+- ZX Model Highlights:
+  - All X features plus:
+  - 360-Degree Camera
+  - 11-inch Infotainment System with Premium Harman Audio
+  - ADAS Level 2 (Includes additional features like Traffic Jam Assist, Lane Centering, Advanced Collision Avoidance)
+  - Premium Leather Seats
+  - Ventilated Front Seats
+  - Powered Driver’s Seat
+--- [3] Company: Aventro Motors | Document: aventro swift sedan | Section: Aventro Swift Sedan > Highlight: Technology Upgrades
+- X Trim:
+  - 11-inch Advanced Touchscreen Infotainment System
+  - ADAS Level 1 (Collision Warning, Lane Assist, Emergency Braking)
+- ZX Trim:
+  - 11-inch Infotainment with Harman Premium Audio System
+  - 360º Camera System
+  - ADAS Level 2 (Adaptive Cruise Control, Traffic Jam Assist, etc.)
+  - Premium Leather Seats
+  - Additional Driver Assistance & Comfort features
+--- [4] Company: Aventro Motors | Document: aventro edge sedan | Section: Aventro Edge Sedan > Variant Key Feature Highlights > Edge ZX Model
+- 360-degree Camera
+- 11-inch Touchscreen Infotainment with Harman Premium Audio
+- ADAS Level 2 (Advanced: Adaptive Cruise, Lane Change Assist, Traffic Sign Recognition)
+- Leather Seats
+- Ambient Interior Lighting
+--- [5] Company: Aventro Motors | Document: aventro aero | Section: Aventro Aero – Model Overview > Feature Highlights by Trim > ZX Trim (Top of the Line)
+- 360-Degree Camera
+- 11-inch Infotainment System
+- Harman Premium Audio System
+- ADAS Level 2:
+  - Adaptive Cruise Control
+  - Lane Centering
+  - Automatic Emergency Braking
+- Leather Seats
+- Wireless charging
+- Ambient cabin lighting
+- Rear-seat armrest with cup holder

@@ -1,0 +1,586 @@
+JUDGE BATCH 23: 22 questions
+
+QUESTION q0441: What is the history behind Cendara University's accreditation?
+EXPECTED PASSAGES:
+  [P1] (file: accreditation_status.md) Cendara University is a fully accredited higher education institution recognized nationally and internationally for its commitment to academic excellence, research innovation, and student support.
+  [P2] (file: accreditation_status.md) Accredited by the Midland Commission on Colleges and Universities (MCCU) since August 15, 1968, with the most recent reaffirmation visit in March 2022. Accreditation is valid through June 2028.
+  [P3] (file: accreditation_status.md) Programmatic accreditation details include Nursing by NCNE (2021–2029), MBA by IABS (2020–2027), Engineering by ABED (2018–2025), among others.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Cendara University | Document: employee_handbook | Section: Cendara University Employee Handbook > Company Culture
+Thank you for being a part of Cendara University’s vibrant academic community!
+--- [2] Company: Cendara University | Document: accreditation_status | Section: Cendara University Accreditation Status > Overview
+Cendara University is a fully accredited higher education institution recognized nationally and internationally for its commitment to academic excellence, research innovation, and student support. Below is a summary of the university’s current accreditation status, accrediting bodies, certification levels, and institutional recognition.
+--- [3] Company: Cendara University | Document: alumni_directory | Section: Cendara University Alumni Directory
+Building Connections. Celebrating Success. Enhancing Cendara Pride.
+--- [4] Company: Cendara University | Document: international_student_guide | Section: Final Tips for Success
+We are delighted you chose Cendara University. Welcome to your new academic home!
+--- [5] Company: Cendara University | Document: university_overview | Section: Founding History & Milestones > Key Milestones > 1964: University Charter Granted
+- Achieved status as Cendara University by state legislature recognition.
+- Expanded campus with the construction of Yale Hall, the first purpose-built academic building.
+
+======================================================================
+QUESTION q0447: What are the office hours for Cendara University's Library Reference Desk?
+EXPECTED PASSAGES:
+  [P1] (file: contact_information.md) | Library Reference Desk | (781) 555-1111 | library@cendara.edu | Whitaker Library, Ground Floor | Mon–Sun, 8:00am–10:00pm |
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Cendara University | Document: contact_information | Section: Cendara University Contact Information > Key Departments
+- Department: Office of Admissions | Phone: (781) 555-1010 | Email: admissions@cendara.edu | Office Location: Walters Hall, Room 120 | Office Hours: Mon–Fri, 8:30am–5:00pm
+- Department: Registrar’s Office | Phone: (781) 555-1020 | Email: registrar@cendara.edu | Office Location: Hayden Building, 1st Floor | Office Hours: Mon–Fri, 9:00am–4:30pm
+- Department: Student Financial Services | Phone: (781) 555-1030 | Email: sfs@cendara.edu | Office Location: Sterling Center, Room 210 | Office Hours: Mon–Fri, 8:00am–4:00pm
+- Department: IT Help Desk | Phone: (781) 555-1070 | Email: helpdesk@cendara.edu | Office Location: Tech Commons, Lower Level | Office Hours: Mon–Fri, 8:00am–6:00pm
+- Department: Office of Student Affairs | Phone: (781) 555-1040 | Email: student.affairs@cendara.edu | Office Location: Beckett Hall, Suite 200 | Office Hours: Mon–Fri, 9:00am–5:00pm
+- Department: Career Services | Phone: (781) 555-1100 | Email: careers@cendara.edu | Office Location: Oliver Center, Room 105 | Office Hours: Mon–Fri, 8:30am–5:00pm
+- Department: Disability Services | Phone: (781) 555-1085 | Email: disability.services@cendara.edu | Office Location: Marcus Hall, Room 117 | Office Hours: Mon–Fri, 9:00am–4:30pm
+- Department: Library Reference Desk | Phone: (781) 555-1111 | Email: library@cendara.edu | Office Location: Whitaker Library, Ground Floor | Office Hours: Mon–Sun, 8:00am–10:00pm
+- Department: Campus Security | Phone: (781) 555-1120 | Email: security@cendara.edu | Office Location: Security Pavilion, South Quad | Office Hours: 24/7
+--- [2] Company: Cendara University | Document: alumni_directory | Section: Cendara University Alumni Directory > Contact the Cendara University Alumni Relations Office
+- Address: Alumni House, 3 Westlake Drive, Cendara City, NY 14921
+- Email: alumni@cendara.edu
+- Phone: +1 (845) 555-1879
+- Office Hours: Monday-Friday, 9:00am–5:30pm
+--- [3] Company: Cendara University | Document: infrastructure | Section: Cendara University Infrastructure Overview > 1. Libraries > a. Sterling Academic Library
+- Location: Main Quad, Central Campus
+- Established: 1964
+- Total Seating Capacity: 640
+- Collection Size:
+  - Books: 242,000
+  - Journals: 7,500 (physical), 12,400 (digital)
+  - Archives: Cendara Historical Manuscript Collection, dating back to the founding of the region
+- Key Facilities:
+  - 24/7 Reading Room
+  - Digital Media Lab
+  - Special Collections Room
+  - 12 Private Study Pods (reservable online)
+  - Assistive Technology Suites
+- Services:
+  - Interlibrary Loan Program
+  - Information Literacy Workshops (weekly)
+  - Research Consultation Appointments
+  - Device Lending (laptops, tablets, e-readers)
+- Contact: library@cendara.edu | 318-555-0194
+--- [4] Company: Cendara University | Document: contact_information | Section: Cendara University Contact Information
+For further assistance, please visit our Contact Us page (http://www.cendara.edu/contact) or call our main switchboard during business hours.
+--- [5] Company: Cendara University | Document: academic_calendar | Section: Cendara University Academic Calendar 2024–2025
+This calendar is subject to change. The most up-to-date information is always available on the Cendara University website or through the Office of the Registrar.
+
+======================================================================
+QUESTION q0449: What departments have 24/7 availability at Cendara University?
+EXPECTED PASSAGES:
+  [P1] (file: contact_information.md) | Campus Security | (781) 555-1120 | security@cendara.edu | Security Pavilion, South Quad | 24/7 |
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Cendara University | Document: infrastructure | Section: Cendara University Infrastructure Overview > 5. Infrastructure Maintenance and Access
+- Maintenance Headquarters:
+  - Facilities Office, Carlow Street
+  - 24/7 emergency maintenance response line: 318-555-0452
+- Accessibility:
+  - All major facilities are ADA-compliant
+  - Mobility van service for students with physical impairments
+  - Maps and virtual tours available at: www.cendara.edu/infrastructure
+--- [2] Company: Cendara University | Document: student_handbook | Section: Cendara University Student Handbook > Student Resources > Technology Support
+- IT Help Desk: helpdesk@cendara.edu, (473) 555-0197
+- Services:
+  - Free campus Wi-Fi (use login: studentID@cendara.edu)
+  - Computer labs in Academic Complex and Library
+  - Software downloads (Microsoft 365, Matlab, Adobe Creative Suite)
+  - 24/7 emergency tech support
+--- [3] Company: Cendara University | Document: international_student_guide | Section: Cendara University International Student Guide > 5. Health, Wellness, and Safety > Campus Safety
+- 24/7 Campus Security patrols and emergency call boxes throughout campus.
+- Night Owl free campus shuttle (operates 7:00 p.m.–2:00 a.m.).
+- Safety App: Cendara Guardian (real-time alerts and check-in).
+--- [4] Company: Cendara University | Document: faculty_directory | Section: Cendara University Faculty Directory
+Below is the current faculty directory for Cendara University, organized by school and department. This directory includes full-time professors, associate professors, assistant professors, and senior lecturers actively teaching and conducting research as of Spring 2024.
+--- [5] Company: Cendara University | Document: infrastructure | Section: Cendara University Infrastructure Overview > 1. Libraries > a. Sterling Academic Library
+- Location: Main Quad, Central Campus
+- Established: 1964
+- Total Seating Capacity: 640
+- Collection Size:
+  - Books: 242,000
+  - Journals: 7,500 (physical), 12,400 (digital)
+  - Archives: Cendara Historical Manuscript Collection, dating back to the founding of the region
+- Key Facilities:
+  - 24/7 Reading Room
+  - Digital Media Lab
+  - Special Collections Room
+  - 12 Private Study Pods (reservable online)
+  - Assistive Technology Suites
+- Services:
+  - Interlibrary Loan Program
+  - Information Literacy Workshops (weekly)
+  - Research Consultation Appointments
+  - Device Lending (laptops, tablets, e-readers)
+- Contact: library@cendara.edu | 318-555-0194
+
+======================================================================
+QUESTION q0442: Why is Cendara University recognized internationally?
+EXPECTED PASSAGES:
+  [P1] (file: accreditation_status.md) Cendara University is recognized internationally for its commitment to academic excellence, research innovation, and student support. It is accredited by recognized bodies such as the Midland Commission on Colleges and Universities and has exchange agreements with universities in Germany, Japan, and Brazil.
+  [P2] (file: accreditation_status.md) Recognized by the International Federation of Universities (IFU) as a member institution in good standing, highlighting its global partnerships and credibility.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Cendara University | Document: employee_handbook | Section: Cendara University Employee Handbook > Company Culture
+Thank you for being a part of Cendara University’s vibrant academic community!
+--- [2] Company: Cendara University | Document: accreditation_status | Section: Cendara University Accreditation Status > Overview
+Cendara University is a fully accredited higher education institution recognized nationally and internationally for its commitment to academic excellence, research innovation, and student support. Below is a summary of the university’s current accreditation status, accrediting bodies, certification levels, and institutional recognition.
+--- [3] Company: Cendara University | Document: international_student_guide | Section: Final Tips for Success
+We are delighted you chose Cendara University. Welcome to your new academic home!
+--- [4] Company: Cendara University | Document: research_overview | Section: Cendara University Research Overview
+Cendara University is recognized for its dynamic research environment, promoting innovation, collaboration, and societal impact across diverse fields. The university maintains a portfolio of vibrant research centers, robust funding partnerships, prolific faculty scholarship, and a tradition of distinguished achievements.
+--- [5] Company: Cendara University | Document: alumni_directory | Section: Cendara University Alumni Directory
+Building Connections. Celebrating Success. Enhancing Cendara Pride.
+
+======================================================================
+QUESTION q0453: What are some topics covered in the core graduate courses for the M.Sc. in Public Health?
+EXPECTED PASSAGES:
+  [P1] (file: dept_of_Public_Health.md) Core graduate courses include Methods in Population Health Research, Advanced Epidemiology, and Health Informatics. Topics cover quantitative and qualitative methods, epidemiologic theory, and health information systems.
+  [P2] (file: dept_of_Public_Health.md) #### PH 501 – Methods in Population Health Research 
+#### PH 510 – Advanced Epidemiology 
+#### PH 520 – Health Informatics
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Cendara University | Document: program_catalog | Section: Cendara University Program Catalog > School of Health Sciences > Department of Public Health
+B.Sc. in Public Health
+Concentrations: Epidemiology, Health Policy, Community Health
+--- [2] Company: Cendara University | Document: program_catalog | Section: Cendara University Program Catalog > School of Health Sciences > Department of Public Health
+M.Sc. in Public Health
+Research in population health, environmental health, health informatics
+--- [3] Company: Cendara University | Document: dept_of_public_health | Section: Cendara University > B.Sc. in Public Health > Capstone > PH 499 – Senior Seminar in Public Health
+Credits: 3
+Prerequisites: Senior standing, completion of core courses
+Description:
+Integrative course focusing on analysis and synthesis of public health knowledge. Students complete a significant project or research paper addressing an emerging public health issue.
+--- [4] Company: Cendara University | Document: dept_of_public_health | Section: Cendara University > B.Sc. in Public Health > Core Required Courses > PH 101 – Introduction to Public Health
+Credits: 3
+Prerequisites: None
+Description:
+A foundational survey of public health principles, history, and the role of public health in society. Topics include epidemiological methods, health systems, disease prevention, and community engagement.
+--- [5] Company: Cendara University | Document: dept_of_public_health | Section: Cendara University > B.Sc. in Public Health > Elective Courses > PH 340 – Maternal and Child Health
+Credits: 3
+Prerequisites: PH 101
+Description:
+Explores public health issues affecting women, infants, and children. Emphasis on health disparities, program development, and policy interventions.
+
+======================================================================
+QUESTION q0457: How does Cendara University's Employee Assistance Program differ from its Retirement Plan?
+EXPECTED PASSAGES:
+  [P1] (file: employee_handbook.md) **Employee Assistance Program (EAP):**
+- Free, confidential counseling (up to 6 sessions per year).
+- Financial consulting, legal assistance, and support resources for all employees and families.
+  [P2] (file: employee_handbook.md) **Retirement Plan:**
+- Participation in the Cendara University Retirement Savings Plan (CURSP) is automatic after 90 days of employment.
+- University matches employee contributions up to 6% of salary.
+- Administered by Granite Financial Services.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Cendara University | Document: employee_handbook | Section: Cendara University Employee Handbook > Benefits Overview > 3.2 Retirement Plan
+- Participation in the Cendara University Retirement Savings Plan (CURSP) is automatic after 90 days of employment.
+- University matches employee contributions up to 6% of salary.
+- Administered by Granite Financial Services.
+- Optional voluntary contributions up to IRS limits.
+--- [2] Company: Cendara University | Document: financial_aid | Section: Cendara University Financial Aid Guide
+Empowering your future, today — Cendara University Financial Assistance
+--- [3] Company: Cendara University | Document: employee_handbook | Section: Cendara University Employee Handbook > Benefits Overview > 3.4 Professional Development
+- Annual stipend of $800 for conferences, workshops, or continuing education.
+- Tuition reimbursement for approved coursework at Cendara or partner institutions (up to 50% tuition).
+- Access to on-campus seminars and leadership training.
+--- [4] Company: Cendara University | Document: financial_aid | Section: Cendara University Financial Aid Guide > 5. Work-Study Employment
+Cendara’s Federal and Institutional Work-Study programs provide part-time, on-campus jobs to assist students in meeting expenses.
+--- [5] Company: Cendara University | Document: financial_aid | Section: Cendara University Financial Aid Guide > 7. Additional Financial Support Resources
+- Outside Scholarships: Students encouraged to apply for external awards (employers, civic groups, national competitions).
+- Payment Plans: Flexible semester installment plans available via the Bursar’s Office.
+- Emergency Assistance Fund: One-time support for unforeseen crises; contact deanofstudents@cendara.edu.
+
+======================================================================
+QUESTION q0443: Is Cendara University licensed by the State?
+EXPECTED PASSAGES:
+  [P1] (file: accreditation_status.md) Cendara University is licensed under the State of Eddington Higher Education Act, Section 312. It holds the current registration number: EDU-340182.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Cendara University | Document: accreditation_status | Section: Cendara University Accreditation Status > 3. State and Federal Recognition
+- State of Eddington Department of Higher Education
+  - Cendara University is licensed under the State of Eddington Higher Education Act, Section 312.
+  - Current registration number: EDU-340182
+- U.S. Department of Education Recognition
+  - Listed as an Eligible Institution for Federal Student Aid (Title IV)
+  - OPE ID: 00721800
+  - Updated status: Compliant as of January 2024
+--- [2] Company: Cendara University | Document: accreditation_status | Section: Cendara University Accreditation Status > Overview
+Cendara University is a fully accredited higher education institution recognized nationally and internationally for its commitment to academic excellence, research innovation, and student support. Below is a summary of the university’s current accreditation status, accrediting bodies, certification levels, and institutional recognition.
+--- [3] Company: Cendara University | Document: employee_handbook | Section: Cendara University Employee Handbook > Company Culture
+Thank you for being a part of Cendara University’s vibrant academic community!
+--- [4] Company: Cendara University | Document: international_student_guide | Section: Final Tips for Success
+We are delighted you chose Cendara University. Welcome to your new academic home!
+--- [5] Company: Cendara University | Document: student_handbook | Section: Cendara University Student Handbook > Campus Overview
+Cendara University is located in the thriving city of Larkspur, blending urban energy with the serenity of a landscaped, modern campus. Founded in 1927, Cendara is home to over 8,000 undergraduate and graduate students. Our campus includes:
+- Arches Academic Complex: Home to the Faculty of Sciences and lecture halls.
+- Silverleaf Library: Centrally located with extensive study spaces and digital resources.
+- Aspen Residence Hall: A state-of-the-art dormitory for first-year students.
+- Willows Student Center: Hub for student organizations and recreational activities.
+- Cendara Athletics Pavilion: Fitness center, swimming pool, and courts.
+
+======================================================================
+QUESTION q0429: Why might a student choose to take ECON 270: Development Economics?
+EXPECTED PASSAGES:
+  [P1] (file: dept_of_Economics_Catalog.md) ECON 270: Development Economics focuses on economic development in low- and middle-income countries. The course emphasizes poverty, inequality, population growth, and policy strategies for promoting sustainable development. It requires ECON 102 as a prerequisite, making it an insightful choice for those interested in understanding and addressing global development challenges.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Cendara University | Document: dept_of_economics_catalog | Section: Cendara University > Undergraduate Courses > ECON 410: Senior Seminar in Economics > Additional Undergraduate Electives
+- ECON 273: Economics of Inequality (3 credits, Prerequisite: ECON 201)
+  - Focuses on measurement and determinants of economic inequality within and across countries.
+- ECON 280: Behavioral Economics (3 credits, Prerequisite: ECON 201)
+  - Explores how psychological factors influence economic decision-making.
+--- [2] Company: Cendara University | Document: dept_of_economics_catalog | Section: Cendara University > Graduate Courses > ECON 599: Thesis in Economics > Graduate Electives
+- ECON 582: Topics in Development Economics (3 credits, Prerequisites: ECON 510)
+  - In-depth study of advanced issues in economic development, including field experiments and policy interventions.
+- ECON 584: Advanced Econometrics (3 credits, Prerequisites: ECON 530)
+  - Advanced topics: limited dependent variables, instrumental variables, and nonlinear models.
+--- [3] Company: Cendara University | Document: dept_of_economics_catalog | Section: Cendara University > Graduate Courses > ECON 520: Advanced Macroeconomic Theory
+Credits: 4
+Description:
+Explores advanced models of economic growth, expectations, and policy analysis. Topics include real business cycle theory and dynamic stochastic general equilibrium.
+Prerequisites: ECON 202 or equivalent
+--- [4] Company: Cendara University | Document: dept_of_economics_catalog | Section: Cendara University > Undergraduate Courses > ECON 360: Environmental Economics
+Credits: 3
+Description:
+Study of the economics of environmental policy, natural resource management, and sustainability. Discussion of market-based solutions to environmental challenges.
+Prerequisites: ECON 201
+--- [5] Company: Cendara University | Document: dept_of_economics_catalog | Section: Cendara University > Undergraduate Courses > ECON 270: Development Economics
+Credits: 3
+Description:
+Examination of economic development in low- and middle-income countries. Focus on poverty, inequality, population growth, and policy strategies for promoting sustainable development.
+Prerequisites: ECON 102
+
+======================================================================
+QUESTION q0427: What undergraduate specializations are offered in the Department of Economics at Cendara University?
+EXPECTED PASSAGES:
+  [P1] (file: dept_of_Economics_Catalog.md) Specializations: Macroeconomics, Econometrics, International Economics
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Cendara University | Document: dept_of_economics_catalog | Section: Cendara University > Graduate Courses > ECON 599: Thesis in Economics
+For additional information, please contact the Department of Economics at economics@cendara.edu, or consult the full course catalog at www.cendara.edu/economics/courses (http://www.cendara.edu/economics/courses).
+--- [2] Company: Cendara University | Document: employee_handbook | Section: Cendara University Employee Handbook > Company Culture
+Thank you for being a part of Cendara University’s vibrant academic community!
+--- [3] Company: Cendara University | Document: financial_aid | Section: Cendara University Financial Aid Guide
+Empowering your future, today — Cendara University Financial Assistance
+--- [4] Company: Cendara University | Document: program_catalog | Section: Cendara University Academic Programs Summary > Overview
+Cendara University offers a comprehensive range of academic programs through its constituent schools and departments. Our commitment to fostering innovation, leadership, and critical inquiry is reflected in the diversity and rigor of our degree offerings. Below is a summary of all degrees, schools, departments, and specialized programs currently available at Cendara University.
+--- [5] Company: Cendara University | Document: university_overview | Section: Founding History & Milestones > Key Milestones > 1956: Founding & Inaugural Class
+- Cendara College opens its doors to students in August.
+- First academic programs offered in Humanities, Natural Sciences, and Teacher Education.
+
+======================================================================
+QUESTION q0454: What are the core values and mission of Cendara University?
+EXPECTED PASSAGES:
+  [P1] (file: employee_handbook.md) Cendara University fosters inquiry, lifelong learning, and civic engagement. We empower our community members to pursue excellence, innovation, and global citizenship.
+  [P2] (file: employee_handbook.md) **Core Values:**
+- Academic integrity and freedom
+- Respect and inclusivity
+- Service and responsibility
+- Creativity and discovery
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Cendara University | Document: university_overview | Section: Cendara University Institutional Overview > Core Values
+Cendara University is guided by a set of foundational values that inform every decision, policy, and initiative across our academic and administrative landscape. Our core values are:
+- Integrity
+  - We uphold the highest standards of ethical conduct, transparency, and accountability in all university affairs.
+- Intellectual Curiosity
+  - We foster a culture of rigorous inquiry, critical thinking, and continuous learning.
+- Diversity and Inclusion
+  - We embrace and celebrate differences, striving to create an environment where all voices are valued and everyone has the opportunity to succeed.
+- Community Engagement
+  - We are committed to partnering with local, national, and global communities in the pursuit of societal betterment.
+- Innovation
+  - We encourage creative problem-solving and support the bold pursuit of new knowledge, technologies, and approaches to education.
+- Student-Centeredness
+  - We place the student experience at the heart of our mission, prioritizing holistic development, well-being, and academic achievement.
+--- [2] Company: Cendara University | Document: university_overview | Section: Cendara University Institutional Overview > Institutional Purpose
+At Cendara University, our stated purpose is:
+“To empower individuals and communities through transformative education, pioneering research, and service to humanity.”
+--- [3] Company: Cendara University | Document: employee_handbook | Section: Cendara University Employee Handbook > Company Culture
+Thank you for being a part of Cendara University’s vibrant academic community!
+--- [4] Company: Cendara University | Document: employee_handbook | Section: Cendara University Employee Handbook > Company Culture > 5.1 Mission and Values
+Cendara University fosters inquiry, lifelong learning, and civic engagement. We empower our community members to pursue excellence, innovation, and global citizenship.
+--- [5] Company: Cendara University | Document: diversity_and_inclusion | Section: Cendara University Diversity and Inclusion Statement > Message from the President
+“At Cendara University, diversity and inclusion are not supplementary—they are central to our mission. We celebrate the vibrancy that difference brings and hold ourselves accountable for creating the conditions in which every student, faculty member, and staff colleague may flourish. Our progress is ongoing, and our commitment, unwavering.”
+— President Marisol Ortega
+
+======================================================================
+QUESTION q0451: How does the B.Sc. in Public Health differ from the M.Sc. in Public Health at Cendara University?
+EXPECTED PASSAGES:
+  [P1] (file: dept_of_Public_Health.md) The B.Sc. program includes core and elective courses aimed at foundational public health knowledge, while the M.Sc. program focuses on advanced topics such as Methods in Population Health Research and Advanced Epidemiology. The M.Sc. program also requires a thesis.
+  [P2] (file: dept_of_Public_Health.md) ### B.Sc. in Public Health 
+#### Core Courses include Introduction to Public Health, Epidemiology I, and Health Promotion and Behavior.
+
+### M.Sc. in Public Health 
+#### Core Graduate Courses include Methods in Population Health Research and Health Informatics. Thesis Research Seminar is also a component.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Cendara University | Document: dept_of_nursing_catalog | Section: Cendara University > Department of Nursing > B.N.S. in Nursing — Course Catalog
+The Bachelor of Nursing Science (B.N.S.) program at Cendara University is designed to prepare students for registered nurse licensure and to excel in modern clinical environments. The curriculum blends rigorous academic coursework with hands-on experience in partner hospitals.
+--- [2] Company: Cendara University | Document: program_catalog | Section: Cendara University Program Catalog > School of Health Sciences > Department of Public Health
+B.Sc. in Public Health
+Concentrations: Epidemiology, Health Policy, Community Health
+--- [3] Company: Cendara University | Document: dept_of_public_health | Section: Cendara University > M.Sc. in Public Health > Additional Information
+Questions regarding prerequisites, credit transfers, or program structure can be directed to the Public Health Office, Cendara University, or science.advising@cendara.edu.
+--- [4] Company: Cendara University | Document: dept_of_nursing_catalog | Section: Cendara University > Elective Courses
+For further information on course sequencing, graduation requirements, and departmental policies, please refer to the B.N.S. Student Handbook or contact the Department of Nursing at nursing@cendara.edu.
+--- [5] Company: Cendara University | Document: employee_handbook | Section: Cendara University Employee Handbook > Company Culture
+Thank you for being a part of Cendara University’s vibrant academic community!
+
+======================================================================
+QUESTION q0445: When was Cendara University's nursing program accredited as a Center of Excellence?
+EXPECTED PASSAGES:
+  [P1] (file: accreditation_status.md) In 2021, the Nursing program at Cendara University was awarded “Center of Excellence in Nursing Education” by the National Council for Nursing Education (NCNE).
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Cendara University | Document: dept_of_nursing_catalog | Section: Cendara University > Department of Nursing > B.N.S. in Nursing — Course Catalog
+The Bachelor of Nursing Science (B.N.S.) program at Cendara University is designed to prepare students for registered nurse licensure and to excel in modern clinical environments. The curriculum blends rigorous academic coursework with hands-on experience in partner hospitals.
+--- [2] Company: Cendara University | Document: accreditation_status | Section: Cendara University Accreditation Status > 5. Recent Accreditation Milestones
+- 2022: Achieved MCCU reaffirmation with commendation for community-engaged scholarship.
+- 2021: Nursing program awarded “Center of Excellence in Nursing Education” by NCNE.
+- 2019: Awarded “Outstanding Institutional Assessment” by the ABED during engineering re-accreditation review.
+--- [3] Company: Cendara University | Document: employee_handbook | Section: Cendara University Employee Handbook > Company Culture
+Thank you for being a part of Cendara University’s vibrant academic community!
+--- [4] Company: Cendara University | Document: accreditation_status | Section: Cendara University Accreditation Status > Overview
+Cendara University is a fully accredited higher education institution recognized nationally and internationally for its commitment to academic excellence, research innovation, and student support. Below is a summary of the university’s current accreditation status, accrediting bodies, certification levels, and institutional recognition.
+--- [5] Company: Cendara University | Document: university_overview | Section: Founding History & Milestones > Founding
+Cendara University was established in the spring of 1956 by Dr. Franklin M. Avery, an educator and philanthropist with a vision to create a center of learning that combined academic rigor with social responsibility. Initially founded as Cendara College with just 87 students and 12 faculty members, the institution was housed in a restored municipal building on East Willow Avenue.
+
+======================================================================
+QUESTION q0444: How can I access Cendara University’s accreditation documents?
+EXPECTED PASSAGES:
+  [P1] (file: accreditation_status.md) Official documentation and detailed accreditation reports are available by request at the Office of Institutional Compliance, Founders Hall, Room 410, or by email at accreditation@cendara.edu.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Cendara University | Document: accreditation_status | Section: Cendara University Accreditation Status > 6. Accreditation Documents Access
+Official documentation and detailed accreditation reports are available by request at the Office of Institutional Compliance, Founders Hall, Room 410, or by email at accreditation@cendara.edu.
+--- [2] Company: Cendara University | Document: accreditation_status | Section: Cendara University Accreditation Status > Overview
+Cendara University is a fully accredited higher education institution recognized nationally and internationally for its commitment to academic excellence, research innovation, and student support. Below is a summary of the university’s current accreditation status, accrediting bodies, certification levels, and institutional recognition.
+--- [3] Company: Cendara University | Document: accreditation_status | Section: Cendara University Accreditation Status > 1. Regional Accreditation > Scope
+- Institutional accreditation covering all undergraduate, graduate, and professional degree programs offered by Cendara University at all campus locations.
+--- [4] Company: Cendara University | Document: employee_handbook | Section: Cendara University Employee Handbook > Company Culture
+Thank you for being a part of Cendara University’s vibrant academic community!
+--- [5] Company: Cendara University | Document: program_catalog | Section: Cendara University Program Catalog
+For full program details, course descriptions, admissions prerequisites, and application deadlines, please refer to the Cendara University Academic Catalog (https://catalog.cendara.edu) or contact the Office of Admissions at admissions@cendara.edu.
+
+======================================================================
+QUESTION q0458: What courses does Cendara University offer in its Psychology Department for undergraduates?
+EXPECTED PASSAGES:
+  [P1] (file: dept_of_Psychology_Catalog.md) Cendara University’s Department of Psychology offers several undergraduate courses, including PSY 101: Introduction to Psychology, PSY 110: Research Methods in Psychology, PSY 211: Developmental Psychology, PSY 218: Introduction to Cognitive Psychology, PSY 230: Social Psychology, PSY 250: Abnormal Psychology, PSY 312: Biological Bases of Behavior, PSY 320: Introduction to Clinical Psychology, PSY 340: Personality Psychology, PSY 370: Psychological Statistics, and PSY 399: Independent Study in Psychology.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Cendara University | Document: dept_of_psychology_catalog | Section: Cendara University > Additional Notes
+For further information, please consult the Department of Psychology office (psychology@cendara.edu) or visit the Cendara University Courses portal.
+--- [2] Company: Cendara University | Document: dept_of_philosophy_catalog | Section: Cendara University > Overview
+The Department of Philosophy at Cendara University offers a rich curriculum for B.A. and M.A. students, emphasizing rigorous analysis in logic, ethics, epistemology, and the history of philosophy. Our program is designed to prepare students for graduate study, teaching, or careers requiring critical thought, communication, and ethical reasoning.
+--- [3] Company: Cendara University | Document: employee_handbook | Section: Cendara University Employee Handbook > Company Culture
+Thank you for being a part of Cendara University’s vibrant academic community!
+--- [4] Company: Cendara University | Document: university_overview | Section: Founding History & Milestones > Key Milestones > 1956: Founding & Inaugural Class
+- Cendara College opens its doors to students in August.
+- First academic programs offered in Humanities, Natural Sciences, and Teacher Education.
+--- [5] Company: Cendara University | Document: placement_report | Section: Cendara University Placement Report > Career Services at Cendara
+Cendara University’s Center for Career Development (CCD) provides the following services:
+- On-Campus Recruitment Drives
+- Industry Internship Programs
+- Career Counseling & Resume Workshops
+- Mock Interviews & Assessment Centers
+- Employer Networking Events
+- Alumni Mentorship Program
+- Graduate and Professional School Advising
+
+======================================================================
+QUESTION q0460: How does the focus of PSY 312: Biological Bases of Behavior differ from PSY 340: Personality Psychology?
+EXPECTED PASSAGES:
+  [P1] (file: dept_of_Psychology_Catalog.md) PSY 312: Biological Bases of Behavior focuses on the neural and hormonal foundations of behavior, sensation, and motivation, emphasizing the connections between biological mechanisms and psychological processes. In contrast, PSY 340: Personality Psychology explores classical and contemporary theories of personality, methods of assessment, and research findings. While PSY 312 deals more with biological aspects, PSY 340 concentrates on theoretical and assessment aspects of personality.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Cendara University | Document: dept_of_psychology_catalog | Section: Cendara University > Undergraduate Courses > PSY 312: Biological Bases of Behavior
+- Credits: 3
+- Description:
+  - Study of the neural and hormonal foundations of behavior, sensation, and motivation. Emphasizes connections between biological mechanisms and psychological processes.
+- Prerequisites: PSY 101, PSY 110
+--- [2] Company: Cendara University | Document: dept_of_psychology_catalog | Section: Cendara University > Graduate Courses > PSY 540: Psychological Assessment
+- Credits: 4
+- Description:
+  - Principles and practices of assessment in clinical psychology, including intelligence, personality, and neuropsychological testing.
+- Prerequisites: PSY 340, PSY 320
+--- [3] Company: Cendara University | Document: dept_of_psychology_catalog | Section: Cendara University > Graduate Courses > PSY 561: Seminar in Social Cognition
+- Credits: 2
+- Description:
+  - Discussion-based seminar focusing on theory and research in social cognitive processes including attitudes, attribution, and emotion regulation.
+- Prerequisites: PSY 230 (or equivalent)
+--- [4] Company: Cendara University | Document: dept_of_psychology_catalog | Section: Cendara University > Undergraduate Courses > PSY 230: Social Psychology
+- Credits: 3
+- Description:
+  - Investigation of how social factors influence individual behavior. Major topics include aggression, conformity, group dynamics, attitudes, stereotypes, and prejudice.
+- Prerequisites: PSY 101
+--- [5] Company: Cendara University | Document: dept_of_psychology_catalog | Section: Cendara University > Graduate Courses > PSY 500: Advanced Research Methods
+- Credits: 3
+- Description:
+  - In-depth examination of quantitative and qualitative research methodologies, data analysis techniques, and ethics in advanced psychological research.
+- Prerequisites: PSY 370 or equivalent
+
+======================================================================
+QUESTION q0459: How can an undergraduate student enroll in PSY 110: Research Methods in Psychology?
+EXPECTED PASSAGES:
+  [P1] (file: dept_of_Psychology_Catalog.md) To enroll in PSY 110: Research Methods in Psychology at Cendara University, an undergraduate student must first complete the prerequisite course, PSY 101: Introduction to Psychology. Students should then register for the course through the university's course portal, subject to availability and departmental consent.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Cendara University | Document: dept_of_psychology_catalog | Section: Cendara University > Undergraduate Courses > PSY 110: Research Methods in Psychology
+- Credits: 4
+- Description:
+  - Introduction to the scientific method as applied to psychological phenomena. Students learn experimental design, data collection, basic analysis, and ethical considerations. Includes laboratory sessions.
+- Prerequisites: PSY 101
+--- [2] Company: Cendara University | Document: dept_of_psychology_catalog | Section: Cendara University > Graduate Courses > PSY 500: Advanced Research Methods
+- Credits: 3
+- Description:
+  - In-depth examination of quantitative and qualitative research methodologies, data analysis techniques, and ethics in advanced psychological research.
+- Prerequisites: PSY 370 or equivalent
+--- [3] Company: Cendara University | Document: dept_of_psychology_catalog | Section: Cendara University > Graduate Courses > PSY 532: Psychopathology
+- Credits: 3
+- Description:
+  - Advanced exploration of psychological disorders, diagnostic criteria, underlying mechanisms, and recent research trends.
+- Prerequisites: PSY 250, PSY 320
+--- [4] Company: Cendara University | Document: dept_of_psychology_catalog | Section: Cendara University > Undergraduate Courses > PSY 370: Psychological Statistics
+- Credits: 4
+- Description:
+  - Introduction to descriptive and inferential statistical techniques used in psychological research, including hypothesis testing, ANOVA, regression, and nonparametric approaches. Includes computer-based labs.
+- Prerequisites: PSY 110, MTH 101 (Introduction to College Algebra)
+--- [5] Company: Cendara University | Document: dept_of_psychology_catalog | Section: Cendara University > Undergraduate Courses > PSY 340: Personality Psychology
+- Credits: 3
+- Description:
+  - Exploration of classical and contemporary theories of personality, methods of assessment, and research findings.
+- Prerequisites: PSY 101
+
+======================================================================
+QUESTION q0450: What is the structure for the B.Sc. in Public Health program at Cendara University?
+EXPECTED PASSAGES:
+  [P1] (file: dept_of_Public_Health.md) The B.Sc. in Public Health program includes core required courses such as Introduction to Public Health, Global Health Perspectives, and Health Policy and Management, among others. Elective courses and concentration options in areas like Epidemiology and Health Policy are also available.
+  [P2] (file: dept_of_Public_Health.md) ### Core Required Courses 
+#### PH 101 – Introduction to Public Health 
+#### PH 110 – Global Health Perspectives 
+#### PH 120 – Health Policy and Management 
+#### PH 201 – Epidemiology I 
+#### PH 215 – Biostatistics 
+#### PH 230 – Environmental Health Science 
+#### PH 260 – Health Promotion and Behavior 
+#### PH 350 – Practicum in Public Health
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Cendara University | Document: dept_of_nursing_catalog | Section: Cendara University > Department of Nursing > B.N.S. in Nursing — Course Catalog
+The Bachelor of Nursing Science (B.N.S.) program at Cendara University is designed to prepare students for registered nurse licensure and to excel in modern clinical environments. The curriculum blends rigorous academic coursework with hands-on experience in partner hospitals.
+--- [2] Company: Cendara University | Document: employee_handbook | Section: Cendara University Employee Handbook > Company Culture
+Thank you for being a part of Cendara University’s vibrant academic community!
+--- [3] Company: Cendara University | Document: dept_of_public_health | Section: Cendara University > M.Sc. in Public Health > Additional Information
+Questions regarding prerequisites, credit transfers, or program structure can be directed to the Public Health Office, Cendara University, or science.advising@cendara.edu.
+--- [4] Company: Cendara University | Document: university_overview | Section: Founding History & Milestones > Key Milestones > 1956: Founding & Inaugural Class
+- Cendara College opens its doors to students in August.
+- First academic programs offered in Humanities, Natural Sciences, and Teacher Education.
+--- [5] Company: Cendara University | Document: dept_of_nursing_catalog | Section: Cendara University > Elective Courses
+For further information on course sequencing, graduation requirements, and departmental policies, please refer to the B.N.S. Student Handbook or contact the Department of Nursing at nursing@cendara.edu.
+
+======================================================================
+QUESTION q0446: How do I contact the Office of Admissions at Cendara University?
+EXPECTED PASSAGES:
+  [P1] (file: contact_information.md) | Office of Admissions | (781) 555-1010 | admissions@cendara.edu | Walters Hall, Room 120 | Mon–Fri, 8:30am–5:00pm |
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Cendara University | Document: entrance_exxam_guidelines | Section: Cendara University Entrance Exam Information > Key Contacts for Exam Inquiries
+- Office: Entrance Exams Office | Email: exams@cendara.edu | Phone: 555-402-1177 | Location: Beckett Hall, Room 112
+- Office: Office of Admissions | Email: admissions@cendara.edu | Phone: 555-402-1021 | Location: Beckett Hall, Room 101
+- Office: Accessibility Services | Email: accessibility@cendara.edu | Phone: 555-402-1223 | Location: Pearson Bldg, Room 9
+For additional details, visit the Entrance Exams Portal (https://cendara.edu/entrance-exams).
+--- [2] Company: Cendara University | Document: contact_information | Section: Cendara University Contact Information
+Welcome to Cendara University. If you have questions, need support, or wish to reach a campus department, please use the following contact information.
+--- [3] Company: Cendara University | Document: enrollment_process | Section: Cendara University Enrollment Procedures > Key Contacts
+- Office: Office of Admissions | Email: admissions@cendara.edu | Phone: 555-402-1021 | Location: Beckett Hall, Room 101
+- Office: Registrar’s Office | Email: registrar@cendara.edu | Phone: 555-402-1022 | Location: Beckett Hall, Room 202
+- Office: Academic Advising Center | Email: advising@cendara.edu | Phone: 555-402-1145 | Location: Pearson Building, Room 12
+- Office: Financial Services | Email: finance@cendara.edu | Phone: 555-402-1064 | Location: Kendry Hall, Room 8
+- Office: International Student Services | Email: intlservices@cendara.edu | Phone: 555-402-1098 | Location: Beckett Hall, Room 310
+--- [4] Company: Cendara University | Document: professional_development_policy | Section: Cendara University > Professional Development Policy > 9. Contact
+For further information, contact:
+Office of Human Resources
+Cendara University
+Email: hr@cendara.edu
+Phone: (0458) 327-9811
+--- [5] Company: Cendara University | Document: student_handbook | Section: Cendara University Student Handbook > Diversity & Inclusion
+For more information, contact odei@cendara.edu or visit their office in the Willows Student Center.
+
+======================================================================
+QUESTION q0455: How do I apply for flexible scheduling at Cendara University?
+EXPECTED PASSAGES:
+  [P1] (file: employee_handbook.md) Cendara University supports a hybrid work environment for eligible positions:
+- **Flexible schedules:** (e.g., adjusted start/end times) available based on departmental needs.
+- Submit requests in writing to immediate supervisors; approvals are assessed case-by-case.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Cendara University | Document: employee_handbook | Section: Cendara University Employee Handbook > Workplace Policies > 2.3 Remote Work and Flexible Scheduling
+Cendara University supports a hybrid work environment for eligible positions:
+- Remote work: Up to 2 days/week with supervisor approval.
+- Flexible schedules: (e.g., adjusted start/end times) available based on departmental needs.
+- Submit requests in writing to immediate supervisors; approvals are assessed case-by-case.
+--- [2] Company: Cendara University | Document: student_exchange_program | Section: Cendara University Affiliations & Exchange Programs > 5. How to Apply
+For Cendara University Students:
+- Attend a mandatory Exchange Program Information Session (monthly, OIA Conference Room).
+- Consult with academic advisors for course and credit transfer planning.
+- Submit complete application and supporting materials (transcript, personal statement, recommendation letter) by March 1 (Fall) or October 1 (Spring).
+--- [3] Company: Cendara University | Document: dept_of_management_catalog | Section: Notes
+- Course Rotation: Some courses are offered every semester, while others are available annually or biennially. Current schedule available on the Cendara University portal.
+- Enrollment: For prerequisites marked “departmental approval,” contact the department office at management@cendara.edu.
+- Internship and Practicum: Placement assistance is provided. Enrollment contingent on GPA and advisor recommendation.
+--- [4] Company: Cendara University | Document: employee_handbook | Section: Cendara University Employee Handbook > Company Culture
+Thank you for being a part of Cendara University’s vibrant academic community!
+--- [5] Company: Cendara University | Document: enrollment_process | Section: Cendara University Enrollment Procedures
+Welcome to Cendara University! The following guide serves all new and returning students as a comprehensive resource for the complete step-by-step enrollment process, including initial registration, course selection, and procedures for making schedule changes.
+
+======================================================================
+QUESTION q0452: How do I apply to the M.Sc. in Public Health program at Cendara University?
+EXPECTED PASSAGES:
+  [P1] (file: dept_of_Public_Health.md) Additional information about the program can be found by consulting academic advisors for optimal course sequencing. Questions regarding the application process should be directed to the Public Health Office or science.advising@cendara.edu.
+  [P2] (file: dept_of_Public_Health.md) The Department of Public Health encourages reaching out to the Public Health Office, Cendara University, or using the contact email science.advising@cendara.edu for specific queries on application procedures.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Cendara University | Document: dept_of_public_health | Section: Cendara University > M.Sc. in Public Health > Additional Information
+Questions regarding prerequisites, credit transfers, or program structure can be directed to the Public Health Office, Cendara University, or science.advising@cendara.edu.
+--- [2] Company: Cendara University | Document: dept_of_nursing_catalog | Section: Cendara University > Department of Nursing > B.N.S. in Nursing — Course Catalog
+The Bachelor of Nursing Science (B.N.S.) program at Cendara University is designed to prepare students for registered nurse licensure and to excel in modern clinical environments. The curriculum blends rigorous academic coursework with hands-on experience in partner hospitals.
+--- [3] Company: Cendara University | Document: employee_handbook | Section: Cendara University Employee Handbook > Company Culture
+Thank you for being a part of Cendara University’s vibrant academic community!
+--- [4] Company: Cendara University | Document: program_catalog | Section: Cendara University Program Catalog
+For full program details, course descriptions, admissions prerequisites, and application deadlines, please refer to the Cendara University Academic Catalog (https://catalog.cendara.edu) or contact the Office of Admissions at admissions@cendara.edu.
+--- [5] Company: Cendara University | Document: international_student_guide | Section: Final Tips for Success
+We are delighted you chose Cendara University. Welcome to your new academic home!
+
+======================================================================
+QUESTION q0448: How do the contact options differ between the School of Engineering and the School of Business and Economics at Cendara University?
+EXPECTED PASSAGES:
+  [P1] (file: contact_information.md) - **School of Engineering** 
+ (781) 555-1310 | engineering@cendara.edu
+  [P2] (file: contact_information.md) - **School of Business and Economics** 
+ (781) 555-1410 | business@cendara.edu
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Cendara University | Document: contact_information | Section: Cendara University Contact Information > College and School Contacts
+- College of Liberal Arts
+  - (781) 555-1210 | cola@cendara.edu
+- School of Engineering
+  - (781) 555-1310 | engineering@cendara.edu
+- School of Business and Economics
+  - (781) 555-1410 | business@cendara.edu
+- School of Natural Sciences
+  - (781) 555-1510 | sciences@cendara.edu
+- School of Education
+  - (781) 555-1610 | education@cendara.edu
+--- [2] Company: Cendara University | Document: dept_of_economics_catalog | Section: Cendara University > Graduate Courses > ECON 599: Thesis in Economics
+For additional information, please contact the Department of Economics at economics@cendara.edu, or consult the full course catalog at www.cendara.edu/economics/courses (http://www.cendara.edu/economics/courses).
+--- [3] Company: Cendara University | Document: contact_information | Section: Cendara University Contact Information
+For further assistance, please visit our Contact Us page (http://www.cendara.edu/contact) or call our main switchboard during business hours.
+--- [4] Company: Cendara University | Document: dept_of_finance_catalog | Section: Cendara University Course Catalog > Department of Finance and Accounting
+Note: Some upper-level courses may only be offered in alternate semesters. For further details on course scheduling and academic advising, contact the Department of Finance and Accounting at fina.office@cendara.edu.
+--- [5] Company: Cendara University | Document: dept_of_mechanical_catalog | Section: Cendara University > Graduate Courses (M.Eng.)
+For further information and course planning, please consult the Academic Advising Office or the Department of Mechanical Engineering at mecheng@cendara.edu.
+
+======================================================================
+QUESTION q0456: Why might Cendara University emphasize diversity and inclusion?
+EXPECTED PASSAGES:
+  [P1] (file: employee_handbook.md) Diversity is integral to our academic mission.
+  [P2] (file: employee_handbook.md) The Mosaic Initiative advances equity for underrepresented groups in faculty and student recruitment.
+  [P3] (file: employee_handbook.md) Monthly “Voices Forum” discussions and annual Diversity Symposium.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Cendara University | Document: diversity_and_inclusion | Section: Cendara University Diversity and Inclusion Statement > Message from the President
+“At Cendara University, diversity and inclusion are not supplementary—they are central to our mission. We celebrate the vibrancy that difference brings and hold ourselves accountable for creating the conditions in which every student, faculty member, and staff colleague may flourish. Our progress is ongoing, and our commitment, unwavering.”
+— President Marisol Ortega
+--- [2] Company: Cendara University | Document: employee_handbook | Section: Cendara University Employee Handbook > Company Culture
+Thank you for being a part of Cendara University’s vibrant academic community!
+--- [3] Company: Cendara University | Document: diversity_and_inclusion | Section: Cendara University Diversity and Inclusion Statement > Commitment to Equity
+From its inception, Cendara University has viewed diversity as integral to academic excellence and institutional vitality. The adoption of the Inclusivity Pact in 1985 solidified our role as a leader among regional universities in fostering equity. The Pact mandates ongoing evaluation and action in the following areas:
+- Equitable recruitment, retention, and advancement of students, faculty, and staff from underrepresented groups.
+- Active identification and removal of institutional barriers.
+- Comprehensive support systems to enable personal and academic achievement for all.
+- Transparent and inclusive policy development that reflects a range of perspectives.
+--- [4] Company: Cendara University | Document: diversity_and_inclusion | Section: Cendara University Diversity and Inclusion Statement > Inclusive Campus Culture Initiatives
+Cendara University believes that true inclusion is a collective endeavor requiring intention, creativity, and accountability. Our comprehensive strategy includes:
+--- [5] Company: Cendara University | Document: alumni_directory | Section: Cendara University Alumni Directory
+Building Connections. Celebrating Success. Enhancing Cendara Pride.
