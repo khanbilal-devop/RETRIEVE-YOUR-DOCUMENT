@@ -1,0 +1,1340 @@
+{
+ "all 1071 questions": {
+  "overall": [
+   {
+    "category": "all",
+    "questions": 1071,
+    "scores": {
+     "Mistral 24B": 75.8,
+     "Qwen2.5-32B": 72.8,
+     "Qwen2.5-7B": 69.8,
+     "Qwen3-32B": 77.8
+    },
+    "winner": "Qwen3-32B",
+    "runner_up": "Mistral 24B",
+    "gap": 1.9,
+    "low": 1.2,
+    "high": 2.6,
+    "clear": true
+   }
+  ],
+  "by chunk type": [
+   {
+    "category": "plain",
+    "questions": 1071,
+    "scores": {
+     "Mistral 24B": 58.2,
+     "Qwen2.5-32B": 54.2,
+     "Qwen2.5-7B": 53.3,
+     "Qwen3-32B": 60.5
+    },
+    "winner": "Qwen3-32B",
+    "runner_up": "Mistral 24B",
+    "gap": 2.3,
+    "low": 1.3,
+    "high": 3.3,
+    "clear": true
+   },
+   {
+    "category": "with path",
+    "questions": 1071,
+    "scores": {
+     "Mistral 24B": 84.5,
+     "Qwen2.5-32B": 81.5,
+     "Qwen2.5-7B": 78.2,
+     "Qwen3-32B": 86.1
+    },
+    "winner": "Qwen3-32B",
+    "runner_up": "Mistral 24B",
+    "gap": 1.6,
+    "low": 0.7,
+    "high": 2.6,
+    "clear": true
+   },
+   {
+    "category": "enriched",
+    "questions": 1071,
+    "scores": {
+     "Mistral 24B": 84.8,
+     "Qwen2.5-32B": 82.6,
+     "Qwen2.5-7B": 77.8,
+     "Qwen3-32B": 86.7
+    },
+    "winner": "Qwen3-32B",
+    "runner_up": "Mistral 24B",
+    "gap": 1.9,
+    "low": 1.0,
+    "high": 2.9,
+    "clear": true
+   }
+  ],
+  "by format": [
+   {
+    "category": "md",
+    "questions": 1071,
+    "scores": {
+     "Mistral 24B": 76.8,
+     "Qwen2.5-32B": 74.0,
+     "Qwen2.5-7B": 70.8,
+     "Qwen3-32B": 78.5
+    },
+    "winner": "Qwen3-32B",
+    "runner_up": "Mistral 24B",
+    "gap": 1.7,
+    "low": 0.9,
+    "high": 2.5,
+    "clear": true
+   },
+   {
+    "category": "docx",
+    "questions": 1071,
+    "scores": {
+     "Mistral 24B": 77.2,
+     "Qwen2.5-32B": 74.5,
+     "Qwen2.5-7B": 71.3,
+     "Qwen3-32B": 78.8
+    },
+    "winner": "Qwen3-32B",
+    "runner_up": "Mistral 24B",
+    "gap": 1.5,
+    "low": 0.8,
+    "high": 2.4,
+    "clear": true
+   },
+   {
+    "category": "pdf_pymupdf",
+    "questions": 1071,
+    "scores": {
+     "Mistral 24B": 73.8,
+     "Qwen2.5-32B": 69.7,
+     "Qwen2.5-7B": 67.4,
+     "Qwen3-32B": 76.0
+    },
+    "winner": "Qwen3-32B",
+    "runner_up": "Mistral 24B",
+    "gap": 2.3,
+    "low": 1.4,
+    "high": 3.2,
+    "clear": true
+   },
+   {
+    "category": "pdf_docling",
+    "questions": 1071,
+    "scores": {
+     "Mistral 24B": 75.6,
+     "Qwen2.5-32B": 73.0,
+     "Qwen2.5-7B": 69.6,
+     "Qwen3-32B": 77.7
+    },
+    "winner": "Qwen3-32B",
+    "runner_up": "Mistral 24B",
+    "gap": 2.2,
+    "low": 1.3,
+    "high": 3.0,
+    "clear": true
+   }
+  ],
+  "by question type": [
+   {
+    "category": "Analytical",
+    "questions": 158,
+    "scores": {
+     "Mistral 24B": 77.8,
+     "Qwen2.5-32B": 73.2,
+     "Qwen2.5-7B": 76.0,
+     "Qwen3-32B": 84.0
+    },
+    "winner": "Qwen3-32B",
+    "runner_up": "Mistral 24B",
+    "gap": 6.1,
+    "low": 3.5,
+    "high": 9.0,
+    "clear": true
+   },
+   {
+    "category": "Boolean",
+    "questions": 155,
+    "scores": {
+     "Mistral 24B": 84.1,
+     "Qwen2.5-32B": 81.6,
+     "Qwen2.5-7B": 76.5,
+     "Qwen3-32B": 84.4
+    },
+    "winner": "Qwen3-32B",
+    "runner_up": "Mistral 24B",
+    "gap": 0.3,
+    "low": -1.5,
+    "high": 1.7,
+    "clear": false
+   },
+   {
+    "category": "Comparative",
+    "questions": 185,
+    "scores": {
+     "Mistral 24B": 66.7,
+     "Qwen2.5-32B": 60.7,
+     "Qwen2.5-7B": 56.4,
+     "Qwen3-32B": 70.1
+    },
+    "winner": "Qwen3-32B",
+    "runner_up": "Mistral 24B",
+    "gap": 3.4,
+    "low": 1.4,
+    "high": 5.4,
+    "clear": true
+   },
+   {
+    "category": "Descriptive",
+    "questions": 190,
+    "scores": {
+     "Mistral 24B": 72.0,
+     "Qwen2.5-32B": 70.6,
+     "Qwen2.5-7B": 66.6,
+     "Qwen3-32B": 73.5
+    },
+    "winner": "Qwen3-32B",
+    "runner_up": "Mistral 24B",
+    "gap": 1.5,
+    "low": 0.4,
+    "high": 2.8,
+    "clear": true
+   },
+   {
+    "category": "Eligibility",
+    "questions": 1,
+    "scores": {
+     "Mistral 24B": 100.0,
+     "Qwen2.5-32B": 91.7,
+     "Qwen2.5-7B": 83.3,
+     "Qwen3-32B": 100.0
+    },
+    "winner": "Mistral 24B",
+    "runner_up": "Qwen3-32B",
+    "gap": 0.0,
+    "low": 0.0,
+    "high": 0.0,
+    "clear": false
+   },
+   {
+    "category": "Eligibility Inquiry",
+    "questions": 1,
+    "scores": {
+     "Mistral 24B": 50.0,
+     "Qwen2.5-32B": 37.5,
+     "Qwen2.5-7B": 45.8,
+     "Qwen3-32B": 50.0
+    },
+    "winner": "Mistral 24B",
+    "runner_up": "Qwen3-32B",
+    "gap": 0.0,
+    "low": 0.0,
+    "high": 0.0,
+    "clear": false
+   },
+   {
+    "category": "Open-Ended",
+    "questions": 100,
+    "scores": {
+     "Mistral 24B": 75.0,
+     "Qwen2.5-32B": 74.3,
+     "Qwen2.5-7B": 69.9,
+     "Qwen3-32B": 75.5
+    },
+    "winner": "Qwen3-32B",
+    "runner_up": "Mistral 24B",
+    "gap": 0.6,
+    "low": -1.0,
+    "high": 2.1,
+    "clear": false
+   },
+   {
+    "category": "Procedural",
+    "questions": 248,
+    "scores": {
+     "Mistral 24B": 82.4,
+     "Qwen2.5-32B": 79.8,
+     "Qwen2.5-7B": 76.9,
+     "Qwen3-32B": 82.2
+    },
+    "winner": "Mistral 24B",
+    "runner_up": "Qwen3-32B",
+    "gap": 0.3,
+    "low": -0.8,
+    "high": 1.3,
+    "clear": false
+   },
+   {
+    "category": "Safety",
+    "questions": 1,
+    "scores": {
+     "Mistral 24B": 66.7,
+     "Qwen2.5-32B": 66.7,
+     "Qwen2.5-7B": 66.7,
+     "Qwen3-32B": 66.7
+    },
+    "winner": "Mistral 24B",
+    "runner_up": "Qwen2.5-32B",
+    "gap": 0.0,
+    "low": 0.0,
+    "high": 0.0,
+    "clear": false
+   },
+   {
+    "category": "Supporting",
+    "questions": 1,
+    "scores": {
+     "Mistral 24B": 66.7,
+     "Qwen2.5-32B": 66.7,
+     "Qwen2.5-7B": 62.5,
+     "Qwen3-32B": 66.7
+    },
+    "winner": "Mistral 24B",
+    "runner_up": "Qwen2.5-32B",
+    "gap": 0.0,
+    "low": 0.0,
+    "high": 0.0,
+    "clear": false
+   },
+   {
+    "category": "Temporal",
+    "questions": 31,
+    "scores": {
+     "Mistral 24B": 53.5,
+     "Qwen2.5-32B": 52.4,
+     "Qwen2.5-7B": 46.5,
+     "Qwen3-32B": 57.4
+    },
+    "winner": "Qwen3-32B",
+    "runner_up": "Mistral 24B",
+    "gap": 3.9,
+    "low": 0.3,
+    "high": 9.1,
+    "clear": true
+   }
+  ],
+  "by company": [
+   {
+    "category": "Aventro Motors",
+    "questions": 221,
+    "scores": {
+     "Mistral 24B": 81.6,
+     "Qwen2.5-32B": 76.1,
+     "Qwen2.5-7B": 74.3,
+     "Qwen3-32B": 81.8
+    },
+    "winner": "Qwen3-32B",
+    "runner_up": "Mistral 24B",
+    "gap": 0.2,
+    "low": -1.4,
+    "high": 1.6,
+    "clear": false
+   },
+   {
+    "category": "Cendara University",
+    "questions": 186,
+    "scores": {
+     "Mistral 24B": 68.9,
+     "Qwen2.5-32B": 66.2,
+     "Qwen2.5-7B": 66.1,
+     "Qwen3-32B": 72.2
+    },
+    "winner": "Qwen3-32B",
+    "runner_up": "Mistral 24B",
+    "gap": 3.4,
+    "low": 1.6,
+    "high": 5.2,
+    "clear": true
+   },
+   {
+    "category": "Cloudway 24",
+    "questions": 164,
+    "scores": {
+     "Mistral 24B": 73.5,
+     "Qwen2.5-32B": 72.0,
+     "Qwen2.5-7B": 66.7,
+     "Qwen3-32B": 76.0
+    },
+    "winner": "Qwen3-32B",
+    "runner_up": "Mistral 24B",
+    "gap": 2.5,
+    "low": 0.9,
+    "high": 4.2,
+    "clear": true
+   },
+   {
+    "category": "Velvera Technologies",
+    "questions": 177,
+    "scores": {
+     "Mistral 24B": 78.4,
+     "Qwen2.5-32B": 75.4,
+     "Qwen2.5-7B": 73.0,
+     "Qwen3-32B": 80.9
+    },
+    "winner": "Qwen3-32B",
+    "runner_up": "Mistral 24B",
+    "gap": 2.5,
+    "low": 1.0,
+    "high": 4.2,
+    "clear": true
+   },
+   {
+    "category": "ZX Bank",
+    "questions": 323,
+    "scores": {
+     "Mistral 24B": 75.7,
+     "Qwen2.5-32B": 73.3,
+     "Qwen2.5-7B": 68.5,
+     "Qwen3-32B": 77.4
+    },
+    "winner": "Qwen3-32B",
+    "runner_up": "Mistral 24B",
+    "gap": 1.6,
+    "low": 0.3,
+    "high": 3.1,
+    "clear": true
+   }
+  ],
+  "cells": [
+   {
+    "format": "md",
+    "chunks": "plain",
+    "Mistral 24B": 59.2,
+    "Qwen2.5-32B": 55.6,
+    "Qwen2.5-7B": 54.7,
+    "Qwen3-32B": 61.5
+   },
+   {
+    "format": "md",
+    "chunks": "with path",
+    "Mistral 24B": 85.2,
+    "Qwen2.5-32B": 82.6,
+    "Qwen2.5-7B": 78.4,
+    "Qwen3-32B": 86.5
+   },
+   {
+    "format": "md",
+    "chunks": "enriched",
+    "Mistral 24B": 86.1,
+    "Qwen2.5-32B": 83.8,
+    "Qwen2.5-7B": 79.2,
+    "Qwen3-32B": 87.4
+   },
+   {
+    "format": "docx",
+    "chunks": "plain",
+    "Mistral 24B": 60.4,
+    "Qwen2.5-32B": 56.5,
+    "Qwen2.5-7B": 55.8,
+    "Qwen3-32B": 62.5
+   },
+   {
+    "format": "docx",
+    "chunks": "with path",
+    "Mistral 24B": 85.2,
+    "Qwen2.5-32B": 83.0,
+    "Qwen2.5-7B": 78.8,
+    "Qwen3-32B": 86.6
+   },
+   {
+    "format": "docx",
+    "chunks": "enriched",
+    "Mistral 24B": 86.0,
+    "Qwen2.5-32B": 84.0,
+    "Qwen2.5-7B": 79.3,
+    "Qwen3-32B": 87.2
+   },
+   {
+    "format": "pdf_pymupdf",
+    "chunks": "plain",
+    "Mistral 24B": 54.9,
+    "Qwen2.5-32B": 50.1,
+    "Qwen2.5-7B": 49.8,
+    "Qwen3-32B": 57.7
+   },
+   {
+    "format": "pdf_pymupdf",
+    "chunks": "with path",
+    "Mistral 24B": 83.6,
+    "Qwen2.5-32B": 79.4,
+    "Qwen2.5-7B": 77.5,
+    "Qwen3-32B": 85.2
+   },
+   {
+    "format": "pdf_pymupdf",
+    "chunks": "enriched",
+    "Mistral 24B": 82.9,
+    "Qwen2.5-32B": 79.6,
+    "Qwen2.5-7B": 75.0,
+    "Qwen3-32B": 85.3
+   },
+   {
+    "format": "pdf_docling",
+    "chunks": "plain",
+    "Mistral 24B": 58.4,
+    "Qwen2.5-32B": 54.8,
+    "Qwen2.5-7B": 53.0,
+    "Qwen3-32B": 60.1
+   },
+   {
+    "format": "pdf_docling",
+    "chunks": "with path",
+    "Mistral 24B": 84.0,
+    "Qwen2.5-32B": 81.2,
+    "Qwen2.5-7B": 78.0,
+    "Qwen3-32B": 86.1
+   },
+   {
+    "format": "pdf_docling",
+    "chunks": "enriched",
+    "Mistral 24B": 84.4,
+    "Qwen2.5-32B": 82.9,
+    "Qwen2.5-7B": 77.7,
+    "Qwen3-32B": 87.0
+   }
+  ],
+  "cell wins (ties count for each)": {
+   "Mistral 24B": 0,
+   "Qwen2.5-32B": 0,
+   "Qwen2.5-7B": 0,
+   "Qwen3-32B": 12
+  }
+ },
+ "the other 971 questions": {
+  "overall": [
+   {
+    "category": "all",
+    "questions": 971,
+    "scores": {
+     "Mistral 24B": 76.2,
+     "Qwen2.5-32B": 73.3,
+     "Qwen2.5-7B": 70.1,
+     "Qwen3-32B": 77.8
+    },
+    "winner": "Qwen3-32B",
+    "runner_up": "Mistral 24B",
+    "gap": 1.6,
+    "low": 0.9,
+    "high": 2.3,
+    "clear": true
+   }
+  ],
+  "by chunk type": [
+   {
+    "category": "plain",
+    "questions": 971,
+    "scores": {
+     "Mistral 24B": 58.6,
+     "Qwen2.5-32B": 54.6,
+     "Qwen2.5-7B": 53.8,
+     "Qwen3-32B": 60.5
+    },
+    "winner": "Qwen3-32B",
+    "runner_up": "Mistral 24B",
+    "gap": 2.0,
+    "low": 0.9,
+    "high": 2.9,
+    "clear": true
+   },
+   {
+    "category": "with path",
+    "questions": 971,
+    "scores": {
+     "Mistral 24B": 84.8,
+     "Qwen2.5-32B": 82.1,
+     "Qwen2.5-7B": 78.5,
+     "Qwen3-32B": 86.0
+    },
+    "winner": "Qwen3-32B",
+    "runner_up": "Mistral 24B",
+    "gap": 1.1,
+    "low": 0.3,
+    "high": 2.1,
+    "clear": true
+   },
+   {
+    "category": "enriched",
+    "questions": 971,
+    "scores": {
+     "Mistral 24B": 85.3,
+     "Qwen2.5-32B": 83.3,
+     "Qwen2.5-7B": 77.9,
+     "Qwen3-32B": 87.0
+    },
+    "winner": "Qwen3-32B",
+    "runner_up": "Mistral 24B",
+    "gap": 1.7,
+    "low": 0.8,
+    "high": 2.7,
+    "clear": true
+   }
+  ],
+  "by format": [
+   {
+    "category": "md",
+    "questions": 971,
+    "scores": {
+     "Mistral 24B": 77.2,
+     "Qwen2.5-32B": 74.5,
+     "Qwen2.5-7B": 71.1,
+     "Qwen3-32B": 78.5
+    },
+    "winner": "Qwen3-32B",
+    "runner_up": "Mistral 24B",
+    "gap": 1.3,
+    "low": 0.5,
+    "high": 2.1,
+    "clear": true
+   },
+   {
+    "category": "docx",
+    "questions": 971,
+    "scores": {
+     "Mistral 24B": 77.6,
+     "Qwen2.5-32B": 75.0,
+     "Qwen2.5-7B": 71.6,
+     "Qwen3-32B": 78.8
+    },
+    "winner": "Qwen3-32B",
+    "runner_up": "Mistral 24B",
+    "gap": 1.2,
+    "low": 0.4,
+    "high": 2.0,
+    "clear": true
+   },
+   {
+    "category": "pdf_pymupdf",
+    "questions": 971,
+    "scores": {
+     "Mistral 24B": 74.3,
+     "Qwen2.5-32B": 70.5,
+     "Qwen2.5-7B": 68.0,
+     "Qwen3-32B": 76.4
+    },
+    "winner": "Qwen3-32B",
+    "runner_up": "Mistral 24B",
+    "gap": 2.1,
+    "low": 1.2,
+    "high": 3.0,
+    "clear": true
+   },
+   {
+    "category": "pdf_docling",
+    "questions": 971,
+    "scores": {
+     "Mistral 24B": 75.8,
+     "Qwen2.5-32B": 73.3,
+     "Qwen2.5-7B": 69.7,
+     "Qwen3-32B": 77.6
+    },
+    "winner": "Qwen3-32B",
+    "runner_up": "Mistral 24B",
+    "gap": 1.8,
+    "low": 1.0,
+    "high": 2.6,
+    "clear": true
+   }
+  ],
+  "by question type": [
+   {
+    "category": "Analytical",
+    "questions": 140,
+    "scores": {
+     "Mistral 24B": 78.5,
+     "Qwen2.5-32B": 74.3,
+     "Qwen2.5-7B": 76.4,
+     "Qwen3-32B": 83.6
+    },
+    "winner": "Qwen3-32B",
+    "runner_up": "Mistral 24B",
+    "gap": 5.1,
+    "low": 2.7,
+    "high": 7.9,
+    "clear": true
+   },
+   {
+    "category": "Boolean",
+    "questions": 146,
+    "scores": {
+     "Mistral 24B": 84.4,
+     "Qwen2.5-32B": 82.0,
+     "Qwen2.5-7B": 77.1,
+     "Qwen3-32B": 85.0
+    },
+    "winner": "Qwen3-32B",
+    "runner_up": "Mistral 24B",
+    "gap": 0.5,
+    "low": -1.4,
+    "high": 2.1,
+    "clear": false
+   },
+   {
+    "category": "Comparative",
+    "questions": 166,
+    "scores": {
+     "Mistral 24B": 67.8,
+     "Qwen2.5-32B": 62.2,
+     "Qwen2.5-7B": 57.2,
+     "Qwen3-32B": 70.7
+    },
+    "winner": "Qwen3-32B",
+    "runner_up": "Mistral 24B",
+    "gap": 2.9,
+    "low": 1.0,
+    "high": 4.9,
+    "clear": true
+   },
+   {
+    "category": "Descriptive",
+    "questions": 172,
+    "scores": {
+     "Mistral 24B": 72.0,
+     "Qwen2.5-32B": 70.7,
+     "Qwen2.5-7B": 65.9,
+     "Qwen3-32B": 73.1
+    },
+    "winner": "Qwen3-32B",
+    "runner_up": "Mistral 24B",
+    "gap": 1.1,
+    "low": 0.1,
+    "high": 2.3,
+    "clear": true
+   },
+   {
+    "category": "Eligibility",
+    "questions": 1,
+    "scores": {
+     "Mistral 24B": 100.0,
+     "Qwen2.5-32B": 91.7,
+     "Qwen2.5-7B": 83.3,
+     "Qwen3-32B": 100.0
+    },
+    "winner": "Mistral 24B",
+    "runner_up": "Qwen3-32B",
+    "gap": 0.0,
+    "low": 0.0,
+    "high": 0.0,
+    "clear": false
+   },
+   {
+    "category": "Eligibility Inquiry",
+    "questions": 1,
+    "scores": {
+     "Mistral 24B": 50.0,
+     "Qwen2.5-32B": 37.5,
+     "Qwen2.5-7B": 45.8,
+     "Qwen3-32B": 50.0
+    },
+    "winner": "Mistral 24B",
+    "runner_up": "Qwen3-32B",
+    "gap": 0.0,
+    "low": 0.0,
+    "high": 0.0,
+    "clear": false
+   },
+   {
+    "category": "Open-Ended",
+    "questions": 91,
+    "scores": {
+     "Mistral 24B": 73.6,
+     "Qwen2.5-32B": 72.9,
+     "Qwen2.5-7B": 68.3,
+     "Qwen3-32B": 73.5
+    },
+    "winner": "Mistral 24B",
+    "runner_up": "Qwen3-32B",
+    "gap": 0.1,
+    "low": -1.1,
+    "high": 1.5,
+    "clear": false
+   },
+   {
+    "category": "Procedural",
+    "questions": 228,
+    "scores": {
+     "Mistral 24B": 82.6,
+     "Qwen2.5-32B": 79.9,
+     "Qwen2.5-7B": 77.6,
+     "Qwen3-32B": 82.5
+    },
+    "winner": "Mistral 24B",
+    "runner_up": "Qwen3-32B",
+    "gap": 0.1,
+    "low": -1.0,
+    "high": 1.2,
+    "clear": false
+   },
+   {
+    "category": "Safety",
+    "questions": 1,
+    "scores": {
+     "Mistral 24B": 66.7,
+     "Qwen2.5-32B": 66.7,
+     "Qwen2.5-7B": 66.7,
+     "Qwen3-32B": 66.7
+    },
+    "winner": "Mistral 24B",
+    "runner_up": "Qwen2.5-32B",
+    "gap": 0.0,
+    "low": 0.0,
+    "high": 0.0,
+    "clear": false
+   },
+   {
+    "category": "Supporting",
+    "questions": 1,
+    "scores": {
+     "Mistral 24B": 66.7,
+     "Qwen2.5-32B": 66.7,
+     "Qwen2.5-7B": 62.5,
+     "Qwen3-32B": 66.7
+    },
+    "winner": "Mistral 24B",
+    "runner_up": "Qwen2.5-32B",
+    "gap": 0.0,
+    "low": 0.0,
+    "high": 0.0,
+    "clear": false
+   },
+   {
+    "category": "Temporal",
+    "questions": 24,
+    "scores": {
+     "Mistral 24B": 52.4,
+     "Qwen2.5-32B": 51.0,
+     "Qwen2.5-7B": 45.7,
+     "Qwen3-32B": 57.5
+    },
+    "winner": "Qwen3-32B",
+    "runner_up": "Mistral 24B",
+    "gap": 5.0,
+    "low": 0.3,
+    "high": 11.6,
+    "clear": true
+   }
+  ],
+  "by company": [
+   {
+    "category": "Aventro Motors",
+    "questions": 196,
+    "scores": {
+     "Mistral 24B": 81.6,
+     "Qwen2.5-32B": 76.5,
+     "Qwen2.5-7B": 74.6,
+     "Qwen3-32B": 81.7
+    },
+    "winner": "Qwen3-32B",
+    "runner_up": "Mistral 24B",
+    "gap": 0.0,
+    "low": -1.6,
+    "high": 1.6,
+    "clear": false
+   },
+   {
+    "category": "Cendara University",
+    "questions": 161,
+    "scores": {
+     "Mistral 24B": 70.3,
+     "Qwen2.5-32B": 67.8,
+     "Qwen2.5-7B": 67.0,
+     "Qwen3-32B": 73.7
+    },
+    "winner": "Qwen3-32B",
+    "runner_up": "Mistral 24B",
+    "gap": 3.3,
+    "low": 1.5,
+    "high": 5.3,
+    "clear": true
+   },
+   {
+    "category": "Cloudway 24",
+    "questions": 164,
+    "scores": {
+     "Mistral 24B": 73.5,
+     "Qwen2.5-32B": 72.0,
+     "Qwen2.5-7B": 66.7,
+     "Qwen3-32B": 76.0
+    },
+    "winner": "Qwen3-32B",
+    "runner_up": "Mistral 24B",
+    "gap": 2.5,
+    "low": 0.9,
+    "high": 4.2,
+    "clear": true
+   },
+   {
+    "category": "Velvera Technologies",
+    "questions": 152,
+    "scores": {
+     "Mistral 24B": 77.8,
+     "Qwen2.5-32B": 74.9,
+     "Qwen2.5-7B": 72.9,
+     "Qwen3-32B": 80.2
+    },
+    "winner": "Qwen3-32B",
+    "runner_up": "Mistral 24B",
+    "gap": 2.4,
+    "low": 0.9,
+    "high": 4.1,
+    "clear": true
+   },
+   {
+    "category": "ZX Bank",
+    "questions": 298,
+    "scores": {
+     "Mistral 24B": 76.6,
+     "Qwen2.5-32B": 74.2,
+     "Qwen2.5-7B": 69.2,
+     "Qwen3-32B": 77.3
+    },
+    "winner": "Qwen3-32B",
+    "runner_up": "Mistral 24B",
+    "gap": 0.8,
+    "low": -0.4,
+    "high": 2.1,
+    "clear": false
+   }
+  ],
+  "cells": [
+   {
+    "format": "md",
+    "chunks": "plain",
+    "Mistral 24B": 59.4,
+    "Qwen2.5-32B": 55.9,
+    "Qwen2.5-7B": 55.1,
+    "Qwen3-32B": 61.5
+   },
+   {
+    "format": "md",
+    "chunks": "with path",
+    "Mistral 24B": 85.5,
+    "Qwen2.5-32B": 83.1,
+    "Qwen2.5-7B": 78.8,
+    "Qwen3-32B": 86.4
+   },
+   {
+    "format": "md",
+    "chunks": "enriched",
+    "Mistral 24B": 86.7,
+    "Qwen2.5-32B": 84.6,
+    "Qwen2.5-7B": 79.4,
+    "Qwen3-32B": 87.6
+   },
+   {
+    "format": "docx",
+    "chunks": "plain",
+    "Mistral 24B": 60.7,
+    "Qwen2.5-32B": 56.7,
+    "Qwen2.5-7B": 56.3,
+    "Qwen3-32B": 62.3
+   },
+   {
+    "format": "docx",
+    "chunks": "with path",
+    "Mistral 24B": 85.5,
+    "Qwen2.5-32B": 83.5,
+    "Qwen2.5-7B": 79.0,
+    "Qwen3-32B": 86.5
+   },
+   {
+    "format": "docx",
+    "chunks": "enriched",
+    "Mistral 24B": 86.6,
+    "Qwen2.5-32B": 84.8,
+    "Qwen2.5-7B": 79.5,
+    "Qwen3-32B": 87.6
+   },
+   {
+    "format": "pdf_pymupdf",
+    "chunks": "plain",
+    "Mistral 24B": 55.5,
+    "Qwen2.5-32B": 50.8,
+    "Qwen2.5-7B": 50.6,
+    "Qwen3-32B": 58.2
+   },
+   {
+    "format": "pdf_pymupdf",
+    "chunks": "with path",
+    "Mistral 24B": 84.2,
+    "Qwen2.5-32B": 80.3,
+    "Qwen2.5-7B": 77.9,
+    "Qwen3-32B": 85.2
+   },
+   {
+    "format": "pdf_pymupdf",
+    "chunks": "enriched",
+    "Mistral 24B": 83.4,
+    "Qwen2.5-32B": 80.5,
+    "Qwen2.5-7B": 75.4,
+    "Qwen3-32B": 85.8
+   },
+   {
+    "format": "pdf_docling",
+    "chunks": "plain",
+    "Mistral 24B": 58.7,
+    "Qwen2.5-32B": 54.8,
+    "Qwen2.5-7B": 53.2,
+    "Qwen3-32B": 60.1
+   },
+   {
+    "format": "pdf_docling",
+    "chunks": "with path",
+    "Mistral 24B": 84.1,
+    "Qwen2.5-32B": 81.7,
+    "Qwen2.5-7B": 78.2,
+    "Qwen3-32B": 85.8
+   },
+   {
+    "format": "pdf_docling",
+    "chunks": "enriched",
+    "Mistral 24B": 84.7,
+    "Qwen2.5-32B": 83.3,
+    "Qwen2.5-7B": 77.6,
+    "Qwen3-32B": 87.0
+   }
+  ],
+  "cell wins (ties count for each)": {
+   "Mistral 24B": 0,
+   "Qwen2.5-32B": 0,
+   "Qwen2.5-7B": 0,
+   "Qwen3-32B": 12
+  }
+ },
+ "answer sets": [
+  {
+   "score": 59.2,
+   "name": "md/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_filtered",
+   "format": "md",
+   "model": "Mistral 24B",
+   "chunks": "plain"
+  },
+  {
+   "score": 85.2,
+   "name": "md/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_filtered",
+   "format": "md",
+   "model": "Mistral 24B",
+   "chunks": "with path"
+  },
+  {
+   "score": 86.1,
+   "name": "md/Mistral-Small-3.2-24B-Instruct-2506/enriched_chunks_filtered_reranked",
+   "format": "md",
+   "model": "Mistral 24B",
+   "chunks": "enriched"
+  },
+  {
+   "score": 55.6,
+   "name": "md/Qwen2.5-32B-Instruct/plain_chunks_filtered",
+   "format": "md",
+   "model": "Qwen2.5-32B",
+   "chunks": "plain"
+  },
+  {
+   "score": 82.6,
+   "name": "md/Qwen2.5-32B-Instruct/chunks_with_path_filtered",
+   "format": "md",
+   "model": "Qwen2.5-32B",
+   "chunks": "with path"
+  },
+  {
+   "score": 83.8,
+   "name": "md/Qwen2.5-32B-Instruct/enriched_chunks_filtered_reranked",
+   "format": "md",
+   "model": "Qwen2.5-32B",
+   "chunks": "enriched"
+  },
+  {
+   "score": 54.7,
+   "name": "md/Qwen2.5-7B-Instruct/plain_chunks_filtered",
+   "format": "md",
+   "model": "Qwen2.5-7B",
+   "chunks": "plain"
+  },
+  {
+   "score": 78.4,
+   "name": "md/Qwen2.5-7B-Instruct/chunks_with_path_filtered",
+   "format": "md",
+   "model": "Qwen2.5-7B",
+   "chunks": "with path"
+  },
+  {
+   "score": 79.2,
+   "name": "md/Qwen2.5-7B-Instruct/enriched_chunks_filtered_reranked",
+   "format": "md",
+   "model": "Qwen2.5-7B",
+   "chunks": "enriched"
+  },
+  {
+   "score": 87.4,
+   "name": "md/Qwen3-32B/enriched_chunks_filtered_reranked",
+   "format": "md",
+   "model": "Qwen3-32B",
+   "chunks": "enriched"
+  },
+  {
+   "score": 60.4,
+   "name": "docx/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_docx_filtered",
+   "format": "docx",
+   "model": "Mistral 24B",
+   "chunks": "plain"
+  },
+  {
+   "score": 85.2,
+   "name": "docx/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_docx_filtered",
+   "format": "docx",
+   "model": "Mistral 24B",
+   "chunks": "with path"
+  },
+  {
+   "score": 56.5,
+   "name": "docx/Qwen2.5-32B-Instruct/plain_chunks_docx_filtered",
+   "format": "docx",
+   "model": "Qwen2.5-32B",
+   "chunks": "plain"
+  },
+  {
+   "score": 83.0,
+   "name": "docx/Qwen2.5-32B-Instruct/chunks_with_path_docx_filtered",
+   "format": "docx",
+   "model": "Qwen2.5-32B",
+   "chunks": "with path"
+  },
+  {
+   "score": 54.9,
+   "name": "pdf_pymupdf/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_pymupdf_filtered",
+   "format": "pdf_pymupdf",
+   "model": "Mistral 24B",
+   "chunks": "plain"
+  },
+  {
+   "score": 83.6,
+   "name": "pdf_pymupdf/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_pymupdf_filtered",
+   "format": "pdf_pymupdf",
+   "model": "Mistral 24B",
+   "chunks": "with path"
+  },
+  {
+   "score": 50.1,
+   "name": "pdf_pymupdf/Qwen2.5-32B-Instruct/plain_chunks_pymupdf_filtered",
+   "format": "pdf_pymupdf",
+   "model": "Qwen2.5-32B",
+   "chunks": "plain"
+  },
+  {
+   "score": 79.4,
+   "name": "pdf_pymupdf/Qwen2.5-32B-Instruct/chunks_with_path_pymupdf_filtered",
+   "format": "pdf_pymupdf",
+   "model": "Qwen2.5-32B",
+   "chunks": "with path"
+  },
+  {
+   "score": 58.4,
+   "name": "pdf_docling/Mistral-Small-3.2-24B-Instruct-2506/plain_chunks_docling_filtered",
+   "format": "pdf_docling",
+   "model": "Mistral 24B",
+   "chunks": "plain"
+  },
+  {
+   "score": 84.0,
+   "name": "pdf_docling/Mistral-Small-3.2-24B-Instruct-2506/chunks_with_path_docling_filtered",
+   "format": "pdf_docling",
+   "model": "Mistral 24B",
+   "chunks": "with path"
+  },
+  {
+   "score": 54.8,
+   "name": "pdf_docling/Qwen2.5-32B-Instruct/plain_chunks_docling_filtered",
+   "format": "pdf_docling",
+   "model": "Qwen2.5-32B",
+   "chunks": "plain"
+  },
+  {
+   "score": 81.2,
+   "name": "pdf_docling/Qwen2.5-32B-Instruct/chunks_with_path_docling_filtered",
+   "format": "pdf_docling",
+   "model": "Qwen2.5-32B",
+   "chunks": "with path"
+  },
+  {
+   "score": 86.0,
+   "name": "docx/Mistral-Small-3.2-24B-Instruct-2506/enriched_chunks_docx_filtered_reranked",
+   "format": "docx",
+   "model": "Mistral 24B",
+   "chunks": "enriched"
+  },
+  {
+   "score": 84.0,
+   "name": "docx/Qwen2.5-32B-Instruct/enriched_chunks_docx_filtered_reranked",
+   "format": "docx",
+   "model": "Qwen2.5-32B",
+   "chunks": "enriched"
+  },
+  {
+   "score": 82.9,
+   "name": "pdf_pymupdf/Mistral-Small-3.2-24B-Instruct-2506/enriched_chunks_pymupdf_filtered_reranked",
+   "format": "pdf_pymupdf",
+   "model": "Mistral 24B",
+   "chunks": "enriched"
+  },
+  {
+   "score": 79.6,
+   "name": "pdf_pymupdf/Qwen2.5-32B-Instruct/enriched_chunks_pymupdf_filtered_reranked",
+   "format": "pdf_pymupdf",
+   "model": "Qwen2.5-32B",
+   "chunks": "enriched"
+  },
+  {
+   "score": 84.4,
+   "name": "pdf_docling/Mistral-Small-3.2-24B-Instruct-2506/enriched_chunks_docling_filtered_reranked",
+   "format": "pdf_docling",
+   "model": "Mistral 24B",
+   "chunks": "enriched"
+  },
+  {
+   "score": 82.9,
+   "name": "pdf_docling/Qwen2.5-32B-Instruct/enriched_chunks_docling_filtered_reranked",
+   "format": "pdf_docling",
+   "model": "Qwen2.5-32B",
+   "chunks": "enriched"
+  },
+  {
+   "score": 55.8,
+   "name": "docx/Qwen2.5-7B-Instruct/plain_chunks_docx_filtered",
+   "format": "docx",
+   "model": "Qwen2.5-7B",
+   "chunks": "plain"
+  },
+  {
+   "score": 78.8,
+   "name": "docx/Qwen2.5-7B-Instruct/chunks_with_path_docx_filtered",
+   "format": "docx",
+   "model": "Qwen2.5-7B",
+   "chunks": "with path"
+  },
+  {
+   "score": 79.3,
+   "name": "docx/Qwen2.5-7B-Instruct/enriched_chunks_docx_filtered_reranked",
+   "format": "docx",
+   "model": "Qwen2.5-7B",
+   "chunks": "enriched"
+  },
+  {
+   "score": 49.8,
+   "name": "pdf_pymupdf/Qwen2.5-7B-Instruct/plain_chunks_pymupdf_filtered",
+   "format": "pdf_pymupdf",
+   "model": "Qwen2.5-7B",
+   "chunks": "plain"
+  },
+  {
+   "score": 61.5,
+   "name": "md/Qwen3-32B/plain_chunks_filtered",
+   "format": "md",
+   "model": "Qwen3-32B",
+   "chunks": "plain"
+  },
+  {
+   "score": 86.5,
+   "name": "md/Qwen3-32B/chunks_with_path_filtered",
+   "format": "md",
+   "model": "Qwen3-32B",
+   "chunks": "with path"
+  },
+  {
+   "score": 62.5,
+   "name": "docx/Qwen3-32B/plain_chunks_docx_filtered",
+   "format": "docx",
+   "model": "Qwen3-32B",
+   "chunks": "plain"
+  },
+  {
+   "score": 86.6,
+   "name": "docx/Qwen3-32B/chunks_with_path_docx_filtered",
+   "format": "docx",
+   "model": "Qwen3-32B",
+   "chunks": "with path"
+  },
+  {
+   "score": 87.2,
+   "name": "docx/Qwen3-32B/enriched_chunks_docx_filtered_reranked",
+   "format": "docx",
+   "model": "Qwen3-32B",
+   "chunks": "enriched"
+  },
+  {
+   "score": 57.7,
+   "name": "pdf_pymupdf/Qwen3-32B/plain_chunks_pymupdf_filtered",
+   "format": "pdf_pymupdf",
+   "model": "Qwen3-32B",
+   "chunks": "plain"
+  },
+  {
+   "score": 85.2,
+   "name": "pdf_pymupdf/Qwen3-32B/chunks_with_path_pymupdf_filtered",
+   "format": "pdf_pymupdf",
+   "model": "Qwen3-32B",
+   "chunks": "with path"
+  },
+  {
+   "score": 85.3,
+   "name": "pdf_pymupdf/Qwen3-32B/enriched_chunks_pymupdf_filtered_reranked",
+   "format": "pdf_pymupdf",
+   "model": "Qwen3-32B",
+   "chunks": "enriched"
+  },
+  {
+   "score": 60.1,
+   "name": "pdf_docling/Qwen3-32B/plain_chunks_docling_filtered",
+   "format": "pdf_docling",
+   "model": "Qwen3-32B",
+   "chunks": "plain"
+  },
+  {
+   "score": 86.1,
+   "name": "pdf_docling/Qwen3-32B/chunks_with_path_docling_filtered",
+   "format": "pdf_docling",
+   "model": "Qwen3-32B",
+   "chunks": "with path"
+  },
+  {
+   "score": 87.0,
+   "name": "pdf_docling/Qwen3-32B/enriched_chunks_docling_filtered_reranked",
+   "format": "pdf_docling",
+   "model": "Qwen3-32B",
+   "chunks": "enriched"
+  },
+  {
+   "score": 77.5,
+   "name": "pdf_pymupdf/Qwen2.5-7B-Instruct/chunks_with_path_pymupdf_filtered",
+   "format": "pdf_pymupdf",
+   "model": "Qwen2.5-7B",
+   "chunks": "with path"
+  },
+  {
+   "score": 75.0,
+   "name": "pdf_pymupdf/Qwen2.5-7B-Instruct/enriched_chunks_pymupdf_filtered_reranked",
+   "format": "pdf_pymupdf",
+   "model": "Qwen2.5-7B",
+   "chunks": "enriched"
+  },
+  {
+   "score": 53.0,
+   "name": "pdf_docling/Qwen2.5-7B-Instruct/plain_chunks_docling_filtered",
+   "format": "pdf_docling",
+   "model": "Qwen2.5-7B",
+   "chunks": "plain"
+  },
+  {
+   "score": 78.0,
+   "name": "pdf_docling/Qwen2.5-7B-Instruct/chunks_with_path_docling_filtered",
+   "format": "pdf_docling",
+   "model": "Qwen2.5-7B",
+   "chunks": "with path"
+  },
+  {
+   "score": 77.7,
+   "name": "pdf_docling/Qwen2.5-7B-Instruct/enriched_chunks_docling_filtered_reranked",
+   "format": "pdf_docling",
+   "model": "Qwen2.5-7B",
+   "chunks": "enriched"
+  }
+ ]
+}

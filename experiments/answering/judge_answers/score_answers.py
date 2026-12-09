@@ -23,7 +23,7 @@ ROOT = HERE.parents[2]                                   # the project folder
 OUT_FILE = HERE / "scores.json"
 ANSWERS = ROOT / "data" / "answers"
 RETRIEVAL_ROUND_1 = ROOT / "experiments" / "retrieval" / "compare_with_authors" / "round1"
-ROUNDS = [1, 2, 3]               # a round without a key.json yet is skipped
+ROUNDS = [1, 2, 3, 4]               # a round without a key.json yet is skipped
 
 LABELS = ["correct", "partly", "wrong", "no_answer"]
 POINTS = {"correct": 1.0, "partly": 0.5, "wrong": 0.0, "no_answer": 0.0}

@@ -3,7 +3,8 @@
  "rounds": [
   1,
   2,
-  3
+  3,
+  4
  ],
  "score": "correct + half of partly, out of 100",
  "checks": {
@@ -16,7 +17,11 @@
   "round 3, same label twice": "42 of 42",
   "round 3, answers in other wordings called no_answer": 4,
   "round 3, anchors called correct in round 1, same again": "125 of 131",
-  "round 3, anchors called something else in round 1, same again": "32 of 35"
+  "round 3, anchors called something else in round 1, same again": "32 of 35",
+  "round 4, same label twice": "82 of 92",
+  "round 4, answers in other wordings called no_answer": 27,
+  "round 4, anchors called correct in round 1, same again": "127 of 128",
+  "round 4, anchors called something else in round 1, same again": "37 of 44"
  },
  "table": {
   "md, Mistral 24B, plain": {
@@ -81,6 +86,20 @@
    "wrong": 3,
    "no_answer": 14,
    "score": 77.5
+  },
+  "md, Qwen3-32B, plain": {
+   "correct": 58,
+   "partly": 8,
+   "wrong": 5,
+   "no_answer": 29,
+   "score": 62.0
+  },
+  "md, Qwen3-32B, with path": {
+   "correct": 85,
+   "partly": 5,
+   "wrong": 4,
+   "no_answer": 6,
+   "score": 87.5
   },
   "md, Qwen3-32B, enriched": {
    "correct": 82,
@@ -152,6 +171,27 @@
    "no_answer": 15,
    "score": 77.5
   },
+  "docx, Qwen3-32B, plain": {
+   "correct": 60,
+   "partly": 9,
+   "wrong": 4,
+   "no_answer": 27,
+   "score": 64.5
+  },
+  "docx, Qwen3-32B, with path": {
+   "correct": 85,
+   "partly": 5,
+   "wrong": 4,
+   "no_answer": 6,
+   "score": 87.5
+  },
+  "docx, Qwen3-32B, enriched": {
+   "correct": 81,
+   "partly": 5,
+   "wrong": 4,
+   "no_answer": 10,
+   "score": 83.5
+  },
   "pdf_pymupdf, Mistral 24B, plain": {
    "correct": 43,
    "partly": 12,
@@ -201,6 +241,41 @@
    "no_answer": 42,
    "score": 41.5
   },
+  "pdf_pymupdf, Qwen2.5-7B, with path": {
+   "correct": 67,
+   "partly": 13,
+   "wrong": 7,
+   "no_answer": 13,
+   "score": 73.5
+  },
+  "pdf_pymupdf, Qwen2.5-7B, enriched": {
+   "correct": 64,
+   "partly": 14,
+   "wrong": 8,
+   "no_answer": 14,
+   "score": 71.0
+  },
+  "pdf_pymupdf, Qwen3-32B, plain": {
+   "correct": 45,
+   "partly": 15,
+   "wrong": 7,
+   "no_answer": 33,
+   "score": 52.5
+  },
+  "pdf_pymupdf, Qwen3-32B, with path": {
+   "correct": 77,
+   "partly": 15,
+   "wrong": 4,
+   "no_answer": 4,
+   "score": 84.5
+  },
+  "pdf_pymupdf, Qwen3-32B, enriched": {
+   "correct": 70,
+   "partly": 20,
+   "wrong": 6,
+   "no_answer": 4,
+   "score": 80.0
+  },
   "pdf_docling, Mistral 24B, plain": {
    "correct": 49,
    "partly": 12,
@@ -242,6 +317,48 @@
    "wrong": 2,
    "no_answer": 16,
    "score": 79.0
+  },
+  "pdf_docling, Qwen2.5-7B, plain": {
+   "correct": 44,
+   "partly": 15,
+   "wrong": 4,
+   "no_answer": 37,
+   "score": 51.5
+  },
+  "pdf_docling, Qwen2.5-7B, with path": {
+   "correct": 69,
+   "partly": 13,
+   "wrong": 3,
+   "no_answer": 15,
+   "score": 75.5
+  },
+  "pdf_docling, Qwen2.5-7B, enriched": {
+   "correct": 71,
+   "partly": 16,
+   "wrong": 4,
+   "no_answer": 9,
+   "score": 79.0
+  },
+  "pdf_docling, Qwen3-32B, plain": {
+   "correct": 54,
+   "partly": 13,
+   "wrong": 5,
+   "no_answer": 28,
+   "score": 60.5
+  },
+  "pdf_docling, Qwen3-32B, with path": {
+   "correct": 86,
+   "partly": 6,
+   "wrong": 3,
+   "no_answer": 5,
+   "score": 89.0
+  },
+  "pdf_docling, Qwen3-32B, enriched": {
+   "correct": 82,
+   "partly": 10,
+   "wrong": 4,
+   "no_answer": 4,
+   "score": 87.0
   }
  },
  "differences": {
@@ -435,10 +552,40 @@
    "low": -2.5,
    "high": 6.0
   },
+  "pdf_pymupdf, Qwen2.5-7B, with path  minus  md, Qwen2.5-7B, with path": {
+   "mean": -1.5,
+   "low": -7.5,
+   "high": 4.5
+  },
+  "pdf_docling, Qwen2.5-7B, with path  minus  md, Qwen2.5-7B, with path": {
+   "mean": 0.5,
+   "low": -5.5,
+   "high": 6.5
+  },
+  "pdf_docling, Qwen2.5-7B, with path  minus  pdf_pymupdf, Qwen2.5-7B, with path": {
+   "mean": 2.0,
+   "low": -3.5,
+   "high": 7.5
+  },
   "docx, Qwen2.5-7B, enriched  minus  md, Qwen2.5-7B, enriched": {
    "mean": 0.0,
    "low": -3.0,
    "high": 3.5
+  },
+  "pdf_pymupdf, Qwen2.5-7B, enriched  minus  md, Qwen2.5-7B, enriched": {
+   "mean": -6.5,
+   "low": -13.0,
+   "high": -0.5
+  },
+  "pdf_docling, Qwen2.5-7B, enriched  minus  md, Qwen2.5-7B, enriched": {
+   "mean": 1.5,
+   "low": -3.5,
+   "high": 6.5
+  },
+  "pdf_docling, Qwen2.5-7B, enriched  minus  pdf_pymupdf, Qwen2.5-7B, enriched": {
+   "mean": 8.0,
+   "low": 2.5,
+   "high": 14.0
   },
   "docx, Qwen2.5-7B, with path  minus  docx, Qwen2.5-7B, plain": {
    "mean": 25.5,
@@ -449,6 +596,26 @@
    "mean": 1.0,
    "low": -5.5,
    "high": 8.0
+  },
+  "pdf_pymupdf, Qwen2.5-7B, with path  minus  pdf_pymupdf, Qwen2.5-7B, plain": {
+   "mean": 32.0,
+   "low": 23.0,
+   "high": 41.5
+  },
+  "pdf_pymupdf, Qwen2.5-7B, enriched  minus  pdf_pymupdf, Qwen2.5-7B, with path": {
+   "mean": -2.5,
+   "low": -9.5,
+   "high": 4.0
+  },
+  "pdf_docling, Qwen2.5-7B, with path  minus  pdf_docling, Qwen2.5-7B, plain": {
+   "mean": 24.0,
+   "low": 15.0,
+   "high": 33.0
+  },
+  "pdf_docling, Qwen2.5-7B, enriched  minus  pdf_docling, Qwen2.5-7B, with path": {
+   "mean": 3.5,
+   "low": -3.0,
+   "high": 10.5
   }
  },
  "by_right_chunk_in_top5": {
@@ -620,6 +787,44 @@
     "wrong": 1,
     "no_answer": 4,
     "score": 1.5
+   },
+   "unknown": 0
+  },
+  "md, Qwen3-32B, plain": {
+   "yes": {
+    "questions": 64,
+    "correct": 54,
+    "partly": 7,
+    "wrong": 1,
+    "no_answer": 2,
+    "score": 57.5
+   },
+   "no": {
+    "questions": 35,
+    "correct": 3,
+    "partly": 1,
+    "wrong": 4,
+    "no_answer": 27,
+    "score": 3.5
+   },
+   "unknown": 1
+  },
+  "md, Qwen3-32B, with path": {
+   "yes": {
+    "questions": 95,
+    "correct": 85,
+    "partly": 5,
+    "wrong": 1,
+    "no_answer": 4,
+    "score": 87.5
+   },
+   "no": {
+    "questions": 5,
+    "correct": 0,
+    "partly": 0,
+    "wrong": 3,
+    "no_answer": 2,
+    "score": 0.0
    },
    "unknown": 0
   },

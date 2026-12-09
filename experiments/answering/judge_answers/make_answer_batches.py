@@ -50,7 +50,7 @@ LABELS = ["correct", "partly", "wrong", "no_answer"]
 BATCHES = 5
 JUDGED_TWICE_PER_BATCH = 2
 ANCHORS_PER_QUESTION = 2
-SEEDS = {1: 2028, 2: 2029, 3: 2030}      # fixed seeds, so the same batches come out every time
+SEEDS = {1: 2028, 2: 2029, 3: 2030, 4: 2031}      # fixed seeds, so the same batches come out every time
 
 # The answer sets of each round, as <document type>/<model>/<collection> in data/answers.
 # All with the company filter.
@@ -95,6 +95,26 @@ ROUND_SETS = {
         "docx/Qwen2.5-7B-Instruct/chunks_with_path_docx_filtered",
         "docx/Qwen2.5-7B-Instruct/enriched_chunks_docx_filtered_reranked",
         "pdf_pymupdf/Qwen2.5-7B-Instruct/plain_chunks_pymupdf_filtered",
+    ],
+    # Round 4: the last 16 sets. Qwen3-32B's plain and with-path md sets and all its DOCX and PDF
+    # sets, and Qwen2.5-7B's PyMuPDF with-path and enriched sets and all its Docling sets.
+    4: [
+        "md/Qwen3-32B/plain_chunks_filtered",
+        "md/Qwen3-32B/chunks_with_path_filtered",
+        "docx/Qwen3-32B/plain_chunks_docx_filtered",
+        "docx/Qwen3-32B/chunks_with_path_docx_filtered",
+        "docx/Qwen3-32B/enriched_chunks_docx_filtered_reranked",
+        "pdf_pymupdf/Qwen3-32B/plain_chunks_pymupdf_filtered",
+        "pdf_pymupdf/Qwen3-32B/chunks_with_path_pymupdf_filtered",
+        "pdf_pymupdf/Qwen3-32B/enriched_chunks_pymupdf_filtered_reranked",
+        "pdf_docling/Qwen3-32B/plain_chunks_docling_filtered",
+        "pdf_docling/Qwen3-32B/chunks_with_path_docling_filtered",
+        "pdf_docling/Qwen3-32B/enriched_chunks_docling_filtered_reranked",
+        "pdf_pymupdf/Qwen2.5-7B-Instruct/chunks_with_path_pymupdf_filtered",
+        "pdf_pymupdf/Qwen2.5-7B-Instruct/enriched_chunks_pymupdf_filtered_reranked",
+        "pdf_docling/Qwen2.5-7B-Instruct/plain_chunks_docling_filtered",
+        "pdf_docling/Qwen2.5-7B-Instruct/chunks_with_path_docling_filtered",
+        "pdf_docling/Qwen2.5-7B-Instruct/enriched_chunks_docling_filtered_reranked",
     ],
 }
 
