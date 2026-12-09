@@ -1,0 +1,660 @@
+JUDGE BATCH 2: 22 questions
+
+QUESTION q0032: When did ZX Bank Ltd. establish its branch in Colombo, Western Province?
+EXPECTED PASSAGES:
+  [P1] (file: Sri Lanka Branch Network.md) The specific establishment date of each branch isn't provided. However, ZX Bank Ltd. has a presence in Colombo, Western Province, with the branch located at 123 Galle Road, Colombo 03.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: ZX Bank | Document: about zx bank ltd | Section: ZX Bank Ltd.
+Headquarters: Mumbai, Maharashtra, India
+Founded: 1998
+Bank Type: Private Sector, Commercial Banking
+SWIFT Code: ZXININBB
+IFSC Example: ZXIN0000123
+Website: www.zxbank.asia (https://www.zxbank.asia)
+--- [2] Company: ZX Bank | Document: sri lanka branch network | Section: ZX Bank Ltd. – Sri Lanka Branch Network > Western Province
+- Branch Address: 123 Galle Road, Colombo 03 | IFSC Code: ZXINLK0001 | Contact Number: 011-2345123
+- Branch Address: 49 Negombo Road, Wattala | IFSC Code: ZXINLK0002 | Contact Number: 011-2987645
+- Branch Address: No. 15 Main Street, Nugegoda | IFSC Code: ZXINLK0003 | Contact Number: 011-4823597
+- Branch Address: 20 Hospital Road, Dehiwala | IFSC Code: ZXINLK0004 | Contact Number: 011-2721087
+- Branch Address: 181 High Level Road, Maharagama | IFSC Code: ZXINLK0005 | Contact Number: 011-5702158
+- Branch Address: 212 Kandy Road, Kelaniya | IFSC Code: ZXINLK0006 | Contact Number: 011-4975236
+- Branch Address: 77 Beach Road, Moratuwa | IFSC Code: ZXINLK0007 | Contact Number: 011-4389552
+- Branch Address: 8 Old Road, Ratmalana | IFSC Code: ZXINLK0008 | Contact Number: 011-2653815
+--- [3] Company: ZX Bank | Document: bangalore branch network | Section: ZX Bank Ltd. – Bangalore Branch Network
+ZX Bank is committed to providing comprehensive and accessible financial services across Bangalore, one of India’s most dynamic metropolitan cities. With a robust branch network distributed throughout North, South, East, West, and Central Bangalore, customers enjoy seamless banking solutions close to their neighborhoods. The branches are strategically located to cater to residential, commercial, and emerging tech districts, ensuring a convenient banking experience for every customer.
+--- [4] Company: ZX Bank | Document: sri lanka branch network | Section: ZX Bank Ltd. – Sri Lanka Branch Network
+ZX Bank Ltd. has established a robust presence in Sri Lanka with a strategically distributed network of 32 branches spanning all major provinces. This extensive coverage ensures that customers across Sri Lanka have convenient access to a wide range of banking services, from retail and SME banking to remittances and digital solutions. Each branch is equipped to support both individuals and businesses, furthering financial inclusion nation-wide.
+--- [5] Company: ZX Bank | Document: branches in kolkata | Section: ZX Bank Branches in Kolkata
+Kolkata, the cultural and financial hub of Eastern India, enjoys robust banking infrastructure supported by ZX Bank’s expanding network. To serve the diverse needs of individuals and businesses, ZX Bank has strategically distributed its branches across the city’s major regions—North, South, East, West, and Central Kolkata. This facilitates convenient access to retail, digital, and corporate banking services for residents, business owners, and visitors throughout the metropolitan area.
+
+======================================================================
+QUESTION q0040: Why is it important to maintain a minimum balance in a savings account at ZX Bank?
+EXPECTED PASSAGES:
+  [P1] (file: Salary Account to a Savings Account.md) Maintain Minimum Balance: Ensure you maintain the required minimum balance for Savings Accounts as per ZX Bank guidelines, to avoid charges.
+  [P2] (file: Salary Account to a Savings Account.md) Savings accounts have different features and requirements, including minimum balance criteria to ensure account privileges remain active and to avoid service disruptions or additional fees.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: ZX Bank | Document: salary account to a savings account | Section: How to Convert Your Salary Account to a Savings Account at ZX Bank > Steps to Convert Salary Account to Savings Account > 4. Maintain Minimum Balance
+- Ensure you maintain the required minimum balance for Savings Accounts as per ZX Bank guidelines, to avoid charges.
+--- [2] Company: ZX Bank | Document: savings account overview | Section: ZX Bank Ltd. – Savings Account Overview
+ZX Bank’s Savings Account is designed to give you a blend of convenience, security, and rewarding benefits, with a focus on easy access and digital-first banking. Below you'll find detailed information on features, application process, minimum balance, and the exclusive Savings Account Kit offered to new account holders.
+--- [3] Company: ZX Bank | Document: savings account overview | Section: ZX Bank Ltd. – Savings Account Overview > Minimum Balance Requirements
+- Account Type: Regular Savings | Minimum Balance: ₹5,000 (India) / LKR 3,000 (Sri Lanka)
+- Account Type: Digital Zero Balance | Minimum Balance: Nil (No minimum balance)
+- Account Type: Senior Citizens/Students | Minimum Balance: ₹1,000 (India)
+Note: Minimum balance varies by country and account variant. Please check with your local branch or the website for details.
+--- [4] Company: ZX Bank | Document: salary saving account | Section: ZX Bank Ltd. – Salary Saving Account > Minimum Balance Requirement
+- Zero Minimum Balance!
+  - Salary Saving Account holders enjoy a true zero-balance facility, with no penalties for non-maintenance.
+--- [5] Company: ZX Bank | Document: savings account overview | Section: ZX Bank Ltd. – Savings Account Overview > Savings Account Features
+- Attractive Interest Rates: Earn competitive interest on your daily balance.
+- Zero or Low Minimum Balance Options: Choose accounts that suit your needs and avoid penalties.
+- Instant Account Activation: Through fully digital onboarding (e-KYC) and AI-powered support.
+- Free International Debit Card: Accepted worldwide for shopping, travel, and online payments.
+- Seamless Digital Access: Manage your account via ZX Bank Asia mobile app and NetBanking.
+- UPI & QR Payments: Fast money transfers and secure payments on the go.
+- Reward Points: Earn rewards on all debit transactions.
+- Safe & Secure: Biometric login, card controls, and transaction alerts for peace of mind.
+- Nomination Facility: Assign a nominee for account safety.
+
+======================================================================
+QUESTION q0025: How do branch locations in South Bangalore differ from those in West Bangalore for ZX Bank?
+EXPECTED PASSAGES:
+  [P1] (file: Bangalore Branch Network.md) South Bangalore branches include locations like JP Nagar, Jayanagar 4th Block, Banashankari, and Electronic City, which are likely residential and tech-centric areas. In contrast, West Bangalore branches include locations such as Rajajinagar Industrial Town and Yeshwanthpur Industrial Suburb, which might cater more to industrial and traditional commercial areas.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: ZX Bank | Document: bangalore branch network | Section: ZX Bank Ltd. – Bangalore Branch Network
+ZX Bank is committed to providing comprehensive and accessible financial services across Bangalore, one of India’s most dynamic metropolitan cities. With a robust branch network distributed throughout North, South, East, West, and Central Bangalore, customers enjoy seamless banking solutions close to their neighborhoods. The branches are strategically located to cater to residential, commercial, and emerging tech districts, ensuring a convenient banking experience for every customer.
+--- [2] Company: ZX Bank | Document: network in mumbai | Section: ZX Bank Branch Network in Mumbai
+Mumbai, as a financial powerhouse of India, is central to ZX Bank's operations and service delivery. To ensure citywide coverage and facilitate ease of banking, ZX Bank has established a robust presence across all major regions—South, North, East, West, and Central Mumbai. With a network of 34 well-placed branches, customers can access retail, corporate, and digital banking services seamlessly from any part of the metropolis. Each branch is equipped with advanced infrastructure and knowledgeable staff, underlining ZX Bank’s commitment to accessibility, convenience, and quality banking for all Mumbaikars.
+--- [3] Company: ZX Bank | Document: bangalore branch network | Section: ZX Bank Ltd. – Bangalore Branch Network > South Bangalore
+- Branch Address: 88/5, Bannerghatta Main Road, JP Nagar | IFSC Code: ZXIN0002201 | Contact Number: 080-41002201
+- Branch Address: 12, 7th Main, Jayanagar 4th Block | IFSC Code: ZXIN0002202 | Contact Number: 080-41002202
+- Branch Address: #271, Kanakapura Main Road, Banashankari | IFSC Code: ZXIN0002203 | Contact Number: 080-41002203
+- Branch Address: 54, BTM Layout 2nd Stage, 100 ft Ring Road | IFSC Code: ZXIN0002204 | Contact Number: 080-41002204
+- Branch Address: 302, Electronic City Phase 1, Neeladri Nagar | IFSC Code: ZXIN0002205 | Contact Number: 080-41002205
+- Branch Address: 148, HSR Layout Sector 2, Agara Main Road | IFSC Code: ZXIN0002206 | Contact Number: 080-41002206
+- Branch Address: 41/9, Sarakki Gate, Uttarahalli Road | IFSC Code: ZXIN0002207 | Contact Number: 080-41002207
+- Branch Address: 23, Kumaraswamy Layout, 1st Stage | IFSC Code: ZXIN0002208 | Contact Number: 080-41002208
+--- [4] Company: ZX Bank | Document: network in mumbai | Section: ZX Bank Branch Network in Mumbai > South Mumbai Branches
+- Branch Address: Maker Chambers V, Nariman Point, Mumbai 400021 | IFSC Code: ZXIN0000101 | Contact Number: 022-24510011
+- Branch Address: 146, M. G. Road, Fort, Mumbai 400001 | IFSC Code: ZXIN0000102 | Contact Number: 022-24982255
+- Branch Address: 21/23, K. Dubash Marg, Kala Ghoda, Mumbai 400032 | IFSC Code: ZXIN0000103 | Contact Number: 022-22851122
+- Branch Address: Ballard Estate, Fort, Mumbai 400038 | IFSC Code: ZXIN0000104 | Contact Number: 022-26269988
+- Branch Address: Ground Floor, Cuffe Parade, Colaba, Mumbai 400005 | IFSC Code: ZXIN0000105 | Contact Number: 022-22114477
+- Branch Address: 117, Marine Drive, Churchgate, Mumbai 400020 | IFSC Code: ZXIN0000106 | Contact Number: 022-22671199
+- Branch Address: Haji Ali, Tardeo Road, Mumbai 400034 | IFSC Code: ZXIN0000107 | Contact Number: 022-24880044
+--- [5] Company: ZX Bank | Document: network in mumbai | Section: ZX Bank Branch Network in Mumbai > West Mumbai Branches
+- Branch Address: 101, Juhu Tara Road, Santacruz (West), Mumbai 400049 | IFSC Code: ZXIN0000401 | Contact Number: 022-26605510
+- Branch Address: 501, SV Road, Andheri (West), Mumbai 400058 | IFSC Code: ZXIN0000402 | Contact Number: 022-26773355
+- Branch Address: Carter Road, Bandra (West), Mumbai 400050 | IFSC Code: ZXIN0000403 | Contact Number: 022-26487577
+- Branch Address: Lokhandwala Complex, Andheri (West), Mumbai 400053 | IFSC Code: ZXIN0000404 | Contact Number: 022-26361188
+- Branch Address: Oshiwara, Jogeshwari (West), Mumbai 400102 | IFSC Code: ZXIN0000405 | Contact Number: 022-28756612
+- Branch Address: Yari Road, Versova, Andheri (West), Mumbai 400061 | IFSC Code: ZXIN0000406 | Contact Number: 022-26338891
+- Branch Address: S.V. Patel Nagar, Kandivali (West), Mumbai 400067 | IFSC Code: ZXIN0000407 | Contact Number: 022-28093971
+
+======================================================================
+QUESTION q0038: How is a salary account different from a savings account at ZX Bank?
+EXPECTED PASSAGES:
+  [P1] (file: Salary Account to a Savings Account.md) Salary accounts are typically provided to employees for salary credits and have special benefits.
+  [P2] (file: Salary Account to a Savings Account.md) If salary credits stop (for 3+ months), your account may be automatically converted to a Savings Account by the bank, but manual conversion avoids service interruptions. Savings accounts have different features and requirements, including minimum balance criteria.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: ZX Bank | Document: salary account to a savings account | Section: How to Convert Your Salary Account to a Savings Account at ZX Bank > Why Convert Your Salary Account?
+- Salary accounts are typically provided to employees for salary credits and have special benefits.
+- If salary credits stop (for 3+ months), your account may be automatically converted to a Savings Account by the bank, but manual conversion avoids service interruptions.
+- Savings accounts have different features and requirements, including minimum balance criteria.
+--- [2] Company: ZX Bank | Document: salary saving account | Section: ZX Bank Ltd. – Salary Saving Account
+Welcome to the ZX Bank Salary Saving Account! This specially designed account brings salaried professionals a host of features, flexibility, and exclusive benefits. Discover everything you need to know about account features, the application process, minimum balance requirements, and the exclusive Savings Account Kit you receive upon opening your account.
+--- [3] Company: ZX Bank | Document: salary account to a savings account | Section: How to Convert Your Salary Account to a Savings Account at ZX Bank
+If your employment has changed, or your salary account is no longer receiving regular salary credits, you may need to convert your Salary Account to a regular Savings Account. At ZX Bank, this process is straightforward. Here’s how you can do it:
+--- [4] Company: ZX Bank | Document: salary account to a savings account | Section: How to Convert Your Salary Account to a Savings Account at ZX Bank > Alternative: Conversion via Digital Banking
+ZX Bank also enables digital requests:
+1. Open the ZX Bank Asia Mobile App or log into NetBanking.
+2. Go to “Service Requests” > “Convert Salary Account to Savings Account.”
+3. Fill in details and upload necessary KYC docs, if asked.
+4. Receive confirmation after processing.
+--- [5] Company: ZX Bank | Document: savings account to a salary account | Section: How to Convert Your ZX Bank Savings Account to a Salary Account > Steps to Convert Savings Account to Salary Account at ZX Bank > 5. Verification and Processing
+- The bank will verify documents.
+- Upon successful verification, your account type will change to Salary Account.
+- Obtain written/email confirmation from the bank.
+
+======================================================================
+QUESTION q0028: What is the branch network of ZX Bank Ltd. in Sri Lanka?
+EXPECTED PASSAGES:
+  [P1] (file: Sri Lanka Branch Network.md) ZX Bank Ltd. has established a robust presence in Sri Lanka with a strategically distributed network of 32 branches spanning all major provinces. This extensive coverage ensures that customers across Sri Lanka have convenient access to a wide range of banking services, from retail and SME banking to remittances and digital solutions. Each branch is equipped to support both individuals and businesses, furthering financial inclusion nation-wide.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: ZX Bank | Document: sri lanka branch network | Section: ZX Bank Ltd. – Sri Lanka Branch Network
+ZX Bank Ltd. has established a robust presence in Sri Lanka with a strategically distributed network of 32 branches spanning all major provinces. This extensive coverage ensures that customers across Sri Lanka have convenient access to a wide range of banking services, from retail and SME banking to remittances and digital solutions. Each branch is equipped to support both individuals and businesses, furthering financial inclusion nation-wide.
+--- [2] Company: ZX Bank | Document: sri lanka branch network | Section: ZX Bank Ltd. – Sri Lanka Branch Network > Western Province
+- Branch Address: 123 Galle Road, Colombo 03 | IFSC Code: ZXINLK0001 | Contact Number: 011-2345123
+- Branch Address: 49 Negombo Road, Wattala | IFSC Code: ZXINLK0002 | Contact Number: 011-2987645
+- Branch Address: No. 15 Main Street, Nugegoda | IFSC Code: ZXINLK0003 | Contact Number: 011-4823597
+- Branch Address: 20 Hospital Road, Dehiwala | IFSC Code: ZXINLK0004 | Contact Number: 011-2721087
+- Branch Address: 181 High Level Road, Maharagama | IFSC Code: ZXINLK0005 | Contact Number: 011-5702158
+- Branch Address: 212 Kandy Road, Kelaniya | IFSC Code: ZXINLK0006 | Contact Number: 011-4975236
+- Branch Address: 77 Beach Road, Moratuwa | IFSC Code: ZXINLK0007 | Contact Number: 011-4389552
+- Branch Address: 8 Old Road, Ratmalana | IFSC Code: ZXINLK0008 | Contact Number: 011-2653815
+--- [3] Company: ZX Bank | Document: sri lanka branch network | Section: ZX Bank Ltd. – Sri Lanka Branch Network > Central Province
+- Branch Address: 56 Peradeniya Road, Kandy | IFSC Code: ZXINLK0009 | Contact Number: 081-2357812
+- Branch Address: No. 10 Station Road, Matale | IFSC Code: ZXINLK0010 | Contact Number: 066-2221156
+- Branch Address: 134 Kotugodella Street, Nuwara Eliya | IFSC Code: ZXINLK0011 | Contact Number: 052-2221604
+- Branch Address: 29 Temple Road, Gampola | IFSC Code: ZXINLK0012 | Contact Number: 081-2358745
+- Branch Address: 99 Main Bazaar, Hatton | IFSC Code: ZXINLK0013 | Contact Number: 051-2224017
+- Branch Address: 44 Summer Hill, Talawakele | IFSC Code: ZXINLK0014 | Contact Number: 052-2264888
+- Branch Address: 17 Kurunduwatta Road, Dambulla | IFSC Code: ZXINLK0015 | Contact Number: 066-2285502
+--- [4] Company: ZX Bank | Document: sri lanka branch network | Section: ZX Bank Ltd. – Sri Lanka Branch Network > Southern Province
+- Branch Address: 112 Main Street, Galle | IFSC Code: ZXINLK0016 | Contact Number: 091-2236072
+- Branch Address: 78 Dharmapala Mawatha, Matara | IFSC Code: ZXINLK0017 | Contact Number: 041-2221715
+- Branch Address: No. 6 Tangalle Road, Hambantota | IFSC Code: ZXINLK0018 | Contact Number: 047-2222810
+- Branch Address: 103 Wakwella Road, Baddegama | IFSC Code: ZXINLK0019 | Contact Number: 091-2283299
+- Branch Address: 63 New Town, Ambalangoda | IFSC Code: ZXINLK0020 | Contact Number: 091-2250547
+- Branch Address: 24 Uyanwatta, Weligama | IFSC Code: ZXINLK0021 | Contact Number: 041-2254522
+--- [5] Company: ZX Bank | Document: sri lanka branch network | Section: ZX Bank Ltd. – Sri Lanka Branch Network > Northern Province
+- Branch Address: 85 Stanley Road, Jaffna | IFSC Code: ZXINLK0022 | Contact Number: 021-2222458
+- Branch Address: 13 Hospital Road, Kilinochchi | IFSC Code: ZXINLK0023 | Contact Number: 021-3202104
+- Branch Address: 26 Puliyankulam Road, Vavuniya | IFSC Code: ZXINLK0024 | Contact Number: 024-2221164
+- Branch Address: 37 Main Street, Mannar | IFSC Code: ZXINLK0025 | Contact Number: 023-2222231
+- Branch Address: 82 A9 Road, Chavakachcheri | IFSC Code: ZXINLK0026 | Contact Number: 021-2278462
+- Branch Address: 10 Pandarikulam, Mullaitivu | IFSC Code: ZXINLK0027 | Contact Number: 024-3228321
+
+======================================================================
+QUESTION q0022: How does branch availability differ between East and West Agra for ZX Bank?
+EXPECTED PASSAGES:
+  [P1] (file: Agra Branch Network Overview.md) ## East Agra
+
+| Branch Address | IFSC Code | Contact Number |
+|---------------------------------------------------|---------------|-----------------|
+| C-110, Trans Yamuna Colony, Etmadpur, East Agra | ZXIN0003041 | 0562-2538700 |
+| Gate No.4, Agra Cantt, Idgah Colony, Agra-282001 | ZXIN0003042 | 0562-2538725 |
+| 10, Kheria Road, Shastripuram, East Agra | ZXIN0003043 | 0562-2538734 |
+
+## West Agra
+
+| Branch Address | IFSC Code | Contact Number |
+|-------------------------------------------------|---------------|-----------------|
+| 81, Sanjay Place, West Agra | ZXIN0004041 | 0562-2529480 |
+| Plot 6, Sikandra Road, Khandari, Agra | ZXIN0004042 | 0562-2529427 |
+| A-9, K.K. Nagar, Hathras Road, West Agra | ZXIN0004043 | 0562-2529409 |
+| 4/12, Surya Nagar, Baluganj, Agra | ZXIN0004044 | 0562-2529561 |
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: ZX Bank | Document: agra branch network overview | Section: ZX Bank – Agra Branch Network Overview
+Agra, a dynamic hub in Uttar Pradesh, benefits from the extensive presence of ZX Bank, which offers comprehensive banking services through a well-planned network. ZX Bank ensures broad coverage by strategically placing branches across North, South, East, West, and Central Agra. This distribution provides convenient access to retail, corporate, and digital banking for residents, businesses, and visitors in every part of the city.
+--- [2] Company: ZX Bank | Document: agra branch network overview | Section: ZX Bank – Agra Branch Network Overview > East Agra
+- Branch Address: C-110, Trans Yamuna Colony, Etmadpur, East Agra | IFSC Code: ZXIN0003041 | Contact Number: 0562-2538700
+- Branch Address: Gate No.4, Agra Cantt, Idgah Colony, Agra-282001 | IFSC Code: ZXIN0003042 | Contact Number: 0562-2538725
+- Branch Address: 10, Kheria Road, Shastripuram, East Agra | IFSC Code: ZXIN0003043 | Contact Number: 0562-2538734
+--- [3] Company: ZX Bank | Document: agra branch network overview | Section: ZX Bank – Agra Branch Network Overview > West Agra
+- Branch Address: 81, Sanjay Place, West Agra | IFSC Code: ZXIN0004041 | Contact Number: 0562-2529480
+- Branch Address: Plot 6, Sikandra Road, Khandari, Agra | IFSC Code: ZXIN0004042 | Contact Number: 0562-2529427
+- Branch Address: A-9, K.K. Nagar, Hathras Road, West Agra | IFSC Code: ZXIN0004043 | Contact Number: 0562-2529409
+- Branch Address: 4/12, Surya Nagar, Baluganj, Agra | IFSC Code: ZXIN0004044 | Contact Number: 0562-2529561
+--- [4] Company: ZX Bank | Document: bangalore branch network | Section: ZX Bank Ltd. – Bangalore Branch Network
+ZX Bank is committed to providing comprehensive and accessible financial services across Bangalore, one of India’s most dynamic metropolitan cities. With a robust branch network distributed throughout North, South, East, West, and Central Bangalore, customers enjoy seamless banking solutions close to their neighborhoods. The branches are strategically located to cater to residential, commercial, and emerging tech districts, ensuring a convenient banking experience for every customer.
+--- [5] Company: ZX Bank | Document: ahmedabad branch network | Section: ZX Bank Ltd. – Ahmedabad Branch Network
+Ahmedabad stands as a major financial and commercial hub in Western India, and ZX Bank Ltd. ensures robust banking accessibility throughout the city. With a strategically distributed network, ZX Bank branches serve retail, corporate, and digital banking customers across North, South, East, West, and Central Ahmedabad. The following tables list our 17 branches, making world-class banking services and seamless financial solutions easily accessible to all residents and businesses in Ahmedabad.
+
+======================================================================
+QUESTION q0036: Can I convert my savings account to a salary account online?
+EXPECTED PASSAGES:
+  [P1] (file: Savings Account to a Salary Account.md) Yes, if your employer is registered with ZX Bank and your KYC is up to date, you can use the ZX Bank Asia app or NetBanking for conversion.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: ZX Bank | Document: savings account to a salary account | Section: How to Convert Your ZX Bank Savings Account to a Salary Account > Frequently Asked Questions > Q: Can I convert online?
+A: Yes, if your employer is registered with ZX Bank and your KYC is up to date, you can use the ZX Bank Asia app or NetBanking for conversion.
+--- [2] Company: ZX Bank | Document: savings account to a salary account | Section: How to Convert Your ZX Bank Savings Account to a Salary Account
+If you're joining a new company, or your employer has partnered with ZX Bank for salary disbursement, you may want to convert your existing savings account into a salary account for added benefits. This guide walks you through the process with ZX Bank.
+--- [3] Company: ZX Bank | Document: savings account to a salary account | Section: How to Convert Your ZX Bank Savings Account to a Salary Account > Steps to Convert Savings Account to Salary Account at ZX Bank > 4. Fill Out Conversion Form
+- At the branch: Ask for the Account Conversion/Upgrade Form and fill in the details.
+- On app: Navigate to ☰ > Account Services > Convert to Salary Account and follow on-screen prompts. Upload scanned documents if prompted.
+--- [4] Company: ZX Bank | Document: salary account to a savings account | Section: How to Convert Your Salary Account to a Savings Account at ZX Bank > Why Convert Your Salary Account?
+- Salary accounts are typically provided to employees for salary credits and have special benefits.
+- If salary credits stop (for 3+ months), your account may be automatically converted to a Savings Account by the bank, but manual conversion avoids service interruptions.
+- Savings accounts have different features and requirements, including minimum balance criteria.
+--- [5] Company: ZX Bank | Document: salary account to a savings account | Section: How to Convert Your Salary Account to a Savings Account at ZX Bank > Steps to Convert Salary Account to Savings Account > 2. Fill Out the Account Conversion Request Form
+- Request a Salary to Savings Account Conversion Form at the branch.
+- Fill in your details, mention your account number, and select “Convert to Savings Account.”
+- Attach self-attested copies of requested KYC documents (if required).
+
+======================================================================
+QUESTION q0029: Why is the branch network important for ZX Bank Ltd. in Sri Lanka?
+EXPECTED PASSAGES:
+  [P1] (file: Sri Lanka Branch Network.md) ZX Bank Ltd.'s network of 32 branches in Sri Lanka is strategically distributed across all major provinces, providing comprehensive coverage and ensuring convenient access to banking services. This enhances financial inclusion and supports both individuals and businesses across the nation.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: ZX Bank | Document: sri lanka branch network | Section: ZX Bank Ltd. – Sri Lanka Branch Network
+ZX Bank Ltd. has established a robust presence in Sri Lanka with a strategically distributed network of 32 branches spanning all major provinces. This extensive coverage ensures that customers across Sri Lanka have convenient access to a wide range of banking services, from retail and SME banking to remittances and digital solutions. Each branch is equipped to support both individuals and businesses, furthering financial inclusion nation-wide.
+--- [2] Company: ZX Bank | Document: kanpur branch network | Section: ZX Bank Ltd. – Kanpur Branch Network Overview
+ZX Bank Ltd. maintains a robust and accessible network across Kanpur, ensuring quality banking services are readily available to residents in every part of the city. The bank's strategic presence spans North, South, East, West, and Central Kanpur, providing retail and corporate services as well as convenient digital banking touchpoints. With well-distributed branches, Kanpur citizens benefit from modern banking infrastructure, financial advisory, and customer support in their localities.
+--- [3] Company: ZX Bank | Document: visakhapatnam branch network | Section: ZX Bank Ltd. – Visakhapatnam Branch Network
+ZX Bank Ltd. maintains a robust footprint in Visakhapatnam, ensuring accessible and modern banking solutions for residents across the city’s diverse regions. With a focus on customer-centric service and digital integration, the bank’s strategically located branches provide retail, corporate, and digital banking services to meet the financial needs of individuals and businesses alike. The distribution of branches guarantees convenient access in all major areas, fostering financial inclusion and economic growth within Visakhapatnam.
+--- [4] Company: ZX Bank | Document: network in coimbatore | Section: ZX Bank Ltd. – Branch Network in Coimbatore
+Coimbatore, known for its thriving industrial sector and vibrant urban communities, is served by a robust banking network from ZX Bank Ltd. The bank ensures comprehensive financial access through a well-planned distribution of branches across all major regions of the city. Customers can access full-service banking—ranging from personal finance to digital transactions—at conveniently located branches in North, South, East, West, and Central Coimbatore.
+--- [5] Company: ZX Bank | Document: branch network in bhopal | Section: ZX Bank Branch Network in Bhopal
+ZX Bank Ltd. maintains a strong presence in Bhopal, ensuring convenient access to its services for customers across the city's diverse neighbourhoods. With a carefully distributed network of eight branches throughout North, South, East, West, and Central Bhopal, customers benefit from seamless banking facilities in both residential and commercial hubs. Each branch is equipped to offer comprehensive retail, corporate, and digital banking solutions tailored to local needs.
+
+======================================================================
+QUESTION q0034: Why should I convert my savings account to a salary account?
+EXPECTED PASSAGES:
+  [P1] (file: Savings Account to a Salary Account.md) Why Convert to a Salary Account?
+- Zero minimum balance requirement (in most salary account types)
+- Faster salary credit and alerts
+- Preferential offers on loans, credit cards, and more
+- Fee waivers on select services
+- Exclusive benefits like insurance and accidental coverage
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: ZX Bank | Document: salary account to a savings account | Section: How to Convert Your Salary Account to a Savings Account at ZX Bank > Why Convert Your Salary Account?
+- Salary accounts are typically provided to employees for salary credits and have special benefits.
+- If salary credits stop (for 3+ months), your account may be automatically converted to a Savings Account by the bank, but manual conversion avoids service interruptions.
+- Savings accounts have different features and requirements, including minimum balance criteria.
+--- [2] Company: ZX Bank | Document: savings account to a salary account | Section: How to Convert Your ZX Bank Savings Account to a Salary Account > Why Convert to a Salary Account?
+- Zero minimum balance requirement (in most salary account types)
+- Faster salary credit and alerts
+- Preferential offers on loans, credit cards, and more
+- Fee waivers on select services
+- Exclusive benefits like insurance and accidental coverage
+--- [3] Company: ZX Bank | Document: savings account to a salary account | Section: How to Convert Your ZX Bank Savings Account to a Salary Account
+If you're joining a new company, or your employer has partnered with ZX Bank for salary disbursement, you may want to convert your existing savings account into a salary account for added benefits. This guide walks you through the process with ZX Bank.
+--- [4] Company: ZX Bank | Document: salary account to a savings account | Section: How to Convert Your Salary Account to a Savings Account at ZX Bank
+If your employment has changed, or your salary account is no longer receiving regular salary credits, you may need to convert your Salary Account to a regular Savings Account. At ZX Bank, this process is straightforward. Here’s how you can do it:
+--- [5] Company: ZX Bank | Document: savings account to a salary account | Section: How to Convert Your ZX Bank Savings Account to a Salary Account > Frequently Asked Questions > Q: What if my salary is not credited for a few months?
+A: If salary is not credited for 3-6 months (as per bank policy), the account may revert to a regular savings account with applicable minimum balance criteria.
+
+======================================================================
+QUESTION q0030: How can I contact the ZX Bank branch in Kandy?
+EXPECTED PASSAGES:
+  [P1] (file: Sri Lanka Branch Network.md) The ZX Bank branch in Kandy is located at 56 Peradeniya Road, Kandy. The contact number for the branch is 081-2357812.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: ZX Bank | Document: sri lanka branch network | Section: ZX Bank Ltd. – Sri Lanka Branch Network > Central Province
+- Branch Address: 56 Peradeniya Road, Kandy | IFSC Code: ZXINLK0009 | Contact Number: 081-2357812
+- Branch Address: No. 10 Station Road, Matale | IFSC Code: ZXINLK0010 | Contact Number: 066-2221156
+- Branch Address: 134 Kotugodella Street, Nuwara Eliya | IFSC Code: ZXINLK0011 | Contact Number: 052-2221604
+- Branch Address: 29 Temple Road, Gampola | IFSC Code: ZXINLK0012 | Contact Number: 081-2358745
+- Branch Address: 99 Main Bazaar, Hatton | IFSC Code: ZXINLK0013 | Contact Number: 051-2224017
+- Branch Address: 44 Summer Hill, Talawakele | IFSC Code: ZXINLK0014 | Contact Number: 052-2264888
+- Branch Address: 17 Kurunduwatta Road, Dambulla | IFSC Code: ZXINLK0015 | Contact Number: 066-2285502
+--- [2] Company: ZX Bank | Document: sri lanka branch network | Section: ZX Bank Ltd. – Sri Lanka Branch Network > Western Province
+- Branch Address: 123 Galle Road, Colombo 03 | IFSC Code: ZXINLK0001 | Contact Number: 011-2345123
+- Branch Address: 49 Negombo Road, Wattala | IFSC Code: ZXINLK0002 | Contact Number: 011-2987645
+- Branch Address: No. 15 Main Street, Nugegoda | IFSC Code: ZXINLK0003 | Contact Number: 011-4823597
+- Branch Address: 20 Hospital Road, Dehiwala | IFSC Code: ZXINLK0004 | Contact Number: 011-2721087
+- Branch Address: 181 High Level Road, Maharagama | IFSC Code: ZXINLK0005 | Contact Number: 011-5702158
+- Branch Address: 212 Kandy Road, Kelaniya | IFSC Code: ZXINLK0006 | Contact Number: 011-4975236
+- Branch Address: 77 Beach Road, Moratuwa | IFSC Code: ZXINLK0007 | Contact Number: 011-4389552
+- Branch Address: 8 Old Road, Ratmalana | IFSC Code: ZXINLK0008 | Contact Number: 011-2653815
+--- [3] Company: ZX Bank | Document: atm locations in sri lanka | Section: ZX Bank – ATM Locations in Sri Lanka > Kandy
+- ZX Bank – City Centre ATM
+  - Address: Kandy City Centre, Dalada Veediya, Kandy
+- ZX Bank – Peradeniya Branch ATM
+  - Address: 133 Peradeniya Road, Kandy
+--- [4] Company: ZX Bank | Document: kanpur branch network | Section: ZX Bank Ltd. – Kanpur Branch Network Overview > North Kanpur
+- Branch Address: 101 Arya Nagar, North Kanpur-208002 | IFSC Code: ZXIN0001001 | Contact Number: 0512-2401101
+- Branch Address: 35 GT Road, Rawatpur, Kanpur-208019 | IFSC Code: ZXIN0001002 | Contact Number: 0512-2450055
+- Branch Address: 15 Govind Nagar, North Kanpur-208006 | IFSC Code: ZXIN0001003 | Contact Number: 0512-2452345
+- Branch Address: B-22 Kalyanpur, North Kanpur-208017 | IFSC Code: ZXIN0001004 | Contact Number: 0512-2321456
+- Branch Address: 7C Shastri Nagar, North Kanpur-208005 | IFSC Code: ZXIN0001005 | Contact Number: 0512-2558877
+--- [5] Company: ZX Bank | Document: kanpur branch network | Section: ZX Bank Ltd. – Kanpur Branch Network Overview > Central Kanpur
+- Branch Address: 1 Civil Lines, Central Kanpur-208001 | IFSC Code: ZXIN0005001 | Contact Number: 0512-2301868
+- Branch Address: 38 Mall Road, Central Kanpur-208004 | IFSC Code: ZXIN0005002 | Contact Number: 0512-2340192
+- Branch Address: 13 Nayaganj, Central Kanpur-208001 | IFSC Code: ZXIN0005003 | Contact Number: 0512-2365928
+- Branch Address: 24 Birhana Road, Central Kanpur-208001 | IFSC Code: ZXIN0005004 | Contact Number: 0512-2381411
+
+======================================================================
+QUESTION q0037: How can I convert my salary account to a savings account at ZX Bank?
+EXPECTED PASSAGES:
+  [P1] (file: Salary Account to a Savings Account.md) If your employment has changed, or your salary account is no longer receiving regular salary credits, you may need to convert your Salary Account to a regular Savings Account. At ZX Bank, this process is straightforward. Here’s how you can do it:
+  [P2] (file: Salary Account to a Savings Account.md) Visit Your Home Branch: Locate your nearest ZX Bank branch (especially the one where you opened your salary account). Carry valid proof of identity (Aadhaar, PAN Card, Passport, etc.) and account passbook/debit card.
+  [P3] (file: Salary Account to a Savings Account.md) Fill Out the Account Conversion Request Form: Request a Salary to Savings Account Conversion Form at the branch. Fill in your details, mention your account number, and select “Convert to Savings Account.” Attach self-attested copies of requested KYC documents (if required).
+  [P4] (file: Salary Account to a Savings Account.md) Submit the Form and Documents: Hand over the filled form and documents to the branch staff. The staff will verify your documents and initiate the conversion process.
+  [P5] (file: Salary Account to a Savings Account.md) Maintain Minimum Balance: Ensure you maintain the required minimum balance for Savings Accounts as per ZX Bank guidelines, to avoid charges.
+  [P6] (file: Salary Account to a Savings Account.md) Get Confirmation: You will receive confirmation via SMS/email once the conversion is complete. Existing debit card, chequebook, and account number typically remain unchanged.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: ZX Bank | Document: salary account to a savings account | Section: How to Convert Your Salary Account to a Savings Account at ZX Bank > Alternative: Conversion via Digital Banking
+ZX Bank also enables digital requests:
+1. Open the ZX Bank Asia Mobile App or log into NetBanking.
+2. Go to “Service Requests” > “Convert Salary Account to Savings Account.”
+3. Fill in details and upload necessary KYC docs, if asked.
+4. Receive confirmation after processing.
+--- [2] Company: ZX Bank | Document: salary account to a savings account | Section: How to Convert Your Salary Account to a Savings Account at ZX Bank > Steps to Convert Salary Account to Savings Account > 2. Fill Out the Account Conversion Request Form
+- Request a Salary to Savings Account Conversion Form at the branch.
+- Fill in your details, mention your account number, and select “Convert to Savings Account.”
+- Attach self-attested copies of requested KYC documents (if required).
+--- [3] Company: ZX Bank | Document: salary account to a savings account | Section: How to Convert Your Salary Account to a Savings Account at ZX Bank > Steps to Convert Salary Account to Savings Account > 1. Visit Your Home Branch
+- Locate your nearest ZX Bank branch (especially the one where you opened your salary account).
+- Carry valid proof of identity (Aadhaar, PAN Card, Passport, etc.) and account passbook/debit card.
+--- [4] Company: ZX Bank | Document: savings account to a salary account | Section: How to Convert Your ZX Bank Savings Account to a Salary Account > Steps to Convert Savings Account to Salary Account at ZX Bank > 4. Fill Out Conversion Form
+- At the branch: Ask for the Account Conversion/Upgrade Form and fill in the details.
+- On app: Navigate to ☰ > Account Services > Convert to Salary Account and follow on-screen prompts. Upload scanned documents if prompted.
+--- [5] Company: ZX Bank | Document: salary account to a savings account | Section: How to Convert Your Salary Account to a Savings Account at ZX Bank
+If your employment has changed, or your salary account is no longer receiving regular salary credits, you may need to convert your Salary Account to a regular Savings Account. At ZX Bank, this process is straightforward. Here’s how you can do it:
+
+======================================================================
+QUESTION q0014: Why might someone prefer using the ZX Bank mobile app to request a cheque book?
+EXPECTED PASSAGES:
+  [P1] (file: Apply for a Cheque Book.md) Using the ZX Bank mobile app offers several conveniences: it allows users to request a cheque book from anywhere without needing to visit a branch, provides secure login with credentials or biometric authentication, and lets users receive instant confirmation with estimated delivery time. Additionally, it enables easy tracking of the request status directly within the app.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: ZX Bank | Document: apply for a cheque book | Section: How to Apply for a Cheque Book at ZX Bank > 1. Via ZX Bank Mobile App
+1. Login: Open the ZX Bank Asia app and log in using your credentials or biometric authentication.
+2. Navigate: Go to Services or Request Services on the home menu.
+3. Select: Tap on Cheque Book Request.
+4. Choose Account: Select the account for which you need the cheque book.
+5. Confirm Details: Enter delivery address (if different from registered address).
+6. Submit: Review and submit your request.
+  - You’ll receive a confirmation SMS/email with the estimated delivery time.
+--- [2] Company: ZX Bank | Document: zx bank asia mobile app guide | Section: ZX Bank Asia Mobile App Guide > 6. Other Popular Services
+- Request Cheque Book: Accounts → Services → Request Cheque Book
+- Update Contact Details: Profile → Edit → Authenticate with OTP
+- Mini Statements: Account → View Mini Statement
+- Locate Branch/ATM: Find ZX Bank locations in all supported countries
+- Notifications: Get real-time alerts for all transactions and offers
+--- [3] Company: ZX Bank | Document: apply for a cheque book | Section: How to Apply for a Cheque Book at ZX Bank > 2. Through NetBanking
+1. Log in to ZX Bank NetBanking (https://www.zxbank.asia).
+2. Go to Services > Cheque Book Request.
+3. Select your account and number of leaves required.
+4. Verify your address and submit the request.
+5. Track status online under Request History.
+--- [4] Company: ZX Bank | Document: apply for a cheque book | Section: How to Apply for a Cheque Book at ZX Bank > 5. ZX Bank Customer Care > ℹ️ Frequently Asked Questions
+- Delivery Time: Cheque books are dispatched within 3–7 working days.
+- Charges: The first cheque book of the year is usually free. Subsequent requests may incur standard charges.
+- Track Status: Use the mobile app or NetBanking to check dispatch and delivery status.
+- Change Address: Update your address before placing the request to ensure correct delivery.
+--- [5] Company: ZX Bank | Document: apply for a cheque book | Section: How to Apply for a Cheque Book at ZX Bank
+Applying for a cheque book from ZX Bank is simple and can be done through multiple convenient channels. Follow the steps below to request your new cheque book.
+
+======================================================================
+QUESTION q0026: How can I find the contact number for the ZX Bank branch at Whitefield Main Road, East Bangalore?
+EXPECTED PASSAGES:
+  [P1] (file: Bangalore Branch Network.md) East Bangalore’s Whitefield Main Road branch address is provided in the table as 502, Whitefield Main Road, ITPL, and the contact number is 080-41003201.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: ZX Bank | Document: bangalore branch network | Section: ZX Bank Ltd. – Bangalore Branch Network > East Bangalore
+- Branch Address: 502, Whitefield Main Road, ITPL | IFSC Code: ZXIN0003201 | Contact Number: 080-41003201
+- Branch Address: 230, HAL Airport Road, Murugeshpalya | IFSC Code: ZXIN0003202 | Contact Number: 080-41003202
+- Branch Address: 65, Indiranagar 100 ft Road, 2nd Stage | IFSC Code: ZXIN0003203 | Contact Number: 080-41003203
+- Branch Address: 19, Kaggadasapura Main Road, CV Raman Nagar | IFSC Code: ZXIN0003204 | Contact Number: 080-41003204
+- Branch Address: 88, Marathahalli Bridge, Outer Ring Road | IFSC Code: ZXIN0003205 | Contact Number: 080-41003205
+- Branch Address: No. 44, KR Puram, Tin Factory | IFSC Code: ZXIN0003206 | Contact Number: 080-41003206
+- Branch Address: 120, Brookefield, Kundalahalli Gate | IFSC Code: ZXIN0003207 | Contact Number: 080-41003207
+- Branch Address: 11, Ramamurthy Nagar Main Road | IFSC Code: ZXIN0003208 | Contact Number: 080-41003208
+--- [2] Company: ZX Bank | Document: network in mumbai | Section: ZX Bank Branch Network in Mumbai > East Mumbai Branches
+- Branch Address: 192, Chembur Naka, Chembur, Mumbai 400071 | IFSC Code: ZXIN0000301 | Contact Number: 022-25233412
+- Branch Address: 31-A, Ghatkopar East, Mumbai 400075 | IFSC Code: ZXIN0000302 | Contact Number: 022-25012144
+- Branch Address: Eastern Express Hwy, Vikhroli (East) 400083 | IFSC Code: ZXIN0000303 | Contact Number: 022-25775689
+- Branch Address: Tagore Nagar, Vikhroli (East), Mumbai 400083 | IFSC Code: ZXIN0000304 | Contact Number: 022-25968899
+- Branch Address: 199, Pant Nagar, Ghatkopar (East), Mumbai 400075 | IFSC Code: ZXIN0000305 | Contact Number: 022-25051199
+- Branch Address: Amar Mahal, Ghatkopar Link Rd, Chembur 400089 | IFSC Code: ZXIN0000306 | Contact Number: 022-25270033
+--- [3] Company: ZX Bank | Document: bangalore branch network | Section: ZX Bank Ltd. – Bangalore Branch Network > Central Bangalore
+- Branch Address: 19, MG Road, Trinity Circle | IFSC Code: ZXIN0005201 | Contact Number: 080-41005201
+- Branch Address: 77, Lavelle Road, Richmond Town | IFSC Code: ZXIN0005202 | Contact Number: 080-41005202
+- Branch Address: No. 105, Brigade Road, Ashok Nagar | IFSC Code: ZXIN0005203 | Contact Number: 080-41005203
+- Branch Address: 8, St. Mark’s Road, Shanthala Nagar | IFSC Code: ZXIN0005204 | Contact Number: 080-41005204
+- Branch Address: 36, Cunningham Road, Vasanth Nagar | IFSC Code: ZXIN0005205 | Contact Number: 080-41005205
+- Branch Address: 40, Shivajinagar, Infantry Road | IFSC Code: ZXIN0005206 | Contact Number: 080-41005206
+--- [4] Company: ZX Bank | Document: bangalore branch network | Section: ZX Bank Ltd. – Bangalore Branch Network > North Bangalore
+- Branch Address: No.14, Bellary Road, Hebbal, North Bangalore | IFSC Code: ZXIN0001201 | Contact Number: 080-41001201
+- Branch Address: 7th Mile, Jakkur Main Road, Yelahanka | IFSC Code: ZXIN0001202 | Contact Number: 080-41001202
+- Branch Address: 21/3, Hennur Cross, Kalyan Nagar | IFSC Code: ZXIN0001203 | Contact Number: 080-41001203
+- Branch Address: 102, Amruthahalli Main Rd, Sahakara Nagar | IFSC Code: ZXIN0001204 | Contact Number: 080-41001204
+- Branch Address: G-8, Ganga Nagar, R.T. Nagar Post | IFSC Code: ZXIN0001205 | Contact Number: 080-41001205
+- Branch Address: 28, Vidyaranyapura Main Road, Nagenahalli | IFSC Code: ZXIN0001206 | Contact Number: 080-41001206
+- Branch Address: 105, Thanisandra Road, Nagawara | IFSC Code: ZXIN0001207 | Contact Number: 080-41001207
+- Branch Address: Shop 5, HBR Layout 5th Block, Outer Ring Road | IFSC Code: ZXIN0001208 | Contact Number: 080-41001208
+--- [5] Company: ZX Bank | Document: network in mumbai | Section: ZX Bank Branch Network in Mumbai > Central Mumbai Branches
+- Branch Address: 65, Dr Ambedkar Road, Parel, Mumbai 400012 | IFSC Code: ZXIN0000501 | Contact Number: 022-24127700
+- Branch Address: Phoenix Mall, Lower Parel, Mumbai 400013 | IFSC Code: ZXIN0000502 | Contact Number: 022-24905566
+- Branch Address: 88, LBS Marg, Kurla (West), Mumbai 400070 | IFSC Code: ZXIN0000503 | Contact Number: 022-26519990
+- Branch Address: Dadar TT Circle, Dadar (East), Mumbai 400014 | IFSC Code: ZXIN0000504 | Contact Number: 022-24155322
+- Branch Address: 18, Lalbaug Market, Mumbai 400033 | IFSC Code: ZXIN0000505 | Contact Number: 022-24715586
+- Branch Address: Sion East, Sion Circle, Mumbai 400022 | IFSC Code: ZXIN0000506 | Contact Number: 022-24035511
+- Branch Address: Matunga (East), Road No 2, Mumbai 400019 | IFSC Code: ZXIN0000507 | Contact Number: 022-24088909
+- Branch Address: Prabhadevi Road, Prabhadevi, Mumbai 400025 | IFSC Code: ZXIN0000508 | Contact Number: 022-24214455
+
+======================================================================
+QUESTION q0035: How is converting to a salary account different from a regular savings account?
+EXPECTED PASSAGES:
+  [P1] (file: Savings Account to a Salary Account.md) Why Convert to a Salary Account?
+- Zero minimum balance requirement (in most salary account types) compared to maintaining a certain balance in a regular savings account.
+- Faster salary credit and alerts that might not be prioritized in regular savings accounts.
+- Preferential offers on loans, credit cards, and more, which are typically exclusive to salary accounts.
+- Fee waivers on select services that may not be applicable to regular savings accounts.
+- Exclusive benefits like insurance and accidental coverage are often part of salary account packages.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: ZX Bank | Document: salary account to a savings account | Section: How to Convert Your Salary Account to a Savings Account at ZX Bank
+If your employment has changed, or your salary account is no longer receiving regular salary credits, you may need to convert your Salary Account to a regular Savings Account. At ZX Bank, this process is straightforward. Here’s how you can do it:
+--- [2] Company: ZX Bank | Document: salary account to a savings account | Section: How to Convert Your Salary Account to a Savings Account at ZX Bank > Why Convert Your Salary Account?
+- Salary accounts are typically provided to employees for salary credits and have special benefits.
+- If salary credits stop (for 3+ months), your account may be automatically converted to a Savings Account by the bank, but manual conversion avoids service interruptions.
+- Savings accounts have different features and requirements, including minimum balance criteria.
+--- [3] Company: ZX Bank | Document: savings account to a salary account | Section: How to Convert Your ZX Bank Savings Account to a Salary Account > Frequently Asked Questions > Q: What if my salary is not credited for a few months?
+A: If salary is not credited for 3-6 months (as per bank policy), the account may revert to a regular savings account with applicable minimum balance criteria.
+--- [4] Company: ZX Bank | Document: salary account to a savings account | Section: How to Convert Your Salary Account to a Savings Account at ZX Bank > Steps to Convert Salary Account to Savings Account > 2. Fill Out the Account Conversion Request Form
+- Request a Salary to Savings Account Conversion Form at the branch.
+- Fill in your details, mention your account number, and select “Convert to Savings Account.”
+- Attach self-attested copies of requested KYC documents (if required).
+--- [5] Company: ZX Bank | Document: salary account to a savings account | Section: How to Convert Your Salary Account to a Savings Account at ZX Bank > Alternative: Conversion via Digital Banking
+ZX Bank also enables digital requests:
+1. Open the ZX Bank Asia Mobile App or log into NetBanking.
+2. Go to “Service Requests” > “Convert Salary Account to Savings Account.”
+3. Fill in details and upload necessary KYC docs, if asked.
+4. Receive confirmation after processing.
+
+======================================================================
+QUESTION q0017: Is UPI available for ZX Bank account holders outside India?
+EXPECTED PASSAGES:
+  [P1] (file: (UPI) – ZX Bank Asia.md) UPI services are currently available in India for ZX Bank account holders. For cross-border payments/remittances, dedicated remittance options in the app must be used.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: ZX Bank | Document: (upi) - zx bank asia | Section: Unified Payments Interface (UPI) – ZX Bank Asia
+Note:
+- UPI services currently available in India for ZX Bank account holders
+- For cross-border payments/remittances, use dedicated remittance options in the app
+--- [2] Company: ZX Bank | Document: (upi) - zx bank asia | Section: Unified Payments Interface (UPI) – ZX Bank Asia
+Unified Payments Interface (UPI) is a real-time payment system that enables instant money transfer between bank accounts using your mobile device. ZX Bank Asia supports UPI seamlessly through its mobile app for fast, secure, and convenient transactions.
+--- [3] Company: ZX Bank | Document: (upi) - zx bank asia | Section: Unified Payments Interface (UPI) – ZX Bank Asia > 🛠️ UPI Customer Support
+- In-App: Use 'Help & Support' section in ZX Bank Asia App > UPI
+- Call: ZX Bank Customer Care: 1800-XXX-XXXX (toll-free in India)
+- Email: upi.support@zxbank.asia
+- Chat: Ask "Zia" – ZX Bank's AI assistant – in the app for UPI help
+--- [4] Company: ZX Bank | Document: (upi) - zx bank asia | Section: Unified Payments Interface (UPI) – ZX Bank Asia > 📱 How to Activate UPI with ZX Bank
+1. Download the ZX Bank Asia App
+  - Available for: Android (#) and iOS (#)
+2. Login/Register
+  - Use mobile number registered with ZX Bank
+  - Complete e-KYC if not already done
+3. Go to UPI Section
+  - Tap 'UPI' icon or navigate via home screen
+4. Create or Link UPI ID (VPA)
+  - Example: yourname@zxbank
+  - Choose/set your UPI PIN for secure transactions
+5. Link Your ZX Bank Account
+  - Select the account to operate UPI with
+6. Set/Reset UPI PIN
+  - Authenticate with debit card details
+  - Set a 4/6-digit UPI PIN
+7. Ready to Use
+  - Start transacting, paying bills, transferring funds, and scanning UPI QR codes
+--- [5] Company: ZX Bank | Document: savings account overview | Section: ZX Bank Ltd. – Savings Account Overview > Savings Account Features
+- Attractive Interest Rates: Earn competitive interest on your daily balance.
+- Zero or Low Minimum Balance Options: Choose accounts that suit your needs and avoid penalties.
+- Instant Account Activation: Through fully digital onboarding (e-KYC) and AI-powered support.
+- Free International Debit Card: Accepted worldwide for shopping, travel, and online payments.
+- Seamless Digital Access: Manage your account via ZX Bank Asia mobile app and NetBanking.
+- UPI & QR Payments: Fast money transfers and secure payments on the go.
+- Reward Points: Earn rewards on all debit transactions.
+- Safe & Secure: Biometric login, card controls, and transaction alerts for peace of mind.
+- Nomination Facility: Assign a nominee for account safety.
+
+======================================================================
+QUESTION q0031: Does ZX Bank Ltd. operate branches in the Northern Province of Sri Lanka?
+EXPECTED PASSAGES:
+  [P1] (file: Sri Lanka Branch Network.md) Yes, ZX Bank Ltd. operates branches in the Northern Province of Sri Lanka, including locations such as Jaffna, Kilinochchi, Vavuniya, Mannar, Chavakachcheri, and Mullaitivu.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: ZX Bank | Document: sri lanka branch network | Section: ZX Bank Ltd. – Sri Lanka Branch Network > Northern Province
+- Branch Address: 85 Stanley Road, Jaffna | IFSC Code: ZXINLK0022 | Contact Number: 021-2222458
+- Branch Address: 13 Hospital Road, Kilinochchi | IFSC Code: ZXINLK0023 | Contact Number: 021-3202104
+- Branch Address: 26 Puliyankulam Road, Vavuniya | IFSC Code: ZXINLK0024 | Contact Number: 024-2221164
+- Branch Address: 37 Main Street, Mannar | IFSC Code: ZXINLK0025 | Contact Number: 023-2222231
+- Branch Address: 82 A9 Road, Chavakachcheri | IFSC Code: ZXINLK0026 | Contact Number: 021-2278462
+- Branch Address: 10 Pandarikulam, Mullaitivu | IFSC Code: ZXINLK0027 | Contact Number: 024-3228321
+--- [2] Company: ZX Bank | Document: sri lanka branch network | Section: ZX Bank Ltd. – Sri Lanka Branch Network
+ZX Bank Ltd. has established a robust presence in Sri Lanka with a strategically distributed network of 32 branches spanning all major provinces. This extensive coverage ensures that customers across Sri Lanka have convenient access to a wide range of banking services, from retail and SME banking to remittances and digital solutions. Each branch is equipped to support both individuals and businesses, furthering financial inclusion nation-wide.
+--- [3] Company: ZX Bank | Document: about zx bank ltd | Section: ZX Bank Ltd. > Operating Countries
+- India
+  - Full-service operations: retail, corporate, and digital banking.
+- Sri Lanka
+  - 25+ branches focused on SME, personal banking, and remittance corridors.
+- Bangladesh
+  - Regional partner for mobile banking services and microfinance.
+- Bhutan
+  - Cross-border banking, digital onboarding, and NRI support.
+- Nepal
+  - Strategic presence via digital kiosks and remittance services.
+--- [4] Company: ZX Bank | Document: sri lanka branch network | Section: ZX Bank Ltd. – Sri Lanka Branch Network > Central Province
+- Branch Address: 56 Peradeniya Road, Kandy | IFSC Code: ZXINLK0009 | Contact Number: 081-2357812
+- Branch Address: No. 10 Station Road, Matale | IFSC Code: ZXINLK0010 | Contact Number: 066-2221156
+- Branch Address: 134 Kotugodella Street, Nuwara Eliya | IFSC Code: ZXINLK0011 | Contact Number: 052-2221604
+- Branch Address: 29 Temple Road, Gampola | IFSC Code: ZXINLK0012 | Contact Number: 081-2358745
+- Branch Address: 99 Main Bazaar, Hatton | IFSC Code: ZXINLK0013 | Contact Number: 051-2224017
+- Branch Address: 44 Summer Hill, Talawakele | IFSC Code: ZXINLK0014 | Contact Number: 052-2264888
+- Branch Address: 17 Kurunduwatta Road, Dambulla | IFSC Code: ZXINLK0015 | Contact Number: 066-2285502
+--- [5] Company: ZX Bank | Document: sri lanka branch network | Section: ZX Bank Ltd. – Sri Lanka Branch Network > Southern Province
+- Branch Address: 112 Main Street, Galle | IFSC Code: ZXINLK0016 | Contact Number: 091-2236072
+- Branch Address: 78 Dharmapala Mawatha, Matara | IFSC Code: ZXINLK0017 | Contact Number: 041-2221715
+- Branch Address: No. 6 Tangalle Road, Hambantota | IFSC Code: ZXINLK0018 | Contact Number: 047-2222810
+- Branch Address: 103 Wakwella Road, Baddegama | IFSC Code: ZXINLK0019 | Contact Number: 091-2283299
+- Branch Address: 63 New Town, Ambalangoda | IFSC Code: ZXINLK0020 | Contact Number: 091-2250547
+- Branch Address: 24 Uyanwatta, Weligama | IFSC Code: ZXINLK0021 | Contact Number: 041-2254522
+
+======================================================================
+QUESTION q0033: How do I convert my ZX Bank savings account to a salary account?
+EXPECTED PASSAGES:
+  [P1] (file: Savings Account to a Salary Account.md) If you're joining a new company, or your employer has partnered with ZX Bank for salary disbursement, you may want to convert your existing savings account into a salary account for added benefits.
+  [P2] (file: Savings Account to a Salary Account.md) Steps to Convert Savings Account to Salary Account at ZX Bank:
+1. Check Your Employer's Tie-Up: Confirm with your HR/Payroll department if they have a salary account arrangement with ZX Bank.
+2. Visit Your Home Branch or Use ZX Bank Asia App: You can initiate the conversion by visiting your ZX Bank home branch or through the "Account Services" section in the ZX Bank Asia app.
+3. Provide Required Documents: Prepare documents such as your employee ID card, letter from employer, PAN card, and recent passport-size photograph.
+4. Fill Out Conversion Form: At the branch, ask for the Account Conversion/Upgrade Form, or use the app to fill out and submit details.
+5. Verification and Processing: The bank will verify documents, and upon successful verification, your account type will change to Salary Account.
+6. Enjoy Salary Account Benefits!
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: ZX Bank | Document: salary account to a savings account | Section: How to Convert Your Salary Account to a Savings Account at ZX Bank > Alternative: Conversion via Digital Banking
+ZX Bank also enables digital requests:
+1. Open the ZX Bank Asia Mobile App or log into NetBanking.
+2. Go to “Service Requests” > “Convert Salary Account to Savings Account.”
+3. Fill in details and upload necessary KYC docs, if asked.
+4. Receive confirmation after processing.
+--- [2] Company: ZX Bank | Document: savings account to a salary account | Section: How to Convert Your ZX Bank Savings Account to a Salary Account > Steps to Convert Savings Account to Salary Account at ZX Bank > 4. Fill Out Conversion Form
+- At the branch: Ask for the Account Conversion/Upgrade Form and fill in the details.
+- On app: Navigate to ☰ > Account Services > Convert to Salary Account and follow on-screen prompts. Upload scanned documents if prompted.
+--- [3] Company: ZX Bank | Document: salary account to a savings account | Section: How to Convert Your Salary Account to a Savings Account at ZX Bank > Steps to Convert Salary Account to Savings Account > 2. Fill Out the Account Conversion Request Form
+- Request a Salary to Savings Account Conversion Form at the branch.
+- Fill in your details, mention your account number, and select “Convert to Savings Account.”
+- Attach self-attested copies of requested KYC documents (if required).
+--- [4] Company: ZX Bank | Document: savings account to a salary account | Section: How to Convert Your ZX Bank Savings Account to a Salary Account > Steps to Convert Savings Account to Salary Account at ZX Bank > 1. Check Your Employer's Tie-Up
+- Confirm with your HR/Payroll department if they have a salary account arrangement with ZX Bank.
+- Obtain the official employer letter or introduction.
+--- [5] Company: ZX Bank | Document: savings account to a salary account | Section: How to Convert Your ZX Bank Savings Account to a Salary Account > Steps to Convert Savings Account to Salary Account at ZX Bank > 2. Visit Your Home Branch or Use ZX Bank Asia App
+- You can initiate the conversion:
+  - By visiting your ZX Bank home branch, OR
+  - Through the "Account Services" section in the ZX Bank Asia app
+
+======================================================================
+QUESTION q0021: Why might ZX Bank benefit from having a network in all areas of Agra?
+EXPECTED PASSAGES:
+  [P1] (file: Agra Branch Network Overview.md) Agra, a dynamic hub in Uttar Pradesh, benefits from the extensive presence of ZX Bank, which offers comprehensive banking services through a well-planned network. ZX Bank ensures broad coverage by strategically placing branches across North, South, East, West, and Central Agra. This distribution provides convenient access to retail, corporate, and digital banking for residents, businesses, and visitors in every part of the city.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: ZX Bank | Document: agra branch network overview | Section: ZX Bank – Agra Branch Network Overview
+Agra, a dynamic hub in Uttar Pradesh, benefits from the extensive presence of ZX Bank, which offers comprehensive banking services through a well-planned network. ZX Bank ensures broad coverage by strategically placing branches across North, South, East, West, and Central Agra. This distribution provides convenient access to retail, corporate, and digital banking for residents, businesses, and visitors in every part of the city.
+--- [2] Company: ZX Bank | Document: kanpur branch network | Section: ZX Bank Ltd. – Kanpur Branch Network Overview
+ZX Bank Ltd. maintains a robust and accessible network across Kanpur, ensuring quality banking services are readily available to residents in every part of the city. The bank's strategic presence spans North, South, East, West, and Central Kanpur, providing retail and corporate services as well as convenient digital banking touchpoints. With well-distributed branches, Kanpur citizens benefit from modern banking infrastructure, financial advisory, and customer support in their localities.
+--- [3] Company: ZX Bank | Document: branch network in indore | Section: ZX Bank Branch Network in Indore
+Indore, as a commercial and educational hub in Central India, benefits from an extensive banking infrastructure designed to ensure convenient access and seamless financial services for its residents. ZX Bank has established a robust presence in the city, distributing its branches strategically across prominent regions such as Rau, Vijay Nagar, Palasia, Annapurna, and Sudama Nagar. This network supports personal, corporate, and digital banking needs for both individuals and businesses throughout Indore.
+--- [4] Company: ZX Bank | Document: branch network in nepal | Section: ZX Bank Branch Network in Nepal
+ZX Bank has established a robust and customer-focused branch network across Nepal, ensuring that both urban and semi-urban populations have easy access to modern banking services. With a strategic focus on digital onboarding, remittance corridors, and personalized service, ZX Bank's 20 branches are thoughtfully distributed across key provinces. This broad presence enables efficient banking experiences, remittances, and financial inclusion in all major regions of the country.
+--- [5] Company: ZX Bank | Document: branches in nagpur | Section: ZX Bank Branches in Nagpur
+Nagpur stands as a key urban and commercial hub in central India, and ZX Bank has strategically established its branch network across the city to support individuals, businesses, and digital-first banking. Customers in Nagpur benefit from well-distributed access to financial services, with branches spanning all cardinal regions—North, South, East, West, and Central Nagpur—ensuring convenience, extended reach, and seamless banking for all residents.
+
+======================================================================
+QUESTION q0024: Why are ZX Bank's branches strategically located in different areas of Bangalore?
+EXPECTED PASSAGES:
+  [P1] (file: Bangalore Branch Network.md) The branches are strategically located to cater to residential, commercial, and emerging tech districts, ensuring a convenient banking experience for every customer.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: ZX Bank | Document: bangalore branch network | Section: ZX Bank Ltd. – Bangalore Branch Network
+ZX Bank is committed to providing comprehensive and accessible financial services across Bangalore, one of India’s most dynamic metropolitan cities. With a robust branch network distributed throughout North, South, East, West, and Central Bangalore, customers enjoy seamless banking solutions close to their neighborhoods. The branches are strategically located to cater to residential, commercial, and emerging tech districts, ensuring a convenient banking experience for every customer.
+--- [2] Company: ZX Bank | Document: visakhapatnam branch network | Section: ZX Bank Ltd. – Visakhapatnam Branch Network
+ZX Bank Ltd. maintains a robust footprint in Visakhapatnam, ensuring accessible and modern banking solutions for residents across the city’s diverse regions. With a focus on customer-centric service and digital integration, the bank’s strategically located branches provide retail, corporate, and digital banking services to meet the financial needs of individuals and businesses alike. The distribution of branches guarantees convenient access in all major areas, fostering financial inclusion and economic growth within Visakhapatnam.
+--- [3] Company: ZX Bank | Document: branches in kolkata | Section: ZX Bank Branches in Kolkata
+Kolkata, the cultural and financial hub of Eastern India, enjoys robust banking infrastructure supported by ZX Bank’s expanding network. To serve the diverse needs of individuals and businesses, ZX Bank has strategically distributed its branches across the city’s major regions—North, South, East, West, and Central Kolkata. This facilitates convenient access to retail, digital, and corporate banking services for residents, business owners, and visitors throughout the metropolitan area.
+--- [4] Company: ZX Bank | Document: bangladesh branch network | Section: ZX Bank Bangladesh Branch Network
+ZX Bank maintains a robust presence in Bangladesh, facilitating financial inclusion and growth through a network of strategically located branches. With a total of 18 branches distributed across major regions—Dhaka, Chittagong, Khulna, Rajshahi, and Sylhet—the bank ensures accessible banking services for individuals and businesses alike. Each branch offers comprehensive banking facilities, from retail and corporate banking to digital onboarding and remittance support.
+--- [5] Company: ZX Bank | Document: kanpur branch network | Section: ZX Bank Ltd. – Kanpur Branch Network Overview
+ZX Bank Ltd. maintains a robust and accessible network across Kanpur, ensuring quality banking services are readily available to residents in every part of the city. The bank's strategic presence spans North, South, East, West, and Central Kanpur, providing retail and corporate services as well as convenient digital banking touchpoints. With well-distributed branches, Kanpur citizens benefit from modern banking infrastructure, financial advisory, and customer support in their localities.
+
+======================================================================
+QUESTION q0023: What is the branch network of ZX Bank in Bangalore?
+EXPECTED PASSAGES:
+  [P1] (file: Bangalore Branch Network.md) ZX Bank is committed to providing comprehensive and accessible financial services across Bangalore, one of India’s most dynamic metropolitan cities. With a robust branch network distributed throughout North, South, East, West, and Central Bangalore, customers enjoy seamless banking solutions close to their neighborhoods. The branches are strategically located to cater to residential, commercial, and emerging tech districts, ensuring a convenient banking experience for every customer.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: ZX Bank | Document: bangalore branch network | Section: ZX Bank Ltd. – Bangalore Branch Network
+ZX Bank is committed to providing comprehensive and accessible financial services across Bangalore, one of India’s most dynamic metropolitan cities. With a robust branch network distributed throughout North, South, East, West, and Central Bangalore, customers enjoy seamless banking solutions close to their neighborhoods. The branches are strategically located to cater to residential, commercial, and emerging tech districts, ensuring a convenient banking experience for every customer.
+--- [2] Company: ZX Bank | Document: bangalore branch network | Section: ZX Bank Ltd. – Bangalore Branch Network > Central Bangalore
+- Branch Address: 19, MG Road, Trinity Circle | IFSC Code: ZXIN0005201 | Contact Number: 080-41005201
+- Branch Address: 77, Lavelle Road, Richmond Town | IFSC Code: ZXIN0005202 | Contact Number: 080-41005202
+- Branch Address: No. 105, Brigade Road, Ashok Nagar | IFSC Code: ZXIN0005203 | Contact Number: 080-41005203
+- Branch Address: 8, St. Mark’s Road, Shanthala Nagar | IFSC Code: ZXIN0005204 | Contact Number: 080-41005204
+- Branch Address: 36, Cunningham Road, Vasanth Nagar | IFSC Code: ZXIN0005205 | Contact Number: 080-41005205
+- Branch Address: 40, Shivajinagar, Infantry Road | IFSC Code: ZXIN0005206 | Contact Number: 080-41005206
+--- [3] Company: ZX Bank | Document: bangalore branch network | Section: ZX Bank Ltd. – Bangalore Branch Network > North Bangalore
+- Branch Address: No.14, Bellary Road, Hebbal, North Bangalore | IFSC Code: ZXIN0001201 | Contact Number: 080-41001201
+- Branch Address: 7th Mile, Jakkur Main Road, Yelahanka | IFSC Code: ZXIN0001202 | Contact Number: 080-41001202
+- Branch Address: 21/3, Hennur Cross, Kalyan Nagar | IFSC Code: ZXIN0001203 | Contact Number: 080-41001203
+- Branch Address: 102, Amruthahalli Main Rd, Sahakara Nagar | IFSC Code: ZXIN0001204 | Contact Number: 080-41001204
+- Branch Address: G-8, Ganga Nagar, R.T. Nagar Post | IFSC Code: ZXIN0001205 | Contact Number: 080-41001205
+- Branch Address: 28, Vidyaranyapura Main Road, Nagenahalli | IFSC Code: ZXIN0001206 | Contact Number: 080-41001206
+- Branch Address: 105, Thanisandra Road, Nagawara | IFSC Code: ZXIN0001207 | Contact Number: 080-41001207
+- Branch Address: Shop 5, HBR Layout 5th Block, Outer Ring Road | IFSC Code: ZXIN0001208 | Contact Number: 080-41001208
+--- [4] Company: ZX Bank | Document: bangladesh branch network | Section: ZX Bank Bangladesh Branch Network
+ZX Bank maintains a robust presence in Bangladesh, facilitating financial inclusion and growth through a network of strategically located branches. With a total of 18 branches distributed across major regions—Dhaka, Chittagong, Khulna, Rajshahi, and Sylhet—the bank ensures accessible banking services for individuals and businesses alike. Each branch offers comprehensive banking facilities, from retail and corporate banking to digital onboarding and remittance support.
+--- [5] Company: ZX Bank | Document: network in mumbai | Section: ZX Bank Branch Network in Mumbai
+Mumbai, as a financial powerhouse of India, is central to ZX Bank's operations and service delivery. To ensure citywide coverage and facilitate ease of banking, ZX Bank has established a robust presence across all major regions—South, North, East, West, and Central Mumbai. With a network of 34 well-placed branches, customers can access retail, corporate, and digital banking services seamlessly from any part of the metropolis. Each branch is equipped with advanced infrastructure and knowledgeable staff, underlining ZX Bank’s commitment to accessibility, convenience, and quality banking for all Mumbaikars.
+
+======================================================================
+QUESTION q0039: Why might someone need to convert their salary account at ZX Bank?
+EXPECTED PASSAGES:
+  [P1] (file: Salary Account to a Savings Account.md) Salary accounts are typically provided to employees for salary credits and have special benefits. If salary credits stop (for 3+ months), your account may be automatically converted to a Savings Account by the bank.
+  [P2] (file: Salary Account to a Savings Account.md) Manual conversion avoids service interruptions and ensures compliance with different features and requirements of savings accounts, including minimum balance criteria.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: ZX Bank | Document: salary account to a savings account | Section: How to Convert Your Salary Account to a Savings Account at ZX Bank
+If your employment has changed, or your salary account is no longer receiving regular salary credits, you may need to convert your Salary Account to a regular Savings Account. At ZX Bank, this process is straightforward. Here’s how you can do it:
+--- [2] Company: ZX Bank | Document: salary account to a savings account | Section: How to Convert Your Salary Account to a Savings Account at ZX Bank > Why Convert Your Salary Account?
+- Salary accounts are typically provided to employees for salary credits and have special benefits.
+- If salary credits stop (for 3+ months), your account may be automatically converted to a Savings Account by the bank, but manual conversion avoids service interruptions.
+- Savings accounts have different features and requirements, including minimum balance criteria.
+--- [3] Company: ZX Bank | Document: savings account to a salary account | Section: How to Convert Your ZX Bank Savings Account to a Salary Account
+If you're joining a new company, or your employer has partnered with ZX Bank for salary disbursement, you may want to convert your existing savings account into a salary account for added benefits. This guide walks you through the process with ZX Bank.
+--- [4] Company: ZX Bank | Document: savings account to a salary account | Section: How to Convert Your ZX Bank Savings Account to a Salary Account > Why Convert to a Salary Account?
+- Zero minimum balance requirement (in most salary account types)
+- Faster salary credit and alerts
+- Preferential offers on loans, credit cards, and more
+- Fee waivers on select services
+- Exclusive benefits like insurance and accidental coverage
+--- [5] Company: ZX Bank | Document: salary account to a savings account | Section: How to Convert Your Salary Account to a Savings Account at ZX Bank > Alternative: Conversion via Digital Banking
+ZX Bank also enables digital requests:
+1. Open the ZX Bank Asia Mobile App or log into NetBanking.
+2. Go to “Service Requests” > “Convert Salary Account to Savings Account.”
+3. Fill in details and upload necessary KYC docs, if asked.
+4. Receive confirmation after processing.
+
+======================================================================
+QUESTION q0027: How many branches does ZX Bank have in Central Bangalore?
+EXPECTED PASSAGES:
+  [P1] (file: Bangalore Branch Network.md) Central Bangalore has six branches located on MG Road (Trinity Circle), Lavelle Road (Richmond Town), Brigade Road (Ashok Nagar), St. Mark’s Road (Shanthala Nagar), Cunningham Road (Vasanth Nagar), and Shivajinagar (Infantry Road).
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: ZX Bank | Document: bangalore branch network | Section: ZX Bank Ltd. – Bangalore Branch Network
+ZX Bank is committed to providing comprehensive and accessible financial services across Bangalore, one of India’s most dynamic metropolitan cities. With a robust branch network distributed throughout North, South, East, West, and Central Bangalore, customers enjoy seamless banking solutions close to their neighborhoods. The branches are strategically located to cater to residential, commercial, and emerging tech districts, ensuring a convenient banking experience for every customer.
+--- [2] Company: ZX Bank | Document: bangalore branch network | Section: ZX Bank Ltd. – Bangalore Branch Network > Central Bangalore
+- Branch Address: 19, MG Road, Trinity Circle | IFSC Code: ZXIN0005201 | Contact Number: 080-41005201
+- Branch Address: 77, Lavelle Road, Richmond Town | IFSC Code: ZXIN0005202 | Contact Number: 080-41005202
+- Branch Address: No. 105, Brigade Road, Ashok Nagar | IFSC Code: ZXIN0005203 | Contact Number: 080-41005203
+- Branch Address: 8, St. Mark’s Road, Shanthala Nagar | IFSC Code: ZXIN0005204 | Contact Number: 080-41005204
+- Branch Address: 36, Cunningham Road, Vasanth Nagar | IFSC Code: ZXIN0005205 | Contact Number: 080-41005205
+- Branch Address: 40, Shivajinagar, Infantry Road | IFSC Code: ZXIN0005206 | Contact Number: 080-41005206
+--- [3] Company: ZX Bank | Document: network in mumbai | Section: ZX Bank Branch Network in Mumbai
+Mumbai, as a financial powerhouse of India, is central to ZX Bank's operations and service delivery. To ensure citywide coverage and facilitate ease of banking, ZX Bank has established a robust presence across all major regions—South, North, East, West, and Central Mumbai. With a network of 34 well-placed branches, customers can access retail, corporate, and digital banking services seamlessly from any part of the metropolis. Each branch is equipped with advanced infrastructure and knowledgeable staff, underlining ZX Bank’s commitment to accessibility, convenience, and quality banking for all Mumbaikars.
+--- [4] Company: ZX Bank | Document: bangladesh branch network | Section: ZX Bank Bangladesh Branch Network
+ZX Bank maintains a robust presence in Bangladesh, facilitating financial inclusion and growth through a network of strategically located branches. With a total of 18 branches distributed across major regions—Dhaka, Chittagong, Khulna, Rajshahi, and Sylhet—the bank ensures accessible banking services for individuals and businesses alike. Each branch offers comprehensive banking facilities, from retail and corporate banking to digital onboarding and remittance support.
+--- [5] Company: ZX Bank | Document: branch network in bhopal | Section: ZX Bank Branch Network in Bhopal
+ZX Bank Ltd. maintains a strong presence in Bhopal, ensuring convenient access to its services for customers across the city's diverse neighbourhoods. With a carefully distributed network of eight branches throughout North, South, East, West, and Central Bhopal, customers benefit from seamless banking facilities in both residential and commercial hubs. Each branch is equipped to offer comprehensive retail, corporate, and digital banking solutions tailored to local needs.

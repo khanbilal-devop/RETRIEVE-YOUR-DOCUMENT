@@ -1,0 +1,874 @@
+JUDGE BATCH 40: 22 questions
+
+QUESTION q0788: When will the official support end for the One and Core Series?
+EXPECTED PASSAGES:
+  [P1] (file: software_upgrade_policy.md) | Series | Major OS Updates | Security Patches | End of Official Support |
+|-----------------|------------------|------------------|--------------------------|
+| **One Series** | 4 Years | 5 Years | December 2030 |
+| **Core Series** | 2 Years | 3 Years | August 2028 |
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Velvera Technologies | Document: software_upgrade_policy | Section: Software & Updates > Update Timeline
+- Series: One Series | Major OS Updates: 4 Years | Security Patches: 5 Years | End of Official Support: December 2030
+- Series: Edge Series | Major OS Updates: 3 Years | Security Patches: 4 Years | End of Official Support: October 2029
+- Series: Nexus Series | Major OS Updates: 4 Years | Security Patches: 5 Years | End of Official Support: December 2030
+- Series: Core Series | Major OS Updates: 2 Years | Security Patches: 3 Years | End of Official Support: August 2028
+- Series: Start Series | Major OS Updates: 1 Year | Security Patches: 2 Years | End of Official Support: March 2027
+--- [2] Company: Velvera Technologies | Document: software_upgrade_policy | Section: Software & Updates > Upgrade Recommendations
+- For Power Users: Stick with One or Nexus series to enjoy full feature continuity through OS 7, 8, and beyond.
+- For Budget Users: Core and Start Series still get essential security updates and performance enhancements for peace of mind.
+- For Developers & Early Adopters: Nexus series gets Beta Access to future VelveraOS versions through the Velvera Labs Program.
+--- [3] Company: Velvera Technologies | Document: software_upgrade_policy | Section: Software & Updates > VelveraOS Features by Series
+- Feature: VelveraOS | One Series: 6.0 | Edge Series: 6.0 | Nexus Series: 6.0 AI | Core Series: 6.0 Lite | Start Series: 6.0 Go
+- Feature: Version AI Assistant Gaming Mode Desktop Mode | One Series: Advanced Pro ₹ | Edge Series: Standard Standard ₹ | Nexus Series: Premium Pro ₹ | Core Series: Basic Basic ₹ | Start Series: No No ₹
+- Feature: Multi-Window Multitask Privacy | One Series: Advanced ₹ | Edge Series: Standard ₹ | Nexus Series: Advanced ₹ | Core Series: Basic ₹ | Start Series: No ₹
+- Feature: Dashboard Live Translate | One Series: Yes | Edge Series: Yes | Nexus Series: Yes (AI- enhanced) | Core Series: No | Start Series: No
+- Feature: Velvera Studio (AI Suite) | One Series: Included | Edge Series: Optional | Nexus Series: Pre- installed | Core Series: Not Sup- ported | Start Series: Not Sup- ported
+--- [4] Company: Velvera Technologies | Document: velvera_plus | Section: Velvera Plus — Extended Protection & Accidental Damage Plan > Plan Pricing by Product Category
+- Device Type: Flagship & Pro Phones | Coverage Duration: 2 Years | Price (INR): ₹7,999 | Price (USD): $95 | Key Notes: Includes accident protection, battery
+- Device Type: Flagship & Pro Phones | Coverage Duration: 3 Years | Price (INR): ₹11,999 | Price (USD): $145 | Key Notes: 
+- Device Type: Compact Series Phones | Coverage Duration: 2 Years | Price (INR): ₹6,499 | Price (USD): $78 | Key Notes: 
+- Device Type: Compact Series Phones | Coverage Duration: 3 Years | Price (INR): ₹9,499 | Price (USD): $115 | Key Notes: 
+- Device Type: AI-Centric | Coverage Duration: 2 Years | Price (INR): ₹8,499 | Price (USD): $102 | Key Notes: 
+- Device Type: Phones (Nexus) AI-Centric | Coverage Duration: 3 Years | Price (INR): ₹12,499 | Price (USD): $151 | Key Notes: 
+- Device Type: Phones (Nexus) Reliable & Budget Phones | Coverage Duration: 2 Years | Price (INR): ₹4,499 | Price (USD): $54 | Key Notes: Available for Core, Start series only
+- Device Type: Reliable & Budget Phones | Coverage Duration: 3 Years | Price (INR): ₹6,499 | Price (USD): $78 | Key Notes: 
+- Device Type: Velvera Pad (Tablets) | Coverage Duration: 2 Years | Price (INR): ₹7,499 | Price (USD): $91 | Key Notes: Also covers Velvera Pencil & Keyboard
+- Device Type: Velvera Pad (Tablets) | Coverage Duration: 3 Years | Price (INR): ₹10,999 | Price (USD): $133 | Key Notes: 
+- Device Type: Velvera Watch (Wearables) | Coverage Duration: 2 Years | Price (INR): ₹3,299 | Price (USD): $40 | Key Notes: 
+- Device Type: Velvera Watch (Wearables) | Coverage Duration: 3 Years | Price (INR): ₹4,799 | Price (USD): $58 | Key Notes: 
+- Device Type: Velvera Audio Products | Coverage Duration: 2 Years | Price (INR): ₹2,199 | Price (USD): $27 | Key Notes: 
+- Device Type: Velvera Audio Products | Coverage Duration: 3 Years | Price (INR): ₹3,099 | Price (USD): $37 | Key Notes: 
+--- [5] Company: Velvera Technologies | Document: build_your_own | Section: Velvera Build Your Own Product Plan — Configure Your Custom Device > Device Customization Options
+- Attribute: Series | Available Choices: Velvera One, Velvera One Pro, Velvera One Ultra, Velvera Edge, Velvera Edge Pro, Velvera Nexus, Velvera Core, Velvera Start
+- Attribute: Display | Available Choices: 6.1" OLED (Edge), 6.5" AMOLED 120Hz (One), 6.7" AMOLED HDR10+ (One Pro), 6.9" LTPO 2.0 144Hz (Ultra), 6.6"/6.8" HDR10 OLED (Nexus)
+- Attribute: Processor | Available Choices: Octa-core V5 Chip, V5+ AI-Tuned SoC, NeuralCore X/X+, Snapdragon 695, Snapdragon 720G, Helio G85
+- Attribute: Storage | Available Choices: 64GB, 128GB, 256GB, 512GB, 1TB, 2TB
+- Attribute: RAM | Available Choices: 3GB, 4GB, 6GB, 8GB, 12GB, 16GB, 20GB
+- Attribute: Camera | Available Choices: 13MP Single, 16MP Dual, 50MP+12MP Dual AI, 64MP Triple
+- Attribute: System | Available Choices: + Macro, Quad Camera + Periscope Zoom
+- Attribute: Colors | Available Choices: Titanium Gray, Deep Ocean Blue, Rose Gold, Midnight Black, Cloud Gray, Sage Green, Arctic White, Coral Pink, Classic
+- Attribute: Battery | Available Choices: Black, Pearl White, Sky Blue, Forest Green 4000mAh, 4400mAh, 4500mAh, 4600mAh, 5000mAh, 6000mAh, 6500mAh
+- Attribute: Special | Available Choices: Fast Charging, Wireless Charging, AI Studio, On-device
+- Attribute: Features | Available Choices: Transcription, Multi-language Translation, Diving Mode (Watch), IP69K
+- Attribute: Operating System | Available Choices: VelveraOS, VelveraOS Lite
+- Attribute: Accessories | Available Choices: Leather Case, Clear Case, Rugged Case, Screen Protector, Velvera Pencil, Velvera Keyboard, 65W GaN Charger, Wireless Dock, SuperSafe Battery, Stand Pro
+- Attribute: Warranty | Available Choices: 1 Year Standard, 2 Years Extended, 3 Years Premium
+
+======================================================================
+QUESTION q0787: How does the VelveraOS differ across the various smartphone series?
+EXPECTED PASSAGES:
+  [P1] (file: software_upgrade_policy.md) Velvera smartphones run on VelveraOS, a secure, AI-enhanced, and privacy-respecting operating system optimized for performance and longevity. Software support and feature availability vary by series to best match user needs.
+  [P2] (file: software_upgrade_policy.md) | Feature | One Series | Edge Series | Nexus Series | Core Series | Start Series |
+|----------------------------|------------|-------------|--------------|-------------|--------------|
+| **VelveraOS Version** | 6.0 | 6.0 | 6.0 AI | 6.0 Lite | 6.0 Go |
+| **AI Assistant** | Advanced | Standard | Premium | Basic | No |
+| **Gaming Mode** | Pro | Standard | Pro | Basic | No |
+| **Desktop Mode** | ✅ | ✅ | ✅ | ❌ | ❌ |
+| **Multi-Window Multitask** | Advanced | Standard | Advanced | Basic | No |
+| **Privacy Dashboard** | ✅ | ✅ | ✅ | ✅ | ✅ |
+| **Live Translate** | Yes | Yes | Yes (AI-enhanced) | No | No |
+| **Velvera Studio** (AI Suite) | Included | Optional | Pre-installed | Not Supported | Not Supported |
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Velvera Technologies | Document: software_upgrade_policy | Section: Software & Updates
+Velvera smartphones run on VelveraOS, a secure, AI-enhanced, and privacyrespecting operating system optimized for performance and longevity. Software support and feature availability vary by series to best match user needs - whether you're a power user, gamer, student, or first-time smartphone owner.
+--- [2] Company: Velvera Technologies | Document: software_upgrade_policy | Section: Software & Updates > VelveraOS Features by Series
+- Feature: VelveraOS | One Series: 6.0 | Edge Series: 6.0 | Nexus Series: 6.0 AI | Core Series: 6.0 Lite | Start Series: 6.0 Go
+- Feature: Version AI Assistant Gaming Mode Desktop Mode | One Series: Advanced Pro ₹ | Edge Series: Standard Standard ₹ | Nexus Series: Premium Pro ₹ | Core Series: Basic Basic ₹ | Start Series: No No ₹
+- Feature: Multi-Window Multitask Privacy | One Series: Advanced ₹ | Edge Series: Standard ₹ | Nexus Series: Advanced ₹ | Core Series: Basic ₹ | Start Series: No ₹
+- Feature: Dashboard Live Translate | One Series: Yes | Edge Series: Yes | Nexus Series: Yes (AI- enhanced) | Core Series: No | Start Series: No
+- Feature: Velvera Studio (AI Suite) | One Series: Included | Edge Series: Optional | Nexus Series: Pre- installed | Core Series: Not Sup- ported | Start Series: Not Sup- ported
+--- [3] Company: Velvera Technologies | Document: phone_usage_guide | Section: Velvera Smartphone Usage Guide > Understanding Your Model > Reliable Series ― Velvera Core
+- Enduring Design: Large batteries (up to 6500mAh). Rugged with flagship durability, water/dust resistant.
+- VelveraOS Lite: Streamlined OS for simplicity and performance.
+- Best Use: Families, field work, users needing extended uptime.
+--- [4] Company: Velvera Technologies | Document: build_your_own | Section: Velvera Build Your Own Product Plan — Configure Your Custom Device > Device Customization Options
+- Attribute: Series | Available Choices: Velvera One, Velvera One Pro, Velvera One Ultra, Velvera Edge, Velvera Edge Pro, Velvera Nexus, Velvera Core, Velvera Start
+- Attribute: Display | Available Choices: 6.1" OLED (Edge), 6.5" AMOLED 120Hz (One), 6.7" AMOLED HDR10+ (One Pro), 6.9" LTPO 2.0 144Hz (Ultra), 6.6"/6.8" HDR10 OLED (Nexus)
+- Attribute: Processor | Available Choices: Octa-core V5 Chip, V5+ AI-Tuned SoC, NeuralCore X/X+, Snapdragon 695, Snapdragon 720G, Helio G85
+- Attribute: Storage | Available Choices: 64GB, 128GB, 256GB, 512GB, 1TB, 2TB
+- Attribute: RAM | Available Choices: 3GB, 4GB, 6GB, 8GB, 12GB, 16GB, 20GB
+- Attribute: Camera | Available Choices: 13MP Single, 16MP Dual, 50MP+12MP Dual AI, 64MP Triple
+- Attribute: System | Available Choices: + Macro, Quad Camera + Periscope Zoom
+- Attribute: Colors | Available Choices: Titanium Gray, Deep Ocean Blue, Rose Gold, Midnight Black, Cloud Gray, Sage Green, Arctic White, Coral Pink, Classic
+- Attribute: Battery | Available Choices: Black, Pearl White, Sky Blue, Forest Green 4000mAh, 4400mAh, 4500mAh, 4600mAh, 5000mAh, 6000mAh, 6500mAh
+- Attribute: Special | Available Choices: Fast Charging, Wireless Charging, AI Studio, On-device
+- Attribute: Features | Available Choices: Transcription, Multi-language Translation, Diving Mode (Watch), IP69K
+- Attribute: Operating System | Available Choices: VelveraOS, VelveraOS Lite
+- Attribute: Accessories | Available Choices: Leather Case, Clear Case, Rugged Case, Screen Protector, Velvera Pencil, Velvera Keyboard, 65W GaN Charger, Wireless Dock, SuperSafe Battery, Stand Pro
+- Attribute: Warranty | Available Choices: 1 Year Standard, 2 Years Extended, 3 Years Premium
+--- [5] Company: Velvera Technologies | Document: terms_and_conditions | Section: Important Notes & Terms > Privacy & Data Security > Security Highlights
+- Hardware-Level Encryption: All Velvera devices include secure enclaves and tamper-proof encryption modules.
+- Local Data Processing: AI features like voice processing, photo indexing, and suggestions are executed on-device by default, reducing unnecessary data transmission to cloud servers.
+- Privacy Controls:
+  - VelveraOS provides a granular privacy dashboard to control app permissions, background activity, and data access logs.
+  - Mic/Camera indicators and hardware kill-switch options (Nexus series) enhance user control.
+
+======================================================================
+QUESTION q0781: Why is it advised to position the Velvera 100W Desktop Hub on a non-metallic surface?
+EXPECTED PASSAGES:
+  [P1] (file: usage_guide_chargers.md) * **Safety Instructions**: Position on non-metallic surfaces for stable Qi charging. LED indicators show each port’s status.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Velvera Technologies | Document: usage_guide_chargers | Section: Velvera Charging Solutions — Usage Guide > Velvera 100W Desktop Hub
+- Intended Use: Central charging for laptops, smartphones, tablets, and wearables at desks or workstations.
+- Setup Overview: Plug AC cord to power. Place hub on flat surface. Plug your devices into USB-C or USB-A ports. Use the Qi pad for wireless charging.
+- Safety Instructions: Position on non-metallic surfaces for stable Qi charging. LED indicators show each port's status.
+- Common Issues & Solutions:
+  - Slow wireless charging: Remove phone cases or align phone with pad center.
+  - Overload: Disconnect a device and retry.
+- Maintenance & Care: Keep away from liquids. Clean with soft antistatic cloth.
+- FAQ:
+  - Q: Is the wireless pad safe for my phone? A: Yes, it supports all Qi-enabled models.
+  - Q: Can all ports be used simultaneously? A: Yes, up to 100W aggregate output.
+--- [2] Company: Velvera Technologies | Document: accessories | Section: Velvera Product Specification Catalog > Accessories & Add-ons > Charging Solutions > Velvera 100W Desktop Hub
+- Compatibility: Laptops, Smartphones (Cross-platform)
+- Features:
+  - 4-port output (2x USB-C, 2x USB-A)
+  - Integrated Qi wireless charging pad (15W)
+  - LED charging indicators
+  - Over-voltage and surge protection
+- Input: 100-240V~50/60Hz
+- Output: Max 100W distribution across ports
+- Wireless Output: 15W Max
+- Cable Length: 1.5m detachable
+- Dimensions: 130 x 70 x 25 mm
+- Price: ₹7,999 / $96
+--- [3] Company: Velvera Technologies | Document: velvra_expanded_catalog | Section: Velvera Complete Product Catalog 2025 > Accessories & Add-ons > Charging Solutions
+- Product: Velvera 65W GaN Charger | Compatibility: All Velvera Devices | Features: Fast Charging, Compact | Price (INR): ₹3,499 | Price (USD): $42
+- Product: Velvera 100W Desktop Hub | Compatibility: Laptops + Phones | Features: 4-Port, Wireless Pad | Price (INR): ₹7,999 | Price (USD): $96
+- Product: Velvera Wireless Dock | Compatibility: Phones + Watch + Buds | Features: 3-in-1 Charging Station | Price (INR): ₹8,999 | Price (USD): $109
+- Product: Velvera SuperSafe Battery | Compatibility: One Series | Features: 5000mAh, Magnetic Mount | Price (INR): ₹4,999 | Price (USD): $59
+--- [4] Company: Velvera Technologies | Document: usage_guide_chargers | Section: Velvera Charging Solutions — Usage Guide > Velvera Wireless Dock
+- Intended Use: Simultaneous wireless charging for phone, smartwatch, and earbuds.
+- Setup Overview: Connect the included 30W USB-C adapter. Position phone, watch, and earbuds on the designated magnetic pads for precise alignment.
+- Safety Instructions: Use only with the original adapter for optimal safety. Do not dismantle dock or expose to excessive heat or water.
+- Common Issues & Solutions:
+  - Watch/earbuds not charging: Check alignment with magnetic area.
+  - Dock unresponsive: Reseat USB-C connection and retry.
+- Maintenance & Care: Dust off pads regularly. Avoid using solvents.
+- FAQ:
+  - Q: Does it support fast charging for watches? A: Supports standard Qi speed; refer to watch specs.
+  - Q: Can I use the dock with a case on my devices? A: Yes, thin non-metal cases are compatible.
+--- [5] Company: Velvera Technologies | Document: special_editions | Section: Special Edition & Anniversary Edition Models > Velvera Special & Anniversary Edition Smartphones
+- Model: Velvera One Ultra 1TB Astral Edition | Edition Name: Astral Special Edition (2025) | Display: 6.9" LTPO 2.0, 144Hz | Storage/RAM Unique Features: 1TB / 16GB | Storage/RAM Unique Features: Blue titanium frame, Meteorite Black back, Engraved serial, Custom theme, Numbered units | Price (INR) Price (USD): ₹1,09,999 $1,319
+- Model: Velvera One Pro 512GB Aurora Gold | Edition Name: 10th An- niversary Collector's Edition | Display: 6.7" AMOLED HDR10+ | Storage/RAM Unique Features: 512GB / 12GB | Storage/RAM Unique Features: Aurora Gold finish, Commemorative box, Signed certificate, Anniversary UI accents | Price (INR) Price (USD): ₹87,999$1,059
+- Model: Velvera Edge Pro 256GB Alpine White | Edition Name: Alpine Limited Edition | Display: 6.1" OLED | Storage/RAM Unique Features: 256GB / 12GB | Storage/RAM Unique Features: Matte Alpine White, Frosted alloy sides, Exclusive wallpapers, Etched edition number | Price (INR) Price (USD): ₹63,999$769
+- Model: Velvera Nexus 1 Pro 1TB Iridescent | Edition Name: Aurora Prism Special Edition | Display: 6.8" HDR10+ LTPO | Storage/RAM Unique Features: 1TB / 16GB | Storage/RAM Unique Features: Iridescent glass back, AI-tuned sound pack, Aurora UI package, Limited to 600 units | Price (INR) Price (USD): ₹99,999$1,199
+- Model: Velvera Core Max 256GB Forest Green | Edition Name: Eco+ Plant-a- Tree Edition | Display: 6.7" FHD+ | Storage/RAM Unique Features: 256GB / 6GB | Storage/RAM Unique Features: Forest Green textured finish, Biodegradable case included, Tree planted per unit | Price (INR) Price (USD): ₹34,999$429
+
+======================================================================
+QUESTION q0784: "What charging features does the Velvera Wireless Dock offer?"
+EXPECTED PASSAGES:
+  [P1] (file: accessories.md) #### Velvera Wireless Dock
+- **Compatibility:** Phones, Smartwatches, Earbuds
+- **Features:** 3-in-1 station, magnetic alignment, non-slip base
+- **Wireless Output:** 15W phone pad, 5W watch pad, 5W buds pad
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Velvera Technologies | Document: velvra_expanded_catalog | Section: Velvera Complete Product Catalog 2025 > Accessories & Add-ons > Charging Solutions
+- Product: Velvera 65W GaN Charger | Compatibility: All Velvera Devices | Features: Fast Charging, Compact | Price (INR): ₹3,499 | Price (USD): $42
+- Product: Velvera 100W Desktop Hub | Compatibility: Laptops + Phones | Features: 4-Port, Wireless Pad | Price (INR): ₹7,999 | Price (USD): $96
+- Product: Velvera Wireless Dock | Compatibility: Phones + Watch + Buds | Features: 3-in-1 Charging Station | Price (INR): ₹8,999 | Price (USD): $109
+- Product: Velvera SuperSafe Battery | Compatibility: One Series | Features: 5000mAh, Magnetic Mount | Price (INR): ₹4,999 | Price (USD): $59
+--- [2] Company: Velvera Technologies | Document: accessories | Section: Velvera Product Specification Catalog > Accessories & Add-ons > Charging Solutions > Velvera Wireless Dock
+- Compatibility: Phones, Smartwatches, Earbuds (Qi Standard)
+- Features:
+  - 3-in-1 station for phone, watch, and earbuds
+  - 15W phone pad, 5W watch pad, 5W buds pad
+  - Magnetic alignment for watch and buds
+  - Non-slip silicone base
+- Input: USB-C PD 30W (adapter included)
+- Dimensions: 160 x 90 x 80 mm
+- Material: Aluminum alloy + soft touch silicone
+- Price: ₹8,999 / $109
+--- [3] Company: Velvera Technologies | Document: accessories | Section: Velvera Product Specification Catalog > Accessories & Add-ons > Productivity Tools > Velvera Pencil
+- Compatibility: Velvera Pad Series (all tablets)
+- Features:
+  - 4096 levels of pressure sensitivity
+  - Tilt and palm rejection support
+  - Wireless charging via Velvera Pad magnetic dock
+  - One-tap tool switching
+- Battery Life: Up to 12 hours (1-hour full charge)
+- Tip: Replaceable, spare tip included
+- Weight: 13g
+- Material: Aluminum Alloy
+- Price: ₹8,999 / $109
+--- [4] Company: Velvera Technologies | Document: usage_guide_chargers | Section: Velvera Charging Solutions — Usage Guide > Velvera Wireless Dock
+- Intended Use: Simultaneous wireless charging for phone, smartwatch, and earbuds.
+- Setup Overview: Connect the included 30W USB-C adapter. Position phone, watch, and earbuds on the designated magnetic pads for precise alignment.
+- Safety Instructions: Use only with the original adapter for optimal safety. Do not dismantle dock or expose to excessive heat or water.
+- Common Issues & Solutions:
+  - Watch/earbuds not charging: Check alignment with magnetic area.
+  - Dock unresponsive: Reseat USB-C connection and retry.
+- Maintenance & Care: Dust off pads regularly. Avoid using solvents.
+- FAQ:
+  - Q: Does it support fast charging for watches? A: Supports standard Qi speed; refer to watch specs.
+  - Q: Can I use the dock with a case on my devices? A: Yes, thin non-metal cases are compatible.
+--- [5] Company: Velvera Technologies | Document: accessories | Section: Velvera Product Specification Catalog > Accessories & Add-ons > Charging Solutions > Velvera 100W Desktop Hub
+- Compatibility: Laptops, Smartphones (Cross-platform)
+- Features:
+  - 4-port output (2x USB-C, 2x USB-A)
+  - Integrated Qi wireless charging pad (15W)
+  - LED charging indicators
+  - Over-voltage and surge protection
+- Input: 100-240V~50/60Hz
+- Output: Max 100W distribution across ports
+- Wireless Output: 15W Max
+- Cable Length: 1.5m detachable
+- Dimensions: 130 x 70 x 25 mm
+- Price: ₹7,999 / $96
+
+======================================================================
+QUESTION q0782: “How is Velvera 65W GaN Charger different from Velvera 100W Desktop Hub?”
+EXPECTED PASSAGES:
+  [P1] (file: accessories.md) #### Velvera 65W GaN Charger
+- **Compatibility:** All Velvera Devices
+- **Features:** GaN technology, compact design, foldable plug
+- **Output:** USB-C1: 65W, USB-A: 18W Max
+
+#### Velvera 100W Desktop Hub
+- **Compatibility:** Laptops, Smartphones
+- **Features:** 4-port output, Qi wireless charging pad
+- **Output:** Max 100W distribution across ports, integrated wireless charging
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Velvera Technologies | Document: velvra_expanded_catalog | Section: Velvera Complete Product Catalog 2025 > Accessories & Add-ons > Charging Solutions
+- Product: Velvera 65W GaN Charger | Compatibility: All Velvera Devices | Features: Fast Charging, Compact | Price (INR): ₹3,499 | Price (USD): $42
+- Product: Velvera 100W Desktop Hub | Compatibility: Laptops + Phones | Features: 4-Port, Wireless Pad | Price (INR): ₹7,999 | Price (USD): $96
+- Product: Velvera Wireless Dock | Compatibility: Phones + Watch + Buds | Features: 3-in-1 Charging Station | Price (INR): ₹8,999 | Price (USD): $109
+- Product: Velvera SuperSafe Battery | Compatibility: One Series | Features: 5000mAh, Magnetic Mount | Price (INR): ₹4,999 | Price (USD): $59
+--- [2] Company: Velvera Technologies | Document: accessories | Section: Velvera Product Specification Catalog > Accessories & Add-ons > Charging Solutions > Velvera 65W GaN Charger
+- Compatibility: All Velvera Devices
+- Features:
+  - GaN (Gallium Nitride) technology for efficient charging
+  - Supports fast charging protocols (PD 3.0, QC 4.0+)
+  - Compact and lightweight design
+  - Overheat, overcurrent, and short-circuit protection
+  - Foldable plug for portability
+- Dimensions: 55 x 55 x 28 mm
+- Input: 100-240V~50/60Hz 1.5A Max
+- Output: USB-C1: 65W, USB-A: 18W Max
+- Housing: Heat-resistant polycarbonate
+- Price: ₹3,499 / $42
+--- [3] Company: Velvera Technologies | Document: usage_guide_chargers | Section: Velvera Charging Solutions — Usage Guide > Velvera 65W GaN Charger
+- Intended Use: Fast charging for all Velvera devices and compatible ultrabooks, phones, and tablets.
+- Setup Overview: Plug into wall outlet (100-240V). Select cable type (USB-C for 65W, USB-A for legacy devices). Connect to device for optimal charging speed.
+- Safety Instructions: Use only in dry environments; do not cover during use. For best safety, avoid overloading outlets or adapters.
+- Common Issues & Solutions:
+  - Device not charging: Try a different cable/port, ensure charger is securely plugged in.
+  - Overheating: Unplug and allow to cool down before reuse.
+- Maintenance & Care: Wipe with dry cloth, avoid moisture. Fold plug after use for portability.
+--- [4] Company: Velvera Technologies | Document: usage_guide_chargers | Section: Velvera Charging Solutions — Usage Guide > Velvera 100W Desktop Hub
+- Intended Use: Central charging for laptops, smartphones, tablets, and wearables at desks or workstations.
+- Setup Overview: Plug AC cord to power. Place hub on flat surface. Plug your devices into USB-C or USB-A ports. Use the Qi pad for wireless charging.
+- Safety Instructions: Position on non-metallic surfaces for stable Qi charging. LED indicators show each port's status.
+- Common Issues & Solutions:
+  - Slow wireless charging: Remove phone cases or align phone with pad center.
+  - Overload: Disconnect a device and retry.
+- Maintenance & Care: Keep away from liquids. Clean with soft antistatic cloth.
+- FAQ:
+  - Q: Is the wireless pad safe for my phone? A: Yes, it supports all Qi-enabled models.
+  - Q: Can all ports be used simultaneously? A: Yes, up to 100W aggregate output.
+--- [5] Company: Velvera Technologies | Document: accessories | Section: Velvera Product Specification Catalog > Accessories & Add-ons > Charging Solutions > Velvera 100W Desktop Hub
+- Compatibility: Laptops, Smartphones (Cross-platform)
+- Features:
+  - 4-port output (2x USB-C, 2x USB-A)
+  - Integrated Qi wireless charging pad (15W)
+  - LED charging indicators
+  - Over-voltage and surge protection
+- Input: 100-240V~50/60Hz
+- Output: Max 100W distribution across ports
+- Wireless Output: 15W Max
+- Cable Length: 1.5m detachable
+- Dimensions: 130 x 70 x 25 mm
+- Price: ₹7,999 / $96
+
+======================================================================
+QUESTION q0791: How does the Velvera Pad Pro differ from the standard Velvera Pad?
+EXPECTED PASSAGES:
+  [P1] (file: tablet_catalog.md) Velvera Pad Models & Pricing
+
+| Model | Display Size | Processor | Storage/RAM | Features | Price (INR) | Price (USD) |
+|--------------------------|--------------|----------------|----------------|------------------------------|-------------|-------------|
+| **Velvera Pad 11" 128GB** | 11" IPS LCD | Snapdragon 870 | 128GB / 8GB | Wi-Fi, Stereo Speakers | ₹32,999 | $399 |
+| **Velvera Pad Pro 12.9" 256GB** | 12.9" OLED | Snapdragon 8+ Gen 1 | 256GB / 12GB | Wi-Fi + 5G, Quad Speakers | ₹54,999 | $659 |
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Velvera Technologies | Document: velvera_pad | Section: Velvera Pad Series — Product Specification Document > Product Range Overview
+- Model: Velvera Pad 11" 128GB | Display: 11" IPS LCD | Processor: Snapdragon 870 128GB 8GB | Storage / RAM: / | Features: Wi-Fi, Stereo Speakers | Price (INR): ₹32,999 | Price (USD): $399
+- Model: Velvera Pad 11" 256GB | Display: 11" IPS LCD | Processor: Snapdragon 870 256GB 8GB | Storage / RAM: / | Features: Wi-Fi, Stereo Speakers | Price (INR): ₹37,999 | Price (USD): $459
+- Model: Velvera Pad Pro 12.9" 256GB | Display: 12.9" OLED | Processor: Snapdragon 8+ Gen 1 256GB 12GB | Storage / RAM: / | Features: Wi-Fi + 5G, Quad Speakers | Price (INR): ₹54,999 | Price (USD): $659
+- Model: Velvera Pad Pro 12.9" 512GB | Display: 12.9" OLED | Processor: Snapdragon 8+ Gen 1 512GB 12GB | Storage / RAM: / | Features: Wi-Fi + 5G, Quad Speakers | Price (INR): ₹64,999 | Price (USD): $779
+- Model: Velvera Pad Pro 12.9" 1TB | Display: 12.9" OLED | Processor: Snapdragon 8+ Gen 1 1TB 16GB | Storage / RAM: / | Features: Wi-Fi + 5G, Quad Speakers | Price (INR): ₹79,999 | Price (USD): $959
+Note: All models are compatible with optional Velvera Pencil and Velvera Keyboard.
+--- [2] Company: Velvera Technologies | Document: velvra_expanded_catalog | Section: Velvera Complete Product Catalog 2025 > Tablet Series — Velvera Pad
+- Model: Velvera Pad 11" 128GB | Display Size: 11" IPS LCD | Processor Storage/RAM Features: Snapdragon 870 128GB / 8GB | Processor Storage/RAM Features: Wi-Fi, Stereo Speakers | Price (INR): ₹32,999 | Price (USD): $399
+- Model: Velvera Pad 11" 256GB | Display Size: 11" IPS LCD | Processor Storage/RAM Features: Snapdragon 870 256GB / 8GB | Processor Storage/RAM Features: Wi-Fi, Stereo Speakers | Price (INR): ₹37,999 | Price (USD): $459
+- Model: Velvera Pad Pro 12.9" 256GB | Display Size: 12.9" OLED | Processor Storage/RAM Features: Snapdragon 8+ Gen 1 256GB / 12GB | Processor Storage/RAM Features: Wi-Fi + 5G, Quad Speakers | Price (INR): ₹54,999 | Price (USD): $659
+- Model: Velvera Pad Pro 12.9" 512GB | Display Size: 12.9" OLED | Processor Storage/RAM Features: Snapdragon 8+ Gen 1 512GB / 12GB | Processor Storage/RAM Features: Wi-Fi + 5G, Quad Speakers | Price (INR): ₹64,999 | Price (USD): $779
+- Model: Velvera Pad Pro 12.9" 1TB | Display Size: 12.9" OLED | Processor Storage/RAM Features: Snapdragon 8+ Gen 1 1TB / 16GB | Processor Storage/RAM Features: Wi-Fi + 5G, Quad Speakers | Price (INR): ₹79,999 | Price (USD): $959
+--- [3] Company: Velvera Technologies | Document: velvera_pad | Section: Velvera Pad Series — Product Specification Document > Summary Table
+- Model: Velvera Pad 11" 128GB | Storage/RAM Display Type: 128GB 8GB | Storage/RAM Display Type: / | Storage/RAM Display Type: IPS LCD | Connectivity: Wi-Fi | : Stereo | Speakers Price (INR): ₹32,999 | Price (USD): $399
+- Model: Velvera Pad 11" 256GB | Storage/RAM Display Type: 256GB 8GB | Storage/RAM Display Type: / | Storage/RAM Display Type: IPS LCD | Connectivity: Wi-Fi | : Stereo | Speakers Price (INR): ₹37,999 | Price (USD): $459
+- Model: Velvera Pad Pro 12.9" 256GB | Storage/RAM Display Type: 256GB 12GB | Storage/RAM Display Type: / | Storage/RAM Display Type: OLED | Connectivity: Wi-Fi + 5G | : Quad | Speakers Price (INR): ₹54,999 | Price (USD): $659
+- Model: Velvera Pad Pro 12.9" 512GB | Storage/RAM Display Type: 512GB 12GB | Storage/RAM Display Type: / | Storage/RAM Display Type: OLED | Connectivity: Wi-Fi + 5G | : Quad | Speakers Price (INR): ₹64,999 | Price (USD): $779
+- Model: Velvera Pad Pro 12.9" 1TB | Storage/RAM Display Type: 1TB / 16GB | Storage/RAM Display Type:  | Storage/RAM Display Type: OLED | Connectivity: Wi-Fi + 5G | : Quad | Speakers Price (INR): ₹79,999 | Price (USD): $959
+--- [4] Company: Velvera Technologies | Document: tablet_catalog | Section: Velvera Tablets Catalog 2025 > Tablet Series — Velvera Pad > Velvera Pad Models & Pricing
+- Model: Velvera Pad 11" 128GB | Display Size: 11" IPS LCD | Processor Storage/RAM Features: Snapdragon 870 128GB / 8GB | Processor Storage/RAM Features: Wi-Fi, Stereo Speakers | Price (INR): ₹32,999 | Price (USD): $399
+- Model: Velvera Pad 11" 256GB | Display Size: 11" IPS LCD | Processor Storage/RAM Features: Snapdragon 870 256GB / 8GB | Processor Storage/RAM Features: Wi-Fi, Stereo Speakers | Price (INR): ₹37,999 | Price (USD): $459
+- Model: Velvera Pad Pro 12.9" 256GB | Display Size: 12.9" OLED | Processor Storage/RAM Features: Snapdragon 8+ Gen 1 256GB / 12GB | Processor Storage/RAM Features: Wi-Fi + 5G, Quad Speakers | Price (INR): ₹54,999 | Price (USD): $659
+- Model: Velvera Pad Pro 12.9" 512GB | Display Size: 12.9" OLED | Processor Storage/RAM Features: Snapdragon 8+ Gen 1 512GB / 12GB | Processor Storage/RAM Features: Wi-Fi + 5G, Quad Speakers | Price (INR): ₹64,999 | Price (USD): $779
+- Model: Velvera Pad Pro 12.9" 1TB | Display Size: 12.9" OLED | Processor Storage/RAM Features: Snapdragon 8+ Gen 1 1TB / 16GB | Processor Storage/RAM Features: Wi-Fi + 5G, Quad Speakers | Price (INR): ₹79,999 | Price (USD): $959
+--- [5] Company: Velvera Technologies | Document: tablet_usage_guide | Section: Velvera Pad Series — Usage Guide > Everyday Usage > 7. Connectivity
+- Feature: Wi-Fi 6/6E | How to Use / Access: Quick Settings > Wi-Fi icon; select network | Models: All
+- Feature: 5G Cellular | How to Use / Access: Insert SIM > Settings > Network & Internet | Models: Pad Pro only
+- Feature: USB-C & | How to Use / Access: Connect USB peripherals, external | Models: Pad Pro models
+- Feature: Display | How to Use / Access: displays (DisplayPort out) | Models: 
+- Feature: Bluetooth | How to Use / Access: Pair in Settings > Bluetooth | Models: All
+- Feature: Miracast | How to Use / Access: Quick Settings > Screen Cast | Models: Pad Pro only
+
+======================================================================
+QUESTION q0799: “How are Velvera's financing options different from traditional financing methods?”
+EXPECTED PASSAGES:
+  [P1] (file: purchasing.md) Velvera offers flexible payment solutions designed for affordability and accessibility. Options include 0% interest for 6-12 month tenures and 4.99% APR for select variants. Traditional financing often involves higher interest rates and limited tenure options.
+  [P2] (file: purchasing.md) Partners include HDFC Bank, ICICI Bank, Axis Bank, Bajaj Finserv, and more. Instant approval on most credit cards and select debit cards, which may not be available with traditional methods.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Velvera Technologies | Document: purchasing | Section: Availability & Purchase Options > Payment & Financing Options
+Velvera offers flexible payment solutions designed for affordability and accessibility.
+--- [2] Company: Velvera Technologies | Document: purchasing | Section: Availability & Purchase Options
+Velvera devices are accessible through a wide network of online and offline channels, supported by a variety of financing, exchange, and promotional programs to suit every kind of buyer - from individual consumers to corporate clients.
+--- [3] Company: Velvera Technologies | Document: purchasing | Section: Availability & Purchase Options > Payment & Financing Options > Cashback & Offers
+- Payment Method: HDFC Credit Cards | Cashback %: 10% | Max Cashback: ₹5,000 | Eligibility Conditions: Min. transaction ₹30,000, EMI optional
+- Payment Method: Paytm Wallet | Cashback %: 5% | Max Cashback: ₹2,000 | Eligibility Conditions: For prepaid orders only
+- Payment Method: Velvera e-Gift Cards | Cashback %: 7% | Max Cashback: ₹3,000 | Eligibility Conditions: Applicable on select flagship models
+--- [4] Company: Velvera Technologies | Document: purchasing | Section: Availability & Purchase Options > Payment & Financing Options > Corporate & Enterprise Deals
+- Custom pricing for orders of 10+ units.
+- Priority support, centralized billing, and volume-based discounts.
+- Get in touch at enterprise@velvera.com.
+--- [5] Company: Velvera Technologies | Document: velevra_company | Section: Velvera COMPANY OVERVIEW > EXECUTIVE SUMMARY
+Velvera represents a paradigm shift in mobile technology, positioning itself as the premium alternative to mass-market smartphone manufacturers. Founded on the principle that technology should enhance human potential rather than exploit it, we deliver meticulously crafted mobile devices that prioritize user agency, privacy, and sustainable innovation. Our differentiated approach combines enterprise-grade security with consumerfriendly design, targeting discerning users who demand both performance and principles from their technology investments.
+
+======================================================================
+QUESTION q0798: How does Velvera ensure environmental responsibility in its products?
+EXPECTED PASSAGES:
+  [P1] (file: velevra_company.md) Our **Carbon Neutrality Initiative** encompasses comprehensive carbon offset programs covering manufacturing, shipping, and operational emissions. We maintain third-party verified carbon accounting and have committed to achieving net-zero emissions across all operations by 2026.
+  [P2] (file: velevra_company.md) **Circular Economy Integration** drives our design for disassembly and material recovery approach. We maintain established partnerships for component recycling and precious metal reclamation, targeting a 95% material recovery rate by 2027.
+  [P3] (file: velevra_company.md) **Packaging Innovation** eliminates single-use plastics in favor of biodegradable or reusable alternatives for all product protection and presentation materials. This initiative will achieve 100% plastic-free packaging by 2025.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Velvera Technologies | Document: environmental_policy | Section: Environmental Commitment
+At Velvera, sustainability is not an afterthought - it's part of our design philosophy. From ethical sourcing to green logistics, every step is optimized to minimize environmental impact without compromising performance or innovation.
+--- [2] Company: Velvera Technologies | Document: environmental_policy | Section: Environmental Commitment > Sustainability Initiatives
+- Carbon Neutral Packaging All Velvera packaging is made from 100% recycled paper, printed with soy-based inks, and manufactured in carbon-neutral facilities.
+- ** Plastic-Free Experience**
+  - Zero plastic across packaging - including tapes, wraps, and trays. In-
+--- [3] Company: Velvera Technologies | Document: awards_and_recognition | Section: Velvera: Awards and Recognition
+- Award / Recognition: Red Dot Product Design Award - Winner | OrganizationYear Recognized Prod- uct/CategoryDescription: Red Dot GmbH & Co. KG | OrganizationYear Recognized Prod- uct/CategoryDescription: 2025Velvera One Pro | OrganizationYear Recognized Prod- uct/CategoryDescription: Honored for exceptional product design harmonizing ergonomics, aesthetics, and sustainability. | Country: Germany
+- Award / Recognition: Global 100 Most Ethical Companies | OrganizationYear Recognized Prod- uct/CategoryDescription: Ethisphere Institute | OrganizationYear Recognized Prod- uct/CategoryDescription: 2025Corporate Ethics & Responsi- bility | OrganizationYear Recognized Prod- uct/CategoryDescription: Awarded for transparent supply chain, fair labor, and industry-leading privacy standards. | Country: USA
+- Award / Recognition: Privacy Innovation Award - Mobile | OrganizationYear Recognized Prod- uct/CategoryDescription: European Data Pro- tection Authority | OrganizationYear Recognized Prod- uct/CategoryDescription: 2024Hardware- level Privacy & Security | OrganizationYear Recognized Prod- uct/CategoryDescription: Recognized for world-class device encryption and hardware-embedded privacy on all Velvera devices. | Country: EU
+- Award / Recognition: Best Green Consumer Electronics Brand | OrganizationYear Recognized Prod- uct/CategoryDescription: GreenTech World Awards | OrganizationYear Recognized Prod- uct/CategoryDescription: 2025Sustainability & Circular Economy Cited for carbon-neutral | OrganizationYear Recognized Prod- uct/CategoryDescription: manufacturing, recyclable packaging, and take-back/e-waste | Country: UK
+- Award / Recognition: IF Design Award - Communica- | OrganizationYear Recognized Prod- uct/CategoryDescription: International Forum Design (iF) | OrganizationYear Recognized Prod- uct/CategoryDescription: 2025Velvera Nexus 1 Pro | OrganizationYear Recognized Prod- uct/CategoryDescription: programs. Honored for minimalist interface and seamless AI integration enhancing productivity and | Country: Germany
+- Award / Recognition: tion Technology Mobile Security Leadership Award Gold Certification - EcoVadis | OrganizationYear Recognized Prod- uct/CategoryDescription: Frost & Sullivan EcoVadis SAS | OrganizationYear Recognized Prod- uct/CategoryDescription: 2024Enterprise Mobile Security Social, Gover- nance | OrganizationYear Recognized Prod- uct/CategoryDescription: accessibility. Awarded for pioneering secure boot architecture and device management for enterprise clients. 2025Environmental, Scored in the top 5% globally for sustainability and ethical business practices. | Country: USA France
+- Award / Recognition: Editor's Choice - Best Premium Smartphone | OrganizationYear Recognized Prod- uct/CategoryDescription: TechRadar Global Awards | OrganizationYear Recognized Prod- uct/CategoryDescription: 2025Velvera One Ultra | OrganizationYear Recognized Prod- uct/CategoryDescription: Selected for build quality, software longevity, and privacy-first features amid fierce competition. | Country: UK/Global
+- Award / Recognition: Outstanding Contribution to Circular Tech | OrganizationYear Recognized Prod- uct/CategoryDescription: Sustainable Tech Founda- tion | OrganizationYear Recognized Prod- uct/CategoryDescription: 2025Device Longevity & Material Recovery | OrganizationYear Recognized Prod- uct/CategoryDescription: Recognized for achieving 90%+ recyclable materials across all product lines. | Country: Switzerland
+- Award / Recognition: Top Startup Employer - Consumer Technology | OrganizationYear Recognized Prod- uct/CategoryDescription: LinkedIn / Digital India Chamber | OrganizationYear Recognized Prod- uct/CategoryDescription: 2024Corporate Culture & Em- ployee Growth | OrganizationYear Recognized Prod- uct/CategoryDescription: Named for progressive workplace policies, upskilling, and strong employee retention rates. | Country: India
+--- [4] Company: Velvera Technologies | Document: awards_and_recognition | Section: Velvera: Awards and Recognition > Award Highlights
+Gold EcoVadis Certification (2025) Awarded to Velvera for leading environmental performance, responsible sourcing, and carbon footprint minimization-ranking in the global top tier for sustainable operations.
+--- [5] Company: Velvera Technologies | Document: velevra_company | Section: Velvera COMPANY OVERVIEW > COMPANY MISSION STATEMENT
+Primary Mission: To architect and manufacture mobile computing devices that seamlessly integrate precision engineering, minimalist design philosophy, and human-centered technology solutions, empowering users to achieve optimal productivity and connectivity without sacrificing personal privacy or environmental responsibility.
+
+======================================================================
+QUESTION q0792: What are the key features of the Velvera Pad Pro 12.9"?
+EXPECTED PASSAGES:
+  [P1] (file: tablet_catalog.md) | Model | Display Size | Processor | Storage/RAM | Features | Price (INR) | Price (USD) |
+|--------------------------|--------------|----------------|----------------|------------------------------|-------------|-------------|
+| **Velvera Pad Pro 12.9" 256GB** | 12.9" OLED | Snapdragon 8+ Gen 1 | 256GB / 12GB | Wi-Fi + 5G, Quad Speakers | ₹54,999 | $659 |
+| **Velvera Pad Pro 12.9" 512GB** | 12.9" OLED | Snapdragon 8+ Gen 1 | 512GB / 12GB | Wi-Fi + 5G, Quad Speakers | ₹64,999 | $779 |
+| **Velvera Pad Pro 12.9" 1TB** | 12.9" OLED | Snapdragon 8+ Gen 1 | 1TB / 16GB | Wi-Fi + 5G, Quad Speakers | ₹79,999 | $959 |
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Velvera Technologies | Document: velvera_pad | Section: Velvera Pad Series — Product Specification Document > Detailed Specifications > 2. Velvera Pad Pro 12.9”
+Additional Features: - Multi-tasking (split-screen, floating apps) - Support for Velvera Pencil (4096 pressure levels, wireless charging) - Magnetic keyboard & Smart Connector - Wireless Dex Mode (desktop interface) - Built-in screen recorder - Wi-Fi Direct and Miracast support
+--- [2] Company: Velvera Technologies | Document: velvera_pad | Section: Velvera Pad Series — Product Specification Document > Detailed Specifications > 2. Velvera Pad Pro 12.9”
+Models: 256GB / 512GB / 1TB
+Display: - 12.9-inch OLED, 2800 x 1752 resolution - 120Hz refresh rate - HDR10+, 1000 nits peak brightness
+--- [3] Company: Velvera Technologies | Document: velvera_pad | Section: Velvera Pad Series — Product Specification Document > Product Range Overview
+- Model: Velvera Pad 11" 128GB | Display: 11" IPS LCD | Processor: Snapdragon 870 128GB 8GB | Storage / RAM: / | Features: Wi-Fi, Stereo Speakers | Price (INR): ₹32,999 | Price (USD): $399
+- Model: Velvera Pad 11" 256GB | Display: 11" IPS LCD | Processor: Snapdragon 870 256GB 8GB | Storage / RAM: / | Features: Wi-Fi, Stereo Speakers | Price (INR): ₹37,999 | Price (USD): $459
+- Model: Velvera Pad Pro 12.9" 256GB | Display: 12.9" OLED | Processor: Snapdragon 8+ Gen 1 256GB 12GB | Storage / RAM: / | Features: Wi-Fi + 5G, Quad Speakers | Price (INR): ₹54,999 | Price (USD): $659
+- Model: Velvera Pad Pro 12.9" 512GB | Display: 12.9" OLED | Processor: Snapdragon 8+ Gen 1 512GB 12GB | Storage / RAM: / | Features: Wi-Fi + 5G, Quad Speakers | Price (INR): ₹64,999 | Price (USD): $779
+- Model: Velvera Pad Pro 12.9" 1TB | Display: 12.9" OLED | Processor: Snapdragon 8+ Gen 1 1TB 16GB | Storage / RAM: / | Features: Wi-Fi + 5G, Quad Speakers | Price (INR): ₹79,999 | Price (USD): $959
+Note: All models are compatible with optional Velvera Pencil and Velvera Keyboard.
+--- [4] Company: Velvera Technologies | Document: velvra_expanded_catalog | Section: Velvera Complete Product Catalog 2025 > Tablet Series — Velvera Pad
+- Model: Velvera Pad 11" 128GB | Display Size: 11" IPS LCD | Processor Storage/RAM Features: Snapdragon 870 128GB / 8GB | Processor Storage/RAM Features: Wi-Fi, Stereo Speakers | Price (INR): ₹32,999 | Price (USD): $399
+- Model: Velvera Pad 11" 256GB | Display Size: 11" IPS LCD | Processor Storage/RAM Features: Snapdragon 870 256GB / 8GB | Processor Storage/RAM Features: Wi-Fi, Stereo Speakers | Price (INR): ₹37,999 | Price (USD): $459
+- Model: Velvera Pad Pro 12.9" 256GB | Display Size: 12.9" OLED | Processor Storage/RAM Features: Snapdragon 8+ Gen 1 256GB / 12GB | Processor Storage/RAM Features: Wi-Fi + 5G, Quad Speakers | Price (INR): ₹54,999 | Price (USD): $659
+- Model: Velvera Pad Pro 12.9" 512GB | Display Size: 12.9" OLED | Processor Storage/RAM Features: Snapdragon 8+ Gen 1 512GB / 12GB | Processor Storage/RAM Features: Wi-Fi + 5G, Quad Speakers | Price (INR): ₹64,999 | Price (USD): $779
+- Model: Velvera Pad Pro 12.9" 1TB | Display Size: 12.9" OLED | Processor Storage/RAM Features: Snapdragon 8+ Gen 1 1TB / 16GB | Processor Storage/RAM Features: Wi-Fi + 5G, Quad Speakers | Price (INR): ₹79,999 | Price (USD): $959
+--- [5] Company: Velvera Technologies | Document: tablet_catalog | Section: Velvera Tablets Catalog 2025 > Tablet Series — Velvera Pad > Velvera Pad Models & Pricing
+- Model: Velvera Pad 11" 128GB | Display Size: 11" IPS LCD | Processor Storage/RAM Features: Snapdragon 870 128GB / 8GB | Processor Storage/RAM Features: Wi-Fi, Stereo Speakers | Price (INR): ₹32,999 | Price (USD): $399
+- Model: Velvera Pad 11" 256GB | Display Size: 11" IPS LCD | Processor Storage/RAM Features: Snapdragon 870 256GB / 8GB | Processor Storage/RAM Features: Wi-Fi, Stereo Speakers | Price (INR): ₹37,999 | Price (USD): $459
+- Model: Velvera Pad Pro 12.9" 256GB | Display Size: 12.9" OLED | Processor Storage/RAM Features: Snapdragon 8+ Gen 1 256GB / 12GB | Processor Storage/RAM Features: Wi-Fi + 5G, Quad Speakers | Price (INR): ₹54,999 | Price (USD): $659
+- Model: Velvera Pad Pro 12.9" 512GB | Display Size: 12.9" OLED | Processor Storage/RAM Features: Snapdragon 8+ Gen 1 512GB / 12GB | Processor Storage/RAM Features: Wi-Fi + 5G, Quad Speakers | Price (INR): ₹64,999 | Price (USD): $779
+- Model: Velvera Pad Pro 12.9" 1TB | Display Size: 12.9" OLED | Processor Storage/RAM Features: Snapdragon 8+ Gen 1 1TB / 16GB | Processor Storage/RAM Features: Wi-Fi + 5G, Quad Speakers | Price (INR): ₹79,999 | Price (USD): $959
+
+======================================================================
+QUESTION q0797: What is Velvera's primary mission?
+EXPECTED PASSAGES:
+  [P1] (file: velevra_company.md) To architect and manufacture mobile computing devices that seamlessly integrate precision engineering, minimalist design philosophy, and human-centered technology solutions, empowering users to achieve optimal productivity and connectivity without sacrificing personal privacy or environmental responsibility.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Velvera Technologies | Document: velevra_company | Section: Velvera COMPANY OVERVIEW > EXECUTIVE SUMMARY
+Velvera represents a paradigm shift in mobile technology, positioning itself as the premium alternative to mass-market smartphone manufacturers. Founded on the principle that technology should enhance human potential rather than exploit it, we deliver meticulously crafted mobile devices that prioritize user agency, privacy, and sustainable innovation. Our differentiated approach combines enterprise-grade security with consumerfriendly design, targeting discerning users who demand both performance and principles from their technology investments.
+--- [2] Company: Velvera Technologies | Document: warranty_and_service | Section: Warranty & Service
+Velvera is committed to delivering a worry-free ownership experience with transparent warranty coverage, nationwide service access, and AI-powered diagnostics. Whether you're in a metro city or a smaller town, support is always within reach.
+--- [3] Company: Velvera Technologies | Document: terms_and_conditions | Section: Important Notes & Terms > Privacy & Data Security
+Velvera is committed to safeguarding your digital rights, privacy, and data through a privacy-first design philosophy embedded in all our products and services.
+--- [4] Company: Velvera Technologies | Document: velevra_company | Section: Velvera COMPANY OVERVIEW > BRAND IDENTITY > BRAND POSITIONING
+Brand Experience: Every interaction with Velvera products and services reinforces our commitment to user empowerment, privacy protection, and sustainable innovation.
+--- [5] Company: Velvera Technologies | Document: environmental_policy | Section: Environmental Commitment
+At Velvera, sustainability is not an afterthought - it's part of our design philosophy. From ethical sourcing to green logistics, every step is optimized to minimize environmental impact without compromising performance or innovation.
+
+======================================================================
+QUESTION q0785: "What materials are used for the Velvera Rugged Case?"
+EXPECTED PASSAGES:
+  [P1] (file: accessories.md) #### Velvera Rugged Case
+- **Models Supported:** All Velvera Phones
+- **Material:** Dual-layer Shock-resistant TPU & Polycarbonate
+- **Features:** Textured grip, reinforced corners
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Velvera Technologies | Document: accessories | Section: Velvera Product Specification Catalog > Accessories & Add-ons > Protection & Cases > Velvera Rugged Case
+- Models Supported: All Velvera Phones
+- Material: Dual-layer Shock-resistant TPU & Polycarbonate
+- Features:
+  - 3m drop-tested
+  - Textured grip, anti-slip design
+  - Reinforced corners
+  - Screen & camera raised bezels
+  - Lanyard attachment point
+- Color Options: Black, Olive Green
+- Weight: 38g
+- Price: ₹2,299 / $28
+--- [2] Company: Velvera Technologies | Document: velvra_expanded_catalog | Section: Velvera Complete Product Catalog 2025 > Accessories & Add-ons > Protection & Cases
+- Product: Velvera Leather Case | Models Supported: All Phone Models | Material: Genuine Leather | Price (INR): ₹2,999 | Price (USD): $36
+- Product: Velvera Clear Case | Models Supported: All Phone Models | Material: Military-grade Plastic | Price (INR): ₹1,499 | Price (USD): $18
+- Product: Velvera Rugged Case | Models Supported: All Phone Models | Material: Shock-resistant TPU | Price (INR): ₹2,299 | Price (USD): $28
+- Product: Velvera Screen Protector | Models Supported: All Phone Models | Material: Sapphire Glass | Price (INR): ₹1,999 | Price (USD): $24
+--- [3] Company: Velvera Technologies | Document: accessories | Section: Velvera Product Specification Catalog > Accessories & Add-ons > Protection & Cases > Velvera Leather Case
+- Models Supported: All Velvera Phones
+- Material: Genuine full-grain leather with microfiber lining
+- Features:
+  - Precise cutouts for all ports and buttons
+  - Raised lips for camera and screen protection
+  - Anti-microbial treatment
+  - MagSafe compatible
+- Colors: Black, Saddle Brown, Midnight Blue
+- Weight: 28g
+- Price: ₹2,999 / $36
+--- [4] Company: Velvera Technologies | Document: accessories | Section: Velvera Product Specification Catalog > Accessories & Add-ons > Protection & Cases > Velvera Clear Case
+- Models Supported: All Velvera Phones
+- Material: Military-grade Polycarbonate (PC) and Thermoplastic Polyurethane (TPU)
+- Features:
+  - 2m drop protection (MIL-STD-810G certified)
+  - Anti-yellowing, UV resistant
+  - Slim profile design
+  - Precision tactile buttons
+- Transparency: 99%
+- Weight: 22g
+- Price: ₹1,499 / $18
+--- [5] Company: Velvera Technologies | Document: velvera_watch | Section: Velvera Watch Series — Product Specification Document > Detailed Specifications > 5. Build & Durability
+- Case Material: Aluminum (Standard, Deluxe), Titanium (Premium)
+- Water Resistance:
+  - Standard/Deluxe: 5 ATM (50m)
+  - Premium: 10 ATM (100m), Designed for Diving
+- Strap Options: Fluoroelastomer, Leather, Milanese Loop, Ocean Band
+- Weight:
+  - Standard 42mm: 38g
+  - Standard 46mm: 42g
+  - Deluxe 42mm: 40g
+  - Deluxe 46mm: 44g
+  - Premium 49mm: 56g
+
+======================================================================
+QUESTION q0794: What additional accessories are compatible with Velvera tablets?
+EXPECTED PASSAGES:
+  [P1] (file: tablet_catalog.md) Compatible with **Velvera Pencil** and **Velvera Keyboard** (sold separately)
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Velvera Technologies | Document: tablet_usage_guide | Section: Velvera Pad Series — Usage Guide > Getting Started > 1. Unboxing and Setup
+- Included in the Box: Velvera Pad, 33W/45W USB-C power adapter, USB-C cable, Quick Start Guide, SIM ejector tool (Pro models only)
+- Optional Accessories: Velvera Pencil, Velvera Keyboard
+--- [2] Company: Velvera Technologies | Document: accessories | Section: Velvera Product Specification Catalog > Accessories & Add-ons > Productivity Tools > Velvera Stand Pro
+- Compatibility: Velvera Phones & Tablets (up to 13")
+- Features:
+  - Adjustable viewing angles (15°-85°)
+  - Built-in Qi wireless charger (up to 15W)
+  - Cable organizer
+  - Aluminum base with silicone grip pads
+- Folded Dimensions: 150 x 110 x 22 mm
+- Weight: 380g
+- Price: ₹5,999 / $72
+--- [3] Company: Velvera Technologies | Document: accessories | Section: Velvera Product Specification Catalog > Accessories & Add-ons > Productivity Tools > Velvera Keyboard
+- Compatibility: Velvera Pad Series (all tablets)
+- Features:
+  - Full QWERTY layout, 1.4mm key travel
+  - Magnetic pogo-pin connector
+  - Multi-level backlighting (3-step adjustable)
+  - Integrated touchpad with multi-gesture support
+  - Durable spill-resistant surface
+- Dimensions: 255 x 185 x 6 mm
+- Weight: 350g
+- Price: ₹12,999 / $157
+--- [4] Company: Velvera Technologies | Document: velvra_expanded_catalog | Section: Velvera Complete Product Catalog 2025 > Accessories & Add-ons > Productivity Tools
+- Product: Velvera Pencil | Compatibility: Velvera Pad Series | Features: Pressure Sensitive, Tilt | Price (INR): ₹8,999 | Price (USD): $109
+- Product: Velvera Keyboard | Compatibility: Velvera Pad Series | Features: Backlit, Magnetic | Price (INR): ₹12,999 | Price (USD): $157
+- Product: Velvera Stand Pro | Compatibility: Phones + Tablets | Features: Adjustable, Wireless Charging | Price (INR): ₹5,999 | Price (USD): $72
+--- [5] Company: Velvera Technologies | Document: accessories | Section: Velvera Product Specification Catalog > Accessories & Add-ons > Productivity Tools > Velvera Pencil
+- Compatibility: Velvera Pad Series (all tablets)
+- Features:
+  - 4096 levels of pressure sensitivity
+  - Tilt and palm rejection support
+  - Wireless charging via Velvera Pad magnetic dock
+  - One-tap tool switching
+- Battery Life: Up to 12 hours (1-hour full charge)
+- Tip: Replaceable, spare tip included
+- Weight: 13g
+- Material: Aluminum Alloy
+- Price: ₹8,999 / $109
+
+======================================================================
+QUESTION q0773: What health features does the Velvera Watch offer?
+EXPECTED PASSAGES:
+  [P1] (file: watch_usage_guide.md) Monitoring Health
+- Heart Rate: Continuous monitoring with reminders on abnormal readings.
+- Sleep Tracking: Auto-detects sleep stages (Deep, Light, REM); view summaries in the Velvera Health App.
+- Step Counter: Tracks steps, calories, and distance daily.
+- ECG (Deluxe & Premium): Open ECG app, rest your finger on the side sensor for 30 seconds to record.
+- Blood Oxygen (SpO₂): Tap SpO₂ icon, keep wrist steady; results appear in 15 seconds.
+- Stress Detection (Deluxe & Premium): Review stress index and receive guided breathing exercises.
+- Skin Temperature (Premium 49mm): Measured periodically while worn; alerts for abnormal variations.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Velvera Technologies | Document: watch_usage_guide | Section: Velvera Watch Series — Usage Guide > Health and Fitness Features > Monitoring Health
+- Heart Rate: Continuous monitoring with reminders on abnormal readings.
+- Sleep Tracking: Auto-detects sleep stages (Deep, Light, REM); view summaries in the Velvera Health App.
+- Step Counter: Tracks steps, calories, and distance daily.
+- ECG (Deluxe & Premium): Open ECG app, rest your finger on the side sensor for 30 seconds to record.
+- Blood Oxygen (SpO₹): Tap SpO₹ icon, keep wrist steady; results appear in 15 seconds.
+- Stress Detection (Deluxe & Premium): Review stress index and receive guided breathing exercises.
+- Skin Temperature (Premium 49mm): Measured periodically while worn; alerts for abnormal variations.
+--- [2] Company: Velvera Technologies | Document: velvera_watch | Section: Velvera Watch Series — Product Specification Document > Available Models
+- Model: Velvera Watch Standard 42mm | Display Type: 1.7" AMOLED | Health Features: Heart Rate, Sleep, Steps | Battery Life: 5 days | Connectivity: Bluetooth | Price (INR): ₹19,999 | Price (USD): $239
+- Model: Velvera Watch Standard 46mm | Display Type: 1.9" AMOLED | Health Features: Heart Rate, Sleep, Steps | Battery Life: 6 days | Connectivity: Bluetooth | Price (INR): ₹22,999 | Price (USD): $279
+- Model: Velvera Watch Deluxe 42mm | Display Type: 1.7" LTPO AMOLED | Health Features: ECG, SpO₹, Stress, GPS | Battery Life: 7 days | Connectivity: LTE + Blue- tooth | Price (INR): ₹32,999 | Price (USD): $399
+- Model: Velvera Watch Deluxe 46mm | Display Type: 1.9" LTPO AMOLED | Health Features: ECG, SpO₹, Stress, GPS | Battery Life: 8 days | Connectivity: LTE + Blue- tooth | Price (INR): ₹36,999 | Price (USD): $449
+- Model: Velvera Watch Premium 49mm | Display Type: 2.1" Sapphire AMOLED | Health Features: All Pro features + Diving mode | Battery Life: 10 days | Connectivity: Satellite + LTE | Price (INR): ₹54,999 | Price (USD): $659
+--- [3] Company: Velvera Technologies | Document: velvra_expanded_catalog | Section: Velvera Complete Product Catalog 2025 > Wearables — Velvera Watch Series
+- Model: Velvera Watch Standard 42mm | Display: 1.7" AMOLED Heart Sleep, | Health Features: Rate, Steps | Battery Life: 5 days | Connectivity Price (INR): Bluetooth₹19,999 | Price (USD): $239
+- Model: Velvera Watch Standard 46mm | Display: 1.9" AMOLED | Health Features: Heart Rate, Sleep, Steps | Battery Life: 6 days | Connectivity Price (INR): Bluetooth₹22,999 | Price (USD): $279
+- Model: Velvera Watch Deluxe 42mm | Display: 1.7" LTPO AMOLED | Health Features: ECG, SpO2, Stress, GPS | Battery Life: 7 days | Connectivity Price (INR): LTE + Blue- tooth ₹32,999 | Price (USD): $399
+- Model: Velvera Watch Deluxe 46mm | Display: 1.9" LTPO AMOLED | Health Features: ECG, SpO2, Stress, GPS | Battery Life: 8 days | Connectivity Price (INR): LTE + Blue- tooth ₹36,999 | Price (USD): $449
+- Model: Velvera Watch Premium 49mm | Display: 2.1" Sap- phire AMOLED | Health Features: All Pro features + Diving mode | Battery Life: 10 days | Connectivity Price (INR): Satellite + LTE ₹54,999 | Price (USD): $659
+--- [4] Company: Velvera Technologies | Document: velvera_watch | Section: Velvera Watch Series — Product Specification Document > Overview
+The Velvera Watch Series represents the next generation of smart wearables, combining advanced health monitoring features, premium materials, and seamless connectivity. Designed for both everyday users and fitness enthusiasts, Velvera Watches ensure you stay connected and empowered throughout your day.
+--- [5] Company: Velvera Technologies | Document: special_editions | Section: Special Edition & Anniversary Edition Models > Velvera Special & Collector Watch Editions
+- Model: Velvera Watch Deluxe 46mm Heritage | Edition Name: Heritage Edition | Display: 1.9" LTPO AMOLED | Health Features: ECG, SpO2, Stress, GPS | Unique Features: Classic brown leather band, Blue domed crown, Numbered caseback, Heritage interface | Price (INR) Price (USD): ₹44,999$545
+- Model: Velvera Watch Premium 49mm Mariner | Edition Name: Mariner Anniver- sary Edition | Display: 2.1" Sap- phire AMOLED | Health Features: All Pro features + Diving mode | Unique Features: Deep Blue ceramic, Brass bezel, Engraved anniversary logo, Exclusive tide faces | Price (INR) Price (USD): ₹69,999$849
+
+======================================================================
+QUESTION q0783: "Is the Velvera Leather Case MagSafe compatible?"
+EXPECTED PASSAGES:
+  [P1] (file: accessories.md) #### Velvera Leather Case
+- **Models Supported:** All Velvera Phones
+- **Features:** MagSafe compatible, precise cutouts, anti-microbial treatment
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Velvera Technologies | Document: accessories | Section: Velvera Product Specification Catalog > Accessories & Add-ons > Protection & Cases > Velvera Leather Case
+- Models Supported: All Velvera Phones
+- Material: Genuine full-grain leather with microfiber lining
+- Features:
+  - Precise cutouts for all ports and buttons
+  - Raised lips for camera and screen protection
+  - Anti-microbial treatment
+  - MagSafe compatible
+- Colors: Black, Saddle Brown, Midnight Blue
+- Weight: 28g
+- Price: ₹2,999 / $36
+--- [2] Company: Velvera Technologies | Document: accessories | Section: Velvera Product Specification Catalog > Accessories & Add-ons > Charging Solutions > Velvera SuperSafe Battery
+- Compatibility: Velvera One Series (Phones)
+- Features:
+  - 5000mAh high-density lithium-polymer battery
+  - Magnetic mounting with MagSafe-alignment
+  - Pass-through charging
+  - LED power indicators
+  - Multi-protection (OVP, OCP, OTP, SCP)
+- Input/Output: USB-C 18W (PD), Wireless 15W Max
+- Dimensions: 110 x 68 x 12 mm
+- Material: Anodized Aluminum + ABS
+- Price: ₹4,999 / $59
+--- [3] Company: Velvera Technologies | Document: usage_guide_chargers | Section: Velvera Charging Solutions — Usage Guide > Velvera SuperSafe Battery
+- Intended Use: Portable charging for Velvera phones with MagSafe alignment and pass-through charging.
+- Setup Overview: Snap battery firmly to phone rear; MagSafe aligns automatically. Press power button to begin wireless charging or connect USB-C for wired charging.
+- Safety Instructions: Do not expose to extreme temperatures. Avoid contact with water. Use monitored charging stations when traveling.
+- Common Issues & Solutions:
+  - No wireless charging: Realign to MagSafe area and ensure battery is charged.
+  - Won't turn on: Recharge via USB-C for at least 30 minutes.
+- Maintenance & Care: Store at 50% charge if unused long-term. Wipe with microfiber cloth.
+- FAQ:
+  - Q: Can I see the remaining battery? A: Yes, check the LED indicators on the side.
+  - Q: Will it charge other phones? A: Yes, if they support Qi. MagSafe alignment is exclusive to Velvera One Series.
+--- [4] Company: Velvera Technologies | Document: velvra_expanded_catalog | Section: Velvera Complete Product Catalog 2025 > Accessories & Add-ons > Protection & Cases
+- Product: Velvera Leather Case | Models Supported: All Phone Models | Material: Genuine Leather | Price (INR): ₹2,999 | Price (USD): $36
+- Product: Velvera Clear Case | Models Supported: All Phone Models | Material: Military-grade Plastic | Price (INR): ₹1,499 | Price (USD): $18
+- Product: Velvera Rugged Case | Models Supported: All Phone Models | Material: Shock-resistant TPU | Price (INR): ₹2,299 | Price (USD): $28
+- Product: Velvera Screen Protector | Models Supported: All Phone Models | Material: Sapphire Glass | Price (INR): ₹1,999 | Price (USD): $24
+--- [5] Company: Velvera Technologies | Document: special_editions | Section: Special Edition & Anniversary Edition Models > Exclusive Bundles & Accessories
+- Bundle Name: Velvera One Collector Set | Included Products: Velvera One Ultra Astral Edition + Leather Case + 65W GaN Charger + Certificate | Unique Items: Numbered display stand, Com- memorative book | Price (INR): ₹1,24,999$1,509 | Price (USD): 
+- Bundle Name: Velvera Anniversary Experience Box | Included Products: Velvera One Pro Anniversary Edition + Buds Sakura + Watch Heritage | Unique Items: Custom gift wrap, Thank you letter signed by CEO | Price (INR): ₹1,39,999$1,689 | Price (USD): 
+
+======================================================================
+QUESTION q0762: How do I book a service for my device?
+EXPECTED PASSAGES:
+  [P1] (file: servicing_details.md) Service booking can be initiated through the Velvera App, website, or by contacting the nearest service center.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Velvera Technologies | Document: servicing_details | Section: Servicing Details
+Service Process Overview: - Service booking: Initiate via Velvera App, website, or by contacting the nearest service center. - Diagnosis: Certified engineers assess reported issues, typically within 24 hours of product receipt. - Quote & Approval: Estimate shared for any non-warranty services or accidental damage; repairs begin post-approval. - Status Tracking: Transparent updates through app, SMS, and email notifications. - Delivery & Feedback: Products can be collected in person or delivered to the customer's address upon request.
+--- [2] Company: Velvera Technologies | Document: corporate_booking | Section: Corporate Booking Plan — Customizability Documentation > Standard Plan Inclusions
+- Feature: Bulk Device Booking Dedicated Account Manager Custom Device Configuration Flexible Delivery Scheduling Priority Support & SLAs Device Lifecycle Management Enterprise Dashboard Access Flexible Payment Options E-waste & Upgrade Programs | Description: Order smartphones, tablets, wearables, and accessories in customizable bundles Single point-of-contact for all business queries and escalation Pre-load corporate apps, Wi-Fi credentials, device policies, and asset tags before dispatch Staggered or consolidated shipments according to business milestones or regional rollouts Priority resolution timelines, 24/7 remote tech support, and site visit scheduling on request Advance-replacement service, warranty & accidental damage upgrade options Real-time tracking of order progress, device inventory, and service tickets Credit terms up to 60 days, staged payments, and consolidated invoicing Reverse logistics for retired devices, discounted upgrade paths for existing fleet
+--- [3] Company: Velvera Technologies | Document: corporate_booking | Section: Corporate Booking Plan — Customizability Documentation > Booking Process — Stepwise Overview
+- Step: 1. Requirement Gathering 2. Proposal & Quotation 3. Booking Confirmation 4. Customization & Preparation 5. Dispatch & Tracking 6. Delivery & Handover 7. Post-Delivery Support | Process Details: Account Manager conducts needs analysis (device types, color, configuration, quantities, rollout schedule) Tailored quote including all selected models, accessories, configuration, and delivery terms Commercial agreement signed; advance payment or PO submitted as per agreement Devices configured as per specifications; asset tagging and packaging prepared Devices shipped per agreed schedule; tracking details shared via dashboard Delivery with handover documentation, asset register, and support contact sheet 24/7 support, training (if elected), lifecycle management, and reporting
+--- [4] Company: Velvera Technologies | Document: servicing_details | Section: Servicing Details
+- Service Center Location: Bengaluru - Kora- mangala | Coverage Area: Karnataka080- | Contact Num- ber: 4633- 1278 | Service Types: Smartphones, Tablets, Audio 3-5 | Average Turnaround Time: busi- ness | Walk- in Avail- ability: Yes | Home Pickup Sup- port: Yes | Language Sup- port: English, Kan- nada
+- Service Center Location: Mumbai - | Coverage Area: Maharashtra 022- 4947- | Contact Num- ber: Maharashtra 022- 4947- | Service Types: days Smartphones, Acces- 2-4 busi- | Average Turnaround Time: days Smartphones, Acces- 2-4 busi- | Walk- in Avail- ability: Yes | Home Pickup Sup- port: Yes | Language Sup- port: English, Marathi
+- Service Center Location: Andheri East Delhi - Karol Bagh | Coverage Area: NCR, Haryana, UP | Contact Num- ber: 2302 011- 2391- 8830 | Service Types: sories All Cate- gories | Average Turnaround Time: ness days 3-7 busi- ness days | Walk- in Avail- ability: Yes | Home Pickup Sup- port: Yes | Language Sup- port: English, Hindi
+- Service Center Location: Hyderabad - Banjara Telangana, 040- | Coverage Area: Andhra | Contact Num- ber: 3571- 9940 | Service Types: Smartwatches, Tablets 2-3 | Average Turnaround Time: busi- ness | Walk- in Avail- ability: Yes | Home Pickup Sup- port: Yes | Language Sup- port: English, Tel- ugu
+- Service Center Location: Hills Chennai - | Coverage Area: Tamil Nadu | Contact Num- ber: 044- 4017- | Service Types: days Smartphones, Audio 3-5 busi- | Average Turnaround Time: days Smartphones, Audio 3-5 busi- | Walk- in Avail- ability: Yes | Home Pickup Sup- port: Yes | Language Sup- port: English, Tamil
+- Service Center Location: T.Nagar Kolkata | Coverage Area: West | Contact Num- ber: 7725 033- | Service Types: ness days | Average Turnaround Time: ness days | Walk- in Avail- ability:  | Home Pickup Sup- port:  | Language Sup- port: English, Ben- gali
+- Service Center Location: - Salt Lake | Coverage Area: Bengal, Odisha | Contact Num- ber: 6814- 7699 | Service Types: All Cate- gories | Average Turnaround Time: 3-6 busi- ness days | Walk- in Avail- ability: Yes | Home Pickup Sup- port: Yes | Language Sup- port: 
+- Service Center Location: Pune - Shivaji- nagar | Coverage Area: Maharashtra 020- 6170- 4433 | Contact Num- ber: Maharashtra 020- 6170- 4433 | Service Types: Smartwatches, Tablets 2-4 busi- ness | Average Turnaround Time: Smartwatches, Tablets 2-4 busi- ness | Walk- in Avail- ability: Yes | Home Pickup Sup- port: Yes | Language Sup- port: English, Marathi
+- Service Center Location: Jaipur - C- Scheme | Coverage Area: Rajasthan0141- | Contact Num- ber: 7156- 950 | Service Types: days Smartphones, 3-5 | Average Turnaround Time: days Smartphones, 3-5 | Walk- in Avail- ability: Yes | Home Pickup Sup- port: Yes | Language Sup- port: English, Hindi
+- Service Center Location: Ahmedabad Gujarat | Coverage Area: Ahmedabad Gujarat | Contact Num- ber: 079- | Service Types: Audio busi- ness days | Average Turnaround Time: Audio busi- ness days | Walk- in Avail- ability:  | Home Pickup Sup- port: Yes | Language Sup- port: English, Gu-
+- Service Center Location: - Navrang- pura | Coverage Area: - Navrang- pura | Contact Num- ber: 4891- 8452 | Service Types: Tablets, Audio, Acces- sories | Average Turnaround Time: 2-4 busi- ness days | Walk- in Avail- ability: Yes | Home Pickup Sup- port:  | Language Sup- port: jarati
+--- [5] Company: Velvera Technologies | Document: warranty_and_service | Section: Warranty & Service > Claim Process
+1. Register Complaint: Via app, website, or customer care
+2. Schedule Appointment: Choose in-store or doorstep service
+3. Real-Time Updates: Track repair via SMS, app, or email
+4. Post-Service Summary: Repair report + care status updated in account
+
+======================================================================
+QUESTION q0800: “Can Velvera devices be purchased online?”
+EXPECTED PASSAGES:
+  [P1] (file: purchasing.md) Velvera devices are accessible through a wide network of online and offline channels. Purchase directly from Velvera.com and enjoy exclusive online-only deals, custom configurations, and early access to new releases.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Velvera Technologies | Document: purchasing | Section: Availability & Purchase Options
+Velvera devices are accessible through a wide network of online and offline channels, supported by a variety of financing, exchange, and promotional programs to suit every kind of buyer - from individual consumers to corporate clients.
+--- [2] Company: Velvera Technologies | Document: purchasing | Section: Availability & Purchase Options > Where to Buy
+· Official Website: Purchase directly from Velvera.com and enjoy exclusive online-only deals, custom configurations, and early access to new releases.
+--- [3] Company: Velvera Technologies | Document: velvera_plus | Section: Velvera Plus — Extended Protection & Accidental Damage Plan > Eligibility & Enrollment
+- Eligible Devices: All new Velvera smartphones, tablets, watches, and audio products purchased from authorized sales channels.
+- Enrollment Window: Within 120 days of original purchase date.
+- Plan Transfer: Coverage transfers automatically if device ownership changes via Velvera's official transfer portal.
+- Coverage Start: Begins on the date of original device purchase.
+- Proof of Purchase: Required at time of service request.
+--- [4] Company: Velvera Technologies | Document: special_editions | Section: Special Edition & Anniversary Edition Models > Exclusive Bundles & Accessories > Key Details
+- Special & Anniversary Editions are produced in limited runs, individually numbered, and authenticated with certificates of origin.
+- All special models feature edition-exclusive themes, wallpapers, and packaging.
+- Premium after-sales support included for Special Edition holders.
+- Availability: Select online channels and flagship Velvera retail lounges.
+--- [5] Company: Velvera Technologies | Document: purchasing | Section: Availability & Purchase Options > 📞 Purchase Assistance
+Need help choosing the right Velvera device?
+- Live Chat: 9 AM - 10 PM IST on Velvera.com
+- Phone Support: 1800-123-VELVERA (toll-free)
+- WhatsApp: Message us at +91 91234 56789
+
+======================================================================
+QUESTION q0790: Does the Velvera Start Series support the AI Assistant feature?
+EXPECTED PASSAGES:
+  [P1] (file: software_upgrade_policy.md) | Feature | One Series | Edge Series | Nexus Series | Core Series | Start Series |
+|----------------------------|------------|-------------|--------------|-------------|--------------|
+| **AI Assistant** | Advanced | Standard | Premium | Basic | No |
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Velvera Technologies | Document: software_upgrade_policy | Section: Software & Updates > VelveraOS Features by Series
+- Feature: VelveraOS | One Series: 6.0 | Edge Series: 6.0 | Nexus Series: 6.0 AI | Core Series: 6.0 Lite | Start Series: 6.0 Go
+- Feature: Version AI Assistant Gaming Mode Desktop Mode | One Series: Advanced Pro ₹ | Edge Series: Standard Standard ₹ | Nexus Series: Premium Pro ₹ | Core Series: Basic Basic ₹ | Start Series: No No ₹
+- Feature: Multi-Window Multitask Privacy | One Series: Advanced ₹ | Edge Series: Standard ₹ | Nexus Series: Advanced ₹ | Core Series: Basic ₹ | Start Series: No ₹
+- Feature: Dashboard Live Translate | One Series: Yes | Edge Series: Yes | Nexus Series: Yes (AI- enhanced) | Core Series: No | Start Series: No
+- Feature: Velvera Studio (AI Suite) | One Series: Included | Edge Series: Optional | Nexus Series: Pre- installed | Core Series: Not Sup- ported | Start Series: Not Sup- ported
+--- [2] Company: Velvera Technologies | Document: velvera_one | Section: Velvera One — Product Specifications > Software & Updates
+- Operating System: VelveraOS 2.0 (based on Android 14)
+- OS Updates: 4 years (guaranteed)
+- Security Updates: 5 years (guaranteed)
+- AI Features:
+  - Offline AI Assistant
+  - AI Summarization
+  - Smart Camera Suggestions
+  - On-device Translation
+--- [3] Company: Velvera Technologies | Document: velvera_one_pro | Section: Velvera One Pro — Product Specifications > Software & Updates
+- Operating System: VelveraOS 2.0 (based on Android 14)
+- OS Updates: 4 years (guaranteed)
+- Security Updates: 5 years (guaranteed)
+- AI Features:
+  - Offline AI Assistant
+  - Real-time Transcription
+  - Smart Document Scanning
+  - AI Photo Enhancement
+  - Multilingual Translation
+--- [4] Company: Velvera Technologies | Document: velvera_nexus | Section: Velvera Nexus 1 Series — Specifications
+The Velvera Nexus 1 Series is built for creators, developers, and productivityfirst users. Featuring AI-first architecture powered by Velvera NeuralCore, this series delivers real-time offline intelligence, immersive visuals, and Velvera Studio - a complete AI productivity suite - preinstalled on every device.
+--- [5] Company: Velvera Technologies | Document: software_upgrade_policy | Section: Software & Updates
+Velvera smartphones run on VelveraOS, a secure, AI-enhanced, and privacyrespecting operating system optimized for performance and longevity. Software support and feature availability vary by series to best match user needs - whether you're a power user, gamer, student, or first-time smartphone owner.
+
+======================================================================
+QUESTION q0789: How can a developer gain early access to future VelveraOS versions?
+EXPECTED PASSAGES:
+  [P1] (file: software_upgrade_policy.md) - **For Developers & Early Adopters**: Nexus series gets **Beta Access** to future VelveraOS versions through the **Velvera Labs Program**.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Velvera Technologies | Document: software_upgrade_policy | Section: Software & Updates > Upgrade Recommendations
+- For Power Users: Stick with One or Nexus series to enjoy full feature continuity through OS 7, 8, and beyond.
+- For Budget Users: Core and Start Series still get essential security updates and performance enhancements for peace of mind.
+- For Developers & Early Adopters: Nexus series gets Beta Access to future VelveraOS versions through the Velvera Labs Program.
+--- [2] Company: Velvera Technologies | Document: purchasing | Section: Availability & Purchase Options > Where to Buy
+· Official Website: Purchase directly from Velvera.com and enjoy exclusive online-only deals, custom configurations, and early access to new releases.
+--- [3] Company: Velvera Technologies | Document: software_upgrade_policy | Section: Software & Updates > VelveraOS Features by Series
+- Feature: VelveraOS | One Series: 6.0 | Edge Series: 6.0 | Nexus Series: 6.0 AI | Core Series: 6.0 Lite | Start Series: 6.0 Go
+- Feature: Version AI Assistant Gaming Mode Desktop Mode | One Series: Advanced Pro ₹ | Edge Series: Standard Standard ₹ | Nexus Series: Premium Pro ₹ | Core Series: Basic Basic ₹ | Start Series: No No ₹
+- Feature: Multi-Window Multitask Privacy | One Series: Advanced ₹ | Edge Series: Standard ₹ | Nexus Series: Advanced ₹ | Core Series: Basic ₹ | Start Series: No ₹
+- Feature: Dashboard Live Translate | One Series: Yes | Edge Series: Yes | Nexus Series: Yes (AI- enhanced) | Core Series: No | Start Series: No
+- Feature: Velvera Studio (AI Suite) | One Series: Included | Edge Series: Optional | Nexus Series: Pre- installed | Core Series: Not Sup- ported | Start Series: Not Sup- ported
+--- [4] Company: Velvera Technologies | Document: software_upgrade_policy | Section: Software & Updates
+Velvera smartphones run on VelveraOS, a secure, AI-enhanced, and privacyrespecting operating system optimized for performance and longevity. Software support and feature availability vary by series to best match user needs - whether you're a power user, gamer, student, or first-time smartphone owner.
+--- [5] Company: Velvera Technologies | Document: terms_and_conditions | Section: Important Notes & Terms > Privacy & Data Security > Security Highlights
+- Hardware-Level Encryption: All Velvera devices include secure enclaves and tamper-proof encryption modules.
+- Local Data Processing: AI features like voice processing, photo indexing, and suggestions are executed on-device by default, reducing unnecessary data transmission to cloud servers.
+- Privacy Controls:
+  - VelveraOS provides a granular privacy dashboard to control app permissions, background activity, and data access logs.
+  - Mic/Camera indicators and hardware kill-switch options (Nexus series) enhance user control.
+
+======================================================================
+QUESTION q0795: How is Velvera different from mass-market smartphone manufacturers?
+EXPECTED PASSAGES:
+  [P1] (file: velevra_company.md) Velvera represents a paradigm shift in mobile technology, positioning itself as the premium alternative to mass-market smartphone manufacturers. Founded on the principle that technology should enhance human potential rather than exploit it, we deliver meticulously crafted mobile devices that prioritize user agency, privacy, and sustainable innovation.
+  [P2] (file: velevra_company.md) Our differentiated approach combines enterprise-grade security with consumer-friendly design, targeting discerning users who demand both performance and principles from their technology investments.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Velvera Technologies | Document: velevra_company | Section: Velvera COMPANY OVERVIEW > EXECUTIVE SUMMARY
+Velvera represents a paradigm shift in mobile technology, positioning itself as the premium alternative to mass-market smartphone manufacturers. Founded on the principle that technology should enhance human potential rather than exploit it, we deliver meticulously crafted mobile devices that prioritize user agency, privacy, and sustainable innovation. Our differentiated approach combines enterprise-grade security with consumerfriendly design, targeting discerning users who demand both performance and principles from their technology investments.
+--- [2] Company: Velvera Technologies | Document: velevra_company | Section: Velvera COMPANY OVERVIEW > CORE VALUES FRAMEWORK > COMPETITIVE DIFFERENTIATION
+Transparency sets Velvera apart through full disclosure of supply chain practices, manufacturing processes, and data handling policies. While industry standards maintain opacity around these practices, our commitment to transparency builds trust and enables informed purchasing decisions.
+--- [3] Company: Velvera Technologies | Document: software_upgrade_policy | Section: Software & Updates
+Velvera smartphones run on VelveraOS, a secure, AI-enhanced, and privacyrespecting operating system optimized for performance and longevity. Software support and feature availability vary by series to best match user needs - whether you're a power user, gamer, student, or first-time smartphone owner.
+--- [4] Company: Velvera Technologies | Document: velevra_company | Section: Velvera COMPANY OVERVIEW > CORE VALUES FRAMEWORK
+PRODUCT PHILOSOPHY USER-CENTRIC DESIGN METHODOLOGY
+Velvera products are developed through extensive user research and iterative design processes that prioritize real-world usage patterns over feature proliferation. Our design philosophy emphasizes three core principles that guide every product decision.
+--- [5] Company: Velvera Technologies | Document: velvera_one_ultra | Section: Velvera One Ultra — Product Specifications > Overview
+The Velvera One Ultra represents the pinnacle of Velvera's smartphone innovation. With cutting-edge LTPO display technology, elite-level cameras with periscope zoom, and a rugged yet refined design, it is purpose-built for creators, professionals, and enthusiasts who demand the very best.
+
+======================================================================
+QUESTION q0796: Can you describe Velvera's core values?
+EXPECTED PASSAGES:
+  [P1] (file: velevra_company.md) | Core Value | Philosophy | Key Implementation Areas |
+|------------|------------|--------------------------|
+| **SIMPLICITY** | Complexity is the enemy of usability. Every interface element, software feature, and hardware component must serve a clear purpose in enhancing user experience. | Zero bloatware, clean Android experience, intuitive navigation, streamlined settings |
+| **PERFORMANCE** | Hardware and software must function as a unified system, optimized for sustained performance across all use cases. | Custom silicon partnerships, thermal management, optimized memory architecture, graphics processing |
+| **PRIVACY FIRST** | User data sovereignty is non-negotiable. Privacy protection must be embedded at the hardware level, not added as an afterthought. | Dedicated security chip, local AI processing, granular permissions, no advertising partnerships |
+| **LONGEVITY** | Devices should remain functional, secure, and relevant for extended periods, reducing electronic waste and maximizing user investment value. | Five-year software support, modular hardware design, battery optimization, comprehensive repair support |
+| **SUSTAINABILITY** | Environmental responsibility must be integrated into every aspect of product development, manufacturing, and distribution. | Conflict-free sourcing, recyclable packaging, carbon-neutral logistics, take-back programs |
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Velvera Technologies | Document: velevra_company | Section: Velvera COMPANY OVERVIEW > BRAND IDENTITY > BRAND POSITIONING
+Brand Values Integration: All brand touchpoints must demonstrate our core values of simplicity, performance, privacy, longevity, and sustainability. This consistency across all user interactions builds trust and reinforces our market positioning as the ethical alternative in mobile technology.
+--- [2] Company: Velvera Technologies | Document: velevra_company | Section: Velvera COMPANY OVERVIEW > CORE VALUES FRAMEWORK > COMPETITIVE DIFFERENTIATION
+Transparency sets Velvera apart through full disclosure of supply chain practices, manufacturing processes, and data handling policies. While industry standards maintain opacity around these practices, our commitment to transparency builds trust and enables informed purchasing decisions.
+--- [3] Company: Velvera Technologies | Document: velevra_company | Section: Velvera COMPANY OVERVIEW > CORE VALUES FRAMEWORK
+PRODUCT PHILOSOPHY USER-CENTRIC DESIGN METHODOLOGY
+Velvera products are developed through extensive user research and iterative design processes that prioritize real-world usage patterns over feature proliferation. Our design philosophy emphasizes three core principles that guide every product decision.
+--- [4] Company: Velvera Technologies | Document: velevra_company | Section: Velvera COMPANY OVERVIEW > CORE VALUES FRAMEWORK > TECHNICAL ARCHITECTURE PRINCIPLES
+MARKET POSITIONING TARGET DEMOGRAPHICS
+Our Primary Segment consists of privacy-conscious professionals and technology enthusiasts who prioritize security, performance, and ethical manufacturing practices over brand status or aggressive pricing. This demographic represents approximately 12% of the premium smartphone market and demonstrates high brand loyalty when their values align with product offerings.
+--- [5] Company: Velvera Technologies | Document: velvera_core | Section: Velvera Core — Product Specifications
+The Velvera Core series combines robust durability, a streamlined OS, and accessible pricing to deliver a flagship-grade experience for everyone. Below you'll find a comprehensive specification breakdown for all models in the Velvera Core lineup.
+
+======================================================================
+QUESTION q0786: "Why might someone choose the Velvera Clear Case over other cases?"
+EXPECTED PASSAGES:
+  [P1] (file: accessories.md) #### Velvera Clear Case
+- **Features:** Military-grade Polycarbonate, 2m drop protection, anti-yellowing
+- **Design:** Slim profile, precision tactile buttons
+- **Price:** ₹1,499 / $18
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Velvera Technologies | Document: accessories | Section: Velvera Product Specification Catalog > Accessories & Add-ons > Protection & Cases > Velvera Clear Case
+- Models Supported: All Velvera Phones
+- Material: Military-grade Polycarbonate (PC) and Thermoplastic Polyurethane (TPU)
+- Features:
+  - 2m drop protection (MIL-STD-810G certified)
+  - Anti-yellowing, UV resistant
+  - Slim profile design
+  - Precision tactile buttons
+- Transparency: 99%
+- Weight: 22g
+- Price: ₹1,499 / $18
+--- [2] Company: Velvera Technologies | Document: velvra_expanded_catalog | Section: Velvera Complete Product Catalog 2025 > Accessories & Add-ons > Protection & Cases
+- Product: Velvera Leather Case | Models Supported: All Phone Models | Material: Genuine Leather | Price (INR): ₹2,999 | Price (USD): $36
+- Product: Velvera Clear Case | Models Supported: All Phone Models | Material: Military-grade Plastic | Price (INR): ₹1,499 | Price (USD): $18
+- Product: Velvera Rugged Case | Models Supported: All Phone Models | Material: Shock-resistant TPU | Price (INR): ₹2,299 | Price (USD): $28
+- Product: Velvera Screen Protector | Models Supported: All Phone Models | Material: Sapphire Glass | Price (INR): ₹1,999 | Price (USD): $24
+--- [3] Company: Velvera Technologies | Document: accessories | Section: Velvera Product Specification Catalog > Accessories & Add-ons > Protection & Cases > Velvera Leather Case
+- Models Supported: All Velvera Phones
+- Material: Genuine full-grain leather with microfiber lining
+- Features:
+  - Precise cutouts for all ports and buttons
+  - Raised lips for camera and screen protection
+  - Anti-microbial treatment
+  - MagSafe compatible
+- Colors: Black, Saddle Brown, Midnight Blue
+- Weight: 28g
+- Price: ₹2,999 / $36
+--- [4] Company: Velvera Technologies | Document: special_editions | Section: Special Edition & Anniversary Edition Models > Velvera Special & Anniversary Edition Smartphones
+- Model: Velvera One Ultra 1TB Astral Edition | Edition Name: Astral Special Edition (2025) | Display: 6.9" LTPO 2.0, 144Hz | Storage/RAM Unique Features: 1TB / 16GB | Storage/RAM Unique Features: Blue titanium frame, Meteorite Black back, Engraved serial, Custom theme, Numbered units | Price (INR) Price (USD): ₹1,09,999 $1,319
+- Model: Velvera One Pro 512GB Aurora Gold | Edition Name: 10th An- niversary Collector's Edition | Display: 6.7" AMOLED HDR10+ | Storage/RAM Unique Features: 512GB / 12GB | Storage/RAM Unique Features: Aurora Gold finish, Commemorative box, Signed certificate, Anniversary UI accents | Price (INR) Price (USD): ₹87,999$1,059
+- Model: Velvera Edge Pro 256GB Alpine White | Edition Name: Alpine Limited Edition | Display: 6.1" OLED | Storage/RAM Unique Features: 256GB / 12GB | Storage/RAM Unique Features: Matte Alpine White, Frosted alloy sides, Exclusive wallpapers, Etched edition number | Price (INR) Price (USD): ₹63,999$769
+- Model: Velvera Nexus 1 Pro 1TB Iridescent | Edition Name: Aurora Prism Special Edition | Display: 6.8" HDR10+ LTPO | Storage/RAM Unique Features: 1TB / 16GB | Storage/RAM Unique Features: Iridescent glass back, AI-tuned sound pack, Aurora UI package, Limited to 600 units | Price (INR) Price (USD): ₹99,999$1,199
+- Model: Velvera Core Max 256GB Forest Green | Edition Name: Eco+ Plant-a- Tree Edition | Display: 6.7" FHD+ | Storage/RAM Unique Features: 256GB / 6GB | Storage/RAM Unique Features: Forest Green textured finish, Biodegradable case included, Tree planted per unit | Price (INR) Price (USD): ₹34,999$429
+--- [5] Company: Velvera Technologies | Document: velvera_plus | Section: Velvera Plus — Extended Protection & Accidental Damage Plan > Plan Pricing by Product Category
+- Device Type: Flagship & Pro Phones | Coverage Duration: 2 Years | Price (INR): ₹7,999 | Price (USD): $95 | Key Notes: Includes accident protection, battery
+- Device Type: Flagship & Pro Phones | Coverage Duration: 3 Years | Price (INR): ₹11,999 | Price (USD): $145 | Key Notes: 
+- Device Type: Compact Series Phones | Coverage Duration: 2 Years | Price (INR): ₹6,499 | Price (USD): $78 | Key Notes: 
+- Device Type: Compact Series Phones | Coverage Duration: 3 Years | Price (INR): ₹9,499 | Price (USD): $115 | Key Notes: 
+- Device Type: AI-Centric | Coverage Duration: 2 Years | Price (INR): ₹8,499 | Price (USD): $102 | Key Notes: 
+- Device Type: Phones (Nexus) AI-Centric | Coverage Duration: 3 Years | Price (INR): ₹12,499 | Price (USD): $151 | Key Notes: 
+- Device Type: Phones (Nexus) Reliable & Budget Phones | Coverage Duration: 2 Years | Price (INR): ₹4,499 | Price (USD): $54 | Key Notes: Available for Core, Start series only
+- Device Type: Reliable & Budget Phones | Coverage Duration: 3 Years | Price (INR): ₹6,499 | Price (USD): $78 | Key Notes: 
+- Device Type: Velvera Pad (Tablets) | Coverage Duration: 2 Years | Price (INR): ₹7,499 | Price (USD): $91 | Key Notes: Also covers Velvera Pencil & Keyboard
+- Device Type: Velvera Pad (Tablets) | Coverage Duration: 3 Years | Price (INR): ₹10,999 | Price (USD): $133 | Key Notes: 
+- Device Type: Velvera Watch (Wearables) | Coverage Duration: 2 Years | Price (INR): ₹3,299 | Price (USD): $40 | Key Notes: 
+- Device Type: Velvera Watch (Wearables) | Coverage Duration: 3 Years | Price (INR): ₹4,799 | Price (USD): $58 | Key Notes: 
+- Device Type: Velvera Audio Products | Coverage Duration: 2 Years | Price (INR): ₹2,199 | Price (USD): $27 | Key Notes: 
+- Device Type: Velvera Audio Products | Coverage Duration: 3 Years | Price (INR): ₹3,099 | Price (USD): $37 | Key Notes: 
+
+======================================================================
+QUESTION q0793: Why might someone choose a Velvera Pad 11" over the Velvera Pad Pro 12.9"?
+EXPECTED PASSAGES:
+  [P1] (file: tablet_catalog.md) | Model | Display Size | Processor | Storage/RAM | Features | Price (INR) | Price (USD) |
+|--------------------------|--------------|----------------|----------------|------------------------------|-------------|-------------|
+| **Velvera Pad 11" 128GB** | 11" IPS LCD | Snapdragon 870 | 128GB / 8GB | Wi-Fi, Stereo Speakers | ₹32,999 | $399 |
+| **Velvera Pad Pro 12.9" 256GB** | 12.9" OLED | Snapdragon 8+ Gen 1 | 256GB / 12GB | Wi-Fi + 5G, Quad Speakers | ₹54,999 | $659 |
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Velvera Technologies | Document: velvra_expanded_catalog | Section: Velvera Complete Product Catalog 2025 > Tablet Series — Velvera Pad
+- Model: Velvera Pad 11" 128GB | Display Size: 11" IPS LCD | Processor Storage/RAM Features: Snapdragon 870 128GB / 8GB | Processor Storage/RAM Features: Wi-Fi, Stereo Speakers | Price (INR): ₹32,999 | Price (USD): $399
+- Model: Velvera Pad 11" 256GB | Display Size: 11" IPS LCD | Processor Storage/RAM Features: Snapdragon 870 256GB / 8GB | Processor Storage/RAM Features: Wi-Fi, Stereo Speakers | Price (INR): ₹37,999 | Price (USD): $459
+- Model: Velvera Pad Pro 12.9" 256GB | Display Size: 12.9" OLED | Processor Storage/RAM Features: Snapdragon 8+ Gen 1 256GB / 12GB | Processor Storage/RAM Features: Wi-Fi + 5G, Quad Speakers | Price (INR): ₹54,999 | Price (USD): $659
+- Model: Velvera Pad Pro 12.9" 512GB | Display Size: 12.9" OLED | Processor Storage/RAM Features: Snapdragon 8+ Gen 1 512GB / 12GB | Processor Storage/RAM Features: Wi-Fi + 5G, Quad Speakers | Price (INR): ₹64,999 | Price (USD): $779
+- Model: Velvera Pad Pro 12.9" 1TB | Display Size: 12.9" OLED | Processor Storage/RAM Features: Snapdragon 8+ Gen 1 1TB / 16GB | Processor Storage/RAM Features: Wi-Fi + 5G, Quad Speakers | Price (INR): ₹79,999 | Price (USD): $959
+--- [2] Company: Velvera Technologies | Document: velvera_pad | Section: Velvera Pad Series — Product Specification Document > Product Range Overview
+- Model: Velvera Pad 11" 128GB | Display: 11" IPS LCD | Processor: Snapdragon 870 128GB 8GB | Storage / RAM: / | Features: Wi-Fi, Stereo Speakers | Price (INR): ₹32,999 | Price (USD): $399
+- Model: Velvera Pad 11" 256GB | Display: 11" IPS LCD | Processor: Snapdragon 870 256GB 8GB | Storage / RAM: / | Features: Wi-Fi, Stereo Speakers | Price (INR): ₹37,999 | Price (USD): $459
+- Model: Velvera Pad Pro 12.9" 256GB | Display: 12.9" OLED | Processor: Snapdragon 8+ Gen 1 256GB 12GB | Storage / RAM: / | Features: Wi-Fi + 5G, Quad Speakers | Price (INR): ₹54,999 | Price (USD): $659
+- Model: Velvera Pad Pro 12.9" 512GB | Display: 12.9" OLED | Processor: Snapdragon 8+ Gen 1 512GB 12GB | Storage / RAM: / | Features: Wi-Fi + 5G, Quad Speakers | Price (INR): ₹64,999 | Price (USD): $779
+- Model: Velvera Pad Pro 12.9" 1TB | Display: 12.9" OLED | Processor: Snapdragon 8+ Gen 1 1TB 16GB | Storage / RAM: / | Features: Wi-Fi + 5G, Quad Speakers | Price (INR): ₹79,999 | Price (USD): $959
+Note: All models are compatible with optional Velvera Pencil and Velvera Keyboard.
+--- [3] Company: Velvera Technologies | Document: tablet_catalog | Section: Velvera Tablets Catalog 2025 > Tablet Series — Velvera Pad > Velvera Pad Models & Pricing
+- Model: Velvera Pad 11" 128GB | Display Size: 11" IPS LCD | Processor Storage/RAM Features: Snapdragon 870 128GB / 8GB | Processor Storage/RAM Features: Wi-Fi, Stereo Speakers | Price (INR): ₹32,999 | Price (USD): $399
+- Model: Velvera Pad 11" 256GB | Display Size: 11" IPS LCD | Processor Storage/RAM Features: Snapdragon 870 256GB / 8GB | Processor Storage/RAM Features: Wi-Fi, Stereo Speakers | Price (INR): ₹37,999 | Price (USD): $459
+- Model: Velvera Pad Pro 12.9" 256GB | Display Size: 12.9" OLED | Processor Storage/RAM Features: Snapdragon 8+ Gen 1 256GB / 12GB | Processor Storage/RAM Features: Wi-Fi + 5G, Quad Speakers | Price (INR): ₹54,999 | Price (USD): $659
+- Model: Velvera Pad Pro 12.9" 512GB | Display Size: 12.9" OLED | Processor Storage/RAM Features: Snapdragon 8+ Gen 1 512GB / 12GB | Processor Storage/RAM Features: Wi-Fi + 5G, Quad Speakers | Price (INR): ₹64,999 | Price (USD): $779
+- Model: Velvera Pad Pro 12.9" 1TB | Display Size: 12.9" OLED | Processor Storage/RAM Features: Snapdragon 8+ Gen 1 1TB / 16GB | Processor Storage/RAM Features: Wi-Fi + 5G, Quad Speakers | Price (INR): ₹79,999 | Price (USD): $959
+--- [4] Company: Velvera Technologies | Document: velvera_pad | Section: Velvera Pad Series — Product Specification Document > Summary Table
+- Model: Velvera Pad 11" 128GB | Storage/RAM Display Type: 128GB 8GB | Storage/RAM Display Type: / | Storage/RAM Display Type: IPS LCD | Connectivity: Wi-Fi | : Stereo | Speakers Price (INR): ₹32,999 | Price (USD): $399
+- Model: Velvera Pad 11" 256GB | Storage/RAM Display Type: 256GB 8GB | Storage/RAM Display Type: / | Storage/RAM Display Type: IPS LCD | Connectivity: Wi-Fi | : Stereo | Speakers Price (INR): ₹37,999 | Price (USD): $459
+- Model: Velvera Pad Pro 12.9" 256GB | Storage/RAM Display Type: 256GB 12GB | Storage/RAM Display Type: / | Storage/RAM Display Type: OLED | Connectivity: Wi-Fi + 5G | : Quad | Speakers Price (INR): ₹54,999 | Price (USD): $659
+- Model: Velvera Pad Pro 12.9" 512GB | Storage/RAM Display Type: 512GB 12GB | Storage/RAM Display Type: / | Storage/RAM Display Type: OLED | Connectivity: Wi-Fi + 5G | : Quad | Speakers Price (INR): ₹64,999 | Price (USD): $779
+- Model: Velvera Pad Pro 12.9" 1TB | Storage/RAM Display Type: 1TB / 16GB | Storage/RAM Display Type:  | Storage/RAM Display Type: OLED | Connectivity: Wi-Fi + 5G | : Quad | Speakers Price (INR): ₹79,999 | Price (USD): $959
+--- [5] Company: Velvera Technologies | Document: tablet_usage_guide | Section: Velvera Pad Series — Usage Guide > Getting Started > 2. Charging Your Tablet
+- Charging Port: USB-C (bottom left edge)
+- Supported Charging:
+  - Pad 11": Up to 33W fast charging, full charge ~2.5 hours
+  - Pad Pro 12.9": Up to 45W ultra-fast charging, full charge ~2 hours
+- Battery Tips: Use the included adapter for optimal charging speed. Avoid letting the battery fully deplete for longer life.

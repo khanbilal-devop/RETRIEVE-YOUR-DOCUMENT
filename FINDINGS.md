@@ -26,7 +26,20 @@ All 1,071 questions, judged against the benchmark's supporting facts.
 
 Questions that need more than one fact do worst: 44 to 50% complete with 1 fact, about 20% with 2.
 
-### 3. With the path added to each chunk, the top 5 hold the full answer for about 74% of questions
+### 3. With enriched chunks, the top 5 hold the full answer for about 3 in 4 questions
+
+All 1,071 questions, judged against the benchmark's supporting facts, with the reranked top 5 of the enriched chunks (company filter on). The judge read the original chunk text only, not the summary or keywords.
+
+| Source | Top 5 hold the full answer | Hold part of it | Hold none of it |
+|---|---|---|---|
+| Markdown | 792 (73.9%) | 219 (20.4%) | 60 (5.6%) |
+| DOCX | 803 (75.0%) | 209 (19.5%) | 59 (5.5%) |
+| PDF, PyMuPDF | 760 (71.0%) | 242 (22.6%) | 69 (6.4%) |
+| PDF, Docling | 786 (73.4%) | 217 (20.3%) | 68 (6.3%) |
+
+The judge gave the same verdict when 106 questions were judged a second time: 102 to 104 of 106 per source. Labels and counts are in `experiments/retrieval/completeness/<source>_enriched/`. The judge is an LLM and no person has checked its labels.
+
+### 4. With the path added to each chunk, the top 5 hold the full answer for about 74% of questions
 
 Same 1,071 questions and judge as finding 2, but the chunks carry their section path (the form the answering model sees).
 

@@ -1,0 +1,628 @@
+JUDGE BATCH 52: 22 questions
+
+QUESTION q1030: How can I ensure my bags comply with CloudWay 24’s baggage policy?
+EXPECTED PASSAGES:
+  [P1] (file: Boarding Process.md) - Proceed to the designated baggage drop counter for your class.
+- Ensure all bags abide by CloudWay 24's baggage policy (refer to ticket for details).
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: CloudWay-24 | Document: boarding process | Section: Boarding Process with CloudWay 24 > 2. Baggage Drop
+- Proceed to the designated baggage drop counter for your class:
+  - CloudLux / CloudElite: Dedicated Priority Counters
+  - CloudComfort / CloudSaver: Standard Counters
+- Ensure all bags abide by CloudWay 24's baggage policy (refer to ticket for details).
+--- [2] Company: CloudWay-24 | Document: damaged baggage policy | Section: Damaged Baggage Policy – CloudWay 24 > Helpful Tips
+- Keep your bag tags and receipts until the end of your journey.
+- Inspect your baggage immediately upon collection.
+- Use name labels on your baggage.
+--- [3] Company: CloudWay-24 | Document: damaged baggage policy | Section: Damaged Baggage Policy – CloudWay 24 > Reporting Damaged Baggage > At the Airport
+1. Report immediately to the CloudWay 24 Baggage Service Desk before leaving the arrival hall.
+2. Fill out the Damaged Baggage Claim Form with our representative.
+3. Provide your boarding pass, bag tags, and a valid photo ID.
+--- [4] Company: CloudWay-24 | Document: damaged baggage policy | Section: Damaged Baggage Policy – CloudWay 24 > Overview
+At CloudWay 24, we strive to ensure the safety and care of your baggage throughout your journey. However, in the rare event your baggage is damaged during transit, we are committed to addressing your concerns promptly and fairly.
+--- [5] Company: CloudWay-24 | Document: baggage allowance | Section: CloudWay 24 Baggage Allowance Policy
+CloudWay 24 offers generous and convenient baggage allowances tailored to each cabin class, ensuring a comfortable and seamless journey for all passengers.
+
+======================================================================
+QUESTION q1037: Why does CloudWay 24 prefer chain hotels for crew accommodation?
+EXPECTED PASSAGES:
+  [P1] (file: Staff Accommodation Policy.md) CloudWay 24 prefers chain hotels to ensure consistency and safety for their crew. Chain hotels are known for their service standards which align with comfort and security requirements.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: CloudWay-24 | Document: staff accommodation policy | Section: CloudWay 24 – Staff Accommodation Policy: Pilots & Cabin Crew > Accommodation Policy > 2. Standard of Hotels
+- 4-star and 5-star hotels, centrally located or near airports.
+- Chain hotels preferred for consistency and safety.
+--- [2] Company: CloudWay-24 | Document: staff accommodation policy | Section: CloudWay 24 – Staff Accommodation Policy: Pilots & Cabin Crew > Overview
+CloudWay 24 prioritizes the comfort and well-being of its onboard crew, recognizing that adequate rest is critical for safety and excellent passenger service. During layovers and duty periods away from home base, all pilots and cabin crew are provided with quality hotel accommodation as per company standards.
+--- [3] Company: CloudWay-24 | Document: staff accommodation policy | Section: CloudWay 24 – Staff Accommodation Policy: Pilots & Cabin Crew > Accommodation Policy > 5. Facilities Provided
+- 24-hour check-in/check-out flexibility for flight disruptions.
+- In-room Wi-Fi and meal allowances/buffet breakfast included.
+- Crew lounge access where available.
+- Health & safety: Chosen hotels have robust security and clean food options.
+--- [4] Company: CloudWay-24 | Document: staff accommodation policy | Section: CloudWay 24 – Staff Accommodation Policy: Pilots & Cabin Crew > Accommodation Policy > 8. Feedback & Quality Control
+- Crew can submit hotel feedback via Crew App/website.
+- Regular review and audit of hotel partners to ensure compliance and crew satisfaction.
+--- [5] Company: CloudWay-24 | Document: staff accommodation policy | Section: CloudWay 24 – Staff Accommodation Policy: Pilots & Cabin Crew > Accommodation Policy > 1. Eligibility
+- Pilots: All flight deck crew members (Captain, First Officer, Relief Pilots) on layover/duty away from home base.
+- Cabin Crew: All operating crew (CloudLux, CloudElite, CloudComfort, CloudSaver service crew).
+
+======================================================================
+QUESTION q1039: How does the dining experience differ between CloudLux and CloudElite classes?
+EXPECTED PASSAGES:
+  [P1] (file: Fine-Dining Menus.md) CloudLux guests enjoy a fully customizable, haute-cuisine experience with seasonal tasting menus. Highlights include multi-course gourmet dining, curated international wine and champagne, and personalized service with options from a wide range of world cuisines.
+  [P2] (file: Fine-Dining Menus.md) In CloudElite, business travelers enjoy restaurant-style dining with multiple appetizers, mains, and dessert options. The menu reflects refined international cuisine with vegetarian and health-focused selections and a choice of wine, beer, and other beverages.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: CloudWay-24 | Document: fine-dining menus | Section: CloudWay 24 Fine-Dining Menus (Class-wise Overview) > CloudLux (First Class)
+Overview: CloudLux guests enjoy a fully customizable, haute-cuisine experience that blends international delicacies with Indian sophistication. Seasonal tasting menus are available, with options tailored to personal preferences.
+--- [2] Company: CloudWay-24 | Document: fine-dining menus | Section: CloudWay 24 Fine-Dining Menus (Class-wise Overview) > CloudElite (Business Class)
+Overview: Business travelers in CloudElite enjoy restaurant-style dining with extensive menu options, reflecting both international classics and local dishes.
+--- [3] Company: CloudWay-24 | Document: fine-dining menus | Section: CloudWay 24 Fine-Dining Menus (Class-wise Overview) > CloudLux (First Class)
+Highlights: - Multi-course gourmet dining: Starters, main courses, cheese boards, and artisanal desserts - Curated international wine and champagne list - Fresh, premium ingredients: Caviar, Wagyu, fresh seafood, truffles, and global specialty produce - Personalized service: Order à la carte, or request chef's special creations on select routes - Wide range of world cuisines: French, Italian, Indian Royal, Pan-Asian, Middle Eastern, and more - Exclusive beverage pairings: High-end spirits, aged whiskies, and luxury teas
+--- [4] Company: CloudWay-24 | Document: boeing 787 dreamliner | Section: Boeing 787 Dreamliner – CloudWay 24 Fleet Overview > Cabin Class Features > 1. CloudLux (First Class)
+- Seating: 180° lie-flat suites with privacy doors
+- Amenities: Personal wardrobe, luxury amenity kit, plush duvet & pillow
+- Entertainment: 22-inch HD screen, noise-cancelling headphones
+- Dining: Gourmet à la carte dining, exclusive fine wines & spirits
+- Other: Priority boarding, chauffeur service (select routes), access to CloudWay 24 First Lounge
+--- [5] Company: CloudWay-24 | Document: lounge access | Section: CloudWay 24 Lounge Access Guide > Lounge Access by Cabin Class > 1. CloudLux (First Class)
+- Access: Complimentary
+- Guest Policy: 1 complimentary guest
+- Lounge Features:
+  - Private suites
+  - À la carte gourmet dining
+  - Premium beverages & barista service
+  - Spa and shower facilities
+  - Private meeting rooms
+  - High-speed Wi-Fi
+  - Entertainment lounge
+
+======================================================================
+QUESTION q1027: How do I check in for my flight with CloudWay 24?
+EXPECTED PASSAGES:
+  [P1] (file: Boarding Process.md) - **Online Check-In:** Available 48 to 2 hours prior to departure via [CloudWay24.com](https://cloudway24.com) or the CloudWay 24 app (iOS & Android).
+- **Airport Check-In Counters:** Open 3 hours before international departures and close 60 minutes prior to departure.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: CloudWay-24 | Document: web check-in guide | Section: Web Check-In Guide – CloudWay 24 > What is Web Check-In?
+Web check-in allows you to check-in for your CloudWay 24 flight online via the website or mobile app before arriving at the airport. You can:
+- Select/modify your seat
+- Download/print your boarding pass
+- Add frequent flyer details
+- Save time and avoid airport queues
+--- [2] Company: CloudWay-24 | Document: web check-in guide | Section: Web Check-In Guide – CloudWay 24 > How to Web Check-In with CloudWay 24 > Step 1: Access Web Check-In
+- Visit CloudWay24.com OR open the CloudWay24 mobile app
+- Go to: Manage My Flight → Web Check-In
+--- [3] Company: CloudWay-24 | Document: boarding process | Section: Boarding Process with CloudWay 24 > 1. Check-In
+- Online Check-In: Available 48 to 2 hours prior to departure via CloudWay24.com or the CloudWay 24 app (iOS & Android).
+- Airport Check-In Counters: Open 3 hours before international departures and close 60 minutes prior to departure.
+- Required Documents: Passport, visa (if required), and valid ticket/boarding pass.
+--- [4] Company: CloudWay-24 | Document: web check-in guide | Section: Web Check-In Guide – CloudWay 24 > Baggage Drop at the Airport
+- Already checked-in online? Drop off check-in bags at the CloudWay 24 Baggage Drop Counter at least 60 minutes before departure.
+- Traveling with only cabin baggage? Proceed directly to security with your e-boarding pass and valid ID.
+--- [5] Company: CloudWay-24 | Document: boarding process | Section: Boarding Process with CloudWay 24 > 4. Proceed to Gate
+- Check your boarding gate on your boarding pass, the airport displays, or the CloudWay 24 app.
+- Boarding gates typically open 60 minutes and close 20 minutes before departure.
+- Priority boarding is announced and available for:
+  - CloudLux (First Class)
+  - CloudElite (Business Class)
+  - SkyPoints 24 Elite/Frequent Flyers
+  - Passengers requiring special assistance and families with infants
+
+======================================================================
+QUESTION q1028: Why does CloudWay 24 emphasize arriving early for check-in?
+EXPECTED PASSAGES:
+  [P1] (file: Boarding Process.md) - Allow additional time for security checks during peak hours.
+- Arrive at the airport well in advance, especially for international travel.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: CloudWay-24 | Document: staff accommodation policy | Section: CloudWay 24 – Staff Accommodation Policy: Pilots & Cabin Crew > Accommodation Policy > 6. Special Provisions
+- Early check-in/late check-out managed for irregular operations.
+- Medical support/assistance from hotel or quick connections to local healthcare.
+- Emergency contact and escalation with CloudWay 24 Operations Control.
+--- [2] Company: CloudWay-24 | Document: web check-in guide | Section: Web Check-In Guide – CloudWay 24 > What is Web Check-In?
+Web check-in allows you to check-in for your CloudWay 24 flight online via the website or mobile app before arriving at the airport. You can:
+- Select/modify your seat
+- Download/print your boarding pass
+- Add frequent flyer details
+- Save time and avoid airport queues
+--- [3] Company: CloudWay-24 | Document: boarding process | Section: Boarding Process with CloudWay 24 > Tips for Smooth Boarding
+- Download and use the CloudWay 24 App for real-time updates, mobile boarding passes, and gate changes.
+- Arrive at the airport well in advance, especially for international travel.
+- Have all travel documents ready for inspection at each stage.
+--- [4] Company: CloudWay-24 | Document: boarding process | Section: Boarding Process with CloudWay 24 > 1. Check-In
+- Online Check-In: Available 48 to 2 hours prior to departure via CloudWay24.com or the CloudWay 24 app (iOS & Android).
+- Airport Check-In Counters: Open 3 hours before international departures and close 60 minutes prior to departure.
+- Required Documents: Passport, visa (if required), and valid ticket/boarding pass.
+--- [5] Company: CloudWay-24 | Document: web check-in guide | Section: Web Check-In Guide – CloudWay 24
+Web check-in with CloudWay 24 is an easy and convenient way to confirm your travel, choose your seat, and save valuable time at the airport. Here's everything you need to know:
+
+======================================================================
+QUESTION q1033: How can I apply for the CloudWay 24 Trainee Pilot Programme?
+EXPECTED PASSAGES:
+  [P1] (file: Trainee Pilot Programme.md) Online Application: Fill out the form on CloudWay24.com.
+Screening Test: Aptitude and psychometric assessments.
+Personal Interview: Panel interview with training and HR teams.
+Medical Examination: DGCA Class 1 Medical.
+Final Selection: Offer letter and induction into the training academy.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: CloudWay-24 | Document: trainee pilot programme | Section: CloudWay 24 Trainee Pilot Programme > Application Process
+1. Online Application: Fill out the form on CloudWay24.com
+2. Screening Test: Aptitude and psychometric assessments.
+3. Personal Interview: Panel interview with training and HR teams.
+4. Medical Examination: DGCA Class 1 Medical.
+5. Final Selection: Offer letter and induction into the training academy.
+--- [2] Company: CloudWay-24 | Document: trainee pilot programme | Section: CloudWay 24 Trainee Pilot Programme > Application Process
+For detailed syllabus, FAQs, and application deadlines, visit CloudWay24.com or reach out to pilotcareers@cloudway24.com.
+--- [3] Company: CloudWay-24 | Document: careers at cloudway 24 | Section: Careers at CloudWay 24 > How to Apply
+It's simple:
+1. Visit: CloudWay24.com/careers
+2. Sign up with your email or mobile.
+3. Browse open positions, upload your CV, and submit your application.
+--- [4] Company: CloudWay-24 | Document: trainee pilot programme | Section: CloudWay 24 Trainee Pilot Programme
+CloudWay 24 is committed to nurturing the next generation of world-class aviators through its prestigious Trainee Pilot Programme. Designed for passionate and driven individuals, our programme combines rigorous academic instruction, state-of-the-art simulator training, and hands-on flight experience with our modern fleet of Boeing and Airbus aircraft.
+--- [5] Company: CloudWay-24 | Document: careers at cloudway 24 | Section: CloudWay 24 Careers: Administration Department > Current Openings: Flight Operations > 1. Trainee Pilot
+- Working Hours: As per flying roster; typically, flight duty periods with adequate rest per DGCA/EASA/FAA regulations.
+- Location: Mumbai, Delhi, Bengaluru (assigned base after selection)
+- Educational Qualifications:
+  - Minimum: 10+2 (Physics & Mathematics mandatory)
+  - Valid Commercial Pilot License (CPL) issued by DGCA/ICAO member state
+  - English Language Proficiency: Level 4 or above
+- Package: INR 15-18 lakhs per annum + benefits
+- Roles & Responsibilities:
+  - Undergo training on Boeing 787/Airbus A350/A380 as allocated.
+  - Assist in pre-flight checks, planning and cockpit preparation.
+  - Comply with all SOPs, safety, and regulatory standards.
+  - Develop and maintain proficiency through simulator and classroom training.
+  - Shadow certified pilots and support flight operations.
+
+======================================================================
+QUESTION q1038: Does CloudWay 24 offer complimentary transportation for crew transfers?
+EXPECTED PASSAGES:
+  [P1] (file: Staff Accommodation Policy.md) Yes, CloudWay 24 provides complimentary ground transportation between the airport and hotel for their crew members.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: CloudWay-24 | Document: staff accommodation policy | Section: CloudWay 24 – Staff Accommodation Policy: Pilots & Cabin Crew > Accommodation Policy > 4. Transfers
+- Complimentary ground transportation between airport and hotel.
+- Pre-arranged by CloudWay 24 or authorized handling agent.
+--- [2] Company: CloudWay-24 | Document: staff (pilots and cabin crew) cab policy | Section: CloudWay 24 – Staff (Pilots and Cabin Crew) Cab Policy > Cab Coverage
+- Home Pick-Up/Drop-Off: Crew residing within a 25 km radius of the hub airport (Mumbai, Delhi, Bengaluru) are eligible for home pick-up and drop-off.
+- Hotel/Airport Transfers: For layover flights or overnight stops, hotel-to-airport and airport-to-hotel cab arrangements are provided.
+- Scheduled Flights Only: This policy applies only when crew are reporting for or concluding a scheduled CloudWay 24 flight duty.
+--- [3] Company: CloudWay-24 | Document: staff (pilots and cabin crew) cab policy | Section: CloudWay 24 – Staff (Pilots and Cabin Crew) Cab Policy > Introduction
+At CloudWay 24, the safety, punctuality, and well-being of our staff are top priorities. This cab policy outlines the official guidelines for ground transportation arrangements for our Pilots and Cabin Crew members to and from designated airports and accommodations.
+--- [4] Company: CloudWay-24 | Document: staff expense claim procedure | Section: CloudWay 24 Staff Expense Claim Procedure > Overview
+This procedure outlines how CloudWay 24 Pilots and Cabin Crew may claim reimbursement for approved expenses incurred during duty travel, excluding accommodation and transport (which are already provided by the airline).
+--- [5] Company: CloudWay-24 | Document: staff (pilots and cabin crew) cab policy | Section: CloudWay 24 – Staff (Pilots and Cabin Crew) Cab Policy > Cab Booking Process
+1. Automatic Scheduling: Cabs are automatically scheduled based on the published crew roster.
+2. Self-Booking (Special Cases): If auto-scheduling fails, crew may book a cab using the approved CloudWay 24 Staff App or by contacting Crew Logistics at least 6 hours prior to pick-up.
+3. Confirmation: Crew members will receive SMS/app notifications with cab details two hours before pick-up.
+
+======================================================================
+QUESTION q1023: What types of special assistance does CloudWay 24 offer?
+EXPECTED PASSAGES:
+  [P1] (file: Special Assistance.md) CloudWay 24 offers various types of special assistance including mobility assistance with wheelchair services and pre-boarding options, escort services for the elderly and unaccompanied minors, assistance for passengers with visual or hearing impairments, medical assistance with oxygen cylinders, and special dietary needs with a selection of special meals.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: CloudWay-24 | Document: special assistance | Section: Special Assistance at CloudWay 24 > Types of Special Assistance We Offer > Elderly & Unaccompanied Minors
+- Escort service for seniors traveling alone
+- Special care and supervision for unaccompanied minors (UMNR program)
+- Priority boarding and disembarkation
+--- [2] Company: CloudWay-24 | Document: special assistance | Section: Special Assistance at CloudWay 24
+CloudWay 24 is committed to making air travel accessible, comfortable, and convenient for every passenger. If you require any kind of special assistance for your journey, our dedicated team is here to help at every step - from booking your ticket to arriving at your final destination.
+--- [3] Company: CloudWay-24 | Document: cloudway 24 - passenger rights | Section: CloudWay 24 – Passenger Rights > 4. Right to Comfort and Special Assistance
+- Mobility and Medical Needs:
+  - Passengers with reduced mobility or special requirements can request assistance during booking or up to 48 hours before departure.
+- Unaccompanied Minors & Elderly:
+  - Safe travel and assistance are available for children and elderly passengers traveling alone.
+--- [4] Company: CloudWay-24 | Document: special baggage policy | Section: CloudWay 24 Special Baggage Policy
+CloudWay 24 offers customized handling and allowances for special baggage items across all travel classes. Passengers are encouraged to review class-wise entitlements and guidelines for items such as sports equipment, musical instruments, hunting/sport rifles, and ammunition.
+--- [5] Company: CloudWay-24 | Document: staff accommodation policy | Section: CloudWay 24 – Staff Accommodation Policy: Pilots & Cabin Crew > Accommodation Policy > 6. Special Provisions
+- Early check-in/late check-out managed for irregular operations.
+- Medical support/assistance from hotel or quick connections to local healthcare.
+- Emergency contact and escalation with CloudWay 24 Operations Control.
+
+======================================================================
+QUESTION q1034: What are the benefits offered to trainees in the CloudWay 24 Pilot Programme?
+EXPECTED PASSAGES:
+  [P1] (file: Trainee Pilot Programme.md) Stipend & Benefits: Competitive stipend during training, medical coverage, and travel benefits. Trainees receive hands-on flight experience with a modern fleet, guided by experienced instructors, and have a pathway to become Junior First Officers at CloudWay 24.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: CloudWay-24 | Document: trainee pilot programme | Section: CloudWay 24 Trainee Pilot Programme > Programme Highlights
+- Comprehensive Training: Ground school, simulator training, and inaircraft experience.
+- Fleet Exposure: Practical training on Boeing 787 Dreamliners, Airbus A350, and A380s.
+- Experienced Instructors: Learn from senior CloudWay 24 captains and industry experts.
+- Career Pathway: Successful trainees may join CloudWay 24 as Junior First Officers.
+- Stipend & Benefits: Competitive stipend during training, medical coverage, and travel benefits.
+--- [2] Company: CloudWay-24 | Document: trainee pilot programme | Section: CloudWay 24 Trainee Pilot Programme
+CloudWay 24 is committed to nurturing the next generation of world-class aviators through its prestigious Trainee Pilot Programme. Designed for passionate and driven individuals, our programme combines rigorous academic instruction, state-of-the-art simulator training, and hands-on flight experience with our modern fleet of Boeing and Airbus aircraft.
+--- [3] Company: CloudWay-24 | Document: careers at cloudway 24 | Section: Careers at CloudWay 24: Cabin Crew Recruitment > Package & Benefits
+- Salary: INR 6-8 lakhs per annum (starting, based on experience & location)
+- Allowances: International layover allowance, flying allowance, and meal allowance.
+- Benefits: Medical & life insurance, comprehensive training, annual leave, free/reduced flight tickets (for self & family), and access to CloudWay 24 Lounges.
+- Incentives: Performance and service excellence bonuses.
+- Membership in the exclusive SkyPoints 24 Staff Rewards Program.
+--- [4] Company: CloudWay-24 | Document: careers at cloudway 24 | Section: CloudWay 24 Careers: Administration Department > Current Openings: Flight Operations > 1. Trainee Pilot
+- Working Hours: As per flying roster; typically, flight duty periods with adequate rest per DGCA/EASA/FAA regulations.
+- Location: Mumbai, Delhi, Bengaluru (assigned base after selection)
+- Educational Qualifications:
+  - Minimum: 10+2 (Physics & Mathematics mandatory)
+  - Valid Commercial Pilot License (CPL) issued by DGCA/ICAO member state
+  - English Language Proficiency: Level 4 or above
+- Package: INR 15-18 lakhs per annum + benefits
+- Roles & Responsibilities:
+  - Undergo training on Boeing 787/Airbus A350/A380 as allocated.
+  - Assist in pre-flight checks, planning and cockpit preparation.
+  - Comply with all SOPs, safety, and regulatory standards.
+  - Develop and maintain proficiency through simulator and classroom training.
+  - Shadow certified pilots and support flight operations.
+--- [5] Company: CloudWay-24 | Document: careers at cloudway 24 | Section: Careers at CloudWay 24 > Life at CloudWay 24 > Employee Benefits
+- Competitive Compensation
+- Medical & Wellness Programs
+- Travel Benefits (for you & family)
+- SkyPoints 24 membership perks
+- Learning & Development Programs
+- Performance Bonuses & Rewards
+- Flexible Schedules & Remote Work Opportunities (selected roles)
+- Employee Assistance Programs
+
+======================================================================
+QUESTION q1031: How does CloudWay 24's Trainee Pilot Programme differ from other pilot training programs?
+EXPECTED PASSAGES:
+  [P1] (file: Trainee Pilot Programme.md) CloudWay 24 is committed to nurturing the next generation of world-class aviators through its prestigious Trainee Pilot Programme. Designed for passionate and driven individuals, our programme combines rigorous academic instruction, state-of-the-art simulator training, and hands-on flight experience with our modern fleet of Boeing and Airbus aircraft.
+  [P2] (file: Trainee Pilot Programme.md) Programme Highlights include comprehensive training: Ground school, simulator training, in-aircraft experience, fleet exposure on Boeing 787 Dreamliners, Airbus A350, A380s, and a career pathway for successful trainees to join CloudWay 24 as Junior First Officers.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: CloudWay-24 | Document: trainee pilot programme | Section: CloudWay 24 Trainee Pilot Programme
+CloudWay 24 is committed to nurturing the next generation of world-class aviators through its prestigious Trainee Pilot Programme. Designed for passionate and driven individuals, our programme combines rigorous academic instruction, state-of-the-art simulator training, and hands-on flight experience with our modern fleet of Boeing and Airbus aircraft.
+--- [2] Company: CloudWay-24 | Document: trainee pilot programme | Section: CloudWay 24 Trainee Pilot Programme > Programme Highlights
+- Comprehensive Training: Ground school, simulator training, and inaircraft experience.
+- Fleet Exposure: Practical training on Boeing 787 Dreamliners, Airbus A350, and A380s.
+- Experienced Instructors: Learn from senior CloudWay 24 captains and industry experts.
+- Career Pathway: Successful trainees may join CloudWay 24 as Junior First Officers.
+- Stipend & Benefits: Competitive stipend during training, medical coverage, and travel benefits.
+--- [3] Company: CloudWay-24 | Document: trainee pilot programme | Section: CloudWay 24 Trainee Pilot Programme > Application Process
+1. Online Application: Fill out the form on CloudWay24.com
+2. Screening Test: Aptitude and psychometric assessments.
+3. Personal Interview: Panel interview with training and HR teams.
+4. Medical Examination: DGCA Class 1 Medical.
+5. Final Selection: Offer letter and induction into the training academy.
+--- [4] Company: CloudWay-24 | Document: careers at cloudway 24 | Section: CloudWay 24 Careers: Administration Department > Current Openings: Flight Operations > 1. Trainee Pilot
+- Working Hours: As per flying roster; typically, flight duty periods with adequate rest per DGCA/EASA/FAA regulations.
+- Location: Mumbai, Delhi, Bengaluru (assigned base after selection)
+- Educational Qualifications:
+  - Minimum: 10+2 (Physics & Mathematics mandatory)
+  - Valid Commercial Pilot License (CPL) issued by DGCA/ICAO member state
+  - English Language Proficiency: Level 4 or above
+- Package: INR 15-18 lakhs per annum + benefits
+- Roles & Responsibilities:
+  - Undergo training on Boeing 787/Airbus A350/A380 as allocated.
+  - Assist in pre-flight checks, planning and cockpit preparation.
+  - Comply with all SOPs, safety, and regulatory standards.
+  - Develop and maintain proficiency through simulator and classroom training.
+  - Shadow certified pilots and support flight operations.
+--- [5] Company: CloudWay-24 | Document: trainee pilot programme | Section: CloudWay 24 Trainee Pilot Programme > Application Process
+For detailed syllabus, FAQs, and application deadlines, visit CloudWay24.com or reach out to pilotcareers@cloudway24.com.
+
+======================================================================
+QUESTION q1035: What is the accommodation policy for CloudWay 24 crew?
+EXPECTED PASSAGES:
+  [P1] (file: Staff Accommodation Policy.md) CloudWay 24 prioritizes the comfort and well-being of its onboard crew, recognizing that adequate rest is critical for safety and excellent passenger service. During layovers and duty periods away from home base, all pilots and cabin crew are provided with quality hotel accommodation as per company standards.
+  [P2] (file: Staff Accommodation Policy.md) The policy includes eligibility for all flight deck and operating crew, accommodation in 4-star and 5-star hotels, single occupancy, complimentary ground transportation, and various facilities such as in-room Wi-Fi and buffet breakfast.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: CloudWay-24 | Document: staff accommodation policy | Section: CloudWay 24 – Staff Accommodation Policy: Pilots & Cabin Crew > Overview
+CloudWay 24 prioritizes the comfort and well-being of its onboard crew, recognizing that adequate rest is critical for safety and excellent passenger service. During layovers and duty periods away from home base, all pilots and cabin crew are provided with quality hotel accommodation as per company standards.
+--- [2] Company: CloudWay-24 | Document: staff accommodation policy | Section: CloudWay 24 – Staff Accommodation Policy: Pilots & Cabin Crew > Accommodation Policy > 5. Facilities Provided
+- 24-hour check-in/check-out flexibility for flight disruptions.
+- In-room Wi-Fi and meal allowances/buffet breakfast included.
+- Crew lounge access where available.
+- Health & safety: Chosen hotels have robust security and clean food options.
+--- [3] Company: CloudWay-24 | Document: staff accommodation policy | Section: CloudWay 24 – Staff Accommodation Policy: Pilots & Cabin Crew > Accommodation Policy > 1. Eligibility
+- Pilots: All flight deck crew members (Captain, First Officer, Relief Pilots) on layover/duty away from home base.
+- Cabin Crew: All operating crew (CloudLux, CloudElite, CloudComfort, CloudSaver service crew).
+--- [4] Company: CloudWay-24 | Document: staff accommodation policy | Section: CloudWay 24 – Staff Accommodation Policy: Pilots & Cabin Crew > Accommodation Policy > 6. Special Provisions
+- Early check-in/late check-out managed for irregular operations.
+- Medical support/assistance from hotel or quick connections to local healthcare.
+- Emergency contact and escalation with CloudWay 24 Operations Control.
+--- [5] Company: CloudWay-24 | Document: staff accommodation policy | Section: CloudWay 24 – Staff Accommodation Policy: Pilots & Cabin Crew > Accommodation Policy > 4. Transfers
+- Complimentary ground transportation between airport and hotel.
+- Pre-arranged by CloudWay 24 or authorized handling agent.
+
+======================================================================
+QUESTION q1024: Does CloudWay 24 offer special meals for passengers with dietary needs?
+EXPECTED PASSAGES:
+  [P1] (file: Special Assistance.md) Yes, CloudWay 24 offers a selection of special meals such as vegetarian, low-sodium, diabetic, and gluten-free options. Requests for special meals can be made during booking or up to 24 hours before departure.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: CloudWay-24 | Document: special assistance | Section: Special Assistance at CloudWay 24 > Types of Special Assistance We Offer > Special Dietary Needs
+- Selection of special meals (vegetarian, low-sodium, diabetic, gluten-free, etc.)
+- Requests can be made during booking or up to 24 hours before departure
+--- [2] Company: CloudWay-24 | Document: flying with children | Section: Flying with Children on CloudWay 24 > Child-Friendly Meals
+- Pre-Order:
+  - Reserve child meals (vegetarian and non-vegetarian) when booking or via "Manage My Flight."
+- Special Dietary Needs:
+  - Contact our customer care for allergies or specific requirements.
+--- [3] Company: CloudWay-24 | Document: fine-dining menus | Section: CloudWay 24 Fine-Dining Menus (Class-wise Overview) > CloudSaver (Economy Class) > Special Meal Requests
+For all classes, a wide range of special meal requests (Vegan, Jain, Gluten-Free, Kosher, Child-friendly, Diabetic-friendly, and more) is available to pre-order when booking or through "Manage My Flight."
+--- [4] Company: CloudWay-24 | Document: fine-dining menus | Section: CloudWay 24 Fine-Dining Menus (Class-wise Overview) > CloudSaver (Economy Class) > Special Meal Requests
+Menus are refreshed quarterly and may feature regional specialties based on flight route and destination. For a preview of onboard offerings for your route, please visit CloudWay24.com or the CloudWay 24 app.
+--- [5] Company: CloudWay-24 | Document: special assistance | Section: Special Assistance at CloudWay 24
+CloudWay 24 is committed to making air travel accessible, comfortable, and convenient for every passenger. If you require any kind of special assistance for your journey, our dedicated team is here to help at every step - from booking your ticket to arriving at your final destination.
+
+======================================================================
+QUESTION q1021: Can you check-in online with CloudWay 24?
+EXPECTED PASSAGES:
+  [P1] (file: How to Book a Flight.md) CloudWay 24 provides several options for managing your flight, including online check-in.
+  [P2] (file: How to Book a Flight.md) Additional features allow you to cancel, change, and manage other aspects of your booking, ensuring flexibility and convenience for passengers.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: CloudWay-24 | Document: web check-in guide | Section: Web Check-In Guide – CloudWay 24 > What is Web Check-In?
+Web check-in allows you to check-in for your CloudWay 24 flight online via the website or mobile app before arriving at the airport. You can:
+- Select/modify your seat
+- Download/print your boarding pass
+- Add frequent flyer details
+- Save time and avoid airport queues
+--- [2] Company: CloudWay-24 | Document: web check-in guide | Section: Web Check-In Guide – CloudWay 24
+Web check-in with CloudWay 24 is an easy and convenient way to confirm your travel, choose your seat, and save valuable time at the airport. Here's everything you need to know:
+--- [3] Company: CloudWay-24 | Document: boarding process | Section: Boarding Process with CloudWay 24 > 1. Check-In
+- Online Check-In: Available 48 to 2 hours prior to departure via CloudWay24.com or the CloudWay 24 app (iOS & Android).
+- Airport Check-In Counters: Open 3 hours before international departures and close 60 minutes prior to departure.
+- Required Documents: Passport, visa (if required), and valid ticket/boarding pass.
+--- [4] Company: CloudWay-24 | Document: web check-in guide | Section: Web Check-In Guide – CloudWay 24 > How to Web Check-In with CloudWay 24 > Step 1: Access Web Check-In
+- Visit CloudWay24.com OR open the CloudWay24 mobile app
+- Go to: Manage My Flight → Web Check-In
+--- [5] Company: CloudWay-24 | Document: web check-in guide | Section: Web Check-In Guide – CloudWay 24 > When Can I Check-In Online?
+- Opens: 48 hours before scheduled departure
+- Closes: 2 hours before the flight departure
+
+======================================================================
+QUESTION q1007: Why does CloudWay 24 emphasize the right to information for its passengers?
+EXPECTED PASSAGES:
+  [P1] (file: CloudWay 24 – Passenger Rights.md) You are entitled to complete information regarding fares, taxes, surcharges, and any additional fees at the time of booking. You will receive prompt electronic confirmation of your booking and any schedule changes, delays, or cancellations.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: CloudWay-24 | Document: cloudway 24 - passenger rights | Section: CloudWay 24 – Passenger Rights
+At CloudWay 24, we are committed to providing a safe, comfortable, and reliable travel experience for all our passengers. We believe in transparency, prompt communication, and protecting the interests of our travelers. Below are your fundamental passenger rights when flying with CloudWay 24.
+--- [2] Company: CloudWay-24 | Document: cloudway 24 - passenger rights | Section: CloudWay 24 – Passenger Rights > 1. Right to Information
+- Clear Fare & Fee Disclosure: You are entitled to complete information regarding fares, taxes, surcharges, and any additional fees at the time of booking.
+- Booking Confirmation & Updates: You will receive prompt electronic confirmation of your booking and any schedule changes, delays, or cancellations.
+--- [3] Company: CloudWay-24 | Document: cloudway 24 - passenger rights | Section: CloudWay 24 – Passenger Rights > Need Assistance?
+CloudWay 24 is dedicated to upholding your rights and ensuring a seamless, fair, and enjoyable travel experience.
+--- [4] Company: CloudWay-24 | Document: cloudway 24 - passenger rights | Section: CloudWay 24 – Passenger Rights > 6. Right to Privacy and Data Protection
+- Secure Handling of Data:
+  - All personal and payment data is handled securely as per data protection laws and CloudWay 24 privacy policy.
+- Right to Opt-out:
+  - You can opt-out of promotional communications at any time.
+--- [5] Company: CloudWay-24 | Document: special assistance | Section: Special Assistance at CloudWay 24
+CloudWay 24 is committed to making air travel accessible, comfortable, and convenient for every passenger. If you require any kind of special assistance for your journey, our dedicated team is here to help at every step - from booking your ticket to arriving at your final destination.
+
+======================================================================
+QUESTION q1026: How does CloudWay 24's special assistance service compare to other airlines?
+EXPECTED PASSAGES:
+  [P1] (file: Special Assistance.md) CloudWay 24 provides a comprehensive range of special assistance services, including mobility assistance, help for the elderly and unaccompanied minors, and assistance for passengers with disabilities. This can be compared to other airlines in terms of the specific services offered, flexibility in booking, and responsiveness of their customer service teams.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: CloudWay-24 | Document: special assistance | Section: Special Assistance at CloudWay 24
+CloudWay 24 is committed to making air travel accessible, comfortable, and convenient for every passenger. If you require any kind of special assistance for your journey, our dedicated team is here to help at every step - from booking your ticket to arriving at your final destination.
+--- [2] Company: CloudWay-24 | Document: special assistance | Section: Special Assistance at CloudWay 24 > Types of Special Assistance We Offer > Elderly & Unaccompanied Minors
+- Escort service for seniors traveling alone
+- Special care and supervision for unaccompanied minors (UMNR program)
+- Priority boarding and disembarkation
+--- [3] Company: CloudWay-24 | Document: cloudway 24 - passenger rights | Section: CloudWay 24 – Passenger Rights > 4. Right to Comfort and Special Assistance
+- Mobility and Medical Needs:
+  - Passengers with reduced mobility or special requirements can request assistance during booking or up to 48 hours before departure.
+- Unaccompanied Minors & Elderly:
+  - Safe travel and assistance are available for children and elderly passengers traveling alone.
+--- [4] Company: CloudWay-24 | Document: special assistance | Section: Special Assistance at CloudWay 24 > How to Request Special Assistance
+You can request special assistance: - During the booking process on CloudWay24.com or the CloudWay24 mobile app
+--- [5] Company: CloudWay-24 | Document: cloudway 24 - passenger rights | Section: CloudWay 24 – Passenger Rights > Need Assistance?
+CloudWay 24 is dedicated to upholding your rights and ensuring a seamless, fair, and enjoyable travel experience.
+
+======================================================================
+QUESTION q1022: How do I request special assistance for my flight with CloudWay 24?
+EXPECTED PASSAGES:
+  [P1] (file: Special Assistance.md) You can request special assistance during the booking process on **CloudWay24.com** or the **CloudWay24 mobile app**. Alternatively, you can contact the Customer Service Team via email or phone, or request assistance at the airport check-in counter prior to your flight. For the best experience, please inform CloudWay 24 at least 48 hours before departure.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: CloudWay-24 | Document: special assistance | Section: Special Assistance at CloudWay 24 > How to Request Special Assistance
+You can request special assistance: - During the booking process on CloudWay24.com or the CloudWay24 mobile app
+--- [2] Company: CloudWay-24 | Document: special assistance | Section: Special Assistance at CloudWay 24 > Types of Special Assistance We Offer > Special Dietary Needs
+- Selection of special meals (vegetarian, low-sodium, diabetic, gluten-free, etc.)
+- Requests can be made during booking or up to 24 hours before departure
+--- [3] Company: CloudWay-24 | Document: special assistance | Section: Special Assistance at CloudWay 24 > Contact Us
+- Customer Care Hotline: [Insert local/international number]
+- Email: support@cloudway24.com
+- Website: CloudWay24.com
+- At the Airport: Approach our Special Assistance Desk or any CloudWay 24 staff member.
+--- [4] Company: CloudWay-24 | Document: cloudway 24 - passenger rights | Section: CloudWay 24 – Passenger Rights > 4. Right to Comfort and Special Assistance
+- Mobility and Medical Needs:
+  - Passengers with reduced mobility or special requirements can request assistance during booking or up to 48 hours before departure.
+- Unaccompanied Minors & Elderly:
+  - Safe travel and assistance are available for children and elderly passengers traveling alone.
+--- [5] Company: CloudWay-24 | Document: special assistance | Section: Special Assistance at CloudWay 24
+CloudWay 24 is committed to making air travel accessible, comfortable, and convenient for every passenger. If you require any kind of special assistance for your journey, our dedicated team is here to help at every step - from booking your ticket to arriving at your final destination.
+
+======================================================================
+QUESTION q1025: What are the guidelines for traveling with medical equipment on CloudWay 24?
+EXPECTED PASSAGES:
+  [P1] (file: Special Assistance.md) Guidelines for traveling with medical equipment on CloudWay 24 include the need for advance notice and possibly the submission of medical documents. In certain cases, a Medical Information Form (MEDIF) may be required from a doctor. Additionally, mobility aids such as wheelchairs and crutches are carried free of charge, subject to space and safety regulations.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: CloudWay-24 | Document: special assistance | Section: Special Assistance at CloudWay 24 > Guidelines & Additional Information
+- Advance Notice: Some services require advance notification and submission of medical documents.
+- Medical Fitness: In certain cases, a Medical Information Form (MEDIF) may be required from your doctor.
+- Traveling with Assistance Devices: Mobility aids such as wheelchairs and crutches are carried free of charge, subject to space and safety regulations.
+--- [2] Company: CloudWay-24 | Document: special baggage policy | Section: CloudWay 24 Special Baggage Policy
+CloudWay 24 offers customized handling and allowances for special baggage items across all travel classes. Passengers are encouraged to review class-wise entitlements and guidelines for items such as sports equipment, musical instruments, hunting/sport rifles, and ammunition.
+--- [3] Company: CloudWay-24 | Document: special assistance | Section: Special Assistance at CloudWay 24 > Types of Special Assistance We Offer > Medical Assistance
+- Oxygen cylinders and related devices, subject to prior approval
+- Assistance for passengers traveling with personal medical equipment or medication
+- Stretcher service on select flights (by prior arrangement and subject to charges)
+--- [4] Company: CloudWay-24 | Document: ravelling with pets | Section: Travelling with Pets on CloudWay 24
+CloudWay 24 welcomes you and your furry companions aboard! To ensure a pleasant and safe journey for both you and your pet, please review our comprehensive guidelines for travelling with pets.
+--- [5] Company: CloudWay-24 | Document: dangerous goods policy | Section: CloudWay 24 Dangerous Goods Policy
+As per international aviation safety regulations and CloudWay 24's commitment to passenger safety, certain items are classified as Dangerous Goods and are strictly regulated. Please review the following policy to ensure compliance and avoid inconvenience during travel.
+
+======================================================================
+QUESTION q1029: What is the boarding sequence for CloudWay 24 flights?
+EXPECTED PASSAGES:
+  [P1] (file: Boarding Process.md) 1. **Pre-Boarding:** Passengers who need special assistance, unaccompanied minors, and families with small children.
+2. **Priority Boarding:** CloudLux, CloudElite, and eligible SkyPoints 24 members.
+3. **Zone Boarding:** Remaining passengers board by zone, as indicated on the boarding pass or by gate staff.
+4. **Final Call:** Last chance to board; listen for announcements.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: CloudWay-24 | Document: boarding process | Section: Boarding Process with CloudWay 24 > 5. Boarding Sequence
+1. Pre-Boarding: Passengers who need special assistance, unaccompanied minors, and families with small children.
+2. Priority Boarding: CloudLux, CloudElite, and eligible SkyPoints 24 members.
+3. Zone Boarding: Remaining passengers board by zone, as indicated on the boarding pass or by gate staff.
+4. Final Call: Last chance to board; listen for announcements.
+--- [2] Company: CloudWay-24 | Document: boarding process | Section: Boarding Process with CloudWay 24
+CloudWay 24 is committed to delivering a smooth and efficient boarding experience for all passengers. Below is an outline of the standard boarding process, from check-in to takeoff.
+--- [3] Company: CloudWay-24 | Document: boarding process | Section: Boarding Process with CloudWay 24 > 4. Proceed to Gate
+- Check your boarding gate on your boarding pass, the airport displays, or the CloudWay 24 app.
+- Boarding gates typically open 60 minutes and close 20 minutes before departure.
+- Priority boarding is announced and available for:
+  - CloudLux (First Class)
+  - CloudElite (Business Class)
+  - SkyPoints 24 Elite/Frequent Flyers
+  - Passengers requiring special assistance and families with infants
+--- [4] Company: CloudWay-24 | Document: boarding process | Section: Boarding Process with CloudWay 24 > 7. Departure
+- Please be seated and fasten your seatbelt prior to door closure.
+- Cabin crew will conduct safety demonstrations and perform final checks.
+- Relax and prepare for takeoff - your CloudWay 24 journey is about to begin!
+--- [5] Company: CloudWay-24 | Document: boarding process | Section: Boarding Process with CloudWay 24 > 1. Check-In
+- Online Check-In: Available 48 to 2 hours prior to departure via CloudWay24.com or the CloudWay 24 app (iOS & Android).
+- Airport Check-In Counters: Open 3 hours before international departures and close 60 minutes prior to departure.
+- Required Documents: Passport, visa (if required), and valid ticket/boarding pass.
+
+======================================================================
+QUESTION q1001: How can I share feedback or file a complaint regarding my travel experience with CloudWay 24?
+EXPECTED PASSAGES:
+  [P1] (file: Feedback or Complaints.md) At **CloudWay 24**, we are dedicated to providing you with the highest standard of service. Your feedback and complaints are invaluable to us as they help us improve your travel experience. If you have any feedback, suggestions, or concerns regarding your recent journey, please reach out using any of the channels listed below.
+  [P2] (file: Feedback or Complaints.md) ### 1. **Online Feedback/Complaint Form**
+
+- Visit: [CloudWay24.com/feedback](https://cloudway24.com/feedback)
+- Fill out the form with details about your journey, feedback, or issue.
+- Provide your booking reference (PNR), flight details, and contact information for prompt assistance.
+
+### 2. **CloudWay 24 Mobile App**
+
+- Open the CloudWay 24 app (available on iOS/Android)
+- Go to: `Support` > `Feedback & Complaints`
+- Complete the guided form and submit your comments or issue.
+
+### 3. **Customer Support Email**
+
+- Email your feedback or complaint to: [support@cloudway24.com](mailto:support@cloudway24.com)
+- Subject line: *Feedback/Complaint – [Booking Reference/Flight Number]*
+- Include details such as your full name, contact information, flight details, description of your experience or issue, and attach supporting documents (if any).
+
+### 4. **Customer Care Helpline**
+
+- Call us at: +91-22-1234-2424
+- Available 24/7 for immediate assistance
+
+### 5. **Airport Customer Service Desks**
+
+- Visit CloudWay 24 service desks at all main international airports (Mumbai, Delhi, Bengaluru).
+- Speak directly to a representative regarding your feedback or complaint.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: CloudWay-24 | Document: feedback or complaints | Section: CloudWay 24 – Feedback & Complaints > How to Share Your Feedback or File a Complaint > 3. Customer Support Email
+- Email your feedback or complaint to: support@cloudway24.com
+- Subject line: Feedback/Complaint - [Booking Reference/Flight Number]
+- Include details such as:
+  - Your full name
+  - Contact information
+  - Flight details (date/route/class)
+  - Description of your experience or issue
+  - Attach supporting documents (if any)
+--- [2] Company: CloudWay-24 | Document: feedback or complaints | Section: CloudWay 24 – Feedback & Complaints > How to Share Your Feedback or File a Complaint > 1. Online Feedback/Complaint Form
+- Visit: CloudWay24.com/feedback (Sample URL)
+- Fill out the form with details about your journey, feedback, or issue.
+- Provide your booking reference (PNR), flight details, and contact information for prompt assistance.
+--- [3] Company: CloudWay-24 | Document: feedback or complaints | Section: CloudWay 24 – Feedback & Complaints
+At CloudWay 24, we are dedicated to providing you with the highest standard of service. Your feedback and complaints are invaluable to us as they help us improve your travel experience. If you have any feedback, suggestions, or concerns regarding your recent journey, please reach out using any of the channels listed below.
+--- [4] Company: CloudWay-24 | Document: feedback or complaints | Section: CloudWay 24 – Feedback & Complaints > How to Share Your Feedback or File a Complaint > 2. CloudWay 24 Mobile App
+- Open the CloudWay 24 app (available on iOS/Android)
+- Go to: Support > Feedback & Complaints
+- Complete the guided form and submit your comments or issue.
+--- [5] Company: CloudWay-24 | Document: feedback or complaints | Section: CloudWay 24 – Feedback & Complaints > How to Share Your Feedback or File a Complaint > 5. Airport Customer Service Desks
+- Visit CloudWay 24 service desks at all main international airports (Mumbai, Delhi, Bengaluru).
+- Speak directly to a representative regarding your feedback or complaint.
+
+======================================================================
+QUESTION q1036: How is hotel booking managed for CloudWay 24 crew?
+EXPECTED PASSAGES:
+  [P1] (file: Staff Accommodation Policy.md) Rostered crew bookings are made in advance by the Crew Scheduling Department. Hotel details are relayed in the daily roster and via the CloudWay 24 Crew App.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: CloudWay-24 | Document: staff accommodation policy | Section: CloudWay 24 – Staff Accommodation Policy: Pilots & Cabin Crew > Accommodation Policy > 7. Booking Procedure
+- Rostered crew bookings made in advance by Crew Scheduling Department.
+- Hotel details relayed in daily roster and via CloudWay 24 Crew App.
+--- [2] Company: CloudWay-24 | Document: staff accommodation policy | Section: CloudWay 24 – Staff Accommodation Policy: Pilots & Cabin Crew > Overview
+CloudWay 24 prioritizes the comfort and well-being of its onboard crew, recognizing that adequate rest is critical for safety and excellent passenger service. During layovers and duty periods away from home base, all pilots and cabin crew are provided with quality hotel accommodation as per company standards.
+--- [3] Company: CloudWay-24 | Document: staff accommodation policy | Section: CloudWay 24 – Staff Accommodation Policy: Pilots & Cabin Crew > Accommodation Policy > 6. Special Provisions
+- Early check-in/late check-out managed for irregular operations.
+- Medical support/assistance from hotel or quick connections to local healthcare.
+- Emergency contact and escalation with CloudWay 24 Operations Control.
+--- [4] Company: CloudWay-24 | Document: staff (pilots and cabin crew) cab policy | Section: CloudWay 24 – Staff (Pilots and Cabin Crew) Cab Policy > Cab Booking Process
+1. Automatic Scheduling: Cabs are automatically scheduled based on the published crew roster.
+2. Self-Booking (Special Cases): If auto-scheduling fails, crew may book a cab using the approved CloudWay 24 Staff App or by contacting Crew Logistics at least 6 hours prior to pick-up.
+3. Confirmation: Crew members will receive SMS/app notifications with cab details two hours before pick-up.
+--- [5] Company: CloudWay-24 | Document: staff accommodation policy | Section: CloudWay 24 – Staff Accommodation Policy: Pilots & Cabin Crew > Accommodation Policy > 8. Feedback & Quality Control
+- Crew can submit hotel feedback via Crew App/website.
+- Regular review and audit of hotel partners to ensure compliance and crew satisfaction.
+
+======================================================================
+QUESTION q1040: What are the special features of CloudComfort's dining menu?
+EXPECTED PASSAGES:
+  [P1] (file: Fine-Dining Menus.md) CloudComfort offers enhanced meal choices and upgraded presentations compared to standard economy, bridging comfort and quality. Highlights include multi-course meals with Western, Asian, and Indian dishes, salads, bread rolls, rotating desserts, and various soft drinks and hot beverages.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: CloudWay-24 | Document: fine-dining menus | Section: CloudWay 24 Fine-Dining Menus (Class-wise Overview) > CloudComfort (Premium Economy)
+Highlights: - Multi-course meals with a choice of Western, Asian, and Indian dishes - Salads, fresh bread rolls, and more substantial entrees - Rotating desserts and fruit plates - A variety of soft drinks, juices, and complimentary hot beverages
+--- [2] Company: CloudWay-24 | Document: fine-dining menus | Section: CloudWay 24 Fine-Dining Menus (Class-wise Overview) > CloudComfort (Premium Economy)
+Overview: CloudComfort offers enhanced meal choices and upgraded presentations compared to standard economy, bridging comfort and quality.
+--- [3] Company: CloudWay-24 | Document: boeing 787 dreamliner | Section: Boeing 787 Dreamliner – CloudWay 24 Fleet Overview > Cabin Class Features > 3. CloudComfort (Premium Economy)
+- Seating: Wider seats, extra legroom (38" pitch), deeper recline
+- Amenities: Amenity kit, plush blanket & pillow
+- Entertainment: 13-inch personal screen
+- Dining: Upgraded meal selection, complimentary beverage service
+- Other: Priority boarding
+--- [4] Company: CloudWay-24 | Document: airbus a350 | Section: Airbus A350 – CloudWay 24 Fleet Overview > Class-wise Seating Capacity & Cabin Features > 3. CloudComfort (Premium Economy)
+- Seats: 32
+- Configuration: 2-4-2
+- Key Features:
+  - Wider seats with extra legroom (38" pitch)
+  - Enhanced recline and footrests
+  - 13" personal HD screen
+  - Welcome drink & upgraded meal options
+  - Power outlets & USB ports at every seat
+  - Dedicated cabin crew
+--- [5] Company: CloudWay-24 | Document: fine-dining menus | Section: CloudWay 24 Fine-Dining Menus (Class-wise Overview) > CloudSaver (Economy Class) > Special Meal Requests
+For all classes, a wide range of special meal requests (Vegan, Jain, Gluten-Free, Kosher, Child-friendly, Diabetic-friendly, and more) is available to pre-order when booking or through "Manage My Flight."
+
+======================================================================
+QUESTION q1032: What are the eligibility criteria for CloudWay 24's Trainee Pilot Programme?
+EXPECTED PASSAGES:
+  [P1] (file: Trainee Pilot Programme.md) Nationality: Indian citizens or Overseas Citizens of India (OCI) eligible to work in India.
+Age: 18 – 28 years at the time of application.
+Educational Qualification: Minimum 10+2 with Physics and Mathematics from a recognized board. Graduates (any discipline) preferred.
+Medical Fitness: Must possess (or be able to obtain) DGCA Class 1 Medical Certificate.
+Language Proficiency: Proficiency in English (spoken & written). Additional language skills are a plus.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: CloudWay-24 | Document: trainee pilot programme | Section: CloudWay 24 Trainee Pilot Programme > Application Process
+1. Online Application: Fill out the form on CloudWay24.com
+2. Screening Test: Aptitude and psychometric assessments.
+3. Personal Interview: Panel interview with training and HR teams.
+4. Medical Examination: DGCA Class 1 Medical.
+5. Final Selection: Offer letter and induction into the training academy.
+--- [2] Company: CloudWay-24 | Document: trainee pilot programme | Section: CloudWay 24 Trainee Pilot Programme
+CloudWay 24 is committed to nurturing the next generation of world-class aviators through its prestigious Trainee Pilot Programme. Designed for passionate and driven individuals, our programme combines rigorous academic instruction, state-of-the-art simulator training, and hands-on flight experience with our modern fleet of Boeing and Airbus aircraft.
+--- [3] Company: CloudWay-24 | Document: careers at cloudway 24 | Section: CloudWay 24 Careers: Administration Department > Current Openings: Flight Operations > 1. Trainee Pilot
+- Working Hours: As per flying roster; typically, flight duty periods with adequate rest per DGCA/EASA/FAA regulations.
+- Location: Mumbai, Delhi, Bengaluru (assigned base after selection)
+- Educational Qualifications:
+  - Minimum: 10+2 (Physics & Mathematics mandatory)
+  - Valid Commercial Pilot License (CPL) issued by DGCA/ICAO member state
+  - English Language Proficiency: Level 4 or above
+- Package: INR 15-18 lakhs per annum + benefits
+- Roles & Responsibilities:
+  - Undergo training on Boeing 787/Airbus A350/A380 as allocated.
+  - Assist in pre-flight checks, planning and cockpit preparation.
+  - Comply with all SOPs, safety, and regulatory standards.
+  - Develop and maintain proficiency through simulator and classroom training.
+  - Shadow certified pilots and support flight operations.
+--- [4] Company: CloudWay-24 | Document: trainee pilot programme | Section: CloudWay 24 Trainee Pilot Programme > Programme Highlights
+- Comprehensive Training: Ground school, simulator training, and inaircraft experience.
+- Fleet Exposure: Practical training on Boeing 787 Dreamliners, Airbus A350, and A380s.
+- Experienced Instructors: Learn from senior CloudWay 24 captains and industry experts.
+- Career Pathway: Successful trainees may join CloudWay 24 as Junior First Officers.
+- Stipend & Benefits: Competitive stipend during training, medical coverage, and travel benefits.
+--- [5] Company: CloudWay-24 | Document: staff (pilots and cabin crew) cab policy | Section: CloudWay 24 – Staff (Pilots and Cabin Crew) Cab Policy > Eligibility
+- Pilots: All full-time and contract cockpit crew operating CloudWay 24 flights.
+- Cabin Crew: All active CloudLux, CloudElite, CloudComfort, and CloudSaver in-flight crew members rostered on duty.

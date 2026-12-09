@@ -1,0 +1,696 @@
+JUDGE BATCH 51: 22 questions
+
+QUESTION q1020: How does CloudLux differ from CloudComfort on CloudWay 24?
+EXPECTED PASSAGES:
+  [P1] (file: How to Book a Flight.md) CloudWay 24 offers four cabin classes for passengers to choose from.
+  [P2] (file: How to Book a Flight.md) CloudLux is the First Class option, likely providing the most luxurious experience with premium services, while CloudComfort represents the Premium Economy class, combining comfort with affordability. Differences may include seat quality, service, and amenities.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: CloudWay-24 | Document: special baggage policy | Section: CloudWay 24 Special Baggage Policy > 2. Class-wise Special Baggage Allowance
+- Cabin Class: CloudLux (First Class) | Free Special Baggage Allowance: 2 special items included | Additional Fees: Additional items: Standard excess baggage fee | Priority Handling: Yes
+- Cabin Class: CloudElite (Business Class) | Free Special Baggage Allowance: 1 special item included | Additional Fees: Additional items: Standard excess baggage fee | Priority Handling: Yes
+- Cabin Class: CloudComfort (Premium Economy) | Free Special Baggage Allowance: No free inclusion | Additional Fees: All items: Standard excess baggage fee | Priority Handling: No
+- Cabin Class: CloudSaver (Economy) | Free Special Baggage Allowance: No free inclusion | Additional Fees: All items: Standard excess baggage fee | Priority Handling: No
+Note: Size and weight limits apply. Items above permitted weight/size may attract oversize/overweight charges.
+--- [2] Company: CloudWay-24 | Document: baggage allowance | Section: CloudWay 24 Baggage Allowance Policy > Cabin Baggage Allowance
+- Class: CloudLux (First) | Number of Bags: 2 | Max Weight (per bag): 10 kg each | Maximum Dimensions (L x W x H): 55 x 40 x 23 cm
+- Class: CloudElite (Business) | Number of Bags: 2 | Max Weight (per bag): 8 kg each | Maximum Dimensions (L x W x H): 55 x 40 x 23 cm
+- Class: CloudComfort (Premium Economy) | Number of Bags: 1 | Max Weight (per bag): 8 kg | Maximum Dimensions (L x W x H): 55 x 40 x 23 cm
+- Class: CloudSaver (Economy) | Number of Bags: 1 | Max Weight (per bag): 7 kg | Maximum Dimensions (L x W x H): 55 x 40 x 23 cm
+In addition: 1 small personal item (laptop bag/handbag) per passenger is permitted.
+--- [3] Company: CloudWay-24 | Document: boeing 787 dreamliner | Section: Boeing 787 Dreamliner – CloudWay 24 Fleet Overview > Cabin Class & Seating Configuration
+- Cabin Class: CloudLux | No. of Seats: 8 | Configuration: 1-2-1
+- Cabin Class: CloudElite | No. of Seats: 32 | Configuration: 1-2-1
+- Cabin Class: CloudComfort | No. of Seats: 40 | Configuration: 2-3-2
+- Cabin Class: CloudSaver | No. of Seats: 210 | Configuration: 3-3-3
+--- [4] Company: CloudWay-24 | Document: baggage allowance | Section: CloudWay 24 Baggage Allowance Policy > Checked Baggage Allowance
+- Class: CloudLux (First) | Number of Bags: 3 | Max Weight (per bag): 32 kg | Total Allowance: 96 kg
+- Class: CloudElite (Business) | Number of Bags: 2 | Max Weight (per bag): 32 kg | Total Allowance: 64 kg
+- Class: CloudComfort (Premium Economy) | Number of Bags: 2 | Max Weight (per bag): 23 kg | Total Allowance: 46 kg
+- Class: CloudSaver (Economy) | Number of Bags: 1 | Max Weight (per bag): 23 kg | Total Allowance: 23 kg
+Bags exceeding 158 cm (62 in) in total dimensions (L+W+H) or the permitted weight may incur excess baggage fees.
+--- [5] Company: CloudWay-24 | Document: boeing 787 dreamliner | Section: Boeing 787 Dreamliner – CloudWay 24 Fleet Overview > Cabin Class Features > 1. CloudLux (First Class)
+- Seating: 180° lie-flat suites with privacy doors
+- Amenities: Personal wardrobe, luxury amenity kit, plush duvet & pillow
+- Entertainment: 22-inch HD screen, noise-cancelling headphones
+- Dining: Gourmet à la carte dining, exclusive fine wines & spirits
+- Other: Priority boarding, chauffeur service (select routes), access to CloudWay 24 First Lounge
+
+======================================================================
+QUESTION q1017: Are explosives and fireworks allowed on CloudWay 24 flights?
+EXPECTED PASSAGES:
+  [P1] (file: Dangerous Goods Policy.md) Explosives and fireworks are not allowed in either check-in or hand baggage. This includes items such as fireworks, flares, party poppers, and ammunition.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: CloudWay-24 | Document: dangerous goods policy | Section: CloudWay 24 Dangerous Goods Policy > Dangerous Goods Allowance Table
+- Item Category: Explosives/Fireworks | Check-In Baggage: Not Allowed | Hand Baggage: Not Allowed | Remarks: Includes fireworks, flares, party poppers, ammunition.
+- Item Category: Compressed Gases (incl. LPG) | Check-In Baggage: Not Allowed | Hand Baggage: Not Allowed | Remarks: Includes butane, propane, oxygen cylinders (except for medical use with prior approval).
+- Item Category: Flammable Liquids | Check-In Baggage: Not Allowed | Hand Baggage: Not Allowed | Remarks: Includes paints, thinners, petrol, solvents, lighter fluid.
+- Item Category: Flammable Solids | Check-In Baggage: Not Allowed | Hand Baggage: Not Allowed | Remarks: Safety matches (1 small box per person in person only, not in bag)
+- Item Category: Poisons/Toxics | Check-In Baggage: Not Allowed | Hand Baggage: Not Allowed | Remarks: Includes pesticides, arsenic, cyanide.
+- Item Category: Radioactive Materials | Check-In Baggage: Not Allowed | Hand Baggage: Not Allowed | Remarks: For commercial shipment only, not allowed for passenger baggage.
+- Item Category: Corrosives | Check-In Baggage: Not Allowed | Hand Baggage: Not Allowed | Remarks: Includes batteries (industrial), mercury, acids, bleach.
+- Item Category: Lithium Batteries (Spare) | Check-In Baggage: * See Remarks | Hand Baggage: Up to 2, <=100Wh | Remarks: Only for personal electronic devices; spares in hand baggage only. Max 2 per passenger.
+- Item Category: Household Aerosols (Non-flammable, Non-toxic) | Check-In Baggage: * Limited qty | Hand Baggage: 100ml max each; total 1L | Remarks: Aerosols (toiletries) in hand baggage subject to liquid restrictions.
+- Item Category: Medicines/Personal Toiletries | Check-In Baggage: Allowed in limited qty | Hand Baggage: Limited qty (100ml each) | Remarks: Must be for personal use and non-explosive/non-flammable.
+- Item Category: Small Oxygen Cylinders (Medical Need) | Check-In Baggage: With Approval | Hand Baggage: With Approval | Remarks: Must be medically necessary, documentation required.
+- Item Category: Alcoholic Beverages | Check-In Baggage: ≤5L, <70% ABV | Hand Baggage: ≤100ml per bottle (in international transit as duty free) | Remarks: Must be sealed, per applicable duty-free regulations.
+- Item Category: Sharp Objects/Tools | Check-In Baggage: With Restrictions | Hand Baggage: Not Allowed | Remarks: Knives, box cutters, scissors with blades >6cm in check-in only.
+- Item Category: E-cigarettes/Vaping Devices | Check-In Baggage: Not Allowed in check-in | Hand Baggage: In hand baggage only | Remarks: Not for use onboard; spare batteries in hand baggage only.
+- Item Category: Power Banks | Check-In Baggage: Not Allowed | Hand Baggage: Max 2, <=100Wh each | Remarks: Not to be checked in under any circumstances.
+- Item Category: Self-heating Meals/Devices | Check-In Baggage: Not Allowed | Hand Baggage: Not Allowed | Remarks: Includes flameless ration heaters.
+--- [2] Company: CloudWay-24 | Document: special baggage policy | Section: CloudWay 24 Special Baggage Policy > 6. Exclusions and Restrictions
+- No carriage of explosive or incendiary items.
+- Restrictions applied for travel to/from certain destinations due to local laws.
+- Airline reserves the right to refuse any special baggage not meeting safety, security, or compliance requirements.
+--- [3] Company: CloudWay-24 | Document: special baggage policy | Section: CloudWay 24 Special Baggage Policy > 4. Advance Arrangement & Approval
+- Advance notification is mandatory for all firearms, ammunition, and oversized/fragile items.
+- Submit requests via “Manage My Flight” or contact CloudWay 24 Customer Service.
+- Confirmation required before travel.
+--- [4] Company: CloudWay-24 | Document: dangerous goods policy | Section: CloudWay 24 Dangerous Goods Policy
+As per international aviation safety regulations and CloudWay 24's commitment to passenger safety, certain items are classified as Dangerous Goods and are strictly regulated. Please review the following policy to ensure compliance and avoid inconvenience during travel.
+--- [5] Company: CloudWay-24 | Document: special baggage policy | Section: CloudWay 24 Special Baggage Policy
+CloudWay 24 offers customized handling and allowances for special baggage items across all travel classes. Passengers are encouraged to review class-wise entitlements and guidelines for items such as sports equipment, musical instruments, hunting/sport rifles, and ammunition.
+
+======================================================================
+QUESTION q1002: Why is feedback important to CloudWay 24?
+EXPECTED PASSAGES:
+  [P1] (file: Feedback or Complaints.md) At **CloudWay 24**, we are dedicated to providing you with the highest standard of service. Your feedback and complaints are invaluable to us as they help us improve your travel experience.
+  [P2] (file: Feedback or Complaints.md) CloudWay 24 values your input and strives to resolve all issues fairly, transparently, and promptly, ensuring your journey remains seamless. Thank you for helping us improve.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: CloudWay-24 | Document: feedback or complaints | Section: CloudWay 24 – Feedback & Complaints
+At CloudWay 24, we are dedicated to providing you with the highest standard of service. Your feedback and complaints are invaluable to us as they help us improve your travel experience. If you have any feedback, suggestions, or concerns regarding your recent journey, please reach out using any of the channels listed below.
+--- [2] Company: CloudWay-24 | Document: feedback or complaints | Section: CloudWay 24 – Feedback & Complaints > Commitment to Customers
+CloudWay 24 values your input and strives to resolve all issues fairly, transparently, and promptly, ensuring your journey remains seamless. Thank you for helping us improve.
+--- [3] Company: CloudWay-24 | Document: feedback or complaints | Section: CloudWay 24 – Feedback & Complaints > How to Share Your Feedback or File a Complaint > 1. Online Feedback/Complaint Form
+- Visit: CloudWay24.com/feedback (https://cloudway24.com/feedback) (Sample URL)
+- Fill out the form with details about your journey, feedback, or issue.
+- Provide your booking reference (PNR), flight details, and contact information for prompt assistance.
+--- [4] Company: CloudWay-24 | Document: feedback or complaints | Section: CloudWay 24 – Feedback & Complaints > How to Share Your Feedback or File a Complaint > 3. Customer Support Email
+- Email your feedback or complaint to: support@cloudway24.com (mailto:support@cloudway24.com)
+- Subject line: Feedback/Complaint – [Booking Reference/Flight Number]
+- Include details such as:
+  - Your full name
+  - Contact information
+  - Flight details (date/route/class)
+  - Description of your experience or issue
+  - Attach supporting documents (if any)
+--- [5] Company: CloudWay-24 | Document: careers at cloudway 24 | Section: Careers at CloudWay 24 > Why Join CloudWay 24?
+CloudWay 24 isn’t just an airline; it’s a global family that believes in connecting people, cultures, and opportunities through seamless travel experiences. We aspire to excellence in everything we do—whether in the air or on the ground. At CloudWay 24, your career can soar as high as our Dreamliners!
+
+======================================================================
+QUESTION q1004: Does CloudWay 24 offer customer support via email?
+EXPECTED PASSAGES:
+  [P1] (file: Feedback or Complaints.md) ### 3. **Customer Support Email**
+
+- Email your feedback or complaint to: [support@cloudway24.com](mailto:support@cloudway24.com)
+- Subject line: *Feedback/Complaint – [Booking Reference/Flight Number]*
+- Include details such as your full name, contact information, flight details, description of your experience or issue, and attach supporting documents (if any).
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: CloudWay-24 | Document: upgrade your seat | Section: Upgrade Your Seat with CloudWay 24 > Need Help?
+Contact our 24x7 customer support via:
+- Chat on the CloudWay24 app
+- Email: support@cloudway24.com
+- Phone: (Toll-free numbers available on the website)
+--- [2] Company: CloudWay-24 | Document: cloudway 24 - passenger rights | Section: CloudWay 24 – Passenger Rights > 7. Right to Customer Support and Redressal
+- 24/7 Support:
+  - Access to customer support via phone, email, and chat for queries or grievances.
+- Feedback & Complaint Resolution:
+  - Passengers can submit complaints online or through our app; we aim to resolve all issues in a fair and timely manner.
+--- [3] Company: CloudWay-24 | Document: feedback or complaints | Section: CloudWay 24 – Feedback & Complaints > How to Share Your Feedback or File a Complaint > 3. Customer Support Email
+- Email your feedback or complaint to: support@cloudway24.com (mailto:support@cloudway24.com)
+- Subject line: Feedback/Complaint – [Booking Reference/Flight Number]
+- Include details such as:
+  - Your full name
+  - Contact information
+  - Flight details (date/route/class)
+  - Description of your experience or issue
+  - Attach supporting documents (if any)
+--- [4] Company: CloudWay-24 | Document: change your seat | Section: Change Your Seat with CloudWay 24 > Need Help?
+If you have any trouble changing your seat, contact our 24/7 Customer Support via live chat, email, or phone through the CloudWay 24 app or website.
+--- [5] Company: CloudWay-24 | Document: special assistance | Section: Special Assistance at CloudWay 24 > Contact Us
+- Customer Care Hotline: [Insert local/international number]
+- Email: support@cloudway24.com
+- Website: CloudWay24.com (https://www.cloudway24.com/help/special-assistance)
+- At the Airport: Approach our Special Assistance Desk or any CloudWay 24 staff member.
+
+======================================================================
+QUESTION q1001: How can I share feedback or file a complaint regarding my travel experience with CloudWay 24?
+EXPECTED PASSAGES:
+  [P1] (file: Feedback or Complaints.md) At **CloudWay 24**, we are dedicated to providing you with the highest standard of service. Your feedback and complaints are invaluable to us as they help us improve your travel experience. If you have any feedback, suggestions, or concerns regarding your recent journey, please reach out using any of the channels listed below.
+  [P2] (file: Feedback or Complaints.md) ### 1. **Online Feedback/Complaint Form**
+
+- Visit: [CloudWay24.com/feedback](https://cloudway24.com/feedback)
+- Fill out the form with details about your journey, feedback, or issue.
+- Provide your booking reference (PNR), flight details, and contact information for prompt assistance.
+
+### 2. **CloudWay 24 Mobile App**
+
+- Open the CloudWay 24 app (available on iOS/Android)
+- Go to: `Support` > `Feedback & Complaints`
+- Complete the guided form and submit your comments or issue.
+
+### 3. **Customer Support Email**
+
+- Email your feedback or complaint to: [support@cloudway24.com](mailto:support@cloudway24.com)
+- Subject line: *Feedback/Complaint – [Booking Reference/Flight Number]*
+- Include details such as your full name, contact information, flight details, description of your experience or issue, and attach supporting documents (if any).
+
+### 4. **Customer Care Helpline**
+
+- Call us at: +91-22-1234-2424
+- Available 24/7 for immediate assistance
+
+### 5. **Airport Customer Service Desks**
+
+- Visit CloudWay 24 service desks at all main international airports (Mumbai, Delhi, Bengaluru).
+- Speak directly to a representative regarding your feedback or complaint.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: CloudWay-24 | Document: feedback or complaints | Section: CloudWay 24 – Feedback & Complaints > How to Share Your Feedback or File a Complaint > 3. Customer Support Email
+- Email your feedback or complaint to: support@cloudway24.com (mailto:support@cloudway24.com)
+- Subject line: Feedback/Complaint – [Booking Reference/Flight Number]
+- Include details such as:
+  - Your full name
+  - Contact information
+  - Flight details (date/route/class)
+  - Description of your experience or issue
+  - Attach supporting documents (if any)
+--- [2] Company: CloudWay-24 | Document: feedback or complaints | Section: CloudWay 24 – Feedback & Complaints > How to Share Your Feedback or File a Complaint > 1. Online Feedback/Complaint Form
+- Visit: CloudWay24.com/feedback (https://cloudway24.com/feedback) (Sample URL)
+- Fill out the form with details about your journey, feedback, or issue.
+- Provide your booking reference (PNR), flight details, and contact information for prompt assistance.
+--- [3] Company: CloudWay-24 | Document: feedback or complaints | Section: CloudWay 24 – Feedback & Complaints
+At CloudWay 24, we are dedicated to providing you with the highest standard of service. Your feedback and complaints are invaluable to us as they help us improve your travel experience. If you have any feedback, suggestions, or concerns regarding your recent journey, please reach out using any of the channels listed below.
+--- [4] Company: CloudWay-24 | Document: feedback or complaints | Section: CloudWay 24 – Feedback & Complaints > How to Share Your Feedback or File a Complaint > 2. CloudWay 24 Mobile App
+- Open the CloudWay 24 app (available on iOS/Android)
+- Go to: Support > Feedback & Complaints
+- Complete the guided form and submit your comments or issue.
+--- [5] Company: CloudWay-24 | Document: feedback or complaints | Section: CloudWay 24 – Feedback & Complaints > How to Share Your Feedback or File a Complaint > 5. Airport Customer Service Desks
+- Visit CloudWay 24 service desks at all main international airports (Mumbai, Delhi, Bengaluru).
+- Speak directly to a representative regarding your feedback or complaint.
+
+======================================================================
+QUESTION q1010: What payment options does CloudWay 24 offer for seat changes?
+EXPECTED PASSAGES:
+  [P1] (file: Change Your Seat.md) Payment Options: Credit Card, Debit Card, Netbanking, SkyPoints 24 Points (loyalty rewards).
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: CloudWay-24 | Document: upgrade your seat | Section: Upgrade Your Seat with CloudWay 24 > How to Upgrade Your Seat
+1. Visit Us Online or Use Our App
+  - Go to CloudWay24.com (https://cloudway24.com) or open the CloudWay24 app.
+  - Login to your account.
+2. Access "Manage My Flight"
+  - Select the booking you want to upgrade.
+  - Click on "Upgrade Your Seat."
+3. Choose Your Preferred Cabin Class
+  - View available seats across higher classes.
+  - Review upgrade costs in your preferred currency or pay with your SkyPoints 24 points.
+4. Make Payment
+  - Options: Credit card, Debit card, Netbanking, or SkyPoints 24 points.
+  - Confirm your upgrade.
+5. Receive Confirmation
+  - An updated e-ticket will be sent to your email and app.
+--- [2] Company: CloudWay-24 | Document: change your seat | Section: Change Your Seat with CloudWay 24 > How to Change Your Seat > 4. Choose Your Preferred Seat
+- View the interactive seat map for your selected flight.
+- Choose your new seat based on availability and cabin class:
+  - CloudLux (First Class)
+  - CloudElite (Business Class)
+  - CloudComfort (Premium Economy)
+  - CloudSaver (Economy)
+- Note: Some seats (such as extra legroom or preferred locations) may carry an additional charge.
+--- [3] Company: CloudWay-24 | Document: change your seat | Section: Change Your Seat with CloudWay 24 > Useful Information
+- You can change your seat up until online check-in closes (generally 1 hour before departure).
+- Seat changes are subject to availability.
+- Loyalty members may have complimentary or discounted seat change options depending on SkyPoints 24 tier status.
+--- [4] Company: CloudWay-24 | Document: modify trip dates | Section: Modify Trip Dates with CloudWay 24 > Steps to Modify Your Trip Dates > 7. Confirm and Pay
+- Agree to any additional charges if applicable (fare difference/change fee).
+- Choose your payment option (credit card, debit card, netbanking, or SkyPoints 24 points).
+- Complete the payment.
+--- [5] Company: CloudWay-24 | Document: change your seat | Section: Change Your Seat with CloudWay 24
+CloudWay 24 offers a simple and flexible process for changing your seat to suit your comfort and preference. Whether you want extra legroom, prefer a window or aisle seat, or wish to sit closer to the front, you can manage your seat selection seamlessly through our website or mobile app.
+
+======================================================================
+QUESTION q1008: How does CloudWay 24 handle denied boarding compared to other passenger rights?
+EXPECTED PASSAGES:
+  [P1] (file: CloudWay 24 – Passenger Rights.md) If you are denied boarding involuntarily (e.g., due to overbooking), you will be offered alternate travel options or a full refund, along with compensation as per regulatory norms. This is part of their commitment to the Right to Care & Assistance.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: CloudWay-24 | Document: cloudway 24 - passenger rights | Section: CloudWay 24 – Passenger Rights > 2. Right to Care & Assistance
+- Delays and Cancellations:
+  - If your flight is delayed by more than 2 hours or cancelled, you are entitled to meals, refreshments, and communication assistance (calls, emails).
+  - For overnight delays, you are entitled to hotel accommodation and ground transfers where applicable.
+- Denied Boarding:
+  - If you are denied boarding involuntarily (e.g., due to overbooking), you will be offered alternate travel options or a full refund, along with compensation as per regulatory norms.
+--- [2] Company: CloudWay-24 | Document: cloudway 24 - passenger rights | Section: CloudWay 24 – Passenger Rights
+CloudWay 24 is dedicated to upholding your rights and ensuring a seamless, fair, and enjoyable travel experience.
+--- [3] Company: CloudWay-24 | Document: cloudway 24 - passenger rights | Section: CloudWay 24 – Passenger Rights
+At CloudWay 24, we are committed to providing a safe, comfortable, and reliable travel experience for all our passengers. We believe in transparency, prompt communication, and protecting the interests of our travelers. Below are your fundamental passenger rights when flying with CloudWay 24.
+--- [4] Company: CloudWay-24 | Document: boarding process | Section: Boarding Process with CloudWay 24
+CloudWay 24 is committed to delivering a smooth and efficient boarding experience for all passengers. Below is an outline of the standard boarding process, from check-in to takeoff.
+--- [5] Company: CloudWay-24 | Document: cloudway 24 - passenger rights | Section: CloudWay 24 – Passenger Rights > 6. Right to Privacy and Data Protection
+- Secure Handling of Data:
+  - All personal and payment data is handled securely as per data protection laws and CloudWay 24 privacy policy.
+- Right to Opt-out:
+  - You can opt-out of promotional communications at any time.
+
+======================================================================
+QUESTION q1005: What are the fundamental passenger rights at CloudWay 24?
+EXPECTED PASSAGES:
+  [P1] (file: CloudWay 24 – Passenger Rights.md) At CloudWay 24, we are committed to providing a safe, comfortable, and reliable travel experience for all our passengers. We believe in transparency, prompt communication, and protecting the interests of our travelers. Below are your fundamental passenger rights when flying with CloudWay 24.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: CloudWay-24 | Document: cloudway 24 - passenger rights | Section: CloudWay 24 – Passenger Rights
+At CloudWay 24, we are committed to providing a safe, comfortable, and reliable travel experience for all our passengers. We believe in transparency, prompt communication, and protecting the interests of our travelers. Below are your fundamental passenger rights when flying with CloudWay 24.
+--- [2] Company: CloudWay-24 | Document: cloudway 24 - passenger rights | Section: CloudWay 24 – Passenger Rights > 6. Right to Privacy and Data Protection
+- Secure Handling of Data:
+  - All personal and payment data is handled securely as per data protection laws and CloudWay 24 privacy policy.
+- Right to Opt-out:
+  - You can opt-out of promotional communications at any time.
+--- [3] Company: CloudWay-24 | Document: cloudway 24 - passenger rights | Section: CloudWay 24 – Passenger Rights
+CloudWay 24 is dedicated to upholding your rights and ensuring a seamless, fair, and enjoyable travel experience.
+--- [4] Company: CloudWay-24 | Document: cloudway 24 - passenger rights | Section: CloudWay 24 – Passenger Rights > 2. Right to Care & Assistance
+- Delays and Cancellations:
+  - If your flight is delayed by more than 2 hours or cancelled, you are entitled to meals, refreshments, and communication assistance (calls, emails).
+  - For overnight delays, you are entitled to hotel accommodation and ground transfers where applicable.
+- Denied Boarding:
+  - If you are denied boarding involuntarily (e.g., due to overbooking), you will be offered alternate travel options or a full refund, along with compensation as per regulatory norms.
+--- [5] Company: CloudWay-24 | Document: special assistance | Section: Special Assistance at CloudWay 24
+CloudWay 24 is committed to making air travel accessible, comfortable, and convenient for every passenger. If you require any kind of special assistance for your journey, our dedicated team is here to help at every step – from booking your ticket to arriving at your final destination.
+
+======================================================================
+QUESTION q1016: How can I get approval for traveling with medical oxygen cylinders on CloudWay 24?
+EXPECTED PASSAGES:
+  [P1] (file: Dangerous Goods Policy.md) Small oxygen cylinders for medical needs are allowed with approval in both check-in and hand baggage. They must be medically necessary, and documentation is required for approval.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: CloudWay-24 | Document: special assistance | Section: Special Assistance at CloudWay 24 > Types of Special Assistance We Offer > Medical Assistance
+- Oxygen cylinders and related devices, subject to prior approval
+- Assistance for passengers traveling with personal medical equipment or medication
+- Stretcher service on select flights (by prior arrangement and subject to charges)
+--- [2] Company: CloudWay-24 | Document: special assistance | Section: Special Assistance at CloudWay 24 > Guidelines & Additional Information
+- Advance Notice: Some services require advance notification and submission of medical documents.
+- Medical Fitness: In certain cases, a Medical Information Form (MEDIF) may be required from your doctor.
+- Traveling with Assistance Devices: Mobility aids such as wheelchairs and crutches are carried free of charge, subject to space and safety regulations.
+--- [3] Company: CloudWay-24 | Document: special baggage policy | Section: CloudWay 24 Special Baggage Policy > 4. Advance Arrangement & Approval
+- Advance notification is mandatory for all firearms, ammunition, and oversized/fragile items.
+- Submit requests via “Manage My Flight” or contact CloudWay 24 Customer Service.
+- Confirmation required before travel.
+--- [4] Company: CloudWay-24 | Document: visa and passport requirements asia | Section: Visa and Passport Requirements for Destinations in Asia > Important Notes
+- Visa and entry requirements can change without notice.
+  - Always confirm the latest requirements from official government sources or the respective country's embassy/consulate before booking.
+- CloudWay 24 does not guarantee travel or immigration approval.
+  - Passengers are responsible for securing valid travel documents.
+--- [5] Company: CloudWay-24 | Document: boarding process | Section: Boarding Process with CloudWay 24 > 1. Check-In
+- Online Check-In:
+  - Available 48 to 2 hours prior to departure via CloudWay24.com (https://cloudway24.com) or the CloudWay 24 app (iOS & Android).
+- Airport Check-In Counters:
+  - Open 3 hours before international departures and close 60 minutes prior to departure.
+- Required Documents:
+  - Passport, visa (if required), and valid ticket/boarding pass.
+
+======================================================================
+QUESTION q1003: What steps do CloudWay 24 take after receiving a feedback or complaint?
+EXPECTED PASSAGES:
+  [P1] (file: Feedback or Complaints.md) ## What Happens Next?
+
+- **Acknowledgement:** You will receive an acknowledgement within 24 hours of submitting your feedback or complaint.
+- **Investigation:** Our customer care team will review and investigate your case thoroughly.
+- **Resolution:** You will receive a response and resolution via email or phone within 7 business days. Complex cases may require additional time.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: CloudWay-24 | Document: feedback or complaints | Section: CloudWay 24 – Feedback & Complaints > What Happens Next?
+- Acknowledgement: You will receive an acknowledgement within 24 hours of submitting your feedback or complaint.
+- Investigation: Our customer care team will review and investigate your case thoroughly.
+- Resolution: You will receive a response and resolution via email or phone within 7 business days. Complex cases may require additional time.
+--- [2] Company: CloudWay-24 | Document: feedback or complaints | Section: CloudWay 24 – Feedback & Complaints
+At CloudWay 24, we are dedicated to providing you with the highest standard of service. Your feedback and complaints are invaluable to us as they help us improve your travel experience. If you have any feedback, suggestions, or concerns regarding your recent journey, please reach out using any of the channels listed below.
+--- [3] Company: CloudWay-24 | Document: feedback or complaints | Section: CloudWay 24 – Feedback & Complaints > How to Share Your Feedback or File a Complaint > 1. Online Feedback/Complaint Form
+- Visit: CloudWay24.com/feedback (https://cloudway24.com/feedback) (Sample URL)
+- Fill out the form with details about your journey, feedback, or issue.
+- Provide your booking reference (PNR), flight details, and contact information for prompt assistance.
+--- [4] Company: CloudWay-24 | Document: feedback or complaints | Section: CloudWay 24 – Feedback & Complaints > How to Share Your Feedback or File a Complaint > 3. Customer Support Email
+- Email your feedback or complaint to: support@cloudway24.com (mailto:support@cloudway24.com)
+- Subject line: Feedback/Complaint – [Booking Reference/Flight Number]
+- Include details such as:
+  - Your full name
+  - Contact information
+  - Flight details (date/route/class)
+  - Description of your experience or issue
+  - Attach supporting documents (if any)
+--- [5] Company: CloudWay-24 | Document: feedback or complaints | Section: CloudWay 24 – Feedback & Complaints > Commitment to Customers
+CloudWay 24 values your input and strives to resolve all issues fairly, transparently, and promptly, ensuring your journey remains seamless. Thank you for helping us improve.
+
+======================================================================
+QUESTION q1014: What is the Dangerous Goods policy of CloudWay 24?
+EXPECTED PASSAGES:
+  [P1] (file: Dangerous Goods Policy.md) As per international aviation safety regulations and CloudWay 24's commitment to passenger safety, certain items are classified as **Dangerous Goods** and are strictly regulated. Please review the following policy to ensure compliance and avoid inconvenience during travel.
+  [P2] (file: Dangerous Goods Policy.md) General guidelines include the prohibition of items that risk health, safety, property, or the environment, a declaration requirement at check-in, and special permission for some items with prior approval.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: CloudWay-24 | Document: dangerous goods policy | Section: CloudWay 24 Dangerous Goods Policy
+As per international aviation safety regulations and CloudWay 24's commitment to passenger safety, certain items are classified as Dangerous Goods and are strictly regulated. Please review the following policy to ensure compliance and avoid inconvenience during travel.
+--- [2] Company: CloudWay-24 | Document: dangerous goods policy | Section: CloudWay 24 Dangerous Goods Policy > General Guidelines
+- Prohibited Items: Items that present a risk to health, safety, property, or the environment are strictly prohibited.
+- Declaration: All dangerous goods must be declared at the time of check-in.
+- Special Permission: Some items may be allowed only with prior approval.
+--- [3] Company: CloudWay-24 | Document: baggage allowance | Section: CloudWay 24 Baggage Allowance Policy > Important Guidelines
+- All baggage must be properly labeled with your name and contact information.
+- Carry-on luggage must fit in the overhead bin or under the seat.
+- Dangerous or prohibited items not allowed.
+--- [4] Company: CloudWay-24 | Document: special baggage policy | Section: CloudWay 24 Special Baggage Policy > 4. Advance Arrangement & Approval
+- Advance notification is mandatory for all firearms, ammunition, and oversized/fragile items.
+- Submit requests via “Manage My Flight” or contact CloudWay 24 Customer Service.
+- Confirmation required before travel.
+--- [5] Company: CloudWay-24 | Document: damaged baggage policy | Section: Damaged Baggage Policy – CloudWay 24 > Overview
+At CloudWay 24, we strive to ensure the safety and care of your baggage throughout your journey. However, in the rare event your baggage is damaged during transit, we are committed to addressing your concerns promptly and fairly.
+
+======================================================================
+QUESTION q0981: What are the different cabin classes available for upgrade at CloudWay 24?
+EXPECTED PASSAGES:
+  [P1] (file: Upgrade Your Seat.md) - **CloudSaver (Economy)** → **CloudComfort (Premium Economy)**
+- **CloudComfort (Premium Economy)** → **CloudElite (Business Class)**
+- **CloudElite (Business Class)** → **CloudLux (First Class)**
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: CloudWay-24 | Document: upgrade your seat | Section: Upgrade Your Seat with CloudWay 24 > Cabin Classes Available for Upgrade
+- CloudSaver (Economy) → CloudComfort (Premium Economy)
+- CloudComfort (Premium Economy) → CloudElite (Business Class)
+- CloudElite (Business Class) → CloudLux (First Class)
+--- [2] Company: CloudWay-24 | Document: how to book a flight | Section: How to Book a Flight with CloudWay 24 > Step-by-Step Guide to Booking a Flight > 5. Pick Your Cabin Class
+- CloudLux (First Class)
+- CloudElite (Business Class)
+- CloudComfort (Premium Economy)
+- CloudSaver (Economy)
+--- [3] Company: CloudWay-24 | Document: change your seat | Section: Change Your Seat with CloudWay 24 > How to Change Your Seat > 4. Choose Your Preferred Seat
+- View the interactive seat map for your selected flight.
+- Choose your new seat based on availability and cabin class:
+  - CloudLux (First Class)
+  - CloudElite (Business Class)
+  - CloudComfort (Premium Economy)
+  - CloudSaver (Economy)
+- Note: Some seats (such as extra legroom or preferred locations) may carry an additional charge.
+--- [4] Company: CloudWay-24 | Document: boeing 787 dreamliner | Section: Boeing 787 Dreamliner – CloudWay 24 Fleet Overview > Cabin Class & Seating Configuration
+- Cabin Class: CloudLux | No. of Seats: 8 | Configuration: 1-2-1
+- Cabin Class: CloudElite | No. of Seats: 32 | Configuration: 1-2-1
+- Cabin Class: CloudComfort | No. of Seats: 40 | Configuration: 2-3-2
+- Cabin Class: CloudSaver | No. of Seats: 210 | Configuration: 3-3-3
+--- [5] Company: CloudWay-24 | Document: special baggage policy | Section: CloudWay 24 Special Baggage Policy > 2. Class-wise Special Baggage Allowance
+- Cabin Class: CloudLux (First Class) | Free Special Baggage Allowance: 2 special items included | Additional Fees: Additional items: Standard excess baggage fee | Priority Handling: Yes
+- Cabin Class: CloudElite (Business Class) | Free Special Baggage Allowance: 1 special item included | Additional Fees: Additional items: Standard excess baggage fee | Priority Handling: Yes
+- Cabin Class: CloudComfort (Premium Economy) | Free Special Baggage Allowance: No free inclusion | Additional Fees: All items: Standard excess baggage fee | Priority Handling: No
+- Cabin Class: CloudSaver (Economy) | Free Special Baggage Allowance: No free inclusion | Additional Fees: All items: Standard excess baggage fee | Priority Handling: No
+Note: Size and weight limits apply. Items above permitted weight/size may attract oversize/overweight charges.
+
+======================================================================
+QUESTION q1009: How do I change my seat with CloudWay 24?
+EXPECTED PASSAGES:
+  [P1] (file: Change Your Seat.md) CloudWay 24 offers a simple and flexible process for changing your seat to suit your comfort and preference. Whether you want extra legroom, prefer a window or aisle seat, or wish to sit closer to the front, you can manage your seat selection seamlessly through our website or mobile app.
+  [P2] (file: Change Your Seat.md) 1. Log in to Your Account: Visit [CloudWay24.com](https://cloudway24.com) or open the CloudWay24 App (iOS & Android). Log in using your registered email or mobile number.
+  [P3] (file: Change Your Seat.md) 2. Navigate to “Manage My Flight”: Select Manage My Flight from the main menu/dashboard. Enter your booking reference (PNR) and last name to access your reservation.
+  [P4] (file: Change Your Seat.md) 3. Select “Change Your Seat” Option: Find your upcoming journey from the list. Click on Change your seat under your flight details.
+  [P5] (file: Change Your Seat.md) 4. Choose Your Preferred Seat: View the interactive seat map for your selected flight. Choose your new seat based on availability and cabin class. Note: Some seats may carry an additional charge.
+  [P6] (file: Change Your Seat.md) 5. Review & Confirm: Confirm your new seat selection and receive instant confirmation and an updated boarding pass.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: CloudWay-24 | Document: change your seat | Section: Change Your Seat with CloudWay 24 > How to Change Your Seat > 1. Log in to Your Account
+- Visit CloudWay24.com (https://cloudway24.com) or open the CloudWay24 App (iOS & Android).
+- Log in using your registered email or mobile number.
+--- [2] Company: CloudWay-24 | Document: change your seat | Section: Change Your Seat with CloudWay 24
+CloudWay 24 offers a simple and flexible process for changing your seat to suit your comfort and preference. Whether you want extra legroom, prefer a window or aisle seat, or wish to sit closer to the front, you can manage your seat selection seamlessly through our website or mobile app.
+--- [3] Company: CloudWay-24 | Document: upgrade your seat | Section: Upgrade Your Seat with CloudWay 24 > How to Upgrade Your Seat
+1. Visit Us Online or Use Our App
+  - Go to CloudWay24.com (https://cloudway24.com) or open the CloudWay24 app.
+  - Login to your account.
+2. Access "Manage My Flight"
+  - Select the booking you want to upgrade.
+  - Click on "Upgrade Your Seat."
+3. Choose Your Preferred Cabin Class
+  - View available seats across higher classes.
+  - Review upgrade costs in your preferred currency or pay with your SkyPoints 24 points.
+4. Make Payment
+  - Options: Credit card, Debit card, Netbanking, or SkyPoints 24 points.
+  - Confirm your upgrade.
+5. Receive Confirmation
+  - An updated e-ticket will be sent to your email and app.
+--- [4] Company: CloudWay-24 | Document: change your seat | Section: Change Your Seat with CloudWay 24 > How to Change Your Seat > 3. Select “Change Your Seat” Option
+- Find your upcoming journey from the list.
+- Click on Change your seat under your flight details.
+--- [5] Company: CloudWay-24 | Document: change your seat | Section: Change Your Seat with CloudWay 24 > Useful Information
+- You can change your seat up until online check-in closes (generally 1 hour before departure).
+- Seat changes are subject to availability.
+- Loyalty members may have complimentary or discounted seat change options depending on SkyPoints 24 tier status.
+
+======================================================================
+QUESTION q1019: Tell me about the additional features CloudWay 24 offers.
+EXPECTED PASSAGES:
+  [P1] (file: How to Book a Flight.md) CloudWay 24 provides several additional features to enhance your travel experience.
+  [P2] (file: How to Book a Flight.md) Manage My Flight: This includes options to cancel or change your booking, choose or change your seat, upgrade your flight, manage chauffeur-drive, book accessible travel, and check-in online.
+For additional assistance, visit CloudWay24.com or use in-app support for further help.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: CloudWay-24 | Document: how to book a flight | Section: How to Book a Flight with CloudWay 24 > Additional Features
+Enjoy a seamless booking and flying experience with CloudWay 24 – Seamless Skies, Global Reach.
+--- [2] Company: CloudWay-24 | Document: student offers | Section: CloudWay 24 – Student Offers
+CloudWay 24 recognizes the unique travel needs of students pursuing education or attending academic events across the globe. Our exclusive Student Offers provide valuable benefits and flexibility, making international journeys more affordable and comfortable!
+--- [3] Company: CloudWay-24 | Document: change your seat | Section: Change Your Seat with CloudWay 24
+CloudWay 24 offers a simple and flexible process for changing your seat to suit your comfort and preference. Whether you want extra legroom, prefer a window or aisle seat, or wish to sit closer to the front, you can manage your seat selection seamlessly through our website or mobile app.
+--- [4] Company: CloudWay-24 | Document: upgrade your seat | Section: Upgrade Your Seat with CloudWay 24
+CloudWay 24 is committed to providing exceptional comfort and flexibility for all our passengers. Whether you seek additional legroom or wish to experience our top-tier service and amenities, upgrading your seat is seamless with CloudWay 24.
+--- [5] Company: CloudWay-24 | Document: baggage allowance | Section: CloudWay 24 Baggage Allowance Policy
+CloudWay 24 offers generous and convenient baggage allowances tailored to each cabin class, ensuring a comfortable and seamless journey for all passengers.
+
+======================================================================
+QUESTION q1013: How does seat selection differ among cabin classes on CloudWay 24?
+EXPECTED PASSAGES:
+  [P1] (file: Change Your Seat.md) CloudWay 24 offers different cabin classes for seat selection:
+- CloudLux (First Class)
+- CloudElite (Business Class)
+- CloudComfort (Premium Economy)
+- CloudSaver (Economy)
+  [P2] (file: Change Your Seat.md) Seats in certain locations, such as extra legroom or preferred locations, may carry an additional charge.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: CloudWay-24 | Document: change your seat | Section: Change Your Seat with CloudWay 24 > How to Change Your Seat > 4. Choose Your Preferred Seat
+- View the interactive seat map for your selected flight.
+- Choose your new seat based on availability and cabin class:
+  - CloudLux (First Class)
+  - CloudElite (Business Class)
+  - CloudComfort (Premium Economy)
+  - CloudSaver (Economy)
+- Note: Some seats (such as extra legroom or preferred locations) may carry an additional charge.
+--- [2] Company: CloudWay-24 | Document: boeing 787 dreamliner | Section: Boeing 787 Dreamliner – CloudWay 24 Fleet Overview > Cabin Class & Seating Configuration
+- Cabin Class: CloudLux | No. of Seats: 8 | Configuration: 1-2-1
+- Cabin Class: CloudElite | No. of Seats: 32 | Configuration: 1-2-1
+- Cabin Class: CloudComfort | No. of Seats: 40 | Configuration: 2-3-2
+- Cabin Class: CloudSaver | No. of Seats: 210 | Configuration: 3-3-3
+--- [3] Company: CloudWay-24 | Document: upgrade your seat | Section: Upgrade Your Seat with CloudWay 24 > Cabin Classes Available for Upgrade
+- CloudSaver (Economy) → CloudComfort (Premium Economy)
+- CloudComfort (Premium Economy) → CloudElite (Business Class)
+- CloudElite (Business Class) → CloudLux (First Class)
+--- [4] Company: CloudWay-24 | Document: boeing 787 dreamliner | Section: Boeing 787 Dreamliner – CloudWay 24 Fleet Overview > Cabin Class Features > 1. CloudLux (First Class)
+- Seating: 180° lie-flat suites with privacy doors
+- Amenities: Personal wardrobe, luxury amenity kit, plush duvet & pillow
+- Entertainment: 22-inch HD screen, noise-cancelling headphones
+- Dining: Gourmet à la carte dining, exclusive fine wines & spirits
+- Other: Priority boarding, chauffeur service (select routes), access to CloudWay 24 First Lounge
+--- [5] Company: CloudWay-24 | Document: change your seat | Section: Change Your Seat with CloudWay 24
+CloudWay 24 offers a simple and flexible process for changing your seat to suit your comfort and preference. Whether you want extra legroom, prefer a window or aisle seat, or wish to sit closer to the front, you can manage your seat selection seamlessly through our website or mobile app.
+
+======================================================================
+QUESTION q1018: How do I book a flight with CloudWay 24?
+EXPECTED PASSAGES:
+  [P1] (file: How to Book a Flight.md) CloudWay 24 offers an easy and seamless booking experience via their website and mobile app (available for iOS and Android). Follow these steps to book your next international journey!
+  [P2] (file: How to Book a Flight.md) 1. Sign Up / Log In: Visit CloudWay24.com or open the CloudWay 24 app. Sign up or log in using your email address or mobile number.
+2. Start Your Booking: Click or tap on "Plan My Flight".
+3. Select Your Trip Type: Choose either Round Trip or One Way.
+4. Choose Your Route: Select your Source city and Destination city. Enter preferred departure and (if round-trip) return dates.
+5. Pick Your Cabin Class: Options include CloudLux, CloudElite, CloudComfort, or CloudSaver.
+6. Confirm Flight Options: Browse available flights and select the one that best suits your schedule and preferences.
+7. Enter Passenger Details: Fill in details for all travelers in your booking.
+8. Payment: Choose your payment method such as Credit Card, Debit Card, Netbanking, or SkyPoints 24 loyalty points.
+9. Booking Confirmation: Receive an instant booking confirmation via email and SMS.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: CloudWay-24 | Document: how to book a flight | Section: How to Book a Flight with CloudWay 24 > Step-by-Step Guide to Booking a Flight > 1. Sign Up / Log In
+- Visit CloudWay24.com (https://cloudway24.com) or open the CloudWay 24 app.
+- Sign up or log in using your email address or mobile number.
+--- [2] Company: CloudWay-24 | Document: student offers | Section: CloudWay 24 – Student Offers > How to Book the Student Offer?
+1. Sign Up/Login
+  - Register on CloudWay24.com (https://CloudWay24.com) or the CloudWay24 App
+  - (Email or mobile verification required)
+2. Plan Your Flight
+  - Select “Student Fare” when booking.
+  - Choose your route, travel dates, and cabin class.
+3. Upload/Verify Student ID
+  - At checkout, upload a valid student ID/admission letter for verification.
+4. Pay Securely
+  - Choose your preferred payment option:
+  - Credit Card
+  - Debit Card
+  - Netbanking
+  - SkyPoints 24 points
+--- [3] Company: CloudWay-24 | Document: how to book a flight | Section: How to Book a Flight with CloudWay 24
+CloudWay 24 offers an easy and seamless booking experience via their website and mobile app (available for iOS and Android). Follow these steps to book your next international journey!
+--- [4] Company: CloudWay-24 | Document: armed forces discount program | Section: CloudWay 24 | Armed Forces Discount Program > 📝 How to Avail:
+1. Sign Up / Login with your email or mobile on CloudWay24.com (https://CloudWay24.com) or the CloudWay24 App (iOS/Android).
+2. Select “Plan My Flight” and enter your round trip or one-way details.
+3. On the passenger details page, choose “Armed Forces Discount” and upload valid service/retirement ID proof.
+4. Proceed to payment — discounted fare and baggage benefits will be automatically applied.
+5. Complete booking using credit/debit card, netbanking, or SkyPoints 24 points.
+--- [5] Company: CloudWay-24 | Document: how to earn skypoints | Section: How to Earn SkyPoints 24 with CloudWay 24 > How to Maximize Points
+- Book directly: Reserve flights via CloudWay24.com or the official app for full points.
+- Choose higher cabins: Higher fares (CloudLux, CloudElite) yield more points.
+- Link your SkyPoints 24 number: Always provide your membership number for every eligible booking and purchase.
+- Look out for double/mileage bonus promotions!
+
+======================================================================
+QUESTION q1015: How does CloudWay 24 handle lithium batteries compared to alcoholic beverages?
+EXPECTED PASSAGES:
+  [P1] (file: Dangerous Goods Policy.md) Lithium batteries are allowed with specific restrictions: spares must be carried in hand baggage only, with a maximum of two per passenger, each up to 100Wh.
+  [P2] (file: Dangerous Goods Policy.md) Alcoholic beverages are allowed up to 5L in check-in with less than 70% ABV, and up to 100ml per bottle in hand baggage during international transit as duty-free, provided they are sealed according to applicable regulations.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: CloudWay-24 | Document: dangerous goods policy | Section: CloudWay 24 Dangerous Goods Policy > Dangerous Goods Allowance Table
+- Item Category: Explosives/Fireworks | Check-In Baggage: Not Allowed | Hand Baggage: Not Allowed | Remarks: Includes fireworks, flares, party poppers, ammunition.
+- Item Category: Compressed Gases (incl. LPG) | Check-In Baggage: Not Allowed | Hand Baggage: Not Allowed | Remarks: Includes butane, propane, oxygen cylinders (except for medical use with prior approval).
+- Item Category: Flammable Liquids | Check-In Baggage: Not Allowed | Hand Baggage: Not Allowed | Remarks: Includes paints, thinners, petrol, solvents, lighter fluid.
+- Item Category: Flammable Solids | Check-In Baggage: Not Allowed | Hand Baggage: Not Allowed | Remarks: Safety matches (1 small box per person in person only, not in bag)
+- Item Category: Poisons/Toxics | Check-In Baggage: Not Allowed | Hand Baggage: Not Allowed | Remarks: Includes pesticides, arsenic, cyanide.
+- Item Category: Radioactive Materials | Check-In Baggage: Not Allowed | Hand Baggage: Not Allowed | Remarks: For commercial shipment only, not allowed for passenger baggage.
+- Item Category: Corrosives | Check-In Baggage: Not Allowed | Hand Baggage: Not Allowed | Remarks: Includes batteries (industrial), mercury, acids, bleach.
+- Item Category: Lithium Batteries (Spare) | Check-In Baggage: * See Remarks | Hand Baggage: Up to 2, <=100Wh | Remarks: Only for personal electronic devices; spares in hand baggage only. Max 2 per passenger.
+- Item Category: Household Aerosols (Non-flammable, Non-toxic) | Check-In Baggage: * Limited qty | Hand Baggage: 100ml max each; total 1L | Remarks: Aerosols (toiletries) in hand baggage subject to liquid restrictions.
+- Item Category: Medicines/Personal Toiletries | Check-In Baggage: Allowed in limited qty | Hand Baggage: Limited qty (100ml each) | Remarks: Must be for personal use and non-explosive/non-flammable.
+- Item Category: Small Oxygen Cylinders (Medical Need) | Check-In Baggage: With Approval | Hand Baggage: With Approval | Remarks: Must be medically necessary, documentation required.
+- Item Category: Alcoholic Beverages | Check-In Baggage: ≤5L, <70% ABV | Hand Baggage: ≤100ml per bottle (in international transit as duty free) | Remarks: Must be sealed, per applicable duty-free regulations.
+- Item Category: Sharp Objects/Tools | Check-In Baggage: With Restrictions | Hand Baggage: Not Allowed | Remarks: Knives, box cutters, scissors with blades >6cm in check-in only.
+- Item Category: E-cigarettes/Vaping Devices | Check-In Baggage: Not Allowed in check-in | Hand Baggage: In hand baggage only | Remarks: Not for use onboard; spare batteries in hand baggage only.
+- Item Category: Power Banks | Check-In Baggage: Not Allowed | Hand Baggage: Max 2, <=100Wh each | Remarks: Not to be checked in under any circumstances.
+- Item Category: Self-heating Meals/Devices | Check-In Baggage: Not Allowed | Hand Baggage: Not Allowed | Remarks: Includes flameless ration heaters.
+--- [2] Company: CloudWay-24 | Document: dangerous goods policy | Section: CloudWay 24 Dangerous Goods Policy > Important Notes
+- Liquids, Gels, Aerosols: In hand baggage, each container must be 100ml or less; total may not exceed 1 litre per passenger (packed in a clear, resealable bag).
+- Electronics: Lithium battery-operated equipment may be carried in both check-in and hand baggage, but spares must only be in hand baggage and protected from short-circuiting.
+- Sharp Items: Prohibited in hand baggage. Limited sizes and types may go in checked baggage if securely packed.
+--- [3] Company: CloudWay-24 | Document: special baggage policy | Section: CloudWay 24 Special Baggage Policy
+CloudWay 24 offers customized handling and allowances for special baggage items across all travel classes. Passengers are encouraged to review class-wise entitlements and guidelines for items such as sports equipment, musical instruments, hunting/sport rifles, and ammunition.
+--- [4] Company: CloudWay-24 | Document: boeing 787 dreamliner | Section: Boeing 787 Dreamliner – CloudWay 24 Fleet Overview
+CloudWay 24 operates a modern fleet of Boeing 787 Dreamliners, renowned for their fuel efficiency, passenger comfort, and advanced technology. Below is an overview of the aircraft’s seating capacity and detailed breakdown of class-wise cabin features as configured for CloudWay 24’s international long-haul service.
+--- [5] Company: CloudWay-24 | Document: staff expense claim procedure | Section: CloudWay 24 Staff Expense Claim Procedure > 1. Eligible Expenses
+- Meals & Refreshments: When not provided by CloudWay 24 during layovers.
+- Communication Costs: Work-related calls/internet when airline-provided options are unavailable.
+- Uniform Maintenance: Laundry or pressing services during extended layovers (minimum 2 nights).
+- Official Miscellaneous Purchases: Items bought at the explicit request of a supervisor (e.g., minor crew supplies).
+- Other Approved Costs: As pre-authorized by Flight Operations or Cabin Services Management.
+Personal entertainment, alcohol (unless required for official functions), souvenirs, or gifts are NOT reimbursable.
+
+======================================================================
+QUESTION q1011: Why might a customer prefer to change their seat on CloudWay 24?
+EXPECTED PASSAGES:
+  [P1] (file: Change Your Seat.md) CloudWay 24 offers a simple and flexible process for changing your seat to suit your comfort and preference. Customers may desire extra legroom, a preference for window or aisle seats, or a wish to sit closer to the front.
+  [P2] (file: Change Your Seat.md) Loyalty members may have complimentary or discounted seat change options depending on SkyPoints 24 tier status.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: CloudWay-24 | Document: change your seat | Section: Change Your Seat with CloudWay 24
+CloudWay 24 offers a simple and flexible process for changing your seat to suit your comfort and preference. Whether you want extra legroom, prefer a window or aisle seat, or wish to sit closer to the front, you can manage your seat selection seamlessly through our website or mobile app.
+--- [2] Company: CloudWay-24 | Document: upgrade your seat | Section: Upgrade Your Seat with CloudWay 24
+CloudWay 24 is committed to providing exceptional comfort and flexibility for all our passengers. Whether you seek additional legroom or wish to experience our top-tier service and amenities, upgrading your seat is seamless with CloudWay 24.
+--- [3] Company: CloudWay-24 | Document: change your seat | Section: Change Your Seat with CloudWay 24 > Useful Information
+- You can change your seat up until online check-in closes (generally 1 hour before departure).
+- Seat changes are subject to availability.
+- Loyalty members may have complimentary or discounted seat change options depending on SkyPoints 24 tier status.
+--- [4] Company: CloudWay-24 | Document: upgrade your seat | Section: Upgrade Your Seat with CloudWay 24 > Why Upgrade?
+- Enhanced Comfort: Enjoy wider seats, additional legroom, and premium cabin amenities.
+- Exclusive Services: Priority check-in, extra baggage allowance, gourmet meals, and lounge access (varies by cabin).
+- Personalized Experience: Dedicated crew and a curated selection of entertainment and dining options.
+--- [5] Company: CloudWay-24 | Document: change your seat | Section: Change Your Seat with CloudWay 24 > Need Help?
+Fly your way—choose your preferred seat with CloudWay 24 for a journey tailored to you!
+
+======================================================================
+QUESTION q1007: Why does CloudWay 24 emphasize the right to information for its passengers?
+EXPECTED PASSAGES:
+  [P1] (file: CloudWay 24 – Passenger Rights.md) You are entitled to complete information regarding fares, taxes, surcharges, and any additional fees at the time of booking. You will receive prompt electronic confirmation of your booking and any schedule changes, delays, or cancellations.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: CloudWay-24 | Document: cloudway 24 - passenger rights | Section: CloudWay 24 – Passenger Rights
+CloudWay 24 is dedicated to upholding your rights and ensuring a seamless, fair, and enjoyable travel experience.
+--- [2] Company: CloudWay-24 | Document: cloudway 24 - passenger rights | Section: CloudWay 24 – Passenger Rights
+At CloudWay 24, we are committed to providing a safe, comfortable, and reliable travel experience for all our passengers. We believe in transparency, prompt communication, and protecting the interests of our travelers. Below are your fundamental passenger rights when flying with CloudWay 24.
+--- [3] Company: CloudWay-24 | Document: cloudway 24 - passenger rights | Section: CloudWay 24 – Passenger Rights > 1. Right to Information
+- Clear Fare & Fee Disclosure: You are entitled to complete information regarding fares, taxes, surcharges, and any additional fees at the time of booking.
+- Booking Confirmation & Updates: You will receive prompt electronic confirmation of your booking and any schedule changes, delays, or cancellations.
+--- [4] Company: CloudWay-24 | Document: cloudway 24 - passenger rights | Section: CloudWay 24 – Passenger Rights > 6. Right to Privacy and Data Protection
+- Secure Handling of Data:
+  - All personal and payment data is handled securely as per data protection laws and CloudWay 24 privacy policy.
+- Right to Opt-out:
+  - You can opt-out of promotional communications at any time.
+--- [5] Company: CloudWay-24 | Document: special assistance | Section: Special Assistance at CloudWay 24
+CloudWay 24 is committed to making air travel accessible, comfortable, and convenient for every passenger. If you require any kind of special assistance for your journey, our dedicated team is here to help at every step – from booking your ticket to arriving at your final destination.
+
+======================================================================
+QUESTION q0985: Are personal entertainment expenses reimbursable under CloudWay 24 policy?
+EXPECTED PASSAGES:
+  [P1] (file: Staff Expense Claim Procedure.md) > _Personal entertainment, alcohol (unless required for official functions), souvenirs, or gifts are **NOT reimbursable**._
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: CloudWay-24 | Document: staff expense claim procedure | Section: CloudWay 24 Staff Expense Claim Procedure > 1. Eligible Expenses
+- Meals & Refreshments: When not provided by CloudWay 24 during layovers.
+- Communication Costs: Work-related calls/internet when airline-provided options are unavailable.
+- Uniform Maintenance: Laundry or pressing services during extended layovers (minimum 2 nights).
+- Official Miscellaneous Purchases: Items bought at the explicit request of a supervisor (e.g., minor crew supplies).
+- Other Approved Costs: As pre-authorized by Flight Operations or Cabin Services Management.
+Personal entertainment, alcohol (unless required for official functions), souvenirs, or gifts are NOT reimbursable.
+--- [2] Company: CloudWay-24 | Document: staff expense claim procedure | Section: CloudWay 24 Staff Expense Claim Procedure > Overview
+This procedure outlines how CloudWay 24 Pilots and Cabin Crew may claim reimbursement for approved expenses incurred during duty travel, excluding accommodation and transport (which are already provided by the airline).
+--- [3] Company: CloudWay-24 | Document: staff (pilots and cabin crew) cab policy | Section: CloudWay 24 – Staff (Pilots and Cabin Crew) Cab Policy > Payment & Reimbursement
+- All authorized cab rides are fully paid by the company. No cash exchange required.
+- Unauthorized personal deviations or additional stops are not covered and will require out-of-pocket payment.
+--- [4] Company: CloudWay-24 | Document: delayed baggage | Section: Delayed Baggage – CloudWay 24 > While You Wait
+- Essentials Kit: Eligible passengers may receive an amenity kit with basic toiletries.
+- Expense Reimbursement: Reimbursement may be provided (subject to policy and ticket class) for essential items purchased due to delayed baggage. Save all receipts.
+--- [5] Company: CloudWay-24 | Document: staff expense claim procedure | Section: CloudWay 24 Staff Expense Claim Procedure > 4. Processing & Reimbursement
+- Claims reviewed within 7 business days.
+- If approved, reimbursement via salary or direct bank credit in the next pay cycle.
+- Incomplete or non-compliant claims will be returned for correction.
+
+======================================================================
+QUESTION q1012: Are seat changes on CloudWay 24 subject to availability?
+EXPECTED PASSAGES:
+  [P1] (file: Change Your Seat.md) Seat changes are subject to availability, as mentioned in the useful information section.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: CloudWay-24 | Document: change your seat | Section: Change Your Seat with CloudWay 24 > Useful Information
+- You can change your seat up until online check-in closes (generally 1 hour before departure).
+- Seat changes are subject to availability.
+- Loyalty members may have complimentary or discounted seat change options depending on SkyPoints 24 tier status.
+--- [2] Company: CloudWay-24 | Document: student offers | Section: CloudWay 24 – Student Offers > Terms & Conditions
+- *Up to 10% discount applicable only on base fare; taxes and surcharges apply.
+- **One-time free date change permitted up to 48 hours before scheduled departure.
+- Additional baggage allowed only upon presenting proof at check-in desk.
+- Offer subject to seat availability and black-out dates (public holidays, peak seasons).
+- CloudWay 24 reserves the right to withdraw/modify the offer at any time.
+--- [3] Company: CloudWay-24 | Document: upgrade your seat | Section: Upgrade Your Seat with CloudWay 24 > Important Notes
+- Upgrades are subject to seat availability.
+- Upgrade fees and points required are non-refundable, unless the airline initiates the downgrade.
+- Terms and conditions apply; refer to our website for details.
+--- [4] Company: CloudWay-24 | Document: armed forces discount program | Section: CloudWay 24 | Armed Forces Discount Program > Terms & Conditions
+- The armed forces discount is subject to seat availability under the applicable fare class.
+- Discount is applicable only on base fare, not including taxes, surcharges or add-ons.
+- Not combinable with other promotional offers.
+- Valid ID proof must be carried and shown at check-in/counters.
+- CloudWay 24 reserves the right to withdraw or modify the offer at any time.
+--- [5] Company: CloudWay-24 | Document: employee free tickets & discounts policy | Section: CloudWay 24 Employee Free Tickets & Discounts Policy > 🚨 Terms & Conditions
+- All bookings must be made via the CloudWay 24 Staff Portal.
+- Free tickets are subject to seat availability and blackout dates may apply (e.g., major holiday periods).
+- Tickets are non-transferable except for immediate family as per HR records.
+- Taxes and surcharges (if any) to be borne by the employee.
+- Abuse of staff travel privileges may result in disciplinary action.
+
+======================================================================
+QUESTION q1006: How do I request special assistance for mobility needs when traveling with CloudWay 24?
+EXPECTED PASSAGES:
+  [P1] (file: CloudWay 24 – Passenger Rights.md) Passengers with reduced mobility or special requirements can request assistance during booking or up to 48 hours before departure.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: CloudWay-24 | Document: special assistance | Section: Special Assistance at CloudWay 24 > How to Request Special Assistance
+You can request special assistance:
+- During the booking process on CloudWay24.com or the CloudWay24 mobile app
+- By contacting our Customer Service Team via email or phone
+- At the airport check-in counter prior to your flight
+Note: For the best experience, please inform us at least 48 hours before departure.
+--- [2] Company: CloudWay-24 | Document: cloudway 24 - passenger rights | Section: CloudWay 24 – Passenger Rights > 4. Right to Comfort and Special Assistance
+- Mobility and Medical Needs:
+  - Passengers with reduced mobility or special requirements can request assistance during booking or up to 48 hours before departure.
+- Unaccompanied Minors & Elderly:
+  - Safe travel and assistance are available for children and elderly passengers traveling alone.
+--- [3] Company: CloudWay-24 | Document: special assistance | Section: Special Assistance at CloudWay 24 > Guidelines & Additional Information
+- Advance Notice: Some services require advance notification and submission of medical documents.
+- Medical Fitness: In certain cases, a Medical Information Form (MEDIF) may be required from your doctor.
+- Traveling with Assistance Devices: Mobility aids such as wheelchairs and crutches are carried free of charge, subject to space and safety regulations.
+--- [4] Company: CloudWay-24 | Document: special assistance | Section: Special Assistance at CloudWay 24
+CloudWay 24 is committed to making air travel accessible, comfortable, and convenient for every passenger. If you require any kind of special assistance for your journey, our dedicated team is here to help at every step – from booking your ticket to arriving at your final destination.
+--- [5] Company: CloudWay-24 | Document: special assistance | Section: Special Assistance at CloudWay 24 > Contact Us
+- Customer Care Hotline: [Insert local/international number]
+- Email: support@cloudway24.com
+- Website: CloudWay24.com (https://www.cloudway24.com/help/special-assistance)
+- At the Airport: Approach our Special Assistance Desk or any CloudWay 24 staff member.

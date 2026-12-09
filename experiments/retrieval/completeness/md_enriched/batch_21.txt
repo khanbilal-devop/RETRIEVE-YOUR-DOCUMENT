@@ -1,0 +1,732 @@
+JUDGE BATCH 21: 22 questions
+
+QUESTION q0416: Why does Cendara University prioritize leadership development?
+EXPECTED PASSAGES:
+  [P1] (file: professional_development_policy.md) Cendara University offers annual leadership programs to support aspiring department chairs and administrative leaders, promoting a culture of leadership and ensuring effective management across departments, thus aligning with its mission of educational excellence.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Cendara University | Document: university_overview | Section: Cendara University Institutional Overview > Core Values
+Cendara University is guided by a set of foundational values that inform every decision, policy, and initiative across our academic and administrative landscape. Our core values are:
+- Integrity
+  - We uphold the highest standards of ethical conduct, transparency, and accountability in all university affairs.
+- Intellectual Curiosity
+  - We foster a culture of rigorous inquiry, critical thinking, and continuous learning.
+- Diversity and Inclusion
+  - We embrace and celebrate differences, striving to create an environment where all voices are valued and everyone has the opportunity to succeed.
+- Community Engagement
+  - We are committed to partnering with local, national, and global communities in the pursuit of societal betterment.
+- Innovation
+  - We encourage creative problem-solving and support the bold pursuit of new knowledge, technologies, and approaches to education.
+- Student-Centeredness
+  - We place the student experience at the heart of our mission, prioritizing holistic development, well-being, and academic achievement.
+--- [2] Company: Cendara University | Document: campus_overview | Section: Cendara University Campus Overview
+Cendara University’s campus infrastructure supports a thriving academic and extracurricular community, prioritizing both technological advancement and sustainability in all future developments.
+--- [3] Company: Cendara University | Document: program_catalog | Section: Cendara University Academic Programs Summary > Overview
+Cendara University offers a comprehensive range of academic programs through its constituent schools and departments. Our commitment to fostering innovation, leadership, and critical inquiry is reflected in the diversity and rigor of our degree offerings. Below is a summary of all degrees, schools, departments, and specialized programs currently available at Cendara University.
+--- [4] Company: Cendara University | Document: university_overview | Section: Cendara University Institutional Overview > Institutional Purpose > Our primary objectives include:
+- Advancing academic excellence across a diverse range of disciplines.
+- Conducting impactful research that addresses the most pressing challenges of the 21st century.
+- Developing graduates prepared for ethical leadership and civic responsibility.
+- Serving as a catalyst for positive economic, cultural, and social change at both the local and global level.
+--- [5] Company: Cendara University | Document: professional_development_policy | Section: Cendara University > Professional Development Policy > 3. Training Opportunities > 3.1 Internal Training
+- Workshops and Seminars: Regularly scheduled workshops and seminars are provided on campus covering topics including instructional technology, academic advising, research ethics, project management, and student engagement strategies.
+- Mandatory Training: All new employees are required to complete orientation, workplace safety, and diversity and inclusion modules within their first three months.
+- Leadership Development: Annual leadership programs are available for aspiring department chairs and administrative leaders.
+
+======================================================================
+QUESTION q0404: How does MGMT 112 differ from MGMT 203 in terms of content and prerequisites?
+EXPECTED PASSAGES:
+  [P1] (file: dept_of_Management_Catalog.md) MGMT 112: Organizational Behavior explores psychological and sociological principles underlying individual and group behavior in organizations, with topics including motivation, leadership styles, and team dynamics. Prerequisite: MGMT 101.
+  [P2] (file: dept_of_Management_Catalog.md) MGMT 203: Human Resource Management examines key HR functions like recruitment, selection, and performance appraisal, addressing challenges in managing a diverse workforce. Prerequisite: MGMT 101.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Cendara University | Document: dept_of_management_catalog | Section: Course Catalog 2024–2025 > Undergraduate Courses (B.B.A.) > MGMT 112: Organizational Behavior
+- Credits: 3
+- Description:
+  - Explores the psychological and sociological principles underlying individual and group behavior in organizations. Topics include motivation, leadership styles, team dynamics, and conflict resolution.
+- Prerequisites: MGMT 101
+--- [2] Company: Cendara University | Document: dept_of_management_catalog | Section: Course Catalog 2024–2025 > Undergraduate Courses (B.B.A.) > MGMT 203: Human Resource Management
+- Credits: 3
+- Description:
+  - Examines the key functions of HR including recruitment, selection, training, performance appraisal, and legal considerations. Addresses current challenges in managing a diverse workforce.
+- Prerequisites: MGMT 101
+--- [3] Company: Cendara University | Document: dept_of_management_catalog | Section: Course Catalog 2024–2025 > Undergraduate Courses (B.B.A.) > MGMT 272: Strategic Management
+- Credits: 3
+- Description:
+  - Integrative study of strategy formulation and implementation in business organizations. Covers environmental analysis, competitive advantage, and strategic decision-making.
+- Prerequisites: MGMT 101, MGMT 217
+--- [4] Company: Cendara University | Document: dept_of_management_catalog | Section: Course Catalog 2024–2025 > Undergraduate Courses (B.B.A.) > MGMT 280: International Business Management
+- Credits: 3
+- Description:
+  - Overview of challenges and strategies in managing internationally. Topics include global trade, cross-cultural management, international finance, and multinational structures.
+- Prerequisites: MGMT 101, ECON 110 (Principles of Economics)
+--- [5] Company: Cendara University | Document: dept_of_management_catalog | Section: Course Catalog 2024–2025 > Undergraduate Courses (B.B.A.) > MGMT 217: Operations Management
+- Credits: 3
+- Description:
+  - Covers critical concepts in production and service operations, process analysis, quality management, inventory systems, and operations strategy.
+- Prerequisites: MGMT 101, STAT 105 (Introduction to Statistics)
+
+======================================================================
+QUESTION q0408: What undergraduate courses does the Department of Chemistry offer?
+EXPECTED PASSAGES:
+  [P1] (file: dept_of_Chemistry_Catalog.md) The Department of Chemistry at Cendara University offers a variety of undergraduate courses for the academic year 2024–2025, including CHEM 101: General Chemistry I, CHEM 102: General Chemistry II, CHEM 201: Organic Chemistry I, CHEM 202: Organic Chemistry II, CHEM 205: Analytical Chemistry, CHEM 210: Inorganic Chemistry I, CHEM 301: Physical Chemistry I, CHEM 302: Physical Chemistry II, CHEM 320: Instrumental Methods of Analysis, CHEM 350: Biochemistry, CHEM 401: Advanced Inorganic Chemistry, CHEM 410: Research Methods in Chemistry, and CHEM 495: Senior Thesis.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Cendara University | Document: program_catalog | Section: Cendara University Program Catalog > School of Sciences > Department of Chemistry
+B.Sc. in Chemistry
+Core curriculum: Organic, Inorganic, Analytical, Physical Chemistry
+--- [2] Company: Cendara University | Document: dept_of_chemistry_catalog | Section: Cendara University Course Catalog > Undergraduate Courses (B.Sc. in Chemistry) > CHEM 495: Senior Thesis
+- Credits: 6
+- Description:
+  - Capstone research project undertaken under faculty supervision. Students conduct original research, write a formal thesis, and present their findings to the department.
+- Prerequisites: CHEM 410, Senior standing
+--- [3] Company: Cendara University | Document: dept_of_chemistry_catalog | Section: Cendara University Course Catalog > Undergraduate Courses (B.Sc. in Chemistry) > CHEM 410: Research Methods in Chemistry
+- Credits: 2
+- Description:
+  - Training in research methodology, experimental design, literature review, data interpretation, and scientific communication. Students develop an independent research proposal.
+- Prerequisites: Junior standing in Chemistry
+--- [4] Company: Cendara University | Document: program_catalog | Section: Cendara University Program Catalog > School of Sciences > Department of Chemistry
+M.Sc. in Chemistry
+Research-based thesis program in advanced chemistry topics
+--- [5] Company: Cendara University | Document: dept_of_chemistry_catalog | Section: Cendara University Course Catalog > Undergraduate Courses (B.Sc. in Chemistry) > CHEM 205: Analytical Chemistry
+- Credits: 4
+- Description:
+  - Comprehensive examination of quantitative chemical analysis, including gravimetric, volumetric, and instrumental methods. Laboratory experience with titrations, spectrophotometry, and chromatography.
+- Prerequisites: CHEM 102
+
+======================================================================
+QUESTION q0409: How do undergraduate and graduate chemistry courses differ at Cendara University?
+EXPECTED PASSAGES:
+  [P1] (file: dept_of_Chemistry_Catalog.md) Undergraduate courses, such as CHEM 101 through CHEM 495, focus on foundational chemistry topics and laboratory skills, while the graduate courses like CHEM 511, 521, and 699 emphasize advanced topics, including complex synthesis, spectroscopic methods, computational chemistry, and original research culminating in a master's thesis.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Cendara University | Document: fee_structure | Section: Cendara University Undergraduate and Graduate Fee Structure > 1. Tuition
+Tuition varies by degree level and academic program. The following ranges represent annual full-time enrollment (24–30 credits undergraduate, 18–24 credits graduate):
+- Program/Degree: Bachelor of Arts/Science/Engineering | Tuition Range (Per Year): $24,000 – $29,000
+- Program/Degree: Bachelor of Business Administration/Nursing | Tuition Range (Per Year): $26,000 – $32,000
+- Program/Degree: Bachelor of Education | Tuition Range (Per Year): $23,500 – $26,500
+- Program/Degree: Master of Arts/Science/Engineering | Tuition Range (Per Year): $13,500 – $18,200
+- Program/Degree: Master of Business Administration/Public Health | Tuition Range (Per Year): $17,800 – $21,400
+- Program/Degree: Doctor of Philosophy (Ph.D.) | Tuition Range (Per Year): $16,500 – $23,000
+- Program/Degree: Graduate Certificate Programs | Tuition Range (Per Year): $9,800 – $12,500 (per certificate)
+--- [2] Company: Cendara University | Document: dept_of_chemistry_catalog | Section: Cendara University Course Catalog > Key to Course Codes
+- CHEM 1XX, 2XX: Introductory and foundational undergraduate courses
+- CHEM 3XX, 4XX: Advanced undergraduate and capstone courses
+- CHEM 5XX, 6XX: Graduate courses
+--- [3] Company: Cendara University | Document: dept_of_chemistry_catalog | Section: Cendara University Course Catalog > Undergraduate Courses (B.Sc. in Chemistry) > CHEM 401: Advanced Inorganic Chemistry
+- Credits: 3
+- Description:
+  - In-depth study of transition metal chemistry, organometallics, solid-state structures, and bioinorganic processes. Students conduct advanced laboratory synthesis and characterization.
+- Prerequisites: CHEM 210
+--- [4] Company: Cendara University | Document: dept_of_chemistry_catalog | Section: Cendara University Course Catalog > Graduate Courses (M.Sc. in Chemistry) > CHEM 699: Master's Thesis Research
+- Credits: 12 (variable)
+- Description:
+  - Independent, faculty-guided research culminating in the defense of an original thesis. Students conduct experimental, theoretical, or computational research and present their findings at a departmental seminar.
+- Prerequisites: Completion of at least 18 credits of graduate coursework in Chemistry
+--- [5] Company: Cendara University | Document: dept_of_psychology_catalog | Section: Cendara University > Additional Notes
+- All courses are subject to availability and may require consent from instructors or the department.
+- Undergraduate students interested in graduate coursework must obtain special permission.
+- Credit hours are based on semester system.
+
+======================================================================
+QUESTION q0401: What options does Cendara University offer for student housing?
+EXPECTED PASSAGES:
+  [P1] (file: fee_structure.md) Cendara University offers several on-campus housing options. These include traditional double rooms ($5,400 – $6,800), single private rooms ($7,200 – $9,100), suite-style accommodations ($8,600 – $10,400), and apartments for upperclass and graduate students ($9,800 – $12,250).
+  [P2] (file: fee_structure.md) All campus housing includes utilities and internet. Off-campus housing is limited but available, with costs ranging from $450 to $950 per month per person.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Cendara University | Document: fee_structure | Section: Cendara University Undergraduate and Graduate Fee Structure > 3. Room (Housing)
+Cendara University offers several on-campus residence options. Costs vary by building, room type, and amenities.
+--- [2] Company: Cendara University | Document: fee_structure | Section: Cendara University Undergraduate and Graduate Fee Structure > 3. Room (Housing)
+- Housing Option: Traditional Double | Annual Range: $5,400 – $6,800 | Notes: Shared room, communal bathroom
+- Housing Option: Single (Private) | Annual Range: $7,200 – $9,100 | Notes: Private room, shared facilities
+- Housing Option: Suite-Style (2–4 students) | Annual Range: $8,600 – $10,400 | Notes: Shared suite, en-suite bathroom
+- Housing Option: Apartment (Upperclass/Grad only) | Annual Range: $9,800 – $12,250 | Notes: Kitchen, living room, private BR
+--- [3] Company: Cendara University | Document: student_exchange_program | Section: Cendara University Affiliations & Exchange Programs > 2. Student Exchange Programs > B. Inbound Exchange Opportunities
+Cendara University welcomes over 70 exchange students annually from partner institutions. The following services are provided:
+- Pre-arrival orientation
+- Dedicated exchange student housing in Sterling Residence Hall
+- Academic advising and language support
+- Peer mentorship and local culture introduction
+--- [4] Company: Cendara University | Document: international_student_guide | Section: Cendara University International Student Guide > 4. Campus Life and Community > Living On Campus
+- Residence Halls: On-campus housing for undergraduates; meal plans available.
+  - Typical Room: Double occupancy, shared bathroom, Wi-Fi, communal kitchens.
+  - International Living Community (ILC): Cultural programming and peer support.
+- Graduate Housing: Limited apartments available; apply early.
+--- [5] Company: Cendara University | Document: international_student_guide | Section: Cendara University International Student Guide > 7. Living in Albaire: Local Resources > Housing
+- On-campus and off-campus options—check the Cendara Housing Portal and bulletin boards.
+- Albaire neighborhoods popular with students: Old Port, Rosedale, and Campus Ridge.
+- Average off-campus rent:
+  - Studio: $790/month
+  - 2-bedroom: $1,120/month
+
+======================================================================
+QUESTION q0406: When is the current course catalog at Cendara University applicable?
+EXPECTED PASSAGES:
+  [P1] (file: dept_of_Management_Catalog.md) The course catalog is for the academic year 2024–2025.
+  [P2] (file: dept_of_Management_Catalog.md) Notes state that for course schedule details, one should check the current schedule available on the Cendara University portal.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Cendara University | Document: dept_of_psychology_catalog | Section: Cendara University
+Department of Psychology
+Course Catalog 2024-2025
+--- [2] Company: Cendara University | Document: academic_calendar | Section: Cendara University Academic Calendar 2024–2025 > Spring Semester 2025
+- Date: January 6, 2025 | Event: Residence Halls Reopen
+- Date: January 7, 2025 | Event: New Student Orientation (Spring Entrants)
+- Date: January 8, 2025 | Event: First Day of Classes
+- Date: January 15, 2025 | Event: Last Day to Add/Drop Courses
+- Date: January 17, 2025 | Event: Last Day to Apply for Spring 2025 Graduation
+- Date: February 3, 2025 | Event: Census Date (Official Enrollment Confirmation)
+- Date: February 17, 2025 | Event: President's Day (University Closed)
+- Date: March 17 – 21, 2025 | Event: Spring Break (No Classes, University Offices Open March 17–19)
+- Date: March 27, 2025 | Event: Midterm Grades Due
+- Date: April 11, 2025 | Event: Summer & Fall 2025 Registration Opens
+- Date: April 17, 2025 | Event: Last Day to Withdraw from a Course
+- Date: April 24, 2025 | Event: Undergraduate Research Symposium
+- Date: April 30, 2025 | Event: Last Day of Classes
+- Date: May 2 – 7, 2025 | Event: Final Examinations
+- Date: May 8, 2025 | Event: Spring Semester Ends / Residence Halls Close (12:00 PM)
+- Date: May 14, 2025 | Event: Final Grades Due (Faculty Submission Deadline)
+- Date: May 17, 2025 | Event: Spring Commencement Ceremony
+--- [3] Company: Cendara University | Document: dept_of_management_catalog | Section: Notes
+- Course Rotation: Some courses are offered every semester, while others are available annually or biennially. Current schedule available on the Cendara University portal.
+- Enrollment: For prerequisites marked “departmental approval,” contact the department office at management@cendara.edu.
+- Internship and Practicum: Placement assistance is provided. Enrollment contingent on GPA and advisor recommendation.
+--- [4] Company: Cendara University | Document: academic_calendar | Section: Cendara University Academic Calendar 2024–2025 > Additional Key Academic Deadlines
+- Transcript Request Deadline (Fall): December 18, 2024
+- Graduation Application Deadlines:
+  - Fall 2024: September 27, 2024
+  - Spring 2025: January 17, 2025
+- Incomplete Grade Submission Deadline (Fall): January 13, 2025
+- Course Withdrawal Deadlines:
+  - Fall 2024: November 21, 2024
+  - Spring 2025: April 17, 2025
+- Degree Conferral Dates:
+  - Fall 2024: December 20, 2024
+  - Spring 2025: May 17, 2025
+--- [5] Company: Cendara University | Document: academic_calendar | Section: Cendara University Academic Calendar 2024–2025
+Welcome to the official Cendara University Academic Calendar for the 2024–2025 academic year. Below you will find detailed semester dates, registration periods, holidays, and important academic deadlines for undergraduate and graduate students.
+
+======================================================================
+QUESTION q0411: Why might a student choose to take CHEM 205: Analytical Chemistry?
+EXPECTED PASSAGES:
+  [P1] (file: dept_of_Chemistry_Catalog.md) A student may choose to take CHEM 205: Analytical Chemistry to gain a comprehensive understanding of quantitative chemical analysis methods, such as gravimetric, volumetric, and instrumental techniques. The course provides laboratory experience with titrations, spectrophotometry, and chromatography, essential for analytical skills in various chemistry careers.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Cendara University | Document: dept_of_chemistry_catalog | Section: Cendara University Course Catalog > Undergraduate Courses (B.Sc. in Chemistry) > CHEM 205: Analytical Chemistry
+- Credits: 4
+- Description:
+  - Comprehensive examination of quantitative chemical analysis, including gravimetric, volumetric, and instrumental methods. Laboratory experience with titrations, spectrophotometry, and chromatography.
+- Prerequisites: CHEM 102
+--- [2] Company: Cendara University | Document: dept_of_chemistry_catalog | Section: Cendara University Course Catalog > Undergraduate Courses (B.Sc. in Chemistry) > CHEM 320: Instrumental Methods of Analysis
+- Credits: 4
+- Description:
+  - Advanced techniques in chemical analysis using spectroscopy, chromatography, electrochemistry, and mass spectrometry. Hands-on laboratory training with modern analytical instruments.
+- Prerequisites: CHEM 205
+--- [3] Company: Cendara University | Document: dept_of_chemistry_catalog | Section: Cendara University Course Catalog > Undergraduate Courses (B.Sc. in Chemistry) > CHEM 301: Physical Chemistry I
+- Credits: 3
+- Description:
+  - Thermodynamics, gases, phase equilibria, and properties of solutions. Laboratory incorporates experimental determination of thermodynamic properties and data analysis.
+- Prerequisites: CHEM 205, MATH 201 (Calculus I)
+--- [4] Company: Cendara University | Document: dept_of_chemistry_catalog | Section: Cendara University Course Catalog > Graduate Courses (M.Sc. in Chemistry) > CHEM 541: Advanced Analytical Chemistry
+- Credits: 3
+- Description:
+  - Recent advances in analytical techniques, miniature sensors, environmental and clinical analysis. Laboratory includes projects using advanced instrumentation and data evaluation.
+- Prerequisites: Analytical Chemistry (undergraduate)
+--- [5] Company: Cendara University | Document: faculty_directory | Section: Cendara University Faculty Directory > School of Sciences > Department of Chemistry
+- Dr. Faisal Khoury
+  - Professor, Physical Chemistry
+  - khoury.faisal@cendara.edu
+- Prof. Jenna Boyle
+  - Associate Professor & Department Chair
+  - boyle.jenna@cendara.edu
+- Dr. Akash Tomlinson
+  - Lecturer, Analytical Chemistry
+  - tomlinson.akash@cendara.edu
+
+======================================================================
+QUESTION q0405: What are the prerequisites for the M.B.A. course MGMT 512: Executive Leadership?
+EXPECTED PASSAGES:
+  [P1] (file: dept_of_Management_Catalog.md) MGMT 512: Executive Leadership has the prerequisite of MGMT 501: Advanced Management Theory, which involves an in-depth analysis of classical and contemporary management theories.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Cendara University | Document: dept_of_management_catalog | Section: Course Catalog 2024–2025 > Graduate Courses (M.B.A.) > MGMT 512: Executive Leadership
+- Credits: 3
+- Description:
+  - Examines leadership frameworks and practices at the executive level. Emphasizes strategic visioning, change management, and ethical leadership in global contexts.
+- Prerequisites: MGMT 501
+--- [2] Company: Cendara University | Document: dept_of_management_catalog | Section: Course Catalog 2024–2025 > Graduate Courses (M.B.A.) > MGMT 501: Advanced Management Theory
+- Credits: 3
+- Description:
+  - An in-depth analysis of classical and contemporary management theories, with a critical approach to their application in modern organizational settings.
+- Prerequisites: Graduate standing
+--- [3] Company: Cendara University | Document: dept_of_management_catalog | Section: Course Catalog 2024–2025 > Graduate Courses (M.B.A.) > MGMT 599: Capstone Management Project
+- Credits: 4
+- Description:
+  - Culminating project synthesizing knowledge from the MBA program. Students develop and present a comprehensive business case or strategic plan for a real or hypothetical organization.
+- Prerequisites: Completion of core MBA courses, departmental approval
+--- [4] Company: Cendara University | Document: dept_of_management_catalog | Section: Course Catalog 2024–2025 > Graduate Courses (M.B.A.) > MGMT 558: Management Consulting Practicum
+- Credits: 4
+- Description:
+  - Real-world consulting project with partner organizations. Students work in teams to analyze client issues, develop recommendations, and present solutions.
+- Prerequisites: MGMT 535, departmental approval
+--- [5] Company: Cendara University | Document: dept_of_management_catalog | Section: Course Catalog 2024–2025 > Graduate Courses (M.B.A.) > MGMT 598: Special Topics in Management
+- Credits: 1–3 (variable)
+- Description:
+  - Selected advanced topics in management offered on a rotating basis. Recent topics include sustainable business models, digital transformation, and agile organizations.
+- Prerequisites: As announced per offering
+
+======================================================================
+QUESTION q0403: What courses are available for a B.B.A. in Management at Cendara University?
+EXPECTED PASSAGES:
+  [P1] (file: dept_of_Management_Catalog.md) The Department of Management offers a comprehensive suite of undergraduate (B.B.A.) courses. Below is the complete listing of all Management courses, along with course descriptions, prerequisites, and credit hours.
+  [P2] (file: dept_of_Management_Catalog.md) Courses include MGMT 101: Principles of Management, MGMT 112: Organizational Behavior, MGMT 124: Business Communications, MGMT 203: Human Resource Management, MGMT 217: Operations Management, MGMT 230: Business Ethics and Corporate Social Responsibility, MGMT 251: Entrepreneurship and Innovation, MGMT 272: Strategic Management, MGMT 280: International Business Management, and MGMT 299: Management Internship.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Cendara University | Document: dept_of_management_catalog | Section: Cendara University > Department of Management > B.B.A. / M.B.A. in Management
+Entrepreneurship, Human Resources, Operations, and Strategic Management
+--- [2] Company: Cendara University | Document: program_catalog | Section: Cendara University Program Catalog > School of Business > Department of Management
+B.B.A./M.B.A. in Management
+Entrepreneurship, human resources, operations, and strategic management
+--- [3] Company: Cendara University | Document: dept_of_philosophy_catalog | Section: Cendara University > Overview
+The Department of Philosophy at Cendara University offers a rich curriculum for B.A. and M.A. students, emphasizing rigorous analysis in logic, ethics, epistemology, and the history of philosophy. Our program is designed to prepare students for graduate study, teaching, or careers requiring critical thought, communication, and ethical reasoning.
+--- [4] Company: Cendara University | Document: dept_of_finance_catalog | Section: Cendara University Course Catalog > Department of Finance and Accounting > B.B.A. in Finance
+Below is a comprehensive listing of all courses offered for the Bachelor of Business Administration in Finance at Cendara University. Each course entry includes the course code, title, description, prerequisites, and credit hours.
+--- [5] Company: Cendara University | Document: professional_development_policy | Section: Cendara University > Professional Development Policy > 3. Training Opportunities > 3.1 Internal Training
+- Workshops and Seminars: Regularly scheduled workshops and seminars are provided on campus covering topics including instructional technology, academic advising, research ethics, project management, and student engagement strategies.
+- Mandatory Training: All new employees are required to complete orientation, workplace safety, and diversity and inclusion modules within their first three months.
+- Leadership Development: Annual leadership programs are available for aspiring department chairs and administrative leaders.
+
+======================================================================
+QUESTION q0415: When is the review date for Cendara University's Professional Development Policy?
+EXPECTED PASSAGES:
+  [P1] (file: professional_development_policy.md) The review date for Cendara University's Professional Development Policy is September 1, 2026.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Cendara University | Document: professional_development_policy | Section: Cendara University > Professional Development Policy
+Effective Date: September 1, 2023
+Approved by: University Council
+Review Date: September 1, 2026
+--- [2] Company: Cendara University | Document: professional_development_policy | Section: Cendara University > Professional Development Policy > 6. Responsibilities
+- Professional Development Committee: Reviews funding applications, monitors policy application, and evaluates annual development needs.
+- Supervisors/Department Heads: Communicate opportunities, encourage participation, and assess individual training needs during annual performance reviews.
+- Employees: Proactively seek relevant opportunities, submit timely applications, and fulfill all reporting obligations.
+--- [3] Company: Cendara University | Document: professional_development_policy | Section: Cendara University > Professional Development Policy > 1. Purpose
+Cendara University is committed to the ongoing professional and academic growth of its faculty and staff. This policy outlines the university’s provisions for training opportunities, conference attendance, and support for continuing education. It aims to foster a vibrant, informed, and highly skilled workforce aligned with the university’s mission of educational excellence.
+--- [4] Company: Cendara University | Document: professional_development_policy | Section: Cendara University > Professional Development Policy > 7. Funding and Budget
+- The Professional Development Fund is allocated annually as part of the University’s operating budget, administered by the Office of Human Resources in consultation with Academic Affairs.
+- Funding requests exceeding $6,000 per person or special case consideration require Vice Chancellor approval.
+--- [5] Company: Cendara University | Document: academic_calendar | Section: Cendara University Academic Calendar 2024–2025 > Spring Semester 2025
+- Date: January 6, 2025 | Event: Residence Halls Reopen
+- Date: January 7, 2025 | Event: New Student Orientation (Spring Entrants)
+- Date: January 8, 2025 | Event: First Day of Classes
+- Date: January 15, 2025 | Event: Last Day to Add/Drop Courses
+- Date: January 17, 2025 | Event: Last Day to Apply for Spring 2025 Graduation
+- Date: February 3, 2025 | Event: Census Date (Official Enrollment Confirmation)
+- Date: February 17, 2025 | Event: President's Day (University Closed)
+- Date: March 17 – 21, 2025 | Event: Spring Break (No Classes, University Offices Open March 17–19)
+- Date: March 27, 2025 | Event: Midterm Grades Due
+- Date: April 11, 2025 | Event: Summer & Fall 2025 Registration Opens
+- Date: April 17, 2025 | Event: Last Day to Withdraw from a Course
+- Date: April 24, 2025 | Event: Undergraduate Research Symposium
+- Date: April 30, 2025 | Event: Last Day of Classes
+- Date: May 2 – 7, 2025 | Event: Final Examinations
+- Date: May 8, 2025 | Event: Spring Semester Ends / Residence Halls Close (12:00 PM)
+- Date: May 14, 2025 | Event: Final Grades Due (Faculty Submission Deadline)
+- Date: May 17, 2025 | Event: Spring Commencement Ceremony
+
+======================================================================
+QUESTION q0383: Why is community engagement a core value at Cendara University?
+EXPECTED PASSAGES:
+  [P1] (file: university_overview.md) Community engagement is vital at Cendara University as it seeks to partner with local, national, and global communities for societal betterment. This aligns with its purpose of serving as a catalyst for positive economic, cultural, and social change.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Cendara University | Document: university_overview | Section: Cendara University Institutional Overview > Core Values
+Cendara University is guided by a set of foundational values that inform every decision, policy, and initiative across our academic and administrative landscape. Our core values are:
+- Integrity
+  - We uphold the highest standards of ethical conduct, transparency, and accountability in all university affairs.
+- Intellectual Curiosity
+  - We foster a culture of rigorous inquiry, critical thinking, and continuous learning.
+- Diversity and Inclusion
+  - We embrace and celebrate differences, striving to create an environment where all voices are valued and everyone has the opportunity to succeed.
+- Community Engagement
+  - We are committed to partnering with local, national, and global communities in the pursuit of societal betterment.
+- Innovation
+  - We encourage creative problem-solving and support the bold pursuit of new knowledge, technologies, and approaches to education.
+- Student-Centeredness
+  - We place the student experience at the heart of our mission, prioritizing holistic development, well-being, and academic achievement.
+--- [2] Company: Cendara University | Document: employee_handbook | Section: Cendara University Employee Handbook > Company Culture > 5.1 Mission and Values
+Cendara University fosters inquiry, lifelong learning, and civic engagement. We empower our community members to pursue excellence, innovation, and global citizenship.
+--- [3] Company: Cendara University | Document: employee_handbook | Section: Cendara University Employee Handbook > Company Culture > 5.4 Community Engagement
+- Employee Volunteer Day each spring, supporting local nonprofits.
+- Encouragement of staff participation in community lectures, outreach, and K-12 mentoring programs.
+- Cendara’s annual Open Campus Festival invites neighbors, alumni, and civic partners to campus.
+--- [4] Company: Cendara University | Document: campus_overview | Section: Cendara University Campus Overview > Introduction
+Founded in 1972, Cendara University spans a 180-acre campus nestled on the eastern edge of Windham City. The campus combines modern innovation with a respect for natural landscapes, offering an environment conducive to academic excellence and community engagement.
+--- [5] Company: Cendara University | Document: research_overview | Section: Cendara University Research Overview
+Cendara University’s research enterprise is propelled by a culture of curiosity, diversity, and community-focused innovation. As it continues to expand its research footprint, the university remains steadfast in its goal: translating knowledge into real-world impact for the 21st century and beyond.
+
+======================================================================
+QUESTION q0413: What is the professional development policy at Cendara University?
+EXPECTED PASSAGES:
+  [P1] (file: professional_development_policy.md) Cendara University's Professional Development Policy focuses on the ongoing professional and academic growth of its faculty and staff, outlining training opportunities, conference attendance, and support for continuing education to foster a skilled workforce. It applies to all full-time and part-time staff.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Cendara University | Document: professional_development_policy | Section: Cendara University > Professional Development Policy > 1. Purpose
+Cendara University is committed to the ongoing professional and academic growth of its faculty and staff. This policy outlines the university’s provisions for training opportunities, conference attendance, and support for continuing education. It aims to foster a vibrant, informed, and highly skilled workforce aligned with the university’s mission of educational excellence.
+--- [2] Company: Cendara University | Document: professional_development_policy | Section: Cendara University > Professional Development Policy > 7. Funding and Budget
+- The Professional Development Fund is allocated annually as part of the University’s operating budget, administered by the Office of Human Resources in consultation with Academic Affairs.
+- Funding requests exceeding $6,000 per person or special case consideration require Vice Chancellor approval.
+--- [3] Company: Cendara University | Document: professional_development_policy | Section: Cendara University > Professional Development Policy > 6. Responsibilities
+- Professional Development Committee: Reviews funding applications, monitors policy application, and evaluates annual development needs.
+- Supervisors/Department Heads: Communicate opportunities, encourage participation, and assess individual training needs during annual performance reviews.
+- Employees: Proactively seek relevant opportunities, submit timely applications, and fulfill all reporting obligations.
+--- [4] Company: Cendara University | Document: professional_development_policy | Section: Cendara University > Professional Development Policy > 2. Scope
+This policy applies to all full-time and part-time academic staff, administrative personnel, and professional staff employed by Cendara University.
+--- [5] Company: Cendara University | Document: employee_handbook | Section: Cendara University Employee Handbook > Benefits Overview > 3.4 Professional Development
+- Annual stipend of $800 for conferences, workshops, or continuing education.
+- Tuition reimbursement for approved coursework at Cendara or partner institutions (up to 50% tuition).
+- Access to on-campus seminars and leadership training.
+
+======================================================================
+QUESTION q0418: “How do FINA 210 and FINA 321 differ in their focus?”
+EXPECTED PASSAGES:
+  [P1] (file: dept_of_Finance_Catalog.md) ### FINA 210: Investment Analysis
+Examination of investment vehicles, portfolio construction, securities analysis, and risk management strategies.
+
+- **Prerequisites:** FINA 201 
+- **Credit Hours:** 3
+  [P2] (file: dept_of_Finance_Catalog.md) ### FINA 321: Derivatives and Risk Management
+Survey of derivatives markets and instruments such as options, futures, and swaps, with exploration of hedging and speculation strategies.
+
+- **Prerequisites:** FINA 210 
+- **Credit Hours:** 3
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Cendara University | Document: dept_of_finance_catalog | Section: Cendara University Course Catalog > Department of Finance and Accounting > FINA 321: Derivatives and Risk Management
+Description:
+Survey of derivatives markets and instruments such as options, futures, and swaps. Exploration of hedging and speculation strategies, valuation models, and risk management applications.
+- Prerequisites: FINA 210
+- Credit Hours: 3
+--- [2] Company: Cendara University | Document: dept_of_finance_catalog | Section: Cendara University Course Catalog > Department of Finance and Accounting > FINA 210: Investment Analysis
+Description:
+Examination of investment vehicles, portfolio construction, securities analysis, and risk management strategies. Students will conduct applied valuation of equities and fixed-income securities.
+- Prerequisites: FINA 201
+- Credit Hours: 3
+--- [3] Company: Cendara University | Document: dept_of_finance_catalog | Section: Cendara University Course Catalog > Department of Finance and Accounting > FINA 370: Behavioral Finance
+Description:
+Study of psychological influences on financial decision-making. Topics cover biases, heuristics, investor behavior, and market anomalies.
+- Prerequisites: FINA 210
+- Credit Hours: 3
+--- [4] Company: Cendara University | Document: dept_of_finance_catalog | Section: Cendara University Course Catalog > Department of Finance and Accounting > FINA 355: Portfolio Management
+Description:
+Advanced techniques in managing investment portfolios, asset allocation, performance measurement, and portfolio optimization using quantitative methods and financial technology tools.
+- Prerequisites: FINA 210, STAT 215
+- Credit Hours: 3
+--- [5] Company: Cendara University | Document: dept_of_philosophy_catalog | Section: Cendara University > Summary Table
+- Course: PHIL 101 | Title: Introduction to Philosophy | Credits: 3 | Prerequisites: None
+- Course: PHIL 120 | Title: Introduction to Logic | Credits: 3 | Prerequisites: None
+- Course: PHIL 201 | Title: Ancient Greek Philosophy | Credits: 4 | Prerequisites: PHIL 101 or consent of instructor
+- Course: PHIL 210 | Title: Introduction to Ethics | Credits: 3 | Prerequisites: None
+- Course: PHIL 218 | Title: Philosophy of Mind | Credits: 3 | Prerequisites: PHIL 101 or sophomore standing
+- Course: PHIL 247 | Title: Epistemology | Credits: 3 | Prerequisites: PHIL 101
+- Course: PHIL 260 | Title: Philosophy of Science | Credits: 3 | Prerequisites: PHIL 101 or one science course
+- Course: PHIL 302 | Title: Modern Philosophy | Credits: 4 | Prerequisites: PHIL 201
+- Course: PHIL 325 | Title: Ethics of Technology | Credits: 3 | Prerequisites: PHIL 210 or junior standing
+- Course: PHIL 341 | Title: Existentialism | Credits: 3 | Prerequisites: PHIL 101
+- Course: PHIL 370 | Title: Asian Philosophies | Credits: 3 | Prerequisites: PHIL 101 or consent of instructor
+- Course: PHIL 385 | Title: Political Philosophy | Credits: 3 | Prerequisites: PHIL 101 and PHIL 201
+- Course: PHIL 400 | Title: Senior Seminar | Credits: 3 | Prerequisites: Senior standing in Philosophy major
+- Course: PHIL 410 | Title: Advanced Topics in Contemporary Ethics | Credits: 3 | Prerequisites: PHIL 210 and junior standing
+- Course: PHIL 445 | Title: Graduate Proseminar in Philosophy | Credits: 3 | Prerequisites: Admission to M.A. or permission
+- Course: PHIL 503 | Title: Seminar in Analytic Philosophy | Credits: 3 | Prerequisites: Graduate standing or consent of instructor
+- Course: PHIL 514 | Title: Seminar in Phenomenology and Hermeneutics | Credits: 3 | Prerequisites: Graduate standing
+- Course: PHIL 560 | Title: Research in Philosophy | Credits: 3–6 | Prerequisites: Graduate standing and department approval
+
+======================================================================
+QUESTION q0420: “What is covered in the course FINA 340?”
+EXPECTED PASSAGES:
+  [P1] (file: dept_of_Finance_Catalog.md) ### FINA 340: Ethics and Professional Standards in Finance
+Examination of ethical issues and professional responsibilities in the finance profession, including conflicts of interest, fiduciary duty, regulatory compliance, and global standards for ethical conduct.
+
+- **Prerequisites:** FINA 201 
+- **Credit Hours:** 2
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Cendara University | Document: dept_of_finance_catalog | Section: Cendara University Course Catalog > Department of Finance and Accounting > FINA 340: Ethics and Professional Standards in Finance
+Description:
+Examination of ethical issues and professional responsibilities in the finance profession. Topics include conflicts of interest, fiduciary duty, regulatory compliance, and global standards for ethical conduct.
+- Prerequisites: FINA 201
+- Credit Hours: 2
+--- [2] Company: Cendara University | Document: dept_of_english_and_comp_litreature_catalog | Section: Cendara University > Upper-Level Undergraduate and Graduate Courses > ENGL 340: Literary Theory and Criticism
+Credits: 3
+Description:
+Survey of major theoretical frameworks, including structuralism, postcolonialism, feminism, and psychoanalytic criticism. Application to selected texts.
+Prerequisites: Two 200-level ENGL courses
+--- [3] Company: Cendara University | Document: dept_of_finance_catalog | Section: Cendara University Course Catalog > Department of Finance and Accounting > FINA 370: Behavioral Finance
+Description:
+Study of psychological influences on financial decision-making. Topics cover biases, heuristics, investor behavior, and market anomalies.
+- Prerequisites: FINA 210
+- Credit Hours: 3
+--- [4] Company: Cendara University | Document: dept_of_public_health | Section: Cendara University > B.Sc. in Public Health > Elective Courses > PH 340 – Maternal and Child Health
+Credits: 3
+Prerequisites: PH 101
+Description:
+Explores public health issues affecting women, infants, and children. Emphasis on health disparities, program development, and policy interventions.
+--- [5] Company: Cendara University | Document: dept_of_math_catalog | Section: Cendara University > Department of Mathematics and Statistics > Course Listing > MAT 340: Probability and Statistics II
+- Credits: 3
+- Description:
+  - Advanced probability distributions, limit theorems, statistical estimation, confidence intervals, hypothesis testing, and regression analysis.
+- Prerequisites:
+  - MAT 240: Probability and Statistics I
+
+======================================================================
+QUESTION q0407: How do I enroll in a course that requires departmental approval at Cendara University?
+EXPECTED PASSAGES:
+  [P1] (file: dept_of_Management_Catalog.md) For enrollment in courses marked “departmental approval,” contact the department office at management@cendara.edu.
+  [P2] (file: dept_of_Management_Catalog.md) It’s advised to consult with your academic advisor in the Department of Management for course planning and further details.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Cendara University | Document: enrollment_process | Section: Cendara University Enrollment Procedures > Step-by-Step Registration Process > 4. Register for Classes
+- Access the Course Registration Portal:
+  - Log in to MyCendara and select the “Course Registration” tab.
+  - Choose the upcoming semester/term.
+- Search for Courses:
+  - Filter courses by department, course code, instructor, or meeting times.
+  - Review seat availability, prerequisites, and co-requisites displayed for each course.
+- Build Your Schedule:
+  - Add desired courses to your “Enrollment Cart.”
+  - Ensure courses meet degree requirements and don’t conflict in timing.
+- Enroll in Courses:
+  - Submit your enrollment cart for approval.
+  - If prerequisites/advisor approval is required, the request will be routed to the appropriate department automatically.
+  - Once approved, confirm and finalize enrollment.
+- Pay Fees and Tuition:
+  - Review your billing statement in the “Student Finances” section.
+  - Pay tuition and fees by the posted deadlines (online payment, wire transfer, or in-person).
+  - Failure to pay on time may result in deregistration.
+--- [2] Company: Cendara University | Document: dept_of_management_catalog | Section: Notes
+- Course Rotation: Some courses are offered every semester, while others are available annually or biennially. Current schedule available on the Cendara University portal.
+- Enrollment: For prerequisites marked “departmental approval,” contact the department office at management@cendara.edu.
+- Internship and Practicum: Placement assistance is provided. Enrollment contingent on GPA and advisor recommendation.
+--- [3] Company: Cendara University | Document: enrollment_process | Section: Cendara University Enrollment Procedures > Step-by-Step Registration Process > 1. Pre-Enrollment Preparation
+- Review Academic Program Requirements
+  - Access your intended degree requirements via the Online Program Catalog (https://catalog.cendara.edu) or visit your departmental academic advisor.
+- Check Key Dates
+  - Refer to the Academic Calendar for application, registration, and add/drop deadlines.
+- Meet with Your Advisor (Strongly Recommended)
+  - Schedule an appointment through the Student Portal to discuss academic planning, transfer credits, prerequisites, and individualized schedules.
+--- [4] Company: Cendara University | Document: dept_of_psychology_catalog | Section: Cendara University > Undergraduate Courses > PSY 399: Independent Study in Psychology
+- Credits: 1-3 (variable)
+- Description:
+  - Individual study or research project under faculty supervision in a specialized area of psychology. Requires departmental approval.
+- Prerequisites: Permission of instructor, Junior standing
+--- [5] Company: Cendara University | Document: dept_of_philosophy_catalog | Section: Cendara University > Course Listings > PHIL 560: Research in Philosophy
+- Credits: 3–6
+- Prerequisites: Graduate standing and department approval
+- Description:
+  - Independent or faculty-supervised research leading to a substantial paper or project. Research topics must be approved by departmental faculty.
+
+======================================================================
+QUESTION q0419: “How can students enroll in upper-level finance courses?”
+EXPECTED PASSAGES:
+  [P1] (file: dept_of_Finance_Catalog.md) **Note:** Some upper-level courses may only be offered in alternate semesters. For further details on course scheduling and academic advising, contact the Department of Finance and Accounting at fina.office@cendara.edu.
+  [P2] (file: dept_of_Finance_Catalog.md) Many upper-level courses have prerequisites such as completion of FINA 101 and FINA 201.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Cendara University | Document: enrollment_process | Section: Cendara University Enrollment Procedures > Step-by-Step Registration Process > 4. Register for Classes
+- Access the Course Registration Portal:
+  - Log in to MyCendara and select the “Course Registration” tab.
+  - Choose the upcoming semester/term.
+- Search for Courses:
+  - Filter courses by department, course code, instructor, or meeting times.
+  - Review seat availability, prerequisites, and co-requisites displayed for each course.
+- Build Your Schedule:
+  - Add desired courses to your “Enrollment Cart.”
+  - Ensure courses meet degree requirements and don’t conflict in timing.
+- Enroll in Courses:
+  - Submit your enrollment cart for approval.
+  - If prerequisites/advisor approval is required, the request will be routed to the appropriate department automatically.
+  - Once approved, confirm and finalize enrollment.
+- Pay Fees and Tuition:
+  - Review your billing statement in the “Student Finances” section.
+  - Pay tuition and fees by the posted deadlines (online payment, wire transfer, or in-person).
+  - Failure to pay on time may result in deregistration.
+--- [2] Company: Cendara University | Document: dept_of_finance_catalog | Section: Cendara University Course Catalog > Department of Finance and Accounting
+Note: Some upper-level courses may only be offered in alternate semesters. For further details on course scheduling and academic advising, contact the Department of Finance and Accounting at fina.office@cendara.edu.
+--- [3] Company: Cendara University | Document: enrollment_process | Section: Cendara University Enrollment Procedures > Schedule Changes: Add/Drop, Withdrawal, and Modification Procedures > 2. Course Withdrawal
+- Withdrawing After Add/Drop:
+  - Withdrawals permitted until designated mid-semester deadline (specific dates in Calendar).
+  - Withdrawn courses appear as “W” on transcripts and may impact financial aid or athletic eligibility.
+- Process:
+  - Access the “Course Withdrawal” form in MyCendara.
+  - Obtain required electronic signatures from your advisor and instructor if specified.
+  - Submit form and monitor status; confirmation will be sent to your email.
+  - Review tuition refund policy for withdrawn courses in the Student Financial Guide (https://cendara.edu/finance/refunds).
+--- [4] Company: Cendara University | Document: financial_aid | Section: Cendara University Financial Aid Guide > 6. Application Procedures > Step 6: Maintain Eligibility
+- Must be enrolled at least half-time each semester (≥ 12 credits undergraduate, ≥ 9 credits graduate unless otherwise stated)
+- Maintain Satisfactory Academic Progress (minimum GPA 2.0 undergrad/3.0 grad, 67% completion rate)
+- Renew FAFSA or applicable forms each year
+--- [5] Company: Cendara University | Document: dept_of_management_catalog | Section: Notes
+- Course Rotation: Some courses are offered every semester, while others are available annually or biennially. Current schedule available on the Cendara University portal.
+- Enrollment: For prerequisites marked “departmental approval,” contact the department office at management@cendara.edu.
+- Internship and Practicum: Placement assistance is provided. Enrollment contingent on GPA and advisor recommendation.
+
+======================================================================
+QUESTION q0402: Are there mandatory fees in addition to tuition at Cendara University?
+EXPECTED PASSAGES:
+  [P1] (file: fee_structure.md) Yes, there are mandatory fees assessed in addition to tuition at Cendara University. These fees support various student services such as activities, technology, health services, and libraries.
+  [P2] (file: fee_structure.md) Examples include the Student Activities Fee ($350 – $500) and the Technology Fee ($250 – $400), among others.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Cendara University | Document: fee_structure | Section: Cendara University Undergraduate and Graduate Fee Structure > 2. Mandatory Fees
+All enrolled students are assessed general fees in addition to tuition.
+--- [2] Company: Cendara University | Document: fee_structure | Section: Cendara University Undergraduate and Graduate Fee Structure > 6. Summary Table: Sample Undergraduate Annual Budget
+- Category: Tuition | Estimated Range: $24,000 – $32,000
+- Category: Mandatory Fees | Estimated Range: $935 – $1,410
+- Category: Room (Housing) | Estimated Range: $5,400 – $12,250
+- Category: Board (Meal Plan) | Estimated Range: $3,800 – $5,850
+- Category: Books & Supplies | Estimated Range: $950 – $1,400
+- Category: Personal Expenses | Estimated Range: $1,300 – $2,100
+- Category: Transportation | Estimated Range: $650 – $1,200
+- Category: Health Insurance | Estimated Range: $1,750 – $3,150
+- Category: Estimated Total | Estimated Range: $38,785 – $59,360
+--- [3] Company: Cendara University | Document: fee_structure | Section: Cendara University Undergraduate and Graduate Fee Structure > 1. Tuition
+- Part-Time Tuition: Calculated per credit hour, typically $900 – $1,200/credit (undergraduate); $1,050 – $1,500/credit (graduate)
+- International students: Add $2,000 – $5,000 annually for certain programs
+--- [4] Company: Cendara University | Document: fee_structure | Section: Cendara University Undergraduate and Graduate Fee Structure > 5. Additional/Estimated Expenses
+- Expense Category: Books & Materials | Range (Annual): $950 – $1,400 | Description: Varies by discipline and course load
+- Expense Category: Course/Lab Fees | Range (Annual): $120 – $650 | Description: Charged for select courses (labs, art studios, etc.)
+- Expense Category: Transportation | Range (Annual): $650 – $1,200 | Description: Local bus pass, occasional travel, parking if applicable
+- Expense Category: Personal/Miscellaneous | Range (Annual): $1,300 – $2,100 | Description: Clothing, laundry, personal care, entertainment
+- Expense Category: Health Insurance | Range (Annual): $1,750 – $3,150 | Description: Required for those without comparable coverage
+- Expense Category: Study Abroad Fees | Range (Annual): $1,800 – $6,900 | Description: For approved global education program participants
+- Expense Category: Graduation Fee | Range (Annual): $90 – $200 | Description: Assessed in final semester
+--- [5] Company: Cendara University | Document: fee_structure | Section: Cendara University Undergraduate and Graduate Fee Structure > 1. Tuition
+Tuition varies by degree level and academic program. The following ranges represent annual full-time enrollment (24–30 credits undergraduate, 18–24 credits graduate):
+- Program/Degree: Bachelor of Arts/Science/Engineering | Tuition Range (Per Year): $24,000 – $29,000
+- Program/Degree: Bachelor of Business Administration/Nursing | Tuition Range (Per Year): $26,000 – $32,000
+- Program/Degree: Bachelor of Education | Tuition Range (Per Year): $23,500 – $26,500
+- Program/Degree: Master of Arts/Science/Engineering | Tuition Range (Per Year): $13,500 – $18,200
+- Program/Degree: Master of Business Administration/Public Health | Tuition Range (Per Year): $17,800 – $21,400
+- Program/Degree: Doctor of Philosophy (Ph.D.) | Tuition Range (Per Year): $16,500 – $23,000
+- Program/Degree: Graduate Certificate Programs | Tuition Range (Per Year): $9,800 – $12,500 (per certificate)
+
+======================================================================
+QUESTION q0417: Is the Professional Development Committee responsible for reviewing funding applications?
+EXPECTED PASSAGES:
+  [P1] (file: professional_development_policy.md) Yes, the Professional Development Committee is responsible for reviewing funding applications, monitoring policy application, and evaluating annual development needs.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Cendara University | Document: professional_development_policy | Section: Cendara University > Professional Development Policy > 6. Responsibilities
+- Professional Development Committee: Reviews funding applications, monitors policy application, and evaluates annual development needs.
+- Supervisors/Department Heads: Communicate opportunities, encourage participation, and assess individual training needs during annual performance reviews.
+- Employees: Proactively seek relevant opportunities, submit timely applications, and fulfill all reporting obligations.
+--- [2] Company: Cendara University | Document: professional_development_policy | Section: Cendara University > Professional Development Policy > 4. Conference Attendance > 4.2 Application Process
+- Submission: Complete the Conference Funding Application form and submit it to the Office of Academic Affairs at least eight weeks prior to the event.
+- Supporting Documents: Applications should include a conference agenda, statement of purpose, and estimated budget.
+- Approval: Applications are reviewed monthly by the Professional Development Committee; decisions are communicated within 14 business days.
+--- [3] Company: Cendara University | Document: professional_development_policy | Section: Cendara University > Professional Development Policy > 7. Funding and Budget
+- The Professional Development Fund is allocated annually as part of the University’s operating budget, administered by the Office of Human Resources in consultation with Academic Affairs.
+- Funding requests exceeding $6,000 per person or special case consideration require Vice Chancellor approval.
+--- [4] Company: Cendara University | Document: professional_development_policy | Section: Cendara University > Professional Development Policy > 4. Conference Attendance > 4.1 Eligibility
+- All academic and administrative staff are eligible to apply for funding to attend professional conferences, symposia, or workshops relevant to their roles or departmental objectives.
+- Each employee may receive funding for up to two (2) conferences per academic year, subject to budget limitations.
+--- [5] Company: Cendara University | Document: professional_development_policy | Section: Cendara University > Professional Development Policy > 8. Review and Amendments
+This policy is subject to review every three years or as required based on operational or legislative changes. Suggestions for amendment may be submitted to the Office of Human Resources.
+
+======================================================================
+QUESTION q0410: What are the prerequisites for enrolling in CHEM 202: Organic Chemistry II?
+EXPECTED PASSAGES:
+  [P1] (file: dept_of_Chemistry_Catalog.md) To enroll in CHEM 202: Organic Chemistry II, students must have completed CHEM 201: Organic Chemistry I.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Cendara University | Document: dept_of_chemistry_catalog | Section: Cendara University Course Catalog > Undergraduate Courses (B.Sc. in Chemistry) > CHEM 202: Organic Chemistry II
+- Credits: 3
+- Description:
+  - A deeper exploration of organic chemistry covering carbonyl compounds, amines, biomolecules, and advanced reaction mechanisms. Laboratory components focus on multi-step syntheses, spectroscopy, and qualitative organic analysis.
+- Prerequisites: CHEM 201
+--- [2] Company: Cendara University | Document: dept_of_chemistry_catalog | Section: Cendara University Course Catalog > Undergraduate Courses (B.Sc. in Chemistry) > CHEM 350: Biochemistry
+- Credits: 3
+- Description:
+  - Principles of biochemistry focusing on proteins, enzymes, metabolism, and nucleic acids. Laboratory component includes enzyme assays and molecular techniques.
+- Prerequisites: CHEM 202
+--- [3] Company: Cendara University | Document: dept_of_chemistry_catalog | Section: Cendara University Course Catalog > Undergraduate Courses (B.Sc. in Chemistry) > CHEM 201: Organic Chemistry I
+- Credits: 3
+- Description:
+  - Study of the structure, nomenclature, reactivity, and synthesis of aliphatic and aromatic hydrocarbons, alcohols, and halides. Emphasis on reaction mechanisms and stereochemistry. Laboratory explores organic synthesis and purification techniques.
+- Prerequisites: CHEM 102
+--- [4] Company: Cendara University | Document: dept_of_chemistry_catalog | Section: Cendara University Course Catalog > Undergraduate Courses (B.Sc. in Chemistry) > CHEM 210: Inorganic Chemistry I
+- Credits: 3
+- Description:
+  - Fundamentals of inorganic chemistry: atomic structure, periodic trends, bonding theories, acid-base chemistry, coordination compounds. Laboratory includes synthesis and characterization of inorganic complexes.
+- Prerequisites: CHEM 102
+--- [5] Company: Cendara University | Document: dept_of_chemistry_catalog | Section: Cendara University Course Catalog > Graduate Courses (M.Sc. in Chemistry) > CHEM 511: Advanced Organic Synthesis
+- Credits: 4
+- Description:
+  - Synthesis of complex organic molecules, asymmetric catalysis, and retrosynthetic analysis. Emphasis on literature review and advanced reaction mechanisms. Laboratory involves multi-step synthetic routes and purification.
+- Prerequisites: Admission to M.Sc. program; undergraduate Organic Chemistry
+
+======================================================================
+QUESTION q0388: How can a graduate student prepare for HIST 610: Advanced Research Seminar?
+EXPECTED PASSAGES:
+  [P1] (file: dept_of_History_Catalog.md) ### HIST 610: Advanced Research Seminar
+Designed for students preparing thesis or dissertation projects. Students should ensure they have completed 18 graduate credit hours in History, including HIST 505 and HIST 511, to engage effectively in presenting their research and participating in methodological discussions.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Cendara University | Document: dept_of_history_catalog | Section: Cendara University > Graduate Courses (M.A./Ph.D. in History) > HIST 610: Advanced Research Seminar
+Credit Hours: 4
+Description:
+Designed for students preparing thesis or dissertation projects. Students present their research, receive critiques, and engage in in-depth methodological discussions.
+Prerequisites: 18 graduate credit hours in History, including HIST 505 and HIST 511
+--- [2] Company: Cendara University | Document: dept_of_history_catalog | Section: Cendara University > Undergraduate Courses (B.A. in History) > HIST 495: Senior Seminar in History
+Credit Hours: 4
+Description:
+Capstone course featuring advanced research, seminar discussion, and the preparation of a substantial thesis. Required for all senior majors.
+Prerequisites: HIST 350 and senior standing
+--- [3] Company: Cendara University | Document: dept_of_history_catalog | Section: Cendara University > Graduate Courses (M.A./Ph.D. in History) > HIST 699: Dissertation Research
+Credit Hours: Variable (1–9)
+Description:
+Independent research under the supervision of a faculty advisor leading to the doctoral dissertation. May be repeated for credit.
+Prerequisites: Admission to candidacy for Ph.D. in History
+--- [4] Company: Cendara University | Document: dept_of_chemistry_catalog | Section: Cendara University Course Catalog > Graduate Courses (M.Sc. in Chemistry) > CHEM 611: Research Seminar
+- Credits: 1
+- Description:
+  - Weekly presentations by students, faculty, and visiting scholars on current research topics in chemistry. Students are required to present at least once during their program.
+- Prerequisites: Graduate standing
+--- [5] Company: Cendara University | Document: dept_of_history_catalog | Section: Cendara University > Undergraduate Courses (B.A. in History) > HIST 350: The Historian’s Craft
+Credit Hours: 3
+Description:
+Advanced instruction in historiographical debates, interpretation of evidence, and historical writing. Culminates in a major research paper using primary and secondary sources.
+Prerequisites: HIST 115 and at least one 200-level HIST course
+
+======================================================================
+QUESTION q0414: How can an employee apply for conference funding at Cendara University?
+EXPECTED PASSAGES:
+  [P1] (file: professional_development_policy.md) To apply for conference funding, employees must complete the Conference Funding Application form and submit it to the Office of Academic Affairs at least eight weeks prior to the event, including a conference agenda, statement of purpose, and estimated budget. Applications are reviewed monthly by the Professional Development Committee.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Cendara University | Document: professional_development_policy | Section: Cendara University > Professional Development Policy > 4. Conference Attendance > 4.2 Application Process
+- Submission: Complete the Conference Funding Application form and submit it to the Office of Academic Affairs at least eight weeks prior to the event.
+- Supporting Documents: Applications should include a conference agenda, statement of purpose, and estimated budget.
+- Approval: Applications are reviewed monthly by the Professional Development Committee; decisions are communicated within 14 business days.
+--- [2] Company: Cendara University | Document: professional_development_policy | Section: Cendara University > Professional Development Policy > 4. Conference Attendance > 4.1 Eligibility
+- All academic and administrative staff are eligible to apply for funding to attend professional conferences, symposia, or workshops relevant to their roles or departmental objectives.
+- Each employee may receive funding for up to two (2) conferences per academic year, subject to budget limitations.
+--- [3] Company: Cendara University | Document: student_exchange_program | Section: Cendara University Affiliations & Exchange Programs > 5. How to Apply
+For Cendara University Students:
+- Attend a mandatory Exchange Program Information Session (monthly, OIA Conference Room).
+- Consult with academic advisors for course and credit transfer planning.
+- Submit complete application and supporting materials (transcript, personal statement, recommendation letter) by March 1 (Fall) or October 1 (Spring).
+--- [4] Company: Cendara University | Document: professional_development_policy | Section: Cendara University > Professional Development Policy > 4. Conference Attendance > 4.4 Reporting Requirement
+- Upon return, attendees are required to submit a brief report summarizing key learnings and potential applications at Cendara University.
+- Attendees are encouraged to present a summary session or workshop within their department.
+--- [5] Company: Cendara University | Document: employee_handbook | Section: Cendara University Employee Handbook > Benefits Overview > 3.4 Professional Development
+- Annual stipend of $800 for conferences, workshops, or continuing education.
+- Tuition reimbursement for approved coursework at Cendara or partner institutions (up to 50% tuition).
+- Access to on-campus seminars and leadership training.
+
+======================================================================
+QUESTION q0412: What is the academic year for the courses listed in the Department of Chemistry?
+EXPECTED PASSAGES:
+  [P1] (file: dept_of_Chemistry_Catalog.md) The courses in the Department of Chemistry are offered for the academic year 2024–2025.
+CHUNKS (top 5, in the order the answering model saw them):
+--- [1] Company: Cendara University | Document: program_catalog | Section: Cendara University Program Catalog > School of Sciences > Department of Chemistry
+B.Sc. in Chemistry
+Core curriculum: Organic, Inorganic, Analytical, Physical Chemistry
+--- [2] Company: Cendara University | Document: program_catalog | Section: Cendara University Program Catalog > School of Sciences > Department of Chemistry
+M.Sc. in Chemistry
+Research-based thesis program in advanced chemistry topics
+--- [3] Company: Cendara University | Document: dept_of_chemistry_catalog | Section: Cendara University Course Catalog > Graduate Courses (M.Sc. in Chemistry) > CHEM 699: Master's Thesis Research
+- Credits: 12 (variable)
+- Description:
+  - Independent, faculty-guided research culminating in the defense of an original thesis. Students conduct experimental, theoretical, or computational research and present their findings at a departmental seminar.
+- Prerequisites: Completion of at least 18 credits of graduate coursework in Chemistry
+--- [4] Company: Cendara University | Document: dept_of_chemistry_catalog | Section: Cendara University Course Catalog > Undergraduate Courses (B.Sc. in Chemistry) > CHEM 495: Senior Thesis
+- Credits: 6
+- Description:
+  - Capstone research project undertaken under faculty supervision. Students conduct original research, write a formal thesis, and present their findings to the department.
+- Prerequisites: CHEM 410, Senior standing
+--- [5] Company: Cendara University | Document: dept_of_chemistry_catalog | Section: Cendara University Course Catalog > Key to Course Codes
+- CHEM 1XX, 2XX: Introductory and foundational undergraduate courses
+- CHEM 3XX, 4XX: Advanced undergraduate and capstone courses
+- CHEM 5XX, 6XX: Graduate courses

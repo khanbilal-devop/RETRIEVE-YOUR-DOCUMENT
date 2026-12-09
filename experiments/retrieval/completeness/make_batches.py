@@ -24,6 +24,11 @@ SOURCES = {
     "docx_path": "chunks_with_path_docx_filtered_top5.json",
     "pymupdf_path": "chunks_with_path_pymupdf_filtered_top5.json",
     "docling_path": "chunks_with_path_docling_filtered_top5.json",
+    # Enriched chunks (reranked top 5). The judge reads the original chunk text, not the summary or keywords.
+    "md_enriched": "enriched_chunks_filtered_reranked_top5.json",
+    "docx_enriched": "enriched_chunks_docx_filtered_reranked_top5.json",
+    "pymupdf_enriched": "enriched_chunks_pymupdf_filtered_reranked_top5.json",
+    "docling_enriched": "enriched_chunks_docling_filtered_reranked_top5.json",
 }
 if len(sys.argv) != 2 or sys.argv[1] not in SOURCES:
     raise SystemExit("usage: make_batches.py " + " | ".join(SOURCES))
