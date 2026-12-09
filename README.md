@@ -1,77 +1,302 @@
 # RETRIEVE-YOUR-DOCUMENT
 
-A retrieval-augmented generation (RAG) system that answers questions from company documents.
-It is built on the **RAG-Multi-Corpus** dataset: five fictional companies (Aventro Motors,
-Cendara University, CloudWay-24, Velvera Technologies, ZX Bank) with documents in several formats.
-The dataset is described in [data/dataset/README.md](data/dataset/README.md).
+A retrieval-augmented generation (RAG) system that answers questions from company documents, with
+the passages it used as sources, or with "I could not find the answer in the provided documents."
 
-The project is built one layer at a time. Each layer reads the output of the one before it.
+It is a CS 5130 project (Northeastern University, Fall 2026) by Khan Ahmed and Arunachalam Thyagarajan.
+It runs on the **RAG-Multi-Corpus** benchmark: five fictional companies (Aventro Motors, Cendara
+University, CloudWay-24, Velvera Technologies, ZX Bank), their documents in Markdown, DOCX and PDF,
+and 1,071 benchmark questions. The dataset is described in [data/dataset/README.md](data/dataset/README.md).
+
+The project is a **controlled experiment**. Every layer has a few options, and the full grid is built
+and scored, so we can say which choice changes the answers and by how much:
+
+- 4 document sources: Markdown, DOCX, PDF parsed with PyMuPDF, PDF parsed with Docling
+- 3 chunk types: plain, plain with the heading path, and enriched (path + summary + questions + keywords)
+- 7 answering models: Qwen3-32B, Qwen3-32B-FP8, Qwen3-30B-A3B, Qwen3-8B, Mistral-Small-3.2-24B, Qwen2.5-32B, Qwen2.5-7B
+- = 84 answer sets, each answering all 1,071 questions (89,964 answers), every one scored by an LLM judge
+
+**Main findings** (details in [Results](#results)):
+
+1. The heading path in front of each chunk is the big win: about **+26 points** (out of 100) for every model and format.
+2. LLM enrichment on top of the path adds only about +0.3 points, for an extra LLM pass over every chunk.
+3. A newer model generation beats a bigger model: Qwen3-8B scores 8.2 points above Qwen2.5-7B, but Qwen3-32B scores the same as Qwen3-8B. The four Qwen3 models tie at about 78.
+4. The document format matters little (spread 3.6 points); the chunk type matters most (26.0), then the model (8.3).
 
 ## Where we are
 
 | # | Layer | Folder | What it does | Output | Status |
 |---|---|---|---|---|---|
 | 1 | Ingestion | `ingestion/` | Registers every dataset file with an id (SHA-256 of its bytes) and a normalized name; rejects bad files | `data/registry/` | Done |
-| 2 | Parsing | `parsing/` | Turns each Markdown file into typed blocks (paragraph, list, table...) nested by heading | `data/parsed/` | Done (Markdown only) |
-| 3 | Chunking | `chunking/` | Merges blocks into chunks by fixed rules; each chunk keeps its heading path and line location | `data/chunks/` | Done |
-| 4 | Enrichment | `enrichment/` | Adds a summary, questions, keywords and related words to every chunk, using Qwen2.5-32B-Instruct | `data/enriched_chunks/` | Done |
-| 5 | Embeddings and search | not started | Turn chunks and questions into vectors and retrieve the closest chunks | | In progress (design) |
+| 2 | Parsing | `parsing/` | Turns each file into typed blocks (paragraph, list, table...) nested by heading. Markdown, DOCX, PDF (PyMuPDF), PDF (Docling) | `data/parsed/` | Done (no HTML or PPTX) |
+| 3 | Chunking | `chunking/` | Merges blocks into chunks by fixed rules; each chunk keeps its heading path and its location | `data/chunks/` | Done |
+| 4 | Enrichment | `enrichment/` | Adds a summary, questions, keywords and related words to every chunk, using Qwen2.5-32B-Instruct (GPU job) | `data/enriched_chunks/` | Done |
+| 5 | Embedding | `embedding/` | BGE-M3 vectors for each chunk variant, loaded into Chroma (plain, with path) and Qdrant (enriched) | `embedding/**/vectors.npy`, `data/chroma_db/`, `data/qdrant_storage/` | Done |
+| 6 | Retrieval | `retrieval/` | Top 5 chunks per question, searched inside the question's own company; enriched chunks are searched three ways, fused with RRF, and reranked | `data/retrieval/` | Done |
+| 7 | Answering | `answering/` | A model reads the question and its 5 chunks and answers with sources (vLLM GPU job) | `data/answers/` | Done (7 models) |
+| 8 | Evaluation | `experiments/` | LLM-judge labels for the answers, scores with 95% intervals, comparisons | `experiments/answering/judge_answers/` | Done |
 
-Numbers so far: 234 Markdown documents, 2,916 chunks, all enriched.
+Not built: parsers for HTML and PPTX, a step-by-step reasoning layer, a user-facing app or CLI, and a human check of the judge. See [Known gaps](#known-gaps-and-ideas).
 
-The rules of each layer are written down next to its code, and the code follows them:
+Numbers: 234 Markdown documents (2,916 chunks), 236 DOCX (2,898), 236 PDFs parsed with PyMuPDF (3,174)
+and with Docling (2,996). 11,984 chunks in all, every one enriched.
 
-- Chunking: [chunking/docs/rules_for_chunking.md](chunking/docs/rules_for_chunking.md)
-- Enrichment: [enrichment/docs/rules_for_enrichment.md](enrichment/docs/rules_for_enrichment.md)
+## How the pipeline fits together
+
+```
+dataset files ──1 ingest──▶ registry ──2 parse──▶ typed blocks by heading ──3 chunk──▶ chunks
+                                                                                         │
+   4 enrich (GPU, Qwen2.5-32B): summary, questions, keywords, related words ◀────────────┤
+                                                                                         ▼
+   5 embed with BGE-M3 ──▶ Chroma (plain, with-path)      Qdrant (enriched: 2 dense vectors + BM25 keywords)
+                                    │                                        │
+   6 retrieve (company filter)      │ top 5                                  │ top 50 by RRF ──▶ reranker ──▶ top 5
+                                    └──────────────────┬─────────────────────┘
+                                                       ▼
+   7 answer (GPU, vLLM): question + 5 chunks ──▶ cited answer or "could not find"
+                                                       ▼
+   8 judge (Claude Sonnet): correct / partly / wrong / no_answer ──▶ scores, intervals, comparisons
+```
+
+Key design choices:
+
+- **One layer = one top-level folder** with `src/`, `tests/` and often `docs/`. A layer reads the output of the one before it, so each can run alone.
+- **One parsed block = one chunk.** A list or a table stays whole. Every chunk carries `path`, the chain of parent headings, as its own field.
+- **The company filter.** The benchmark names the company of each question, so retrieval only searches that company's chunks (the `*_filtered_*` files). Older runs without the filter are in `data/retrieval/no_company_filter/`.
+- **Three chunk types** ("variants"), embedded with BGE-M3 (1,024 numbers per chunk):
+  - `plain`: the chunk text only
+  - `with_path`: the heading path, then the text
+  - `enriched`: path + text + summary + questions + keywords + related words. In Qdrant it has a text vector, a summary+questions vector and a BM25 keyword index; the three searches are merged with reciprocal rank fusion (RRF) into a top 50, and the `BAAI/bge-reranker-v2-m3` cross-encoder picks the best 5.
+- **Answer prompt.** The model may use only the 5 passages, must cite them as `(Sources: [1], [3])`, and must reply with exactly `I could not find the answer in the provided documents.` if the passages do not hold the answer. Answers are capped at 600 new tokens (`MAX_NEW_TOKENS`).
 
 ## Folders
 
 ```
-config/            shared settings code; paths come from default.yaml
-ingestion/  parsing/  chunking/  enrichment/     one folder per layer (src/, tests/, docs/)
+README.md  default.yaml  requirements.txt  pytest.ini
+config/            shared settings code; every path comes from default.yaml (keys named in config/src/constants.py)
+ingestion/         layer 1   src/ingest.py, src/runner.py
+parsing/           layer 2   src/md, src/docx, src/pdf (pymupdf_parser, docling_parser), one runner each
+chunking/          layer 3   src/chunk_builder.py, docs/rules_for_chunking.md
+enrichment/        layer 4   src/run_full.py (GPU), slurm/run_full.sbatch, docs/rules_for_enrichment.md, logs/
+embedding/         layer 5   src/embed_chunks.py, load_chroma.py, load_qdrant.py; plain_chunk/, plain_chunk_with_path/,
+                             enriched_chunk/ (Markdown); formats/ (DOCX and both PDFs); saved vectors live next to the code
+retrieval/         layer 6   src/retrieve_top5.py, retrieve_enriched_top50.py, retrieve_enriched_reranked_top5.py
+answering/         layer 7   src/run_answer.py (GPU, vLLM), slurm/answer.sbatch
 data/
-  dataset/         the RAG-Multi-Corpus files and the question set
-  registry/        layer 1 output, one registry per company and format
+  dataset/         the RAG-Multi-Corpus clone and the question file (git-ignored, see Setup)
+  registry/        layer 1 output, one registry.jsonl per company and format
   parsed/          layer 2 output, one JSON file per document
   chunks/          layer 3 output, one JSON file of chunks per document
-  enriched_chunks/ layer 4 output: the chunks plus their "enrichment" block
-experiments/       trials that led to the choices above (see below)
+  enriched_chunks/ layer 4 output: the chunks plus an "enrichment" block
+  retrieval/       layer 6 output: company_filter/ (used) and no_company_filter/ (older)
+  answers/         layer 7 output: <format>/<model>/ (the 84 answer sets)
+  chroma_db/ qdrant_storage/   the local vector stores (git-ignored, rebuilt from the vectors)
+experiments/
+  enrichment/      how we picked the enrichment model (4 models, 50 chunks)
+  retrieval/       our retrieval next to the benchmark authors' (100 questions)
+  answering/       the judge: prompts, batches, labels, scores; also the first answer runs
+presentation/      the 10-slide deck (retrieve_your_document.pptx; the folder is git-ignored, the file was force-added)
 ```
+
+`<format>` under `data/answers/` is `md`, `docx`, `pdf_pymupdf` or `pdf_docling`.
+
+## Setup
+
+You need Python 3.12 and (for the laptop steps) Docker. Embedding and reranking are faster on a GPU
+but run on a laptop. Enrichment and answering need a big GPU and were run on a Slurm cluster.
+
+```bash
+git clone git@github.com:khanbilal-devop/RETRIEVE-YOUR-DOCUMENT.git
+cd RETRIEVE-YOUR-DOCUMENT
+python3.12 -m venv .venv && source .venv/bin/activate
+pip install -r requirements.txt
+
+# The dataset is its own git repo and is git-ignored here. Clone it into data/dataset:
+git clone https://github.com/udayallu/RAG-Multi-Corpus.git data/dataset
+# its documents are then in data/dataset/datasets and the questions in data/dataset/datasets/evaluation_queries.csv
+```
+
+The BGE-M3 and reranker models download from Hugging Face on first use into `embedding/models/` (git-ignored).
+
+All results are already in the repo (chunks, enriched chunks, vectors, retrieval files, answers,
+judge labels), so you can read and analyse them without running any layer.
 
 ## Run it
 
-Layers 1 to 3 run on a laptop. Paths are set in `default.yaml`.
+Everything is run from the repo root with `python -m`. Paths come from `default.yaml`.
 
 ```bash
-pip install -r requirements.txt
-python -m ingestion.src.runner     # layer 1
-python -m parsing.src.runner       # layer 2
-python -m chunking.src.runner      # layer 3
-pytest                             # tests for all layers
+pytest                                         # 251 tests, about 20 seconds
+
+# layers 1 to 3 (laptop)
+python -m ingestion.src.runner
+python -m parsing.src.runner                   # Markdown
+python -m parsing.src.docx.docx_runner         # DOCX
+python -m parsing.src.pdf.pymupdf_runner       # PDF, PyMuPDF
+python -m parsing.src.pdf.docling_runner       # PDF, Docling
+python -m chunking.src.runner                  # all four sources
 ```
 
-Layer 4 needs a GPU, so it ran as a Slurm job on the Northeastern Explorer cluster:
-`enrichment/slurm/run_full.sbatch` runs `enrichment/src/run_full.py` with vLLM. It took about
-12 minutes on one H200. The finished results are already in `data/enriched_chunks/`, with the job
-logs in `enrichment/logs/`. The paths inside those two files are the cluster's own.
+**Layer 4, enrichment (GPU, Slurm).** `enrichment/slurm/run_full.sbatch` runs `enrichment/src/run_full.py`
+with vLLM on one H200 (about 12 minutes for the first full run). It skips documents that already have a
+result, so a second job continues where the first stopped. `enrichment/src/fix_unreadable_replies.py`
+and `REPAIR=1` re-ask the model for replies that could not be read. The paths inside the job files are
+the cluster's own; the results are already in `data/enriched_chunks/`.
 
-## Choosing the enrichment model
+**Layer 5, embedding.** Start the vector stores, embed, load:
 
-We tried four models on 50 sample chunks and scored them with a blind reading (70%) and
-rule checks (30%):
+```bash
+chroma run --path data/chroma_db --port 8000        # plain and with-path chunks
+docker start qdrant                                 # enriched chunks, port 6333 (first time: docker run -d --name qdrant -p 6333:6333 -v "$PWD/data/qdrant_storage":/qdrant/storage qdrant/qdrant)
 
-| Model | Final score |
-|---|---|
-| Qwen2.5-32B-Instruct | 94.2 |
-| Mistral-Small-3.2-24B-Instruct | 91.6 |
-| Qwen3-32B | 91.0 |
-| Qwen2.5-7B-Instruct | 81.5 |
+python -m embedding.plain_chunk.run_embedding       # Markdown plain      -> vectors.npy
+python -m embedding.plain_chunk.run_load            #                     -> Chroma "plain_chunks"
+python -m embedding.plain_chunk_with_path.run_embedding
+python -m embedding.plain_chunk_with_path.run_load  #                     -> Chroma "chunks_with_path"
+python -m embedding.enriched_chunk.summary_questions.run_embedding
+python -m embedding.enriched_chunk.run_load_qdrant  #                     -> Qdrant "enriched_chunks"
+python -m embedding.formats.run_formats embed       # DOCX and both PDFs, plain and with path (about 20 min)
+python -m embedding.formats.run_formats load
+python -m embedding.formats.run_enriched embed      # DOCX and both PDFs, enriched (about 10 min)
+python -m embedding.formats.run_enriched load
+```
 
-We chose Qwen2.5-32B-Instruct. The reading scores were given by Claude, not by a person, so
-the gaps among the top three are small. The scripts, prompts, scores and a size-versus-quality
-chart are in `experiments/enrichment/`.
+Collections: Chroma `plain_chunks`, `chunks_with_path` and the same with `_docx`, `_pymupdf`, `_docling`;
+Qdrant `enriched_chunks` with the same suffixes.
 
-## What is next
+**Layer 6, retrieval** (the matching server must be running). The name after the module is the collection:
 
-Embed the chunks with BGE-M3, store the vectors in a vector database (Chroma first), then
-retrieve the closest chunks for a question and build the answer from them.
+```bash
+python -m retrieval.src.retrieve_top5 plain_chunks             # Chroma -> data/retrieval/company_filter/plain_chunks_filtered_top5.json
+python -m retrieval.src.retrieve_top5 chunks_with_path
+python -m retrieval.src.retrieve_enriched_top50                # Qdrant, 3 searches + RRF -> ..._filtered_top50.json
+python -m retrieval.src.retrieve_enriched_reranked_top5        # reranker -> enriched_chunks_filtered_reranked_top5.json (resumable)
+python -m retrieval.src.retrieve_top5 plain_chunks_docling     # other sources: add _docx, _pymupdf or _docling
+```
+
+**Layer 7, answering (GPU, Slurm).** Upload one retrieval file and `answering/src/run_answer.py` to the
+cluster, then submit `answering/slurm/answer.sbatch` with the model folder (`MODEL_PATH`), and
+optionally `INPUT_FILE` and `OUT_ROOT`, in `--export`. It uses vLLM 0.11.2 on one H200, saves partial
+results every 100 questions and continues after a cut-off. The result is
+`<OUT_ROOT>/<model>/<collection>_answers.json` plus a `run_log.jsonl` line per run (load time,
+generation time, number of "could not find" answers, number cut off at the token cap).
+
+**Layer 8, judging.** See [experiments/answering/judge_answers/README.md](experiments/answering/judge_answers/README.md).
+The judge was Claude Sonnet, run as one Claude Code agent per batch, so rerunning needs a Claude Code
+session; the batches, the instructions (`judge_prompt.md`) and all labels are committed.
+
+## Data formats
+
+**A chunk** (`data/chunks/<company>/<source>/<doc_key>.json` is a list of these; the enriched files add `enrichment`):
+
+```json
+{
+  "id": "<sha256 of the file>_<n>",
+  "text": "the chunk text",
+  "path": "Heading > Subheading",
+  "doc_key": ["document name"],
+  "company": "ZX Bank",
+  "format": "md",
+  "locations": [{"line": 3, "heading": "..."}],
+  "enrichment": {"summary": "...", "questions": ["..."], "keywords": ["..."], "related_words": ["..."]},
+  "missing": []
+}
+```
+
+Markdown locations are lines, PDF locations are pages, DOCX locations are positions. The fields and
+rules are in [chunking/docs/rules_for_chunking.md](chunking/docs/rules_for_chunking.md) and
+[enrichment/docs/rules_for_enrichment.md](enrichment/docs/rules_for_enrichment.md).
+
+**A retrieval file** is `{"collection", "top_k", "questions": [...]}`. Each question is
+`{"id": "q0001", "company", "type", "question", "supporting_facts", "retrieved": [{"rank", "chunk_id", "text", "path", ...}]}`.
+Question ids `q0001` to `q1071` follow the order of `evaluation_queries.csv` after dropping repeated
+(company, question) pairs: 1,252 rows become 1,071 questions. The supporting facts are never shown to the answering model.
+
+**An answers file** is `{"model", "collection", "top_k", "answers": [{"id", "company", "type", "question", "answer", "finish_reason", "retrieved_chunk_ids"}]}`.
+`finish_reason: "length"` means the 600-token cap cut the answer. The answers end with `(Sources: [1], [3])`,
+the numbers being the ranks of the chunks used.
+
+## Results
+
+### Retrieval (100 questions, top 5, one judge for all systems)
+
+| System | Top 5 has a useful chunk | Recall | MRR |
+|---|---|---|---|
+| Authors, normal chunks | 96 | 0.882 | 0.809 |
+| Authors, fewer-token chunks | 83 | 0.740 | 0.728 |
+| Ours, plain | 64 | 0.568 | 0.480 |
+| Ours, with path | 95 | 0.883 | 0.811 |
+| Ours, enriched, reranked | 94 | 0.878 | 0.841 |
+| Ours, enriched, reranked, company filter | 93 | 0.868 | 0.831 |
+
+With the heading path we match the benchmark authors' chunks (cut by GPT-4.1). Details and checks:
+[experiments/retrieval/compare_with_authors/README.md](experiments/retrieval/compare_with_authors/README.md).
+
+### Answering (all 1,071 questions, score out of 100 = correct + 0.5 × partly, 95% interval about ±1.6)
+
+| Model | Overall | Plain | With path | Enriched | Generation time for 1,071 answers |
+|---|---|---|---|---|---|
+| Qwen3-32B-FP8 | 78.0 | 60.6 | 86.5 | 87.0 | 82 s |
+| Qwen3-30B-A3B (mixture of experts) | 78.0 | 61.0 | 86.3 | 86.8 | 26 s |
+| Qwen3-8B | 77.9 | 61.5 | 86.3 | 85.9 | 29 s |
+| Qwen3-32B | 77.8 | 60.5 | 86.1 | 86.7 | 104 s |
+| Mistral-Small-3.2-24B | 75.8 | 58.2 | 84.5 | 84.8 | 89 s |
+| Qwen2.5-32B | 72.8 | 54.2 | 81.5 | 82.6 | 102 s |
+| Qwen2.5-7B | 69.8 | 53.3 | 78.2 | 77.8 | 24 s |
+| **All 7** | | 58.5 | 84.2 | 84.5 | |
+
+Each cell averages the four document sources. Times are one vLLM run on one H200 each.
+
+What it says:
+
+- The four Qwen3 models tie (every gap is 0.3 or less and every interval holds 0). FP8 equals bf16 (+0.3, interval -0.1 to +0.6); the MoE model and the 8B give the same score in about a quarter of the time.
+- Generation matters, size does not: Qwen2.5-7B to Qwen3-8B is +8.2 (+7.1 to +9.3), Qwen3-8B to Qwen3-32B is +0.2.
+- Heading path minus plain is +24.7 to +27.3 for every model. Enriched minus path is +0.3 on average and slightly negative for the 7-8B models.
+- Format: Markdown 76.7, DOCX 77.1, PDF with Docling 75.6, PDF with PyMuPDF 73.6 (average of the 7 models). The PDF parser is the only format choice that costs points.
+- By question type, only Analytical has a clear winner (Qwen3-8B, 86.5). Comparative (about 70) and Temporal (about 57, only 31 questions) are hardest for every model.
+- Models fail differently. Qwen3-8B answers 91% of questions but is wrong on 7.4%; Qwen2.5-32B says "could not find" on 19% and is wrong on 3.8%. 108 of 1,071 questions are answered well by no model.
+- With plain chunks the right chunk is often missing from the top 5. The models then mostly say "could not find" (69 to 86%) instead of inventing an answer.
+
+**How the judge works.** The benchmark has no reference answers, only supporting facts. Claude Sonnet read
+each question, its type, the supporting facts and the shuffled, anonymous answers, and gave every answer
+`correct`, `partly`, `wrong` or `no_answer`. Our exact "could not find" sentence is `no_answer` without
+asking the judge, and word-for-word identical answers reuse their label. It was run in 6 rounds (rounds 1
+to 4 on 100 questions, round 5 on the other 971 questions for the first 48 sets, round 6 on all 1,071 for
+the 36 sets of the three new models). Checks: a question judged twice gets the same label 93 to 96% of the
+time, and 97% of earlier "correct" labels stayed correct. Intervals are bootstrap over questions (4,000 draws).
+
+Limits: the judge is an LLM and no person checked its labels; 133 of the 89,964 answers hit the
+600-token cap; the companies are fictional.
+
+More tables (per format, per question type, winners by category, retrieval against answering, cost
+against score): [experiments/answering/judge_answers/README.md](experiments/answering/judge_answers/README.md),
+[step_by_step.md](experiments/answering/judge_answers/step_by_step.md) and the `*.json` files next to them.
+
+### Choosing the enrichment model
+
+Four models on 50 sample chunks, scored by a blind reading (70%) and rule checks (30%):
+Qwen2.5-32B-Instruct 94.2, Mistral-Small-3.2-24B 91.6, Qwen3-32B 91.0, Qwen2.5-7B 81.5. We chose
+Qwen2.5-32B-Instruct. The reading scores were given by Claude, not a person, so the gaps among the top
+three are small. Scripts, prompts and a size-versus-quality chart are in `experiments/enrichment/`
+([evaluation/README.md](experiments/enrichment/evaluation/README.md)).
+
+## Working in this repo
+
+- **Rules first.** The chunking and enrichment rules are written in `docs/` next to the code. If a rule changes, change the document first, then the code and the tests.
+- **Paths and settings** come from `default.yaml`, read through `config/src/config.py`. The key names are constants in `config/src/constants.py`; layers import them and do not write key strings. If you rename a key, change both places.
+- **Code style.** Simple, plain Python with comments that say what each step does; small functions; no clever one-liners. Match the style of the nearby files.
+- **Tests.** Each layer has `tests/`. `pytest` must stay green (`pytest.ini` lists the test folders). New behaviour gets a test.
+- **Safe to rerun.** Runners, enrichment, retrieval reranking and answering are written so that a second run continues or skips finished work.
+- **Do not commit** `data/dataset/` (a separate clone), `.venv/`, `models/`, `data/chroma_db/` or `data/qdrant_storage/` (all git-ignored), or any credentials. The results (data, vectors, labels) are committed on purpose, so the experiments can be checked.
+- **Hard-coded cluster paths.** `enrichment/slurm`, `answering/slurm` and the two cluster scripts use paths of the Northeastern Explorer cluster (`~/answering`, `~/enrichment`, `/scratch`). Change them for your own cluster.
+- **Commit messages** describe what was added and why, in one sentence.
+
+## Known gaps and ideas
+
+- The scoring script for the 7-model results (round 6) is not in the repo yet. The labels are (`experiments/answering/judge_answers/round6/`), and `score_answers.py`, `extra_analysis.py` and `winners_by_category.py` cover rounds 1 to 5 (the first four models). Those two analysis scripts also contain an absolute path to the author's machine in `JUDGE` and `ANSWERS`; change it before running.
+- `parsing/src/runner.py` and `chunking/src/runner.py` have a `SAMPLE_FILES` switch for trials. It is `None`, which means "everything"; leave it that way.
+- HTML and PPTX documents of the benchmark are not parsed. Adding them means a parser, chunking rules, enrichment, embedding and a rerun of the grid.
+- Not built from the original proposal: a classify/reasoning layer that searches step by step, and an app that wraps the layers.
+- A human check of a sample of the judge's labels is still missing.
+- Ideas the results point to: use Qwen3-8B or Qwen3-30B-A3B as the default answering model (a 32B in FP8 if needed); skip enrichment unless a 24-32B model is used (it gains about +0.3 to +1.0 there and nothing with the 8B); try a different parser or clean-up for PDF layout noise; look at the Comparative and Temporal questions, which every model finds hardest; tune the hybrid search weights.
+- `experiments/answering/{plain chunk,plain chunk with section,enriched chunk}/` hold the first answer runs, kept as they were; `data/answers/` is the complete, final matrix.
