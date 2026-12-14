@@ -4,7 +4,7 @@
 
 from pathlib import Path
 
-from embedding.src.embed_chunks import embed_variant
+from src.embedding.embed_chunks import embed_variant
 
 LIMIT = None   # set a number (for example 20) to try it on a few chunks first
 

@@ -3,7 +3,7 @@
 (the Qdrant server must be running first)
 """
 
-from embedding.src.load_qdrant import load_enriched
+from src.embedding.load_qdrant import load_enriched
 
 if __name__ == "__main__":
     load_enriched("embedding/plain_chunk", "embedding/enriched_chunk/summary_questions")

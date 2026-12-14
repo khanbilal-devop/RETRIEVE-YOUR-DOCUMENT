@@ -2,23 +2,23 @@
 # A relative path is taken from the repo root, so the code works from any
 # working directory. Absolute paths and ~ also work.
 
-# If this key is renamed, also change PATHS in config/src/constants.py.
+# If this key is renamed, also change PATHS in src/config/constants.py.
 paths:
   # Folder that holds one sub-folder per company (RAG-Multi-Corpus/datasets).
-  # If this key is renamed, also change DATASET_DIR in config/src/constants.py.
+  # If this key is renamed, also change DATASET_DIR in src/config/constants.py.
   dataset_dir: data/dataset/datasets
   # Where layer 1 (ingestion) writes its registries.
-  # If this key is renamed, also change REGISTRY_DIR in config/src/constants.py.
+  # If this key is renamed, also change REGISTRY_DIR in src/config/constants.py.
   registry_dir: data/registry
   # Where layer 2 (parsing) writes one JSON file per parsed document.
-  # If this key is renamed, also change PARSED_DIR in config/src/constants.py.
+  # If this key is renamed, also change PARSED_DIR in src/config/constants.py.
   parsed_dir: data/parsed
   # Where layer 3 (chunking) writes one JSON file of chunks per document.
-  # If this key is renamed, also change CHUNKS_DIR in config/src/constants.py.
+  # If this key is renamed, also change CHUNKS_DIR in src/config/constants.py.
   chunks_dir: data/chunks
   # Where the embedding model files are kept (downloaded once, not in git).
-  # If this key is renamed, also change MODELS_DIR in config/src/constants.py.
+  # If this key is renamed, also change MODELS_DIR in src/config/constants.py.
   models_dir: embedding/models
   # Where layer 4 (enrichment) wrote the enriched chunks. The embedding layer reads them.
-  # If this key is renamed, also change ENRICHED_CHUNKS_DIR in config/src/constants.py.
+  # If this key is renamed, also change ENRICHED_CHUNKS_DIR in src/config/constants.py.
   enriched_chunks_dir: data/enriched_chunks

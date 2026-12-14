@@ -12,13 +12,13 @@ layer's output comparable across sources, chunk types and models.
 
 ## Layout in one glance
 
-- One top-level folder per layer: `ingestion/`, `parsing/`, `chunking/`, `enrichment/`, `embedding/`,
-  `retrieval/`, `answering/`. Each has `src/`, usually `tests/`, sometimes `docs/`. A layer reads the output of the layer before it.
+- One folder per layer under `src/`: `config/`, `ingestion/`, `parsing/`, `chunking/`, `enrichment/`, `embedding/`,
+  `retrieval/`, `answering/`. The code of layer X is in `src/X/` and its tests in `tests/X/`; a folder X at the top holds only its docs, Slurm files or logs. A layer reads the output of the layer before it.
 - Generated data is under `data/` and is committed on purpose. `data/dataset/` is a separate clone of
   the benchmark and is git-ignored: never add or edit it.
 - `experiments/` holds the trials and the judge (prompts, batches, labels, scores). `presentation/` is the deck.
-- Settings and paths come from `default.yaml`, read with `config/src/config.py`. The key names are
-  constants in `config/src/constants.py`: import them, do not write key strings. If you rename a key, change both.
+- Settings and paths come from `default.yaml`, read with `src/config/config.py`. The key names are
+  constants in `src/config/constants.py`: import them, do not write key strings. If you rename a key, change both.
 
 ## Rules
 
@@ -26,9 +26,9 @@ layer's output comparable across sources, chunk types and models.
    and `enrichment/docs/rules_for_enrichment.md`. If a rule changes, change the document first, then the code and tests.
 2. **Code style.** Simple, plain Python with a short comment on each step. Small functions, clear names,
    no clever one-liners. Copy the style of the nearby files.
-3. **Tests.** `pytest` must stay green (251 tests, about 20 seconds, run from the repo root). Add a
-   test for new behaviour. New test folders must be listed in `pytest.ini`.
-4. **Run from the repo root** with `python -m <module>`, for example `python -m chunking.src.runner`. Use the project's `.venv` (Python 3.12).
+3. **Tests.** `pytest` must stay green (258 tests, about 20 seconds, run from the repo root). Add a
+   test for new behaviour. Put tests in `tests/<layer>/`; `pytest.ini` already points at `tests/`.
+4. **Run from the repo root** with `python -m <module>`, for example `python -m src.chunking.runner`. Use the project's `.venv` (Python 3.12).
 5. **Keep runs safe to repeat.** Runners skip or continue finished work. Do not change that, and do not overwrite finished results without being asked.
 6. **Do not change published results quietly.** The files in `data/answers/`, `data/retrieval/` and the
    judge's `round*/labels_*.json` are the evidence behind the README tables. If you add a new run, add

@@ -37,7 +37,7 @@ four extra fields that sit close to how people search. The chunk's own text is n
 ## 3. How it is built
 
 - **Three prompts per chunk** (summary and questions; keywords; related words). Their text and
-  checks live in `experiments/enrichment/` and are loaded by `enrichment/src/run_full.py`.
+  checks live in `experiments/enrichment/` and are loaded by `src/enrichment/run_full.py`.
 - **Summary and questions** see the whole document plus the chunk. **Keywords and related words**
   see only the path and the chunk.
 - **Run:** vLLM, bf16, 32,768-token window, prefix caching, temperature 0 (the same prompt gives

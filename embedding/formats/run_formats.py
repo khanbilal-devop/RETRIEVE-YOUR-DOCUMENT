@@ -16,8 +16,8 @@ Run from the project root:
 import sys
 from pathlib import Path
 
-from embedding.src.embed_chunks import embed_variant, load_model
-from embedding.src.load_chroma import load_variant
+from src.embedding.embed_chunks import embed_variant, load_model
+from src.embedding.load_chroma import load_variant
 
 SOURCES = ["docx", "pdf/pymupdf", "pdf/docling"]
 

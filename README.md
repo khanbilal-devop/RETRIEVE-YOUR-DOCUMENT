@@ -60,7 +60,7 @@ dataset files ──1 ingest──▶ registry ──2 parse──▶ typed bloc
 
 Key design choices:
 
-- **One layer = one top-level folder** with `src/`, `tests/` and often `docs/`. A layer reads the output of the one before it, so each can run alone.
+- **One layer = one folder** in `src/<layer>/`, with its tests in `tests/<layer>/`; docs, Slurm files and logs sit in a folder of the layer's name at the top. A layer reads the output of the one before it, so each can run alone.
 - **One parsed block = one chunk.** A list or a table stays whole. Every chunk carries `path`, the chain of parent headings, as its own field.
 - **The company filter.** The benchmark names the company of each question, so retrieval only searches that company's chunks (the `*_filtered_*` files). Older runs without the filter are in `data/retrieval/no_company_filter/`.
 - **Three chunk types** ("variants"), embedded with BGE-M3 (1,024 numbers per chunk):
@@ -73,15 +73,21 @@ Key design choices:
 
 ```
 README.md  default.yaml  requirements.txt  pytest.ini
-config/            shared settings code; every path comes from default.yaml (keys named in config/src/constants.py)
-ingestion/         layer 1   src/ingest.py, src/runner.py
-parsing/           layer 2   src/md, src/docx, src/pdf (pymupdf_parser, docling_parser), one runner each
-chunking/          layer 3   src/chunk_builder.py, docs/rules_for_chunking.md
-enrichment/        layer 4   src/run_full.py (GPU), slurm/run_full.sbatch, docs/rules_for_enrichment.md, logs/
-embedding/         layer 5   src/embed_chunks.py, load_chroma.py, load_qdrant.py; plain_chunk/, plain_chunk_with_path/,
-                             enriched_chunk/ (Markdown); formats/ (DOCX and both PDFs); saved vectors live next to the code
-retrieval/         layer 6   src/retrieve_top5.py, retrieve_enriched_top50.py, retrieve_enriched_reranked_top5.py
-answering/         layer 7   src/run_answer.py (GPU, vLLM), slurm/answer.sbatch
+src/               all the code, one folder per layer (src/<layer>/)
+  config/          shared settings code; every path comes from default.yaml (keys named in src/config/constants.py)
+  ingestion/       layer 1   ingest.py, runner.py
+  parsing/         layer 2   md/, docx/, pdf/ (pymupdf_parser, docling_parser), one runner each
+  chunking/        layer 3   chunk_builder.py, runner.py
+  enrichment/      layer 4   run_full.py (GPU), fix_unreadable_replies.py
+  embedding/       layer 5   embed_chunks.py, load_chroma.py, load_qdrant.py
+  retrieval/       layer 6   retrieve_top5.py, retrieve_enriched_top50.py, retrieve_enriched_reranked_top5.py
+  answering/       layer 7   run_answer.py (GPU, vLLM)
+tests/             one test folder per layer (tests/<layer>/), listed in pytest.ini
+chunking/docs/     rules_for_chunking.md
+enrichment/        docs/rules_for_enrichment.md, slurm/run_full.sbatch, logs/
+embedding/         plain_chunk/, plain_chunk_with_path/, enriched_chunk/ (Markdown) and formats/ (DOCX and both PDFs):
+                   small run scripts, with the saved vectors next to them; models/ holds the embedding model (git-ignored)
+answering/slurm/   answer.sbatch
 data/
   dataset/         the RAG-Multi-Corpus clone and the question file (git-ignored, see Setup)
   registry/        layer 1 output, one registry.jsonl per company and format
@@ -126,20 +132,20 @@ judge labels), so you can read and analyse them without running any layer.
 Everything is run from the repo root with `python -m`. Paths come from `default.yaml`.
 
 ```bash
-pytest                                         # 251 tests, about 20 seconds
+pytest                                         # 258 tests, about 20 seconds
 
 # layers 1 to 3 (laptop)
-python -m ingestion.src.runner
-python -m parsing.src.runner                   # Markdown
-python -m parsing.src.docx.docx_runner         # DOCX
-python -m parsing.src.pdf.pymupdf_runner       # PDF, PyMuPDF
-python -m parsing.src.pdf.docling_runner       # PDF, Docling
-python -m chunking.src.runner                  # all four sources
+python -m src.ingestion.runner
+python -m src.parsing.runner                   # Markdown
+python -m src.parsing.docx.docx_runner         # DOCX
+python -m src.parsing.pdf.pymupdf_runner       # PDF, PyMuPDF
+python -m src.parsing.pdf.docling_runner       # PDF, Docling
+python -m src.chunking.runner                  # all four sources
 ```
 
-**Layer 4, enrichment (GPU, Slurm).** `enrichment/slurm/run_full.sbatch` runs `enrichment/src/run_full.py`
+**Layer 4, enrichment (GPU, Slurm).** `enrichment/slurm/run_full.sbatch` runs `src/enrichment/run_full.py`
 with vLLM on one H200 (about 12 minutes for the first full run). It skips documents that already have a
-result, so a second job continues where the first stopped. `enrichment/src/fix_unreadable_replies.py`
+result, so a second job continues where the first stopped. `src/enrichment/fix_unreadable_replies.py`
 and `REPAIR=1` re-ask the model for replies that could not be read. The paths inside the job files are
 the cluster's own; the results are already in `data/enriched_chunks/`.
 
@@ -167,14 +173,14 @@ Qdrant `enriched_chunks` with the same suffixes.
 **Layer 6, retrieval** (the matching server must be running). The name after the module is the collection:
 
 ```bash
-python -m retrieval.src.retrieve_top5 plain_chunks             # Chroma -> data/retrieval/company_filter/plain_chunks_filtered_top5.json
-python -m retrieval.src.retrieve_top5 chunks_with_path
-python -m retrieval.src.retrieve_enriched_top50                # Qdrant, 3 searches + RRF -> ..._filtered_top50.json
-python -m retrieval.src.retrieve_enriched_reranked_top5        # reranker -> enriched_chunks_filtered_reranked_top5.json (resumable)
-python -m retrieval.src.retrieve_top5 plain_chunks_docling     # other sources: add _docx, _pymupdf or _docling
+python -m src.retrieval.retrieve_top5 plain_chunks             # Chroma -> data/retrieval/company_filter/plain_chunks_filtered_top5.json
+python -m src.retrieval.retrieve_top5 chunks_with_path
+python -m src.retrieval.retrieve_enriched_top50                # Qdrant, 3 searches + RRF -> ..._filtered_top50.json
+python -m src.retrieval.retrieve_enriched_reranked_top5        # reranker -> enriched_chunks_filtered_reranked_top5.json (resumable)
+python -m src.retrieval.retrieve_top5 plain_chunks_docling     # other sources: add _docx, _pymupdf or _docling
 ```
 
-**Layer 7, answering (GPU, Slurm).** Upload one retrieval file and `answering/src/run_answer.py` to the
+**Layer 7, answering (GPU, Slurm).** Upload one retrieval file and `src/answering/run_answer.py` to the
 cluster, then submit `answering/slurm/answer.sbatch` with the model folder (`MODEL_PATH`), and
 optionally `INPUT_FILE` and `OUT_ROOT`, in `--export`. It uses vLLM 0.11.2 on one H200, saves partial
 results every 100 questions and continues after a cut-off. The result is
@@ -283,9 +289,9 @@ three are small. Scripts, prompts and a size-versus-quality chart are in `experi
 ## Working in this repo
 
 - **Rules first.** The chunking and enrichment rules are written in `docs/` next to the code. If a rule changes, change the document first, then the code and the tests.
-- **Paths and settings** come from `default.yaml`, read through `config/src/config.py`. The key names are constants in `config/src/constants.py`; layers import them and do not write key strings. If you rename a key, change both places.
+- **Paths and settings** come from `default.yaml`, read through `src/config/config.py`. The key names are constants in `src/config/constants.py`; layers import them and do not write key strings. If you rename a key, change both places.
 - **Code style.** Simple, plain Python with comments that say what each step does; small functions; no clever one-liners. Match the style of the nearby files.
-- **Tests.** Each layer has `tests/`. `pytest` must stay green (`pytest.ini` lists the test folders). New behaviour gets a test.
+- **Tests.** Each layer has its tests in `tests/<layer>/`. `pytest` must stay green (`pytest.ini` points at `tests/`). New behaviour gets a test.
 - **Safe to rerun.** Runners, enrichment, retrieval reranking and answering are written so that a second run continues or skips finished work.
 - **Do not commit** `data/dataset/` (a separate clone), `.venv/`, `models/`, `data/chroma_db/` or `data/qdrant_storage/` (all git-ignored), or any credentials. The results (data, vectors, labels) are committed on purpose, so the experiments can be checked.
 - **Hard-coded cluster paths.** `enrichment/slurm`, `answering/slurm` and the two cluster scripts use paths of the Northeastern Explorer cluster (`~/answering`, `~/enrichment`, `/scratch`). Change them for your own cluster.
@@ -294,7 +300,7 @@ three are small. Scripts, prompts and a size-versus-quality chart are in `experi
 ## Known gaps and ideas
 
 - `experiments/answering/judge_answers/score_seven_models.py` scores all 7 models on all 1,071 questions from the labels of rounds 1 to 6 (output: `seven_models_output.txt`, `seven_models.json`). `score_answers.py`, `extra_analysis.py` and `winners_by_category.py` cover rounds 1 to 5 (the first four models only), and the last two contain an absolute path to the author's machine in `JUDGE` and `ANSWERS`; change it before running.
-- `parsing/src/runner.py` and `chunking/src/runner.py` have a `SAMPLE_FILES` switch for trials. It is `None`, which means "everything"; leave it that way.
+- `src/parsing/runner.py` and `src/chunking/runner.py` have a `SAMPLE_FILES` switch for trials. It is `None`, which means "everything"; leave it that way.
 - HTML and PPTX documents of the benchmark are not parsed. Adding them means a parser, chunking rules, enrichment, embedding and a rerun of the grid.
 - Not built from the original proposal: a classify/reasoning layer that searches step by step, and an app that wraps the layers.
 - A human check of a sample of the judge's labels is still missing.
