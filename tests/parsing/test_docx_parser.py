@@ -200,3 +200,73 @@ def test_a_docx_that_cannot_be_read_is_reported_and_the_run_goes_on(tmp_path):
     saved, problems = runner.run(dataset, registry, parsed)
     assert len(saved) == 1
     assert len(problems) == 1 and "Broken.docx" in problems[0]
+
+
+# ============================================================================
+# GROUP 6: lists numbered by Word itself
+# Besides the "List Bullet" / "List Number" styles, Word can number a paragraph directly
+# (a numPr element on the paragraph). The list format then comes from the numbering part.
+# ============================================================================
+
+
+def number_paragraph(paragraph, number_id, level):
+    """Give a paragraph Word's own numbering: list `number_id`, at `level` (0 is the top)."""
+    from docx.oxml import OxmlElement
+    from docx.oxml.ns import qn
+
+    numbering = OxmlElement("w:numPr")
+    level_element = OxmlElement("w:ilvl")
+    level_element.set(qn("w:val"), str(level))
+    id_element = OxmlElement("w:numId")
+    id_element.set(qn("w:val"), str(number_id))
+    numbering.append(level_element)
+    numbering.append(id_element)
+    paragraph._p.get_or_add_pPr().append(numbering)
+
+
+def first_list_id(document, wanted_format):
+    """The id of a list in the document's numbering part whose top level has `wanted_format`."""
+    for (number_id, level), fmt in parser.list_formats(document).items():
+        if level == "0" and (fmt == "bullet") == (wanted_format == "bullet"):
+            return number_id
+    raise AssertionError("the default template has no such list")
+
+
+# A paragraph numbered by Word with a number format is an ordered list item, at its level's depth.
+def test_word_numbering_with_numbers_is_an_ordered_list_at_its_depth(tmp_path):
+    def build(d):
+        number_id = first_list_id(d, "decimal")
+        number_paragraph(d.add_paragraph("First step"), number_id, 0)
+        number_paragraph(d.add_paragraph("A detail"), number_id, 1)
+
+    block = parse(tmp_path, build)["blocks"][0]
+    assert block["type"] == "list" and block["ordered"] is True
+    assert [(i["text"], i["depth"]) for i in block["items"]] == [("First step", 0), ("A detail", 1)]
+
+
+# A paragraph numbered by Word with a bullet format is a bullet list item.
+def test_word_numbering_with_bullets_is_a_bullet_list(tmp_path):
+    def build(d):
+        number_paragraph(d.add_paragraph("A point"), first_list_id(d, "bullet"), 0)
+
+    block = parse(tmp_path, build)["blocks"][0]
+    assert block["type"] == "list" and block["ordered"] is False
+
+
+# A file without a numbering part has no list formats (and does not crash).
+def test_a_file_without_lists_has_no_list_formats():
+    from types import SimpleNamespace
+
+    document = SimpleNamespace(part=SimpleNamespace(numbering_part=None))
+    assert parser.list_formats(document) == {}
+
+
+# main() reads the three folders from the config, runs, and prints a summary.
+def test_main_reads_the_config_and_prints_a_summary(tmp_path, monkeypatch, capsys):
+    dataset, registry, parsed = make_corpus(tmp_path)
+    settings = {"paths": {"dataset_dir": str(dataset), "registry_dir": str(registry), "parsed_dir": str(parsed)}}
+    monkeypatch.setattr(runner, "load_config", lambda: settings)
+    code = runner.main()
+
+    assert code == 0
+    assert "parsed 1, problems 0" in capsys.readouterr().out

@@ -260,3 +260,120 @@ def test_a_pdf_that_cannot_be_read_is_reported_and_the_run_goes_on(tmp_path):
     saved, problems = runner.run(dataset, registry, parsed)
     assert len(saved) == 1
     assert len(problems) == 1 and "Broken.pdf" in problems[0]
+
+
+# ============================================================================
+# GROUP 8: tables
+# A table is found by PyMuPDF and becomes one table block: the first row is the header.
+# ============================================================================
+
+
+class FakeTable:
+    """Stands in for a PyMuPDF table: extract() gives the rows as lists of cell texts."""
+
+    def __init__(self, rows):
+        self.rows = rows
+
+    def extract(self):
+        return self.rows
+
+
+def make_table_pdf(path, cells, before=None, after=None):
+    """Make a one-page PDF with a drawn grid table, and optional text above and below it."""
+    document = pymupdf.open()
+    page = document.new_page()
+    if before:
+        page.insert_text((72, 80), before, fontsize=10, fontname="helv")
+    xs = [72 + 128 * c for c in range(len(cells[0]) + 1)]
+    ys = [100 + 20 * r for r in range(len(cells) + 1)]
+    for r, row in enumerate(cells):
+        for c, text in enumerate(row):
+            page.draw_rect(pymupdf.Rect(xs[c], ys[r], xs[c + 1], ys[r + 1]), color=(0, 0, 0), width=0.8)
+            page.insert_text((xs[c] + 4, ys[r] + 14), text, fontsize=10, fontname="helv")
+    if after:
+        page.insert_text((72, ys[-1] + 40), after, fontsize=10, fontname="helv")
+    document.save(path)
+    document.close()
+
+
+# The first row is the header, the others are the rows.
+def test_a_table_has_its_first_row_as_header():
+    table = parser.read_table(FakeTable([["Model", "Price"], ["A1", "10"], ["B2", "20"]]))
+    assert table == {"type": "table", "header": ["Model", "Price"], "rows": [["A1", "10"], ["B2", "20"]]}
+
+
+# A row with no text at all is dropped, and an empty cell (None) becomes "".
+def test_empty_rows_are_dropped_and_missing_cells_are_empty():
+    table = parser.read_table(FakeTable([["Model", "Price"], [None, None], ["A1", None]]))
+    assert table["rows"] == [["A1", ""]]
+
+
+# Text that wraps inside a cell comes back with line breaks; the lines are joined with a space.
+def test_lines_inside_a_cell_are_joined():
+    table = parser.read_table(FakeTable([["Model", "Price"], ["Long\nname", "10"]]))
+    assert table["rows"] == [["Long name", "10"]]
+
+
+# A header that wraps over two lines comes back as two rows; they are joined into one header.
+def test_a_header_split_over_two_rows_is_joined():
+    table = parser.read_table(FakeTable([["Engine", ""], ["size", "Price"], ["1.2 L", "10"], ["1.5 L", "12"]]))
+    assert table["header"] == ["Engine size", "Price"]
+    assert table["rows"] == [["1.2 L", "10"], ["1.5 L", "12"]]
+
+
+# A row whose first cell is empty is the rest of the row above (a wrapped cell): the two are joined.
+def test_a_row_with_an_empty_first_cell_continues_the_row_above():
+    table = parser.read_table(FakeTable([["Model", "Notes"], ["A1", "Fast and"], ["", "quiet"], ["B2", "Cheap"]]))
+    assert table["rows"] == [["A1", "Fast and quiet"], ["B2", "Cheap"]]
+
+
+# In a real PDF, the table becomes one table block in its place, and its text is not repeated as paragraphs.
+def test_a_table_in_a_pdf_is_one_block_between_the_text_around_it(tmp_path):
+    path = tmp_path / "table.pdf"
+    make_table_pdf(path, [["Model", "Price"], ["A1", "10"], ["B2", "20"]], before="Prices", after="After the table.")
+    content, _ = parser.parse_pdf_file(path)
+    blocks = content["blocks"]
+    assert [b["type"] for b in blocks] == ["paragraph", "table", "paragraph"]
+    assert blocks[1]["header"] == ["Model", "Price"]
+    assert blocks[1]["rows"] == [["A1", "10"], ["B2", "20"]]
+    assert "A1" not in blocks[0]["text"] + blocks[2]["text"]
+
+
+# ============================================================================
+# GROUP 9: other things on the page
+# ============================================================================
+
+
+# A picture carries no text, so it adds no block.
+def test_a_picture_is_skipped(tmp_path):
+    path = tmp_path / "picture.pdf"
+    document = pymupdf.open()
+    page = document.new_page()
+    page.insert_text((72, 80), "Before the picture.", fontsize=10, fontname="helv")
+    picture = pymupdf.Pixmap(pymupdf.csRGB, pymupdf.IRect(0, 0, 8, 8))
+    picture.clear_with(200)
+    page.insert_image(pymupdf.Rect(72, 100, 120, 148), pixmap=picture)
+    page.insert_text((72, 200), "After the picture.", fontsize=10, fontname="helv")
+    document.save(path)
+    document.close()
+    content, _ = parser.parse_pdf_file(path)
+    assert [b["text"] for b in content["blocks"]] == ["Before the picture.", "After the picture."]
+
+
+# A paragraph line followed by a numbered line: the paragraph closes and the list starts.
+def test_a_numbered_item_after_a_paragraph_starts_a_new_list():
+    pieces = parser.read_items([line("Steps to follow:"), line("1. Open the door")])
+    assert pieces[0] == {"type": "paragraph", "text": "Steps to follow:"}
+    assert pieces[1]["type"] == "list" and pieces[1]["ordered"] is True
+    assert pieces[1]["items"][0]["text"] == "Open the door"
+
+
+# main() reads the three folders from the config, runs, and prints a summary.
+def test_main_reads_the_config_and_prints_a_summary(tmp_path, monkeypatch, capsys):
+    dataset, registry, parsed = make_corpus(tmp_path)
+    settings = {"paths": {"dataset_dir": str(dataset), "registry_dir": str(registry), "parsed_dir": str(parsed)}}
+    monkeypatch.setattr(runner, "load_config", lambda: settings)
+    code = runner.main()
+
+    assert code == 0
+    assert "parsed 1, problems 0" in capsys.readouterr().out

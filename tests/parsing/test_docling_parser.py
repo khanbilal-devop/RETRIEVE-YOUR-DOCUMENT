@@ -250,3 +250,15 @@ def test_the_runner_saves_one_json_file_per_pdf_and_reports_a_bad_one(tmp_path, 
     document = json.loads(saved[0][0].read_text(encoding="utf-8"))
     assert (document["format"], document["parser"], document["doc_id"]) == ("pdf", "docling", "guide")
     assert document["content"]["sections"][0]["title"] == "Guide"
+
+
+# main() reads the three folders from the config, runs, and prints a summary.
+def test_main_reads_the_config_and_prints_a_summary(tmp_path, monkeypatch, capsys):
+    dataset, registry, parsed = make_corpus(tmp_path)
+    settings = {"paths": {"dataset_dir": str(dataset), "registry_dir": str(registry), "parsed_dir": str(parsed)}}
+    monkeypatch.setattr(runner, "load_config", lambda: settings)
+    monkeypatch.setattr(runner, "parse_pdf_file", fake_parse)
+    code = runner.main()
+
+    assert code == 0
+    assert "parsed 1, problems 1" in capsys.readouterr().out

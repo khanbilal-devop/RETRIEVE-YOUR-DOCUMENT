@@ -5,7 +5,7 @@
       "name": "Parsing (Markdown)",
       "type": "debugpy",
       "request": "launch",
-      "module": "src.parsing.runner",
+      "module": "src.parsing.md.md_runner",
       "cwd": "${workspaceFolder}",
       "console": "integratedTerminal"
     },

@@ -76,7 +76,7 @@ README.md  default.yaml  requirements.txt  pytest.ini
 src/               all the code, one folder per layer (src/<layer>/)
   config/          shared settings code; every path comes from default.yaml (keys named in src/config/constants.py)
   ingestion/       layer 1   ingest.py, runner.py
-  parsing/         layer 2   md/, docx/, pdf/ (pymupdf_parser, docling_parser), one runner each
+  parsing/         layer 2   md/, docx/, pdf/ (pymupdf_parser, docling_parser), one runner per source, common.py (shared steps), runner.py (picks the source)
   chunking/        layer 3   chunk_builder.py, runner.py
   enrichment/      layer 4   run_full.py (GPU), fix_unreadable_replies.py
   embedding/       layer 5   embed_chunks.py, load_chroma.py, load_qdrant.py
@@ -132,11 +132,12 @@ judge labels), so you can read and analyse them without running any layer.
 Everything is run from the repo root with `python -m`. Paths come from `default.yaml`.
 
 ```bash
-pytest                                         # 262 tests, about 20 seconds
+pytest                                         # 306 tests, about 30 seconds
 
 # layers 1 to 3 (laptop)
 python -m src.ingestion.runner
-python -m src.parsing.runner                   # Markdown
+python -m src.parsing.runner                   # all four sources (add --source md|docx|pdf_pymupdf|pdf_docling for one)
+python -m src.parsing.md.md_runner             # or run one source's runner directly: Markdown
 python -m src.parsing.docx.docx_runner         # DOCX
 python -m src.parsing.pdf.pymupdf_runner       # PDF, PyMuPDF
 python -m src.parsing.pdf.docling_runner       # PDF, Docling
@@ -300,7 +301,7 @@ three are small. Scripts, prompts and a size-versus-quality chart are in `experi
 ## Known gaps and ideas
 
 - `experiments/answering/judge_answers/score_seven_models.py` scores all 7 models on all 1,071 questions from the labels of rounds 1 to 6 (output: `seven_models_output.txt`, `seven_models.json`). `score_answers.py`, `extra_analysis.py` and `winners_by_category.py` cover rounds 1 to 5 (the first four models only), and the last two contain an absolute path to the author's machine in `JUDGE` and `ANSWERS`; change it before running.
-- `src/parsing/runner.py` and `src/chunking/runner.py` have a `SAMPLE_FILES` switch for trials. It is `None`, which means "everything"; leave it that way.
+- `src/parsing/md/md_runner.py` and `src/chunking/runner.py` have a `SAMPLE_FILES` switch for trials. It is `None`, which means "everything"; leave it that way.
 - HTML and PPTX documents of the benchmark are not parsed. Adding them means a parser, chunking rules, enrichment, embedding and a rerun of the grid.
 - Not built from the original proposal: a classify/reasoning layer that searches step by step, and an app that wraps the layers.
 - A human check of a sample of the judge's labels is still missing.

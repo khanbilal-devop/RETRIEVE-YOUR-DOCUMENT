@@ -1,4 +1,4 @@
-"""Tests for the parsing runner (src/parsing/runner.py).
+"""Tests for the Markdown runner (src/parsing/md/md_runner.py).
 
 The runner reads the registry, parses each listed Markdown file, and saves one JSON
 file per document. These tests build a tiny fake dataset and registry in a temporary
@@ -10,7 +10,8 @@ import json
 
 import pytest
 
-from src.parsing import runner
+from src.parsing import common
+from src.parsing.md import md_runner as runner
 
 
 # ---- helpers used by the tests ---------------------------------------------
@@ -51,7 +52,7 @@ def make_corpus(tmp_path, documents):
 # It reads the Markdown registry file of one company and returns its records.
 def test_it_reads_the_markdown_registry_of_a_company(tmp_path):
     _, registry, _ = make_corpus(tmp_path, {"Guide": "# A\n", "Other": "# B\n"})
-    records = runner.read_records(registry, "Acme")
+    records = common.read_records(registry, "Acme", "md")
     assert [r["doc_key"] for r in records] == [["guide"], ["other"]]
 
 
@@ -112,7 +113,7 @@ def test_count_blocks_counts_every_block_in_the_tree():
         "blocks": [{}],
         "sections": [{"blocks": [{}, {}], "sections": [{"blocks": [{}], "sections": []}]}],
     }
-    assert runner.count_blocks(tree) == 4
+    assert common.count_blocks(tree) == 4
 
 
 # Running twice gives exactly the same files, and no half-written temporary files are left behind.
@@ -199,5 +200,5 @@ def test_main_prints_a_summary(tmp_path, monkeypatch, capsys):
 
     printed = capsys.readouterr().out
     assert code == 0
-    assert "parsed 1, failed 0" in printed
+    assert "parsed 1, problems 0" in printed
     assert (parsed / "Acme" / "md" / "guide.json").exists()
