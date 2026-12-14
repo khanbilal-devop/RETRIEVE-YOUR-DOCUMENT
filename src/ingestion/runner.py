@@ -5,6 +5,7 @@ Run: ``python -m src.ingestion.runner`` (paths come from ``default.yaml``).
 
 from __future__ import annotations
 
+import sys
 from collections import Counter
 
 from src.config.config import load_config, path_setting
@@ -16,7 +17,16 @@ def main() -> int:
     config = load_config()
     dataset_dir = path_setting(config, DATASET_DIR)
     registry_dir = path_setting(config, REGISTRY_DIR)
-    result = ingest(dataset_dir, registry_dir)
+    # A missing dataset folder or an unwritable registry folder is a clear message and exit code 1, not a crash.
+    try:
+        result = ingest(dataset_dir, registry_dir)
+    except OSError as error:
+        print(f"error: {error}", file=sys.stderr)
+        return 1
+    # A dataset folder with no files at all is almost always a wrong path, so it counts as a failure.
+    if result.registered == 0 and not result.rejected:
+        print(f"error: no files found under {dataset_dir}", file=sys.stderr)
+        return 1
 
     print(f"dataset:  {dataset_dir}")
     print(f"registry: {registry_dir}")

@@ -322,3 +322,52 @@ def test_main_reads_both_paths_from_the_config(folders, monkeypatch, capsys):
     assert "registered 1, rejected 1" in printed
     assert "system file: 1" in printed
     assert len(read_jsonl(out / "Acme/md/registry.jsonl")) == 1
+
+
+def use_settings(monkeypatch, data, out):
+    settings = {"paths": {"dataset_dir": str(data), "registry_dir": str(out)}}
+    monkeypatch.setattr("src.ingestion.runner.load_config", lambda: settings)
+
+
+def test_main_reports_a_missing_dataset_folder_and_returns_1(folders, monkeypatch, capsys):
+    data, out = folders
+    use_settings(monkeypatch, data / "nope", out)
+
+    code = main()
+
+    assert code == 1
+    assert "dataset folder not found" in capsys.readouterr().err
+    assert not out.exists()  # nothing is written when the input is missing
+
+
+def test_main_reports_an_empty_dataset_folder_and_returns_1(folders, monkeypatch, capsys):
+    data, out = folders
+    use_settings(monkeypatch, data, out)  # the dataset folder exists but holds no files
+
+    code = main()
+
+    assert code == 1
+    assert "no files found" in capsys.readouterr().err
+
+
+def test_main_reports_an_unwritable_registry_folder_and_returns_1(folders, monkeypatch, capsys):
+    data, out = folders
+    put(data / "Acme/md/Guide.md", MD)
+    out.write_text("a file, not a folder")  # the registry path cannot be created
+    use_settings(monkeypatch, data, out)
+
+    code = main()
+
+    assert code == 1
+    assert "error:" in capsys.readouterr().err
+
+
+def test_main_mentions_files_whose_folder_differs_from_their_format(folders, monkeypatch, capsys):
+    data, out = folders
+    put(data / "Acme/md/Report.pdf", PDF)  # a PDF stored in the md folder
+    use_settings(monkeypatch, data, out)
+
+    code = main()
+
+    assert code == 0
+    assert "differs from their detected format" in capsys.readouterr().out
