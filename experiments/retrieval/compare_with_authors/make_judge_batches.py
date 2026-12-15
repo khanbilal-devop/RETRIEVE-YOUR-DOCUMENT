@@ -32,7 +32,7 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[2]                                   # the project folder
-DATASET = ROOT / "data" / "dataset"
+DATASET = ROOT / "input"
 AUTHORS_FOLDER = "bechmark/bechmark-agentic-references"  # spelt this way in the dataset
 
 TOP_K = 5
@@ -113,7 +113,7 @@ def load_authors_results(run):
 
 def read_from_dataset_git(path):
     """Read one file of the dataset as it is in the dataset's own git history.
-    The authors' chunk folders were deleted from data/dataset, but git still has them.
+    The authors' chunk folders were deleted from the dataset clone (input/), but git still has them.
     'git show HEAD:<path>' prints the file; it changes nothing on disk."""
     command = ["git", "-C", str(DATASET), "show", "HEAD:" + path]
     return subprocess.run(command, capture_output=True, text=True, check=True).stdout

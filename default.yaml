@@ -6,7 +6,7 @@
 paths:
   # Folder that holds one sub-folder per company (RAG-Multi-Corpus/datasets).
   # If this key is renamed, also change DATASET_DIR in src/config/constants.py.
-  dataset_dir: data/dataset/datasets
+  dataset_dir: input/datasets
   # Where layer 1 (ingestion) writes its registries.
   # If this key is renamed, also change REGISTRY_DIR in src/config/constants.py.
   registry_dir: data/registry

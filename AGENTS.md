@@ -14,7 +14,7 @@ layer's output comparable across sources, chunk types and models.
 
 - One folder per layer under `src/`: `config/`, `ingestion/`, `parsing/`, `chunking/`, `enrichment/`, `embedding/`,
   `retrieval/`, `answering/`. The code of layer X is in `src/X/` and its tests in `tests/X/`; a folder X at the top holds only its Slurm files, logs or data (chunking keeps its docs in `src/chunking/docs/`). A layer reads the output of the layer before it.
-- Generated data is under `data/` and is committed on purpose. `data/dataset/` is a separate clone of
+- Generated data is under `data/` and is committed on purpose. `input/` is a separate clone of
   the benchmark and is git-ignored: never add or edit it.
 - `experiments/` holds the trials and the judge (prompts, batches, labels, scores). `presentation/` is the deck.
 - Settings and paths come from `default.yaml`, read with `src/config/config.py`. The key names are
@@ -33,7 +33,7 @@ layer's output comparable across sources, chunk types and models.
 6. **Do not change published results quietly.** The files in `data/answers/`, `data/retrieval/` and the
    judge's `round*/labels_*.json` are the evidence behind the README tables. If you add a new run, add
    it next to the old ones and say what changed.
-7. **Do not commit** `.venv/`, `models/`, `data/chroma_db/`, `data/qdrant_storage/`, `data/dataset/`,
+7. **Do not commit** `.venv/`, `models/`, `data/chroma_db/`, `data/qdrant_storage/`, `input/`,
    `node_modules/`, or any key or credential.
 8. **GPU steps run on a Slurm cluster** (enrichment and answering, with vLLM). You cannot run them locally.
    The `.sbatch` files and the two `run_*.py` cluster scripts use that cluster's own paths.

@@ -16,7 +16,7 @@ from src.config.constants import DATASET_DIR, REGISTRY_DIR
 
 def test_default_config_has_both_paths():
     config = load_config()
-    assert path_setting(config, DATASET_DIR) == REPO_ROOT / "data" / "dataset" / "datasets"
+    assert path_setting(config, DATASET_DIR) == REPO_ROOT / "input" / "datasets"
     assert path_setting(config, REGISTRY_DIR) == REPO_ROOT / "data" / "registry"
 
 

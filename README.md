@@ -6,7 +6,7 @@ the passages it used as sources, or with "I could not find the answer in the pro
 It is a CS 5130 project (Northeastern University, Fall 2026) by Khan Ahmed and Arunachalam Thyagarajan.
 It runs on the **RAG-Multi-Corpus** benchmark: five fictional companies (Aventro Motors, Cendara
 University, CloudWay-24, Velvera Technologies, ZX Bank), their documents in Markdown, DOCX and PDF,
-and 1,071 benchmark questions. The dataset is described in [data/dataset/README.md](data/dataset/README.md).
+and 1,071 benchmark questions. The dataset is described in [input/README.md](input/README.md).
 
 The project is a **controlled experiment**. Every layer has a few options, and the full grid is built
 and scored, so we can say which choice changes the answers and by how much:
@@ -87,8 +87,9 @@ enrichment/        docs/rules_for_enrichment.md, slurm/run_full.sbatch, logs/
 embedding/         plain_chunk/, plain_chunk_with_path/, enriched_chunk/ (Markdown) and formats/ (DOCX and both PDFs):
                    small run scripts, with the saved vectors next to them; models/ holds the embedding model (git-ignored)
 answering/slurm/   answer.sbatch
+input/             the RAG-Multi-Corpus clone: datasets/ (the documents and the question file), bechmark/ (git-ignored, see Setup)
+output/            empty for now; kept for future outputs
 data/
-  dataset/         the RAG-Multi-Corpus clone and the question file (git-ignored, see Setup)
   registry/        layer 1 output, one registry.jsonl per company and format
   parsed/          layer 2 output, one JSON file per document
   chunks/          layer 3 output, one JSON file of chunks per document
@@ -116,9 +117,9 @@ cd RETRIEVE-YOUR-DOCUMENT
 python3.12 -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
 
-# The dataset is its own git repo and is git-ignored here. Clone it into data/dataset:
-git clone https://github.com/udayallu/RAG-Multi-Corpus.git data/dataset
-# its documents are then in data/dataset/datasets and the questions in data/dataset/datasets/evaluation_queries.csv
+# The dataset is its own git repo and is git-ignored here. Clone it into input/:
+git clone https://github.com/udayallu/RAG-Multi-Corpus.git input
+# its documents are then in input/datasets and the questions in input/datasets/evaluation_queries.csv
 ```
 
 The BGE-M3 and reranker models download from Hugging Face on first use into `embedding/models/` (git-ignored).
@@ -293,7 +294,7 @@ three are small. Scripts, prompts and a size-versus-quality chart are in `experi
 - **Code style.** Simple, plain Python with comments that say what each step does; small functions; no clever one-liners. Match the style of the nearby files.
 - **Tests.** Each layer has its tests in `tests/<layer>/`. `pytest` must stay green (`pytest.ini` points at `tests/`). New behaviour gets a test.
 - **Safe to rerun.** Runners, enrichment, retrieval reranking and answering are written so that a second run continues or skips finished work.
-- **Do not commit** `data/dataset/` (a separate clone), `.venv/`, `models/`, `data/chroma_db/` or `data/qdrant_storage/` (all git-ignored), or any credentials. The results (data, vectors, labels) are committed on purpose, so the experiments can be checked.
+- **Do not commit** `input/` (the dataset, a separate clone), `.venv/`, `models/`, `data/chroma_db/` or `data/qdrant_storage/` (all git-ignored), or any credentials. The results (data, vectors, labels) are committed on purpose, so the experiments can be checked.
 - **Hard-coded cluster paths.** `enrichment/slurm`, `answering/slurm` and the two cluster scripts use paths of the Northeastern Explorer cluster (`~/answering`, `~/enrichment`, `/scratch`). Change them for your own cluster.
 - **Commit messages** describe what was added and why, in one sentence.
 

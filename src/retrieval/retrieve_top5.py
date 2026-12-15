@@ -23,7 +23,7 @@ COLLECTION = "plain_chunks"      # which collection to search, unless another is
 TOP_K = 5                        # how many chunks to keep for each question
 CHROMA_HOST = "localhost"
 CHROMA_PORT = 8000
-QUESTIONS_FILE = Path("data/dataset/datasets/evaluation_queries.csv")
+QUESTIONS_FILE = Path("input/datasets/evaluation_queries.csv")
 OUT_FOLDER = Path("data/retrieval/company_filter")
 
 # The question file and the chunks spell one company differently.
