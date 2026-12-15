@@ -4,7 +4,7 @@ How we turn **parsed documents** into **chunks**. This is the single rulebook fo
 layer. Every rule here was discussed and agreed. If a rule changes, change it here first, then
 change the code and the tests.
 
-- **Input:** the parsed documents in `data/parsed/` (one JSON file per document).
+- **Input:** the parsed documents in `output/parsed/` (one JSON file per document).
 - **Output:** a list of chunks per document. Later layers (enrichment, indexing) work on chunks.
 - **Format:** the same rules and the same code are used for all four sources (Markdown, DOCX, PDF
   with PyMuPDF, PDF with Docling). They work on the *shape* of a parsed document (sections and

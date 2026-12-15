@@ -1,11 +1,11 @@
-"""Checks the parsers on real documents of the dataset, against the parsed files in data/parsed.
+"""Checks the parsers on real documents of the dataset, against the parsed files in output/parsed.
 
 The other parsing tests use small made-up files. These tests parse a few real documents again
 (the first document of each company, for each source) and check that the result is the same as
-the committed file in data/parsed. So a change to a parser that would change the published
+the committed file in output/parsed. So a change to a parser that would change the published
 output is caught here.
 
-They need the dataset clone in input/ (git-ignored) and data/parsed, and are skipped
+They need the dataset clone in input/ (git-ignored) and output/parsed, and are skipped
 when either is missing.
 """
 
@@ -20,12 +20,12 @@ from src.parsing.pdf import docling_parser, pymupdf_parser
 
 ROOT = Path(__file__).resolve().parents[2]
 DATASET_DIR = ROOT / "input" / "datasets"
-REGISTRY_DIR = ROOT / "data" / "registry"
-PARSED_DIR = ROOT / "data" / "parsed"
+REGISTRY_DIR = ROOT / "output" / "registry"
+PARSED_DIR = ROOT / "output" / "parsed"
 
 pytestmark = pytest.mark.skipif(
     not DATASET_DIR.is_dir() or not PARSED_DIR.is_dir() or not REGISTRY_DIR.is_dir(),
-    reason="input/datasets, data/registry or data/parsed is not there",
+    reason="input/datasets, output/registry or output/parsed is not there",
 )
 
 

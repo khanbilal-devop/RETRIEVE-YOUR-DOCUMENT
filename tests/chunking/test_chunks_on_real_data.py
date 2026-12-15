@@ -1,4 +1,4 @@
-"""Checks on the real chunks in output/chunks, against the parsed documents in data/parsed.
+"""Checks on the real chunks in output/chunks, against the parsed documents in output/parsed.
 
 The rule tests (test_chunk_builder.py) use small made-up documents. These checks read
 every real chunk file next to its parsed file and test things that must always be true,
@@ -25,11 +25,11 @@ import pytest
 from src.chunking.chunk_builder import build_chunks
 
 ROOT = Path(__file__).resolve().parents[2]
-PARSED_DIR = ROOT / "data" / "parsed"
+PARSED_DIR = ROOT / "output" / "parsed"
 CHUNKS_DIR = ROOT / "output" / "chunks"
 
 pytestmark = pytest.mark.skipif(
-    not PARSED_DIR.is_dir() or not CHUNKS_DIR.is_dir(), reason="data/parsed and output/chunks are not there"
+    not PARSED_DIR.is_dir() or not CHUNKS_DIR.is_dir(), reason="output/parsed and output/chunks are not there"
 )
 
 SMALL = 10  # a chunk under this many words should be alone in its section

@@ -9,10 +9,10 @@ paths:
   dataset_dir: input/datasets
   # Where layer 1 (ingestion) writes its registries.
   # If this key is renamed, also change REGISTRY_DIR in src/config/constants.py.
-  registry_dir: data/registry
+  registry_dir: output/registry
   # Where layer 2 (parsing) writes one JSON file per parsed document.
   # If this key is renamed, also change PARSED_DIR in src/config/constants.py.
-  parsed_dir: data/parsed
+  parsed_dir: output/parsed
   # Where layer 3 (chunking) writes one JSON file of chunks per document.
   # If this key is renamed, also change CHUNKS_DIR in src/config/constants.py.
   chunks_dir: output/chunks

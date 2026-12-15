@@ -27,8 +27,8 @@ and scored, so we can say which choice changes the answers and by how much:
 
 | # | Layer | Folder | What it does | Output | Status |
 |---|---|---|---|---|---|
-| 1 | Ingestion | `ingestion/` | Registers every dataset file with an id (SHA-256 of its bytes) and a normalized name; rejects bad files | `data/registry/` | Done |
-| 2 | Parsing | `parsing/` | Turns each file into typed blocks (paragraph, list, table...) nested by heading. Markdown, DOCX, PDF (PyMuPDF), PDF (Docling) | `data/parsed/` | Done (no HTML or PPTX) |
+| 1 | Ingestion | `ingestion/` | Registers every dataset file with an id (SHA-256 of its bytes) and a normalized name; rejects bad files | `output/registry/` | Done |
+| 2 | Parsing | `parsing/` | Turns each file into typed blocks (paragraph, list, table...) nested by heading. Markdown, DOCX, PDF (PyMuPDF), PDF (Docling) | `output/parsed/` | Done (no HTML or PPTX) |
 | 3 | Chunking | `chunking/` | Merges blocks into chunks by fixed rules; each chunk keeps its heading path and its location | `output/chunks/` | Done |
 | 4 | Enrichment | `enrichment/` | Adds a summary, questions, keywords and related words to every chunk, using Qwen2.5-32B-Instruct (GPU job) | `output/enriched_chunks/` | Done |
 | 5 | Embedding | `embedding/` | BGE-M3 vectors for each chunk variant, loaded into Chroma (plain, with path) and Qdrant (enriched) | `embedding/**/vectors.npy`, `data/chroma_db/`, `data/qdrant_storage/` | Done |
@@ -89,11 +89,11 @@ embedding/         plain_chunk/, plain_chunk_with_path/, enriched_chunk/ (Markdo
 answering/slurm/   answer.sbatch
 input/             the RAG-Multi-Corpus clone: datasets/ (the documents and the question file), bechmark/ (git-ignored, see Setup)
 output/
+  registry/        layer 1 output, one registry.jsonl per company and format
+  parsed/          layer 2 output, one JSON file per document
   chunks/          layer 3 output, one JSON file of chunks per document
   enriched_chunks/ layer 4 output: the chunks plus an "enrichment" block
 data/
-  registry/        layer 1 output, one registry.jsonl per company and format
-  parsed/          layer 2 output, one JSON file per document
   retrieval/       layer 6 output: company_filter/ (used) and no_company_filter/ (older)
   answers/         layer 7 output: <format>/<model>/ (the 84 answer sets)
   chroma_db/ qdrant_storage/   the local vector stores (git-ignored, rebuilt from the vectors)
