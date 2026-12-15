@@ -78,6 +78,8 @@ def read_reply(reply):
     """Turn the model's reply (text) into a list of words. Return None if we cannot read it."""
     # The model sometimes wraps its JSON in a code fence (three backticks).
     # Cutting from the first "{" to the last "}" throws the fence away.
+    if not isinstance(reply, str):
+        return None                       # no text at all (for example None): nothing to read
     start, end = reply.find("{"), reply.rfind("}")
     try:
         data = json.loads(reply[start : end + 1])   # json.loads: JSON text -> Python dictionary

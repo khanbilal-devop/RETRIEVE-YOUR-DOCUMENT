@@ -101,6 +101,8 @@ def read_reply(reply):
     # The model sometimes wraps its JSON in a code fence (three backticks).
     # .find("{") is the position of the first "{", .rfind("}") the position of the last "}".
     # Cutting between them throws the fence away.
+    if not isinstance(reply, str):
+        return {"error": "bad reply", "raw_reply": reply}                       # no text at all (for example None): nothing to read
     start, end = reply.find("{"), reply.rfind("}")
     try:
         data = json.loads(reply[start : end + 1])   # json.loads: JSON text -> Python dictionary

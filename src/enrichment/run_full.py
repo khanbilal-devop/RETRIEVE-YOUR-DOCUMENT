@@ -71,6 +71,30 @@ def load_script(key):
     return module
 
 
+def read_chunk_file(path, base):
+    """Read one chunk (or result) file and check that every chunk has the fields the prompts need.
+
+    Stops the job with a clear message if the file is broken. This happens before the model is
+    loaded, so a bad input costs seconds, not a GPU job. `base` is only used to name the file.
+    """
+    name = path.relative_to(base).as_posix()
+    try:
+        chunks = json.loads(path.read_text(encoding="utf-8"))
+    except json.JSONDecodeError as error:
+        raise SystemExit(f"{name}: not valid JSON ({error.msg} at line {error.lineno}). Fix the file or remove it.")
+    except UnicodeDecodeError:
+        raise SystemExit(f"{name}: not UTF-8 text. Fix the file or remove it.")
+    if not isinstance(chunks, list):
+        raise SystemExit(f"{name}: expected a list of chunks, found {type(chunks).__name__}.")
+    for number, chunk in enumerate(chunks, start=1):
+        if not isinstance(chunk, dict):
+            raise SystemExit(f"{name}, chunk {number}: expected an object, found {type(chunk).__name__}.")
+        for field in ("id", "text", "path"):
+            if not isinstance(chunk.get(field), str):
+                raise SystemExit(f"{name}, chunk {number}: the '{field}' field is missing or not text.")
+    return chunks
+
+
 def save_json(path, data):
     """Write to a temporary file first, then rename. A job that is killed never leaves a half-written file."""
     path.parent.mkdir(parents=True, exist_ok=True)
@@ -178,7 +202,7 @@ def find_pending(clean):
         relative = chunk_file.relative_to(CHUNKS_DIR)
         if (OUT_DIR / relative).exists():
             continue                                                  # already done by an earlier job
-        chunks = json.loads(chunk_file.read_text(encoding="utf-8"))
+        chunks = read_chunk_file(chunk_file, CHUNKS_DIR)                  # stops with a clear message if broken
         document = document_text(relative, chunks, markdown_files, clean)
         if document is None:
             no_document.append(chunk_file)
@@ -226,7 +250,7 @@ def enrich(summary_mod, keywords_mod, related_mod):
         conversations, plan = [], []       # plan[i] says what conversation i is: (file number, chunk number, kind)
         loaded = []
         for file_number, (chunk_file, document) in enumerate(group):
-            chunks = json.loads(chunk_file.read_text(encoding="utf-8"))
+            chunks = read_chunk_file(chunk_file, CHUNKS_DIR)
             loaded.append(chunks)
             for chunk_number, chunk in enumerate(chunks):
                 summary_message = summary_mod.make_user_message(document, chunk)
@@ -328,7 +352,7 @@ def repair(summary_mod):
     files = {}                                                        # {result file: its chunks}
     targets = []                                                      # (result file, position in file, document text)
     for result_file in find_chunk_files(OUT_DIR):
-        records = json.loads(result_file.read_text(encoding="utf-8"))
+        records = read_chunk_file(result_file, OUT_DIR)                   # stops with a clear message if broken
         for position, record in enumerate(records):
             if SUMMARY_FAILED in record.get("missing", []):
                 # The records hold the chunk fields too, so the document is built the same way as before.
@@ -431,6 +455,9 @@ def repair(summary_mod):
 
 
 def main():
+    if MODEL_PATH == Path("."):
+        # An empty MODEL_PATH becomes "." (the current folder), which exists, so check it first.
+        raise SystemExit("MODEL_PATH is not set. run_full.sbatch sets it from model.txt.")
     if not MODEL_PATH.is_dir():
         raise SystemExit(f"model folder not found: '{MODEL_PATH}'. Check model.txt.")
     summary_mod, keywords_mod, related_mod = load_script("summary"), load_script("keywords"), load_script("related")

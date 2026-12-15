@@ -203,6 +203,9 @@ Explorer HPC cluster. It cannot run on a laptop.
 - **Safe to rerun:** documents are handled in groups of 25, each saved on its own (written to a
   temporary file, then renamed). Documents that already have a result are skipped, and if nothing
   is left the job stops before loading the model.
+- **Bad input stops early:** every chunk file is read and checked (valid JSON, a list of chunks,
+  each with text `id`, `text` and `path`) before the model is loaded. A broken file stops the job
+  with a message that names the file, the chunk and the fault. An empty `MODEL_PATH` stops it too.
 - **Record:** `{...chunk fields, "enrichment": {summary, questions, keywords, related_words,
   dropped_keywords, dropped_related_words}, "missing": []}`. `null` means nothing usable;
   `[]` means the model gave none.
