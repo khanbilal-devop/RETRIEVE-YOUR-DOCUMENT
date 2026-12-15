@@ -41,7 +41,7 @@ def make_done(tmp_path, variant, source):
 ])
 def test_every_source_has_the_same_folder_layout(variant, source, ending):
     folder = embed_chunks.vector_folder(variant, source)
-    assert folder.as_posix().endswith("embedding/" + ending)
+    assert folder.as_posix().endswith("output/embeddings/" + ending)
 
 
 def test_an_unknown_variant_or_source_is_named_in_the_error():

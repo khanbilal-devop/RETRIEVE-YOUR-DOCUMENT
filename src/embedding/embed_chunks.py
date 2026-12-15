@@ -9,7 +9,7 @@ It knows four text versions ("variants") of a chunk:
 
 Every source is saved the same way, under the vectors folder of default.yaml (embedding/):
   <variant folder>/<source>/vectors.npy, ids.json, info.json
-  for example embedding/plain_chunk/md/ or embedding/summary_questions/docling/
+  for example output/embeddings/plain_chunk/md/ or output/embeddings/summary_questions/docling/
 
 Run it with src/embedding/runner.py.
 """
@@ -44,7 +44,7 @@ def short_name(source):
 
 
 def vector_folder(variant, source):
-    """Where the vectors of one variant and one source are saved, for example embedding/plain_chunk/md."""
+    """Where the vectors of one variant and one source are saved, for example output/embeddings/plain_chunk/md."""
     if variant not in VARIANT_FOLDERS:
         raise ValueError(f"unknown variant '{variant}' (expected one of {', '.join(VARIANT_FOLDERS)})")
     if source not in SOURCES:
@@ -113,7 +113,7 @@ def make_text(chunk, variant):
 
 
 def load_model():
-    """Load BGE-M3 from the project's own models folder (embedding/models)."""
+    """Load BGE-M3 from the project's own models folder (libraries/embedding_models)."""
     # These two lines must come BEFORE the library is imported below.
     os.environ["HF_HOME"] = str(path_setting(load_config(), MODELS_DIR))   # where the model files are
     os.environ["HF_HUB_OFFLINE"] = "1"                                     # do not go online

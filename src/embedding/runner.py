@@ -1,7 +1,7 @@
 """Run the embedding layer: turn the chunks of every source into BGE-M3 vectors and save them.
 
 Every source and every variant is saved the same way (see embed_chunks.vector_folder):
-    embedding/<variant folder>/<source>/vectors.npy, ids.json, info.json
+    output/embeddings/<variant folder>/<source>/vectors.npy, ids.json, info.json
 
     variant             folder                   used by
     plain               plain_chunk              Chroma "plain_chunks", and the "text" vector in Qdrant

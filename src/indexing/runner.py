@@ -1,11 +1,11 @@
 """Run the indexing layer: load the saved vectors of every source into the vector stores.
 
     store    collection per source (md has no ending; the others add _docx, _pymupdf, _docling)
-    chroma   plain_chunks, chunks_with_path            from embedding/plain_chunk/<source>/ and
-                                                       embedding/plain_chunk_with_path/<source>/
-    qdrant   enriched_chunks                           the "text" vector from embedding/plain_chunk/<source>/,
+    chroma   plain_chunks, chunks_with_path            from output/embeddings/plain_chunk/<source>/ and
+                                                       output/embeddings/plain_chunk_with_path/<source>/
+    qdrant   enriched_chunks                           the "text" vector from output/embeddings/plain_chunk/<source>/,
                                                        the "summary_questions" vector from
-                                                       embedding/summary_questions/<source>/, and a BM25 keyword index
+                                                       output/embeddings/summary_questions/<source>/, and a BM25 keyword index
 
 Start the servers first:
     chroma run --path data/chroma_db --port 8000

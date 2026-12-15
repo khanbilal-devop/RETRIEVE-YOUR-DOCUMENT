@@ -31,7 +31,7 @@ and scored, so we can say which choice changes the answers and by how much:
 | 2 | Parsing | `parsing/` | Turns each file into typed blocks (paragraph, list, table...) nested by heading. Markdown, DOCX, PDF (PyMuPDF), PDF (Docling) | `output/parsed/` | Done (no HTML or PPTX) |
 | 3 | Chunking | `chunking/` | Merges blocks into chunks by fixed rules; each chunk keeps its heading path and its location | `output/chunks/` | Done |
 | 4 | Enrichment | `enrichment/` | Adds a summary, questions, keywords and related words to every chunk, using Qwen2.5-32B-Instruct (GPU job) | `output/enriched_chunks/` | Done |
-| 5 | Embedding | `embedding/` | BGE-M3 vectors for each chunk variant (plain, with path, enriched text, summary and questions) | `embedding/**/vectors.npy` | Done |
+| 5 | Embedding | `embedding/` | BGE-M3 vectors for each chunk variant (plain, with path, summary and questions) | `output/embeddings/` | Done |
 | 6 | Indexing | `indexing/` | Loads the vectors into Chroma (plain, with path) and Qdrant (enriched: 2 dense vectors + a BM25 keyword index) | `data/chroma_db/`, `data/qdrant_storage/` | Done |
 | 7 | Retrieval | `retrieval/` | Top 5 chunks per question, searched inside the question's own company; enriched chunks are searched three ways, fused with RRF, and reranked | `data/retrieval/` | Done |
 | 8 | Answering | `answering/` | A model reads the question and its 5 chunks and answers with sources (vLLM GPU job) | `data/answers/` | Done (7 models) |
@@ -85,9 +85,7 @@ src/               all the code, one folder per layer (src/<layer>/)
   retrieval/       layer 7   retrieve_top5.py, retrieve_enriched_top50.py, retrieve_enriched_reranked_top5.py
   answering/       layer 8   run_answer.py (GPU, vLLM)
 tests/             one test folder per layer (tests/<layer>/), listed in pytest.ini
-embedding/         layer 5 output: <variant>/<source>/ with vectors.npy, ids.json, info.json, for the variants
-                   plain_chunk, plain_chunk_with_path, summary_questions and the sources md, docx, pymupdf, docling;
-                   models/ holds the embedding model (git-ignored)
+libraries/         embedding_models/: BGE-M3, the reranker and BM25, downloaded on first use (git-ignored)
 answering/slurm/   answer.sbatch
 input/             the RAG-Multi-Corpus clone: datasets/ (the documents and the question file), bechmark/ (git-ignored, see Setup)
 output/
@@ -95,6 +93,8 @@ output/
   parsed/          layer 2 output, one JSON file per document
   chunks/          layer 3 output, one JSON file of chunks per document
   enriched_chunks/ layer 4 output: the chunks plus an "enrichment" block
+  embeddings/      layer 5 output: <variant>/<source>/ with vectors.npy, ids.json, info.json
+                   (plain_chunk, plain_chunk_with_path, summary_questions x md, docx, pymupdf, docling)
 data/
   retrieval/       layer 7 output: company_filter/ (used) and no_company_filter/ (older)
   answers/         layer 8 output: <format>/<model>/ (the 84 answer sets)
@@ -124,7 +124,7 @@ git clone https://github.com/udayallu/RAG-Multi-Corpus.git input
 # its documents are then in input/datasets and the questions in input/datasets/evaluation_queries.csv
 ```
 
-The BGE-M3 and reranker models download from Hugging Face on first use into `embedding/models/` (git-ignored).
+The BGE-M3 and reranker models download from Hugging Face on first use into `libraries/embedding_models/` (git-ignored).
 
 All results are already in the repo (chunks, enriched chunks, vectors, retrieval files, answers,
 judge labels), so you can read and analyse them without running any layer.
@@ -158,7 +158,7 @@ the cluster's own; the results are already in `output/enriched_chunks/`.
 chroma run --path data/chroma_db --port 8000        # plain and with-path chunks
 docker start qdrant                                 # enriched chunks, port 6333 (first time: docker run -d --name qdrant -p 6333:6333 -v "$PWD/data/qdrant_storage":/qdrant/storage qdrant/qdrant)
 
-python -m src.embedding.runner                      # layer 5: all 4 sources x 3 variants -> embedding/<variant>/<source>/vectors.npy
+python -m src.embedding.runner                      # layer 5: all 4 sources x 3 variants -> output/embeddings/<variant>/<source>/vectors.npy
                                                     #   (skips what exists; --source, --variant, --force, --limit 20 for a try)
 python -m src.indexing.runner                       # layer 6: load them into Chroma and Qdrant (--store chroma|qdrant, --source)
 ```
@@ -289,7 +289,7 @@ three are small. Scripts, prompts and a size-versus-quality chart are in `experi
 - **Code style.** Simple, plain Python with comments that say what each step does; small functions; no clever one-liners. Match the style of the nearby files.
 - **Tests.** Each layer has its tests in `tests/<layer>/`. `pytest` must stay green (`pytest.ini` points at `tests/`). New behaviour gets a test.
 - **Safe to rerun.** Runners, enrichment, retrieval reranking and answering are written so that a second run continues or skips finished work.
-- **Do not commit** `input/` (the dataset, a separate clone), `.venv/`, `models/`, `data/chroma_db/` or `data/qdrant_storage/` (all git-ignored), or any credentials. The results (data, vectors, labels) are committed on purpose, so the experiments can be checked.
+- **Do not commit** `input/` (the dataset, a separate clone), `.venv/`, `libraries/`, `data/chroma_db/` or `data/qdrant_storage/` (all git-ignored), or any credentials. The results (data, vectors, labels) are committed on purpose, so the experiments can be checked.
 - **Hard-coded cluster paths.** `src/enrichment/cluster/slurm`, `answering/slurm` and the two cluster scripts use paths of the Northeastern Explorer cluster (`~/answering`, `~/enrichment`, `/scratch`). Change them for your own cluster.
 - **Commit messages** describe what was added and why, in one sentence.
 

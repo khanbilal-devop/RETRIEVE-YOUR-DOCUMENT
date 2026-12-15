@@ -1,4 +1,4 @@
-"""Check the committed vectors (embedding/<variant>/<source>/) against the committed chunks.
+"""Check the committed vectors (output/embeddings/<variant>/<source>/) against the committed chunks.
 
 For every variant and source: the files are there, one vector per chunk in the same order as the
 enriched chunks, 1024 numbers each, scaled to length 1, and info.json agrees. Skips when the

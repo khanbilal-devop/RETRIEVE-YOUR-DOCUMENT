@@ -16,13 +16,13 @@ paths:
   # Where layer 3 (chunking) writes one JSON file of chunks per document.
   # If this key is renamed, also change CHUNKS_DIR in src/config/constants.py.
   chunks_dir: output/chunks
-  # Where the embedding model files are kept (downloaded once, not in git).
+  # Where the model files are kept: BGE-M3, the reranker and BM25 (downloaded once, not in git).
   # If this key is renamed, also change MODELS_DIR in src/config/constants.py.
-  models_dir: embedding/models
+  models_dir: libraries/embedding_models
   # Where layer 4 (enrichment) wrote the enriched chunks. The embedding layer reads them.
   # If this key is renamed, also change ENRICHED_CHUNKS_DIR in src/config/constants.py.
   enriched_chunks_dir: output/enriched_chunks
   # Where layer 5 (embedding) saves the vectors: <variant>/<source>/vectors.npy, ids.json, info.json.
   # Layer 6 (indexing) reads them from here.
   # If this key is renamed, also change VECTORS_DIR in src/config/constants.py.
-  vectors_dir: embedding
+  vectors_dir: output/embeddings

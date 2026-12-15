@@ -22,7 +22,7 @@ def test_the_plan_has_three_collections_per_source():
 def test_qdrant_uses_the_plain_and_the_summary_vectors_of_its_own_source():
     (_, _, source, folders), = runner.plan(["qdrant"], ["pdf/docling"])
     assert source == "pdf/docling"
-    assert [f.as_posix().split("embedding/")[-1] for f in folders] == ["plain_chunk/docling", "summary_questions/docling"]
+    assert [f.as_posix().split("output/embeddings/")[-1] for f in folders] == ["plain_chunk/docling", "summary_questions/docling"]
 
 
 def test_all_loads_every_collection(monkeypatch):

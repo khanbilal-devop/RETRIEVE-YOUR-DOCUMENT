@@ -1,8 +1,8 @@
 """Load the enriched chunks of one source into one collection of the running Qdrant server.
 
 One record per chunk. Each record has:
-  vector "text"               the plain chunk vector (embedding/plain_chunk/<source>/)
-  vector "summary_questions"  the summary + questions vector (embedding/summary_questions/<source>/)
+  vector "text"               the plain chunk vector (output/embeddings/plain_chunk/<source>/)
+  vector "summary_questions"  the summary + questions vector (output/embeddings/summary_questions/<source>/)
   sparse vector "keywords"    word counts of the keywords and related words (BM25)
   payload                     the original chunk text and its simple fields
 
@@ -64,7 +64,7 @@ def make_payload(chunk):
 
 
 def load_bm25_model():
-    """The tool that turns words into BM25 word counts. Its files are kept in embedding/models."""
+    """The tool that turns words into BM25 word counts. Its files are kept in libraries/embedding_models."""
     from fastembed import SparseTextEmbedding
     cache = path_setting(load_config(), MODELS_DIR) / "fastembed"
     return SparseTextEmbedding("Qdrant/bm25", cache_dir=str(cache))

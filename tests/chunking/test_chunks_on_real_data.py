@@ -9,7 +9,7 @@ already wrote (run ``python -m src.chunking.runner`` first). Two more checks:
   the result with the committed chunk file, so a change to the code that is not followed by a
   new run (or that would change the published chunks) is caught;
 - the token check counts every chunk with the BGE-M3 tokenizer against rule 7 (it is skipped
-  when the model files in embedding/models are not there).
+  when the model files in libraries/embedding_models are not there).
 
 Each check is one test. When it fails, it lists the first few documents that broke it.
 The checks use their own simple code (not the chunk builder's helpers), so a mistake
@@ -239,14 +239,14 @@ def test_a_fresh_run_gives_the_committed_chunks(corpus):
 # Rule 7: the chunk text stays under about 1,200 tokens, and path plus text under 1,500.
 TEXT_TOKENS = 1200
 PATH_AND_TEXT_TOKENS = 1500
-TOKENIZER_FILES = sorted((ROOT / "embedding" / "models" / "hub").glob("models--BAAI--bge-m3/snapshots/*/tokenizer.json"))
+TOKENIZER_FILES = sorted((ROOT / "libraries" / "embedding_models" / "hub").glob("models--BAAI--bge-m3/snapshots/*/tokenizer.json"))
 
 
 @pytest.fixture(scope="module")
 def tokenizer():
     """The BGE-M3 tokenizer from the project's models folder, or a skip if it is not downloaded."""
     if not TOKENIZER_FILES:
-        pytest.skip("the BGE-M3 model files are not in embedding/models")
+        pytest.skip("the BGE-M3 model files are not in libraries/embedding_models")
     from tokenizers import Tokenizer
 
     return Tokenizer.from_file(str(TOKENIZER_FILES[0]))
