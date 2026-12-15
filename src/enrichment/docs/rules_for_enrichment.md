@@ -24,7 +24,7 @@ four extra fields that sit close to how people search. The chunk's own text is n
 | **keywords** | Words copied from the chunk (or its path) that a person might search | up to 8 | exact names, numbers and terms for the keyword (BM25) search |
 | **related words** | Other ways to say what the chunk says, **not** written in it | up to 8 | synonyms and other names ("boot" → "trunk") that the chunk never uses |
 
-How the fields are used later (layer 5 and 6): the summary and questions get their own vector,
+How the fields are used later (layers 5 to 7): the summary and questions get their own vector,
 the chunk text gets another, and keywords plus related words feed the BM25 keyword index. The
 three searches are merged and reranked.
 

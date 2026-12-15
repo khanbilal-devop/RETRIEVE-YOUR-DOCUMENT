@@ -1,6 +1,6 @@
 # Notes for AI coding assistants
 
-Read [README.md](README.md) first. It describes the whole project: the 8 layers, setup, run commands,
+Read [README.md](README.md) first. It describes the whole project: the 9 layers, setup, run commands,
 data formats and results. This file is only the short list of rules to follow when you change things.
 
 ## What this project is
@@ -12,7 +12,7 @@ layer's output comparable across sources, chunk types and models.
 
 ## Layout in one glance
 
-- One folder per layer under `src/`: `config/`, `ingestion/`, `parsing/`, `chunking/`, `enrichment/`, `embedding/`,
+- One folder per layer under `src/`: `config/`, `ingestion/`, `parsing/`, `chunking/`, `enrichment/`, `embedding/`, `indexing/`,
   `retrieval/`, `answering/`. The code of layer X is in `src/X/` and its tests in `tests/X/`; a folder X at the top holds only its Slurm files, logs or data (chunking keeps its docs in `src/chunking/docs/`; enrichment keeps its docs, Slurm jobs and logs in `src/enrichment/`). A layer reads the output of the layer before it.
 - Generated data is under `data/` and is committed on purpose. `input/` is a separate clone of
   the benchmark and is git-ignored: never add or edit it.

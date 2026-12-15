@@ -17,7 +17,7 @@ from qdrant_client import QdrantClient
 from qdrant_client.models import PayloadSchemaType, SparseVector
 
 from src.embedding.embed_chunks import load_model
-from src.embedding.load_qdrant import COLLECTION, QDRANT_URL, load_bm25_model
+from src.indexing.load_qdrant import COLLECTION, QDRANT_URL, load_bm25_model
 from src.retrieval.retrieve_enriched_top5 import merge_with_rrf, search
 from src.retrieval.retrieve_top5 import CHUNK_COMPANY, read_questions
 

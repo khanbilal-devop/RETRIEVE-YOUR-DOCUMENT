@@ -18,7 +18,7 @@ from qdrant_client import QdrantClient
 from qdrant_client.models import FieldCondition, Filter, MatchValue, SparseVector
 
 from src.embedding.embed_chunks import load_model
-from src.embedding.load_qdrant import COLLECTION, QDRANT_URL, load_bm25_model
+from src.indexing.load_qdrant import COLLECTION, QDRANT_URL, load_bm25_model
 from src.retrieval.retrieve_top5 import read_questions
 
 TOP_K = 5            # how many chunks to keep for each question

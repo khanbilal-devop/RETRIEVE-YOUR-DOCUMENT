@@ -31,10 +31,11 @@ and scored, so we can say which choice changes the answers and by how much:
 | 2 | Parsing | `parsing/` | Turns each file into typed blocks (paragraph, list, table...) nested by heading. Markdown, DOCX, PDF (PyMuPDF), PDF (Docling) | `output/parsed/` | Done (no HTML or PPTX) |
 | 3 | Chunking | `chunking/` | Merges blocks into chunks by fixed rules; each chunk keeps its heading path and its location | `output/chunks/` | Done |
 | 4 | Enrichment | `enrichment/` | Adds a summary, questions, keywords and related words to every chunk, using Qwen2.5-32B-Instruct (GPU job) | `output/enriched_chunks/` | Done |
-| 5 | Embedding | `embedding/` | BGE-M3 vectors for each chunk variant, loaded into Chroma (plain, with path) and Qdrant (enriched) | `embedding/**/vectors.npy`, `data/chroma_db/`, `data/qdrant_storage/` | Done |
-| 6 | Retrieval | `retrieval/` | Top 5 chunks per question, searched inside the question's own company; enriched chunks are searched three ways, fused with RRF, and reranked | `data/retrieval/` | Done |
-| 7 | Answering | `answering/` | A model reads the question and its 5 chunks and answers with sources (vLLM GPU job) | `data/answers/` | Done (7 models) |
-| 8 | Evaluation | `experiments/` | LLM-judge labels for the answers, scores with 95% intervals, comparisons | `experiments/answering/judge_answers/` | Done |
+| 5 | Embedding | `embedding/` | BGE-M3 vectors for each chunk variant (plain, with path, enriched text, summary and questions) | `embedding/**/vectors.npy` | Done |
+| 6 | Indexing | `indexing/` | Loads the vectors into Chroma (plain, with path) and Qdrant (enriched: 2 dense vectors + a BM25 keyword index) | `data/chroma_db/`, `data/qdrant_storage/` | Done |
+| 7 | Retrieval | `retrieval/` | Top 5 chunks per question, searched inside the question's own company; enriched chunks are searched three ways, fused with RRF, and reranked | `data/retrieval/` | Done |
+| 8 | Answering | `answering/` | A model reads the question and its 5 chunks and answers with sources (vLLM GPU job) | `data/answers/` | Done (7 models) |
+| 9 | Evaluation | `experiments/` | LLM-judge labels for the answers, scores with 95% intervals, comparisons | `experiments/answering/judge_answers/` | Done |
 
 Not built: parsers for HTML and PPTX, a step-by-step reasoning layer, a user-facing app or CLI, and a human check of the judge. See [Known gaps](#known-gaps-and-ideas).
 
@@ -48,14 +49,14 @@ dataset files ──1 ingest──▶ registry ──2 parse──▶ typed bloc
                                                                                          │
    4 enrich (GPU, Qwen2.5-32B): summary, questions, keywords, related words ◀────────────┤
                                                                                          ▼
-   5 embed with BGE-M3 ──▶ Chroma (plain, with-path)      Qdrant (enriched: 2 dense vectors + BM25 keywords)
+   5 embed, 6 index    ──▶ Chroma (plain, with-path)      Qdrant (enriched: 2 dense vectors + BM25 keywords)
                                     │                                        │
-   6 retrieve (company filter)      │ top 5                                  │ top 50 by RRF ──▶ reranker ──▶ top 5
+   7 retrieve (company filter)      │ top 5                                  │ top 50 by RRF ──▶ reranker ──▶ top 5
                                     └──────────────────┬─────────────────────┘
                                                        ▼
-   7 answer (GPU, vLLM): question + 5 chunks ──▶ cited answer or "could not find"
+   8 answer (GPU, vLLM): question + 5 chunks ──▶ cited answer or "could not find"
                                                        ▼
-   8 judge (Claude Sonnet): correct / partly / wrong / no_answer ──▶ scores, intervals, comparisons
+   9 judge (Claude Sonnet): correct / partly / wrong / no_answer ──▶ scores, intervals, comparisons
 ```
 
 Key design choices:
@@ -79,9 +80,10 @@ src/               all the code, one folder per layer (src/<layer>/)
   parsing/         layer 2   md/, docx/, pdf/ (pymupdf_parser, docling_parser), one runner per source, common.py (shared steps), runner.py (picks the source)
   chunking/        layer 3   chunk_builder.py, runner.py, docs/rules_for_chunking.md
   enrichment/      layer 4   run_full.py (GPU), fix_unreadable_replies.py, steps/ (the 3 prompts), cluster/ (Slurm jobs, logs), docs/
-  embedding/       layer 5   embed_chunks.py, load_chroma.py, load_qdrant.py
-  retrieval/       layer 6   retrieve_top5.py, retrieve_enriched_top50.py, retrieve_enriched_reranked_top5.py
-  answering/       layer 7   run_answer.py (GPU, vLLM)
+  embedding/       layer 5   embed_chunks.py
+  indexing/        layer 6   load_chroma.py, load_qdrant.py (and the BM25 keyword index)
+  retrieval/       layer 7   retrieve_top5.py, retrieve_enriched_top50.py, retrieve_enriched_reranked_top5.py
+  answering/       layer 8   run_answer.py (GPU, vLLM)
 tests/             one test folder per layer (tests/<layer>/), listed in pytest.ini
 embedding/         plain_chunk/, plain_chunk_with_path/, enriched_chunk/ (Markdown) and formats/ (DOCX and both PDFs):
                    small run scripts, with the saved vectors next to them; models/ holds the embedding model (git-ignored)
@@ -93,8 +95,8 @@ output/
   chunks/          layer 3 output, one JSON file of chunks per document
   enriched_chunks/ layer 4 output: the chunks plus an "enrichment" block
 data/
-  retrieval/       layer 6 output: company_filter/ (used) and no_company_filter/ (older)
-  answers/         layer 7 output: <format>/<model>/ (the 84 answer sets)
+  retrieval/       layer 7 output: company_filter/ (used) and no_company_filter/ (older)
+  answers/         layer 8 output: <format>/<model>/ (the 84 answer sets)
   chroma_db/ qdrant_storage/   the local vector stores (git-ignored, rebuilt from the vectors)
 experiments/
   enrichment/      how we picked the enrichment model (4 models, 50 chunks)
@@ -149,7 +151,7 @@ result, so a second job continues where the first stopped. `src/enrichment/fix_u
 and `REPAIR=1` re-ask the model for replies that could not be read. The paths inside the job files are
 the cluster's own; the results are already in `output/enriched_chunks/`.
 
-**Layer 5, embedding.** Start the vector stores, embed, load:
+**Layers 5 and 6, embedding and indexing.** Start the vector stores, embed (layer 5, `run_embedding`), then load (layer 6, `run_load`). The small run scripts stay next to their saved vectors in `embedding/`:
 
 ```bash
 chroma run --path data/chroma_db --port 8000        # plain and with-path chunks
@@ -170,7 +172,7 @@ python -m embedding.formats.run_enriched load
 Collections: Chroma `plain_chunks`, `chunks_with_path` and the same with `_docx`, `_pymupdf`, `_docling`;
 Qdrant `enriched_chunks` with the same suffixes.
 
-**Layer 6, retrieval** (the matching server must be running). The name after the module is the collection:
+**Layer 7, retrieval** (the matching server must be running). The name after the module is the collection:
 
 ```bash
 python -m src.retrieval.retrieve_top5 plain_chunks             # Chroma -> data/retrieval/company_filter/plain_chunks_filtered_top5.json
@@ -180,14 +182,14 @@ python -m src.retrieval.retrieve_enriched_reranked_top5        # reranker -> enr
 python -m src.retrieval.retrieve_top5 plain_chunks_docling     # other sources: add _docx, _pymupdf or _docling
 ```
 
-**Layer 7, answering (GPU, Slurm).** Upload one retrieval file and `src/answering/run_answer.py` to the
+**Layer 8, answering (GPU, Slurm).** Upload one retrieval file and `src/answering/run_answer.py` to the
 cluster, then submit `answering/slurm/answer.sbatch` with the model folder (`MODEL_PATH`), and
 optionally `INPUT_FILE` and `OUT_ROOT`, in `--export`. It uses vLLM 0.11.2 on one H200, saves partial
 results every 100 questions and continues after a cut-off. The result is
 `<OUT_ROOT>/<model>/<collection>_answers.json` plus a `run_log.jsonl` line per run (load time,
 generation time, number of "could not find" answers, number cut off at the token cap).
 
-**Layer 8, judging.** See [experiments/answering/judge_answers/README.md](experiments/answering/judge_answers/README.md).
+**Layer 9, judging.** See [experiments/answering/judge_answers/README.md](experiments/answering/judge_answers/README.md).
 The judge was Claude Sonnet, run as one Claude Code agent per batch, so rerunning needs a Claude Code
 session; the batches, the instructions (`judge_prompt.md`) and all labels are committed.
 

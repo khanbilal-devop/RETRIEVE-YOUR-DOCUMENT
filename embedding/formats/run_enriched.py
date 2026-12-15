@@ -20,7 +20,7 @@ from pathlib import Path
 
 from embedding.formats.run_formats import SOURCES, short_name, vector_folder
 from src.embedding.embed_chunks import embed_variant, load_model
-from src.embedding.load_qdrant import COLLECTION, load_enriched
+from src.indexing.load_qdrant import COLLECTION, load_enriched
 
 
 def summary_folder(source):

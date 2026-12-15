@@ -9,7 +9,7 @@ so the tests never touch the real data.
 import json
 
 from src.embedding import embed_chunks
-from src.embedding.load_qdrant import make_keyword_text, make_payload
+from src.indexing.load_qdrant import make_keyword_text, make_payload
 
 
 # ---- helpers used by the tests ---------------------------------------------

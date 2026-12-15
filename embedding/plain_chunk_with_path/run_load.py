@@ -5,7 +5,7 @@
 
 from pathlib import Path
 
-from src.embedding.load_chroma import load_variant
+from src.indexing.load_chroma import load_variant
 
 if __name__ == "__main__":
     load_variant(Path(__file__).parent, "chunks_with_path")

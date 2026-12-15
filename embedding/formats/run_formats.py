@@ -17,7 +17,7 @@ import sys
 from pathlib import Path
 
 from src.embedding.embed_chunks import embed_variant, load_model
-from src.embedding.load_chroma import load_variant
+from src.indexing.load_chroma import load_variant
 
 SOURCES = ["docx", "pdf/pymupdf", "pdf/docling"]
 
