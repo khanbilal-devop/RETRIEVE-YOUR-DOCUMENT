@@ -221,3 +221,5 @@ Explorer HPC cluster. It cannot run on a laptop.
 - The reading scores come from Claude, not a person. The 10-point gap to the 7B model is clear;
   the 3-point gaps among the top three are not.
 - A prompt or rule change means a new full run.
+- The 40-word limit on the summary is asked for in the prompt but not checked in code. 33 of
+  11,984 summaries are longer (the longest has 65 words). A test marks this as a known failure.

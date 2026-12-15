@@ -15,8 +15,6 @@ import importlib.util, json, re, sys
 from pathlib import Path
 
 STEPS = Path(__file__).resolve().parent / "steps"   # the tested scripts
-SRC = Path(sys.argv[1])      # the downloaded results
-OUT = Path(sys.argv[2])      # where the fixed copy goes
 
 
 def load(name):
@@ -51,37 +49,63 @@ def last_related_words(reply):
     return words
 
 
-fixed_count = 0
-for file in sorted(SRC.rglob("*.json")):
-    records = json.loads(file.read_text(encoding="utf-8"))
-    changed = False
-    for position, record in enumerate(records, start=1):
-        for kind, failure in list(record.get("failures", {}).items()):
-            reply, note = failure["raw_reply"], None
-            if kind == "summary and questions":
-                result = fix_summary(reply)
-                if result:
-                    record["enrichment"]["summary"], record["enrichment"]["questions"] = result["summary"], result["questions"]
-                    record["missing"].remove("summary and questions: bad reply")
-                    note = "put the quote marks and the comma back in the model's own reply"
-            elif kind == "related words":
-                words = last_related_words(reply)
-                if words:
-                    record["enrichment"]["related_words"], record["enrichment"]["dropped_related_words"] = related_mod.check_related_words(words, record)
-                    record["missing"].remove("related words: bad reply")
-                    note = "took the last complete JSON object of the model's own reply"
-            if note:
-                del record["failures"][kind]
-                record.setdefault("repaired", {})[kind] = {"first_failure": failure["reason"], "first_raw_reply": reply, "fixed_by": note}
-                changed, fixed_count = True, fixed_count + 1
-                print(f"FIXED {file.relative_to(SRC)} chunk {position} [{kind}]")
+def fix_record(record):
+    """Fix the failures of one enriched chunk in place. Returns the kinds it fixed, for example ["related words"]."""
+    fixed = []
+    for kind, failure in list(record.get("failures", {}).items()):
+        reply, note = failure["raw_reply"], None
+        if kind == "summary and questions":
+            result = fix_summary(reply)
+            if result:
+                record["enrichment"]["summary"], record["enrichment"]["questions"] = result["summary"], result["questions"]
+                record["missing"].remove("summary and questions: bad reply")
+                note = "put the quote marks and the comma back in the model's own reply"
+        elif kind == "related words":
+            words = last_related_words(reply)
+            if words:
+                record["enrichment"]["related_words"], record["enrichment"]["dropped_related_words"] = related_mod.check_related_words(words, record)
+                record["missing"].remove("related words: bad reply")
+                note = "took the last complete JSON object of the model's own reply"
+        if note:
+            # The failure is gone; keep what happened under "repaired".
+            del record["failures"][kind]
+            record.setdefault("repaired", {})[kind] = {"first_failure": failure["reason"], "first_raw_reply": reply, "fixed_by": note}
+            fixed.append(kind)
+    if not record.get("failures"):
+        record.pop("failures", None)       # no failure left: drop the empty block
+    return fixed
+
+
+def fix_folder(src, out):
+    """Fix every result file under `src` and write the whole set, fixed or not, under `out`. Returns how many replies were fixed."""
+    fixed_count = 0
+    for file in sorted(src.rglob("*.json")):
+        records = json.loads(file.read_text(encoding="utf-8"))
+        for position, record in enumerate(records, start=1):
+            for kind in fix_record(record):
+                fixed_count += 1
+                print(f"FIXED {file.relative_to(src)} chunk {position} [{kind}]")
                 e = record["enrichment"]
                 print("   ", (e["summary"] if kind.startswith("summary") else e["related_words"]))
-        if not record.get("failures"):
-            record.pop("failures", None)
-    out = OUT / file.relative_to(SRC)
-    out.parent.mkdir(parents=True, exist_ok=True)
-    out.write_text(json.dumps(records, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
-print("fixed", fixed_count, "of 10")
-left = sum(len(r.get("missing", [])) for f in OUT.rglob("*.json") for r in json.loads(f.read_text()))
-print("chunks still missing something:", left)
+        target = out / file.relative_to(src)
+        target.parent.mkdir(parents=True, exist_ok=True)
+        target.write_text(json.dumps(records, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+    return fixed_count
+
+
+def main(args=None):
+    """Fix the results in args[0] into args[1]. Returns 0, or 2 if the two folders are not given."""
+    args = sys.argv[1:] if args is None else args
+    if len(args) != 2:
+        print("usage: python -m src.enrichment.fix_unreadable_replies <results folder> <where the fixed copy goes>", file=sys.stderr)
+        return 2
+    src, out = Path(args[0]), Path(args[1])
+    fixed_count = fix_folder(src, out)
+    print("fixed", fixed_count, "replies")
+    left = sum(len(r.get("missing", [])) for f in out.rglob("*.json") for r in json.loads(f.read_text(encoding="utf-8")))
+    print("chunks still missing something:", left)
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
