@@ -91,6 +91,7 @@ def test_run_source_raises_when_the_registry_folder_is_missing(tmp_path):
 
 
 def settings(tmp_path):
+    """A config that points the three parsing folders into the temporary folder."""
     return {"paths": {"dataset_dir": str(tmp_path), "registry_dir": str(tmp_path / "registry"), "parsed_dir": str(tmp_path / "out")}}
 
 
@@ -122,6 +123,7 @@ class FakeRunner:
 
 
 def fake_sources(monkeypatch, codes):
+    """Replace the four real runners with fakes that return these exit codes. Returns the fakes."""
     fakes = {name: FakeRunner(code) for name, code in codes.items()}
     monkeypatch.setattr(runner, "SOURCES", {name: name for name in fakes})
     monkeypatch.setattr(runner.importlib, "import_module", lambda name: fakes[name])

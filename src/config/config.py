@@ -1,4 +1,9 @@
-"""Shared settings: load default.yaml and resolve the paths in it."""
+"""Shared settings: load default.yaml and resolve the paths in it.
+
+Every layer reads its folders through ``path_setting(load_config(), <KEY>)``, with the key taken
+from ``constants.py``. A relative path in the YAML is taken from the repo root, so the code works
+from any working directory. A missing key raises a KeyError that names it.
+"""
 
 from __future__ import annotations
 
@@ -8,6 +13,7 @@ import yaml
 
 from src.config.constants import PATHS
 
+# The repo root: this file is src/config/config.py, so three folders up.
 REPO_ROOT = Path(__file__).resolve().parent.parent.parent
 DEFAULT_CONFIG = REPO_ROOT / "default.yaml"
 

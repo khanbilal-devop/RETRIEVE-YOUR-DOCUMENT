@@ -28,7 +28,7 @@ def test_each_source_goes_to_its_own_folder(tmp_path):
     write_parsed(parsed, "Acme", "docx", "guide")
     write_parsed(parsed, "Acme", "pdf/pymupdf", "guide", parser="pymupdf")
     write_parsed(parsed, "Acme", "pdf/docling", "guide", parser="docling")
-    saved = runner.run(parsed, chunks)
+    saved, _ = runner.run(parsed, chunks)
     places = sorted(path.relative_to(chunks).as_posix() for path, _ in saved)
     assert places == ["Acme/docx/guide.json", "Acme/md/guide.json", "Acme/pdf/docling/guide.json", "Acme/pdf/pymupdf/guide.json"]
 
@@ -48,7 +48,7 @@ def test_only_the_chosen_sources_are_chunked(tmp_path):
     parsed, chunks = tmp_path / "parsed", tmp_path / "chunks"
     write_parsed(parsed, "Acme", "md", "guide")
     write_parsed(parsed, "Acme", "docx", "guide")
-    saved = runner.run(parsed, chunks, sources=["docx"])
+    saved, _ = runner.run(parsed, chunks, sources=["docx"])
     assert [path.relative_to(chunks).as_posix() for path, _ in saved] == ["Acme/docx/guide.json"]
 
 
@@ -56,7 +56,7 @@ def test_only_the_chosen_sources_are_chunked(tmp_path):
 def test_the_saved_file_is_a_list_of_chunks(tmp_path):
     parsed, chunks = tmp_path / "parsed", tmp_path / "chunks"
     write_parsed(parsed, "Acme", "md", "guide")
-    saved = runner.run(parsed, chunks)
+    saved, _ = runner.run(parsed, chunks)
     (path, count), = saved
     written = json.loads(path.read_text(encoding="utf-8"))
     assert count == len(written) == 1
@@ -86,7 +86,7 @@ def test_every_company_is_chunked(tmp_path):
     parsed, chunks = tmp_path / "parsed", tmp_path / "chunks"
     write_parsed(parsed, "Zeta", "md", "guide")
     write_parsed(parsed, "Acme", "md", "guide")
-    saved = runner.run(parsed, chunks)
+    saved, _ = runner.run(parsed, chunks)
     assert [path.relative_to(chunks).parts[0] for path, _ in saved] == ["Acme", "Zeta"]
 
 
@@ -95,7 +95,7 @@ def test_only_json_files_are_read(tmp_path):
     parsed, chunks = tmp_path / "parsed", tmp_path / "chunks"
     write_parsed(parsed, "Acme", "md", "guide")
     (parsed / "Acme" / "md" / "notes.txt").write_text("not a parsed document")
-    saved = runner.run(parsed, chunks)
+    saved, _ = runner.run(parsed, chunks)
     assert len(saved) == 1
 
 
@@ -113,7 +113,7 @@ def test_the_sample_list_limits_the_run(tmp_path, monkeypatch):
     write_parsed(parsed, "Acme", "md", "guide")
     write_parsed(parsed, "Acme", "md", "prices")
     monkeypatch.setattr(runner, "SAMPLE_FILES", {"Acme": ["prices"]})
-    saved = runner.run(parsed, chunks)
+    saved, _ = runner.run(parsed, chunks)
     assert [path.name for path, _ in saved] == ["prices.json"]
 
 
@@ -132,4 +132,4 @@ def test_main_reads_the_config_and_prints_counts(tmp_path, monkeypatch, capsys):
     assert "md: 1 documents, 1 chunks" in printed
     assert "pdf/docling: 1 documents, 1 chunks" in printed
     assert "docx: 0 documents, 0 chunks" in printed
-    assert "chunked 2 documents" in printed
+    assert "chunked 2 documents, problems 0" in printed

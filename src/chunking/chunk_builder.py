@@ -15,6 +15,10 @@ A chunk is saved as a dict:
 ``{"id", "text", "path", "doc_key", "company", "format", "locations"}``
 where ``path`` is one line, the section titles joined with " > ".
 A chunk of a PDF also has ``parser`` (pymupdf or docling), and the parser is in its id.
+
+Before any of this, the document is checked. A document that is not a parsed document (a missing
+field, an unknown block type, a table row that does not fit its header) raises a ``ValueError``
+whose message says what is wrong and where, so a bad file is never chunked into wrong chunks.
 """
 
 from __future__ import annotations
@@ -31,6 +35,64 @@ PATH_SEPARATOR = " > "
 
 # A paragraph starting with one of these words is a note.
 _NOTE = re.compile(r"^\W*(note|disclaimer|important)\b", re.IGNORECASE)
+
+
+# The fields every parsed document must have, and the fields each block type must have.
+DOCUMENT_FIELDS = ("doc_id", "doc_key", "company", "format", "content")
+BLOCK_FIELDS = {
+    "paragraph": ("text",),
+    "quote": ("text",),
+    "code": ("text",),
+    "html": ("text",),
+    "list": ("ordered", "items"),
+    "table": ("header", "rows"),
+}
+
+
+# ---- checking the input -----------------------------------------------------
+
+
+def _check_section(section: dict, where: str) -> None:
+    """Check one section and every section below it. ``where`` names it in error messages."""
+    for field in ("title", "blocks", "sections"):
+        if field not in section:
+            raise ValueError(f"{where}: a section has no '{field}' field")
+    here = f"{where} > {section['title']}" if section["title"] else where
+    for number, block in enumerate(section["blocks"], start=1):
+        _check_block(block, f"{here}, block {number}")
+    for child in section["sections"]:
+        _check_section(child, here)
+
+
+def _check_block(block: dict, where: str) -> None:
+    """Check that a block has a known type and the fields that type needs."""
+    kind = block.get("type")
+    if kind not in BLOCK_FIELDS:
+        raise ValueError(f"{where}: unknown block type {kind!r} (expected one of {', '.join(BLOCK_FIELDS)})")
+    for field in BLOCK_FIELDS[kind] + ("location",):
+        if field not in block:
+            raise ValueError(f"{where}: the {kind} block has no '{field}' field")
+    if kind == "list":
+        for item in block["items"]:
+            if "text" not in item or "depth" not in item:
+                raise ValueError(f"{where}: a list item needs 'text' and 'depth'")
+    if kind == "table":
+        # A row with more or fewer cells than the header would lose cells when it is written out.
+        for row in block["rows"]:
+            if len(row) != len(block["header"]):
+                raise ValueError(
+                    f"{where}: a table row has {len(row)} cells but the header has {len(block['header'])}"
+                )
+
+
+def check_document(doc: dict) -> None:
+    """Raise a ValueError with a clear message if ``doc`` is not a parsed document we can chunk."""
+    if not isinstance(doc, dict):
+        raise ValueError(f"a parsed document must be a JSON object, not {type(doc).__name__}")
+    missing = [field for field in DOCUMENT_FIELDS if field not in doc]
+    if missing:
+        raise ValueError(f"the parsed document has no {', '.join(repr(m) for m in missing)} field")
+    _check_section(doc["content"], doc["company"] + "/" + str(doc["doc_key"][0] if doc["doc_key"] else "?"))
 
 
 # ---- small questions about a block -----------------------------------------
@@ -198,6 +260,7 @@ def _render(block: dict) -> str:
 
 def build_chunks(doc: dict) -> list[dict]:
     """Build the chunks of one parsed document, in reading order."""
+    check_document(doc)  # a bad document stops here with a clear message
     entries = _flatten(doc["content"], [], [])
     chunks = [[entry] for entry in entries]  # to start, one block is one chunk
     chunks = _merge_colon(chunks)

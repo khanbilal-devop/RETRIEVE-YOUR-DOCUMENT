@@ -28,6 +28,7 @@ def run(dataset_dir: Path, registry_dir: Path, parsed_dir: Path) -> tuple[list[t
 
 
 def main() -> int:
+    """The command-line entry point. Returns 0 when the run finished (problems are printed), 1 if it could not run."""
     # Read default.yaml, run, and print what happened.
     return run_and_print(run, load_config())
 

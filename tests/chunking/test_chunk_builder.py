@@ -19,6 +19,7 @@ _lines = count(1)  # every block gets its own line number, like in a real file
 
 
 def _location():
+    """A Markdown location with the next line number and no heading."""
     return {"line": next(_lines), "heading": None}
 
 
@@ -354,6 +355,18 @@ def test_an_empty_list_item_is_skipped():
 def test_a_table_row_is_written_as_label_value_pairs():
     doc = document(blocks=[table(["Variant", "Trim", "Price"], [["Petrol", "Base", "6.5"], ["", "X", "7.0"]])])
     assert texts(doc) == ["- Variant: Petrol | Trim: Base | Price: 6.5\n- Variant:  | Trim: X | Price: 7.0"]
+
+
+# A row whose cells are all empty still gets its line, with every label and nothing after it.
+def test_a_row_of_empty_cells_keeps_its_labels():
+    doc = document(blocks=[table(["Variant", "Price"], [["Petrol", "6.5"], ["", ""]])])
+    assert texts(doc) == ["- Variant: Petrol | Price: 6.5\n- Variant:  | Price: "]
+
+
+# A header cell with no name gives a pair with an empty label (11 real tables have one).
+def test_an_empty_header_cell_gives_an_empty_label():
+    doc = document(blocks=[table(["", "Price"], [["Petrol", "6.5"]])])
+    assert texts(doc) == ["- : Petrol | Price: 6.5"]
 
 
 # A line break inside a table cell is written as " / ", so the row stays on one line.

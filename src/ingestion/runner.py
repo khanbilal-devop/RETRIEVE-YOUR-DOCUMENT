@@ -1,5 +1,9 @@
 """Run the ingestion layer: register every dataset file and print a short summary.
 
+It reads the dataset and registry folders from ``default.yaml``, calls ``ingest()`` and prints how
+many files were registered and rejected (with the reasons). A missing or empty dataset folder, or a
+registry folder that cannot be written, prints a clear error and exits with code 1.
+
 Run: ``python -m src.ingestion.runner`` (paths come from ``default.yaml``).
 """
 
@@ -14,6 +18,7 @@ from src.ingestion.ingest import ingest
 
 
 def main() -> int:
+    """The command-line entry point. Returns 0, or 1 if the dataset or registry folder is unusable."""
     config = load_config()
     dataset_dir = path_setting(config, DATASET_DIR)
     registry_dir = path_setting(config, REGISTRY_DIR)

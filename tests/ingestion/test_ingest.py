@@ -1,3 +1,12 @@
+"""Tests for the ingestion layer (src/ingestion/ingest.py and runner.py).
+
+Each test builds a tiny dataset in a temporary folder (a few small PDF, DOCX, Markdown or junk
+files), runs ingestion on it and checks the registries it writes. Groups: name cleaning, format
+detection, registering and rejecting files, duplicates, safe re-runs, and the runner's summary and
+error messages (missing or empty dataset, registry that cannot be written). The real data is never
+touched.
+"""
+
 import hashlib
 import json
 import os
@@ -23,22 +32,26 @@ MD = b"# Title\n\nSome text.\n"
 
 
 def put(path, data):
+    """Write a file with these bytes, making its folders first."""
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_bytes(data)
 
 
 def put_zip(path, member):
+    """Write a zip file with one member, the way a DOCX (word/document.xml) or PPTX looks inside."""
     path.parent.mkdir(parents=True, exist_ok=True)
     with zipfile.ZipFile(path, "w") as archive:
         archive.writestr(member, "<root/>")
 
 
 def read_jsonl(path):
+    """Read a JSONL file into a list of dicts."""
     return [json.loads(line) for line in path.read_text(encoding="utf-8").splitlines()]
 
 
 @pytest.fixture
 def folders(tmp_path):
+    """An empty dataset folder and the (not yet made) registry folder, in a temporary place."""
     data = tmp_path / "datasets"
     data.mkdir()
     return data, tmp_path / "registry"
@@ -91,6 +104,7 @@ def test_system_files_are_flagged():
 
 
 def detect(tmp_path, name, data=None, zip_member=None):
+    """Write one file (plain bytes or a zip with one member) and return the format ingestion detects."""
     path = tmp_path / name
     if zip_member:
         put_zip(path, zip_member)
@@ -292,6 +306,7 @@ def test_rerun_gives_identical_output(folders):
     put(data / "Acme/md/.DS_Store", b"x")
 
     def snapshot():
+        """Every registry file and its bytes, to compare two runs."""
         return {str(p.relative_to(out)): p.read_bytes() for p in sorted(out.rglob("*.jsonl"))}
 
     ingest(data, out)
@@ -325,6 +340,7 @@ def test_main_reads_both_paths_from_the_config(folders, monkeypatch, capsys):
 
 
 def use_settings(monkeypatch, data, out):
+    """Make the runner read these two folders instead of the ones in default.yaml."""
     settings = {"paths": {"dataset_dir": str(data), "registry_dir": str(out)}}
     monkeypatch.setattr("src.ingestion.runner.load_config", lambda: settings)
 

@@ -42,6 +42,7 @@ def normalize_name(name: str) -> str:
     """
 
     def decode(match: re.Match) -> str:
+        """Turn one #Uxxxx escape into its character (a lone surrogate code stays as it is)."""
         code = int(match.group(1), 16)
         return match.group(0) if 0xD800 <= code <= 0xDFFF else chr(code)
 
@@ -67,6 +68,7 @@ def matches(name: str, doc_key: list[str]) -> bool:
 
 
 def is_system_file(name: str) -> bool:
+    """True for files the operating system or Office makes (.DS_Store, Thumbs.db, ._ and ~$ files)."""
     lowered = name.lower()
     return lowered in _SYSTEM_NAMES or lowered.startswith(("._", "~$"))
 
@@ -97,6 +99,7 @@ def detect_format(path: Path) -> str | None:
 
 
 def sha256_file(path: Path) -> str:
+    """The SHA-256 of a file's bytes, read 1 MB at a time. It is the file's doc_id."""
     digest = hashlib.sha256()
     with open(path, "rb") as handle:
         for block in iter(lambda: handle.read(1 << 20), b""):
@@ -106,6 +109,8 @@ def sha256_file(path: Path) -> str:
 
 @dataclass
 class IngestResult:
+    """What one ingest run did: how many files it registered, which it rejected and why."""
+
     registered: int
     rejected: list[dict]
     format_mismatches: list[str]  # registered files whose folder name differs from their detected format
@@ -128,6 +133,7 @@ def _inspect(path: Path) -> tuple[str, str]:
 
 
 def _write_jsonl(path: Path, rows: list[dict]) -> None:
+    """Write one JSON object per line. Write to a .tmp file first, then rename, so a crash never leaves half a file."""
     path.parent.mkdir(parents=True, exist_ok=True)
     temporary = path.with_name(path.name + ".tmp")
     with open(temporary, "w", encoding="utf-8") as handle:

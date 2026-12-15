@@ -60,6 +60,7 @@ _PARSER = MarkdownIt("commonmark").enable("table")
 
 
 def _block(kind: str, token, **fields) -> dict:
+    """A block of type ``kind`` with the line where its token starts, plus any other fields."""
     # token.map holds [first line, last line] of the block, counting from 0.
     # We add 1 so the line number matches what you see in the editor.
     line = token.map[0] + 1 if token.map else None

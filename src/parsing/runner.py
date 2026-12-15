@@ -22,6 +22,7 @@ SOURCES = {
 
 
 def main(argv: list[str] | None = None) -> int:
+    """Run the chosen source (or all four). Returns 1 if any of them failed, else 0."""
     parser = argparse.ArgumentParser(description="Parse the registered documents.")
     parser.add_argument("--source", choices=["all", *SOURCES], default="all", help="which source to parse")
     args = parser.parse_args(argv)

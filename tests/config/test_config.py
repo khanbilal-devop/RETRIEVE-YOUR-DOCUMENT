@@ -1,3 +1,10 @@
+"""Tests for the shared settings (src/config/config.py).
+
+They check that default.yaml holds the paths the layers need, that a relative path is taken from
+the repo root (not the working directory), that ~ is expanded, and that a missing key is a clear
+KeyError. Most tests use a small made-up config, not default.yaml.
+"""
+
 import os
 from pathlib import Path
 

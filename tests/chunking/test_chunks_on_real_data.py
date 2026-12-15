@@ -2,8 +2,14 @@
 
 The rule tests (test_chunk_builder.py) use small made-up documents. These checks read
 every real chunk file next to its parsed file and test things that must always be true,
-so they can catch cases we did not think of. They do not run the chunker. They check
-the files it already wrote, so run ``python -m src.chunking.runner`` first.
+so they can catch cases we did not think of. Most of them check the files the chunker
+already wrote (run ``python -m src.chunking.runner`` first). Two more checks:
+
+- the fresh-run check runs the current chunk builder on every parsed file again and compares
+  the result with the committed chunk file, so a change to the code that is not followed by a
+  new run (or that would change the published chunks) is caught;
+- the token check counts every chunk with the BGE-M3 tokenizer against rule 7 (it is skipped
+  when the model files in embedding/models are not there).
 
 Each check is one test. When it fails, it lists the first few documents that broke it.
 The checks use their own simple code (not the chunk builder's helpers), so a mistake
@@ -15,6 +21,8 @@ import re
 from pathlib import Path
 
 import pytest
+
+from src.chunking.chunk_builder import build_chunks
 
 ROOT = Path(__file__).resolve().parents[2]
 PARSED_DIR = ROOT / "data" / "parsed"
@@ -212,4 +220,52 @@ def test_every_chunk_has_its_fields(corpus):
                 problems.append(f"{doc['name']} chunk {number}: document fields do not match")
             if not chunk["text"].strip():
                 problems.append(f"{doc['name']} chunk {number}: empty text")
+    report(problems)
+
+
+
+# The current chunk builder, run again on every parsed file, gives exactly the committed chunks.
+def test_a_fresh_run_gives_the_committed_chunks(corpus):
+    problems = []
+    for doc in corpus:
+        fresh = build_chunks(doc["parsed"])
+        if fresh != doc["chunks"]:
+            problems.append(f"{doc['name']}: a fresh run gives different chunks; run python -m src.chunking.runner")
+    report(problems)
+
+
+# ---- rule 7: the token ceiling ---------------------------------------------
+
+# Rule 7: the chunk text stays under about 1,200 tokens, and path plus text under 1,500.
+TEXT_TOKENS = 1200
+PATH_AND_TEXT_TOKENS = 1500
+TOKENIZER_FILES = sorted((ROOT / "embedding" / "models" / "hub").glob("models--BAAI--bge-m3/snapshots/*/tokenizer.json"))
+
+
+@pytest.fixture(scope="module")
+def tokenizer():
+    """The BGE-M3 tokenizer from the project's models folder, or a skip if it is not downloaded."""
+    if not TOKENIZER_FILES:
+        pytest.skip("the BGE-M3 model files are not in embedding/models")
+    from tokenizers import Tokenizer
+
+    return Tokenizer.from_file(str(TOKENIZER_FILES[0]))
+
+
+# PyMuPDF writes some long tables as one block, so 6 of its chunks go over the ceiling (the largest is
+# about 2,700 tokens). Rule 7 does not yet say what to do then (section 10). The model still reads them
+# (BGE-M3 takes 8,192 tokens), so this is a known break of the rule, not a crash. strict=True means
+# the test starts failing as soon as the PyMuPDF chunks are fixed, so this mark is then removed.
+KNOWN_OVER = pytest.mark.xfail(strict=True, reason="6 PyMuPDF chunks are over the rule 7 ceiling (see rules section 7)")
+
+
+@pytest.mark.parametrize("source", [pytest.param(s, marks=KNOWN_OVER) if s == "pdf/pymupdf" else s for s in SOURCES])
+def test_every_chunk_is_within_the_token_ceiling(source, tokenizer):
+    problems = []
+    for chunk_file in sorted(CHUNKS_DIR.glob(f"*/{source}/*.json")):
+        for chunk in json.loads(chunk_file.read_text(encoding="utf-8")):
+            text_tokens = len(tokenizer.encode(chunk["text"]).ids)
+            all_tokens = len(tokenizer.encode(chunk["path"] + "\n" + chunk["text"]).ids)
+            if text_tokens > TEXT_TOKENS or all_tokens > PATH_AND_TEXT_TOKENS:
+                problems.append(f"{chunk['id']}: text {text_tokens} tokens, path and text {all_tokens} tokens")
     report(problems)

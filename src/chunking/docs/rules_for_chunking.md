@@ -325,12 +325,14 @@ Not discussed yet. See section 10.
 - **How tokens are counted.** With the tokenizer of the embedding model we choose. Every embedding
   model comes with its own tokenizer, so choosing the model chooses the tokenizer. The answering
   model has a different tokenizer, used only for the size of its prompt.
-- **Where we are today.** No Markdown chunk reaches the ceiling. The largest is a table in
-  `store_locations`: 527 words once written out, about 850 to 1,150 tokens of text. About 160 blocks
-  may be over 256 tokens, about 29 over 512, and about 1 over 1,024. (These are estimates from
-  characters, at 3 to 4 per token. They are not counted with a real tokenizer yet.)
-- **If a chunk goes over.** Not decided. Nothing goes over today. One option is to split a big
-  table between rows and repeat the labels.
+- **Where we are today** (counted with the BGE-M3 tokenizer on 2026-12-14). Markdown, DOCX and
+  Docling stay under the ceiling: their largest chunk text is 1,118, 1,118 and 1,077 tokens, all
+  tables. **PyMuPDF does not:** 6 of its chunks have more than 1,200 tokens of text, the largest
+  about 2,700, because PyMuPDF writes some long tables as one block. BGE-M3 still reads them whole
+  (8,192 tokens), so nothing is cut, but they break this rule. `tests/chunking/test_chunks_on_real_data.py`
+  checks the ceiling for every source and marks the PyMuPDF case as a known break.
+- **If a chunk goes over.** Not decided. Only the 6 PyMuPDF chunks above go over. One option is to
+  split a big table between rows and repeat the labels.
 
 ### Why 1,500
 
