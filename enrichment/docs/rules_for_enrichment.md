@@ -2,8 +2,8 @@
 
 How we add search help to each **chunk**. If a rule changes, change it here first, then the code.
 
-- **Input:** the chunks in `data/chunks/` and the original documents in `input/datasets/`.
-- **Output:** the same chunks, each with an `enrichment` block, in `data/enriched_chunks/`.
+- **Input:** the chunks in `output/chunks/` and the original documents in `input/datasets/`.
+- **Output:** the same chunks, each with an `enrichment` block, in `output/enriched_chunks/`.
 - **Model:** Qwen2.5-32B-Instruct, picked after we scored four models (final score 94.2, against
   91.6, 91.0 and 81.5). The scoring is in `experiments/enrichment/evaluation/`.
 

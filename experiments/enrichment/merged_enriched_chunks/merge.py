@@ -15,7 +15,8 @@ Run it with:  python3 merge.py   (from any folder)
 
 It finds every path from where this file sits, so the same file works in the repo
 (experiments/enrichment/...) and on the cluster (~/expirements/enrichment/...). In both places
-the original chunks are two folders above the enrichment folder, in data/chunks.
+the original chunks are two folders above the enrichment folder: in output/chunks in the repo,
+in data/chunks on the cluster.
 
 Running it again writes the merged files again from the latest results. It never changes the
 three result folders.
@@ -26,7 +27,9 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent                    # .../enrichment/merged_enriched_chunks
 ENRICH = HERE.parent                                      # .../enrichment
-CHUNKS_DIR = ENRICH.parent.parent / "data" / "chunks"     # data/chunks in the repo, ~/data/chunks on the cluster
+CHUNKS_DIR = ENRICH.parent.parent / "output" / "chunks"   # output/chunks in the repo
+if not CHUNKS_DIR.is_dir():
+    CHUNKS_DIR = ENRICH.parent.parent / "data" / "chunks"  # ~/data/chunks on the cluster
 
 # The three result folders, the fields each one gives, and the dropped list it keeps for review.
 STAGES = [

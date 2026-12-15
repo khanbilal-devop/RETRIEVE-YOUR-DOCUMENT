@@ -26,9 +26,9 @@ BATCH_SIZE = 16   # how many chunks the model reads at the same time
 def read_chunks(limit, source=None):
     """Read all chunks of one source, in the same order every time.
 
-    The chunks come from data/enriched_chunks. The enriched files hold the original chunk fields
+    The chunks come from output/enriched_chunks. The enriched files hold the original chunk fields
     plus the "enrichment" block, so every variant can be built from them. (They hold the same
-    chunks, in the same order, as data/chunks.)
+    chunks, in the same order, as output/chunks.)
     source = md, docx, pdf/pymupdf or pdf/docling (None = md).
     limit = how many chunks to keep (None = all).
     """

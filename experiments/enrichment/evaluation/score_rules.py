@@ -20,7 +20,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[3]          # the project folder
 ENRICH = ROOT / "experiments" / "enrichment"
 SAMPLE_FILE = ENRICH / "sample50.json"
-CHUNKS_DIR = ROOT / "data" / "chunks"
+CHUNKS_DIR = ROOT / "output" / "chunks"
 OUT_DIR = Path(__file__).resolve().parent
 
 MODELS = ["Qwen2.5-7B-Instruct", "Qwen2.5-32B-Instruct", "Qwen3-32B", "Mistral-Small-3.2-24B-Instruct-2506"]

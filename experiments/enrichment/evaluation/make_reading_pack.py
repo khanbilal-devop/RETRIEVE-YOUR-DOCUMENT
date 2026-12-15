@@ -19,7 +19,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[3]            # the project folder
 ENRICH = ROOT / "experiments" / "enrichment"
 SAMPLE_FILE = ENRICH / "sample50.json"
-CHUNKS_DIR = ROOT / "data" / "chunks"
+CHUNKS_DIR = ROOT / "output" / "chunks"
 OUT_DIR = Path(__file__).resolve().parent
 
 SEED = 5130
