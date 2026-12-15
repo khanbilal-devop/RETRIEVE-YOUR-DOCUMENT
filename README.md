@@ -76,11 +76,11 @@ Key design choices:
 README.md  default.yaml  requirements.txt  pytest.ini
 src/               all the code, one folder per layer (src/<layer>/)
   config/          shared settings code; every path comes from default.yaml (keys named in src/config/constants.py)
-  ingestion/       layer 1   ingest.py, runner.py
-  parsing/         layer 2   md/, docx/, pdf/ (pymupdf_parser, docling_parser), one runner per source, common.py (shared steps), runner.py (picks the source)
-  chunking/        layer 3   chunk_builder.py, runner.py, docs/rules_for_chunking.md
+  ingestion/       layer 1   ingest.py, runner.py, docs/ingestion.md
+  parsing/         layer 2   md/, docx/, pdf/ (pymupdf_parser, docling_parser), one runner per source, common.py (shared steps), runner.py (picks the source), docs/parsing.md
+  chunking/        layer 3   chunk_builder.py, runner.py, docs/ (chunking.md, rules_for_chunking.md)
   enrichment/      layer 4   run_full.py (GPU), fix_unreadable_replies.py, steps/ (the 3 prompts), cluster/ (Slurm jobs, logs), docs/
-  embedding/       layer 5   embed_chunks.py, runner.py
+  embedding/       layer 5   embed_chunks.py, runner.py, docs/embedding.md
   indexing/        layer 6   load_chroma.py, load_qdrant.py (and the BM25 keyword index), runner.py
   retrieval/       layer 7   retrieve_top5.py, retrieve_enriched_top50.py, retrieve_enriched_reranked_top5.py
   answering/       layer 8   run_answer.py (GPU, vLLM)

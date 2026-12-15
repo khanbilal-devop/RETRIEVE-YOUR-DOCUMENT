@@ -37,6 +37,11 @@ folders (retrieval, answering, experiments) are reviewed; until then, see README
 | 5 | Embedding | `src/embedding/` | `tests/embedding/` | `python -m src.embedding.runner [--source] [--variant]` | `output/embeddings/<variant>/<md\|docx\|pymupdf\|docling>/` |
 | 6 | Indexing | `src/indexing/` | `tests/indexing/` | `python -m src.indexing.runner [--store chroma\|qdrant] [--source]` | Chroma `data/chroma_db/`, Qdrant `data/qdrant_storage/` (not committed) |
 
+Each of these layers explains its process and its files in its own `docs/` folder:
+`src/ingestion/docs/ingestion.md`, `src/parsing/docs/parsing.md`, `src/chunking/docs/chunking.md`
+(and the rules in `rules_for_chunking.md`), `src/enrichment/docs/rules_for_enrichment.md` and
+`src/embedding/docs/embedding.md`. Read the one for a layer before changing it.
+
 What every reviewed runner does the same way:
 - It skips finished work or rebuilds it the same way, so a second run is safe.
 - Bad input gives a message that names the file and the fault; it does not end in a raw traceback.
