@@ -6,7 +6,7 @@ One collection holds one variant. Each record has:
   document   the original chunk text
   metadata   the simple fields of the chunk (see make_metadata)
 
-The small run_load.py in each sub-folder calls load_variant() with its own folder and name.
+src/indexing/runner.py calls load_variant() for every source and variant.
 Start the server first:  .venv/bin/chroma run --path data/chroma_db --port 8000
 """
 

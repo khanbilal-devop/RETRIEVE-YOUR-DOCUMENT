@@ -26,7 +26,7 @@ layer's output comparable across sources, chunk types and models.
    and `src/enrichment/docs/rules_for_enrichment.md`. If a rule changes, change the document first, then the code and tests.
 2. **Code style.** Simple, plain Python with a short comment on each step. Small functions, clear names,
    no clever one-liners. Copy the style of the nearby files.
-3. **Tests.** `pytest` must stay green (492 tests (two marked as known failures), about 30 seconds, run from the repo root). Add a
+3. **Tests.** `pytest` must stay green (531 tests (two marked as known failures), about 30 seconds, run from the repo root). Add a
    test for new behaviour. Put tests in `tests/<layer>/`; `pytest.ini` already points at `tests/`.
 4. **Run from the repo root** with `python -m <module>`, for example `python -m src.chunking.runner`. Use the project's `.venv` (Python 3.12).
 5. **Keep runs safe to repeat.** Runners skip or continue finished work. Do not change that, and do not overwrite finished results without being asked.

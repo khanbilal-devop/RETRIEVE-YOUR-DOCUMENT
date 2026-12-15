@@ -80,13 +80,14 @@ src/               all the code, one folder per layer (src/<layer>/)
   parsing/         layer 2   md/, docx/, pdf/ (pymupdf_parser, docling_parser), one runner per source, common.py (shared steps), runner.py (picks the source)
   chunking/        layer 3   chunk_builder.py, runner.py, docs/rules_for_chunking.md
   enrichment/      layer 4   run_full.py (GPU), fix_unreadable_replies.py, steps/ (the 3 prompts), cluster/ (Slurm jobs, logs), docs/
-  embedding/       layer 5   embed_chunks.py
-  indexing/        layer 6   load_chroma.py, load_qdrant.py (and the BM25 keyword index)
+  embedding/       layer 5   embed_chunks.py, runner.py
+  indexing/        layer 6   load_chroma.py, load_qdrant.py (and the BM25 keyword index), runner.py
   retrieval/       layer 7   retrieve_top5.py, retrieve_enriched_top50.py, retrieve_enriched_reranked_top5.py
   answering/       layer 8   run_answer.py (GPU, vLLM)
 tests/             one test folder per layer (tests/<layer>/), listed in pytest.ini
-embedding/         plain_chunk/, plain_chunk_with_path/, enriched_chunk/ (Markdown) and formats/ (DOCX and both PDFs):
-                   small run scripts, with the saved vectors next to them; models/ holds the embedding model (git-ignored)
+embedding/         layer 5 output: <variant>/<source>/ with vectors.npy, ids.json, info.json, for the variants
+                   plain_chunk, plain_chunk_with_path, summary_questions and the sources md, docx, pymupdf, docling;
+                   models/ holds the embedding model (git-ignored)
 answering/slurm/   answer.sbatch
 input/             the RAG-Multi-Corpus clone: datasets/ (the documents and the question file), bechmark/ (git-ignored, see Setup)
 output/
@@ -133,7 +134,7 @@ judge labels), so you can read and analyse them without running any layer.
 Everything is run from the repo root with `python -m`. Paths come from `default.yaml`.
 
 ```bash
-pytest                                         # 492 tests (two marked as known failures), about 30 seconds
+pytest                                         # 531 tests (two marked as known failures), about 30 seconds
 
 # layers 1 to 3 (laptop)
 python -m src.ingestion.runner
@@ -151,22 +152,15 @@ result, so a second job continues where the first stopped. `src/enrichment/fix_u
 and `REPAIR=1` re-ask the model for replies that could not be read. The paths inside the job files are
 the cluster's own; the results are already in `output/enriched_chunks/`.
 
-**Layers 5 and 6, embedding and indexing.** Start the vector stores, embed (layer 5, `run_embedding`), then load (layer 6, `run_load`). The small run scripts stay next to their saved vectors in `embedding/`:
+**Layers 5 and 6, embedding and indexing.** Start the vector stores, embed (layer 5), then load (layer 6). Every source is handled the same way:
 
 ```bash
 chroma run --path data/chroma_db --port 8000        # plain and with-path chunks
 docker start qdrant                                 # enriched chunks, port 6333 (first time: docker run -d --name qdrant -p 6333:6333 -v "$PWD/data/qdrant_storage":/qdrant/storage qdrant/qdrant)
 
-python -m embedding.plain_chunk.run_embedding       # Markdown plain      -> vectors.npy
-python -m embedding.plain_chunk.run_load            #                     -> Chroma "plain_chunks"
-python -m embedding.plain_chunk_with_path.run_embedding
-python -m embedding.plain_chunk_with_path.run_load  #                     -> Chroma "chunks_with_path"
-python -m embedding.enriched_chunk.summary_questions.run_embedding
-python -m embedding.enriched_chunk.run_load_qdrant  #                     -> Qdrant "enriched_chunks"
-python -m embedding.formats.run_formats embed       # DOCX and both PDFs, plain and with path (about 20 min)
-python -m embedding.formats.run_formats load
-python -m embedding.formats.run_enriched embed      # DOCX and both PDFs, enriched (about 10 min)
-python -m embedding.formats.run_enriched load
+python -m src.embedding.runner                      # layer 5: all 4 sources x 3 variants -> embedding/<variant>/<source>/vectors.npy
+                                                    #   (skips what exists; --source, --variant, --force, --limit 20 for a try)
+python -m src.indexing.runner                       # layer 6: load them into Chroma and Qdrant (--store chroma|qdrant, --source)
 ```
 
 Collections: Chroma `plain_chunks`, `chunks_with_path` and the same with `_docx`, `_pymupdf`, `_docling`;

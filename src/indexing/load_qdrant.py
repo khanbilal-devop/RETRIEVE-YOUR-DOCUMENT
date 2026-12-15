@@ -1,13 +1,13 @@
 """Load the enriched chunks of one source into one collection of the running Qdrant server.
 
 One record per chunk. Each record has:
-  vector "text"               the plain chunk vector (embedding/plain_chunk for Markdown)
-  vector "summary_questions"  the summary + questions vector (embedding/enriched_chunk/summary_questions for Markdown)
+  vector "text"               the plain chunk vector (embedding/plain_chunk/<source>/)
+  vector "summary_questions"  the summary + questions vector (embedding/summary_questions/<source>/)
   sparse vector "keywords"    word counts of the keywords and related words (BM25)
   payload                     the original chunk text and its simple fields
 
 The Markdown chunks go to the collection "enriched_chunks". The other sources get their own
-collection (see embedding/formats/run_enriched.py).
+collection (see src/indexing/runner.py).
 
 Start the server first:  docker start qdrant
 """
