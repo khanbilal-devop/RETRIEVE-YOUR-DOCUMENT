@@ -13,7 +13,7 @@ layer's output comparable across sources, chunk types and models.
 ## Layout in one glance
 
 - One folder per layer under `src/`: `config/`, `ingestion/`, `parsing/`, `chunking/`, `enrichment/`, `embedding/`,
-  `retrieval/`, `answering/`. The code of layer X is in `src/X/` and its tests in `tests/X/`; a folder X at the top holds only its docs, Slurm files or logs. A layer reads the output of the layer before it.
+  `retrieval/`, `answering/`. The code of layer X is in `src/X/` and its tests in `tests/X/`; a folder X at the top holds only its Slurm files, logs or data (chunking keeps its docs in `src/chunking/docs/`). A layer reads the output of the layer before it.
 - Generated data is under `data/` and is committed on purpose. `data/dataset/` is a separate clone of
   the benchmark and is git-ignored: never add or edit it.
 - `experiments/` holds the trials and the judge (prompts, batches, labels, scores). `presentation/` is the deck.
@@ -22,11 +22,11 @@ layer's output comparable across sources, chunk types and models.
 
 ## Rules
 
-1. **Rules before code.** The chunking and enrichment rules are in `chunking/docs/rules_for_chunking.md`
+1. **Rules before code.** The chunking and enrichment rules are in `src/chunking/docs/rules_for_chunking.md`
    and `enrichment/docs/rules_for_enrichment.md`. If a rule changes, change the document first, then the code and tests.
 2. **Code style.** Simple, plain Python with a short comment on each step. Small functions, clear names,
    no clever one-liners. Copy the style of the nearby files.
-3. **Tests.** `pytest` must stay green (306 tests, about 30 seconds, run from the repo root). Add a
+3. **Tests.** `pytest` must stay green (314 tests, about 30 seconds, run from the repo root). Add a
    test for new behaviour. Put tests in `tests/<layer>/`; `pytest.ini` already points at `tests/`.
 4. **Run from the repo root** with `python -m <module>`, for example `python -m src.chunking.runner`. Use the project's `.venv` (Python 3.12).
 5. **Keep runs safe to repeat.** Runners skip or continue finished work. Do not change that, and do not overwrite finished results without being asked.

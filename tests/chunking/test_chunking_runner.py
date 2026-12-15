@@ -50,3 +50,86 @@ def test_only_the_chosen_sources_are_chunked(tmp_path):
     write_parsed(parsed, "Acme", "docx", "guide")
     saved = runner.run(parsed, chunks, sources=["docx"])
     assert [path.relative_to(chunks).as_posix() for path, _ in saved] == ["Acme/docx/guide.json"]
+
+
+# The chunk file holds a list of chunks, with the details of the parsed document.
+def test_the_saved_file_is_a_list_of_chunks(tmp_path):
+    parsed, chunks = tmp_path / "parsed", tmp_path / "chunks"
+    write_parsed(parsed, "Acme", "md", "guide")
+    saved = runner.run(parsed, chunks)
+    (path, count), = saved
+    written = json.loads(path.read_text(encoding="utf-8"))
+    assert count == len(written) == 1
+    assert (written[0]["id"], written[0]["company"], written[0]["format"]) == ("d1_1", "Acme", "md")
+
+
+# Saving writes to a temporary file first, so no .tmp file is left behind.
+def test_no_temporary_file_is_left(tmp_path):
+    parsed, chunks = tmp_path / "parsed", tmp_path / "chunks"
+    write_parsed(parsed, "Acme", "md", "guide")
+    runner.run(parsed, chunks)
+    assert list(chunks.rglob("*.tmp")) == []
+
+
+# Running twice gives the same files, so the runner is safe to repeat.
+def test_running_twice_gives_identical_files(tmp_path):
+    parsed, chunks = tmp_path / "parsed", tmp_path / "chunks"
+    write_parsed(parsed, "Acme", "md", "guide")
+    runner.run(parsed, chunks)
+    first = (chunks / "Acme" / "md" / "guide.json").read_bytes()
+    runner.run(parsed, chunks)
+    assert (chunks / "Acme" / "md" / "guide.json").read_bytes() == first
+
+
+# Every company is chunked, in name order.
+def test_every_company_is_chunked(tmp_path):
+    parsed, chunks = tmp_path / "parsed", tmp_path / "chunks"
+    write_parsed(parsed, "Zeta", "md", "guide")
+    write_parsed(parsed, "Acme", "md", "guide")
+    saved = runner.run(parsed, chunks)
+    assert [path.relative_to(chunks).parts[0] for path, _ in saved] == ["Acme", "Zeta"]
+
+
+# A file that is not a parsed document is not picked up: only .json files are read.
+def test_only_json_files_are_read(tmp_path):
+    parsed, chunks = tmp_path / "parsed", tmp_path / "chunks"
+    write_parsed(parsed, "Acme", "md", "guide")
+    (parsed / "Acme" / "md" / "notes.txt").write_text("not a parsed document")
+    saved = runner.run(parsed, chunks)
+    assert len(saved) == 1
+
+
+# A missing parsed folder stops the run with a clear error.
+def test_a_missing_parsed_folder_raises(tmp_path):
+    import pytest
+
+    with pytest.raises(NotADirectoryError):
+        runner.run(tmp_path / "nope", tmp_path / "chunks")
+
+
+# The test list (SAMPLE_FILES) limits the run to the named documents.
+def test_the_sample_list_limits_the_run(tmp_path, monkeypatch):
+    parsed, chunks = tmp_path / "parsed", tmp_path / "chunks"
+    write_parsed(parsed, "Acme", "md", "guide")
+    write_parsed(parsed, "Acme", "md", "prices")
+    monkeypatch.setattr(runner, "SAMPLE_FILES", {"Acme": ["prices"]})
+    saved = runner.run(parsed, chunks)
+    assert [path.name for path, _ in saved] == ["prices.json"]
+
+
+# main() reads the two folders from the config, runs, and prints the counts per source.
+def test_main_reads_the_config_and_prints_counts(tmp_path, monkeypatch, capsys):
+    parsed, chunks = tmp_path / "parsed", tmp_path / "chunks"
+    write_parsed(parsed, "Acme", "md", "guide")
+    write_parsed(parsed, "Acme", "pdf/docling", "guide", parser="docling")
+    settings = {"paths": {"parsed_dir": str(parsed), "chunks_dir": str(chunks)}}
+    monkeypatch.setattr(runner, "load_config", lambda: settings)
+
+    code = runner.main()
+
+    printed = capsys.readouterr().out
+    assert code == 0
+    assert "md: 1 documents, 1 chunks" in printed
+    assert "pdf/docling: 1 documents, 1 chunks" in printed
+    assert "docx: 0 documents, 0 chunks" in printed
+    assert "chunked 2 documents" in printed

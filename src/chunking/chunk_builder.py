@@ -1,6 +1,6 @@
 """Build the chunks of one parsed document.
 
-The rules are written in chunking/docs/rules_for_chunking.md. Keep the two in step:
+The rules are written in src/chunking/docs/rules_for_chunking.md. Keep the two in step:
 if a rule changes, change the document first, then this file.
 
 Every block starts as its own chunk. Then three merge steps run, in this order:

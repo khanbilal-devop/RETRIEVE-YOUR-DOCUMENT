@@ -6,9 +6,9 @@ change the code and the tests.
 
 - **Input:** the parsed documents in `data/parsed/` (one JSON file per document).
 - **Output:** a list of chunks per document. Later layers (enrichment, indexing) work on chunks.
-- **Format:** the rules were checked on Markdown. They work on the *shape* of a parsed document
-  (sections and blocks), so they should carry over to other formats. We will add notes for other
-  formats only when they come up.
+- **Format:** the same rules and the same code are used for all four sources (Markdown, DOCX, PDF
+  with PyMuPDF, PDF with Docling). They work on the *shape* of a parsed document (sections and
+  blocks), which every parser gives. What still differs per source is in section 11.
 
 ---
 
@@ -21,7 +21,7 @@ change the code and the tests.
 | **Untitled section** | A section with no title. It is made when a `---` divider is followed by content. |
 | **Chunk** | The unit we search. It is one block, or a few blocks merged by the rules below. |
 | **Path** | The titles of the sections a chunk sits under, from the outside in, written on one line with ` > ` between them. |
-| **Location** | Where a block came from: its line, plus the heading right above it. |
+| **Location** | Where a block came from: its line (Markdown), position (DOCX) or page (PDF), plus the heading right above it. |
 
 How examples are written below: `[paragraph]`, `[list]` and so on show a block and its type.
 Examples are simplified from real documents unless they say otherwise.
@@ -416,13 +416,68 @@ These can be changed and tested against the benchmark questions. Change one at a
 - **The small-chunk cutoff:** 10 words is a starting value, to be tuned.
 - **The embedding model:** it decides the tokenizer. The 1,500-token ceiling is set (section 7), but
   which model we use is not.
-- **Other formats:** PDF, DOCX, PPTX and HTML are planned to go through Docling. Their parsed
-  output must be mapped to the same sections, blocks and locations. Then these rules apply as they
-  are. A format may need a rule of its own, for example slides.
+- **PPTX and HTML:** not parsed yet. If they are added, their parser must give the same sections,
+  blocks and locations. Slides may need a rule of their own.
 
 ---
 
-## 11. Reference numbers on our Markdown data
+## 11. Formats: what changes per source
+
+The chunker has **no rule per format**. It reads the parsed tree, and every parser gives the same
+tree: sections with a title and a level, and blocks of type paragraph, list, table or quote. So the
+rules above run the same way on all four sources. The only place the code looks at the source is
+the chunk id: a PDF chunk has the parser in its id, because the same PDF is parsed twice.
+
+What differs is the **input**: each parser finds headings and splits text in its own way, so the
+same rules meet different blocks.
+
+| | Markdown | DOCX | PDF, PyMuPDF | PDF, Docling |
+|---|---|---|---|---|
+| Headings come from | `#` marks | Word's Heading styles | the PDF outline (levels 1 to 3), plus single bold lines for deeper levels | the same outline and bold-line rule; Docling's own header labels are corrected |
+| Location of a block | `line` | `position` (the paragraph's number in the body) | `page` | `page` |
+| Quote blocks | yes (`>`) | yes ("Block Text" style) | **none**: a PDF has no quote mark | **none** |
+| Lists | `-`, `*`, `1.` | Word list numbering or list styles | a bullet or number at the start of a line; a line further right continues the item | Docling's list items, with the same corrections |
+| Tables | Markdown tables | Word tables | found by PyMuPDF's table finder | Docling's table model (reads tables best) |
+| Text split into pieces | by blank lines | by Word paragraphs | by PyMuPDF text blocks, which can split a paragraph | by lines that sit right under each other |
+
+What this does to the rules, measured on our data (2026-12-14, all documents):
+
+| | Markdown | DOCX | PDF, PyMuPDF | PDF, Docling |
+|---|---|---|---|---|
+| Documents | 234 | 236 | 236 | 236 |
+| Headings | 2,828 | 2,834 | 2,824 | 2,815 |
+| Blocks | 3,281 | 3,179 | 3,826 | 3,348 |
+| Colon paragraphs (rule 4) | 190 | 80 | 83 | 125 |
+| Notes (rule 5) | 20 | 21 | 37 | 32 |
+| Quotes (rule 5) | 66 | 66 | 0 | 0 |
+| Blocks under 10 words (rule 6) | 398 (12%) | 279 (9%) | 745 (19%) | 393 (12%) |
+| Chunks | 2,916 | 2,898 | 3,174 | 2,996 |
+| Chunks made of more than one block | 339 | 272 | 501 | 324 |
+| Median words per chunk | 33 | 33 | 30 | 32 |
+| Largest chunk (words) | 527 | 527 | 1,051 | 563 |
+
+What to take from it:
+
+- **Headings agree** across all four (2,815 to 2,834), so the paths, the most useful part of a
+  chunk, are nearly the same whatever the format.
+- **The quote rule never runs on PDFs.** A closing quote or tagline in a PDF stays a paragraph, so it
+  is merged only if the small rule catches it.
+- **PyMuPDF splits text the most.** It gives about 550 more blocks than Markdown and nearly twice as
+  many blocks under 10 words, so the small rule merges much more (501 merged chunks). It still ends
+  with the most chunks.
+- **PyMuPDF has the largest chunk** (1,051 words, a long table). It is still under the ceiling of
+  rule 7, but it is the closest.
+- **The colon rule fires less outside Markdown** (80 to 125 against 190). We have not checked why;
+  a likely cause is that a line ending in ":" is joined to the text below it by the parser, or comes
+  out as a heading.
+- No source has code or raw HTML blocks today, so section 5's note on them is not used yet.
+
+We keep one set of rules on purpose: the point of the project is to compare formats, and a rule per
+format would mix the effect of the format with the effect of the rule.
+
+---
+
+## 12. Reference numbers on our Markdown data
 
 Measured on 2026-11-13 with an early version of these rules, **before the guards** in rules 4 and 5
 were added. Measure again once the chunk builder exists.

@@ -1,7 +1,7 @@
 """Tests for the chunk builder (src/chunking/chunk_builder.py).
 
 Each test builds a tiny parsed document by hand, runs ``build_chunks`` on it, and
-compares the chunks with what the rules in chunking/docs/rules_for_chunking.md say
+compares the chunks with what the rules in src/chunking/docs/rules_for_chunking.md say
 they should be. The documents are made up, so the tests never touch the real data.
 Tests are grouped by rule, and each group and each test has a plain-English comment.
 """

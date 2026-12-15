@@ -77,13 +77,12 @@ src/               all the code, one folder per layer (src/<layer>/)
   config/          shared settings code; every path comes from default.yaml (keys named in src/config/constants.py)
   ingestion/       layer 1   ingest.py, runner.py
   parsing/         layer 2   md/, docx/, pdf/ (pymupdf_parser, docling_parser), one runner per source, common.py (shared steps), runner.py (picks the source)
-  chunking/        layer 3   chunk_builder.py, runner.py
+  chunking/        layer 3   chunk_builder.py, runner.py, docs/rules_for_chunking.md
   enrichment/      layer 4   run_full.py (GPU), fix_unreadable_replies.py
   embedding/       layer 5   embed_chunks.py, load_chroma.py, load_qdrant.py
   retrieval/       layer 6   retrieve_top5.py, retrieve_enriched_top50.py, retrieve_enriched_reranked_top5.py
   answering/       layer 7   run_answer.py (GPU, vLLM)
 tests/             one test folder per layer (tests/<layer>/), listed in pytest.ini
-chunking/docs/     rules_for_chunking.md
 enrichment/        docs/rules_for_enrichment.md, slurm/run_full.sbatch, logs/
 embedding/         plain_chunk/, plain_chunk_with_path/, enriched_chunk/ (Markdown) and formats/ (DOCX and both PDFs):
                    small run scripts, with the saved vectors next to them; models/ holds the embedding model (git-ignored)
@@ -132,7 +131,7 @@ judge labels), so you can read and analyse them without running any layer.
 Everything is run from the repo root with `python -m`. Paths come from `default.yaml`.
 
 ```bash
-pytest                                         # 306 tests, about 30 seconds
+pytest                                         # 314 tests, about 30 seconds
 
 # layers 1 to 3 (laptop)
 python -m src.ingestion.runner
@@ -211,7 +210,7 @@ session; the batches, the instructions (`judge_prompt.md`) and all labels are co
 ```
 
 Markdown locations are lines, PDF locations are pages, DOCX locations are positions. The fields and
-rules are in [chunking/docs/rules_for_chunking.md](chunking/docs/rules_for_chunking.md) and
+rules are in [src/chunking/docs/rules_for_chunking.md](src/chunking/docs/rules_for_chunking.md) and
 [enrichment/docs/rules_for_enrichment.md](enrichment/docs/rules_for_enrichment.md).
 
 **A retrieval file** is `{"collection", "top_k", "questions": [...]}`. Each question is
