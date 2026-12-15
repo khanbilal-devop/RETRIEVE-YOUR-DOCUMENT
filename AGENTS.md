@@ -13,7 +13,7 @@ layer's output comparable across sources, chunk types and models.
 ## Layout in one glance
 
 - One folder per layer under `src/`: `config/`, `ingestion/`, `parsing/`, `chunking/`, `enrichment/`, `embedding/`,
-  `retrieval/`, `answering/`. The code of layer X is in `src/X/` and its tests in `tests/X/`; a folder X at the top holds only its Slurm files, logs or data (chunking keeps its docs in `src/chunking/docs/`). A layer reads the output of the layer before it.
+  `retrieval/`, `answering/`. The code of layer X is in `src/X/` and its tests in `tests/X/`; a folder X at the top holds only its Slurm files, logs or data (chunking keeps its docs in `src/chunking/docs/`; enrichment keeps its docs, Slurm jobs and logs in `src/enrichment/`). A layer reads the output of the layer before it.
 - Generated data is under `data/` and is committed on purpose. `input/` is a separate clone of
   the benchmark and is git-ignored: never add or edit it.
 - `experiments/` holds the trials and the judge (prompts, batches, labels, scores). `presentation/` is the deck.

@@ -44,7 +44,7 @@ def home(text):
 MODEL_PATH = home(os.environ.get("MODEL_PATH", ""))                       # set by run_full.sbatch from model.txt
 CHUNKS_DIR = home(os.environ.get("CHUNKS_DIR", "~/data/chunks"))          # the chunk files
 DOCS_DIR = home(os.environ.get("DOCS_DIR", "~/data/document"))            # the original documents
-SCRIPTS_DIR = home(os.environ.get("SCRIPTS_DIR", "~/expirements/enrichment"))   # where the three tested scripts are
+SCRIPTS_DIR = home(os.environ.get("SCRIPTS_DIR", str(Path(__file__).resolve().parent / "steps")))   # the three tested scripts (steps/ next to this file)
 OUT_DIR = home(os.environ.get("OUT_DIR", "~/enrichment/results"))         # where the results go
 GROUP_DOCS = int(os.environ.get("GROUP_DOCS", "25"))                      # documents per group (saved together)
 REPAIR = os.environ.get("REPAIR", "") == "1"                              # repair mode (see above)
@@ -54,16 +54,15 @@ SUMMARY_FAILED = "summary and questions: bad reply"                       # the 
 
 # The three tested scripts. We import them to use their prompts and their checks.
 SCRIPT_FILES = {
-    "summary": ("summary_and_questions_enrichment", "summary_questions.py"),
-    "keywords": ("keyword_enrichment", "keywords.py"),
-    "related": ("related_words_enrichment", "related_words.py"),
+    "summary": "summary_questions.py",
+    "keywords": "keywords.py",
+    "related": "related_words.py",
 }
 
 
 def load_script(key):
     """Import one of the tested scripts from its file. Its main() does not run (it has the guard)."""
-    folder, name = SCRIPT_FILES[key]
-    path = SCRIPTS_DIR / folder / name
+    path = SCRIPTS_DIR / SCRIPT_FILES[key]
     if not path.exists():
         raise SystemExit(f"cannot find {path}")
     spec = importlib.util.spec_from_file_location(f"tested_{key}", path)

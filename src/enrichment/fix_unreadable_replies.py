@@ -14,18 +14,18 @@ A fixed chunk gets a "repaired" note with the reason, the raw reply and what was
 import importlib.util, json, re, sys
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parents[2] / "experiments" / "enrichment"   # the tested scripts
+STEPS = Path(__file__).resolve().parent / "steps"   # the tested scripts
 SRC = Path(sys.argv[1])      # the downloaded results
 OUT = Path(sys.argv[2])      # where the fixed copy goes
 
 
-def load(folder, name):
-    spec = importlib.util.spec_from_file_location(name, ROOT / folder / name)
+def load(name):
+    spec = importlib.util.spec_from_file_location(name, STEPS / name)
     module = importlib.util.module_from_spec(spec); spec.loader.exec_module(module)
     return module
 
-summary_mod = load("summary_and_questions_enrichment", "summary_questions.py")
-related_mod = load("related_words_enrichment", "related_words.py")
+summary_mod = load("summary_questions.py")
+related_mod = load("related_words.py")
 
 
 def fix_summary(reply):

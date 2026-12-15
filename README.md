@@ -78,12 +78,11 @@ src/               all the code, one folder per layer (src/<layer>/)
   ingestion/       layer 1   ingest.py, runner.py
   parsing/         layer 2   md/, docx/, pdf/ (pymupdf_parser, docling_parser), one runner per source, common.py (shared steps), runner.py (picks the source)
   chunking/        layer 3   chunk_builder.py, runner.py, docs/rules_for_chunking.md
-  enrichment/      layer 4   run_full.py (GPU), fix_unreadable_replies.py, docs/rules_for_enrichment.md
+  enrichment/      layer 4   run_full.py (GPU), fix_unreadable_replies.py, steps/ (the 3 prompts), cluster/ (Slurm jobs, logs), docs/
   embedding/       layer 5   embed_chunks.py, load_chroma.py, load_qdrant.py
   retrieval/       layer 6   retrieve_top5.py, retrieve_enriched_top50.py, retrieve_enriched_reranked_top5.py
   answering/       layer 7   run_answer.py (GPU, vLLM)
 tests/             one test folder per layer (tests/<layer>/), listed in pytest.ini
-enrichment/        slurm/run_full.sbatch, logs/
 embedding/         plain_chunk/, plain_chunk_with_path/, enriched_chunk/ (Markdown) and formats/ (DOCX and both PDFs):
                    small run scripts, with the saved vectors next to them; models/ holds the embedding model (git-ignored)
 answering/slurm/   answer.sbatch
@@ -144,7 +143,7 @@ python -m src.parsing.pdf.docling_runner       # PDF, Docling
 python -m src.chunking.runner                  # all four sources
 ```
 
-**Layer 4, enrichment (GPU, Slurm).** `enrichment/slurm/run_full.sbatch` runs `src/enrichment/run_full.py`
+**Layer 4, enrichment (GPU, Slurm).** `src/enrichment/cluster/slurm/run_full.sbatch` runs `src/enrichment/run_full.py`
 with vLLM on one H200 (about 12 minutes for the first full run). It skips documents that already have a
 result, so a second job continues where the first stopped. `src/enrichment/fix_unreadable_replies.py`
 and `REPAIR=1` re-ask the model for replies that could not be read. The paths inside the job files are
@@ -295,7 +294,7 @@ three are small. Scripts, prompts and a size-versus-quality chart are in `experi
 - **Tests.** Each layer has its tests in `tests/<layer>/`. `pytest` must stay green (`pytest.ini` points at `tests/`). New behaviour gets a test.
 - **Safe to rerun.** Runners, enrichment, retrieval reranking and answering are written so that a second run continues or skips finished work.
 - **Do not commit** `input/` (the dataset, a separate clone), `.venv/`, `models/`, `data/chroma_db/` or `data/qdrant_storage/` (all git-ignored), or any credentials. The results (data, vectors, labels) are committed on purpose, so the experiments can be checked.
-- **Hard-coded cluster paths.** `enrichment/slurm`, `answering/slurm` and the two cluster scripts use paths of the Northeastern Explorer cluster (`~/answering`, `~/enrichment`, `/scratch`). Change them for your own cluster.
+- **Hard-coded cluster paths.** `src/enrichment/cluster/slurm`, `answering/slurm` and the two cluster scripts use paths of the Northeastern Explorer cluster (`~/answering`, `~/enrichment`, `/scratch`). Change them for your own cluster.
 - **Commit messages** describe what was added and why, in one sentence.
 
 ## Known gaps and ideas

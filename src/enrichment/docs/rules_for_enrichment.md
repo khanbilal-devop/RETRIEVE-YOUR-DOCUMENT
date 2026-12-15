@@ -63,11 +63,11 @@ Qwen2.5-32B-Instruct scored highest, so it enriched the full corpus. The scoring
 ## 4. The prompts
 
 Three prompts per chunk. Each has a fixed **system** message (the rules, the same for every chunk)
-and a **user** message (the chunk). They live in the three tested scripts under
-`experiments/enrichment/`, and `src/enrichment/run_full.py` imports them, so the full run used
-exactly the prompts we scored. The model must reply with a JSON object only.
+and a **user** message (the chunk). They live in the three step scripts in
+`src/enrichment/steps/`, and `src/enrichment/run_full.py` imports them, so the full run used
+exactly the prompts we scored in the 4-model test. The model must reply with a JSON object only.
 
-### 4.1 Summary and questions (`summary_and_questions_enrichment/summary_questions.py`)
+### 4.1 Summary and questions (`steps/summary_questions.py`)
 
 This one sees the **whole document** plus the chunk.
 
@@ -112,7 +112,7 @@ The chunk to describe:
 {text}
 ```
 
-### 4.2 Keywords (`keyword_enrichment/keywords.py`)
+### 4.2 Keywords (`steps/keywords.py`)
 
 This one sees **only the path and the chunk**. In early tests the whole document was where
 made-up keywords came from.
@@ -136,7 +136,7 @@ Reply with only a JSON object that has one key: "keywords".
     thank-you line), give an empty list: [].
 ```
 
-### 4.3 Related words (`related_words_enrichment/related_words.py`)
+### 4.3 Related words (`steps/related_words.py`)
 
 This one also sees **only the path and the chunk**. With the whole document it gave broad topic
 words that fit many chunks.
@@ -179,17 +179,20 @@ The chunk:
 A 32B model needs a large GPU, so enrichment ran as a Slurm job on Northeastern University's
 Explorer HPC cluster. It cannot run on a laptop.
 
-- **Job file:** `enrichment/slurm/run_full.sbatch`: partition `gpu`, one NVIDIA H200 (141 GB),
+- **Job file:** `src/enrichment/cluster/slurm/run_full.sbatch`: partition `gpu`, one NVIDIA H200 (141 GB),
   4 CPUs, 64 GB memory, 1 hour limit.
 - **Software:** vLLM 0.11.2 in its own Python environment on the cluster (`~/vllm-env`).
 - **Model weights:** downloaded once to the cluster's `/scratch` space; the path is in
-  `enrichment/slurm/model.txt`. The job runs offline (`HF_HUB_OFFLINE=1`), and the vLLM and
+  `src/enrichment/cluster/slurm/model.txt`. The job runs offline (`HF_HUB_OFFLINE=1`), and the vLLM and
   Triton caches also go to `/scratch`.
 - **Files on the cluster:** chunks in `~/data/chunks`, documents in `~/data/document`, the
-  three tested scripts in `~/expirements/enrichment`, results in `~/enrichment/results`. The
+  three step scripts in `~/expirements/enrichment`, results in `~/enrichment/results`. The
   results were then copied into `output/enriched_chunks/`. Each can be changed with an
   environment variable (`CHUNKS_DIR`, `DOCS_DIR`, `SCRIPTS_DIR`, `OUT_DIR`, `SOURCES`).
-- **Logs:** `enrichment/logs/`. The md run (Slurm job 12367984) loaded the model in 411 s and
+- **Other jobs:** `run_summary_questions.sbatch`, `run_keywords.sbatch` and `run_related_words.sbatch`
+  (same folder) ran each step alone on the 50 test chunks, once per model, for the 4-model test.
+  Their results and logs stay in `experiments/enrichment/`.
+- **Logs:** `src/enrichment/cluster/logs/`. The md run (Slurm job 12367984) loaded the model in 411 s and
   generated 2,916 chunks of 234 files in 272 s, about 12 minutes in all.
 
 ## 6. How it is built
