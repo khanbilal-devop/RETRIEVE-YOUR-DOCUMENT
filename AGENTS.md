@@ -23,7 +23,7 @@ layer's output comparable across sources, chunk types and models.
 ## Rules
 
 1. **Rules before code.** The chunking and enrichment rules are in `src/chunking/docs/rules_for_chunking.md`
-   and `enrichment/docs/rules_for_enrichment.md`. If a rule changes, change the document first, then the code and tests.
+   and `src/enrichment/docs/rules_for_enrichment.md`. If a rule changes, change the document first, then the code and tests.
 2. **Code style.** Simple, plain Python with a short comment on each step. Small functions, clear names,
    no clever one-liners. Copy the style of the nearby files.
 3. **Tests.** `pytest` must stay green (345 tests (one marked as a known failure), about 30 seconds, run from the repo root). Add a

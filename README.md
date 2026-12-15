@@ -78,12 +78,12 @@ src/               all the code, one folder per layer (src/<layer>/)
   ingestion/       layer 1   ingest.py, runner.py
   parsing/         layer 2   md/, docx/, pdf/ (pymupdf_parser, docling_parser), one runner per source, common.py (shared steps), runner.py (picks the source)
   chunking/        layer 3   chunk_builder.py, runner.py, docs/rules_for_chunking.md
-  enrichment/      layer 4   run_full.py (GPU), fix_unreadable_replies.py
+  enrichment/      layer 4   run_full.py (GPU), fix_unreadable_replies.py, docs/rules_for_enrichment.md
   embedding/       layer 5   embed_chunks.py, load_chroma.py, load_qdrant.py
   retrieval/       layer 6   retrieve_top5.py, retrieve_enriched_top50.py, retrieve_enriched_reranked_top5.py
   answering/       layer 7   run_answer.py (GPU, vLLM)
 tests/             one test folder per layer (tests/<layer>/), listed in pytest.ini
-enrichment/        docs/rules_for_enrichment.md, slurm/run_full.sbatch, logs/
+enrichment/        slurm/run_full.sbatch, logs/
 embedding/         plain_chunk/, plain_chunk_with_path/, enriched_chunk/ (Markdown) and formats/ (DOCX and both PDFs):
                    small run scripts, with the saved vectors next to them; models/ holds the embedding model (git-ignored)
 answering/slurm/   answer.sbatch
@@ -212,7 +212,7 @@ session; the batches, the instructions (`judge_prompt.md`) and all labels are co
 
 Markdown locations are lines, PDF locations are pages, DOCX locations are positions. The fields and
 rules are in [src/chunking/docs/rules_for_chunking.md](src/chunking/docs/rules_for_chunking.md) and
-[enrichment/docs/rules_for_enrichment.md](enrichment/docs/rules_for_enrichment.md).
+[src/enrichment/docs/rules_for_enrichment.md](src/enrichment/docs/rules_for_enrichment.md).
 
 **A retrieval file** is `{"collection", "top_k", "questions": [...]}`. Each question is
 `{"id": "q0001", "company", "type", "question", "supporting_facts", "retrieved": [{"rank", "chunk_id", "text", "path", ...}]}`.
