@@ -14,11 +14,37 @@ layer's output comparable across sources, chunk types and models.
 
 - One folder per layer under `src/`: `config/`, `ingestion/`, `parsing/`, `chunking/`, `enrichment/`, `embedding/`, `indexing/`,
   `retrieval/`, `answering/`. The code of layer X is in `src/X/` and its tests in `tests/X/`; a folder X at the top holds only its Slurm files, logs or data (chunking keeps its docs in `src/chunking/docs/`; enrichment keeps its docs, Slurm jobs and logs in `src/enrichment/`). A layer reads the output of the layer before it.
-- Generated data is under `data/` and is committed on purpose. `input/` is a separate clone of
-  the benchmark and is git-ignored: never add or edit it.
+- Generated data is committed on purpose: layers 1 to 4 write to `output/`, layer 5 writes its
+  vectors to `embedding/`, and `data/` holds the retrieval files and the answers. `input/` is a
+  separate clone of the benchmark and is git-ignored: never add or edit it.
 - `experiments/` holds the trials and the judge (prompts, batches, labels, scores). `presentation/` is the deck.
 - Settings and paths come from `default.yaml`, read with `src/config/config.py`. The key names are
   constants in `src/config/constants.py`: import them, do not write key strings. If you rename a key, change both.
+
+## Folder map (layers reviewed so far)
+
+Each layer below has been reviewed and refactored, and has one runner. The map grows as the other
+folders (retrieval, answering, experiments) are reviewed; until then, see README.md for those.
+
+| # | Layer | Code | Tests | Run (from the repo root) | Output |
+|---|---|---|---|---|---|
+| - | Config | `src/config/` | `tests/config/` | - (read by every layer) | settings in `default.yaml` |
+| 1 | Ingestion | `src/ingestion/` | `tests/ingestion/` | `python -m src.ingestion.runner` | `output/registry/` |
+| 2 | Parsing | `src/parsing/` (`md/`, `docx/`, `pdf/`, `common.py`) | `tests/parsing/` | `python -m src.parsing.runner [--source md\|docx\|pdf_pymupdf\|pdf_docling]` | `output/parsed/` |
+| 3 | Chunking | `src/chunking/`, rules in `src/chunking/docs/` | `tests/chunking/` | `python -m src.chunking.runner` | `output/chunks/` |
+| 4 | Enrichment | `src/enrichment/`: `run_full.py`, `steps/` (the 3 prompts), `cluster/` (Slurm jobs, logs), `docs/` (rules) | `tests/enrichment/` | GPU only: `src/enrichment/cluster/slurm/run_full.sbatch` on the Slurm cluster | `output/enriched_chunks/` |
+| 5 | Embedding | `src/embedding/` | `tests/embedding/` | `python -m src.embedding.runner [--source] [--variant]` | `embedding/<variant>/<md\|docx\|pymupdf\|docling>/` |
+| 6 | Indexing | `src/indexing/` | `tests/indexing/` | `python -m src.indexing.runner [--store chroma\|qdrant] [--source]` | Chroma `data/chroma_db/`, Qdrant `data/qdrant_storage/` (not committed) |
+
+What every reviewed runner does the same way:
+- It skips finished work or rebuilds it the same way, so a second run is safe.
+- Bad input gives a message that names the file and the fault; it does not end in a raw traceback.
+- One failing source does not stop the others; the exit code is 1 if anything failed.
+- Each layer has tests for the normal case, for bad input (negative tests), and against the
+  committed data (`test_*_on_real_data.py`), which skip when the data is not there.
+
+Every source is handled the same way in every layer: `md`, `docx`, `pdf/pymupdf`, `pdf/docling`
+(in `embedding/` the PDF folders are `pymupdf` and `docling`).
 
 ## Rules
 
@@ -36,7 +62,8 @@ layer's output comparable across sources, chunk types and models.
 7. **Do not commit** `.venv/`, `models/`, `data/chroma_db/`, `data/qdrant_storage/`, `input/`,
    `node_modules/`, or any key or credential.
 8. **GPU steps run on a Slurm cluster** (enrichment and answering, with vLLM). You cannot run them locally.
-   The `.sbatch` files and the two `run_*.py` cluster scripts use that cluster's own paths.
+   The cluster files use that cluster's own paths: enrichment's in `src/enrichment/cluster/`,
+   answering's in `answering/slurm/` with `src/answering/run_answer.py`.
 9. **Judge numbers.** Scores are out of 100 (correct + 0.5 x partly). Quote a difference with its 95%
    interval, and call it a tie when the interval holds 0. The judge is an LLM and no person has checked it.
 10. **Commits.** One sentence that says what was added and why. Do not commit unless asked.
