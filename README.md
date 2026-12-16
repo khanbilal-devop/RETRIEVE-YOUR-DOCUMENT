@@ -83,7 +83,7 @@ src/               all the code, one folder per layer (src/<layer>/)
   embedding/       layer 5   embed_chunks.py, runner.py, docs/embedding.md
   indexing/        layer 6   load_chroma.py, load_qdrant.py (and the BM25 keyword index), runner.py, docs/indexing.md
   retrieval/       layer 7   one folder per chunk type: plain/, with_path/ (Chroma), enriched/ (Qdrant: retrieve_top50.py, rerank_top5.py);
-                             common.py (the questions and the Chroma search shared by plain and with_path)
+                             common.py (the questions and the Chroma search shared by plain and with_path), docs/retrieval.md
   answering/       layer 8   run_answer.py (GPU, vLLM)
 tests/             one test folder per layer (tests/<layer>/), listed in pytest.ini
 libraries/         embedding_models/: BGE-M3, the reranker and BM25, downloaded on first use (git-ignored)

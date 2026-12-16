@@ -24,8 +24,9 @@ layer's output comparable across sources, chunk types and models.
 
 ## Folder map (layers reviewed so far)
 
-Each layer below has been reviewed and refactored, and has one runner. The map grows as the other
-folders (retrieval, answering, experiments) are reviewed; until then, see README.md for those.
+Each layer below has been reviewed and refactored. Layers 1 to 6 have one runner each; retrieval has
+one module per chunk type. The map grows as the other folders (answering, experiments) are reviewed;
+until then, see README.md for those.
 
 | # | Layer | Code | Tests | Run (from the repo root) | Output |
 |---|---|---|---|---|---|
@@ -36,18 +37,14 @@ folders (retrieval, answering, experiments) are reviewed; until then, see README
 | 4 | Enrichment | `src/enrichment/`: `run_full.py`, `steps/` (the 3 prompts), `cluster/` (Slurm jobs, logs), `docs/` (rules) | `tests/enrichment/` | GPU only: `src/enrichment/cluster/slurm/run_full.sbatch` on the Slurm cluster | `output/enriched_chunks/` |
 | 5 | Embedding | `src/embedding/` | `tests/embedding/` | `python -m src.embedding.runner [--source] [--variant]` | `output/embeddings/<variant>/<md\|docx\|pymupdf\|docling>/` |
 | 6 | Indexing | `src/indexing/` (`load_chroma.py`, `load_qdrant.py`) | `tests/indexing/` | start Chroma and Qdrant, then `python -m src.indexing.runner [--store chroma\|qdrant] [--source]` | 12 collections in `output/indexes/chroma_db/` and `output/indexes/qdrant_storage/` (git-ignored, rebuilt from the vectors) |
-
-Layer 7 (retrieval) is being reviewed. Its code is grouped by chunk type: `src/retrieval/plain/` and
-`src/retrieval/with_path/` (Chroma, one `retrieve_top5.py` each), `src/retrieval/enriched/` (Qdrant:
-`retrieve_top50.py`, then `rerank_top5.py`), and `src/retrieval/common.py` (the questions and the Chroma
-search). Tests in `tests/retrieval/`. Output: `output/retrieval/<md|docx|pymupdf|docling>/` with `plain_chunks_top5.json`,
-`chunks_with_path_top5.json`, `enriched_chunks_top50.json` and `enriched_chunks_reranked_top5.json`, all searched
-inside the question's company (folder set by `retrieval_dir` in `default.yaml`).
+| 7 | Retrieval | `src/retrieval/`: `plain/`, `with_path/` (Chroma), `enriched/` (Qdrant: `retrieve_top50.py`, then `rerank_top5.py`), `common.py` (questions, company fix, Chroma search, `retrieval_file`) | `tests/retrieval/` | start the store, then `python -m src.retrieval.<plain\|with_path>.retrieve_top5 [collection]` or `python -m src.retrieval.enriched.retrieve_top50` then `.rerank_top5` | `output/retrieval/<md\|docx\|pymupdf\|docling>/`: `plain_chunks_top5.json`, `chunks_with_path_top5.json`, `enriched_chunks_top50.json`, `enriched_chunks_reranked_top5.json` |
 
 Each of these layers explains its process and its files in its own `docs/` folder:
 `src/ingestion/docs/ingestion.md`, `src/parsing/docs/parsing.md`, `src/chunking/docs/chunking.md`
 (and the rules in `rules_for_chunking.md`), `src/enrichment/docs/rules_for_enrichment.md`,
-`src/embedding/docs/embedding.md` and `src/indexing/docs/indexing.md` (the 12 collections and what each record holds). Read the one for a layer before changing it.
+`src/embedding/docs/embedding.md`, `src/indexing/docs/indexing.md` (the 12 collections and what each record holds)
+and `src/retrieval/docs/retrieval.md` (the company filter, how each chunk type is searched, the output files).
+Read the one for a layer before changing it.
 
 What every reviewed runner does the same way:
 - It skips finished work or rebuilds it the same way, so a second run is safe.
@@ -55,6 +52,11 @@ What every reviewed runner does the same way:
 - One failing source does not stop the others; the exit code is 1 if anything failed.
 - Each layer has tests for the normal case, for bad input (negative tests), and against the
   committed data (`test_*_on_real_data.py`), which skip when the data is not there.
+
+Retrieval is the exception to the first point: only the reranker continues where it stopped. The
+other retrieval modules search again and overwrite their file in `output/retrieval/`, and those files
+are the inputs of the published answers (rule 6), so do not re-run them without being asked. Their
+searches need a running server, so the tests cover the merge, the file names and the collection check, not the searches.
 
 Every source is handled the same way in every layer: `md`, `docx`, `pdf/pymupdf`, `pdf/docling`
 (in `output/embeddings/` the PDF folders are `pymupdf` and `docling`).
