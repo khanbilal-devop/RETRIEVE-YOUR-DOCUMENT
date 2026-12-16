@@ -104,7 +104,11 @@ for b, group in enumerate(groups, 1):
     random.shuffle(shown)                                   # the repeats are not at the end
     text = f"JUDGE BATCH {b}: {len(shown)} questions\n\n" + "\n\n======================================================================\n".join(show_question(by_id[i], set(todo[i]) if SAVE_TOKENS else None) for i in shown) + "\n"
     (OUT / f"batch_{b}.txt").write_text(text, encoding="utf-8")
-    key["batches"].append({"batch": b, "new": ids, "repeat": repeat, "judge": {i: todo[i] for i in ids} if SAVE_TOKENS else None, "lines": text.count("\n")})
+    entry = {"batch": b, "new": ids, "repeat": repeat}
+    if SAVE_TOKENS:
+        entry["judge"] = {i: todo[i] for i in ids}            # which passages the judge reads (with-path runs only)
+    entry["lines"] = text.count("\n")
+    key["batches"].append(entry)
 (OUT / "key.json").write_text(json.dumps(key, indent=1), encoding="utf-8")
 print(len(groups), "batches,", len(questions), "questions for the judge")
 if SAVE_TOKENS:
