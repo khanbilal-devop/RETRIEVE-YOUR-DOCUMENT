@@ -34,6 +34,9 @@ There are three ways to run it, all from the repository folder:
 | [2. A fresh judge run with Claude](#2-and-3-a-fresh-judge-run) | the answers judged again by a Claude model you pick, next to the published judge | an Anthropic API key in `.env`; costs API money |
 | [3. A fresh judge run with Ollama](#2-and-3-a-fresh-judge-run) | the same, with a model running on your own machine | Ollama, with the model pulled |
 
+Running the pipeline layers again is not possible from this repository; the reasons are
+[below](#running-the-pipeline-layers-again-not-possible).
+
 On a new machine, get the code first. For the Docker commands, Docker must be installed and running
 (on a Mac or Windows, open Docker Desktop first):
 
@@ -107,8 +110,35 @@ python3 -m src.app --fresh-judge                                       # the sam
 - The run is saved in `output/judge_runs/<judge>/`: `labels.json` after every question, then
   `scores.json`. A stopped run carries on where it stopped when you run the same command again.
 
-Details: [src/app/docs/app.md](src/app/docs/app.md). Running the layers themselves again is in
-[Run it](#run-it); [Setup](#setup) is only needed for that.
+Details: [src/app/docs/app.md](src/app/docs/app.md).
+
+### Running the pipeline layers again: not possible
+
+Running the nine pipeline layers again, to make the committed results anew, is not possible from this
+repository, and it is not needed to see or check the results. Each layer needs something this
+repository does not hold:
+
+| Layers | Why they cannot be run again from here |
+|---|---|
+| 1-3: ingestion, parsing, chunking | They read the benchmark's documents, which are not in this repository: the dataset is its own git repository, and `input/` is git-ignored. |
+| 4: enrichment | It needs a GPU cluster. It ran with vLLM and Qwen2.5-32B-Instruct on Northeastern's Explorer Slurm cluster, one NVIDIA H200 per job; the job files ask for that GPU and use the cluster's own folders and vLLM environment, so they need an account there. A 32B model's weights alone take about 64 GB of GPU memory (in 16-bit). |
+| 5-7: embedding, indexing, retrieval | They need the BGE-M3 and reranker models (about 6 GB, downloaded into the git-ignored `libraries/`), running Chroma and Qdrant servers, and the vector stores, which are git-ignored too: Chroma's database is over GitHub's 100 MB file limit. |
+| 8: answering | The same GPU cluster as layer 4, for 7 models of 7 to 32 billion parameters and 84 answer sets of 1,071 questions each. |
+| 9: judging | The published labels were made by Claude Sonnet run by hand in Claude Code, one agent per batch, in six rounds. No script makes them again; the closest is a fresh judge run (ways 2 and 3 above), which gives a new set of labels next to the published ones. |
+
+Two more reasons:
+
+- **The committed outputs are the evidence.** Every number in this README comes from the files in
+  `output/` and `experiments/`. Layers 1 to 8 write into `output/`, so running one again would
+  overwrite the evidence behind the published tables.
+- **A second run would not give the same results.** The answers and the enrichment were made at
+  temperature 0, but GPU runs are not certain to repeat word for word on other hardware or another
+  vLLM version; 42 enrichment replies that could not be read were asked again at temperature 0.5;
+  and an LLM judge does not always give the same label twice (the judge checks on the site show how often it does).
+
+What you can do instead are the three ways above: the site reads every committed result, and a fresh
+judge run does the last step again with a judge of your choice. [Setup](#setup) and [Run it](#run-it)
+below are the record of how each layer was run.
 
 ## Where we are
 
@@ -202,8 +232,10 @@ presentation/      the 10-slide deck (retrieve_your_document.pptx; the folder is
 
 ## Setup
 
-To see the results or judge them again, skip this section: [the three ways to run it](#run-it-on-the-existing-data-three-ways)
-need nothing but the clone (and `.env` for a fresh judge run). This setup is for running the layers again.
+This section and [Run it](#run-it) are the record of how we set up and ran each layer. They cannot be
+followed from the clone alone ([why](#running-the-pipeline-layers-again-not-possible)). To see the results
+or judge them again, use [the three ways to run it](#run-it-on-the-existing-data-three-ways), which need
+nothing but the clone (and `.env` for a fresh judge run).
 
 You need Python 3.12 and (for the laptop steps) Docker. Embedding and reranking are faster on a GPU
 but run on a laptop. Enrichment and answering need a big GPU and were run on a Slurm cluster.
@@ -226,7 +258,9 @@ judge labels), so you can read and analyse them without running any layer.
 
 ## Run it
 
-Everything is run from the repo root with `python -m`. Paths come from `default.yaml`.
+Everything is run from the repo root with `python -m`. Paths come from `default.yaml`. The tests run
+from the clone (the ones that need the git-ignored data skip); the layer commands below are the
+record of how each layer was run, and need what [this list](#running-the-pipeline-layers-again-not-possible) names.
 
 ```bash
 pytest                                         # 991 tests (two marked as known failures), about a minute
