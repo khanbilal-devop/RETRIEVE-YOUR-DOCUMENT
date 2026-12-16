@@ -1,9 +1,11 @@
 """Serve the results site on a local address with Python's own web server."""
 
+import errno
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 
 from src.app.layout import NAV
 from src.app.pages import render
+from src.app.port_check import busy_message
 from src.app.published import published_results
 
 
@@ -35,7 +37,10 @@ def serve(host, port):
     try:
         server = ThreadingHTTPServer((host, port), make_handler())
     except OSError as error:
-        raise SystemExit(f"Could not start the server on {host}:{port} ({error}). Is the port in use? Try --port.")
+        # A taken port (main() checks first, but a program can take it in between).
+        if error.errno == errno.EADDRINUSE:
+            raise SystemExit(busy_message(port))
+        raise SystemExit(f"Could not start the server on {host}:{port} ({error}). Try another --port.")
     shown = "localhost" if host in ["0.0.0.0", "127.0.0.1"] else host
     print(f"Results: http://{shown}:{port}   (Ctrl+C to stop)")
     print("Pages: " + ", ".join(path for path, _ in NAV) + "   (fresh judge runs are on /judge)")

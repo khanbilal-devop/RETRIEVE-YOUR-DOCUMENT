@@ -1,6 +1,7 @@
-"""The settings file of a fresh judge run: .env at the top of the repository.
+"""The settings file of the results site and of a fresh judge run: .env at the top of the repository.
 
-It names the judge model, how many questions to judge, the Anthropic API key and where Ollama runs:
+It names the port of the site, the judge model, how many questions to judge, the Anthropic API key
+and where Ollama runs:
 
     cp .env.example .env        # the committed template; then fill in what you need
 
@@ -17,7 +18,7 @@ import sys
 from src.app.published import ROOT
 
 SETTINGS_FILE = ROOT / ".env"
-KEYS = ["JUDGE_MODEL", "JUDGE_QUESTIONS", "ANTHROPIC_API_KEY", "OLLAMA_HOST"]
+KEYS = ["APP_PORT", "JUDGE_MODEL", "JUDGE_QUESTIONS", "ANTHROPIC_API_KEY", "OLLAMA_HOST"]
 NAME = re.compile(r"[A-Za-z_][A-Za-z0-9_]*$")          # what a setting name may look like
 
 

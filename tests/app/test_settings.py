@@ -148,3 +148,11 @@ def test_docker_compose_passes_every_setting():
     compose = (ROOT / "docker-compose.yml").read_text()
     for name in settings.KEYS:
         assert f"{name}: ${{{name}:-" in compose, name
+
+
+def test_docker_uses_app_port_on_the_machine_and_in_the_container():
+    """APP_PORT=8003 docker compose up: port 8003 outside and inside, so the printed address is right."""
+    compose = (ROOT / "docker-compose.yml").read_text()
+    assert '- "${APP_PORT:-8000}:${APP_PORT:-8000}"' in compose
+    entrypoint = [line for line in (ROOT / "Dockerfile").read_text().splitlines() if line.startswith("ENTRYPOINT")]
+    assert len(entrypoint) == 1 and "--port" not in entrypoint[0]

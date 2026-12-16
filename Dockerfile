@@ -1,4 +1,5 @@
 # The results site in a container: docker compose up, then open http://localhost:8000
+# (or the port in APP_PORT: docker-compose.yml uses the same port here and on the machine).
 FROM python:3.12-slim
 
 WORKDIR /app
@@ -13,4 +14,4 @@ RUN pip install --no-cache-dir -r requirements-app.txt
 COPY . .
 
 EXPOSE 8000
-ENTRYPOINT ["python", "-m", "src.app", "--host", "0.0.0.0", "--port", "8000"]
+ENTRYPOINT ["python", "-m", "src.app", "--host", "0.0.0.0"]

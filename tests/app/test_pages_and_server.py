@@ -12,7 +12,7 @@ from http.server import ThreadingHTTPServer
 import pytest
 
 from src.app import __main__ as app_main
-from src.app import server, settings
+from src.app import port_check, server, settings
 from src.app.layout import NAV
 from src.app.pages import PAGES, judge_checks, render
 
@@ -151,7 +151,7 @@ def test_serve_on_a_used_port_stops():
         busy.bind(("127.0.0.1", 0))
         busy.listen()
         port = busy.getsockname()[1]
-        with pytest.raises(SystemExit, match="Is the port in use"):
+        with pytest.raises(SystemExit, match=f"Port {port} is already in use"):
             server.serve("127.0.0.1", port)
 
 
@@ -169,6 +169,7 @@ def test_bad_questions_option():
 def test_fresh_judge_then_serve(monkeypatch):
     calls = []
     monkeypatch.setattr(app_main, "published_results", lambda: {})
+    monkeypatch.setattr(port_check, "port_in_use", lambda port: False)
     monkeypatch.setattr(app_main, "run_fresh_judge", lambda *a: calls.append(("judge",) + a))
     monkeypatch.setattr(app_main, "serve", lambda host, port: calls.append(("serve", host, port)))
     app_main.main(["--fresh-judge", "ollama:qwen3:8b", "--questions", "5", "--port", "9001"])
@@ -242,4 +243,54 @@ def test_plain_run_never_judges(tmp_path, monkeypatch):
     monkeypatch.setattr(app_main, "published_results", lambda: {})
     monkeypatch.setattr(app_main, "run_fresh_judge", lambda *a: pytest.fail("no judge run without --fresh-judge"))
     monkeypatch.setattr(app_main, "serve", lambda *a: None)
+    monkeypatch.setattr(port_check, "port_in_use", lambda port: False)
     app_main.main([])
+
+
+# ---------- the port (APP_PORT, --port, --check-port) ----------
+
+def test_port_comes_from_app_port_and_the_command_line_wins(monkeypatch):
+    assert app_main.read_args([]).port == 8000
+    monkeypatch.setenv("APP_PORT", "8003")
+    assert app_main.read_args([]).port == 8003
+    assert app_main.read_args(["--port", "9001"]).port == 9001
+
+
+@pytest.mark.parametrize("value", ["eighty", "0", "70000"])
+def test_bad_app_port_stops(monkeypatch, capsys, value):
+    monkeypatch.setenv("APP_PORT", value)
+    with pytest.raises(SystemExit):
+        app_main.read_args([])
+    assert "APP_PORT" in capsys.readouterr().err
+
+
+def test_check_port_option_on_a_free_port(monkeypatch, capsys):
+    monkeypatch.setattr(app_main, "published_results", lambda: pytest.fail("--check-port does nothing else"))
+    monkeypatch.setattr(port_check, "port_in_use", lambda port: False)
+    app_main.main(["--check-port", "--port", "9001"])
+    assert "Port 9001 is free." in capsys.readouterr().out
+
+
+def test_check_port_option_on_a_taken_port(monkeypatch):
+    monkeypatch.setattr(port_check, "port_in_use", lambda port: True)
+    monkeypatch.setenv("APP_PORT", "8003")
+    with pytest.raises(SystemExit, match="Port 8003 is already in use"):
+        app_main.main(["--check-port"])
+
+
+def test_taken_port_stops_before_a_fresh_judge_run(monkeypatch):
+    monkeypatch.setattr(app_main, "published_results", lambda: {})
+    monkeypatch.setattr(port_check, "port_in_use", lambda port: True)
+    monkeypatch.setattr(app_main, "run_fresh_judge", lambda *a: pytest.fail("no judge run when the site cannot start"))
+    monkeypatch.setattr(app_main, "serve", lambda *a: pytest.fail("no server on a taken port"))
+    with pytest.raises(SystemExit, match="already in use"):
+        app_main.main(["--fresh-judge", "ollama:qwen3:8b"])
+
+
+def test_no_serve_needs_no_free_port(monkeypatch):
+    calls = []
+    monkeypatch.setattr(app_main, "published_results", lambda: {})
+    monkeypatch.setattr(port_check, "port_in_use", lambda port: pytest.fail("no port check without the site"))
+    monkeypatch.setattr(app_main, "run_fresh_judge", lambda *a: calls.append(a[0]))
+    app_main.main(["--fresh-judge", "ollama:qwen3:8b", "--no-serve"])
+    assert calls == ["ollama:qwen3:8b"]

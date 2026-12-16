@@ -1,5 +1,8 @@
 # One command for the results site:
 #   docker compose up --build                     -> http://localhost:8000
+# Port 8000 taken? Check before Docker starts, or pick another port (APP_PORT, also in .env):
+#   python3 -m src.app --check-port && docker compose up --build
+#   APP_PORT=8003 docker compose up --build       -> http://localhost:8003
 # A fresh judge run first, then the site. The judge model and the key come from .env
 # (cp .env.example .env, then fill it in); docker compose reads .env by itself:
 #   docker compose run --build --rm --service-ports app --fresh-judge
@@ -8,8 +11,9 @@ services:
   app:
     build: .
     ports:
-      - "8000:8000"
+      - "${APP_PORT:-8000}:${APP_PORT:-8000}"                              # the same port on this machine and in the container
     environment:                                                             # filled in from .env (or the shell)
+      APP_PORT: ${APP_PORT:-8000}                                            # the port the site listens on (empty: 8000)
       JUDGE_MODEL: ${JUDGE_MODEL:-}                                          # e.g. claude-sonnet-5-5 or ollama:qwen3:8b
       JUDGE_QUESTIONS: ${JUDGE_QUESTIONS:-}                                  # a number or all (empty: 100)
       ANTHROPIC_API_KEY: ${ANTHROPIC_API_KEY:-}                              # for a Claude judge
