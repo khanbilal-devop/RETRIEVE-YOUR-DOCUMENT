@@ -1,7 +1,9 @@
-"""A small, made-up results dict that every page of the results site can be built from (tests only)."""
+"""A small, made-up results dict that every page of the results site can be built from (tests only),
+and a guard that keeps this machine's .env and judge settings out of the tests."""
 
 import pytest
 
+from src.app import settings
 from src.app.published import MODEL_NAMES
 
 MODELS = list(MODEL_NAMES.values())
@@ -81,3 +83,12 @@ def make_small_results():
 def small_results():
     """A fresh copy of the small results for each test."""
     return make_small_results()
+
+
+@pytest.fixture(autouse=True)
+def no_settings_from_this_machine(tmp_path, monkeypatch):
+    """Keep a real .env and the shell's judge settings out of every test, and undo what a test sets."""
+    monkeypatch.setattr(settings, "SETTINGS_FILE", tmp_path / "no_such.env")
+    for name in settings.KEYS:
+        monkeypatch.setenv(name, "")                     # recorded first, so the end of the test restores it
+        monkeypatch.delenv(name)

@@ -1,6 +1,8 @@
 """Tests for the fresh judge run (src/app/judge.py), with stand-in judge models: no API call is made."""
 
 import json
+import os
+import subprocess
 import sys
 import urllib.error
 from types import SimpleNamespace
@@ -225,7 +227,16 @@ class FakeAnthropicModule:
     class APIConnectionError(Exception):
         pass
 
-    def __init__(self, stop_reason="end_turn", text='{"labels": []}', error=None):
+    class CredentialsError(Exception):
+        pass
+
+    class APIStatusError(Exception):
+        def __init__(self, message, status_code):
+            super().__init__(message)
+            self.message = message
+            self.status_code = status_code
+
+    def __init__(self, stop_reason="end_turn", text='{"labels": []}', error=None, client_error=None):
         self.calls = []
         module = self
 
@@ -241,6 +252,8 @@ class FakeAnthropicModule:
 
         class Client:
             def __init__(self):
+                if client_error:
+                    raise client_error
                 self.messages = Messages(False)
                 self.beta = SimpleNamespace(messages=Messages(True))
 
@@ -281,6 +294,53 @@ def test_claude_errors_stop_with_a_message(monkeypatch, error_name, message):
         judge.ask_claude("claude-haiku-5-5", "question")
 
 
+def test_claude_without_any_key_stops_with_a_message(monkeypatch):
+    error = TypeError('"Could not resolve authentication method. Expected one of api_key, auth_token, or credentials to be set."')
+    monkeypatch.setitem(sys.modules, "anthropic", FakeAnthropicModule(error=error))
+    with pytest.raises(SystemExit, match="ANTHROPIC_API_KEY=<your key>"):
+        judge.ask_claude("claude-haiku-5-5", "question")
+
+
+def test_claude_other_type_errors_are_not_hidden(monkeypatch):
+    monkeypatch.setitem(sys.modules, "anthropic", FakeAnthropicModule(error=TypeError("unexpected keyword")))
+    with pytest.raises(TypeError, match="unexpected keyword"):
+        judge.ask_claude("claude-haiku-5-5", "question")
+
+
+def test_claude_unusable_sign_in_stops_with_a_message(monkeypatch):
+    error = FakeAnthropicModule.CredentialsError("Config file not found at /home/me/.config/anthropic/configs/default.json.")
+    monkeypatch.setitem(sys.modules, "anthropic", FakeAnthropicModule(client_error=error))
+    with pytest.raises(SystemExit, match="could not use your sign-in: Config file not found"):
+        judge.ask_claude("claude-haiku-5-5", "question")
+
+
+def test_claude_other_api_error_stops_with_its_message(monkeypatch):
+    error = FakeAnthropicModule.APIStatusError("Your credit balance is too low to access the Anthropic API.", 400)
+    monkeypatch.setitem(sys.modules, "anthropic", FakeAnthropicModule(error=error))
+    with pytest.raises(SystemExit, match=r"\(400\): Your credit balance is too low"):
+        judge.ask_claude("claude-haiku-5-5", "question")
+
+
+@pytest.mark.parametrize("broken_sign_in, message", [
+    (False, "No Anthropic API key found"),
+    (True, "could not use your sign-in"),
+])
+def test_real_client_without_a_key_stops_with_a_message(tmp_path, broken_sign_in, message):
+    """The real anthropic package with no key: no sign-in at all, or a sign-in folder with nothing in it."""
+    pytest.importorskip("anthropic")
+    # A bare environment: no key, an empty home (so no `ant auth login` profile), and an address
+    # nobody listens on, so that nothing could leave this machine even if a credential were found.
+    environment = {"PATH": os.environ.get("PATH", ""), "HOME": str(tmp_path),
+                   "ANTHROPIC_BASE_URL": "http://127.0.0.1:9"}
+    if broken_sign_in:
+        environment["ANTHROPIC_CONFIG_DIR"] = str(tmp_path)
+    code = "from src.app import judge; judge.ask_claude('claude-haiku-5-5', 'question')"
+    result = subprocess.run([sys.executable, "-c", code], cwd=judge.ROOT, env=environment,
+                            capture_output=True, text=True, timeout=60)
+    assert result.returncode == 1
+    assert message in result.stderr and "Traceback" not in result.stderr
+
+
 # ---------- the Ollama client (stand-in urlopen) ----------
 
 class FakeResponse:
@@ -310,6 +370,19 @@ def test_ollama_request(monkeypatch):
     assert judge.ask_judge("ollama:qwen3:8b", "question") == '{"labels": []}'
     assert sent["url"] == "http://myhost:1234/api/chat"
     assert sent["body"]["model"] == "qwen3:8b" and sent["body"]["format"] == judge.REPLY_SCHEMA
+
+
+def test_ollama_empty_host_means_this_machine(monkeypatch):
+    sent = {}
+
+    def urlopen(request, timeout):
+        sent["url"] = request.full_url
+        return FakeResponse({"message": {"content": '{"labels": []}'}})
+
+    monkeypatch.setenv("OLLAMA_HOST", "")
+    monkeypatch.setattr(judge.urllib.request, "urlopen", urlopen)
+    judge.ask_ollama("qwen3:8b", "question")
+    assert sent["url"] == "http://localhost:11434/api/chat"
 
 
 def test_ollama_unreachable_stops(monkeypatch):

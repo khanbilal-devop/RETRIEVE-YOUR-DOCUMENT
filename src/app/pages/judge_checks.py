@@ -85,12 +85,16 @@ def run_html(run):
 
 def fresh_section():
     """Fresh judge runs, or how to start one."""
-    commands = ('<pre class="command">docker compose run --rm --service-ports app --fresh-judge claude-sonnet-5-5 --questions 100\n'
-                'python -m src.app --fresh-judge ollama:qwen3:8b --questions 50</pre>')
+    commands = ('<pre class="command">cp .env.example .env              # then fill in JUDGE_MODEL (and the key for Claude)\n'
+                'docker compose run --build --rm --service-ports app --fresh-judge\n'
+                'python -m src.app --fresh-judge          # the same without Docker</pre>')
     judges = ", ".join(f"<code>{esc(name)}</code>" for name in CLAUDE_JUDGES)
-    how = (f"<p>Pick a judge: {judges} (needs an Anthropic API key), or <code>ollama:&lt;model&gt;</code> for a "
-           "model in a local Ollama. The run judges the committed answers of a fixed sample of questions, saves "
-           "after every question, and shows up here when the page is opened again.</p>" + commands)
+    how = (f"<p>Pick a judge: {judges} (put your Anthropic API key in <code>.env</code> as "
+           "<code>ANTHROPIC_API_KEY</code>), or <code>ollama:&lt;model&gt;</code> for a model in a local Ollama. "
+           "Write it in <code>.env</code> as <code>JUDGE_MODEL</code>, or after <code>--fresh-judge</code>. "
+           "The run judges the committed answers of a fixed sample of questions (100 unless "
+           "<code>JUDGE_QUESTIONS</code> or <code>--questions</code> says otherwise), saves after every question, "
+           "and shows up here when the page is opened again.</p>" + commands)
     runs = read_runs()
     if not runs:
         return section("Judge the answers again with another model", "No fresh run yet.", how)

@@ -12,7 +12,7 @@ from http.server import ThreadingHTTPServer
 import pytest
 
 from src.app import __main__ as app_main
-from src.app import server
+from src.app import server, settings
 from src.app.layout import NAV
 from src.app.pages import PAGES, judge_checks, render
 
@@ -95,6 +95,7 @@ def test_judge_page_without_runs(small_results):
     html = render("/judge", small_results)
     assert "No fresh run yet" in html
     assert "90.0%" in html and "9 of 10 answers" in html
+    assert "cp .env.example .env" in html and "ANTHROPIC_API_KEY" in html
 
 
 def test_judge_page_shows_a_fresh_run(tmp_path, monkeypatch, small_results):
@@ -157,7 +158,7 @@ def test_serve_on_a_used_port_stops():
 def test_list_judges(capsys):
     app_main.main(["--list-judges"])
     out = capsys.readouterr().out
-    assert "claude-sonnet-5-5" in out and "ollama:<model>" in out
+    assert "claude-sonnet-5-5" in out and "ollama:<model>" in out and "JUDGE_MODEL" in out
 
 
 def test_bad_questions_option():
@@ -186,3 +187,59 @@ def test_no_serve_skips_the_server(monkeypatch):
     monkeypatch.setattr(app_main, "published_results", lambda: {})
     monkeypatch.setattr(app_main, "serve", lambda *a: pytest.fail("the server should not start"))
     app_main.main(["--no-serve"])
+
+
+# ---------- the settings file (.env) on the command line ----------
+
+def test_fresh_judge_without_a_model_takes_judge_model(monkeypatch):
+    monkeypatch.setenv("JUDGE_MODEL", "claude-haiku-5-5")
+    args = app_main.read_args(["--fresh-judge", "--no-serve"])
+    assert args.fresh_judge == "claude-haiku-5-5" and args.questions == "100"
+
+
+def test_fresh_judge_without_any_model_stops(capsys):
+    with pytest.raises(SystemExit):
+        app_main.read_args(["--fresh-judge"])
+    assert "JUDGE_MODEL in .env" in capsys.readouterr().err
+
+
+def test_model_on_the_command_line_wins_over_judge_model(monkeypatch):
+    monkeypatch.setenv("JUDGE_MODEL", "claude-haiku-5-5")
+    assert app_main.read_args(["--fresh-judge", "ollama:qwen3:8b"]).fresh_judge == "ollama:qwen3:8b"
+
+
+def test_questions_come_from_judge_questions(monkeypatch):
+    monkeypatch.setenv("JUDGE_QUESTIONS", "all")
+    assert app_main.read_args([]).questions == "all"
+    assert app_main.read_args(["--questions", "5"]).questions == "5"
+
+
+def test_bad_judge_questions_stops(monkeypatch, capsys):
+    monkeypatch.setenv("JUDGE_QUESTIONS", "ten")
+    with pytest.raises(SystemExit):
+        app_main.read_args([])
+    assert "JUDGE_QUESTIONS" in capsys.readouterr().err
+
+
+def test_main_reads_the_settings_file(tmp_path, monkeypatch, capsys):
+    env_file = tmp_path / ".env"
+    env_file.write_text("JUDGE_MODEL=ollama:qwen3:8b\nJUDGE_QUESTIONS=3\nANTHROPIC_API_KEY=sk-ant-test-not-a-real-key\n")
+    monkeypatch.setattr(settings, "SETTINGS_FILE", env_file)
+    calls = []
+    monkeypatch.setattr(app_main, "published_results", lambda: {})
+    monkeypatch.setattr(app_main, "run_fresh_judge", lambda *a: calls.append(a[:2]))
+    app_main.main(["--fresh-judge", "--no-serve"])
+    assert calls == [("ollama:qwen3:8b", "3")]
+    out = capsys.readouterr().out
+    assert "Settings from .env: JUDGE_MODEL, JUDGE_QUESTIONS, ANTHROPIC_API_KEY" in out
+    assert "sk-ant-test-not-a-real-key" not in out
+
+
+def test_plain_run_never_judges(tmp_path, monkeypatch):
+    env_file = tmp_path / ".env"
+    env_file.write_text("JUDGE_MODEL=claude-sonnet-5-5\n")
+    monkeypatch.setattr(settings, "SETTINGS_FILE", env_file)
+    monkeypatch.setattr(app_main, "published_results", lambda: {})
+    monkeypatch.setattr(app_main, "run_fresh_judge", lambda *a: pytest.fail("no judge run without --fresh-judge"))
+    monkeypatch.setattr(app_main, "serve", lambda *a: None)
+    app_main.main([])

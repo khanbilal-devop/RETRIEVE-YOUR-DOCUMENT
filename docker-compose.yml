@@ -1,15 +1,19 @@
 # One command for the results site:
 #   docker compose up --build                     -> http://localhost:8000
-# A fresh judge run first, then the site:
-#   docker compose run --rm --service-ports app --fresh-judge claude-sonnet-5-5 --questions 100
+# A fresh judge run first, then the site. The judge model and the key come from .env
+# (cp .env.example .env, then fill it in); docker compose reads .env by itself:
+#   docker compose run --build --rm --service-ports app --fresh-judge
+#   docker compose run --build --rm --service-ports app --fresh-judge claude-sonnet-5-5 --questions 100
 services:
   app:
     build: .
     ports:
       - "8000:8000"
-    environment:
+    environment:                                                             # filled in from .env (or the shell)
+      JUDGE_MODEL: ${JUDGE_MODEL:-}                                          # e.g. claude-sonnet-5-5 or ollama:qwen3:8b
+      JUDGE_QUESTIONS: ${JUDGE_QUESTIONS:-}                                  # a number or all (empty: 100)
       ANTHROPIC_API_KEY: ${ANTHROPIC_API_KEY:-}                              # for a Claude judge
-      OLLAMA_HOST: ${OLLAMA_HOST:-http://host.docker.internal:11434}         # Ollama on this machine
+      OLLAMA_HOST: ${OLLAMA_HOST:-http://host.docker.internal:11434}         # empty: Ollama on this machine
     extra_hosts:
       - "host.docker.internal:host-gateway"                                  # lets Linux reach Ollama too
     volumes:

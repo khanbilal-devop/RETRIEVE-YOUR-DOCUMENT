@@ -1,5 +1,6 @@
 """A fresh run of the answer judge on the committed answers (output/answers/), with a judge model
-picked on the command line: a Claude model through Anthropic's API, or any model served by Ollama.
+picked on the command line or in .env: a Claude model through Anthropic's API, or any model served
+by Ollama.
 
 What it does for each question (the same steps as experiments/answering/judge_answers/):
   1. take the answers of all 84 answer sets, without their "(Sources: ...)" part
@@ -102,7 +103,6 @@ def ask_claude(model, question_text):
         import anthropic
     except ImportError:
         raise SystemExit("The anthropic package is missing. Install it with: pip install anthropic")
-    client = anthropic.Anthropic()                       # reads ANTHROPIC_API_KEY or an `ant auth login` profile
     request = {
         "model": model,
         "max_tokens": 16000,
@@ -111,17 +111,33 @@ def ask_claude(model, question_text):
         "output_config": {"format": {"type": "json_schema", "schema": REPLY_SCHEMA}},
     }
     try:
+        client = anthropic.Anthropic()                   # reads ANTHROPIC_API_KEY (from .env) or an `ant auth login` profile
         if model in SERVER_FALLBACK:
             reply = client.beta.messages.create(betas=["server-side-fallback-2026-07-01"],
                                                 fallbacks="default", **request)
         else:
             reply = client.messages.create(**request)
+    except TypeError as error:
+        # The client raises this before sending anything when it finds no key and no sign-in.
+        if "authentication" not in str(error):
+            raise
+        raise SystemExit("No Anthropic API key found. Put it in .env as ANTHROPIC_API_KEY=<your key> "
+                         "(copy .env.example to .env first), or, without Docker, run `ant auth login`.")
     except anthropic.AuthenticationError:
-        raise SystemExit("Anthropic rejected the credentials. Run `ant auth login` or set ANTHROPIC_API_KEY.")
+        raise SystemExit("Anthropic rejected the credentials. Check ANTHROPIC_API_KEY in .env "
+                         "(or, without Docker, run `ant auth login`).")
     except anthropic.NotFoundError:
         raise SystemExit(f"Anthropic does not know the model {model!r}.")
     except anthropic.APIConnectionError:
         raise SystemExit("Could not reach Anthropic's API. Check the internet connection.")
+    except anthropic.CredentialsError as error:
+        # An `ant auth login` sign-in that cannot be used; the message names its file, never a key.
+        raise SystemExit(f"Anthropic could not use your sign-in: {error} Put an API key in .env as "
+                         "ANTHROPIC_API_KEY=<your key>, or run `ant auth login` again.")
+    except anthropic.APIStatusError as error:
+        # Any other refusal by the API, for example a credit balance that is too low.
+        raise SystemExit(f"Anthropic's API answered with an error ({error.status_code}): {error.message} "
+                         "The labels so far are saved; run the same command again to carry on.")
     if reply.stop_reason == "refusal":
         raise ValueError("the model declined this question")
     for block in reply.content:
@@ -132,7 +148,8 @@ def ask_claude(model, question_text):
 
 def ask_ollama(model, question_text):
     """Ask a model served by Ollama for the labels; returns the reply text (JSON)."""
-    host = os.environ.get("OLLAMA_HOST", OLLAMA_DEFAULT_HOST).rstrip("/")
+    # OLLAMA_HOST (from .env or the environment); empty means Ollama on this machine.
+    host = (os.environ.get("OLLAMA_HOST") or OLLAMA_DEFAULT_HOST).rstrip("/")
     if not host.startswith("http"):
         host = "http://" + host
     body = {
@@ -152,7 +169,8 @@ def ask_ollama(model, question_text):
             raise SystemExit(f"Ollama has no model {model!r}. Pull it first: ollama pull {model}")
         raise SystemExit(f"Ollama answered with an error ({error.code}).")
     except urllib.error.URLError:
-        raise SystemExit(f"Could not reach Ollama at {host}. Start it with `ollama serve`, or set OLLAMA_HOST.")
+        raise SystemExit(f"Could not reach Ollama at {host}. Start it with `ollama serve`, "
+                         "or set OLLAMA_HOST in .env if it runs on another machine.")
     return data["message"]["content"]
 
 
