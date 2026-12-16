@@ -1,6 +1,6 @@
-# One command for the results page:
+# One command for the results site:
 #   docker compose up --build                     -> http://localhost:8000
-# A fresh judge run first, then the page:
+# A fresh judge run first, then the site:
 #   docker compose run --rm --service-ports app --fresh-judge claude-sonnet-5-5 --questions 100
 services:
   app:

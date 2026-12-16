@@ -1,25 +1,28 @@
-"""Serve the results page on a local address with Python's own web server."""
+"""Serve the results site on a local address with Python's own web server."""
 
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 
-from src.app.page import build_page
+from src.app.layout import NAV
+from src.app.pages import render
 from src.app.published import published_results
 
 
 def make_handler():
-    """A request handler that builds the page fresh on every visit (so a new judge run shows up)."""
+    """A request handler that builds each page fresh on every visit (so a new judge run shows up)."""
 
     class Handler(BaseHTTPRequestHandler):
         def do_GET(self):
-            if self.path not in ["/", "/index.html"]:
-                self.send_error(404, "Only / is served")
+            path = self.path.split("?")[0].split("#")[0]
+            body = render(path, published_results())
+            if body is None:
+                self.send_error(404, "No such page")
                 return
-            body = build_page(published_results()).encode("utf-8")
+            data = body.encode("utf-8")
             self.send_response(200)
             self.send_header("Content-Type", "text/html; charset=utf-8")
-            self.send_header("Content-Length", str(len(body)))
+            self.send_header("Content-Length", str(len(data)))
             self.end_headers()
-            self.wfile.write(body)
+            self.wfile.write(data)
 
         def log_message(self, format, *args):
             return                                         # keep the terminal quiet
@@ -34,7 +37,8 @@ def serve(host, port):
     except OSError as error:
         raise SystemExit(f"Could not start the server on {host}:{port} ({error}). Is the port in use? Try --port.")
     shown = "localhost" if host in ["0.0.0.0", "127.0.0.1"] else host
-    print(f"Results page: http://{shown}:{port}   (Ctrl+C to stop)")
+    print(f"Results: http://{shown}:{port}   (Ctrl+C to stop)")
+    print("Pages: " + ", ".join(path for path, _ in NAV) + "   (fresh judge runs are on /judge)")
     try:
         server.serve_forever()
     except KeyboardInterrupt:

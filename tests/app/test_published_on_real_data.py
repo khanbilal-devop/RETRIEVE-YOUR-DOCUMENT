@@ -6,7 +6,7 @@ from pathlib import Path
 import pytest
 
 from src.app import published
-from src.app.page import build_page
+from src.app.pages import PAGES, render
 
 pytestmark = pytest.mark.skipif(not published.SEVEN_MODELS.exists(), reason="no judge results")
 ROOT = Path(__file__).resolve().parents[2]
@@ -40,9 +40,13 @@ def test_completeness_summary_has_all_12_runs():
         assert abs(row["complete"] + row["partial"] + row["missing"] - 100) < 0.2
 
 
-def test_page_builds_from_the_committed_results():
-    html = build_page(published.published_results())
-    assert "77.8" in html and "Qwen3-32B" in html
+def test_every_page_builds_from_the_committed_results():
+    results = published.published_results()
+    for path in PAGES:
+        html = render(path, results)
+        assert html.startswith("<!DOCTYPE html>"), path
+    assert "77.8" in render("/models", results)                 # Qwen3-32B's published score
+    assert "+25.7" in render("/", results)                      # the heading path over plain chunks
 
 
 def test_docker_image_gets_every_file_the_page_reads():

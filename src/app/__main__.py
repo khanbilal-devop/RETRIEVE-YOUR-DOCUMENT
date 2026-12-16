@@ -1,4 +1,4 @@
-"""One command for the whole project: show the results on a local web page.
+"""One command for the whole project: show the results on a small local website.
 
     python -m src.app                                         # published results at http://localhost:8000
     python -m src.app --fresh-judge claude-sonnet-5-5         # judge again (100 questions), then show
@@ -20,7 +20,7 @@ FACTS_FILE = ROOT / "output" / "retrieval" / "md" / "enriched_chunks_reranked_to
 
 def read_args(argv=None):
     """The command-line options."""
-    parser = argparse.ArgumentParser(prog="python -m src.app", description="Show the project's results on a local web page.")
+    parser = argparse.ArgumentParser(prog="python -m src.app", description="Show the project's results on a small local website.")
     parser.add_argument("--fresh-judge", metavar="MODEL",
                         help="judge the committed answers again with this model first (see --list-judges)")
     parser.add_argument("--questions", default="100",
@@ -28,7 +28,7 @@ def read_args(argv=None):
     parser.add_argument("--host", default="127.0.0.1", help="address to serve on (default 127.0.0.1)")
     parser.add_argument("--port", type=int, default=8000, help="port to serve on (default 8000)")
     parser.add_argument("--list-judges", action="store_true", help="list the judge models and stop")
-    parser.add_argument("--no-serve", action="store_true", help="do the fresh judge run only, without the page")
+    parser.add_argument("--no-serve", action="store_true", help="do the fresh judge run only, without the website")
     args = parser.parse_args(argv)
     if args.questions != "all" and not args.questions.isdigit():
         parser.error("--questions must be a number or 'all'")
