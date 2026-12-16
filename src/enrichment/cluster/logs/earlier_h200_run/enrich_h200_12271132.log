@@ -1,43 +1,0 @@
-Tue Dec  1 04:27:54 2026       
-+-----------------------------------------------------------------------------------------+
-| NVIDIA-SMI 570.86.15              Driver Version: 570.86.15      CUDA Version: 12.8     |
-|-----------------------------------------+------------------------+----------------------+
-| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
-| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
-|                                         |                        |               MIG M. |
-|=========================================+========================+======================|
-|   0  NVIDIA H200                    On  |   00000000:5D:00.0 Off |                    0 |
-| N/A   41C    P0             80W /  700W |       1MiB / 143771MiB |      0%      Default |
-|                                         |                        |             Disabled |
-+-----------------------------------------+------------------------+----------------------+
-                                                                                         
-+-----------------------------------------------------------------------------------------+
-| Processes:                                                                              |
-|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
-|        ID   ID                                                               Usage      |
-|=========================================================================================|
-|  No running processes found                                                             |
-+-----------------------------------------------------------------------------------------+
-215 files already done, 19 left
-Loading weights:   0%|          | 0/339 [00:00<?, ?it/s]Loading weights:   6%|▌         | 19/339 [00:00<00:01, 185.11it/s]Loading weights:  14%|█▍        | 48/339 [00:00<00:01, 231.77it/s]Loading weights:  21%|██        | 72/339 [00:00<00:01, 196.73it/s]Loading weights:  29%|██▉       | 99/339 [00:00<00:01, 213.14it/s]Loading weights:  36%|███▌      | 121/339 [00:00<00:01, 185.74it/s]Loading weights:  43%|████▎     | 146/339 [00:00<00:00, 199.67it/s]Loading weights:  53%|█████▎    | 179/339 [00:00<00:00, 222.22it/s]Loading weights:  60%|██████    | 205/339 [00:00<00:00, 227.35it/s]Loading weights:  68%|██████▊   | 229/339 [00:01<00:00, 211.12it/s]Loading weights:  74%|███████▍  | 251/339 [00:01<00:00, 212.24it/s]Loading weights:  83%|████████▎ | 282/339 [00:01<00:00, 236.69it/s]Loading weights:  91%|█████████ | 307/339 [00:01<00:00, 230.10it/s]Loading weights: 100%|██████████| 339/339 [00:01<00:00, 228.89it/s]
-saved ZX Bank / safety practices to protect yourself.json | 11 chunks | 104s
-saved ZX Bank / salary account to a savings account.json | 21 chunks | 186s
-saved ZX Bank / salary saving account.json | 28 chunks | 306s
-saved ZX Bank / savings account overview.json | 38 chunks | 345s
-saved ZX Bank / savings account to a salary account.json | 50 chunks | 374s
-saved ZX Bank / sri lanka branch network.json | 56 chunks | 552s
-saved ZX Bank / surat branch network.json | 62 chunks | 685s
-saved ZX Bank / visakhapatnam branch network.json | 68 chunks | 704s
-saved ZX Bank / zx bank - business loans.json | 79 chunks | 731s
-saved ZX Bank / zx bank asia mobile app guide.json | 97 chunks | 776s
-saved ZX Bank / zx bank atm network at major parks - india.json | 117 chunks | 995s
-saved ZX Bank / zx bank atms at major bus stands (india).json | 138 chunks | 1125s
-saved ZX Bank / zx bank bike loan.json | 146 chunks | 1150s
-saved ZX Bank / zx bank car loan.json | 156 chunks | 1178s
-saved ZX Bank / zx bank credit card help.json | 169 chunks | 1206s
-saved ZX Bank / zx bank credit card.json | 193 chunks | 1271s
-saved ZX Bank / zx bank fixed deposits.json | 202 chunks | 1296s
-saved ZX Bank / zx bank gold loan.json | 210 chunks | 1319s
-saved ZX Bank / zx bank house loan.json | 217 chunks | 1340s
-finished. 217 chunks in 1340s
-GPU memory used (GB): 15.310925824
