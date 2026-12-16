@@ -211,11 +211,15 @@ Notes:
 
 | File | What it is |
 |---|---|
-| `make_answer_batches.py` | makes one round's batches from the answer files (`make_answer_batches.py N` for round N) |
+| `make_answer_batches.py` | makes one round's batches from the answer files (`make_answer_batches.py N` for round N, 1 to 4) |
+| `make_full_batches.py` | makes round 5: the other 971 questions for the first 48 answer sets, with a repeat and an anchor in every batch |
 | `judge_prompt.md` | the judge's instructions, the same for every round |
-| `score_answers.py` | checks the judge, scores every answer set over all rounds, writes `scores.json` |
+| `score_answers.py` | checks the judge, scores every answer set over rounds 1 to 4 (the first 100 questions), writes `scores.json` |
+| `score_seven_models.py` | scores all 84 answer sets (7 models) on all 1,071 questions from rounds 1 to 6, with the extra views; writes `seven_models.json`, and its printed tables are `seven_models_output.txt` |
+| `winners_by_category.py` | which of the first 4 models wins each question type, on all 1,071 questions; writes `winners_by_category.json` |
+| `extra_analysis.py` | more views of the 48 answer sets on all 1,071 questions (question types, the score when a model does answer, retrieval against answer, the hardest questions, cost against score); writes `extra_analysis.json` |
 | `judge_labels.py` | the published label of every answer (84 sets x 1,071 questions, rounds 1 to 6) in one function, `all_labels()`; used by the results site and `../retrieval_vs_answer/score_by_verdict.py` |
-| `round1/`, `round2/`, `round3/` | `batch_N.txt` (what the judge read), `labels_N.json` (its labels), `key.json` (which answer set wrote which answer; from round 2 on also the answers that kept an earlier label, and the anchors) |
+| `round1/` to `round6/` | `batch_N.txt` (what the judge read), `labels_N.json` (its labels), `key.json` (which answer set wrote which answer; from round 2 on also the answers that kept an earlier label, and the anchors). Rounds 1 to 4 come from `make_answer_batches.py N`, round 5 from `make_full_batches.py` |
 | `scores.json` | the table, the 41 differences with their 95% intervals, the split by right chunk, and the checks |
 | `step_by_step.md` | the system step by step: retrieval and score at each step, where the points are lost, and what we observed |
 
