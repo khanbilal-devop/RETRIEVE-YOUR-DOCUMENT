@@ -32,13 +32,25 @@ QUESTIONS_FILE = Path("input/datasets/evaluation_queries.csv")
 CHUNK_COMPANY = {"Cloudway 24": "CloudWay-24"}
 
 
-def read_questions():
-    """Read the benchmark questions. A question that appears twice for a company is kept once."""
+def read_questions(questions_file=QUESTIONS_FILE):
+    """Read the benchmark questions. A question that appears twice for a company is kept once.
+    Stops with a message that names the file and the line if the file is missing or a row is broken."""
+    if not Path(questions_file).is_file():
+        raise SystemExit(f"error: question file not found: {questions_file}. Clone the benchmark into input/ (see README).")
+    with open(questions_file, encoding="utf-8-sig") as file:
+        rows = list(csv.reader(file))
+
     questions = []
     seen = set()
-    with open(QUESTIONS_FILE, encoding="utf-8-sig") as file:
-        rows = list(csv.reader(file))
-    for company, qtype, question, facts in rows[1:]:           # rows[0] is the header line
+    for line, row in enumerate(rows[1:], start=2):              # rows[0] is the header line
+        if len(row) != 4:
+            raise SystemExit(f"error: {questions_file}, line {line}: expected 4 columns "
+                             f"(company, type, question, supporting facts), found {len(row)}")
+        company, qtype, question, facts = row
+        try:
+            supporting_facts = json.loads(facts)                # the expected passages, for scoring
+        except json.JSONDecodeError:
+            raise SystemExit(f"error: {questions_file}, line {line}: the supporting facts are not valid JSON")
         if (company, question) in seen:
             continue
         seen.add((company, question))
@@ -47,9 +59,25 @@ def read_questions():
             "company": company,
             "type": qtype,
             "question": question,
-            "supporting_facts": json.loads(facts),             # the expected passages, for scoring
+            "supporting_facts": supporting_facts,
         })
+    if not questions:
+        raise SystemExit(f"error: {questions_file} has no questions")
     return questions
+
+
+def open_chroma_collection(collection_name):
+    """Connect to the Chroma server and open one collection, or stop with a message that says why."""
+    try:
+        client = chromadb.HttpClient(host=CHROMA_HOST, port=CHROMA_PORT)
+    except Exception as error:
+        raise SystemExit(f"error: cannot reach Chroma at {CHROMA_HOST}:{CHROMA_PORT} ({error}). "
+                         "Start it: chroma run --path output/indexes/chroma_db --port 8000")
+    try:
+        return client.get_collection(collection_name, embedding_function=None)
+    except Exception as error:
+        raise SystemExit(f"error: Chroma has no collection {collection_name} ({error}). "
+                         "Build it: python -m src.indexing.runner --store chroma")
 
 
 def retrieve_chroma_top5(collection_name):
@@ -59,14 +87,15 @@ def retrieve_chroma_top5(collection_name):
     questions = read_questions()
     print("questions:", len(questions))
 
+    # Open the collection first, so a missing server or collection stops before the model loads.
+    collection = open_chroma_collection(collection_name)
+
     # Turn every question into a vector with BGE-M3 (the same model that made the chunk vectors).
     model = load_model()
     vectors = model.encode([q["question"] for q in questions], batch_size=32, normalize_embeddings=True)
 
     # Ask Chroma for the closest chunks, one question at a time, so each question gets its own
     # company filter. Chroma only compares the question with chunks of that company.
-    client = chromadb.HttpClient(host=CHROMA_HOST, port=CHROMA_PORT)
-    collection = client.get_collection(collection_name, embedding_function=None)
     results = []
     for i, item in enumerate(questions):
         company = CHUNK_COMPANY.get(item["company"], item["company"])   # the name as the chunks have it
@@ -74,10 +103,14 @@ def retrieve_chroma_top5(collection_name):
                                         where={"company": company},      # only this company's chunks
                                         include=["documents", "metadatas", "distances"]))
 
+    short = 0                        # questions whose company has fewer than TOP_K chunks
     for i, item in enumerate(questions):
         result = results[i]          # holds only this question, so its lists are at [0]
         item["retrieved"] = []
-        for rank in range(TOP_K):
+        found_count = len(result["ids"][0])
+        if found_count < TOP_K:
+            short += 1
+        for rank in range(found_count):
             meta = result["metadatas"][0][rank]
             found = {
                 "rank": rank + 1,
@@ -93,6 +126,8 @@ def retrieve_chroma_top5(collection_name):
             found["text"] = result["documents"][0][rank]
             item["retrieved"].append(found)
 
+    if short:
+        print("questions with fewer than", TOP_K, "chunks found:", short)
     out_file.parent.mkdir(parents=True, exist_ok=True)
     out_file.write_text(json.dumps({"collection": name, "top_k": TOP_K, "questions": questions},
                                    indent=1, ensure_ascii=False) + "\n", encoding="utf-8")

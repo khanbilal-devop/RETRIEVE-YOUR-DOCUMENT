@@ -33,6 +33,8 @@ src/retrieval/
 tests/retrieval/
   test_chroma_retrieval.py    the plain and with-path entry points, the collection check, where files are saved
   test_enriched_retrieval.py  the RRF merge, what is saved per chunk, the reranker's file names
+  test_retrieval_runs.py      full runs of every step with in-memory Chroma and Qdrant and stand-in models,
+                              plus every way a run can stop (questions file, server, collection, top-50 file, scores)
 output/retrieval/
   md/  docx/  pymupdf/  docling/      each: plain_chunks_top5.json, chunks_with_path_top5.json,
                                       enriched_chunks_top50.json, enriched_chunks_reranked_top5.json
@@ -126,11 +128,19 @@ Every file has this shape:
 
 ## 5. Checks and errors
 
-- The plain and with-path modules accept only their own collections. A wrong name, such as
-  `chunks_with_path_docx` given to `plain`, stops before any search, and the message lists the
-  allowed names.
-- The reranker stops if a score is not a number, and keeps its partial file, so a re-run continues.
-- A server that is not running ends the run with the store library's connection error.
+Every stop prints `error: ...` with what is wrong and how to fix it; none ends in a raw traceback.
+
+- **Collection name:** every module accepts only its own chunk type's collections. A wrong name,
+  such as `chunks_with_path_docx` given to `plain`, stops before any search and lists the allowed names.
+- **Question file:** a missing file, a row without 4 columns, supporting facts that are not JSON,
+  or a file with no questions stops the run, naming the file and the line.
+- **Server and collection:** a server that is not running, or a collection that is not there, stops
+  the run with the command to start or build it. This is checked before the models load.
+- **Fewer chunks than asked:** if a company has fewer than 5 chunks, the question gets what there
+  is, and the run prints how many questions were short.
+- **Reranker input:** a missing top-50 file says to run `retrieve_top50` first; a file that is not
+  JSON, has no questions, or has a question with no chunks is named with its fault.
+- **Reranker scores:** a score that is not a number stops the run; work saved in the partial file is kept.
 
 **Re-running.** The reranker continues where it stopped. The other three modules search everything
 again and **overwrite** their file in `output/retrieval/`. Those files are the inputs of the
@@ -161,7 +171,18 @@ Two experiments check the retrieval itself, both judged by an LLM that no person
 
 ## 8. Tests
 
-`pytest tests/retrieval` needs no server and no model. It checks the RRF merge, what is saved for
-each chunk, the reranker's file names, which collections each entry point accepts, and that every
-run is saved in its source folder. The searches themselves need a running server and are not covered
-by the tests; the committed output files are the record of what they returned.
+`pytest tests/retrieval` (51 tests) needs no server and no model. Chroma and Qdrant are swapped for
+their in-memory versions with a few made-up chunks, BGE-M3 for a stand-in that gives each question a
+chosen vector, BM25 for a word counter, and the reranker for a stand-in score. They cover:
+
+- reading the questions (ids, repeats, the file's BOM) and each broken question file;
+- the Chroma search: the 5 closest chunks, only the question's company, the company name fix, a
+  company with fewer than 5 chunks, a missing collection or server;
+- the enriched search: the RRF merge of the three searches, `found_in`, the company filter, the
+  source folder, a missing collection or server;
+- the reranker: the best 5 by score, `rrf_position`, question order, resuming from the partial file,
+  a score that is not a number, and each broken top-50 file; `score_pairs` keeps the text order
+  across sorted batches;
+- which collections each module accepts, and that every run is saved in its source folder.
+
+Not tested: `load_reranker()` and `load_model()`, which load the real models.

@@ -17,7 +17,7 @@ from qdrant_client.models import FieldCondition, Filter, MatchValue, PayloadSche
 
 from src.embedding.embed_chunks import load_model
 from src.indexing.load_qdrant import COLLECTION, QDRANT_URL, load_bm25_model
-from src.retrieval.common import CHUNK_COMPANY, read_questions, retrieval_file
+from src.retrieval.common import CHUNK_COMPANY, pick_collection, read_questions, retrieval_file
 
 TOP_K = 50           # how many chunks to keep for each question
 LIST_SIZE = 100      # how many chunks each search keeps before the merge
@@ -70,18 +70,32 @@ def make_found(rank, chunk_id, points, payload, found_in):
     return found
 
 
+def open_qdrant_collection(collection):
+    """Connect to the Qdrant server and check the collection is there, or stop with a message that says why."""
+    client = QdrantClient(url=QDRANT_URL)
+    try:
+        exists = client.collection_exists(collection)
+    except Exception as error:
+        raise SystemExit(f"error: cannot reach Qdrant at {QDRANT_URL} ({error}). Start it: docker start qdrant")
+    if not exists:
+        raise SystemExit(f"error: Qdrant has no collection {collection}. Build it: python -m src.indexing.runner --store qdrant")
+    return client
+
+
 def main(collection=COLLECTION):
     name = collection                 # name of this run
     out_file = retrieval_file(collection, "top50")
     questions = read_questions()
     print("collection:", collection, "| questions:", len(questions))
 
+    # Check the server and the collection first, so a problem stops before the models load.
+    client = open_qdrant_collection(collection)
+
     # Question vectors for the two normal indexes.
     model = load_model()
     vectors = model.encode([q["question"] for q in questions], batch_size=32, normalize_embeddings=True)
 
     bm25 = load_bm25_model()
-    client = QdrantClient(url=QDRANT_URL)
     # A small lookup list on "company" so the company filter is fast (safe to run again).
     client.create_payload_index(collection, field_name="company", field_schema=PayloadSchemaType.KEYWORD)
 
@@ -108,5 +122,6 @@ def main(collection=COLLECTION):
     print("saved", len(questions), "questions to", out_file)
 
 
+# True only when the file is started directly (python -m ...), not when another file imports it.
 if __name__ == "__main__":
-    main(sys.argv[1] if len(sys.argv) > 1 else COLLECTION)
+    main(pick_collection(sys.argv, COLLECTION))

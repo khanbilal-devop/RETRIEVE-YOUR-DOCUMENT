@@ -21,7 +21,7 @@ from tqdm import tqdm
 
 from src.config.config import load_config, path_setting
 from src.config.constants import MODELS_DIR
-from src.retrieval.common import retrieval_file
+from src.retrieval.common import pick_collection, retrieval_file
 
 RERANKER_NAME = "BAAI/bge-reranker-v2-m3"
 COLLECTION = "enriched_chunks"   # the Markdown collection, unless another is named on the command line
@@ -78,10 +78,26 @@ def score_pairs(tokenizer, model, device, question, texts):
     return scores
 
 
+def read_top50(in_file):
+    """The questions and their 50 chunks, or stop with a message that names the file and the fault."""
+    if not in_file.is_file():
+        raise SystemExit(f"error: {in_file} not found. Run python -m src.retrieval.enriched.retrieve_top50 first.")
+    try:
+        data = json.loads(in_file.read_text(encoding="utf-8"))
+    except json.JSONDecodeError as error:
+        raise SystemExit(f"error: {in_file} is not valid JSON ({error})")
+    questions = data.get("questions") if isinstance(data, dict) else None
+    if not questions:
+        raise SystemExit(f"error: {in_file} has no questions")
+    for item in questions:
+        if not item.get("retrieved"):
+            raise SystemExit(f"error: {in_file}: question {item.get('id')} has no retrieved chunks")
+    return questions
+
+
 def main(collection=COLLECTION):
     in_file, name, out_file, partial_file = file_names(collection)
-    data = json.loads(in_file.read_text(encoding="utf-8"))
-    questions = data["questions"]
+    questions = read_top50(in_file)
     print("reading", in_file)
 
     # Continue from an earlier run if there is a partial file.
@@ -125,5 +141,6 @@ def main(collection=COLLECTION):
     print("saved", len(questions), "questions to", out_file)
 
 
+# True only when the file is started directly (python -m ...), not when another file imports it.
 if __name__ == "__main__":
-    main(sys.argv[1] if len(sys.argv) > 1 else COLLECTION)
+    main(pick_collection(sys.argv, COLLECTION))
