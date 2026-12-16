@@ -134,7 +134,7 @@ judge labels), so you can read and analyse them without running any layer.
 Everything is run from the repo root with `python -m`. Paths come from `default.yaml`.
 
 ```bash
-pytest                                         # 820 tests (two marked as known failures), about 30 seconds
+pytest                                         # 854 tests (two marked as known failures), about a minute
 
 # layers 1 to 3 (laptop)
 python -m src.ingestion.runner
@@ -296,10 +296,10 @@ three are small. Scripts, prompts and a size-versus-quality chart are in `experi
 
 ## Known gaps and ideas
 
-- `experiments/answering/judge_answers/score_seven_models.py` scores all 7 models on all 1,071 questions from the labels of rounds 1 to 6 (output: `seven_models_output.txt`, `seven_models.json`). `score_answers.py`, `extra_analysis.py` and `winners_by_category.py` cover rounds 1 to 5 (the first four models only), and the last two contain an absolute path to the author's machine in `JUDGE` and `ANSWERS`; change it before running.
+- `experiments/answering/judge_answers/score_seven_models.py` scores all 7 models on all 1,071 questions from the labels of rounds 1 to 6 (output: `seven_models_output.txt`, `seven_models.json`). `score_answers.py`, `extra_analysis.py` and `winners_by_category.py` cover rounds 1 to 5 (the first four models only). All of them find their files from where they are, and `tests/experiments/` re-runs them and checks the output matches the committed files.
 - `src/parsing/md/md_runner.py` and `src/chunking/runner.py` have a `SAMPLE_FILES` switch for trials. It is `None`, which means "everything"; leave it that way.
 - HTML and PPTX documents of the benchmark are not parsed. Adding them means a parser, chunking rules, enrichment, embedding and a rerun of the grid.
 - Not built from the original proposal: a classify/reasoning layer that searches step by step, and an app that wraps the layers.
 - A human check of a sample of the judge's labels is still missing.
 - Ideas the results point to: use Qwen3-8B or Qwen3-30B-A3B as the default answering model (a 32B in FP8 if needed); skip enrichment unless a 24-32B model is used (it gains about +0.3 to +1.0 there and nothing with the 8B); try a different parser or clean-up for PDF layout noise; look at the Comparative and Temporal questions, which every model finds hardest; tune the hybrid search weights.
-- `experiments/answering/{plain chunk,plain chunk with section,enriched chunk}/` hold the first answer runs, kept as they were; `output/answers/` is the complete, final matrix.
+- `experiments/answering/first_runs/` holds the first answer runs, kept as they were; `output/answers/` is the complete, final matrix.

@@ -25,8 +25,7 @@ layer's output comparable across sources, chunk types and models.
 ## Folder map (layers reviewed so far)
 
 Each layer below has been reviewed and refactored. Layers 1 to 6 have one runner each; retrieval has
-one module per chunk type; answering is one GPU script. The map grows as `experiments/` is reviewed;
-until then, see README.md for it.
+one module per chunk type; answering is one GPU script; evaluation is a set of scoring scripts in `experiments/`.
 
 | # | Layer | Code | Tests | Run (from the repo root) | Output |
 |---|---|---|---|---|---|
@@ -39,6 +38,7 @@ until then, see README.md for it.
 | 6 | Indexing | `src/indexing/` (`load_chroma.py`, `load_qdrant.py`) | `tests/indexing/` | start Chroma and Qdrant, then `python -m src.indexing.runner [--store chroma\|qdrant] [--source]` | 12 collections in `output/indexes/chroma_db/` and `output/indexes/qdrant_storage/` (git-ignored, rebuilt from the vectors) |
 | 7 | Retrieval | `src/retrieval/`: `plain/`, `with_path/` (Chroma), `enriched/` (Qdrant: `retrieve_top50.py`, then `rerank_top5.py`), `common.py` (questions, company fix, Chroma search, `retrieval_file`) | `tests/retrieval/` | start the store, then `python -m src.retrieval.<plain\|with_path>.retrieve_top5 [collection]` or `python -m src.retrieval.enriched.retrieve_top50` then `.rerank_top5` | `output/retrieval/<md\|docx\|pymupdf\|docling>/`: `plain_chunks_top5.json`, `chunks_with_path_top5.json`, `enriched_chunks_top50.json`, `enriched_chunks_reranked_top5.json` |
 | 8 | Answering | `src/answering/`: `run_answer.py`, `cluster/slurm/answer.sbatch` | `tests/answering/` | GPU only: upload `run_answer.py` and a retrieval file, then `sbatch --export=ALL,MODEL_PATH=<model>,INPUT_FILE=<file> answer.sbatch` on the Slurm cluster | `output/answers/<md\|docx\|pdf_pymupdf\|pdf_docling>/<model>/<collection>_answers.json` (the 84 published sets; do not overwrite) |
+| 9 | Evaluation | `experiments/`: `enrichment/`, `retrieval/`, `answering/` (judge in `answering/judge_answers/`, old runs in `answering/first_runs/`) | `tests/experiments/` | `python experiments/<...>/<script>.py` (list in `experiments/README.md`); judging itself is done by hand with an LLM | the `*.json` scores next to each script (committed; the tests re-run them on a copy and check they match) |
 
 Each of these layers explains its process and its files in its own `docs/` folder:
 `src/ingestion/docs/ingestion.md`, `src/parsing/docs/parsing.md`, `src/chunking/docs/chunking.md`
@@ -69,7 +69,7 @@ Every source is handled the same way in every layer: `md`, `docx`, `pdf/pymupdf`
    and `src/enrichment/docs/rules_for_enrichment.md`. If a rule changes, change the document first, then the code and tests.
 2. **Code style.** Simple, plain Python with a short comment on each step. Small functions, clear names,
    no clever one-liners. Copy the style of the nearby files.
-3. **Tests.** `pytest` must stay green (820 tests (two marked as known failures), about 30 seconds, run from the repo root). Add a
+3. **Tests.** `pytest` must stay green (854 tests (two marked as known failures), about a minute, run from the repo root). Add a
    test for new behaviour. Put tests in `tests/<layer>/`; `pytest.ini` already points at `tests/`.
 4. **Run from the repo root** with `python -m <module>`, for example `python -m src.chunking.runner`. Use the project's `.venv` (Python 3.12).
 5. **Keep runs safe to repeat.** Runners skip or continue finished work. Do not change that, and do not overwrite finished results without being asked.
@@ -91,5 +91,5 @@ Every source is handled the same way in every layer: `md`, `docx`, `pdf/pymupdf`
 |---|---|
 | How do I run layer N? | the "Run it" section of README.md |
 | What does a chunk or an answer record look like? | the "Data formats" section of README.md |
-| Why did we pick this design? | `experiments/` (each folder has a README) and `experiments/answering/judge_answers/step_by_step.md` |
+| Why did we pick this design? | `experiments/README.md` (an index; each experiment folder has its own README) and `experiments/answering/judge_answers/step_by_step.md` |
 | What is not built yet? | the "Known gaps and ideas" section of README.md |
