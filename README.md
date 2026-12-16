@@ -23,6 +23,93 @@ and scored, so we can say which choice changes the answers and by how much:
 3. A newer model generation beats a bigger model: Qwen3-8B scores 8.2 points above Qwen2.5-7B, but Qwen3-32B scores the same as Qwen3-8B. The four Qwen3 models tie at about 78.
 4. The document format matters little (spread 3.6 points); the chunk type matters most (26.0), then the model (8.3).
 
+## Run it on the existing data (three ways)
+
+Every layer's results are committed, so nothing has to be run again: these commands only read them.
+There are three ways to run it, all from the repository folder:
+
+| Way | What you get | Needs |
+|---|---|---|
+| [1. The published results](#1-the-published-results) | the results website, with the committed judge labels | Docker, or Python 3.9 or newer; no key |
+| [2. A fresh judge run with Claude](#2-and-3-a-fresh-judge-run) | the answers judged again by a Claude model you pick, next to the published judge | an Anthropic API key in `.env`; costs API money |
+| [3. A fresh judge run with Ollama](#2-and-3-a-fresh-judge-run) | the same, with a model running on your own machine | Ollama, with the model pulled |
+
+On a new machine, get the code first. For the Docker commands, Docker must be installed and running
+(on a Mac or Windows, open Docker Desktop first):
+
+```bash
+git clone https://github.com/khanbilal-devop/RETRIEVE-YOUR-DOCUMENT.git
+cd RETRIEVE-YOUR-DOCUMENT
+```
+
+### 1. The published results
+
+```bash
+docker compose up --build              # then open http://localhost:8000
+python3 -m src.app                     # the same without Docker (on Windows: python -m src.app)
+```
+
+No settings and no key are needed. Without Docker nothing has to be installed either, as the site
+uses only Python's standard library; if port 8000 is taken, add `--port 8001`. The site has six
+pages: an overview (which choice moves the score most, the main findings), chunk types (how often
+each chunk type's top 5 held every fact, and what the answers scored for complete, partial and
+missing retrieval), beyond retrieval (where the model still matters when every fact was retrieved,
+with worked examples), models, the judge (its checks and any fresh runs), and the method.
+
+The models behind these results:
+
+- **The answers:** 7 open models, Qwen3-32B, Qwen3-32B-FP8, Qwen3-30B-A3B, Qwen3-8B,
+  Mistral-Small-3.2-24B-Instruct-2506, Qwen2.5-32B-Instruct and Qwen2.5-7B-Instruct, run with vLLM
+  on a GPU cluster (layer 8). Each answered all 1,071 questions from each of the 12 retrieval runs
+  (4 formats x 3 chunk types): 84 answer sets.
+- **The labels** (correct, partly, wrong, no answer): **Claude Sonnet** as the judge, run by hand
+  through Claude Code, one agent per batch of about 20 questions, with the rules in
+  [judge_prompt.md](experiments/answering/judge_answers/judge_prompt.md), in six rounds (details in
+  [experiments/answering/judge_answers/](experiments/answering/judge_answers/README.md)). It was not
+  told which model wrote which answer. No person has checked the judge.
+- **Before that:** the chunks were enriched by Qwen2.5-32B-Instruct and embedded with BGE-M3, and
+  the enriched chunks were reranked with bge-reranker-v2-m3.
+
+### 2 and 3. A fresh judge run
+
+A fresh run judges the committed answers again with a judge model you pick, on a fixed sample of
+questions (100 unless you say otherwise), then starts the same site: the run is on the Judge page,
+next to the published judge on the same questions. Its settings go in `.env`, a settings file that
+git and Docker leave out, so your key stays on your machine. Make it from the template:
+
+```bash
+cp .env.example .env                   # then open .env and fill in the lines for your judge
+```
+
+| Line in `.env` | 2. Claude judge | 3. Ollama judge |
+|---|---|---|
+| `JUDGE_MODEL` | `claude-sonnet-5-5` (or `claude-opus-5-5`, `claude-haiku-5-5`) | `ollama:<model>`, for example `ollama:qwen3:8b` |
+| `ANTHROPIC_API_KEY` | your API key ([create one](https://platform.claude.com/keys/api-keys)) | leave empty |
+| `OLLAMA_HOST` | leave empty | leave empty for Ollama on this machine; for Ollama on another machine, its address, e.g. `http://192.168.1.20:11434` |
+| `JUDGE_QUESTIONS` | how many questions: a number, or `all` (1,071); empty means 100 | the same |
+
+Then run it:
+
+```bash
+docker compose run --build --rm --service-ports app --fresh-judge      # then open http://localhost:8000
+python3 -m src.app --fresh-judge                                       # the same without Docker
+```
+
+- **Claude without Docker** also needs the `anthropic` package: `pip install -r requirements-app.txt`.
+  Instead of a key in `.env`, you can sign in once with `ant auth login` (Docker cannot see that
+  sign-in). A Claude run costs API money: try `--questions 5` first.
+- **Ollama:** start it and pull the model first, for example `ollama pull qwen3:8b`. With Docker on
+  Linux, start Ollama with `OLLAMA_HOST=0.0.0.0 ollama serve` so the container can reach it (that is
+  Ollama's own setting, given in the shell that starts Ollama, not the line in `.env`).
+- A model or a number on the command line wins over `.env`, for example
+  `--fresh-judge claude-haiku-5-5 --questions 20`. `python3 -m src.app --list-judges` lists the
+  judge models, and `--no-serve` judges without starting the site.
+- The run is saved in `output/judge_runs/<judge>/`: `labels.json` after every question, then
+  `scores.json`. A stopped run carries on where it stopped when you run the same command again.
+
+Details: [src/app/docs/app.md](src/app/docs/app.md). Running the layers themselves again is in
+[Run it](#run-it); [Setup](#setup) is only needed for that.
+
 ## Where we are
 
 | # | Layer | Folder | What it does | Output | Status |
@@ -70,50 +157,12 @@ Key design choices:
   - `enriched`: path + text + summary + questions + keywords + related words. In Qdrant it has a text vector, a summary+questions vector and a BM25 keyword index; the three searches are merged with reciprocal rank fusion (RRF) into a top 50, and the `BAAI/bge-reranker-v2-m3` cross-encoder picks the best 5.
 - **Answer prompt.** The model may use only the 5 passages, must cite them as `(Sources: [1], [3])`, and must reply with exactly `I could not find the answer in the provided documents.` if the passages do not hold the answer. Answers are capped at 600 new tokens (`MAX_NEW_TOKENS`).
 
-## See the results (one command)
-
-Every layer's results are committed, so nothing has to be run again. One command starts a small
-local website with the results, in six pages: an overview (which choice moves the score most, the main
-findings), chunk types (how often each chunk type's top 5 held every fact, and what the answers scored
-for complete, partial and missing retrieval), beyond retrieval (where the model still matters when
-every fact was retrieved, with worked examples), models, the judge (its checks and any fresh runs),
-and the method.
-
-On a new machine, clone the repo and start the site from its folder. Docker must be installed and
-running (on a Mac or Windows, open Docker Desktop first):
-
-```bash
-git clone https://github.com/khanbilal-devop/RETRIEVE-YOUR-DOCUMENT.git
-cd RETRIEVE-YOUR-DOCUMENT
-docker compose up --build                      # then open http://localhost:8000
-```
-
-Without Docker, from the same folder: `python -m src.app` (on a Mac or Linux usually
-`python3 -m src.app`), same site, same address; if port 8000 is taken, add `--port 8001`. Any Python
-3.9 or newer works and nothing has to be installed, as the site uses only Python's standard library.
-Every file it reads is committed, so the clone is all it needs (the list is in
-[src/app/docs/app.md](src/app/docs/app.md)). The Setup section below is only for running the layers again.
-
-The same command can first judge the committed answers again with a judge model you pick, on a
-fixed sample of questions, and show that run next to the published judge (on the Judge page):
-
-```bash
-docker compose run --rm --service-ports app --fresh-judge claude-sonnet-5-5 --questions 100
-python -m src.app --fresh-judge ollama:qwen3:8b --questions 50        # without Docker, a local Ollama model
-python -m src.app --list-judges                                     # the judge models you can pick
-```
-
-A Claude judge needs `ANTHROPIC_API_KEY` (or, without Docker, `ant auth login`) and costs API money;
-without Docker it also needs `pip install -r requirements-app.txt`. An Ollama judge needs Ollama
-running with that model pulled. A fresh run is saved in `output/judge_runs/<judge>/` after every
-question, so a stopped run carries on where it stopped.
-Details: [src/app/docs/app.md](src/app/docs/app.md).
-
 ## Folders
 
 ```
 README.md  default.yaml  requirements.txt  pytest.ini
 Dockerfile  docker-compose.yml  .dockerignore  requirements-app.txt   the one-command results site
+.env.example       the settings of a fresh judge run (copy it to .env, which git and Docker leave out)
 src/               all the code, one folder per layer (src/<layer>/)
   config/          shared settings code; every path comes from default.yaml (keys named in src/config/constants.py)
   ingestion/       layer 1   ingest.py, runner.py, docs/ingestion.md
@@ -126,7 +175,7 @@ src/               all the code, one folder per layer (src/<layer>/)
                              common.py (the questions and the Chroma search shared by plain and with_path), docs/retrieval.md
   answering/       layer 8   run_answer.py (GPU, vLLM), cluster/slurm/answer.sbatch, docs/answering.md
   app/             the results site: published.py (reads the results), gaps.py (paired differences),
-                   judge.py (fresh judge run), layout.py and charts.py (page frame, SVG charts), pages/ (one module per page), server.py, docs/app.md
+                   judge.py (fresh judge run), settings.py (reads .env), layout.py and charts.py (page frame, SVG charts), pages/ (one module per page), server.py, docs/app.md
 tests/             one test folder per layer (tests/<layer>/), listed in pytest.ini
 libraries/         embedding_models/: BGE-M3, the reranker and BM25, downloaded on first use (git-ignored)
 input/             the RAG-Multi-Corpus clone: datasets/ (the documents and the question file), bechmark/ (git-ignored, see Setup)
@@ -153,8 +202,8 @@ presentation/      the 10-slide deck (retrieve_your_document.pptx; the folder is
 
 ## Setup
 
-To only see the results, skip this section: [See the results](#see-the-results-one-command) needs
-nothing but the clone. This setup is for running the layers again.
+To see the results or judge them again, skip this section: [the three ways to run it](#run-it-on-the-existing-data-three-ways)
+need nothing but the clone (and `.env` for a fresh judge run). This setup is for running the layers again.
 
 You need Python 3.12 and (for the laptop steps) Docker. Embedding and reranking are faster on a GPU
 but run on a laptop. Enrichment and answering need a big GPU and were run on a Slurm cluster.
@@ -180,7 +229,7 @@ judge labels), so you can read and analyse them without running any layer.
 Everything is run from the repo root with `python -m`. Paths come from `default.yaml`.
 
 ```bash
-pytest                                         # 949 tests (two marked as known failures), about a minute
+pytest                                         # 991 tests (two marked as known failures), about a minute
 
 # layers 1 to 3 (laptop)
 python -m src.ingestion.runner
@@ -336,7 +385,7 @@ three are small. Scripts, prompts and a size-versus-quality chart are in `experi
 - **Code style.** Simple, plain Python with comments that say what each step does; small functions; no clever one-liners. Match the style of the nearby files.
 - **Tests.** Each layer has its tests in `tests/<layer>/`. `pytest` must stay green (`pytest.ini` points at `tests/`). New behaviour gets a test.
 - **Safe to rerun.** Runners, enrichment, retrieval reranking and answering are written so that a second run continues or skips finished work.
-- **Do not commit** `input/` (the dataset, a separate clone), `.venv/`, `libraries/`, `output/indexes/` (all git-ignored), or any credentials. The results (data, vectors, labels) are committed on purpose, so the experiments can be checked.
+- **Do not commit** `input/` (the dataset, a separate clone), `.venv/`, `libraries/`, `output/indexes/`, `.env` (all git-ignored), or any credentials. The results (data, vectors, labels) are committed on purpose, so the experiments can be checked.
 - **Hard-coded cluster paths.** `src/enrichment/cluster/slurm`, `src/answering/cluster/slurm` and the two cluster scripts use paths of the Northeastern Explorer cluster (`~/answering`, `~/enrichment`, `/scratch`). Change them for your own cluster.
 - **Commit messages** describe what was added and why, in one sentence.
 

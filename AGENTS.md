@@ -1,7 +1,8 @@
 # Notes for AI coding assistants
 
 Read [README.md](README.md) first. It describes the whole project: the 9 layers, setup, run commands,
-data formats and results. This file is only the short list of rules to follow when you change things.
+data formats and results. This file is the short list of rules to follow when you change things,
+and the steps to follow when someone asks you to run the project for them.
 
 ## What this project is
 
@@ -9,6 +10,37 @@ A RAG system over the RAG-Multi-Corpus benchmark (5 fictional companies, 1,071 q
 controlled experiment: 4 document sources x 3 chunk types x 7 answering models = 84 answer sets, each
 scored by an LLM judge. The point is to measure which choice changes the answers, so keep every
 layer's output comparable across sources, chunk types and models.
+
+## Running it for someone
+
+Every result is committed, so showing them needs no build, no model and no key. From the repository
+folder, in this order; stop at the first step that fails and tell the user what its message says.
+
+1. **Tools.** Docker running (`docker info`) or Python 3.9 or newer (`python3 --version`); either is enough.
+2. **The published results** (no key, no cost): `docker compose up --build`, or `python3 -m src.app`
+   without Docker; then http://localhost:8000. It keeps running until stopped; if port 8000 is taken,
+   use `python3 -m src.app --port 8001`.
+3. **A fresh judge run**, only when the user asks for one. Ask which judge
+   (`python3 -m src.app --list-judges`) and how many questions (100 by default; `all` is 1,071).
+   - **The settings file.** If there is no `.env` yet, `cp .env.example .env` and fill in
+     `JUDGE_MODEL` (and `JUDGE_QUESTIONS`): it holds no key yet. If `.env` already exists, do not
+     open it, as it may hold a key: give the model and the number on the command line instead
+     (`--fresh-judge <model> --questions <N>`), which win over `.env`.
+   - **Claude judge: the key.** Ask the user to open `.env` in their editor and fill in
+     `ANTHROPIC_API_KEY=` themselves. Never ask for the key in the chat, never show `.env` (no `cat`;
+     `grep -c '^ANTHROPIC_API_KEY=.' .env` says 1 when it is filled in, without the value), never
+     commit it, and never put a key in `.env.example` or any other file. Without Docker, run
+     `pip install -r requirements-app.txt` first; the user may run `ant auth login` instead of a key.
+     It costs API money: say so, and start with `--questions 5`.
+   - **Ollama judge.** `ollama list` shows the pulled models; ask before `ollama pull <model>` (it can
+     be several GB). Leave `OLLAMA_HOST` empty for Ollama on the same machine. With Docker on Linux,
+     Ollama must be started with `OLLAMA_HOST=0.0.0.0 ollama serve`.
+   - **Run it:** `docker compose run --build --rm --service-ports app --fresh-judge`, or
+     `python3 -m src.app --fresh-judge` without Docker (`--no-serve` judges without starting the site).
+4. **Check it.** The run prints one line per question (without Docker, first the names of the
+   settings it took from `.env`, never their values), then `Scores written to
+   output/judge_runs/<judge>/scores.json`; the run is on the site's `/judge` page. A stopped run carries on when the same command runs again. Do not commit `output/judge_runs/`
+   unless the user asks.
 
 ## Layout in one glance
 
@@ -38,7 +70,7 @@ one module per chunk type; answering is one GPU script; evaluation is a set of s
 | 6 | Indexing | `src/indexing/` (`load_chroma.py`, `load_qdrant.py`) | `tests/indexing/` | start Chroma and Qdrant, then `python -m src.indexing.runner [--store chroma\|qdrant] [--source]` | 12 collections in `output/indexes/chroma_db/` and `output/indexes/qdrant_storage/` (git-ignored, rebuilt from the vectors) |
 | 7 | Retrieval | `src/retrieval/`: `plain/`, `with_path/` (Chroma), `enriched/` (Qdrant: `retrieve_top50.py`, then `rerank_top5.py`), `common.py` (questions, company fix, Chroma search, `retrieval_file`) | `tests/retrieval/` | start the store, then `python -m src.retrieval.<plain\|with_path>.retrieve_top5 [collection]` or `python -m src.retrieval.enriched.retrieve_top50` then `.rerank_top5` | `output/retrieval/<md\|docx\|pymupdf\|docling>/`: `plain_chunks_top5.json`, `chunks_with_path_top5.json`, `enriched_chunks_top50.json`, `enriched_chunks_reranked_top5.json` |
 | 8 | Answering | `src/answering/`: `run_answer.py`, `cluster/slurm/answer.sbatch` | `tests/answering/` | GPU only: upload `run_answer.py` and a retrieval file, then `sbatch --export=ALL,MODEL_PATH=<model>,INPUT_FILE=<file> answer.sbatch` on the Slurm cluster | `output/answers/<md\|docx\|pdf_pymupdf\|pdf_docling>/<model>/<collection>_answers.json` (the 84 published sets; do not overwrite) |
-| - | Results site | `src/app/`: `published.py` (reads the committed results, among them `experiments/answering/retrieval_vs_answer/results.json`), `gaps.py` (paired differences), `judge.py` (fresh judge run), `layout.py`, `charts.py` (SVG), `pages/` (one module per page), `server.py`; `Dockerfile`, `docker-compose.yml` | `tests/app/` | `docker compose up --build` or `python -m src.app [--fresh-judge <model>] [--questions N\|all]` | http://localhost:8000 (6 pages); fresh runs in `output/judge_runs/<judge>/` |
+| - | Results site | `src/app/`: `published.py` (reads the committed results, among them `experiments/answering/retrieval_vs_answer/results.json`), `gaps.py` (paired differences), `judge.py` (fresh judge run), `settings.py` (reads `.env`), `layout.py`, `charts.py` (SVG), `pages/` (one module per page), `server.py`; `Dockerfile`, `docker-compose.yml`, `.env.example` | `tests/app/` | `docker compose up --build` or `python -m src.app [--fresh-judge [<model>]] [--questions N\|all]` (judge settings in `.env`) | http://localhost:8000 (6 pages); fresh runs in `output/judge_runs/<judge>/` |
 | 9 | Evaluation | `experiments/`: `enrichment/`, `retrieval/`, `answering/` (judge in `answering/judge_answers/`, answers by retrieval verdict in `answering/retrieval_vs_answer/`) | `tests/experiments/` | `python experiments/<...>/<script>.py` (list in `experiments/README.md`); judging itself is done by hand with an LLM | the `*.json` scores next to each script (committed; the tests re-run them on a copy and check they match) |
 
 Each of these layers explains its process and its files in its own `docs/` folder:
@@ -71,7 +103,7 @@ Every source is handled the same way in every layer: `md`, `docx`, `pdf/pymupdf`
    and `src/enrichment/docs/rules_for_enrichment.md`. If a rule changes, change the document first, then the code and tests.
 2. **Code style.** Simple, plain Python with a short comment on each step. Small functions, clear names,
    no clever one-liners. Copy the style of the nearby files.
-3. **Tests.** `pytest` must stay green (949 tests (two marked as known failures), about a minute, run from the repo root). Add a
+3. **Tests.** `pytest` must stay green (991 tests (two marked as known failures), about a minute, run from the repo root). Add a
    test for new behaviour. Put tests in `tests/<layer>/`; `pytest.ini` already points at `tests/`.
 4. **Run from the repo root** with `python -m <module>`, for example `python -m src.chunking.runner`. Use the project's `.venv` (Python 3.12).
 5. **Keep runs safe to repeat.** Runners skip or continue finished work. Do not change that, and do not overwrite finished results without being asked.
@@ -79,7 +111,7 @@ Every source is handled the same way in every layer: `md`, `docx`, `pdf/pymupdf`
    judge's `round*/labels_*.json` are the evidence behind the README tables. If you add a new run, add
    it next to the old ones and say what changed.
 7. **Do not commit** `.venv/`, `libraries/`, `output/indexes/`, `input/`,
-   `node_modules/`, or any key or credential.
+   `node_modules/`, `.env`, or any key or credential.
 8. **GPU steps run on a Slurm cluster** (enrichment and answering, with vLLM). You cannot run them locally.
    The cluster files use that cluster's own paths: enrichment's in `src/enrichment/cluster/`,
    answering's in `src/answering/cluster/slurm/` with `src/answering/run_answer.py`.
@@ -91,6 +123,7 @@ Every source is handled the same way in every layer: `md`, `docx`, `pdf/pymupdf`
 
 | Question | Look at |
 |---|---|
+| How do I show the results, or judge them again? | "Running it for someone" above, and the first section of README.md |
 | How do I run layer N? | the "Run it" section of README.md |
 | What does a chunk or an answer record look like? | the "Data formats" section of README.md |
 | Why did we pick this design? | `experiments/README.md` (an index; each experiment folder has its own README) and `experiments/answering/judge_answers/step_by_step.md` |

@@ -9,16 +9,45 @@ committed, so the site only reads files; nothing is run again unless you ask for
 |---|---|
 | The site, with Docker | `docker compose up --build`, then open http://localhost:8000 |
 | The site, without Docker | `python -m src.app` (any Python 3.9 or newer; nothing to install) |
-| A fresh judge run, then the site | `docker compose run --rm --service-ports app --fresh-judge claude-sonnet-5-5 --questions 100` or `python -m src.app --fresh-judge <model> --questions <N or all>` |
+| A fresh judge run, then the site | `cp .env.example .env` and fill it in ([the settings file](#the-settings-file-env)), then `docker compose run --build --rm --service-ports app --fresh-judge` or `python -m src.app --fresh-judge` |
 | The judge models you can pick | `python -m src.app --list-judges` |
 
-Options: `--fresh-judge MODEL`, `--questions N|all` (default 100), `--host` (default 127.0.0.1;
-Docker uses 0.0.0.0), `--port` (default 8000), `--no-serve` (judge only), `--list-judges`.
+Options: `--fresh-judge [MODEL]` (without a model: `JUDGE_MODEL` from `.env`), `--questions N|all`
+(default: `JUDGE_QUESTIONS` from `.env`, else 100), `--host` (default 127.0.0.1; Docker uses 0.0.0.0),
+`--port` (default 8000), `--no-serve` (judge only), `--list-judges`. A run without `--fresh-judge`
+never judges, even when `.env` names a judge.
 
 Docker installs only `requirements-app.txt` (the `anthropic` package); the site itself uses Python's
 standard library. Without Docker, a Claude judge needs that package too: `pip install -r requirements-app.txt`.
 `.dockerignore` lets in only the code of `src/app/` and the result files the site reads, so the image
 is small (about 400 MB, most of it Python).
+
+## The settings file (`.env`)
+
+A fresh judge run reads four settings from `.env` at the top of the repository. It is git-ignored and
+left out of the Docker image (`.dockerignore` lets in only named files), so a key written in it stays
+on the machine. `.env.example` is the committed template, with every line empty; `settings.py` reads
+the file when the command starts.
+
+| Setting | What it is | Empty means |
+|---|---|---|
+| `JUDGE_MODEL` | the judge of `--fresh-judge` without a model: `claude-opus-5-5`, `claude-sonnet-5-5`, `claude-haiku-5-5` or `ollama:<model>` | `--fresh-judge` needs a model after it |
+| `JUDGE_QUESTIONS` | how many questions: a number or `all` | 100 |
+| `ANTHROPIC_API_KEY` | the key of a Claude judge | the `ant auth login` sign-in (without Docker); with neither, the run stops with a message |
+| `OLLAMA_HOST` | where Ollama runs | `http://localhost:11434` (Docker: `http://host.docker.internal:11434`) |
+
+- One `NAME=value` per line; blank lines and `#` comments are skipped, and quotes and `export ` are
+  allowed. A line that is not `NAME=value` stops the run with its line number, without showing the
+  line (it may hold a key); a name that is not one of the four is named and left out.
+- A variable already set in the environment wins over the file, and the command line
+  (`--fresh-judge <model>`, `--questions N`) wins over both.
+- No value is ever printed: a fresh run lists only the names it took from the file
+  (`Settings from .env: JUDGE_MODEL, ANTHROPIC_API_KEY`).
+- Docker: `docker compose` reads the same `.env` by itself and passes the four settings into the
+  container (`docker-compose.yml`). A sign-in made with `ant auth login` stays on the machine, so in
+  Docker a Claude judge needs the key in `.env`. Inside the container `localhost` is the container,
+  so leave `OLLAMA_HOST` empty for Ollama on the same machine; on Linux, start Ollama with
+  `OLLAMA_HOST=0.0.0.0 ollama serve` so the container can reach it.
 
 ## What the site reads
 
@@ -82,6 +111,7 @@ starts (a few seconds) and kept in memory.
 | `published.py` | reads the committed results, and the published judge label of every answer (`published_labels()`, through `experiments/answering/judge_answers/judge_labels.py`) |
 | `gaps.py` | paired differences between chunk types and between formats, with 95% intervals |
 | `judge.py` | the fresh judge run (see below) |
+| `settings.py` | reads `.env`, the settings of a fresh judge run, into the environment (see above) |
 | `layout.py` | the frame of every page: styles (light and dark), the top bar, sections, figures, tables, number formats |
 | `charts.py` | the SVG charts: bars, dots with intervals (forest plots), dumbbells, 100% stacked bars, small-multiple columns, scatter, heat tables, legends |
 | `pages/` | one module per page (`overview.py`, `chunk_types.py`, `beyond_retrieval.py`, `models.py`, `judge_checks.py`, `method.py`), names in `common.py`, and `PAGES` (address → page) in `__init__.py` |
@@ -122,7 +152,7 @@ largest difference (its best option minus its worst, which are the published spr
 It judges the committed answers again with another judge model, so you can see whether the scores
 hold with a different judge.
 
-1. Questions: a fixed random sample (seed 5130) of `--questions` questions, or all 1,071.
+1. Questions: a fixed random sample (seed 5130) of `--questions` (or `JUDGE_QUESTIONS`) questions, or all 1,071.
 2. For each question, the answers of all 84 answer sets are taken without their "(Sources: ...)" part.
    An answer that is only "I could not find the answer in the provided documents." gets `no_answer`
    without the judge. The same text from several sets is judged once. The texts are shuffled (a fixed
@@ -142,8 +172,8 @@ hold with a different judge.
 
 | Option | How it is called | Needs |
 |---|---|---|
-| `claude-opus-5-5`, `claude-sonnet-5-5`, `claude-haiku-5-5` | Anthropic's Messages API with a JSON-schema reply format. Opus and Sonnet ask for the server-side fallback (`fallbacks="default"`), so a refused question can be finished by another model; a refusal that is not rescued skips the question. | `ANTHROPIC_API_KEY`, or `ant auth login` outside Docker. Costs API money. |
-| `ollama:<model>`, e.g. `ollama:qwen3:8b` | Ollama's `/api/chat` with the same JSON schema, temperature 0. | Ollama running (`ollama serve`) with the model pulled. `OLLAMA_HOST` sets the address (Docker uses `host.docker.internal:11434`). |
+| `claude-opus-5-5`, `claude-sonnet-5-5`, `claude-haiku-5-5` | Anthropic's Messages API with a JSON-schema reply format. Opus and Sonnet ask for the server-side fallback (`fallbacks="default"`), so a refused question can be finished by another model; a refusal that is not rescued skips the question. | `ANTHROPIC_API_KEY` in `.env`, or `ant auth login` outside Docker. Costs API money. |
+| `ollama:<model>`, e.g. `ollama:qwen3:8b` | Ollama's `/api/chat` with the same JSON schema, temperature 0. | Ollama running (`ollama serve`) with the model pulled. `OLLAMA_HOST` in `.env` sets the address; empty means this machine (Docker uses `host.docker.internal:11434`). |
 
 The published judge was Claude Sonnet run by hand, one Claude Code agent per batch of about 20
 questions; a fresh run sends one question per request, so small differences are expected.
@@ -151,20 +181,25 @@ No person has checked either judge.
 
 ### Errors
 
-Each stops with a message that says what to do: an unknown judge name, a missing or broken result
-file, no answer sets, missing `anthropic` package, rejected credentials, an unknown model, no network,
-Ollama not running or the model not pulled, and a port already in use. A fresh run's `scores.json`
+Each stops with a message that says what to do: an unknown judge name, `--fresh-judge` without a model
+and no `JUDGE_MODEL`, a bad `--questions` or `JUDGE_QUESTIONS`, a line of `.env` that is not
+`NAME=value` or a `.env` that is not UTF-8, a missing or broken result file, no answer sets, missing
+`anthropic` package, no Anthropic key and no sign-in, a sign-in that cannot be used, rejected
+credentials, an unknown model, any other error from Anthropic's API (for example too little credit),
+no network, Ollama not running or the model not pulled, and a port already in use. None of them shows
+a key. A fresh run's `scores.json`
 that cannot be read (for example while it is being written) is left off `/judge` until it can.
 
 ## Tests (`tests/app/`)
 
 | File | What it covers |
 |---|---|
-| `conftest.py` | a small made-up results dict that every page can be built from |
-| `test_pages_and_server.py` | every page builds (one `<h1>`, the top bar links every page and marks the current one, every chart is well-formed SVG), unknown addresses, each page's key numbers, escaping, ties drawn as open dots, the examples, a fresh run on `/judge` (and a broken run file left out), the server (pages, query strings, 404), a port in use, and the command line (`--list-judges`, bad `--questions`, judge then serve, a bad judge, `--no-serve`) |
+| `conftest.py` | a small made-up results dict that every page can be built from, and a guard that keeps this machine's `.env` and judge settings out of every test |
+| `test_pages_and_server.py` | every page builds (one `<h1>`, the top bar links every page and marks the current one, every chart is well-formed SVG), unknown addresses, each page's key numbers, escaping, ties drawn as open dots, the examples, a fresh run on `/judge` (and a broken run file left out), the server (pages, query strings, 404), a port in use, the command line (`--list-judges`, bad `--questions`, judge then serve, a bad judge, `--no-serve`), and the command line with `.env` (the model from `JUDGE_MODEL`, no model at all, the command line wins, `JUDGE_QUESTIONS` good and bad, a run without `--fresh-judge` never judges) and the `.env` steps on `/judge` |
 | `test_charts_and_layout.py` | the scale, bar ends, every chart type is well-formed with tooltips and hover boxes, escaping, stacked parts (empty parts, widths), heat-table shades, legends, number formats (signs, real minus, ties), tables and the current link |
 | `test_gaps.py` | answer-set names and filters, a paired difference, equal options, the interval, best and worst; on the real results: the largest differences equal the published spreads, a model comparison equals the published head-to-head numbers, path beats plain and enrichment ties |
-| `test_judge.py` | judge names, reading replies (good and bad), one question (merged copies, no_answer, retry, give up), a whole run with a stand-in judge (labels, scores, carrying on, a skipped question, missing files), the Claude call with a stand-in `anthropic` module (fallback, plain call, refusal, errors) and the Ollama call with a stand-in `urlopen` (request, unreachable, missing model) |
+| `test_judge.py` | judge names, reading replies (good and bad), one question (merged copies, no_answer, retry, give up), a whole run with a stand-in judge (labels, scores, carrying on, a skipped question, missing files), the Claude call with a stand-in `anthropic` module (fallback, plain call, refusal, errors, no key, a sign-in that cannot be used, other API errors, other type errors not hidden), the real `anthropic` package with no key (it stops with the message and sends nothing), and the Ollama call with a stand-in `urlopen` (request, an empty `OLLAMA_HOST`, unreachable, missing model) |
+| `test_settings.py` | reading `.env` (comments, quotes, `export`, inline comments, a byte-order mark), a bad line stops without showing it, a file that is not UTF-8, the environment wins, empty values, unknown names, a missing file; `.env.example` names every setting and holds no value, `.env` is git-ignored and kept out of the Docker image, and `docker-compose.yml` passes every setting |
 | `test_published_on_real_data.py` | the rebuilt labels cover 84 sets x 1,071 questions and give the published scores, the 12 completeness runs, every page from the real files, `.dockerignore` lets in every file the site reads, and the file errors (skips when the results are not there) |
 
 The tests of the retrieval-versus-answer experiment, and of the label loader the site shares with it, are in
