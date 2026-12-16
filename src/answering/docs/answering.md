@@ -7,7 +7,7 @@ compare them.
 
 - **Input:** one retrieval file, `output/retrieval/<md|docx|pymupdf|docling>/<chunk type>_top5.json`.
 - **Output:** `<model>/<collection>_answers.json` and a `run_log.jsonl` line per job. The 84
-  finished sets are committed in `data/answers/<md|docx|pdf_pymupdf|pdf_docling>/<model>/`.
+  finished sets are committed in `output/answers/<md|docx|pdf_pymupdf|pdf_docling>/<model>/`.
 - **Models:** 7, each run with vLLM on one H200 of Northeastern's Explorer cluster (section 4).
 - **Run:** GPU only: `src/answering/cluster/slurm/answer.sbatch` on the Slurm cluster (section 5).
 
@@ -16,7 +16,7 @@ compare them.
 ## 1. Where it sits in the project
 
 ```
-output/retrieval/  ──8 answer (GPU)──▶  data/answers/  ──9 judge──▶  experiments/answering/judge_answers/
+output/retrieval/  ──8 answer (GPU)──▶  output/answers/  ──9 judge──▶  experiments/answering/judge_answers/
 ```
 
 ```
@@ -28,7 +28,7 @@ src/answering/
 tests/answering/
   test_run_answer.py      the prompt, the answer record, full jobs with a fake vLLM, resuming,
                           the model settings, every bad input, and the committed retrieval files as input
-data/answers/
+output/answers/
   <md|docx|pdf_pymupdf|pdf_docling>/<model>/   12 collections' answers per model, and run_log.jsonl
 ```
 
@@ -112,7 +112,7 @@ The job runs on Explorer with one H200 for at most 1 hour. Cluster paths: the sc
    use it. It waits up to 90 minutes for the real input file (over 1 MB), so a job can be queued
    before the upload ends.
 4. If the job hits the time limit, submit it again: it continues from the partial file.
-5. Copy `<model>/<collection>_answers.json` and `run_log.jsonl` into `data/answers/<source>/<model>/`.
+5. Copy `<model>/<collection>_answers.json` and `run_log.jsonl` into `output/answers/<source>/<model>/`.
 
 ## 6. Numbers on our data (the committed answers)
 

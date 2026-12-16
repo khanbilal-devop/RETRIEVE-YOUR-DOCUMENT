@@ -43,7 +43,7 @@ HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[2]                                   # the project folder
 RETRIEVAL_KEY = ROOT / "experiments" / "retrieval" / "compare_with_authors" / "round1" / "key.json"
 FACTS_FILE = ROOT / "output" / "retrieval" / "md" / "enriched_chunks_reranked_top5.json"
-ANSWERS = ROOT / "data" / "answers"
+ANSWERS = ROOT / "output" / "answers"
 
 NO_ANSWER = "I could not find the answer in the provided documents."
 LABELS = ["correct", "partly", "wrong", "no_answer"]
@@ -52,7 +52,7 @@ JUDGED_TWICE_PER_BATCH = 2
 ANCHORS_PER_QUESTION = 2
 SEEDS = {1: 2028, 2: 2029, 3: 2030, 4: 2031}      # fixed seeds, so the same batches come out every time
 
-# The answer sets of each round, as <document type>/<model>/<collection> in data/answers.
+# The answer sets of each round, as <document type>/<model>/<collection> in output/answers.
 # All with the company filter.
 ROUND_SETS = {
     # Round 1: md. Qwen3-32B's plain and with-path sets were not ready yet.

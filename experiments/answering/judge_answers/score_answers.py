@@ -21,7 +21,7 @@ from make_answer_batches import load_json, read_labels
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[2]                                   # the project folder
 OUT_FILE = HERE / "scores.json"
-ANSWERS = ROOT / "data" / "answers"
+ANSWERS = ROOT / "output" / "answers"
 RETRIEVAL_ROUND_1 = ROOT / "experiments" / "retrieval" / "compare_with_authors" / "round1"
 ROUNDS = [1, 2, 3, 4]               # a round without a key.json yet is skipped
 

@@ -43,7 +43,7 @@ Add each finding to `FINDINGS.md` on its own, below the previous one. Do not edi
 
 ### 3.2 Answers and their judge labels (per question, per answering model)
 
-- Raw answers: `data/answers/<format>/<model>/<collection>_answers.json` with `<format>` in `md`, `docx`, `pdf_pymupdf`, `pdf_docling`. Answers end with `(Sources: [1], [3])`, the ranks of the chunks used. The retrieved chunks are in `retrieved_chunk_ids`.
+- Raw answers: `output/answers/<format>/<model>/<collection>_answers.json` with `<format>` in `md`, `docx`, `pdf_pymupdf`, `pdf_docling`. Answers end with `(Sources: [1], [3])`, the ranks of the chunks used. The retrieved chunks are in `retrieved_chunk_ids`.
 - Collections to use (these match the retrieval files that the completeness judging read):
 
 | Format | Plain collection | Enriched collection |
@@ -141,7 +141,7 @@ The base tables cannot tell. Check a sample only (tokens are limited):
 - Run from the repo root with the project's `.venv` (Python 3.12), `python -m <module>` for modules.
 - Simple, plain Python with a short comment on each step; small functions; copy the nearby style.
 - `pytest` must stay green (251 tests). Add a test for new behaviour; new test folders go in `pytest.ini`.
-- Do not overwrite finished results: `data/answers/`, `data/retrieval/` and the judge's `round*/labels_*.json` are the evidence behind the README tables. New output goes next to them in new files.
+- Do not overwrite finished results: `output/answers/`, `output/retrieval/` and the judge's `round*/labels_*.json` are the evidence behind the README tables. New output goes next to them in new files.
 - Do not commit unless asked. Never commit `.venv/`, `models/`, `data/chroma_db/`, `data/qdrant_storage/`, `data/dataset/`, keys or credentials.
 - Commit message, when asked: one sentence saying what was added and why.
 - Quote differences with a 95% interval. The judge is an LLM and no person has checked it.

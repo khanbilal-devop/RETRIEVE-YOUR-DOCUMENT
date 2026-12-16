@@ -14,8 +14,8 @@ layer's output comparable across sources, chunk types and models.
 
 - One folder per layer under `src/`: `config/`, `ingestion/`, `parsing/`, `chunking/`, `enrichment/`, `embedding/`, `indexing/`,
   `retrieval/`, `answering/`. The code of layer X is in `src/X/` and its tests in `tests/X/`; each layer keeps its docs in `src/X/docs/`, and enrichment and answering keep their Slurm jobs in `src/X/cluster/`. A layer reads the output of the layer before it.
-- Generated data is committed on purpose: layers 1 to 7 write to `output/` (registry, parsed,
-  chunks, enriched_chunks, embeddings, indexes, retrieval); layer 6's vector stores in `output/indexes/` are git-ignored (Chroma's database is over GitHub's 100 MB file limit), and `data/` holds the answers.
+- Generated data is committed on purpose: layers 1 to 8 write to `output/` (registry, parsed,
+  chunks, enriched_chunks, embeddings, indexes, retrieval, answers); only layer 6's vector stores in `output/indexes/` are git-ignored (Chroma's database is over GitHub's 100 MB file limit).
   The downloaded models (BGE-M3, the reranker, BM25) are in `libraries/embedding_models/`, git-ignored. `input/` is a
   separate clone of the benchmark and is git-ignored: never add or edit it.
 - `experiments/` holds the trials and the judge (prompts, batches, labels, scores). `presentation/` is the deck.
@@ -38,7 +38,7 @@ until then, see README.md for it.
 | 5 | Embedding | `src/embedding/` | `tests/embedding/` | `python -m src.embedding.runner [--source] [--variant]` | `output/embeddings/<variant>/<md\|docx\|pymupdf\|docling>/` |
 | 6 | Indexing | `src/indexing/` (`load_chroma.py`, `load_qdrant.py`) | `tests/indexing/` | start Chroma and Qdrant, then `python -m src.indexing.runner [--store chroma\|qdrant] [--source]` | 12 collections in `output/indexes/chroma_db/` and `output/indexes/qdrant_storage/` (git-ignored, rebuilt from the vectors) |
 | 7 | Retrieval | `src/retrieval/`: `plain/`, `with_path/` (Chroma), `enriched/` (Qdrant: `retrieve_top50.py`, then `rerank_top5.py`), `common.py` (questions, company fix, Chroma search, `retrieval_file`) | `tests/retrieval/` | start the store, then `python -m src.retrieval.<plain\|with_path>.retrieve_top5 [collection]` or `python -m src.retrieval.enriched.retrieve_top50` then `.rerank_top5` | `output/retrieval/<md\|docx\|pymupdf\|docling>/`: `plain_chunks_top5.json`, `chunks_with_path_top5.json`, `enriched_chunks_top50.json`, `enriched_chunks_reranked_top5.json` |
-| 8 | Answering | `src/answering/`: `run_answer.py`, `cluster/slurm/answer.sbatch` | `tests/answering/` | GPU only: upload `run_answer.py` and a retrieval file, then `sbatch --export=ALL,MODEL_PATH=<model>,INPUT_FILE=<file> answer.sbatch` on the Slurm cluster | `data/answers/<md\|docx\|pdf_pymupdf\|pdf_docling>/<model>/<collection>_answers.json` (the 84 published sets; do not overwrite) |
+| 8 | Answering | `src/answering/`: `run_answer.py`, `cluster/slurm/answer.sbatch` | `tests/answering/` | GPU only: upload `run_answer.py` and a retrieval file, then `sbatch --export=ALL,MODEL_PATH=<model>,INPUT_FILE=<file> answer.sbatch` on the Slurm cluster | `output/answers/<md\|docx\|pdf_pymupdf\|pdf_docling>/<model>/<collection>_answers.json` (the 84 published sets; do not overwrite) |
 
 Each of these layers explains its process and its files in its own `docs/` folder:
 `src/ingestion/docs/ingestion.md`, `src/parsing/docs/parsing.md`, `src/chunking/docs/chunking.md`
@@ -73,7 +73,7 @@ Every source is handled the same way in every layer: `md`, `docx`, `pdf/pymupdf`
    test for new behaviour. Put tests in `tests/<layer>/`; `pytest.ini` already points at `tests/`.
 4. **Run from the repo root** with `python -m <module>`, for example `python -m src.chunking.runner`. Use the project's `.venv` (Python 3.12).
 5. **Keep runs safe to repeat.** Runners skip or continue finished work. Do not change that, and do not overwrite finished results without being asked.
-6. **Do not change published results quietly.** The files in `data/answers/`, `output/retrieval/` and the
+6. **Do not change published results quietly.** The files in `output/answers/`, `output/retrieval/` and the
    judge's `round*/labels_*.json` are the evidence behind the README tables. If you add a new run, add
    it next to the old ones and say what changed.
 7. **Do not commit** `.venv/`, `libraries/`, `output/indexes/`, `input/`,

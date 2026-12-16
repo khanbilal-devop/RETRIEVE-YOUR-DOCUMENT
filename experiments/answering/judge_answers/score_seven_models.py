@@ -17,7 +17,7 @@ from collections import Counter
 from pathlib import Path
 
 JUDGE = Path(__file__).resolve().parent                 # this folder: the rounds, score_answers.py, ...
-ANSWERS = JUDGE.parents[2] / "data" / "answers"         # <repo>/data/answers
+ANSWERS = JUDGE.parents[2] / "output" / "answers"       # <repo>/output/answers
 sys.path.insert(0, str(JUDGE))
 import score_answers as sa            # labels of rounds 1 to 4, points, chunk types, retrieval check
 import make_answer_batches as mb      # answer loading and text helpers

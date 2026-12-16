@@ -18,7 +18,7 @@ per question**, saved in one file of the same shape.
 ## 1. Where it sits in the project
 
 ```
-output/indexes/ (Chroma, Qdrant)  ──7 retrieve──▶  output/retrieval/  ──8 answer──▶  data/answers/
+output/indexes/ (Chroma, Qdrant)  ──7 retrieve──▶  output/retrieval/  ──8 answer──▶  output/answers/
 ```
 
 ```

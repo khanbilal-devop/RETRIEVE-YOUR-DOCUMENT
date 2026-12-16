@@ -6,7 +6,7 @@ import sys
 from pathlib import Path
 
 JUDGE = Path("/Users/khanahmed/Documents/Projects/Retreive-your-doc/experiments/answering/judge_answers")
-ANSWERS = Path("/Users/khanahmed/Documents/Projects/Retreive-your-doc/data/answers")
+ANSWERS = Path(__file__).resolve().parents[3] / "output" / "answers"   # <repo>/output/answers
 sys.path.insert(0, str(JUDGE))
 import score_answers as sa
 

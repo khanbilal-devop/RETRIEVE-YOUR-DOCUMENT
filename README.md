@@ -34,7 +34,7 @@ and scored, so we can say which choice changes the answers and by how much:
 | 5 | Embedding | `embedding/` | BGE-M3 vectors for each chunk variant (plain, with path, summary and questions) | `output/embeddings/` | Done |
 | 6 | Indexing | `indexing/` | Loads the vectors into Chroma (plain, with path) and Qdrant (enriched: 2 dense vectors + a BM25 keyword index) | `output/indexes/` (git-ignored) | Done |
 | 7 | Retrieval | `retrieval/` | Top 5 chunks per question, searched inside the question's own company; enriched chunks are searched three ways, fused with RRF, and reranked | `output/retrieval/` | Done |
-| 8 | Answering | `answering/` | A model reads the question and its 5 chunks and answers with sources (vLLM GPU job) | `data/answers/` | Done (7 models) |
+| 8 | Answering | `answering/` | A model reads the question and its 5 chunks and answers with sources (vLLM GPU job) | `output/answers/` | Done (7 models) |
 | 9 | Evaluation | `experiments/` | LLM-judge labels for the answers, scores with 95% intervals, comparisons | `experiments/answering/judge_answers/` | Done |
 
 Not built: parsers for HTML and PPTX, a step-by-step reasoning layer, a user-facing app or CLI, and a human check of the judge. See [Known gaps](#known-gaps-and-ideas).
@@ -98,7 +98,6 @@ output/
   indexes/         layer 6 output: chroma_db/ and qdrant_storage/, the vector stores (git-ignored, rebuilt from the vectors)
   retrieval/       layer 7 output: <md|docx|pymupdf|docling>/ with plain_chunks_top5.json, chunks_with_path_top5.json,
                    enriched_chunks_top50.json and enriched_chunks_reranked_top5.json
-data/
   answers/         layer 8 output: <format>/<model>/ (the 84 answer sets)
 experiments/
   enrichment/      how we picked the enrichment model (4 models, 50 chunks)
@@ -107,7 +106,7 @@ experiments/
 presentation/      the 10-slide deck (retrieve_your_document.pptx; the folder is git-ignored, the file was force-added)
 ```
 
-`<format>` under `data/answers/` is `md`, `docx`, `pdf_pymupdf` or `pdf_docling`.
+`<format>` under `output/answers/` is `md`, `docx`, `pdf_pymupdf` or `pdf_docling`.
 
 ## Setup
 
@@ -303,4 +302,4 @@ three are small. Scripts, prompts and a size-versus-quality chart are in `experi
 - Not built from the original proposal: a classify/reasoning layer that searches step by step, and an app that wraps the layers.
 - A human check of a sample of the judge's labels is still missing.
 - Ideas the results point to: use Qwen3-8B or Qwen3-30B-A3B as the default answering model (a 32B in FP8 if needed); skip enrichment unless a 24-32B model is used (it gains about +0.3 to +1.0 there and nothing with the 8B); try a different parser or clean-up for PDF layout noise; look at the Comparative and Temporal questions, which every model finds hardest; tune the hybrid search weights.
-- `experiments/answering/{plain chunk,plain chunk with section,enriched chunk}/` hold the first answer runs, kept as they were; `data/answers/` is the complete, final matrix.
+- `experiments/answering/{plain chunk,plain chunk with section,enriched chunk}/` hold the first answer runs, kept as they were; `output/answers/` is the complete, final matrix.

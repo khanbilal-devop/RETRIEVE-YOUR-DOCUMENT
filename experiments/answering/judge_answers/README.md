@@ -9,7 +9,7 @@ each answer next to the supporting facts and labelled it. Done on 8 December 202
 1. The questions: the same 100 as the retrieval check (`experiments/retrieval/compare_with_authors`),
    25 for each of ZX Bank, Cendara University, Aventro Motors and Velvera Technologies. With the same
    questions, each md answer can be linked to the chunk labels of that check. Cloudway 24 is not in them.
-2. The answers: all with the company filter, from `data/answers/<format>/<model>/<collection>_answers.json`,
+2. The answers: all with the company filter, from `output/answers/<format>/<model>/<collection>_answers.json`,
    judged in three rounds as they came in:
    - Round 1: md. Mistral 24B, Qwen2.5-32B and Qwen2.5-7B with plain, with-path and enriched chunks,
      and Qwen3-32B with enriched chunks: 10 answer sets.
