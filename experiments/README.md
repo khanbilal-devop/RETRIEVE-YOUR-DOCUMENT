@@ -15,7 +15,6 @@ whose interval holds 0 is a tie.
 | [retrieval/compare_with_authors/](retrieval/compare_with_authors/README.md) | Is our retrieval as good as the benchmark authors'? | 100 questions, one judge for all: with the heading path we match their GPT-4.1 chunks (top 5 has a useful chunk 95 vs 96) |
 | [retrieval/completeness/](retrieval/completeness/README.md) | Do the top 5 chunks hold the whole answer? | All 1,071 questions: plain about 42% complete, with path about 74%, enriched about 74% |
 | [answering/judge_answers/](answering/judge_answers/README.md) | Which choice changes the answers most: source, chunk type or model? | 84 answer sets × 1,071 questions: chunk type dominates (path − plain about +25); the four Qwen3 models tie at about 78 |
-| [answering/first_runs/](answering/first_runs/README.md) | (history) the first answer runs, before the company filter | kept as they were; not used by any result |
 | [answering/retrieval_vs_answer/](answering/retrieval_vs_answer/README.md) | How does retrieval quality map to answer behaviour? | planned, not done; a 100-question version exists in the judge scripts |
 
 ## Re-running the numbers

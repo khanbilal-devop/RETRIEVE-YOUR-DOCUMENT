@@ -42,10 +42,10 @@ pytestmark = pytest.mark.skipif(not (ROOT / "output" / "answers").exists(), reas
 
 @pytest.fixture(scope="module")
 def copy_root(tmp_path_factory):
-    """A temporary project folder: a copy of experiments/ (without the old first runs) and links to the rest."""
+    """A temporary project folder: a copy of experiments/ and links to the rest."""
     root = tmp_path_factory.mktemp("repo")
     shutil.copytree(EXPERIMENTS, root / "experiments",
-                    ignore=shutil.ignore_patterns("__pycache__", "first_runs"))
+                    ignore=shutil.ignore_patterns("__pycache__"))
     for name in LINKED:
         if (ROOT / name).exists():
             (root / name).symlink_to(ROOT / name)

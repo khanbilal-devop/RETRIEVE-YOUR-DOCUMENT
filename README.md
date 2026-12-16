@@ -145,7 +145,7 @@ output/
 experiments/
   enrichment/      how we picked the enrichment model (4 models, 50 chunks)
   retrieval/       our retrieval next to the benchmark authors' (100 questions)
-  answering/       the judge: prompts, batches, labels, scores; also the first answer runs
+  answering/       the judge: prompts, batches, labels, scores
 presentation/      the 10-slide deck (retrieve_your_document.pptx; the folder is git-ignored, the file was force-added)
 ```
 
@@ -348,4 +348,3 @@ three are small. Scripts, prompts and a size-versus-quality chart are in `experi
 - Not built from the original proposal: a classify/reasoning layer that searches step by step, and an app that answers new questions (the results site in `src/app/` shows the results and can re-judge them, but does not run retrieval or answering).
 - A human check of a sample of the judge's labels is still missing.
 - Ideas the results point to: use Qwen3-8B or Qwen3-30B-A3B as the default answering model (a 32B in FP8 if needed); skip enrichment unless a 24-32B model is used (it gains about +0.3 to +1.0 there and nothing with the 8B); try a different parser or clean-up for PDF layout noise; look at the Comparative and Temporal questions, which every model finds hardest; tune the hybrid search weights.
-- `experiments/answering/first_runs/` holds the first answer runs, kept as they were; `output/answers/` is the complete, final matrix.
