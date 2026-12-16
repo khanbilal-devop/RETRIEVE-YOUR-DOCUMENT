@@ -70,10 +70,37 @@ Key design choices:
   - `enriched`: path + text + summary + questions + keywords + related words. In Qdrant it has a text vector, a summary+questions vector and a BM25 keyword index; the three searches are merged with reciprocal rank fusion (RRF) into a top 50, and the `BAAI/bge-reranker-v2-m3` cross-encoder picks the best 5.
 - **Answer prompt.** The model may use only the 5 passages, must cite them as `(Sources: [1], [3])`, and must reply with exactly `I could not find the answer in the provided documents.` if the passages do not hold the answer. Answers are capped at 600 new tokens (`MAX_NEW_TOKENS`).
 
+## See the results (one command)
+
+Every layer's results are committed, so nothing has to be run again. One command starts a local
+web page with the results (answer scores of the 7 models, retrieval checks, the enrichment model
+choice):
+
+```bash
+docker compose up --build                      # then open http://localhost:8000
+```
+
+Without Docker, from the project's `.venv`: `python -m src.app` (same page, same address).
+
+The same command can first judge the committed answers again with a judge model you pick, on a
+fixed sample of questions, and show that run next to the published judge:
+
+```bash
+docker compose run --rm --service-ports app --fresh-judge claude-sonnet-5-5 --questions 100
+python -m src.app --fresh-judge ollama:qwen3:8b --questions 50        # without Docker, a local Ollama model
+python -m src.app --list-judges                                     # the judge models you can pick
+```
+
+A Claude judge needs `ANTHROPIC_API_KEY` (or, without Docker, `ant auth login`) and costs API money;
+an Ollama judge needs Ollama running with that model pulled. A fresh run is saved in
+`output/judge_runs/<judge>/` after every question, so a stopped run carries on where it stopped.
+Details: [src/app/docs/app.md](src/app/docs/app.md).
+
 ## Folders
 
 ```
 README.md  default.yaml  requirements.txt  pytest.ini
+Dockerfile  docker-compose.yml  .dockerignore  requirements-app.txt   the one-command results page
 src/               all the code, one folder per layer (src/<layer>/)
   config/          shared settings code; every path comes from default.yaml (keys named in src/config/constants.py)
   ingestion/       layer 1   ingest.py, runner.py, docs/ingestion.md
@@ -85,6 +112,7 @@ src/               all the code, one folder per layer (src/<layer>/)
   retrieval/       layer 7   one folder per chunk type: plain/, with_path/ (Chroma), enriched/ (Qdrant: retrieve_top50.py, rerank_top5.py);
                              common.py (the questions and the Chroma search shared by plain and with_path), docs/retrieval.md
   answering/       layer 8   run_answer.py (GPU, vLLM), cluster/slurm/answer.sbatch, docs/answering.md
+  app/             the results page: published.py (reads the results), judge.py (fresh judge run), page.py, server.py, docs/app.md
 tests/             one test folder per layer (tests/<layer>/), listed in pytest.ini
 libraries/         embedding_models/: BGE-M3, the reranker and BM25, downloaded on first use (git-ignored)
 input/             the RAG-Multi-Corpus clone: datasets/ (the documents and the question file), bechmark/ (git-ignored, see Setup)
@@ -99,6 +127,7 @@ output/
   retrieval/       layer 7 output: <md|docx|pymupdf|docling>/ with plain_chunks_top5.json, chunks_with_path_top5.json,
                    enriched_chunks_top50.json and enriched_chunks_reranked_top5.json
   answers/         layer 8 output: <format>/<model>/ (the 84 answer sets)
+  judge_runs/      fresh judge runs started from the results page: <judge>/labels.json and scores.json
 experiments/
   enrichment/      how we picked the enrichment model (4 models, 50 chunks)
   retrieval/       our retrieval next to the benchmark authors' (100 questions)
@@ -134,7 +163,7 @@ judge labels), so you can read and analyse them without running any layer.
 Everything is run from the repo root with `python -m`. Paths come from `default.yaml`.
 
 ```bash
-pytest                                         # 854 tests (two marked as known failures), about a minute
+pytest                                         # 903 tests (two marked as known failures), about a minute
 
 # layers 1 to 3 (laptop)
 python -m src.ingestion.runner
@@ -299,7 +328,7 @@ three are small. Scripts, prompts and a size-versus-quality chart are in `experi
 - `experiments/answering/judge_answers/score_seven_models.py` scores all 7 models on all 1,071 questions from the labels of rounds 1 to 6 (output: `seven_models_output.txt`, `seven_models.json`). `score_answers.py`, `extra_analysis.py` and `winners_by_category.py` cover rounds 1 to 5 (the first four models only). All of them find their files from where they are, and `tests/experiments/` re-runs them and checks the output matches the committed files.
 - `src/parsing/md/md_runner.py` and `src/chunking/runner.py` have a `SAMPLE_FILES` switch for trials. It is `None`, which means "everything"; leave it that way.
 - HTML and PPTX documents of the benchmark are not parsed. Adding them means a parser, chunking rules, enrichment, embedding and a rerun of the grid.
-- Not built from the original proposal: a classify/reasoning layer that searches step by step, and an app that wraps the layers.
+- Not built from the original proposal: a classify/reasoning layer that searches step by step, and an app that answers new questions (the results page in `src/app/` shows the results and can re-judge them, but does not run retrieval or answering).
 - A human check of a sample of the judge's labels is still missing.
 - Ideas the results point to: use Qwen3-8B or Qwen3-30B-A3B as the default answering model (a 32B in FP8 if needed); skip enrichment unless a 24-32B model is used (it gains about +0.3 to +1.0 there and nothing with the 8B); try a different parser or clean-up for PDF layout noise; look at the Comparative and Temporal questions, which every model finds hardest; tune the hybrid search weights.
 - `experiments/answering/first_runs/` holds the first answer runs, kept as they were; `output/answers/` is the complete, final matrix.
