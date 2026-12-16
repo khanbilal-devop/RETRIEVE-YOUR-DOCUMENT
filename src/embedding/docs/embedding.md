@@ -24,6 +24,8 @@ src/embedding/
   runner.py         the command: which sources and variants, skip finished ones, one model load
   docs/             this file
 tests/embedding/
+  test_embed_chunks.py          the text of each variant, the chunk's place, saving vectors with a stand-in model,
+                                a text over the token limit, and how the model is loaded
   test_embedding_runner.py      the runner and the folder layout, without loading the model
   test_vectors_on_real_data.py  the committed vectors match the committed chunks
 output/embeddings/

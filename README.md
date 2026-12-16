@@ -229,7 +229,7 @@ Key design choices:
 ## Folders
 
 ```
-README.md  default.yaml  requirements.txt  pytest.ini
+README.md  default.yaml  requirements.txt  pytest.ini  .coveragerc
 Dockerfile  docker-compose.yml  .dockerignore  requirements-app.txt   the one-command results site
 .env.example       the settings of a fresh judge run (copy it to .env, which git and Docker leave out)
 src/               all the code, one folder per layer (src/<layer>/)
@@ -303,7 +303,8 @@ from the clone (the ones that need the git-ignored data skip); the layer command
 record of how each layer was run, and need what [this list](#running-the-pipeline-layers-again-not-possible) names.
 
 ```bash
-pytest                                         # 1,007 tests (two marked as known failures), about a minute
+pytest                                         # 1,111 tests (two marked as known failures), about a minute and a half
+pytest --cov                                   # the same with code coverage (settings in .coveragerc), about 4 minutes
 
 # layers 1 to 3 (laptop)
 python -m src.ingestion.runner

@@ -3,7 +3,8 @@
 Each folder here answers one question about the system and keeps everything needed to check the
 answer: the script that made the test, the judge's instructions, the batches it read, its labels,
 and the script that turns labels into numbers. Every scoring script runs on a laptop in seconds and
-gives back the committed results exactly (`tests/experiments/` checks this).
+gives back the committed results exactly, and every batch maker gives back the committed batches
+(`tests/experiments/` checks both, and that each script stops with a clear message on broken input).
 
 Most labels come from an LLM judge (Claude Sonnet, one Claude Code agent per batch). No person
 checked them. Differences are quoted with a 95% interval (bootstrap over questions); a difference

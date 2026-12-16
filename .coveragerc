@@ -1,0 +1,23 @@
+# Coverage settings, read by:  pytest --cov
+# Many tests run a script as its own program, often from a temporary copy of the project, so
+# coverage follows those programs too (patch = subprocess) and counts a copy as the repo's file.
+
+[run]
+include =
+    src/*
+    */experiments/*
+omit =
+    */tests/*
+patch = subprocess
+parallel = true
+
+[paths]
+experiments =
+    experiments/
+    */experiments/
+
+[report]
+exclude_also =
+    if __name__ == .__main__.:
+show_missing = true
+skip_covered = true
