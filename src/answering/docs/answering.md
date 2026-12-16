@@ -26,8 +26,10 @@ src/answering/
     answer.sbatch         the Slurm job: checks the GPU, waits for the input file, runs run_answer.py
   docs/                   this file
 tests/answering/
-  test_run_answer.py      the prompt, the answer record, full jobs with a fake vLLM, resuming,
-                          the model settings, every bad input, and the committed retrieval files as input
+  test_run_answer.py          the prompt, the answer record, full jobs with a fake vLLM, resuming, the model
+                              settings, every bad input and write error, and the committed retrieval files as input
+  test_answer_sbatch.py       the Slurm job's early checks, run with bash (no cluster or GPU needed)
+  test_answers_on_real_data.py  the 84 committed answer sets against their retrieval files (skips if not there)
 output/answers/
   <md|docx|pdf_pymupdf|pdf_docling>/<model>/   12 collections' answers per model, and run_log.jsonl
 ```
@@ -68,7 +70,9 @@ types differ only in which chunks retrieval found, not in what the model is show
    - the input is a retrieval file: valid JSON with `collection`, `top_k` and `questions`; every
      question has `id`, `company`, `type`, `question` and at least one retrieved chunk; ids are
      unique; every chunk has `rank`, `chunk_id`, `company`, `doc_key`, `path` and `text`;
-   - a partial file from an earlier job can be read.
+   - every field that goes into the prompt (question, company, document, section, chunk text) is text;
+   - the results folder can be made and written;
+   - a partial file from an earlier job can be read, and holds only questions of this input.
 
    Any fault stops the job with a message that names the file, the question and the field.
 2. **Skip finished work:** if `<collection>_answers.json` already exists, stop without loading the model.
@@ -77,6 +81,8 @@ types differ only in which chunks retrieval found, not in what the model is show
 5. **Answer in batches of 100**, greedy (temperature 0, so the same input gives the same answer),
    at most 600 new tokens per answer. After each batch, save all answers so far in
    `<collection>_answers.partial.json` (written to a temporary file, then renamed).
+   If the model gives fewer replies than questions in a batch, the job stops; the earlier batches
+   stay in the partial file.
 6. **Finish:** write the final file in question order, remove the partial file, and print and log:
    load and generation time, prompt and new tokens, answers cut off at the 600-token cap, answers
    with the "could not find" sentence, and answers with thinking tags.
@@ -126,17 +132,30 @@ The job runs on Explorer with one H200 for at most 1 hour. Cluster paths: the sc
 
 ## 7. Tests
 
-`pytest tests/answering` (45 tests) needs no GPU: vLLM is swapped for a fake module whose model gives
-fixed replies. They cover:
+`pytest tests/answering` (180 tests) needs no GPU and no cluster.
 
-- the user message and the rules (the exact refusal sentence, the sources line);
-- the answer record and the atomic save;
+`test_run_answer.py` (61) swaps vLLM for a fake module whose model gives fixed replies:
+
+- the user message, the rules (the exact refusal sentence, the sources line), the answer record;
 - a full job: every question answered in order, the same rules and greedy settings, the run log;
-- saving after each batch, and a second job answering only what is left;
-- a finished file stopping the job before the model loads;
-- counting cut-off, "could not find" and thinking-tag answers;
-- the Qwen3 and Mistral settings;
-- each bad setting and bad input stopping the job before the model loads;
+- saving after each batch, a second job answering only what is left, a partial file that already
+  answers everything (finished without loading the model), and a finished file stopping the job;
+- counting cut-off, "could not find" and thinking-tag answers; the Qwen3 and Mistral settings;
+- **negative cases**, each stopping before the model loads with a message that names the fault:
+  an unset or wrong `MODEL_PATH`; an input that is missing, not JSON, not UTF-8, not a retrieval file,
+  missing a field, with a duplicate id, a question with no chunks, or a prompt field that is not text;
+  a results folder that cannot be made or written; a broken partial file, or one from another input;
+- **problems while running:** too few replies from the model, a full disk while saving, and a run
+  log that cannot be written (the answers are saved first);
 - every committed `output/retrieval/*/*_top5.json` passing the input check.
 
-Not tested: the real model load and generation (need vLLM and a GPU) and the Slurm job file.
+`test_answer_sbatch.py` (5) runs the job file with bash and a temporary home folder, and checks that
+it stops on an unset `MODEL_PATH`, a missing model folder, an empty `run_answer.py`, and a node
+without an H200, before any GPU work.
+
+`test_answers_on_real_data.py` (114) checks the 84 committed answer sets: 7 models per source and 3
+sets per model; each answers all 1,071 questions in the order of its retrieval file, with exactly the
+chunk ids that file gave, a non-empty answer and a known `finish_reason`; every model folder has a
+run log and no leftover partial files; and 133 answers hit the token cap.
+
+Not tested: the real model load and generation, which need vLLM and a GPU.

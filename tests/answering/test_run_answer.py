@@ -41,6 +41,7 @@ class FakeLLM:
     calls = []          # the chat_template_kwargs of every chat call
     replies = {}        # question text -> (text, finish_reason)
     fail_on_call = None # raise on this chat call (1 = the first), to stand in for a cut-off job
+    drop_on_call = None # give one reply too few on this chat call
 
     def __init__(self, model, **settings):
         FakeLLM.loads.append({"model": model, **settings})
@@ -56,13 +57,15 @@ class FakeLLM:
             outputs.append(SimpleNamespace(prompt_token_ids=[0] * 10,
                                            outputs=[SimpleNamespace(text="  " + reply + "\n", finish_reason=finish,
                                                                     token_ids=[0] * 3)]))
+        if FakeLLM.drop_on_call == len(FakeLLM.calls):
+            outputs = outputs[:-1]
         return outputs
 
 
 @pytest.fixture
 def job(monkeypatch, tmp_path):
     """A model folder, an input file with 3 questions, a results folder and the fake vLLM."""
-    FakeLLM.loads, FakeLLM.calls, FakeLLM.replies, FakeLLM.fail_on_call = [], [], {}, None
+    FakeLLM.loads, FakeLLM.calls, FakeLLM.replies, FakeLLM.fail_on_call, FakeLLM.drop_on_call = [], [], {}, None, None
     monkeypatch.setitem(sys.modules, "vllm", SimpleNamespace(__version__="0.0-fake", LLM=FakeLLM,
                                                              SamplingParams=lambda **settings: settings))
     model = tmp_path / "models" / "Qwen2.5-32B-Instruct"
@@ -281,8 +284,115 @@ def test_a_broken_partial_file_says_to_delete_it(job, content):
     assert FakeLLM.loads == []
 
 
+def test_a_model_path_that_is_a_file_is_refused(job, monkeypatch):
+    file = job.tmp / "models" / "model.bin"
+    file.write_bytes(b"x")
+    monkeypatch.setattr(run_answer, "MODEL_PATH", file)
+    with pytest.raises(SystemExit, match="model folder not found"):
+        run_answer.main()
+
+
+def test_home_expands_the_tilde():
+    assert run_answer.home("~/answering") == Path.home() / "answering"
+
+
+@pytest.mark.parametrize("change, fault", [
+    ({"question": 42}, "question q0001: 'question' must be text"),
+    ({"company": None}, "question q0001: 'company' must be text"),
+])
+def test_a_question_field_that_is_not_text_is_named(job, monkeypatch, change, fault):
+    monkeypatch.setattr(run_answer, "INPUT_FILE", write_input(job.tmp, [broken_question(**change)]))
+    with pytest.raises(SystemExit, match=fault):
+        run_answer.main()
+    assert FakeLLM.loads == []
+
+
+@pytest.mark.parametrize("field, value", [("text", 5), ("path", ["Guide"]), ("doc_key", None), ("company", 1)])
+def test_a_chunk_field_that_is_not_text_names_the_chunk(job, monkeypatch, field, value):
+    item = question("q0001")
+    item["retrieved"][1][field] = value
+    monkeypatch.setattr(run_answer, "INPUT_FILE", write_input(job.tmp, [item]))
+    with pytest.raises(SystemExit, match=f"question q0001: chunk q0001-c2: '{field}' must be text"):
+        run_answer.main()
+    assert FakeLLM.loads == []
+
+
 # ============================================================================
-# GROUP 5: the committed retrieval files are valid input
+# GROUP 5: problems while the job runs, and files that cannot be written
+# ============================================================================
+
+
+def test_a_results_folder_that_cannot_be_made_stops_before_the_model_loads(job, monkeypatch):
+    blocker = job.tmp / "not_a_folder"
+    blocker.write_text("x")
+    monkeypatch.setattr(run_answer, "OUT_ROOT", blocker)
+    with pytest.raises(SystemExit, match="cannot make the results folder"):
+        run_answer.main()
+    assert FakeLLM.loads == []
+
+
+def test_a_results_folder_that_cannot_be_written_stops_before_the_model_loads(job, monkeypatch):
+    monkeypatch.setattr(run_answer.os, "access", lambda path, mode: False)
+    with pytest.raises(SystemExit, match="cannot write to the results folder .*Set OUT_ROOT"):
+        run_answer.main()
+    assert FakeLLM.loads == []
+
+
+def test_a_partial_file_from_another_input_stops_before_the_model_loads(job):
+    job.folder.mkdir(parents=True)
+    (job.folder / "plain_chunks_filtered_answers.partial.json").write_text(
+        json.dumps({"answers": [{"id": "q0001"}, {"id": "q0999"}]}), encoding="utf-8")
+    with pytest.raises(SystemExit, match="answers to 1 questions that are not in the input file .*first: q0999"):
+        run_answer.main()
+    assert FakeLLM.loads == []
+
+
+def test_a_partial_file_that_answers_everything_is_finished_without_the_model(job):
+    job.folder.mkdir(parents=True)
+    done = [{"id": q, "answer": "a", "finish_reason": "stop"} for q in ("q0003", "q0001", "q0002")]
+    (job.folder / "plain_chunks_filtered_answers.partial.json").write_text(json.dumps({"answers": done}))
+    run_answer.main()
+    assert FakeLLM.loads == []
+    assert [a["id"] for a in answers_file(job)["answers"]] == ["q0001", "q0002", "q0003"]   # input order
+    log, = run_log(job)
+    assert log["answered_by_this_job"] == 0 and log["vllm"] is None
+
+
+def test_too_few_replies_stop_the_job_and_keep_the_earlier_batches(job, monkeypatch):
+    monkeypatch.setattr(run_answer, "BATCH_SIZE", 2)
+    FakeLLM.drop_on_call = 2
+    with pytest.raises(SystemExit, match="the model gave 0 replies for 1 questions"):
+        run_answer.main()
+    partial = json.loads((job.folder / "plain_chunks_filtered_answers.partial.json").read_text())
+    assert [a["id"] for a in partial["answers"]] == ["q0001", "q0002"]
+    assert not (job.folder / "plain_chunks_filtered_answers.json").exists()
+
+
+def test_save_json_names_a_file_it_cannot_write(tmp_path):
+    (tmp_path / "blocker").write_text("x")
+    with pytest.raises(SystemExit, match="cannot write .*blocker.*out.json"):
+        run_answer.save_json(tmp_path / "blocker" / "out.json", {"answers": []})
+
+
+def test_a_full_disk_while_saving_is_named(job, monkeypatch):
+    def full_disk(self, text, encoding):
+        raise OSError(28, "No space left on device")
+
+    monkeypatch.setattr(run_answer.Path, "write_text", full_disk)
+    with pytest.raises(SystemExit, match="cannot write .*partial.json: .*No space left on device"):
+        run_answer.main()
+
+
+def test_a_run_log_that_cannot_be_written_is_named_after_the_answers_are_saved(job):
+    job.folder.mkdir(parents=True)
+    (job.folder / "run_log.jsonl").mkdir()                       # a folder where the log file should be
+    with pytest.raises(SystemExit, match="the answers are saved, but the run log .* cannot be written"):
+        run_answer.main()
+    assert len(answers_file(job)["answers"]) == 3
+
+
+# ============================================================================
+# GROUP 6: the committed retrieval files are valid input
 # ============================================================================
 
 

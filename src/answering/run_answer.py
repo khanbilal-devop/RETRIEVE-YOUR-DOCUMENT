@@ -64,17 +64,34 @@ def make_user_message(item):
 
 
 def save_json(path, data):
-    """Write to a temporary file first, then rename. A job that is killed never leaves a half-written file."""
-    path.parent.mkdir(parents=True, exist_ok=True)
-    temp = path.with_name(path.name + ".tmp")
-    temp.write_text(json.dumps(data, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
-    temp.replace(path)
+    """Write to a temporary file first, then rename. A job that is killed never leaves a half-written file.
+    A write that fails (full disk, no permission) stops the job with a message that names the file."""
+    try:
+        path.parent.mkdir(parents=True, exist_ok=True)
+        temp = path.with_name(path.name + ".tmp")
+        temp.write_text(json.dumps(data, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
+        temp.replace(path)
+    except OSError as error:
+        raise SystemExit(f"cannot write {path}: {error}")
+
+
+def check_output_folder(folder):
+    """Make the results folder and check it can be written, before the model is loaded."""
+    try:
+        folder.mkdir(parents=True, exist_ok=True)
+    except OSError as error:
+        raise SystemExit(f"cannot make the results folder {folder}: {error}")
+    if not os.access(folder, os.W_OK):
+        raise SystemExit(f"cannot write to the results folder {folder}. Set OUT_ROOT to a folder you can write.")
 
 
 # The fields the input file must have: for the file, for each question, for each chunk.
 FILE_FIELDS = ["collection", "top_k", "questions"]
 QUESTION_FIELDS = ["id", "company", "type", "question", "retrieved"]
 CHUNK_FIELDS = ["rank", "chunk_id", "company", "doc_key", "path", "text"]
+# The fields that go into the prompt as text.
+QUESTION_TEXT_FIELDS = ["company", "question"]
+CHUNK_TEXT_FIELDS = ["company", "doc_key", "path", "text"]
 
 
 def read_input(path):
@@ -102,6 +119,9 @@ def read_input(path):
         for field in QUESTION_FIELDS:
             if field not in item:
                 raise SystemExit(f"{where}: the field '{field}' is missing")
+        for field in QUESTION_TEXT_FIELDS:
+            if not isinstance(item[field], str):
+                raise SystemExit(f"{where}: '{field}' must be text")
         if item["id"] in seen:
             raise SystemExit(f"{where}: this id appears twice")
         seen.add(item["id"])
@@ -113,11 +133,15 @@ def read_input(path):
             for field in CHUNK_FIELDS:
                 if field not in chunk:
                     raise SystemExit(f"{where}: a retrieved chunk has no '{field}'")
+            for field in CHUNK_TEXT_FIELDS:
+                if not isinstance(chunk[field], str):
+                    raise SystemExit(f"{where}: chunk {chunk['chunk_id']}: '{field}' must be text")
     return data
 
 
-def read_partial(path):
-    """The answers saved by an earlier job that was cut off ([] if there is no partial file)."""
+def read_partial(path, question_ids):
+    """The answers saved by an earlier job that was cut off ([] if there is no partial file).
+    They must belong to this input: an answer to a question the input does not have stops the job."""
     if not path.exists():
         return []
     try:
@@ -126,6 +150,10 @@ def read_partial(path):
         raise SystemExit(f"{path} is broken ({type(error).__name__}). Delete it to answer every question again.")
     if not isinstance(answers, list) or not all(isinstance(a, dict) and "id" in a for a in answers):
         raise SystemExit(f"{path} is broken (its answers have no ids). Delete it to answer every question again.")
+    foreign = [a["id"] for a in answers if a["id"] not in question_ids]
+    if foreign:
+        raise SystemExit(f"{path} has answers to {len(foreign)} questions that are not in the input file "
+                         f"(first: {foreign[0]}). It belongs to another input. Delete it or use the right INPUT_FILE.")
     return answers
 
 
@@ -157,9 +185,10 @@ def main():
     if out_file.exists():
         print(f"{out_file} already exists. Nothing to do. Not loading the model.", flush=True)
         return
+    check_output_folder(model_folder)
 
     # Answers saved by an earlier job that was cut off. We keep them and answer only the rest.
-    answers = read_partial(partial_file)
+    answers = read_partial(partial_file, {item["id"] for item in questions})
     done_ids = set(answer["id"] for answer in answers)
     todo = [item for item in questions if item["id"] not in done_ids]
     print(f"already answered: {len(answers)} | left to answer: {len(todo)}", flush=True)
@@ -204,6 +233,10 @@ def main():
             outputs = llm.chat(conversations, SamplingParams(temperature=0.0, max_tokens=MAX_NEW_TOKENS),
                                use_tqdm=False, chat_template_kwargs=template_settings)
             generate_seconds += time.time() - generate_start
+            # One reply per question, or answers would go missing without a word.
+            if len(outputs) != len(batch):
+                raise SystemExit(f"the model gave {len(outputs)} replies for {len(batch)} questions. "
+                                 "Stopping; the answers of earlier batches are kept in the partial file.")
 
             for item, output in zip(batch, outputs):
                 answers.append(make_answer(item, output))
@@ -234,23 +267,31 @@ def main():
     if think_tags:
         print("WARNING: some answers contain thinking tags, so thinking is NOT off for this model.")
 
-    with open(model_folder / "run_log.jsonl", "a", encoding="utf-8") as log:   # one line per job
-        log.write(json.dumps({
-            "time": datetime.now().isoformat(timespec="seconds"),
-            "model": MODEL_PATH.name,
-            "vllm": vllm_version,
-            "slurm_job": os.environ.get("SLURM_JOB_ID"),
-            "collection": data["collection"],
-            "questions": len(questions),
-            "answered_by_earlier_jobs": len(final_answers) - len(todo),
-            "answered_by_this_job": len(todo),
-            "load_seconds": round(load_seconds, 1),
-            "generate_seconds": round(generate_seconds, 1),
-            "cut_off": cut_off,
-            "think_tags": think_tags,
-            "no_answer": no_answer,
-            **totals,
-        }) + "\n")
+    write_log_line(model_folder / "run_log.jsonl", {
+        "time": datetime.now().isoformat(timespec="seconds"),
+        "model": MODEL_PATH.name,
+        "vllm": vllm_version,
+        "slurm_job": os.environ.get("SLURM_JOB_ID"),
+        "collection": data["collection"],
+        "questions": len(questions),
+        "answered_by_earlier_jobs": len(final_answers) - len(todo),
+        "answered_by_this_job": len(todo),
+        "load_seconds": round(load_seconds, 1),
+        "generate_seconds": round(generate_seconds, 1),
+        "cut_off": cut_off,
+        "think_tags": think_tags,
+        "no_answer": no_answer,
+        **totals,
+    })
+
+
+def write_log_line(path, record):
+    """Add one line to the run log. A failed write stops with a message, after the answers are saved."""
+    try:
+        with open(path, "a", encoding="utf-8") as log:
+            log.write(json.dumps(record) + "\n")
+    except OSError as error:
+        raise SystemExit(f"the answers are saved, but the run log {path} cannot be written: {error}")
 
 
 # True only when the file is started directly (python run_answer.py), not when another file imports it.
