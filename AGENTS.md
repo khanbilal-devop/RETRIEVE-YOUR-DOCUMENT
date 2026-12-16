@@ -13,7 +13,7 @@ layer's output comparable across sources, chunk types and models.
 ## Layout in one glance
 
 - One folder per layer under `src/`: `config/`, `ingestion/`, `parsing/`, `chunking/`, `enrichment/`, `embedding/`, `indexing/`,
-  `retrieval/`, `answering/`. The code of layer X is in `src/X/` and its tests in `tests/X/`; a folder X at the top holds only its Slurm files, logs or data (chunking keeps its docs in `src/chunking/docs/`; enrichment keeps its docs, Slurm jobs and logs in `src/enrichment/`). A layer reads the output of the layer before it.
+  `retrieval/`, `answering/`. The code of layer X is in `src/X/` and its tests in `tests/X/`; each layer keeps its docs in `src/X/docs/`, and enrichment and answering keep their Slurm jobs in `src/X/cluster/`. A layer reads the output of the layer before it.
 - Generated data is committed on purpose: layers 1 to 7 write to `output/` (registry, parsed,
   chunks, enriched_chunks, embeddings, indexes, retrieval); layer 6's vector stores in `output/indexes/` are git-ignored (Chroma's database is over GitHub's 100 MB file limit), and `data/` holds the answers.
   The downloaded models (BGE-M3, the reranker, BM25) are in `libraries/embedding_models/`, git-ignored. `input/` is a
@@ -25,8 +25,8 @@ layer's output comparable across sources, chunk types and models.
 ## Folder map (layers reviewed so far)
 
 Each layer below has been reviewed and refactored. Layers 1 to 6 have one runner each; retrieval has
-one module per chunk type. The map grows as the other folders (answering, experiments) are reviewed;
-until then, see README.md for those.
+one module per chunk type; answering is one GPU script. The map grows as `experiments/` is reviewed;
+until then, see README.md for it.
 
 | # | Layer | Code | Tests | Run (from the repo root) | Output |
 |---|---|---|---|---|---|
@@ -38,12 +38,14 @@ until then, see README.md for those.
 | 5 | Embedding | `src/embedding/` | `tests/embedding/` | `python -m src.embedding.runner [--source] [--variant]` | `output/embeddings/<variant>/<md\|docx\|pymupdf\|docling>/` |
 | 6 | Indexing | `src/indexing/` (`load_chroma.py`, `load_qdrant.py`) | `tests/indexing/` | start Chroma and Qdrant, then `python -m src.indexing.runner [--store chroma\|qdrant] [--source]` | 12 collections in `output/indexes/chroma_db/` and `output/indexes/qdrant_storage/` (git-ignored, rebuilt from the vectors) |
 | 7 | Retrieval | `src/retrieval/`: `plain/`, `with_path/` (Chroma), `enriched/` (Qdrant: `retrieve_top50.py`, then `rerank_top5.py`), `common.py` (questions, company fix, Chroma search, `retrieval_file`) | `tests/retrieval/` | start the store, then `python -m src.retrieval.<plain\|with_path>.retrieve_top5 [collection]` or `python -m src.retrieval.enriched.retrieve_top50` then `.rerank_top5` | `output/retrieval/<md\|docx\|pymupdf\|docling>/`: `plain_chunks_top5.json`, `chunks_with_path_top5.json`, `enriched_chunks_top50.json`, `enriched_chunks_reranked_top5.json` |
+| 8 | Answering | `src/answering/`: `run_answer.py`, `cluster/slurm/answer.sbatch` | `tests/answering/` | GPU only: upload `run_answer.py` and a retrieval file, then `sbatch --export=ALL,MODEL_PATH=<model>,INPUT_FILE=<file> answer.sbatch` on the Slurm cluster | `data/answers/<md\|docx\|pdf_pymupdf\|pdf_docling>/<model>/<collection>_answers.json` (the 84 published sets; do not overwrite) |
 
 Each of these layers explains its process and its files in its own `docs/` folder:
 `src/ingestion/docs/ingestion.md`, `src/parsing/docs/parsing.md`, `src/chunking/docs/chunking.md`
 (and the rules in `rules_for_chunking.md`), `src/enrichment/docs/rules_for_enrichment.md`,
 `src/embedding/docs/embedding.md`, `src/indexing/docs/indexing.md` (the 12 collections and what each record holds)
-and `src/retrieval/docs/retrieval.md` (the company filter, how each chunk type is searched, the output files).
+`src/retrieval/docs/retrieval.md` (the company filter, how each chunk type is searched, the output files)
+and `src/answering/docs/answering.md` (the prompt, the 7 models, the cluster steps, the answer record).
 Read the one for a layer before changing it.
 
 What every reviewed runner does the same way:
@@ -67,7 +69,7 @@ Every source is handled the same way in every layer: `md`, `docx`, `pdf/pymupdf`
    and `src/enrichment/docs/rules_for_enrichment.md`. If a rule changes, change the document first, then the code and tests.
 2. **Code style.** Simple, plain Python with a short comment on each step. Small functions, clear names,
    no clever one-liners. Copy the style of the nearby files.
-3. **Tests.** `pytest` must stay green (640 tests (two marked as known failures), about 30 seconds, run from the repo root). Add a
+3. **Tests.** `pytest` must stay green (685 tests (two marked as known failures), about 30 seconds, run from the repo root). Add a
    test for new behaviour. Put tests in `tests/<layer>/`; `pytest.ini` already points at `tests/`.
 4. **Run from the repo root** with `python -m <module>`, for example `python -m src.chunking.runner`. Use the project's `.venv` (Python 3.12).
 5. **Keep runs safe to repeat.** Runners skip or continue finished work. Do not change that, and do not overwrite finished results without being asked.
@@ -78,7 +80,7 @@ Every source is handled the same way in every layer: `md`, `docx`, `pdf/pymupdf`
    `node_modules/`, or any key or credential.
 8. **GPU steps run on a Slurm cluster** (enrichment and answering, with vLLM). You cannot run them locally.
    The cluster files use that cluster's own paths: enrichment's in `src/enrichment/cluster/`,
-   answering's in `answering/slurm/` with `src/answering/run_answer.py`.
+   answering's in `src/answering/cluster/slurm/` with `src/answering/run_answer.py`.
 9. **Judge numbers.** Scores are out of 100 (correct + 0.5 x partly). Quote a difference with its 95%
    interval, and call it a tie when the interval holds 0. The judge is an LLM and no person has checked it.
 10. **Commits.** One sentence that says what was added and why. Do not commit unless asked.

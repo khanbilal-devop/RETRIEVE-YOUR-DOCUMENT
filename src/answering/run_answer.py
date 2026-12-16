@@ -1,16 +1,21 @@
-# run_answer.py
-#
-# What this script does:
-#   For every benchmark question, give the model the question and its top 5 retrieved chunks,
-#   and ask it to answer from those chunks only. One model per job (the sbatch file sets MODEL_PATH).
-#
-# Input:  the file made by retrieve_top5.py (questions + their top 5 chunks).
-# Output: <OUT_ROOT>/<model name>/<collection>_answers.json, one record per question.
-#
-# Saving: the answers are saved after every batch of BATCH_SIZE questions in a "partial" file.
-# If the job is cut off (time limit, crash), the next job reads the partial file and answers
-# only the questions that are left. The final answers file is written when all are done.
-# If the final answers file already exists, the script stops BEFORE loading the model.
+"""Layer 8: answer every benchmark question from its retrieved chunks (GPU, vLLM, one model per job).
+
+For every question the model gets the question and its top 5 chunks, and is asked to answer from
+those chunks only. The Slurm job src/answering/cluster/slurm/answer.sbatch sets MODEL_PATH.
+
+Input:  one retrieval file (output/retrieval/<source>/<chunk type>_top5.json), uploaded to the cluster.
+Output: <OUT_ROOT>/<model name>/<collection>_answers.json, one record per question,
+        and one line per job in <OUT_ROOT>/<model name>/run_log.jsonl.
+
+Saving: the answers are saved after every batch of BATCH_SIZE questions in a "partial" file.
+If the job is cut off (time limit, crash), the next job reads the partial file and answers only
+the questions that are left. The final answers file is written when all are done. If it already
+exists, the script stops BEFORE loading the model.
+
+Bad input (no model folder, an input file that is not a retrieval file, a broken partial file)
+stops the job before the model is loaded, with a message that names the file and the fault.
+The process is explained in src/answering/docs/answering.md.
+"""
 
 import gc
 import json
@@ -66,6 +71,64 @@ def save_json(path, data):
     temp.replace(path)
 
 
+# The fields the input file must have: for the file, for each question, for each chunk.
+FILE_FIELDS = ["collection", "top_k", "questions"]
+QUESTION_FIELDS = ["id", "company", "type", "question", "retrieved"]
+CHUNK_FIELDS = ["rank", "chunk_id", "company", "doc_key", "path", "text"]
+
+
+def read_input(path):
+    """Read one retrieval file and check it has everything the prompt and the answer record use.
+    Stops with a message that names the file, the question and the missing field."""
+    if not path.is_file():
+        raise SystemExit(f"input file not found: {path}")
+    try:
+        data = json.loads(path.read_text(encoding="utf-8"))
+    except (json.JSONDecodeError, UnicodeDecodeError) as error:
+        raise SystemExit(f"{path} is not a valid JSON file ({error})")
+    if not isinstance(data, dict):
+        raise SystemExit(f"{path}: expected a retrieval file (an object with {', '.join(FILE_FIELDS)})")
+    for field in FILE_FIELDS:
+        if field not in data:
+            raise SystemExit(f"{path}: the field '{field}' is missing")
+    if not isinstance(data["questions"], list) or not data["questions"]:
+        raise SystemExit(f"{path}: 'questions' must be a list with at least one question")
+
+    seen = set()
+    for n, item in enumerate(data["questions"]):
+        where = f"{path}, question {item.get('id', n + 1) if isinstance(item, dict) else n + 1}"
+        if not isinstance(item, dict):
+            raise SystemExit(f"{where}: expected an object")
+        for field in QUESTION_FIELDS:
+            if field not in item:
+                raise SystemExit(f"{where}: the field '{field}' is missing")
+        if item["id"] in seen:
+            raise SystemExit(f"{where}: this id appears twice")
+        seen.add(item["id"])
+        if not isinstance(item["retrieved"], list) or not item["retrieved"]:
+            raise SystemExit(f"{where}: 'retrieved' must be a list with at least one chunk")
+        for chunk in item["retrieved"]:
+            if not isinstance(chunk, dict):
+                raise SystemExit(f"{where}: a retrieved chunk is not an object")
+            for field in CHUNK_FIELDS:
+                if field not in chunk:
+                    raise SystemExit(f"{where}: a retrieved chunk has no '{field}'")
+    return data
+
+
+def read_partial(path):
+    """The answers saved by an earlier job that was cut off ([] if there is no partial file)."""
+    if not path.exists():
+        return []
+    try:
+        answers = json.loads(path.read_text(encoding="utf-8"))["answers"]
+    except (json.JSONDecodeError, UnicodeDecodeError, KeyError, TypeError) as error:
+        raise SystemExit(f"{path} is broken ({type(error).__name__}). Delete it to answer every question again.")
+    if not isinstance(answers, list) or not all(isinstance(a, dict) and "id" in a for a in answers):
+        raise SystemExit(f"{path} is broken (its answers have no ids). Delete it to answer every question again.")
+    return answers
+
+
 def make_answer(item, output):
     """Turn one model output into the record we save for a question."""
     return {
@@ -80,12 +143,12 @@ def make_answer(item, output):
 
 
 def main():
+    # Check the settings and the input before anything else, so a mistake costs seconds, not a GPU job.
+    if MODEL_PATH == Path("."):
+        raise SystemExit("MODEL_PATH is not set. The job file passes it: sbatch --export=ALL,MODEL_PATH=<model folder> ...")
     if not MODEL_PATH.is_dir():
         raise SystemExit(f"model folder not found: '{MODEL_PATH}'")
-    if not INPUT_FILE.exists():
-        raise SystemExit(f"input file not found: {INPUT_FILE}")
-
-    data = json.loads(INPUT_FILE.read_text(encoding="utf-8"))
+    data = read_input(INPUT_FILE)
     questions = data["questions"]
     model_folder = OUT_ROOT / MODEL_PATH.name
     out_file = model_folder / (data["collection"] + "_answers.json")
@@ -96,9 +159,7 @@ def main():
         return
 
     # Answers saved by an earlier job that was cut off. We keep them and answer only the rest.
-    answers = []
-    if partial_file.exists():
-        answers = json.loads(partial_file.read_text(encoding="utf-8"))["answers"]
+    answers = read_partial(partial_file)
     done_ids = set(answer["id"] for answer in answers)
     todo = [item for item in questions if item["id"] not in done_ids]
     print(f"already answered: {len(answers)} | left to answer: {len(todo)}", flush=True)
@@ -192,5 +253,6 @@ def main():
         }) + "\n")
 
 
+# True only when the file is started directly (python run_answer.py), not when another file imports it.
 if __name__ == "__main__":
     main()

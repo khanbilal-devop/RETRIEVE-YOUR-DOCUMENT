@@ -84,10 +84,9 @@ src/               all the code, one folder per layer (src/<layer>/)
   indexing/        layer 6   load_chroma.py, load_qdrant.py (and the BM25 keyword index), runner.py, docs/indexing.md
   retrieval/       layer 7   one folder per chunk type: plain/, with_path/ (Chroma), enriched/ (Qdrant: retrieve_top50.py, rerank_top5.py);
                              common.py (the questions and the Chroma search shared by plain and with_path), docs/retrieval.md
-  answering/       layer 8   run_answer.py (GPU, vLLM)
+  answering/       layer 8   run_answer.py (GPU, vLLM), cluster/slurm/answer.sbatch, docs/answering.md
 tests/             one test folder per layer (tests/<layer>/), listed in pytest.ini
 libraries/         embedding_models/: BGE-M3, the reranker and BM25, downloaded on first use (git-ignored)
-answering/slurm/   answer.sbatch
 input/             the RAG-Multi-Corpus clone: datasets/ (the documents and the question file), bechmark/ (git-ignored, see Setup)
 output/
   registry/        layer 1 output, one registry.jsonl per company and format
@@ -136,7 +135,7 @@ judge labels), so you can read and analyse them without running any layer.
 Everything is run from the repo root with `python -m`. Paths come from `default.yaml`.
 
 ```bash
-pytest                                         # 640 tests (two marked as known failures), about 30 seconds
+pytest                                         # 685 tests (two marked as known failures), about 30 seconds
 
 # layers 1 to 3 (laptop)
 python -m src.ingestion.runner
@@ -180,7 +179,7 @@ python -m src.retrieval.plain.retrieve_top5 plain_chunks_docling   # other sourc
 ```
 
 **Layer 8, answering (GPU, Slurm).** Upload one retrieval file and `src/answering/run_answer.py` to the
-cluster, then submit `answering/slurm/answer.sbatch` with the model folder (`MODEL_PATH`), and
+cluster, then submit `src/answering/cluster/slurm/answer.sbatch` with the model folder (`MODEL_PATH`), and
 optionally `INPUT_FILE` and `OUT_ROOT`, in `--export`. It uses vLLM 0.11.2 on one H200, saves partial
 results every 100 questions and continues after a cut-off. The result is
 `<OUT_ROOT>/<model>/<collection>_answers.json` plus a `run_log.jsonl` line per run (load time,
@@ -293,7 +292,7 @@ three are small. Scripts, prompts and a size-versus-quality chart are in `experi
 - **Tests.** Each layer has its tests in `tests/<layer>/`. `pytest` must stay green (`pytest.ini` points at `tests/`). New behaviour gets a test.
 - **Safe to rerun.** Runners, enrichment, retrieval reranking and answering are written so that a second run continues or skips finished work.
 - **Do not commit** `input/` (the dataset, a separate clone), `.venv/`, `libraries/`, `output/indexes/` (all git-ignored), or any credentials. The results (data, vectors, labels) are committed on purpose, so the experiments can be checked.
-- **Hard-coded cluster paths.** `src/enrichment/cluster/slurm`, `answering/slurm` and the two cluster scripts use paths of the Northeastern Explorer cluster (`~/answering`, `~/enrichment`, `/scratch`). Change them for your own cluster.
+- **Hard-coded cluster paths.** `src/enrichment/cluster/slurm`, `src/answering/cluster/slurm` and the two cluster scripts use paths of the Northeastern Explorer cluster (`~/answering`, `~/enrichment`, `/scratch`). Change them for your own cluster.
 - **Commit messages** describe what was added and why, in one sentence.
 
 ## Known gaps and ideas
