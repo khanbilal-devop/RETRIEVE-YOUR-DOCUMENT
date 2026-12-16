@@ -120,6 +120,8 @@ def main():
     # The sample file has a list called "chunks". Each item says which file the chunk is in
     # and what its id is. .read_text() reads the whole file as text, json.loads makes it data.
     
+    if not SAMPLE_FILE.is_file():
+        raise SystemExit(f"sample file not found: {SAMPLE_FILE}. Set SAMPLE_FILE.")
     sample = json.loads(SAMPLE_FILE.read_text())["chunks"]
     
     # Group the wanted ids by chunk file: {chunk file: {id, id, ...}}.
@@ -147,6 +149,9 @@ def main():
             continue                                  # skip this file, go on to the next one
     
         document = document_file.read_text()          # the whole document, as one piece of text
+        if not chunk_file.is_file():
+            print("NO CHUNK FILE FOUND:", chunk_file, flush=True)
+            continue                                  # skip this file, go on to the next one
         all_chunks = json.loads(chunk_file.read_text())
         wanted = [c for c in all_chunks if c["id"] in ids_by_file[chunk_file]]   # only the sample ones
         jobs.append((chunk_file, wanted))
@@ -160,6 +165,9 @@ def main():
             )
     
     print(f"model: {MODEL_PATH.name} | {len(conversations)} chunks from {len(jobs)} documents", flush=True)
+    if not conversations:
+        # Nothing to ask: stop before spending minutes loading the model.
+        raise SystemExit("no sample chunks found: check SAMPLE_FILE and CHUNKS_DIR. Not loading the model.")
     
     # ---- 7. Load the model into vLLM ----------------------------------------------------
     # vLLM is the library (installed in ~/vllm-env) that runs the model fast.

@@ -461,10 +461,15 @@ def main():
     if not MODEL_PATH.is_dir():
         raise SystemExit(f"model folder not found: '{MODEL_PATH}'. Check model.txt.")
     summary_mod, keywords_mod, related_mod = load_script("summary"), load_script("keywords"), load_script("related")
-    if REPAIR:
-        repair(summary_mod)
-    else:
-        enrich(summary_mod, keywords_mod, related_mod)
+    try:
+        if REPAIR:
+            repair(summary_mod)
+        else:
+            enrich(summary_mod, keywords_mod, related_mod)
+    except OSError as error:
+        # A full disk or a folder we may not write to. In normal mode the results folder and
+        # MODEL.txt are written before the model loads, so this usually stops before any GPU time.
+        raise SystemExit(f"cannot read or write the files: {error}")
 
 
 if __name__ == "__main__":

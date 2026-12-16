@@ -205,7 +205,9 @@ Explorer HPC cluster. It cannot run on a laptop.
   is left the job stops before loading the model.
 - **Bad input stops early:** every chunk file is read and checked (valid JSON, a list of chunks,
   each with text `id`, `text` and `path`) before the model is loaded. A broken file stops the job
-  with a message that names the file, the chunk and the fault. An empty `MODEL_PATH` stops it too.
+  with a message that names the file, the chunk and the fault. An empty `MODEL_PATH` stops it too,
+  and so does a results folder that cannot be written. The three step scripts stop before loading
+  the model if the sample file is missing or none of its chunks are found.
 - **Record:** `{...chunk fields, "enrichment": {summary, questions, keywords, related_words,
   dropped_keywords, dropped_related_words}, "missing": []}`. `null` means nothing usable;
   `[]` means the model gave none.

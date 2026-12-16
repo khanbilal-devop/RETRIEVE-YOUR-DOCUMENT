@@ -371,3 +371,31 @@ def test_when_the_tokenizer_fails_a_rough_length_is_used(monkeypatch, tmp_path):
     run_full.enrich(SUMMARY, KEYWORDS, RELATED)
     summary_messages = [c[1]["content"] for c in model.calls[0][0] if c[0]["content"] == SUMMARY.SYSTEM]
     assert all("The whole document is too long to show." in m for m in summary_messages)
+
+
+def test_repair_skips_a_chunk_whose_document_is_gone(monkeypatch, tmp_path, capsys):
+    enrich_with_a_failed_summary(monkeypatch, tmp_path, GOOD_REPLIES[SUMMARY.SYSTEM])
+    (tmp_path / "document" / "Acme" / "md" / "Guide.md").unlink()
+    monkeypatch.setattr(run_full, "load_model", no_model)
+    run_full.repair(SUMMARY)
+    out = capsys.readouterr().out
+    assert "NO DOCUMENT FOUND: Acme/md/guide.json" in out and "Nothing to repair" in out
+    assert read_md_result(tmp_path)["missing"] == [run_full.SUMMARY_FAILED]      # left as it was
+
+
+def test_repair_leaves_out_a_too_long_document(monkeypatch, tmp_path):
+    model = enrich_with_a_failed_summary(monkeypatch, tmp_path, GOOD_REPLIES[SUMMARY.SYSTEM])
+    monkeypatch.setattr(run_full, "MAX_PROMPT_TOKENS", 5)
+    run_full.repair(SUMMARY)
+    (conversation,) = model.calls[0][0]
+    assert "The whole document is too long to show." in conversation[1]["content"]
+    assert read_md_result(tmp_path)["missing"] == []
+
+
+def test_repair_uses_a_rough_length_when_the_tokenizer_fails(monkeypatch, tmp_path):
+    model = enrich_with_a_failed_summary(monkeypatch, tmp_path, GOOD_REPLIES[SUMMARY.SYSTEM])
+    model.get_tokenizer = lambda: SimpleNamespace(encode=lambda text: 1 / 0)
+    monkeypatch.setattr(run_full, "MAX_PROMPT_TOKENS", 5)
+    run_full.repair(SUMMARY)
+    (conversation,) = model.calls[0][0]
+    assert "The whole document is too long to show." in conversation[1]["content"]

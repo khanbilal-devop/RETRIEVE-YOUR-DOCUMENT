@@ -177,3 +177,35 @@ def test_an_unknown_failure_kind_is_left_alone():
     record = {"enrichment": {}, "missing": ["keywords: bad reply"],
               "failures": {"keywords": {"reason": "r", "raw_reply": "no json"}}}
     assert fix.fix_record(record) == [] and "keywords" in record["failures"]
+
+
+# ============================================================================
+# GROUP 5: files that cannot be written
+# ============================================================================
+
+
+def test_a_results_folder_that_cannot_be_made_stops_before_the_model(monkeypatch, tmp_path):
+    monkeypatch.setattr(run_full, "CHUNKS_DIR", tmp_path / "chunks")
+    monkeypatch.setattr(run_full, "DOCS_DIR", tmp_path / "document")
+    monkeypatch.setattr(run_full, "OUT_DIR", write(tmp_path / "results", "a file, not a folder"))
+    monkeypatch.setattr(run_full, "MODEL_PATH", tmp_path / "Qwen2.5-32B-Instruct")
+    monkeypatch.setattr(run_full, "REPAIR", False)
+    monkeypatch.setattr(run_full, "load_model", no_model)
+    (tmp_path / "Qwen2.5-32B-Instruct").mkdir()
+    write(tmp_path / "chunks" / "Acme" / "docx" / "guide.json", json.dumps([good_chunk()]))
+    with pytest.raises(SystemExit, match="cannot read or write the files: .*results"):
+        run_full.main()
+
+
+@pytest.mark.parametrize("error", [PermissionError("Permission denied: 'results/run_log.jsonl'"),
+                                   OSError(28, "No space left on device")])
+def test_a_write_error_during_the_run_is_a_clear_message(monkeypatch, tmp_path, error):
+    monkeypatch.setattr(run_full, "MODEL_PATH", tmp_path)
+    monkeypatch.setattr(run_full, "REPAIR", True)
+
+    def fail(*modules):
+        raise error
+
+    monkeypatch.setattr(run_full, "repair", fail)
+    with pytest.raises(SystemExit, match="cannot read or write the files: "):
+        run_full.main()
