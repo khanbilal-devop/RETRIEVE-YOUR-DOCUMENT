@@ -53,11 +53,11 @@ python3 -m src.app                     # the same without Docker (on Windows: py
 ```
 
 No settings and no key are needed. Without Docker nothing has to be installed either, as the site
-uses only Python's standard library; if port 8000 is taken, add `--port 8001`. The site has six
-pages: an overview (which choice moves the score most, the main findings), chunk types (how often
-each chunk type's top 5 held every fact, and what the answers scored for complete, partial and
-missing retrieval), beyond retrieval (where the model still matters when every fact was retrieved,
-with worked examples), models, the judge (its checks and any fresh runs), and the method.
+uses only Python's standard library; if port 8000 is taken, see [Port already in use](#port-already-in-use).
+The site has six pages: an overview (which choice moves the score most, the main findings), chunk
+types (how often each chunk type's top 5 held every fact, and what the answers scored for complete,
+partial and missing retrieval), beyond retrieval (where the model still matters when every fact was
+retrieved, with worked examples), models, the judge (its checks and any fresh runs), and the method.
 
 The models behind these results:
 
@@ -90,6 +90,7 @@ cp .env.example .env                   # then open .env and fill in the lines fo
 | `ANTHROPIC_API_KEY` | your API key ([create one](https://platform.claude.com/keys/api-keys)) | leave empty |
 | `OLLAMA_HOST` | leave empty | leave empty for Ollama on this machine; for Ollama on another machine, its address, e.g. `http://192.168.1.20:11434` |
 | `JUDGE_QUESTIONS` | how many questions: a number, or `all` (1,071); empty means 100 | the same |
+| `APP_PORT` | leave empty (port 8000), or another port if 8000 is taken ([Port already in use](#port-already-in-use)) | the same |
 
 Then run it:
 
@@ -111,6 +112,44 @@ python3 -m src.app --fresh-judge                                       # the sam
   `scores.json`. A stopped run carries on where it stopped when you run the same command again.
 
 Details: [src/app/docs/app.md](src/app/docs/app.md).
+
+### Port already in use
+
+The site uses port 8000 on this machine (or `APP_PORT`). If another program already listens there,
+often an earlier `python3 -m src.app` or this site still running in Docker, the site cannot start:
+
+- Without Docker, `python3 -m src.app` stops at once and says so, with what to do.
+- Docker notices only at the very end of `docker compose up --build`, after the build, where the
+  error is easy to miss. It reads like one of these (the first when another program holds the port,
+  the second when another container does):
+
+  ```
+  Error response from daemon: ports are not available: exposing port TCP 0.0.0.0:8000 -> 127.0.0.1:0: listen tcp 0.0.0.0:8000: bind: address already in use
+  Error response from daemon: failed to set up container networking: ... Bind for 0.0.0.0:8000 failed: port is already allocated
+  ```
+
+  To get the clear message before Docker starts, check the port first:
+
+  ```bash
+  python3 -m src.app --check-port && docker compose up --build
+  ```
+
+Find what is using the port, then fix it one of two ways:
+
+```bash
+lsof -nP -iTCP:8000 -sTCP:LISTEN       # the program on port 8000 (Windows: netstat -ano | findstr :8000)
+docker compose ps                      # is this site's container running, and on which port?
+```
+
+1. Stop that program: Ctrl+C in its window, `kill <PID>` with the PID that `lsof` shows, or
+   `docker compose down` if it is this site in Docker.
+2. Or use another port: `APP_PORT=8003 docker compose up --build` (or put `APP_PORT=8003` in `.env`),
+   or `python3 -m src.app --port 8003` without Docker; then open http://localhost:8003.
+
+A 200 from http://localhost:8000 (a page that loads) does not prove that Docker is serving the site:
+another program on the port can answer there instead, and on a Mac a second server can even start on
+127.0.0.1:8000 while Docker holds the port. `docker compose ps` shows whether the container is
+running and which port it uses.
 
 ### Running the pipeline layers again: not possible
 
@@ -205,7 +244,8 @@ src/               all the code, one folder per layer (src/<layer>/)
                              common.py (the questions and the Chroma search shared by plain and with_path), docs/retrieval.md
   answering/       layer 8   run_answer.py (GPU, vLLM), cluster/slurm/answer.sbatch, docs/answering.md
   app/             the results site: published.py (reads the results), gaps.py (paired differences),
-                   judge.py (fresh judge run), settings.py (reads .env), layout.py and charts.py (page frame, SVG charts), pages/ (one module per page), server.py, docs/app.md
+                   judge.py (fresh judge run), settings.py (reads .env), port_check.py (is the port free?),
+                   layout.py and charts.py (page frame, SVG charts), pages/ (one module per page), server.py, docs/app.md
 tests/             one test folder per layer (tests/<layer>/), listed in pytest.ini
 libraries/         embedding_models/: BGE-M3, the reranker and BM25, downloaded on first use (git-ignored)
 input/             the RAG-Multi-Corpus clone: datasets/ (the documents and the question file), bechmark/ (git-ignored, see Setup)
@@ -263,7 +303,7 @@ from the clone (the ones that need the git-ignored data skip); the layer command
 record of how each layer was run, and need what [this list](#running-the-pipeline-layers-again-not-possible) names.
 
 ```bash
-pytest                                         # 991 tests (two marked as known failures), about a minute
+pytest                                         # 1,007 tests (two marked as known failures), about a minute
 
 # layers 1 to 3 (laptop)
 python -m src.ingestion.runner
