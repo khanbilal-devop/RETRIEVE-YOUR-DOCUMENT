@@ -77,3 +77,43 @@ def test_a_wrong_argument_stops_with_usage(argv, capsys):
     with pytest.raises(SystemExit) as stop:
         runner.main(argv)
     assert stop.value.code == 2 and "usage:" in capsys.readouterr().err
+
+
+# ---- which load function each store uses ---------------------------------------
+
+
+def write_vector_files(*folders):
+    """Empty stand-ins for the two files check_vectors looks for."""
+    for folder in folders:
+        folder.mkdir(parents=True, exist_ok=True)
+        (folder / "vectors.npy").write_bytes(b"")
+        (folder / "ids.json").write_text("[]", encoding="utf-8")
+
+
+def test_a_chroma_load_goes_to_load_variant_with_its_folder_and_source(monkeypatch, tmp_path):
+    from src.indexing import load_chroma
+    calls = []
+    monkeypatch.setattr(load_chroma, "load_variant", lambda folder, name, source: calls.append((folder, name, source)))
+    write_vector_files(tmp_path / "plain")
+    runner.load_one("chroma", "plain_chunks_docx", "docx", [tmp_path / "plain"])
+    assert calls == [(tmp_path / "plain", "plain_chunks_docx", "docx")]
+
+
+def test_a_qdrant_load_goes_to_load_enriched_with_both_folders(monkeypatch, tmp_path):
+    from src.indexing import load_qdrant
+    calls = []
+    monkeypatch.setattr(load_qdrant, "load_enriched",
+                        lambda text, summary, collection, source: calls.append((text, summary, collection, source)))
+    write_vector_files(tmp_path / "text", tmp_path / "summary")
+    runner.load_one("qdrant", "enriched_chunks", "md", [tmp_path / "text", tmp_path / "summary"])
+    assert calls == [(tmp_path / "text", tmp_path / "summary", "enriched_chunks", "md")]
+
+
+def test_load_one_checks_the_files_before_calling_a_store(monkeypatch, tmp_path):
+    from src.indexing import load_qdrant
+    called = []
+    monkeypatch.setattr(load_qdrant, "load_enriched", lambda *args, **kwargs: called.append(True))
+    write_vector_files(tmp_path / "text")
+    with pytest.raises(FileNotFoundError, match="summary"):
+        runner.load_one("qdrant", "enriched_chunks", "md", [tmp_path / "text", tmp_path / "summary"])
+    assert called == []

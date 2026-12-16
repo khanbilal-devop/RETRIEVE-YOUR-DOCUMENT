@@ -134,7 +134,7 @@ judge labels), so you can read and analyse them without running any layer.
 Everything is run from the repo root with `python -m`. Paths come from `default.yaml`.
 
 ```bash
-pytest                                         # 551 tests (two marked as known failures), about 30 seconds
+pytest                                         # 594 tests (two marked as known failures), about 30 seconds
 
 # layers 1 to 3 (laptop)
 python -m src.ingestion.runner

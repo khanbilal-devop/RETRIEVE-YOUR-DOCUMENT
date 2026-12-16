@@ -25,8 +25,11 @@ src/indexing/
   load_qdrant.py   fill one Qdrant collection (two vectors + a BM25 keyword index per chunk)
   docs/            this file
 tests/indexing/
-  test_indexing_runner.py   collection names, the load plan, missing vector files, failures and the exit code
-  test_load_qdrant.py       the Qdrant record: payload per format, keyword text, which chunks are read
+  test_indexing_runner.py       collection names, the load plan, which load each store uses, missing files, failures, exit code
+  test_load_chroma.py           a Chroma load: metadata, records, batches, rebuild, and every stop (in-memory Chroma)
+  test_load_qdrant.py           the Qdrant record: payload per format, keyword text, which chunks are read
+  test_load_enriched.py         a Qdrant load: three indexes, keyword search, batches, rebuild, and every stop (in-memory Qdrant)
+  test_indexes_on_real_data.py  the built stores hold exactly the committed vectors' chunks (skips if a store is not there)
 output/indexes/              (git-ignored)
   chroma_db/       the Chroma store: chroma.sqlite3 holds the names and records; each folder named by an id is one collection's search index
   qdrant_storage/  the Qdrant store: collections/<name>/ for each of the 4 enriched collections
@@ -102,6 +105,14 @@ A container made before the folder moved still points at the old `data/qdrant_st
 
 ## 5. Tests
 
-`pytest tests/indexing` runs without either server: the store libraries are imported only inside
-`load_one`, and the tests check the plan, the names, the missing-file and failure messages, and
-how a Qdrant record is built. Loading into a real server is checked by the self-checks in step 7.
+`pytest tests/indexing` (60 tests) needs no server for the load tests: Chroma and Qdrant are swapped
+for their in-memory versions, and the BM25 model for a small word counter. They cover the normal
+load and each way it can stop: ids and vectors of different lengths, an id with no chunk, Qdrant's
+two vector sets in a different order, a missing file, and a count that does not match.
+
+`test_indexes_on_real_data.py` checks the real stores in `output/indexes/`: Chroma has its 8
+collections, each holding exactly the chunk ids in `ids.json` (read from a copy, so the store is
+never changed); each Qdrant collection has every chunk, two 1,024-number cosine vectors and the
+BM25 index. The Qdrant part reads the running server and skips when it is not running.
+
+Not tested: `load_bm25_model`, which loads the real fastembed files.

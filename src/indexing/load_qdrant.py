@@ -83,6 +83,9 @@ def load_enriched(text_folder, summary_folder, collection=COLLECTION, source=Non
         raise SystemExit("The two vector sets are not in the same order. Stopping.")
     text_vectors = np.load(text_folder / "vectors.npy")
     summary_vectors = np.load(summary_folder / "vectors.npy")
+    # Every id needs one row in each vector set.
+    if len(text_vectors) != len(ids) or len(summary_vectors) != len(ids):
+        raise SystemExit("ids.json and vectors.npy do not have the same length. Stopping.")
 
     chunks = {}
     for chunk in read_chunks(None, source):
