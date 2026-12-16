@@ -7,8 +7,10 @@
 """
 
 import json
+import os
+import sys
 import zlib
-from types import SimpleNamespace
+from types import ModuleType, SimpleNamespace
 
 import chromadb
 import numpy as np
@@ -426,3 +428,51 @@ def test_the_enriched_steps_accept_their_collections(name):
 def test_the_enriched_steps_refuse_other_collections(name):
     with pytest.raises(SystemExit, match=f"{name} is not a enriched_chunks collection"):
         common.pick_collection(["rerank_top5", name], "enriched_chunks")
+
+
+@pytest.mark.parametrize("mps, device", [(True, "mps"), (False, "cpu")])
+def test_the_reranker_loads_offline_from_the_local_models_folder(monkeypatch, mps, device):
+    seen = {}
+
+    class StandInModel:
+        def to(self, where):
+            seen["device"] = where
+
+        def eval(self):
+            seen["eval"] = True
+
+    class AutoTokenizer:
+        @staticmethod
+        def from_pretrained(name):
+            # The two settings must be in place before the library looks for the model.
+            seen.update(tokenizer=name, offline=os.environ["HF_HUB_OFFLINE"], home=os.environ["HF_HOME"])
+            return "tokenizer"
+
+    class AutoModelForSequenceClassification:
+        @staticmethod
+        def from_pretrained(name, dtype):
+            seen.update(model=name, dtype=dtype)
+            return StandInModel()
+
+    library = ModuleType("transformers")
+    library.AutoTokenizer = AutoTokenizer
+    library.AutoModelForSequenceClassification = AutoModelForSequenceClassification
+    monkeypatch.setitem(sys.modules, "transformers", library)
+    monkeypatch.setattr(rerank_top5.torch.backends.mps, "is_available", lambda: mps)
+    monkeypatch.setenv("HF_HOME", "before")              # set here so the test puts them back afterwards
+    monkeypatch.setenv("HF_HUB_OFFLINE", "0")
+    tokenizer, model, chosen = rerank_top5.load_reranker()
+    assert tokenizer == "tokenizer" and chosen == device and seen["device"] == device and seen["eval"]
+    assert seen["tokenizer"] == seen["model"] == rerank_top5.RERANKER_NAME
+    assert seen["offline"] == "1" and seen["home"].endswith("libraries/embedding_models")
+    assert seen["dtype"] == torch.float32
+
+
+def test_a_long_run_says_how_far_it_is_every_200_questions(monkeypatch, qdrant, out_dir, capsys):
+    questions = [question(f"q{n:04d}", "Acme", "login portal") for n in range(1, 201)]
+    monkeypatch.setattr(retrieve_top50, "read_questions", lambda: questions)
+    monkeypatch.setattr(retrieve_top50, "load_model", lambda: FakeModel({"login portal": unit(1, 0, 0)}))
+    monkeypatch.setattr(retrieve_top50, "load_bm25_model", lambda: FakeBM25())
+    retrieve_top50.main("enriched_chunks")
+    assert "done 200 of 200" in capsys.readouterr().out
+    assert len(saved(out_dir, "md", "enriched_chunks_top50.json")["questions"]) == 200

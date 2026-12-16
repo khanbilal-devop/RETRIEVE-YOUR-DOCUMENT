@@ -8,6 +8,7 @@ comment.
 """
 
 import json
+from types import SimpleNamespace
 
 import pymupdf
 
@@ -377,3 +378,23 @@ def test_main_reads_the_config_and_prints_a_summary(tmp_path, monkeypatch, capsy
 
     assert code == 0
     assert "parsed 1, problems 0" in capsys.readouterr().out
+
+
+def test_a_text_block_with_only_spaces_is_skipped():
+    class StandInPage:
+        """Looks like a PyMuPDF page with no tables: a block with only spaces, then a real line."""
+
+        number = 0
+        rect = SimpleNamespace(height=800)
+
+        def find_tables(self):
+            return SimpleNamespace(tables=[])
+
+        def get_text(self, kind, sort=False):
+            def block(top, text):
+                box = (72, top, 300, top + 10)
+                return {"type": 0, "bbox": box, "lines": [{"bbox": box, "spans": [{"text": text, "flags": 0}]}]}
+            return {"blocks": [block(50, "   "), block(100, "Real text.")]}
+
+    blocks, next_heading = parser.read_page(StandInPage(), [], 0)
+    assert [block["text"] for block in blocks] == ["Real text."] and next_heading == 0

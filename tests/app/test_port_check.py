@@ -58,3 +58,28 @@ def test_check_port_stops_on_a_taken_port():
 
 def test_check_port_lets_a_free_port_through():
     port_check.check_port(free_port())
+
+
+def test_a_port_held_but_not_listening_is_in_use():
+    # Nothing answers on it, but a program holds it, so the site could not take it either.
+    with socket.socket(socket.AF_INET, socket.SOCK_STREAM) as holder:
+        holder.bind(("0.0.0.0", 0))
+        port = holder.getsockname()[1]
+        assert port_check.port_in_use(port)
+
+
+def test_a_machine_without_ipv6_is_checked_on_ipv4(monkeypatch):
+    real_socket = socket.socket
+
+    def no_ipv6(family=socket.AF_INET, *args, **kwargs):
+        # As on a machine with IPv6 switched off: an IPv6 socket cannot be made.
+        if family == socket.AF_INET6:
+            raise OSError("Address family not supported by protocol")
+        return real_socket(family, *args, **kwargs)
+
+    monkeypatch.setattr(port_check.socket, "socket", no_ipv6)
+    assert not port_check.port_in_use(free_port())
+    with real_socket() as busy:
+        busy.bind(("127.0.0.1", 0))
+        busy.listen()
+        assert port_check.port_in_use(busy.getsockname()[1])

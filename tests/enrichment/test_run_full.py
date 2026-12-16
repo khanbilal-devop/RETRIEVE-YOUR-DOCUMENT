@@ -399,3 +399,21 @@ def test_repair_uses_a_rough_length_when_the_tokenizer_fails(monkeypatch, tmp_pa
     run_full.repair(SUMMARY)
     (conversation,) = model.calls[0][0]
     assert "The whole document is too long to show." in conversation[1]["content"]
+
+
+@pytest.mark.parametrize("folder, mistral", [("Qwen2.5-32B-Instruct", False),
+                                             ("Mistral-Small-3.2-24B-Instruct-2506", True)])
+def test_load_model_uses_the_settings_of_the_scored_runs(monkeypatch, tmp_path, folder, mistral):
+    made = {}
+
+    class StandInLLM:
+        def __init__(self, **settings):
+            made.update(settings)
+
+    monkeypatch.setitem(sys.modules, "vllm", SimpleNamespace(__version__="0.0-test", LLM=StandInLLM))
+    monkeypatch.setattr(run_full, "MODEL_PATH", tmp_path / folder)
+    llm, seconds, version = run_full.load_model()
+    assert isinstance(llm, StandInLLM) and version == "0.0-test" and seconds >= 0
+    assert made["model"] == str(tmp_path / folder) and made["dtype"] == "bfloat16"
+    assert made["max_model_len"] == 32768 and made["enable_prefix_caching"] is True
+    assert (made.get("tokenizer_mode") == "mistral") == mistral

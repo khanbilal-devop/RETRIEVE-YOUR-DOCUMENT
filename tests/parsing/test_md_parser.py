@@ -514,3 +514,22 @@ def test_a_byte_order_mark_at_the_start_is_ignored(tmp_path):
     file = tmp_path / "guide.md"
     file.write_bytes(b"\xef\xbb\xbf# Title\n")
     assert child_titles(parse_md_file(file)) == ["Title"]
+
+
+# Inline pieces of a paragraph: an image keeps its Markdown form, <br> breaks the line,
+# <sup> is only a mark and is dropped, and other inline HTML stays as it is.
+def test_an_inline_image_keeps_its_markdown_form():
+    assert block_texts(parse("Logo ![Acme logo](logo.png) here.\n")) == ["Logo ![Acme logo](logo.png) here."]
+
+
+def test_inline_html_br_breaks_the_line_sup_is_dropped_and_other_tags_stay():
+    root = parse("Water is H<sub>2</sub>O and area is m<sup>2</sup>.<br>Next line.\n")
+    assert block_texts(root) == ["Water is H<sub>2</sub>O and area is m2.\nNext line."]
+
+
+# A heading inside a list item ends the list; the next item starts a new list under that heading.
+def test_an_item_after_a_heading_inside_a_list_starts_a_new_list_under_the_heading():
+    root = parse("- First item\n- ## A heading in an item\n- Third item\n")
+    assert block_texts(root) == ["First item"]
+    assert child_titles(root) == ["A heading in an item"]
+    assert block_texts(child(root, "A heading in an item")) == ["Third item"]

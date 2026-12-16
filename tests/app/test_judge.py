@@ -236,9 +236,11 @@ class FakeAnthropicModule:
             self.message = message
             self.status_code = status_code
 
-    def __init__(self, stop_reason="end_turn", text='{"labels": []}', error=None, client_error=None):
+    def __init__(self, stop_reason="end_turn", text='{"labels": []}', error=None, client_error=None, blocks=None):
         self.calls = []
         module = self
+        if blocks is None:
+            blocks = [SimpleNamespace(type="text", text=text)]      # the reply's content: one text block
 
         class Messages:
             def __init__(self, beta):
@@ -248,7 +250,7 @@ class FakeAnthropicModule:
                 module.calls.append((self.beta, request))
                 if error:
                     raise error
-                return SimpleNamespace(stop_reason=stop_reason, content=[SimpleNamespace(type="text", text=text)])
+                return SimpleNamespace(stop_reason=stop_reason, content=blocks)
 
         class Client:
             def __init__(self):
@@ -401,3 +403,53 @@ def test_ollama_missing_model_stops(monkeypatch):
     monkeypatch.setattr(judge.urllib.request, "urlopen", urlopen)
     with pytest.raises(SystemExit, match="ollama pull qwen3:8b"):
         judge.ask_ollama("qwen3:8b", "question")
+
+
+# ---------- smaller parts ----------
+
+def test_batch_helpers_are_the_judge_scripts_own(monkeypatch):
+    monkeypatch.setattr(sys, "path", list(sys.path))       # the helper adds the judge folder; undo it after
+    helpers = judge.batch_helpers()
+    assert helpers.__file__.endswith("make_answer_batches.py")
+    assert callable(helpers.load_answers) and callable(helpers.collect)
+
+
+def test_a_missing_anthropic_package_stops_with_the_install_command(monkeypatch):
+    monkeypatch.setitem(sys.modules, "anthropic", None)    # makes `import anthropic` fail
+    with pytest.raises(SystemExit, match="pip install anthropic"):
+        judge.ask_claude("claude-haiku-5-5", "question")
+
+
+def test_a_claude_reply_without_text_is_a_skipped_question(monkeypatch):
+    thinking_only = [SimpleNamespace(type="thinking", thinking="")]
+    monkeypatch.setitem(sys.modules, "anthropic", FakeAnthropicModule(blocks=thinking_only))
+    with pytest.raises(ValueError, match="no text"):
+        judge.ask_claude("claude-haiku-5-5", "question")
+
+
+def test_ollama_other_errors_stop_with_the_code(monkeypatch):
+    def urlopen(request, timeout):
+        raise urllib.error.HTTPError(request.full_url, 500, "server error", {}, None)
+
+    monkeypatch.setattr(judge.urllib.request, "urlopen", urlopen)
+    with pytest.raises(SystemExit, match=r"Ollama answered with an error \(500\)"):
+        judge.ask_ollama("qwen3:8b", "question")
+
+
+def test_a_claude_model_goes_to_claude(monkeypatch):
+    monkeypatch.setattr(judge, "ask_claude", lambda model, text: f"{model} | {text}")
+    assert judge.ask_judge("claude-haiku-5-5", "question") == "claude-haiku-5-5 | question"
+
+
+def test_answer_set_names_are_format_model_collection(tmp_path, monkeypatch):
+    for name in ["md/Qwen3-8B/plain_chunks_top5_answers.json", "docx/Qwen3-8B/chunks_with_path_top5_answers.json",
+                 "md/Qwen3-8B/run_log.json"]:
+        (tmp_path / name).parent.mkdir(parents=True, exist_ok=True)
+        (tmp_path / name).write_text("{}")
+    monkeypatch.setattr(judge, "ANSWERS", tmp_path)
+    assert judge.answer_set_names() == ["docx/Qwen3-8B/chunks_with_path_top5", "md/Qwen3-8B/plain_chunks_top5"]
+
+
+def test_share_is_out_of_100_and_none_for_no_points():
+    assert judge.share([]) is None
+    assert judge.share([1, 0.5, 0, 1]) == 62.5

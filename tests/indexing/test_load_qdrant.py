@@ -7,8 +7,11 @@ so the tests never touch the real data.
 """
 
 import json
+import sys
+from types import ModuleType
 
 from src.embedding import embed_chunks
+from src.indexing import load_qdrant
 from src.indexing.load_qdrant import make_keyword_text, make_payload
 
 
@@ -94,3 +97,18 @@ def test_only_the_chosen_source_is_read_in_file_order(monkeypatch, tmp_path):
     assert [c["id"] for c in embed_chunks.read_chunks(None, "pdf/docling")] == ["a1", "a2", "b1"]
     assert [c["id"] for c in embed_chunks.read_chunks(None)] == ["m1"]                 # no source = Markdown
     assert [c["id"] for c in embed_chunks.read_chunks(2, "pdf/docling")] == ["a1", "a2"]   # limit = first 2
+
+
+def test_the_bm25_model_comes_from_the_local_models_folder(monkeypatch):
+    made = {}
+
+    class StandInSparseTextEmbedding:
+        def __init__(self, name, cache_dir):
+            made.update(name=name, cache_dir=cache_dir)
+
+    library = ModuleType("fastembed")
+    library.SparseTextEmbedding = StandInSparseTextEmbedding
+    monkeypatch.setitem(sys.modules, "fastembed", library)
+    model = load_qdrant.load_bm25_model()
+    assert isinstance(model, StandInSparseTextEmbedding) and made["name"] == "Qdrant/bm25"
+    assert made["cache_dir"].endswith("libraries/embedding_models/fastembed")

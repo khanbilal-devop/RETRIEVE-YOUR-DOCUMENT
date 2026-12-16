@@ -102,8 +102,9 @@ def test_a_bad_reply_is_kept_and_counted(monkeypatch, tmp_path, key):
     assert info["bad_replies"] == 1 and info["think_tags"] == 1
 
 
-def test_qwen3_gets_thinking_switched_off_and_mistral_its_own_format(monkeypatch, tmp_path):
-    module, _ = set_up(monkeypatch, tmp_path, "keywords")
+@pytest.mark.parametrize("key", ["summary", "keywords", "related"])
+def test_qwen3_gets_thinking_switched_off_and_mistral_its_own_format(monkeypatch, tmp_path, key):
+    module, _ = set_up(monkeypatch, tmp_path, key)
     seen = {}
     original_chat = FakeLLM.chat
 
@@ -152,3 +153,23 @@ def test_the_summary_step_skips_a_chunk_file_without_its_document(monkeypatch, t
     with pytest.raises(SystemExit, match="no sample chunks found"):
         module.main()
     assert "NO DOCUMENT FOUND: Acme / guide.json" in capsys.readouterr().out
+
+
+@pytest.mark.parametrize("key, reply, count", [
+    ("keywords", '{"keywords": ["trunk"]}', "chunks_without_keywords"),            # trunk is not in the chunk
+    ("related", '{"related_words": ["boot"]}', "chunks_without_related_words"),    # boot is already in it
+])
+def test_a_chunk_left_with_no_words_is_counted(monkeypatch, tmp_path, key, reply, count):
+    module, out_dir = set_up(monkeypatch, tmp_path, key, reply=reply)
+    module.main()
+    assert json.loads((out_dir / "run_info.json").read_text())[count] == 1
+
+
+def test_the_summary_step_skips_a_missing_chunk_file_that_has_a_document(monkeypatch, tmp_path, capsys):
+    module, out_dir = set_up(monkeypatch, tmp_path, "summary")
+    (tmp_path / "document" / "Acme" / "md" / "Lost.md").write_text("# Lost\nGone.")
+    (tmp_path / "sample50.json").write_text(json.dumps({"chunks": [
+        {"file": "Acme/md/guide.json", "id": "a_1"}, {"file": "Acme/md/lost.json", "id": "x"}]}))
+    module.main()
+    assert "NO CHUNK FILE FOUND" in capsys.readouterr().out
+    assert [item["id"] for item in results(out_dir)] == ["a_1"]

@@ -262,3 +262,22 @@ def test_main_reads_the_config_and_prints_a_summary(tmp_path, monkeypatch, capsy
 
     assert code == 0
     assert "parsed 1, problems 1" in capsys.readouterr().out
+
+
+def test_bold_titles_skip_pictures_and_keep_single_bold_lines():
+    class StandInPage:
+        """Looks like a PyMuPDF page: a picture, a bold title and a normal sentence."""
+
+        def get_text(self, kind):
+            return {"blocks": [
+                {"type": 1},
+                {"type": 0, "lines": [{"spans": [{"text": "Safety Notes", "flags": 16}]}]},
+                {"type": 0, "lines": [{"spans": [{"text": "A normal sentence.", "flags": 0}]}]},
+            ]}
+
+    assert parser.bold_titles([StandInPage()]) == {parser.simple("Safety Notes")}
+
+
+def test_a_piece_with_no_text_left_after_cleaning_is_skipped():
+    blocks = blocks_of(piece("text", "   "), piece("text", "Real text."))
+    assert [block["text"] for block in blocks] == ["Real text."]

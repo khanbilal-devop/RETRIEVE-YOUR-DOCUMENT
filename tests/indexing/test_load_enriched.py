@@ -197,3 +197,12 @@ def test_a_count_that_does_not_match_stops_the_load(server, chunks, folders, mon
     monkeypatch.setattr(server, "count", lambda collection_name: SimpleNamespace(count=1))
     with pytest.raises(SystemExit, match="The count does not match"):
         load_qdrant.load_enriched(*folders, collection="enriched_test")
+
+
+def test_the_keyword_check_shows_what_the_keyword_index_finds(server, monkeypatch, folders, capsys):
+    items = [chunk("c1", ["chatbot"]), chunk("c2", ["billing"]), chunk("c3", [])]
+    monkeypatch.setattr(load_qdrant, "read_chunks", lambda limit, source=None: items)
+    load_qdrant.load_enriched(*folders, collection="enriched_test", source="md")
+    found = capsys.readouterr().out.split("keyword check, 'AI chatbot Zia':")[1].strip().splitlines()
+    # One line only: c1, the one chunk with the word, with its score and path.
+    assert len(found) == 1 and found[0].endswith(" Guide > Setup") and float(found[0].split()[0]) > 0

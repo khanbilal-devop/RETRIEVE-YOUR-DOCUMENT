@@ -1,5 +1,6 @@
 """Tests for the pages of the results site, the web server and the command line (src/app/)."""
 
+import errno
 import json
 import re
 import socket
@@ -12,9 +13,9 @@ from http.server import ThreadingHTTPServer
 import pytest
 
 from src.app import __main__ as app_main
-from src.app import port_check, server, settings
+from src.app import port_check, published, server, settings
 from src.app.layout import NAV
-from src.app.pages import PAGES, judge_checks, render
+from src.app.pages import PAGES, chunk_types, judge_checks, render
 
 
 def charts_of(html):
@@ -294,3 +295,50 @@ def test_no_serve_needs_no_free_port(monkeypatch):
     monkeypatch.setattr(app_main, "run_fresh_judge", lambda *a: calls.append(a[0]))
     app_main.main(["--fresh-judge", "ollama:qwen3:8b", "--no-serve"])
     assert calls == ["ollama:qwen3:8b"]
+
+
+class StandInServer:
+    """Stands in for ThreadingHTTPServer: serve_forever acts as if Ctrl+C was pressed at once."""
+
+    def __init__(self, address, handler):
+        self.address = address
+        self.closed = False
+        StandInServer.last = self
+
+    def serve_forever(self):
+        raise KeyboardInterrupt
+
+    def server_close(self):
+        self.closed = True
+
+
+@pytest.mark.parametrize("host, shown", [("0.0.0.0", "localhost"), ("127.0.0.1", "localhost"),
+                                         ("192.168.1.5", "192.168.1.5")])
+def test_serve_prints_the_address_and_stops_cleanly_on_ctrl_c(monkeypatch, capsys, host, shown):
+    monkeypatch.setattr(server, "ThreadingHTTPServer", StandInServer)
+    server.serve(host, 8123)
+    out = capsys.readouterr().out
+    assert f"Results: http://{shown}:8123" in out and "Pages: /" in out and "Stopped." in out
+    assert StandInServer.last.address == (host, 8123) and StandInServer.last.closed
+
+
+def test_serve_names_the_address_when_the_server_cannot_start(monkeypatch):
+    def refuse(address, handler):
+        raise OSError(errno.EACCES, "Permission denied")
+
+    monkeypatch.setattr(server, "ThreadingHTTPServer", refuse)
+    with pytest.raises(SystemExit, match=r"Could not start the server on 127.0.0.1:80 .*Permission denied.*another --port"):
+        server.serve("127.0.0.1", 80)
+
+
+def test_the_formats_section_is_left_out_without_completeness_results():
+    assert chunk_types.formats_section([]) == ""
+
+
+def test_a_missing_completeness_file_is_left_out(monkeypatch, tmp_path):
+    (tmp_path / "md_plain").mkdir()
+    verdicts = {"q1": "complete", "q2": "complete", "q3": "partial", "q4": "missing"}
+    (tmp_path / "md_plain" / "results.json").write_text(json.dumps({"questions": verdicts}))
+    monkeypatch.setattr(published, "COMPLETENESS", tmp_path)
+    assert published.completeness_summary() == [
+        {"source": "md", "chunks": "plain", "n": 4, "complete": 50.0, "partial": 25.0, "missing": 25.0}]
