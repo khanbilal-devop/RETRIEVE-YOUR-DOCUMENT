@@ -38,7 +38,7 @@ one module per chunk type; answering is one GPU script; evaluation is a set of s
 | 6 | Indexing | `src/indexing/` (`load_chroma.py`, `load_qdrant.py`) | `tests/indexing/` | start Chroma and Qdrant, then `python -m src.indexing.runner [--store chroma\|qdrant] [--source]` | 12 collections in `output/indexes/chroma_db/` and `output/indexes/qdrant_storage/` (git-ignored, rebuilt from the vectors) |
 | 7 | Retrieval | `src/retrieval/`: `plain/`, `with_path/` (Chroma), `enriched/` (Qdrant: `retrieve_top50.py`, then `rerank_top5.py`), `common.py` (questions, company fix, Chroma search, `retrieval_file`) | `tests/retrieval/` | start the store, then `python -m src.retrieval.<plain\|with_path>.retrieve_top5 [collection]` or `python -m src.retrieval.enriched.retrieve_top50` then `.rerank_top5` | `output/retrieval/<md\|docx\|pymupdf\|docling>/`: `plain_chunks_top5.json`, `chunks_with_path_top5.json`, `enriched_chunks_top50.json`, `enriched_chunks_reranked_top5.json` |
 | 8 | Answering | `src/answering/`: `run_answer.py`, `cluster/slurm/answer.sbatch` | `tests/answering/` | GPU only: upload `run_answer.py` and a retrieval file, then `sbatch --export=ALL,MODEL_PATH=<model>,INPUT_FILE=<file> answer.sbatch` on the Slurm cluster | `output/answers/<md\|docx\|pdf_pymupdf\|pdf_docling>/<model>/<collection>_answers.json` (the 84 published sets; do not overwrite) |
-| - | Results page | `src/app/`: `published.py`, `judge.py` (fresh judge run), `page.py`, `server.py`; `Dockerfile`, `docker-compose.yml` | `tests/app/` | `docker compose up --build` or `python -m src.app [--fresh-judge <model>] [--questions N\|all]` | http://localhost:8000; fresh runs in `output/judge_runs/<judge>/` |
+| - | Results site | `src/app/`: `published.py`, `retrieval_answers.py` (answers by retrieval verdict), `gaps.py` (paired differences), `judge.py` (fresh judge run), `layout.py`, `charts.py` (SVG), `pages/` (one module per page), `server.py`; `Dockerfile`, `docker-compose.yml` | `tests/app/` | `docker compose up --build` or `python -m src.app [--fresh-judge <model>] [--questions N\|all]` | http://localhost:8000 (6 pages); fresh runs in `output/judge_runs/<judge>/` |
 | 9 | Evaluation | `experiments/`: `enrichment/`, `retrieval/`, `answering/` (judge in `answering/judge_answers/`, old runs in `answering/first_runs/`) | `tests/experiments/` | `python experiments/<...>/<script>.py` (list in `experiments/README.md`); judging itself is done by hand with an LLM | the `*.json` scores next to each script (committed; the tests re-run them on a copy and check they match) |
 
 Each of these layers explains its process and its files in its own `docs/` folder:
@@ -47,7 +47,7 @@ Each of these layers explains its process and its files in its own `docs/` folde
 `src/embedding/docs/embedding.md`, `src/indexing/docs/indexing.md` (the 12 collections and what each record holds)
 `src/retrieval/docs/retrieval.md` (the company filter, how each chunk type is searched, the output files)
 `src/answering/docs/answering.md` (the prompt, the 7 models, the cluster steps, the answer record)
-and `src/app/docs/app.md` (the results page, the fresh judge run, Docker).
+and `src/app/docs/app.md` (the results site: its pages and design choices, the fresh judge run, Docker).
 Read the one for a layer before changing it.
 
 What every reviewed runner does the same way:
@@ -71,7 +71,7 @@ Every source is handled the same way in every layer: `md`, `docx`, `pdf/pymupdf`
    and `src/enrichment/docs/rules_for_enrichment.md`. If a rule changes, change the document first, then the code and tests.
 2. **Code style.** Simple, plain Python with a short comment on each step. Small functions, clear names,
    no clever one-liners. Copy the style of the nearby files.
-3. **Tests.** `pytest` must stay green (903 tests (two marked as known failures), about a minute, run from the repo root). Add a
+3. **Tests.** `pytest` must stay green (945 tests (two marked as known failures), about a minute, run from the repo root). Add a
    test for new behaviour. Put tests in `tests/<layer>/`; `pytest.ini` already points at `tests/`.
 4. **Run from the repo root** with `python -m <module>`, for example `python -m src.chunking.runner`. Use the project's `.venv` (Python 3.12).
 5. **Keep runs safe to repeat.** Runners skip or continue finished work. Do not change that, and do not overwrite finished results without being asked.

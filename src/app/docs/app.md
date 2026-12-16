@@ -1,37 +1,119 @@
-# The results page (`src/app/`)
+# The results site (`src/app/`)
 
-One command shows the whole project's results on a local web page. Every layer's results are
-committed, so the page only reads files; nothing is run again unless you ask for a fresh judge run.
+One command shows the whole project's results as a small local website. Every layer's results are
+committed, so the site only reads files; nothing is run again unless you ask for a fresh judge run.
 
 ## Run it
 
 | What | Command |
 |---|---|
-| The page, with Docker | `docker compose up --build`, then open http://localhost:8000 |
-| The page, without Docker | `python -m src.app` (from the project's `.venv`) |
-| A fresh judge run, then the page | `docker compose run --rm --service-ports app --fresh-judge claude-sonnet-5-5 --questions 100` or `python -m src.app --fresh-judge <model> --questions <N or all>` |
+| The site, with Docker | `docker compose up --build`, then open http://localhost:8000 |
+| The site, without Docker | `python -m src.app` (any Python 3.9 or newer; nothing to install) |
+| A fresh judge run, then the site | `docker compose run --rm --service-ports app --fresh-judge claude-sonnet-5-5 --questions 100` or `python -m src.app --fresh-judge <model> --questions <N or all>` |
 | The judge models you can pick | `python -m src.app --list-judges` |
 
 Options: `--fresh-judge MODEL`, `--questions N|all` (default 100), `--host` (default 127.0.0.1;
 Docker uses 0.0.0.0), `--port` (default 8000), `--no-serve` (judge only), `--list-judges`.
 
-Docker installs only `requirements-app.txt` (the `anthropic` package); the page itself uses Python's
-standard library. `.dockerignore` lets in only the code of `src/app/` and the result files the page
-reads, so the image is small (about 400 MB, most of it Python).
+Docker installs only `requirements-app.txt` (the `anthropic` package); the site itself uses Python's
+standard library. Without Docker, a Claude judge needs that package too: `pip install -r requirements-app.txt`.
+`.dockerignore` lets in only the code of `src/app/` and the result files the site reads, so the image
+is small (about 400 MB, most of it Python).
 
-## What the page shows
+## What the site reads
 
-All from committed files (`published.py`):
+All of it is committed, so a fresh clone runs the site with nothing else. It does not need `input/`,
+`libraries/`, `output/indexes/`, any model or any vector store.
 
-| Section | File |
+| Files | What they give |
 |---|---|
-| Answer scores of the 7 models, by chunk type and by format, the spreads and a judge check | `experiments/answering/judge_answers/seven_models.json` |
-| Our retrieval next to the benchmark authors' (100 questions) | `experiments/retrieval/compare_with_authors/scores.json` |
-| How often the top 5 chunks are complete (12 runs, 1,071 questions) | `experiments/retrieval/completeness/<run>/results.json` |
-| The enrichment model choice (4 models, 50 chunks) | `experiments/enrichment/evaluation/final_scores.json` |
-| Fresh judge runs | `output/judge_runs/<judge>/scores.json` |
+| `output/answers/<format>/<model>/*_answers.json` (84 sets) | the answer texts: the 7 md enriched sets for the examples, all 84 for a fresh judge run |
+| `output/retrieval/md/enriched_chunks_reranked_top5.json` | the questions, their supporting facts and the retrieved chunks |
+| `experiments/answering/judge_answers/round1/` to `round6/` (`key.json`, `labels_*.json`) | the published judge label of every answer |
+| `experiments/answering/judge_answers/seven_models.json` | the published scores with their intervals, the head-to-head comparisons, the judge checks and the speeds |
+| `experiments/answering/judge_answers/make_answer_batches.py`, `score_answers.py` | the judge's own helpers, imported to rebuild the labels and to prepare a fresh run |
+| `experiments/retrieval/completeness/<run>/results.json` (12 runs) | complete, partial or missing for every question and run |
+| `experiments/retrieval/compare_with_authors/scores.json` | our retrieval next to the benchmark authors' |
+| `experiments/enrichment/evaluation/final_scores.json` | the enrichment model choice |
 
-The page is built again on every visit, so a run that finishes while the server is up shows after a reload.
+A fresh judge run writes `labels.json` and `scores.json` to `output/judge_runs/<judge>/`.
+
+## The pages
+
+Each page opens with a headline that states its main finding, and each section's headline states
+what its chart shows, so a reader who only reads the headlines still gets the results.
+
+| Page | Address | What it shows | Read from |
+|---|---|---|---|
+| Overview | `/` | How far each choice moves the score (chunk type 26.0, model 8.3, format 3.6 points), four findings with their intervals, every model with every chunk type, the formats against Markdown, the pipeline | `seven_models.json`, `gaps.py` |
+| Chunk types | `/chunks` | How often the top 5 held every fact (complete / partial / missing) per chunk type; the answer score for each verdict; why the chunk types differ (share × score); the answer labels for each verdict; complete retrieval per format; our retrieval next to the benchmark authors' | `retrieval_answers.py`, completeness results, `compare_with_authors/scores.json` |
+| Beyond retrieval | `/beyond` | Only the answers whose top 5 held every fact: each model's score, two models on the very same chunks, each model for partial and missing retrieval, the question types that stay hard, and 3 worked examples (the chunks the models read and all 7 answers) | `retrieval_answers.py` |
+| Models | `/models` | The ranking with 95% intervals, the 9 head-to-head comparisons, generation time against score, how each model's answers were labelled | `seven_models.json` |
+| Judge | `/judge` | How stable the judge is, the four labels and their points, and the fresh judge runs next to the published judge (or how to start one) | `seven_models.json`, `output/judge_runs/<judge>/scores.json` |
+| Method | `/method` | The nine layers, the 4 × 3 × 7 grid, how scores and intervals are worked out, the enrichment model choice, how to read the charts | `final_scores.json` |
+
+Every page is built again on each visit, so a fresh run that finishes while the server is up shows
+on `/judge` after a reload. The heavy numbers (`retrieval_answers.py`, `gaps.py`) are worked out once
+when the server starts (a few seconds) and kept in memory.
+
+## Design choices
+
+- **Results first.** Headlines are findings ("Four Qwen3 models tie at the top…"), not topics, and
+  each page has one main chart near the top.
+- **Same colour, same meaning, on every page.** Violet, orange and aqua are the three chunk types;
+  green, amber, grey and red are the judge's labels (always with a symbol: ✓ ◐ – ✗); blue is our
+  result when a chart has one series; grey is what we compare against (the authors' retrieval, the
+  published judge). The colours come from a palette checked for colour blindness, and the site has
+  a dark mode (it follows the system setting).
+- **Uncertainty is always shown.** Scores and differences are dots with their 95% interval; a
+  difference whose interval holds 0 is drawn as an open dot and called a tie.
+- **Every chart has its numbers.** Hovering a row shows its numbers, and "Show the numbers" under a
+  chart opens them as a table.
+- **No JavaScript, nothing from the internet.** Charts are SVG drawn on the server (`charts.py`), so
+  the site works offline and in any browser.
+
+## The files
+
+| File | What it does |
+|---|---|
+| `__main__.py` | the command line: options, the fresh judge run, then the server |
+| `server.py` | Python's own web server; serves the pages of `pages/`, 404 for anything else |
+| `published.py` | reads the committed results and rebuilds the published judge label of every answer (`published_labels()`) |
+| `retrieval_answers.py` | joins every answer with its retrieval verdict (see below) |
+| `gaps.py` | paired differences between chunk types and between formats, with 95% intervals |
+| `judge.py` | the fresh judge run (see below) |
+| `layout.py` | the frame of every page: styles (light and dark), the top bar, sections, figures, tables, number formats |
+| `charts.py` | the SVG charts: bars, dots with intervals (forest plots), dumbbells, 100% stacked bars, small-multiple columns, scatter, heat tables, legends |
+| `pages/` | one module per page (`overview.py`, `chunk_types.py`, `beyond_retrieval.py`, `models.py`, `judge_checks.py`, `method.py`), names in `common.py`, and `PAGES` (address → page) in `__init__.py` |
+
+## How retrieval guides the answer (`retrieval_answers.py`)
+
+Each answer set was written from one retrieval run (its format and chunk type), and the retrieval
+judge labelled every question of that run complete, partial or missing (`experiments/retrieval/completeness/`).
+So every answer gets the verdict of its own top 5 chunks. Then, from the published labels:
+
+- **Per chunk type and verdict:** how many answers, the share of each label, and the score with a 95%
+  interval (bootstrap over the questions, each draw scored over all its answers, 1,000 draws, seed 13).
+  The share of questions per verdict is the average over the 4 formats.
+- **Model x verdict:** each model's score for complete, partial and missing retrieval (per chunk type
+  and all together).
+- **Two models on the same chunks:** for three pairs (Qwen3-8B − Qwen2.5-7B, Qwen3-32B − Qwen2.5-32B,
+  Qwen3-32B − Qwen3-8B), the difference on every (format, chunk type, question) where the retrieval
+  was complete. Both models read the very same chunks there, so the difference is the model, not retrieval.
+- **Complete retrieval only:** each model's score, and the score by question type (types with at
+  least 20 questions).
+- **Examples:** three chosen questions (`EXAMPLES`) where every model had complete chunks (Markdown,
+  enriched) and the answers still differ, each with the chunks that hold the facts and a note on what
+  it took. A question whose retrieval is not complete is left out.
+
+## Differences between options (`gaps.py`)
+
+Worked out like `experiments/answering/judge_answers/score_seven_models.py`: for every question, the
+average points of option A's answer sets and of option B's; the difference is the mean over the 1,071
+questions; the interval is a bootstrap over the questions (4,000 draws, seed 11). With the same draws
+and seed a model comparison gives exactly the published head-to-head numbers (a test checks this).
+It gives the path − plain and enriched − path differences, each format − Markdown, and each choice's
+largest difference (its best option minus its worst, which are the published spreads).
 
 ## The fresh judge run (`judge.py`)
 
@@ -69,12 +151,17 @@ No person has checked either judge.
 
 Each stops with a message that says what to do: an unknown judge name, a missing or broken result
 file, no answer sets, missing `anthropic` package, rejected credentials, an unknown model, no network,
-Ollama not running or the model not pulled, and a port already in use.
+Ollama not running or the model not pulled, and a port already in use. A fresh run's `scores.json`
+that cannot be read (for example while it is being written) is left off `/judge` until it can.
 
 ## Tests (`tests/app/`)
 
 | File | What it covers |
 |---|---|
+| `conftest.py` | a small made-up results dict that every page can be built from |
+| `test_pages_and_server.py` | every page builds (one `<h1>`, the top bar links every page and marks the current one, every chart is well-formed SVG), unknown addresses, each page's key numbers, escaping, ties drawn as open dots, the examples, a fresh run on `/judge` (and a broken run file left out), the server (pages, query strings, 404), a port in use, and the command line (`--list-judges`, bad `--questions`, judge then serve, a bad judge, `--no-serve`) |
+| `test_charts_and_layout.py` | the scale, bar ends, every chart type is well-formed with tooltips and hover boxes, escaping, stacked parts (empty parts, widths), heat-table shades, legends, number formats (signs, real minus, ties), tables and the current link |
+| `test_gaps.py` | answer-set names and filters, a paired difference, equal options, the interval, best and worst; on the real results: the largest differences equal the published spreads, a model comparison equals the published head-to-head numbers, path beats plain and enrichment ties |
+| `test_retrieval_answers.py` | matching an answer set to its retrieval run, group scores and shares (with and without interval), the interval, the paired gap (only complete questions, both directions, a missing partner set), a missing completeness file, and the real results (all 89,964 answers placed, shares add to 100, complete beats missing for every chunk type, the curated examples, an example without complete retrieval left out) |
 | `test_judge.py` | judge names, reading replies (good and bad), one question (merged copies, no_answer, retry, give up), a whole run with a stand-in judge (labels, scores, carrying on, a skipped question, missing files), the Claude call with a stand-in `anthropic` module (fallback, plain call, refusal, errors) and the Ollama call with a stand-in `urlopen` (request, unreachable, missing model) |
-| `test_page_and_server.py` | every page section, a fresh run on the page, escaping, the server (page and 404), a port in use, and the command line (`--list-judges`, bad `--questions`, judge then serve, a bad judge, `--no-serve`) |
-| `test_published_on_real_data.py` | the rebuilt labels cover 84 sets x 1,071 questions and give the published scores, the 12 completeness runs, the page from the real files, `.dockerignore` lets in every file the page reads, and the file errors (skips when the results are not there) |
+| `test_published_on_real_data.py` | the rebuilt labels cover 84 sets x 1,071 questions and give the published scores, the 12 completeness runs, every page from the real files, `.dockerignore` lets in every file the site reads, and the file errors (skips when the results are not there) |
