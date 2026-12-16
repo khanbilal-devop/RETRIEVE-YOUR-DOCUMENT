@@ -6,24 +6,22 @@ and the 50 best chunks are saved. A reranker can read this file later and pick t
 Run from the project root, with the Qdrant server running (docker start qdrant):
     .venv/bin/python -m src.retrieval.enriched.retrieve_top50                          (searches enriched_chunks)
     .venv/bin/python -m src.retrieval.enriched.retrieve_top50 enriched_chunks_docling  (searches another collection)
-The result goes to data/retrieval/<collection>_top50.json.
+The result goes to output/retrieval/<source>/enriched_chunks_top50.json.
 """
 
 import json
 import sys
-from pathlib import Path
 
 from qdrant_client import QdrantClient
 from qdrant_client.models import FieldCondition, Filter, MatchValue, PayloadSchemaType, SparseVector
 
 from src.embedding.embed_chunks import load_model
 from src.indexing.load_qdrant import COLLECTION, QDRANT_URL, load_bm25_model
-from src.retrieval.common import CHUNK_COMPANY, read_questions
+from src.retrieval.common import CHUNK_COMPANY, read_questions, retrieval_file
 
 TOP_K = 50           # how many chunks to keep for each question
 LIST_SIZE = 100      # how many chunks each search keeps before the merge
 RRF_K = 60           # the usual RRF constant
-OUT_FOLDER = Path("data/retrieval")
 
 
 def search(client, index, query, company=None, collection=COLLECTION):
@@ -74,7 +72,7 @@ def make_found(rank, chunk_id, points, payload, found_in):
 
 def main(collection=COLLECTION):
     name = collection                 # name of this run
-    out_file = OUT_FOLDER / (name + "_top50.json")
+    out_file = retrieval_file(collection, "top50")
     questions = read_questions()
     print("collection:", collection, "| questions:", len(questions))
 

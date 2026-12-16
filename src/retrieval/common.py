@@ -7,7 +7,7 @@
   inside the question's own company. The plain and with-path chunk types both use it:
   src/retrieval/plain/retrieve_top5.py and src/retrieval/with_path/retrieve_top5.py.
 
-The result goes to data/retrieval/<collection>_top5.json. It is made on
+The result goes to output/retrieval/<source>/<chunk type>_top5.json (see retrieval_file). It is made on
 the laptop (Chroma runs here) and then taken to the cluster, where a model writes the answers.
 """
 
@@ -17,6 +17,9 @@ from pathlib import Path
 
 import chromadb
 
+from src.config.config import load_config, path_setting
+from src.config.constants import RETRIEVAL_DIR
+
 from src.embedding.embed_chunks import SOURCES, load_model
 from src.indexing.runner import collection_name
 
@@ -24,7 +27,6 @@ TOP_K = 5                        # how many chunks to keep for each question
 CHROMA_HOST = "localhost"
 CHROMA_PORT = 8000
 QUESTIONS_FILE = Path("input/datasets/evaluation_queries.csv")
-OUT_FOLDER = Path("data/retrieval")
 
 # The question file and the chunks spell one company differently.
 CHUNK_COMPANY = {"Cloudway 24": "CloudWay-24"}
@@ -53,7 +55,7 @@ def read_questions():
 def retrieve_chroma_top5(collection_name):
     """Search one Chroma collection for every question and save the top 5 chunks of each."""
     name = collection_name                   # name of this run
-    out_file = OUT_FOLDER / (name + "_top5.json")
+    out_file = retrieval_file(collection_name, "top5")
     questions = read_questions()
     print("questions:", len(questions))
 
@@ -105,3 +107,14 @@ def pick_collection(argv, start):
     if chosen not in allowed:
         raise SystemExit(f"error: {chosen} is not a {start} collection. Use one of: {', '.join(allowed)}")
     return chosen
+
+
+def retrieval_file(collection, ending):
+    """Where one run is saved: output/retrieval/<source>/<collection without its source>_<ending>.json.
+    plain_chunks_docx + top5 -> output/retrieval/docx/plain_chunks_top5.json
+    enriched_chunks   + top50 -> output/retrieval/md/enriched_chunks_top50.json"""
+    folder, base = "md", collection                     # the Markdown collection has no ending
+    for short in ("docx", "pymupdf", "docling"):
+        if collection.endswith("_" + short):
+            folder, base = short, collection[:-len(short) - 1]
+    return path_setting(load_config(), RETRIEVAL_DIR) / folder / (base + "_" + ending + ".json")

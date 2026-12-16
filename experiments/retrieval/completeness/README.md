@@ -22,7 +22,7 @@ No person checked the labels.
 
 ## With-path chunks (all four sources)
 
-The same check on the with-path chunks (`data/retrieval/chunks_with_path_top5.json` and its docx, pymupdf and docling versions). Folders: `md_path/`, `docx_path/`, `pymupdf_path/`, `docling_path/`. Run `make_batches.py <name>_path` and `tally.py <name>_path`.
+The same check on the with-path chunks (`output/retrieval/<md|docx|pymupdf|docling>/chunks_with_path_top5.json`). Folders: `md_path/`, `docx_path/`, `pymupdf_path/`, `docling_path/`. Run `make_batches.py <name>_path` and `tally.py <name>_path`.
 
 To use fewer tokens, this run differs from the plain run:
 

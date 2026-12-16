@@ -33,7 +33,7 @@ and scored, so we can say which choice changes the answers and by how much:
 | 4 | Enrichment | `enrichment/` | Adds a summary, questions, keywords and related words to every chunk, using Qwen2.5-32B-Instruct (GPU job) | `output/enriched_chunks/` | Done |
 | 5 | Embedding | `embedding/` | BGE-M3 vectors for each chunk variant (plain, with path, summary and questions) | `output/embeddings/` | Done |
 | 6 | Indexing | `indexing/` | Loads the vectors into Chroma (plain, with path) and Qdrant (enriched: 2 dense vectors + a BM25 keyword index) | `output/indexes/` (git-ignored) | Done |
-| 7 | Retrieval | `retrieval/` | Top 5 chunks per question, searched inside the question's own company; enriched chunks are searched three ways, fused with RRF, and reranked | `data/retrieval/` | Done |
+| 7 | Retrieval | `retrieval/` | Top 5 chunks per question, searched inside the question's own company; enriched chunks are searched three ways, fused with RRF, and reranked | `output/retrieval/` | Done |
 | 8 | Answering | `answering/` | A model reads the question and its 5 chunks and answers with sources (vLLM GPU job) | `data/answers/` | Done (7 models) |
 | 9 | Evaluation | `experiments/` | LLM-judge labels for the answers, scores with 95% intervals, comparisons | `experiments/answering/judge_answers/` | Done |
 
@@ -63,7 +63,7 @@ Key design choices:
 
 - **One layer = one folder** in `src/<layer>/`, with its tests in `tests/<layer>/`; docs, Slurm files and logs sit in a folder of the layer's name at the top. A layer reads the output of the one before it, so each can run alone.
 - **One parsed block = one chunk.** A list or a table stays whole. Every chunk carries `path`, the chain of parent headings, as its own field.
-- **The company filter.** The benchmark names the company of each question, so retrieval only searches that company's chunks. Every file in `data/retrieval/` is made this way. (The answer files still carry the old run name, e.g. `plain_chunks_filtered_answers.json`. The older runs without the filter were removed and are in git history at `581fda5`.)
+- **The company filter.** The benchmark names the company of each question, so retrieval only searches that company's chunks. Every file in `output/retrieval/` is made this way. (The answer files still carry the old run name, e.g. `plain_chunks_filtered_answers.json`. The older runs without the filter were removed and are in git history at `581fda5`.)
 - **Three chunk types** ("variants"), embedded with BGE-M3 (1,024 numbers per chunk):
   - `plain`: the chunk text only
   - `with_path`: the heading path, then the text
@@ -97,8 +97,9 @@ output/
   embeddings/      layer 5 output: <variant>/<source>/ with vectors.npy, ids.json, info.json
                    (plain_chunk, plain_chunk_with_path, summary_questions x md, docx, pymupdf, docling)
   indexes/         layer 6 output: chroma_db/ and qdrant_storage/, the vector stores (git-ignored, rebuilt from the vectors)
+  retrieval/       layer 7 output: <md|docx|pymupdf|docling>/ with plain_chunks_top5.json, chunks_with_path_top5.json,
+                   enriched_chunks_top50.json and enriched_chunks_reranked_top5.json
 data/
-  retrieval/       layer 7 output: <collection>_top5.json (plain, with path), <collection>_top50.json and _reranked_top5.json (enriched)
   answers/         layer 8 output: <format>/<model>/ (the 84 answer sets)
 experiments/
   enrichment/      how we picked the enrichment model (4 models, 50 chunks)
@@ -135,7 +136,7 @@ judge labels), so you can read and analyse them without running any layer.
 Everything is run from the repo root with `python -m`. Paths come from `default.yaml`.
 
 ```bash
-pytest                                         # 603 tests (two marked as known failures), about 30 seconds
+pytest                                         # 607 tests (two marked as known failures), about 30 seconds
 
 # layers 1 to 3 (laptop)
 python -m src.ingestion.runner
@@ -171,11 +172,11 @@ Qdrant `enriched_chunks` with the same suffixes.
 searches the Markdown collection, and a collection name picks another source:
 
 ```bash
-python -m src.retrieval.plain.retrieve_top5                    # Chroma -> data/retrieval/plain_chunks_top5.json
+python -m src.retrieval.plain.retrieve_top5                    # Chroma -> output/retrieval/md/plain_chunks_top5.json
 python -m src.retrieval.with_path.retrieve_top5                # Chroma -> chunks_with_path_top5.json
 python -m src.retrieval.enriched.retrieve_top50                # Qdrant, 3 searches + RRF -> enriched_chunks_top50.json
 python -m src.retrieval.enriched.rerank_top5                   # reranker -> enriched_chunks_reranked_top5.json (resumable)
-python -m src.retrieval.plain.retrieve_top5 plain_chunks_docling   # other sources: add _docx, _pymupdf or _docling
+python -m src.retrieval.plain.retrieve_top5 plain_chunks_docling   # other sources: add _docx, _pymupdf or _docling (-> output/retrieval/docling/)
 ```
 
 **Layer 8, answering (GPU, Slurm).** Upload one retrieval file and `src/answering/run_answer.py` to the

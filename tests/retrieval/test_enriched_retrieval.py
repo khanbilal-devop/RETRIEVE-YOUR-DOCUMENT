@@ -59,15 +59,15 @@ def test_a_markdown_chunk_is_saved_with_its_lines_as_before():
 # ============================================================================
 
 
-def test_the_markdown_run_keeps_its_old_file_names():
+def test_the_markdown_run_goes_to_the_md_folder():
     in_file, name, out_file, _ = file_names("enriched_chunks")
-    assert in_file.name == "enriched_chunks_top50.json"
+    assert in_file.parts[-3:] == ("retrieval", "md", "enriched_chunks_top50.json")
     assert name == "enriched_chunks_reranked"
-    assert out_file.name == "enriched_chunks_reranked_top5.json"
+    assert out_file.parts[-2:] == ("md", "enriched_chunks_reranked_top5.json")
 
 
-def test_another_collection_gets_its_own_files():
+def test_another_source_gets_its_own_folder_and_the_same_file_names():
     in_file, _, out_file, partial_file = file_names("enriched_chunks_docx")
-    assert in_file.name == "enriched_chunks_docx_top50.json"
-    assert out_file.name == "enriched_chunks_docx_reranked_top5.json"
-    assert partial_file.name == "enriched_chunks_docx_reranked_top5.partial.json"
+    assert in_file.parts[-2:] == ("docx", "enriched_chunks_top50.json")
+    assert out_file.parts[-2:] == ("docx", "enriched_chunks_reranked_top5.json")
+    assert partial_file.parts[-2:] == ("docx", "enriched_chunks_reranked_top5.partial.json")

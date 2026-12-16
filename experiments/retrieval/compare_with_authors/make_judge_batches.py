@@ -42,15 +42,15 @@ JUDGED_TWICE_PER_BATCH = 2
 ROUND_1_SEED = 2026          # fixed seeds, so the same batches come out every time
 ROUND_2_SEED = 2027
 
-# Our 4 systems and their top-5 files (in data/retrieval).
-# The first three are the older runs without the company filter. They were removed from
-# data/retrieval/ and are kept in git history: restore them with
+# Our 4 systems and their top-5 files (paths from the repo root).
+# The first three are the older runs without the company filter. They were removed from the
+# repo and are kept in git history: restore them with
 #   git checkout 581fda5 -- data/retrieval/no_company_filter
 OUR_SYSTEMS = {
-    "ours, plain": "no_company_filter/plain_chunks_top5.json",
-    "ours, with path": "no_company_filter/chunks_with_path_top5.json",
-    "ours, enriched (reranked)": "no_company_filter/enriched_chunks_reranked_top5.json",
-    "ours, enriched + company filter": "enriched_chunks_reranked_top5.json",
+    "ours, plain": "data/retrieval/no_company_filter/plain_chunks_top5.json",
+    "ours, with path": "data/retrieval/no_company_filter/chunks_with_path_top5.json",
+    "ours, enriched (reranked)": "data/retrieval/no_company_filter/enriched_chunks_reranked_top5.json",
+    "ours, enriched + company filter": "output/retrieval/md/enriched_chunks_reranked_top5.json",
 }
 
 # The authors' 2 runs: the results file, and the folder and file ending of the chunk files.
@@ -98,7 +98,7 @@ def load_our_systems():
     systems = {}
     for name, file_name in OUR_SYSTEMS.items():
         systems[name] = {}
-        for item in load_json(ROOT / "data" / "retrieval" / file_name)["questions"]:
+        for item in load_json(ROOT / file_name)["questions"]:
             systems[name][item["id"]] = item
     return systems
 

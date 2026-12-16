@@ -45,3 +45,15 @@ def test_the_error_lists_the_allowed_collections():
     with pytest.raises(SystemExit) as stop:
         common.pick_collection(["retrieve_top5", "x"], "chunks_with_path")
     assert "chunks_with_path, chunks_with_path_docx, chunks_with_path_pymupdf, chunks_with_path_docling" in str(stop.value)
+
+
+@pytest.mark.parametrize("collection, folder, name", [
+    ("plain_chunks", "md", "plain_chunks_top5.json"),
+    ("chunks_with_path_docx", "docx", "chunks_with_path_top5.json"),
+    ("plain_chunks_pymupdf", "pymupdf", "plain_chunks_top5.json"),
+    ("enriched_chunks_docling", "docling", "enriched_chunks_top50.json"),
+])
+def test_each_run_is_saved_in_its_source_folder(collection, folder, name):
+    ending = name.split("_")[-1].removesuffix(".json")       # top5 or top50
+    path = common.retrieval_file(collection, ending)
+    assert path.parts[-4:] == ("output", "retrieval", folder, name)

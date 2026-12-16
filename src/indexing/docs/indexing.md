@@ -15,7 +15,7 @@ ask "which chunks are closest to this question?" quickly. It makes no new vector
 ## 1. Where it sits in the project
 
 ```
-output/embeddings/  ──6 index──▶  output/indexes/ (Chroma, Qdrant)  ──7 retrieve──▶  data/retrieval/
+output/embeddings/  ──6 index──▶  output/indexes/ (Chroma, Qdrant)  ──7 retrieve──▶  output/retrieval/
 ```
 
 ```

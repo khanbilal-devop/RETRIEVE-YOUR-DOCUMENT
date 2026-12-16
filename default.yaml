@@ -26,3 +26,7 @@ paths:
   # Layer 6 (indexing) reads them from here.
   # If this key is renamed, also change VECTORS_DIR in src/config/constants.py.
   vectors_dir: output/embeddings
+  # Where layer 7 (retrieval) saves the chunks found for each question: <source>/<file>.json,
+  # source = md, docx, pymupdf or docling. Layer 8 (answering) and the experiments read them.
+  # If this key is renamed, also change RETRIEVAL_DIR in src/config/constants.py.
+  retrieval_dir: output/retrieval

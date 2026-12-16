@@ -80,6 +80,6 @@ The batch files come out the same every time (fixed seeds). The labels are the j
 so judging again can give slightly different labels.
 
 **Inputs.** Three of our four systems are the older runs without the company filter. Those files were
-removed from `data/retrieval/` to keep only the runs the answers use; the judge labels and scores here
+removed from the repo to keep only the runs the answers use (now in `output/retrieval/`); the judge labels and scores here
 are unchanged. To re-make the batches, restore them first:
 `git checkout 581fda5 -- data/retrieval/no_company_filter`.

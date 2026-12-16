@@ -6,7 +6,7 @@ each question only inside its own company. The search itself is in src/retrieval
 Run from the project root, with the Chroma server running (chroma run --path output/indexes/chroma_db --port 8000):
     python -m src.retrieval.plain.retrieve_top5                    (searches plain_chunks)
     python -m src.retrieval.plain.retrieve_top5 plain_chunks_docling   (another source)
-The result goes to data/retrieval/<collection>_top5.json.
+The result goes to output/retrieval/<source>/plain_chunks_top5.json.
 """
 
 import sys

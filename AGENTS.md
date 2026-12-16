@@ -14,8 +14,8 @@ layer's output comparable across sources, chunk types and models.
 
 - One folder per layer under `src/`: `config/`, `ingestion/`, `parsing/`, `chunking/`, `enrichment/`, `embedding/`, `indexing/`,
   `retrieval/`, `answering/`. The code of layer X is in `src/X/` and its tests in `tests/X/`; a folder X at the top holds only its Slurm files, logs or data (chunking keeps its docs in `src/chunking/docs/`; enrichment keeps its docs, Slurm jobs and logs in `src/enrichment/`). A layer reads the output of the layer before it.
-- Generated data is committed on purpose: layers 1 to 5 write to `output/` (registry, parsed,
-  chunks, enriched_chunks, embeddings); layer 6's vector stores are in `output/indexes/` but git-ignored (Chroma's database is over GitHub's 100 MB file limit), and `data/` holds the retrieval files and the answers.
+- Generated data is committed on purpose: layers 1 to 7 write to `output/` (registry, parsed,
+  chunks, enriched_chunks, embeddings, indexes, retrieval); layer 6's vector stores in `output/indexes/` are git-ignored (Chroma's database is over GitHub's 100 MB file limit), and `data/` holds the answers.
   The downloaded models (BGE-M3, the reranker, BM25) are in `libraries/embedding_models/`, git-ignored. `input/` is a
   separate clone of the benchmark and is git-ignored: never add or edit it.
 - `experiments/` holds the trials and the judge (prompts, batches, labels, scores). `presentation/` is the deck.
@@ -40,8 +40,9 @@ folders (retrieval, answering, experiments) are reviewed; until then, see README
 Layer 7 (retrieval) is being reviewed. Its code is grouped by chunk type: `src/retrieval/plain/` and
 `src/retrieval/with_path/` (Chroma, one `retrieve_top5.py` each), `src/retrieval/enriched/` (Qdrant:
 `retrieve_top50.py`, then `rerank_top5.py`), and `src/retrieval/common.py` (the questions and the Chroma
-search). Tests in `tests/retrieval/`. Output: one flat folder, `data/retrieval/<collection>_top5.json`
-(enriched: `_top50.json` and `_reranked_top5.json`), all searched inside the question's company.
+search). Tests in `tests/retrieval/`. Output: `output/retrieval/<md|docx|pymupdf|docling>/` with `plain_chunks_top5.json`,
+`chunks_with_path_top5.json`, `enriched_chunks_top50.json` and `enriched_chunks_reranked_top5.json`, all searched
+inside the question's company (folder set by `retrieval_dir` in `default.yaml`).
 
 Each of these layers explains its process and its files in its own `docs/` folder:
 `src/ingestion/docs/ingestion.md`, `src/parsing/docs/parsing.md`, `src/chunking/docs/chunking.md`
@@ -64,11 +65,11 @@ Every source is handled the same way in every layer: `md`, `docx`, `pdf/pymupdf`
    and `src/enrichment/docs/rules_for_enrichment.md`. If a rule changes, change the document first, then the code and tests.
 2. **Code style.** Simple, plain Python with a short comment on each step. Small functions, clear names,
    no clever one-liners. Copy the style of the nearby files.
-3. **Tests.** `pytest` must stay green (603 tests (two marked as known failures), about 30 seconds, run from the repo root). Add a
+3. **Tests.** `pytest` must stay green (607 tests (two marked as known failures), about 30 seconds, run from the repo root). Add a
    test for new behaviour. Put tests in `tests/<layer>/`; `pytest.ini` already points at `tests/`.
 4. **Run from the repo root** with `python -m <module>`, for example `python -m src.chunking.runner`. Use the project's `.venv` (Python 3.12).
 5. **Keep runs safe to repeat.** Runners skip or continue finished work. Do not change that, and do not overwrite finished results without being asked.
-6. **Do not change published results quietly.** The files in `data/answers/`, `data/retrieval/` and the
+6. **Do not change published results quietly.** The files in `data/answers/`, `output/retrieval/` and the
    judge's `round*/labels_*.json` are the evidence behind the README tables. If you add a new run, add
    it next to the old ones and say what changed.
 7. **Do not commit** `.venv/`, `libraries/`, `output/indexes/`, `input/`,
