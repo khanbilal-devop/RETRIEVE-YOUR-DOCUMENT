@@ -7,7 +7,7 @@
   inside the question's own company. The plain and with-path chunk types both use it:
   src/retrieval/plain/retrieve_top5.py and src/retrieval/with_path/retrieve_top5.py.
 
-The result goes to data/retrieval/company_filter/<collection>_filtered_top5.json. It is made on
+The result goes to data/retrieval/<collection>_top5.json. It is made on
 the laptop (Chroma runs here) and then taken to the cluster, where a model writes the answers.
 """
 
@@ -24,7 +24,7 @@ TOP_K = 5                        # how many chunks to keep for each question
 CHROMA_HOST = "localhost"
 CHROMA_PORT = 8000
 QUESTIONS_FILE = Path("input/datasets/evaluation_queries.csv")
-OUT_FOLDER = Path("data/retrieval/company_filter")
+OUT_FOLDER = Path("data/retrieval")
 
 # The question file and the chunks spell one company differently.
 CHUNK_COMPANY = {"Cloudway 24": "CloudWay-24"}
@@ -52,7 +52,7 @@ def read_questions():
 
 def retrieve_chroma_top5(collection_name):
     """Search one Chroma collection for every question and save the top 5 chunks of each."""
-    name = collection_name + "_filtered"     # name of this run (the old unfiltered file stays as it is)
+    name = collection_name                   # name of this run
     out_file = OUT_FOLDER / (name + "_top5.json")
     questions = read_questions()
     print("questions:", len(questions))

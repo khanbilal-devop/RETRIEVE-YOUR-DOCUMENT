@@ -42,7 +42,7 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[2]                                   # the project folder
 RETRIEVAL_KEY = ROOT / "experiments" / "retrieval" / "compare_with_authors" / "round1" / "key.json"
-FACTS_FILE = ROOT / "data" / "retrieval" / "company_filter" / "enriched_chunks_filtered_reranked_top5.json"
+FACTS_FILE = ROOT / "data" / "retrieval" / "enriched_chunks_reranked_top5.json"
 ANSWERS = ROOT / "data" / "answers"
 
 NO_ANSWER = "I could not find the answer in the provided documents."

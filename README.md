@@ -63,7 +63,7 @@ Key design choices:
 
 - **One layer = one folder** in `src/<layer>/`, with its tests in `tests/<layer>/`; docs, Slurm files and logs sit in a folder of the layer's name at the top. A layer reads the output of the one before it, so each can run alone.
 - **One parsed block = one chunk.** A list or a table stays whole. Every chunk carries `path`, the chain of parent headings, as its own field.
-- **The company filter.** The benchmark names the company of each question, so retrieval only searches that company's chunks (the `*_filtered_*` files). Older runs without the filter are in `data/retrieval/no_company_filter/`.
+- **The company filter.** The benchmark names the company of each question, so retrieval only searches that company's chunks. Every file in `data/retrieval/` is made this way. (The answer files still carry the old run name, e.g. `plain_chunks_filtered_answers.json`. The older runs without the filter were removed and are in git history at `581fda5`.)
 - **Three chunk types** ("variants"), embedded with BGE-M3 (1,024 numbers per chunk):
   - `plain`: the chunk text only
   - `with_path`: the heading path, then the text
@@ -98,7 +98,7 @@ output/
                    (plain_chunk, plain_chunk_with_path, summary_questions x md, docx, pymupdf, docling)
   indexes/         layer 6 output: chroma_db/ and qdrant_storage/, the vector stores (git-ignored, rebuilt from the vectors)
 data/
-  retrieval/       layer 7 output: company_filter/ (used) and no_company_filter/ (older)
+  retrieval/       layer 7 output: <collection>_top5.json (plain, with path), <collection>_top50.json and _reranked_top5.json (enriched)
   answers/         layer 8 output: <format>/<model>/ (the 84 answer sets)
 experiments/
   enrichment/      how we picked the enrichment model (4 models, 50 chunks)
@@ -171,10 +171,10 @@ Qdrant `enriched_chunks` with the same suffixes.
 searches the Markdown collection, and a collection name picks another source:
 
 ```bash
-python -m src.retrieval.plain.retrieve_top5                    # Chroma -> data/retrieval/company_filter/plain_chunks_filtered_top5.json
-python -m src.retrieval.with_path.retrieve_top5                # Chroma -> chunks_with_path_filtered_top5.json
-python -m src.retrieval.enriched.retrieve_top50                # Qdrant, 3 searches + RRF -> enriched_chunks_filtered_top50.json
-python -m src.retrieval.enriched.rerank_top5                   # reranker -> enriched_chunks_filtered_reranked_top5.json (resumable)
+python -m src.retrieval.plain.retrieve_top5                    # Chroma -> data/retrieval/plain_chunks_top5.json
+python -m src.retrieval.with_path.retrieve_top5                # Chroma -> chunks_with_path_top5.json
+python -m src.retrieval.enriched.retrieve_top50                # Qdrant, 3 searches + RRF -> enriched_chunks_top50.json
+python -m src.retrieval.enriched.rerank_top5                   # reranker -> enriched_chunks_reranked_top5.json (resumable)
 python -m src.retrieval.plain.retrieve_top5 plain_chunks_docling   # other sources: add _docx, _pymupdf or _docling
 ```
 

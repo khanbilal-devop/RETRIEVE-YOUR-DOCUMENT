@@ -5,8 +5,7 @@ merging the three result lists, what is saved for each chunk, and the file names
 from types import SimpleNamespace
 
 from src.retrieval.enriched.rerank_top5 import file_names
-from src.retrieval.enriched.retrieve_top5 import merge_with_rrf
-from src.retrieval.enriched.retrieve_top50 import make_found
+from src.retrieval.enriched.retrieve_top50 import make_found, merge_with_rrf
 
 
 # ---- helpers used by the tests ---------------------------------------------
@@ -62,13 +61,13 @@ def test_a_markdown_chunk_is_saved_with_its_lines_as_before():
 
 def test_the_markdown_run_keeps_its_old_file_names():
     in_file, name, out_file, _ = file_names("enriched_chunks")
-    assert in_file.name == "enriched_chunks_filtered_top50.json"
-    assert name == "enriched_chunks_filtered_reranked"
-    assert out_file.name == "enriched_chunks_filtered_reranked_top5.json"
+    assert in_file.name == "enriched_chunks_top50.json"
+    assert name == "enriched_chunks_reranked"
+    assert out_file.name == "enriched_chunks_reranked_top5.json"
 
 
 def test_another_collection_gets_its_own_files():
     in_file, _, out_file, partial_file = file_names("enriched_chunks_docx")
-    assert in_file.name == "enriched_chunks_docx_filtered_top50.json"
-    assert out_file.name == "enriched_chunks_docx_filtered_reranked_top5.json"
-    assert partial_file.name == "enriched_chunks_docx_filtered_reranked_top5.partial.json"
+    assert in_file.name == "enriched_chunks_docx_top50.json"
+    assert out_file.name == "enriched_chunks_docx_reranked_top5.json"
+    assert partial_file.name == "enriched_chunks_docx_reranked_top5.partial.json"

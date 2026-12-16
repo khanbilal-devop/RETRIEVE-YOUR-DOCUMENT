@@ -15,25 +15,25 @@ ROOT = HERE.parents[2]                      # the project folder
 
 # Which retrieval file each name reads (the plain chunks of one document source, with the company filter).
 SOURCES = {
-    "md_plain": "plain_chunks_filtered_top5.json",
-    "docx_plain": "plain_chunks_docx_filtered_top5.json",
-    "pymupdf_plain": "plain_chunks_pymupdf_filtered_top5.json",
-    "docling_plain": "plain_chunks_docling_filtered_top5.json",
+    "md_plain": "plain_chunks_top5.json",
+    "docx_plain": "plain_chunks_docx_top5.json",
+    "pymupdf_plain": "plain_chunks_pymupdf_top5.json",
+    "docling_plain": "plain_chunks_docling_top5.json",
     # chunks with the section path: to save tokens, passages that the chunks quote almost word for word are labelled "full" by script (see below)
-    "md_path": "chunks_with_path_filtered_top5.json",
-    "docx_path": "chunks_with_path_docx_filtered_top5.json",
-    "pymupdf_path": "chunks_with_path_pymupdf_filtered_top5.json",
-    "docling_path": "chunks_with_path_docling_filtered_top5.json",
+    "md_path": "chunks_with_path_top5.json",
+    "docx_path": "chunks_with_path_docx_top5.json",
+    "pymupdf_path": "chunks_with_path_pymupdf_top5.json",
+    "docling_path": "chunks_with_path_docling_top5.json",
     # Enriched chunks (reranked top 5). The judge reads the original chunk text, not the summary or keywords.
-    "md_enriched": "enriched_chunks_filtered_reranked_top5.json",
-    "docx_enriched": "enriched_chunks_docx_filtered_reranked_top5.json",
-    "pymupdf_enriched": "enriched_chunks_pymupdf_filtered_reranked_top5.json",
-    "docling_enriched": "enriched_chunks_docling_filtered_reranked_top5.json",
+    "md_enriched": "enriched_chunks_reranked_top5.json",
+    "docx_enriched": "enriched_chunks_docx_reranked_top5.json",
+    "pymupdf_enriched": "enriched_chunks_pymupdf_reranked_top5.json",
+    "docling_enriched": "enriched_chunks_docling_reranked_top5.json",
 }
 if len(sys.argv) != 2 or sys.argv[1] not in SOURCES:
     raise SystemExit("usage: make_batches.py " + " | ".join(SOURCES))
 NAME = sys.argv[1]
-SOURCE = ROOT / "data/retrieval/company_filter" / SOURCES[NAME]
+SOURCE = ROOT / "data/retrieval" / SOURCES[NAME]
 OUT = HERE / NAME
 OUT.mkdir(exist_ok=True)
 SAVE_TOKENS = NAME.endswith("_path")       # with-path runs: script pre-check, no repeated questions, bigger batches

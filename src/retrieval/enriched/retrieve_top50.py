@@ -6,7 +6,7 @@ and the 50 best chunks are saved. A reranker can read this file later and pick t
 Run from the project root, with the Qdrant server running (docker start qdrant):
     .venv/bin/python -m src.retrieval.enriched.retrieve_top50                          (searches enriched_chunks)
     .venv/bin/python -m src.retrieval.enriched.retrieve_top50 enriched_chunks_docling  (searches another collection)
-The result goes to data/retrieval/company_filter/<collection>_filtered_top50.json.
+The result goes to data/retrieval/<collection>_top50.json.
 """
 
 import json
@@ -14,15 +14,44 @@ import sys
 from pathlib import Path
 
 from qdrant_client import QdrantClient
-from qdrant_client.models import PayloadSchemaType, SparseVector
+from qdrant_client.models import FieldCondition, Filter, MatchValue, PayloadSchemaType, SparseVector
 
 from src.embedding.embed_chunks import load_model
 from src.indexing.load_qdrant import COLLECTION, QDRANT_URL, load_bm25_model
-from src.retrieval.enriched.retrieve_top5 import merge_with_rrf, search
 from src.retrieval.common import CHUNK_COMPANY, read_questions
 
 TOP_K = 50           # how many chunks to keep for each question
-OUT_FOLDER = Path("data/retrieval/company_filter")
+LIST_SIZE = 100      # how many chunks each search keeps before the merge
+RRF_K = 60           # the usual RRF constant
+OUT_FOLDER = Path("data/retrieval")
+
+
+def search(client, index, query, company=None, collection=COLLECTION):
+    """Ask one index for its top chunks. Returns a list of Qdrant points, best first.
+    If a company is given, only the chunks of that company are compared with the question.
+    collection = which Qdrant collection to search (the Markdown one unless another is given)."""
+    only_company = None
+    if company is not None:
+        only_company = Filter(must=[FieldCondition(key="company", match=MatchValue(value=company))])
+    result = client.query_points(collection_name=collection, query=query, using=index,
+                                 query_filter=only_company, limit=LIST_SIZE, with_payload=True)
+    return result.points
+
+
+def merge_with_rrf(lists):
+    """lists = {index name: points, best first}. Returns (chunk_id, points, payload, found_in), best first."""
+    total = {}      # chunk id -> RRF points
+    payloads = {}   # chunk id -> the stored chunk details
+    found_in = {}   # chunk id -> {index name: rank}
+    for index, points in lists.items():
+        for position, point in enumerate(points):
+            rank = position + 1
+            chunk_id = point.payload["chunk_id"]
+            total[chunk_id] = total.get(chunk_id, 0) + 1 / (RRF_K + rank)
+            payloads[chunk_id] = point.payload
+            found_in.setdefault(chunk_id, {})[index] = rank
+    ordered = sorted(total, key=lambda chunk_id: total[chunk_id], reverse=True)
+    return [(i, total[i], payloads[i], found_in[i]) for i in ordered]
 
 
 def make_found(rank, chunk_id, points, payload, found_in):
@@ -44,7 +73,7 @@ def make_found(rank, chunk_id, points, payload, found_in):
 
 
 def main(collection=COLLECTION):
-    name = collection + "_filtered"   # name of this run (the earlier unfiltered file stays as it is)
+    name = collection                 # name of this run
     out_file = OUT_FOLDER / (name + "_top50.json")
     questions = read_questions()
     print("collection:", collection, "| questions:", len(questions))

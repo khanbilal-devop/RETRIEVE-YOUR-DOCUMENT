@@ -1,7 +1,7 @@
 """Rerank the top 50 chunks of every question and keep the best 5.
 
-Reads data/retrieval/company_filter/<collection>_filtered_top50.json (made by retrieve_top50.py in this folder)
-and writes <collection>_filtered_reranked_top5.json next to it.
+Reads data/retrieval/<collection>_top50.json (made by retrieve_top50.py in this folder)
+and writes <collection>_reranked_top5.json next to it.
 The reranker reads the question together with one chunk and gives a relevance score.
 No Qdrant and no embedding model are needed here, only the reranker.
 
@@ -25,7 +25,7 @@ from src.config.constants import MODELS_DIR
 
 RERANKER_NAME = "BAAI/bge-reranker-v2-m3"
 COLLECTION = "enriched_chunks"   # the Markdown collection, unless another is named on the command line
-FOLDER = Path("data/retrieval/company_filter")
+FOLDER = Path("data/retrieval")
 TOP_K = 5            # how many chunks to keep for each question
 BATCH_SIZE = 16      # how many pairs the reranker reads at the same time
 MAX_LENGTH = 2048    # longest question + chunk the reranker reads (tokens)
@@ -35,8 +35,8 @@ SAVE_EVERY = 50      # save the work so far after this many questions
 
 def file_names(collection):
     """The files of one run: the top 50 it reads, its name, the top 5 it writes, and the partial file."""
-    name = collection + "_filtered_reranked"
-    in_file = FOLDER / (collection + "_filtered_top50.json")
+    name = collection + "_reranked"
+    in_file = FOLDER / (collection + "_top50.json")
     out_file = FOLDER / (name + "_top5.json")
     partial_file = FOLDER / (name + "_top5.partial.json")
     return in_file, name, out_file, partial_file

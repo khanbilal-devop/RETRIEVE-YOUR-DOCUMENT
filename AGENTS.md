@@ -39,8 +39,9 @@ folders (retrieval, answering, experiments) are reviewed; until then, see README
 
 Layer 7 (retrieval) is being reviewed. Its code is grouped by chunk type: `src/retrieval/plain/` and
 `src/retrieval/with_path/` (Chroma, one `retrieve_top5.py` each), `src/retrieval/enriched/` (Qdrant:
-`retrieve_top50.py`, then `rerank_top5.py`; `retrieve_top5.py` is the older run without the company
-filter), and `src/retrieval/common.py` (the questions and the Chroma search). Tests in `tests/retrieval/`.
+`retrieve_top50.py`, then `rerank_top5.py`), and `src/retrieval/common.py` (the questions and the Chroma
+search). Tests in `tests/retrieval/`. Output: one flat folder, `data/retrieval/<collection>_top5.json`
+(enriched: `_top50.json` and `_reranked_top5.json`), all searched inside the question's company.
 
 Each of these layers explains its process and its files in its own `docs/` folder:
 `src/ingestion/docs/ingestion.md`, `src/parsing/docs/parsing.md`, `src/chunking/docs/chunking.md`
