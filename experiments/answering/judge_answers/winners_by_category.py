@@ -14,7 +14,7 @@ import random
 import sys
 from pathlib import Path
 
-JUDGE = Path("/Users/khanahmed/Documents/Projects/Retreive-your-doc/experiments/answering/judge_answers")
+JUDGE = Path(__file__).resolve().parent                          # this folder (judge_answers)
 sys.path.insert(0, str(JUDGE))
 import score_answers as sa          # the same functions that made scores.json
 
