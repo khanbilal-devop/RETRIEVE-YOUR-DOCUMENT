@@ -4,9 +4,9 @@ merging the three result lists, what is saved for each chunk, and the file names
 
 from types import SimpleNamespace
 
-from src.retrieval.retrieve_enriched_reranked_top5 import file_names
-from src.retrieval.retrieve_enriched_top5 import merge_with_rrf
-from src.retrieval.retrieve_enriched_top50 import make_found
+from src.retrieval.enriched.rerank_top5 import file_names
+from src.retrieval.enriched.retrieve_top5 import merge_with_rrf
+from src.retrieval.enriched.retrieve_top50 import make_found
 
 
 # ---- helpers used by the tests ---------------------------------------------

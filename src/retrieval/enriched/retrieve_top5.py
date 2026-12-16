@@ -8,7 +8,11 @@ For each question:
   3. keep the 5 chunks with the most points
 
 Run from the project root, with the Qdrant server running (docker start qdrant):
-    .venv/bin/python -m src.retrieval.retrieve_enriched_top5
+    .venv/bin/python -m src.retrieval.enriched.retrieve_top5
+
+This is the older run without the company filter (data/retrieval/no_company_filter/). The files the
+answers use come from retrieve_top50.py and then rerank_top5.py. Its search() and merge_with_rrf()
+are used by retrieve_top50.py.
 """
 
 import json
@@ -19,7 +23,7 @@ from qdrant_client.models import FieldCondition, Filter, MatchValue, SparseVecto
 
 from src.embedding.embed_chunks import load_model
 from src.indexing.load_qdrant import COLLECTION, QDRANT_URL, load_bm25_model
-from src.retrieval.retrieve_top5 import read_questions
+from src.retrieval.common import read_questions
 
 TOP_K = 5            # how many chunks to keep for each question
 LIST_SIZE = 100      # how many chunks each search keeps before the merge

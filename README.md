@@ -82,7 +82,8 @@ src/               all the code, one folder per layer (src/<layer>/)
   enrichment/      layer 4   run_full.py (GPU), fix_unreadable_replies.py, steps/ (the 3 prompts), cluster/ (Slurm jobs, logs), docs/
   embedding/       layer 5   embed_chunks.py, runner.py, docs/embedding.md
   indexing/        layer 6   load_chroma.py, load_qdrant.py (and the BM25 keyword index), runner.py, docs/indexing.md
-  retrieval/       layer 7   retrieve_top5.py, retrieve_enriched_top50.py, retrieve_enriched_reranked_top5.py
+  retrieval/       layer 7   one folder per chunk type: plain/, with_path/ (Chroma), enriched/ (Qdrant: retrieve_top50.py, rerank_top5.py);
+                             common.py (the questions and the Chroma search shared by plain and with_path)
   answering/       layer 8   run_answer.py (GPU, vLLM)
 tests/             one test folder per layer (tests/<layer>/), listed in pytest.ini
 libraries/         embedding_models/: BGE-M3, the reranker and BM25, downloaded on first use (git-ignored)
@@ -134,7 +135,7 @@ judge labels), so you can read and analyse them without running any layer.
 Everything is run from the repo root with `python -m`. Paths come from `default.yaml`.
 
 ```bash
-pytest                                         # 594 tests (two marked as known failures), about 30 seconds
+pytest                                         # 603 tests (two marked as known failures), about 30 seconds
 
 # layers 1 to 3 (laptop)
 python -m src.ingestion.runner
@@ -166,14 +167,15 @@ python -m src.indexing.runner                       # layer 6: load them into Ch
 Collections: Chroma `plain_chunks`, `chunks_with_path` and the same with `_docx`, `_pymupdf`, `_docling`;
 Qdrant `enriched_chunks` with the same suffixes.
 
-**Layer 7, retrieval** (the matching server must be running). The name after the module is the collection:
+**Layer 7, retrieval** (the matching server must be running). One module per chunk type; with no name it
+searches the Markdown collection, and a collection name picks another source:
 
 ```bash
-python -m src.retrieval.retrieve_top5 plain_chunks             # Chroma -> data/retrieval/company_filter/plain_chunks_filtered_top5.json
-python -m src.retrieval.retrieve_top5 chunks_with_path
-python -m src.retrieval.retrieve_enriched_top50                # Qdrant, 3 searches + RRF -> ..._filtered_top50.json
-python -m src.retrieval.retrieve_enriched_reranked_top5        # reranker -> enriched_chunks_filtered_reranked_top5.json (resumable)
-python -m src.retrieval.retrieve_top5 plain_chunks_docling     # other sources: add _docx, _pymupdf or _docling
+python -m src.retrieval.plain.retrieve_top5                    # Chroma -> data/retrieval/company_filter/plain_chunks_filtered_top5.json
+python -m src.retrieval.with_path.retrieve_top5                # Chroma -> chunks_with_path_filtered_top5.json
+python -m src.retrieval.enriched.retrieve_top50                # Qdrant, 3 searches + RRF -> enriched_chunks_filtered_top50.json
+python -m src.retrieval.enriched.rerank_top5                   # reranker -> enriched_chunks_filtered_reranked_top5.json (resumable)
+python -m src.retrieval.plain.retrieve_top5 plain_chunks_docling   # other sources: add _docx, _pymupdf or _docling
 ```
 
 **Layer 8, answering (GPU, Slurm).** Upload one retrieval file and `src/answering/run_answer.py` to the

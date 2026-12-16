@@ -1,25 +1,25 @@
-"""Find the top 5 chunks for every benchmark question and save them in one file.
+"""The parts of retrieval that every chunk type uses.
 
-The file is made on the laptop (Chroma runs here) and then taken to the cluster, where a model
-reads it and writes the answers. The expected passages of the benchmark are saved too, for
-scoring later. The answer model never sees them.
+- read_questions(): the benchmark questions, each with its expected passages (for scoring later;
+  the answer model never sees them).
+- CHUNK_COMPANY: one company is spelled differently in the question file and in the chunks.
+- retrieve_chroma_top5(): the top 5 chunks of every question from one Chroma collection, searched
+  inside the question's own company. The plain and with-path chunk types both use it:
+  src/retrieval/plain/retrieve_top5.py and src/retrieval/with_path/retrieve_top5.py.
 
-Run from the project root, with the Chroma server running:
-    .venv/bin/python -m src.retrieval.retrieve_top5                       (searches plain_chunks)
-    .venv/bin/python -m src.retrieval.retrieve_top5 plain_chunks_docling  (searches another collection)
-The result goes to data/retrieval/company_filter/<collection>_filtered_top5.json.
+The result goes to data/retrieval/company_filter/<collection>_filtered_top5.json. It is made on
+the laptop (Chroma runs here) and then taken to the cluster, where a model writes the answers.
 """
 
 import csv
 import json
-import sys
 from pathlib import Path
 
 import chromadb
 
-from src.embedding.embed_chunks import load_model
+from src.embedding.embed_chunks import SOURCES, load_model
+from src.indexing.runner import collection_name
 
-COLLECTION = "plain_chunks"      # which collection to search, unless another is named on the command line
 TOP_K = 5                        # how many chunks to keep for each question
 CHROMA_HOST = "localhost"
 CHROMA_PORT = 8000
@@ -50,7 +50,8 @@ def read_questions():
     return questions
 
 
-def main(collection_name=COLLECTION):
+def retrieve_chroma_top5(collection_name):
+    """Search one Chroma collection for every question and save the top 5 chunks of each."""
     name = collection_name + "_filtered"     # name of this run (the old unfiltered file stays as it is)
     out_file = OUT_FOLDER / (name + "_top5.json")
     questions = read_questions()
@@ -96,5 +97,11 @@ def main(collection_name=COLLECTION):
     print("saved", len(questions), "questions to", out_file)
 
 
-if __name__ == "__main__":
-    main(sys.argv[1] if len(sys.argv) > 1 else COLLECTION)
+def pick_collection(argv, start):
+    """The collection named on the command line, or the Markdown one (start) if none is named.
+    Only this chunk type's collections are accepted: start, start_docx, start_pymupdf, start_docling."""
+    allowed = [collection_name(start, source) for source in SOURCES]
+    chosen = argv[1] if len(argv) > 1 else start
+    if chosen not in allowed:
+        raise SystemExit(f"error: {chosen} is not a {start} collection. Use one of: {', '.join(allowed)}")
+    return chosen

@@ -1,6 +1,6 @@
 """Rerank the top 50 chunks of every question and keep the best 5.
 
-Reads data/retrieval/company_filter/<collection>_filtered_top50.json (made by retrieve_enriched_top50.py)
+Reads data/retrieval/company_filter/<collection>_filtered_top50.json (made by retrieve_top50.py in this folder)
 and writes <collection>_filtered_reranked_top5.json next to it.
 The reranker reads the question together with one chunk and gives a relevance score.
 No Qdrant and no embedding model are needed here, only the reranker.
@@ -8,8 +8,8 @@ No Qdrant and no embedding model are needed here, only the reranker.
 It saves its work every 50 questions. If you stop it, run it again and it continues.
 
 Run from the project root:
-    .venv/bin/python -m src.retrieval.retrieve_enriched_reranked_top5                          (enriched_chunks)
-    .venv/bin/python -m src.retrieval.retrieve_enriched_reranked_top5 enriched_chunks_docling  (another collection)
+    .venv/bin/python -m src.retrieval.enriched.rerank_top5                          (enriched_chunks)
+    .venv/bin/python -m src.retrieval.enriched.rerank_top5 enriched_chunks_docling  (another collection)
 """
 
 import json

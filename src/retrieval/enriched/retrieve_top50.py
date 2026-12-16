@@ -4,8 +4,8 @@ Three searches (text vector, summary + questions vector, keywords), merged with 
 and the 50 best chunks are saved. A reranker can read this file later and pick the best 5.
 
 Run from the project root, with the Qdrant server running (docker start qdrant):
-    .venv/bin/python -m src.retrieval.retrieve_enriched_top50                          (searches enriched_chunks)
-    .venv/bin/python -m src.retrieval.retrieve_enriched_top50 enriched_chunks_docling  (searches another collection)
+    .venv/bin/python -m src.retrieval.enriched.retrieve_top50                          (searches enriched_chunks)
+    .venv/bin/python -m src.retrieval.enriched.retrieve_top50 enriched_chunks_docling  (searches another collection)
 The result goes to data/retrieval/company_filter/<collection>_filtered_top50.json.
 """
 
@@ -18,8 +18,8 @@ from qdrant_client.models import PayloadSchemaType, SparseVector
 
 from src.embedding.embed_chunks import load_model
 from src.indexing.load_qdrant import COLLECTION, QDRANT_URL, load_bm25_model
-from src.retrieval.retrieve_enriched_top5 import merge_with_rrf, search
-from src.retrieval.retrieve_top5 import CHUNK_COMPANY, read_questions
+from src.retrieval.enriched.retrieve_top5 import merge_with_rrf, search
+from src.retrieval.common import CHUNK_COMPANY, read_questions
 
 TOP_K = 50           # how many chunks to keep for each question
 OUT_FOLDER = Path("data/retrieval/company_filter")
