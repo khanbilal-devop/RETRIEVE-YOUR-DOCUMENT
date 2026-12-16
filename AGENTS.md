@@ -15,7 +15,7 @@ layer's output comparable across sources, chunk types and models.
 - One folder per layer under `src/`: `config/`, `ingestion/`, `parsing/`, `chunking/`, `enrichment/`, `embedding/`, `indexing/`,
   `retrieval/`, `answering/`. The code of layer X is in `src/X/` and its tests in `tests/X/`; a folder X at the top holds only its Slurm files, logs or data (chunking keeps its docs in `src/chunking/docs/`; enrichment keeps its docs, Slurm jobs and logs in `src/enrichment/`). A layer reads the output of the layer before it.
 - Generated data is committed on purpose: layers 1 to 5 write to `output/` (registry, parsed,
-  chunks, enriched_chunks, embeddings), and `data/` holds the retrieval files and the answers.
+  chunks, enriched_chunks, embeddings); layer 6's vector stores are in `output/indexes/` but git-ignored (Chroma's database is over GitHub's 100 MB file limit), and `data/` holds the retrieval files and the answers.
   The downloaded models (BGE-M3, the reranker, BM25) are in `libraries/embedding_models/`, git-ignored. `input/` is a
   separate clone of the benchmark and is git-ignored: never add or edit it.
 - `experiments/` holds the trials and the judge (prompts, batches, labels, scores). `presentation/` is the deck.
@@ -35,12 +35,12 @@ folders (retrieval, answering, experiments) are reviewed; until then, see README
 | 3 | Chunking | `src/chunking/`, rules in `src/chunking/docs/` | `tests/chunking/` | `python -m src.chunking.runner` | `output/chunks/` |
 | 4 | Enrichment | `src/enrichment/`: `run_full.py`, `steps/` (the 3 prompts), `cluster/` (Slurm jobs, logs), `docs/` (rules) | `tests/enrichment/` | GPU only: `src/enrichment/cluster/slurm/run_full.sbatch` on the Slurm cluster | `output/enriched_chunks/` |
 | 5 | Embedding | `src/embedding/` | `tests/embedding/` | `python -m src.embedding.runner [--source] [--variant]` | `output/embeddings/<variant>/<md\|docx\|pymupdf\|docling>/` |
-| 6 | Indexing | `src/indexing/` | `tests/indexing/` | `python -m src.indexing.runner [--store chroma\|qdrant] [--source]` | Chroma `data/chroma_db/`, Qdrant `data/qdrant_storage/` (not committed) |
+| 6 | Indexing | `src/indexing/` (`load_chroma.py`, `load_qdrant.py`) | `tests/indexing/` | start Chroma and Qdrant, then `python -m src.indexing.runner [--store chroma\|qdrant] [--source]` | 12 collections in `output/indexes/chroma_db/` and `output/indexes/qdrant_storage/` (git-ignored, rebuilt from the vectors) |
 
 Each of these layers explains its process and its files in its own `docs/` folder:
 `src/ingestion/docs/ingestion.md`, `src/parsing/docs/parsing.md`, `src/chunking/docs/chunking.md`
-(and the rules in `rules_for_chunking.md`), `src/enrichment/docs/rules_for_enrichment.md` and
-`src/embedding/docs/embedding.md`. Read the one for a layer before changing it.
+(and the rules in `rules_for_chunking.md`), `src/enrichment/docs/rules_for_enrichment.md`,
+`src/embedding/docs/embedding.md` and `src/indexing/docs/indexing.md` (the 12 collections and what each record holds). Read the one for a layer before changing it.
 
 What every reviewed runner does the same way:
 - It skips finished work or rebuilds it the same way, so a second run is safe.
@@ -65,7 +65,7 @@ Every source is handled the same way in every layer: `md`, `docx`, `pdf/pymupdf`
 6. **Do not change published results quietly.** The files in `data/answers/`, `data/retrieval/` and the
    judge's `round*/labels_*.json` are the evidence behind the README tables. If you add a new run, add
    it next to the old ones and say what changed.
-7. **Do not commit** `.venv/`, `libraries/`, `data/chroma_db/`, `data/qdrant_storage/`, `input/`,
+7. **Do not commit** `.venv/`, `libraries/`, `output/indexes/`, `input/`,
    `node_modules/`, or any key or credential.
 8. **GPU steps run on a Slurm cluster** (enrichment and answering, with vLLM). You cannot run them locally.
    The cluster files use that cluster's own paths: enrichment's in `src/enrichment/cluster/`,

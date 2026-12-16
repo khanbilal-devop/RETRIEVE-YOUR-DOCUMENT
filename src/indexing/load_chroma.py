@@ -7,7 +7,7 @@ One collection holds one variant. Each record has:
   metadata   the simple fields of the chunk (see make_metadata)
 
 src/indexing/runner.py calls load_variant() for every source and variant.
-Start the server first:  .venv/bin/chroma run --path data/chroma_db --port 8000
+Start the server first:  .venv/bin/chroma run --path output/indexes/chroma_db --port 8000
 """
 
 import json

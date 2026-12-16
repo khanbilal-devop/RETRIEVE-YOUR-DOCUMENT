@@ -8,7 +8,7 @@
                                                        output/embeddings/summary_questions/<source>/, and a BM25 keyword index
 
 Start the servers first:
-    chroma run --path data/chroma_db --port 8000
+    chroma run --path output/indexes/chroma_db --port 8000
     docker start qdrant
 
 Run from the repo root:
