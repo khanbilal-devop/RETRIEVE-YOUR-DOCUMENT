@@ -125,7 +125,7 @@ src/               all the code, one folder per layer (src/<layer>/)
   retrieval/       layer 7   one folder per chunk type: plain/, with_path/ (Chroma), enriched/ (Qdrant: retrieve_top50.py, rerank_top5.py);
                              common.py (the questions and the Chroma search shared by plain and with_path), docs/retrieval.md
   answering/       layer 8   run_answer.py (GPU, vLLM), cluster/slurm/answer.sbatch, docs/answering.md
-  app/             the results site: published.py (reads the results), retrieval_answers.py (answers by retrieval verdict), gaps.py (paired differences),
+  app/             the results site: published.py (reads the results), gaps.py (paired differences),
                    judge.py (fresh judge run), layout.py and charts.py (page frame, SVG charts), pages/ (one module per page), server.py, docs/app.md
 tests/             one test folder per layer (tests/<layer>/), listed in pytest.ini
 libraries/         embedding_models/: BGE-M3, the reranker and BM25, downloaded on first use (git-ignored)
@@ -145,7 +145,7 @@ output/
 experiments/
   enrichment/      how we picked the enrichment model (4 models, 50 chunks)
   retrieval/       our retrieval next to the benchmark authors' (100 questions)
-  answering/       the judge: prompts, batches, labels, scores
+  answering/       the judge: prompts, batches, labels, scores; answers by retrieval verdict (retrieval_vs_answer/)
 presentation/      the 10-slide deck (retrieve_your_document.pptx; the folder is git-ignored, the file was force-added)
 ```
 
@@ -180,7 +180,7 @@ judge labels), so you can read and analyse them without running any layer.
 Everything is run from the repo root with `python -m`. Paths come from `default.yaml`.
 
 ```bash
-pytest                                         # 945 tests (two marked as known failures), about a minute
+pytest                                         # 949 tests (two marked as known failures), about a minute
 
 # layers 1 to 3 (laptop)
 python -m src.ingestion.runner

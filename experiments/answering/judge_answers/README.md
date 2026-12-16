@@ -214,6 +214,7 @@ Notes:
 | `make_answer_batches.py` | makes one round's batches from the answer files (`make_answer_batches.py N` for round N) |
 | `judge_prompt.md` | the judge's instructions, the same for every round |
 | `score_answers.py` | checks the judge, scores every answer set over all rounds, writes `scores.json` |
+| `judge_labels.py` | the published label of every answer (84 sets x 1,071 questions, rounds 1 to 6) in one function, `all_labels()`; used by the results site and `../retrieval_vs_answer/score_by_verdict.py` |
 | `round1/`, `round2/`, `round3/` | `batch_N.txt` (what the judge read), `labels_N.json` (its labels), `key.json` (which answer set wrote which answer; from round 2 on also the answers that kept an earlier label, and the anchors) |
 | `scores.json` | the table, the 41 differences with their 95% intervals, the split by right chunk, and the checks |
 | `step_by_step.md` | the system step by step: retrieval and score at each step, where the points are lost, and what we observed |

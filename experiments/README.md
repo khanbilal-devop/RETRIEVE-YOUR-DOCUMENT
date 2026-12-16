@@ -15,7 +15,7 @@ whose interval holds 0 is a tie.
 | [retrieval/compare_with_authors/](retrieval/compare_with_authors/README.md) | Is our retrieval as good as the benchmark authors'? | 100 questions, one judge for all: with the heading path we match their GPT-4.1 chunks (top 5 has a useful chunk 95 vs 96) |
 | [retrieval/completeness/](retrieval/completeness/README.md) | Do the top 5 chunks hold the whole answer? | All 1,071 questions: plain about 42% complete, with path about 74%, enriched about 74% |
 | [answering/judge_answers/](answering/judge_answers/README.md) | Which choice changes the answers most: source, chunk type or model? | 84 answer sets × 1,071 questions: chunk type dominates (path − plain about +25); the four Qwen3 models tie at about 78 |
-| [answering/retrieval_vs_answer/](answering/retrieval_vs_answer/README.md) | How does retrieval quality map to answer behaviour? | planned, not done; a 100-question version exists in the judge scripts |
+| [answering/retrieval_vs_answer/](answering/retrieval_vs_answer/README.md) | How does retrieval quality map to the answers? | All 84 sets: with every fact retrieved, all three chunk types score about 94 (partial 62 to 72, missing 11 to 16); with path and enriched win because their top 5 is complete for about 74% of questions against 42%; on the same complete chunks Qwen3-8B beats Qwen2.5-7B by 7.2 |
 
 ## Re-running the numbers
 
@@ -30,6 +30,7 @@ python experiments/answering/judge_answers/score_answers.py        # rounds 1 to
 python experiments/answering/judge_answers/score_seven_models.py   # all 7 models, all 1,071 questions
 python experiments/answering/judge_answers/winners_by_category.py  # which model wins each question type
 python experiments/answering/judge_answers/extra_analysis.py       # cost against score, refusals, retrieval
+python experiments/answering/retrieval_vs_answer/score_by_verdict.py  # answers by retrieval verdict (all 84 sets)
 ```
 
 Each writes its `*.json` next to itself. The batch-making scripts (`make_*batches.py`) rebuild the

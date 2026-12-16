@@ -27,11 +27,12 @@ All of it is committed, so a fresh clone runs the site with nothing else. It doe
 
 | Files | What they give |
 |---|---|
-| `output/answers/<format>/<model>/*_answers.json` (84 sets) | the answer texts: the 7 md enriched sets for the examples, all 84 for a fresh judge run |
-| `output/retrieval/md/enriched_chunks_reranked_top5.json` | the questions, their supporting facts and the retrieved chunks |
+| `output/answers/<format>/<model>/*_answers.json` (84 sets) | the answer texts, for a fresh judge run only |
+| `output/retrieval/md/enriched_chunks_reranked_top5.json` | the questions and their supporting facts, for a fresh judge run only |
 | `experiments/answering/judge_answers/round1/` to `round6/` (`key.json`, `labels_*.json`) | the published judge label of every answer |
 | `experiments/answering/judge_answers/seven_models.json` | the published scores with their intervals, the head-to-head comparisons, the judge checks and the speeds |
-| `experiments/answering/judge_answers/make_answer_batches.py`, `score_answers.py` | the judge's own helpers, imported to rebuild the labels and to prepare a fresh run |
+| `experiments/answering/judge_answers/judge_labels.py`, `score_answers.py`, `make_answer_batches.py` | the judge's own helpers, imported to read the labels and to prepare a fresh run |
+| `experiments/answering/retrieval_vs_answer/results.json` | the answers by retrieval verdict, the same-chunk model differences and the worked examples |
 | `experiments/retrieval/completeness/<run>/results.json` (12 runs) | complete, partial or missing for every question and run |
 | `experiments/retrieval/compare_with_authors/scores.json` | our retrieval next to the benchmark authors' |
 | `experiments/enrichment/evaluation/final_scores.json` | the enrichment model choice |
@@ -46,15 +47,15 @@ what its chart shows, so a reader who only reads the headlines still gets the re
 | Page | Address | What it shows | Read from |
 |---|---|---|---|
 | Overview | `/` | How far each choice moves the score (chunk type 26.0, model 8.3, format 3.6 points), four findings with their intervals, every model with every chunk type, the formats against Markdown, the pipeline | `seven_models.json`, `gaps.py` |
-| Chunk types | `/chunks` | How often the top 5 held every fact (complete / partial / missing) per chunk type; the answer score for each verdict; why the chunk types differ (share × score); the answer labels for each verdict; complete retrieval per format; our retrieval next to the benchmark authors' | `retrieval_answers.py`, completeness results, `compare_with_authors/scores.json` |
-| Beyond retrieval | `/beyond` | Only the answers whose top 5 held every fact: each model's score, two models on the very same chunks, each model for partial and missing retrieval, the question types that stay hard, and 3 worked examples (the chunks the models read and all 7 answers) | `retrieval_answers.py` |
+| Chunk types | `/chunks` | How often the top 5 held every fact (complete / partial / missing) per chunk type; the answer score for each verdict; why the chunk types differ (share × score); the answer labels for each verdict; complete retrieval per format; our retrieval next to the benchmark authors' | `retrieval_vs_answer/results.json`, completeness results, `compare_with_authors/scores.json` |
+| Beyond retrieval | `/beyond` | Only the answers whose top 5 held every fact: each model's score, two models on the very same chunks, each model for partial and missing retrieval, the question types that stay hard, and 3 worked examples (the chunks the models read and all 7 answers) | `retrieval_vs_answer/results.json` |
 | Models | `/models` | The ranking with 95% intervals, the 9 head-to-head comparisons, generation time against score, how each model's answers were labelled | `seven_models.json` |
 | Judge | `/judge` | How stable the judge is, the four labels and their points, and the fresh judge runs next to the published judge (or how to start one) | `seven_models.json`, `output/judge_runs/<judge>/scores.json` |
 | Method | `/method` | The nine layers, the 4 × 3 × 7 grid, how scores and intervals are worked out, the enrichment model choice, how to read the charts | `final_scores.json` |
 
 Every page is built again on each visit, so a fresh run that finishes while the server is up shows
-on `/judge` after a reload. The heavy numbers (`retrieval_answers.py`, `gaps.py`) are worked out once
-when the server starts (a few seconds) and kept in memory.
+on `/judge` after a reload. The paired differences (`gaps.py`) are worked out once when the server
+starts (a few seconds) and kept in memory.
 
 ## Design choices
 
@@ -78,19 +79,20 @@ when the server starts (a few seconds) and kept in memory.
 |---|---|
 | `__main__.py` | the command line: options, the fresh judge run, then the server |
 | `server.py` | Python's own web server; serves the pages of `pages/`, 404 for anything else |
-| `published.py` | reads the committed results and rebuilds the published judge label of every answer (`published_labels()`) |
-| `retrieval_answers.py` | joins every answer with its retrieval verdict (see below) |
+| `published.py` | reads the committed results, and the published judge label of every answer (`published_labels()`, through `experiments/answering/judge_answers/judge_labels.py`) |
 | `gaps.py` | paired differences between chunk types and between formats, with 95% intervals |
 | `judge.py` | the fresh judge run (see below) |
 | `layout.py` | the frame of every page: styles (light and dark), the top bar, sections, figures, tables, number formats |
 | `charts.py` | the SVG charts: bars, dots with intervals (forest plots), dumbbells, 100% stacked bars, small-multiple columns, scatter, heat tables, legends |
 | `pages/` | one module per page (`overview.py`, `chunk_types.py`, `beyond_retrieval.py`, `models.py`, `judge_checks.py`, `method.py`), names in `common.py`, and `PAGES` (address → page) in `__init__.py` |
 
-## How retrieval guides the answer (`retrieval_answers.py`)
+## How retrieval guides the answer (`experiments/answering/retrieval_vs_answer/`)
 
-Each answer set was written from one retrieval run (its format and chunk type), and the retrieval
-judge labelled every question of that run complete, partial or missing (`experiments/retrieval/completeness/`).
-So every answer gets the verdict of its own top 5 chunks. Then, from the published labels:
+This is an experiment of its own: `score_by_verdict.py` there writes `results.json`, and the site only
+reads that file (the folder's README has the results). Each answer set was written from one retrieval
+run (its format and chunk type), and the retrieval judge labelled every question of that run complete,
+partial or missing (`experiments/retrieval/completeness/`). So every answer gets the verdict of its own
+top 5 chunks. Then, from the published labels:
 
 - **Per chunk type and verdict:** how many answers, the share of each label, and the score with a 95%
   interval (bootstrap over the questions, each draw scored over all its answers, 1,000 draws, seed 13).
@@ -162,6 +164,8 @@ that cannot be read (for example while it is being written) is left off `/judge`
 | `test_pages_and_server.py` | every page builds (one `<h1>`, the top bar links every page and marks the current one, every chart is well-formed SVG), unknown addresses, each page's key numbers, escaping, ties drawn as open dots, the examples, a fresh run on `/judge` (and a broken run file left out), the server (pages, query strings, 404), a port in use, and the command line (`--list-judges`, bad `--questions`, judge then serve, a bad judge, `--no-serve`) |
 | `test_charts_and_layout.py` | the scale, bar ends, every chart type is well-formed with tooltips and hover boxes, escaping, stacked parts (empty parts, widths), heat-table shades, legends, number formats (signs, real minus, ties), tables and the current link |
 | `test_gaps.py` | answer-set names and filters, a paired difference, equal options, the interval, best and worst; on the real results: the largest differences equal the published spreads, a model comparison equals the published head-to-head numbers, path beats plain and enrichment ties |
-| `test_retrieval_answers.py` | matching an answer set to its retrieval run, group scores and shares (with and without interval), the interval, the paired gap (only complete questions, both directions, a missing partner set), a missing completeness file, and the real results (all 89,964 answers placed, shares add to 100, complete beats missing for every chunk type, the curated examples, an example without complete retrieval left out) |
 | `test_judge.py` | judge names, reading replies (good and bad), one question (merged copies, no_answer, retry, give up), a whole run with a stand-in judge (labels, scores, carrying on, a skipped question, missing files), the Claude call with a stand-in `anthropic` module (fallback, plain call, refusal, errors) and the Ollama call with a stand-in `urlopen` (request, unreachable, missing model) |
 | `test_published_on_real_data.py` | the rebuilt labels cover 84 sets x 1,071 questions and give the published scores, the 12 completeness runs, every page from the real files, `.dockerignore` lets in every file the site reads, and the file errors (skips when the results are not there) |
+
+The tests of the retrieval-versus-answer experiment, and of the label loader the site shares with it, are in
+`tests/experiments/test_retrieval_vs_answer.py`.

@@ -3,7 +3,7 @@
 | Folder | What it is |
 |---|---|
 | [`judge_answers/`](judge_answers/README.md) | the judge of the 84 answer sets: prompts, batches, labels (rounds 1 to 6), scoring scripts and results. This is where the answering numbers in the main README come from. Start with its README, then `step_by_step.md`. |
-| [`retrieval_vs_answer/`](retrieval_vs_answer/README.md) | a planned analysis (retrieval completeness against answer labels) that was not done. |
+| [`retrieval_vs_answer/`](retrieval_vs_answer/README.md) | how complete retrieval maps to the answer labels, for all 84 answer sets: `score_by_verdict.py` writes `results.json`, which the results site shows on its Chunk types and Beyond retrieval pages. |
 
 The answers themselves are in `output/answers/<format>/<model>/`, made by `src/answering/run_answer.py`
 (see `src/answering/docs/answering.md`).
