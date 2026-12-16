@@ -1,10 +1,10 @@
-"""Read the published results that the site shows: the judge's scores, the retrieval checks and
-the enrichment model choice. Everything here is read from committed files; nothing is computed
-by a model.
+"""Read the published results that the site shows: the judge's scores, the retrieval checks, the
+answers by retrieval verdict and the enrichment model choice. Everything here is read from committed
+files; nothing is computed by a model.
 
-It also rebuilds the published judge label of every answer (84 answer sets x 1,071 questions),
-the same way experiments/answering/judge_answers/score_seven_models.py does, so a fresh judge run
-can be compared with the published labels on the same questions.
+It also reads the published judge label of every answer (84 answer sets x 1,071 questions) through
+experiments/answering/judge_answers/judge_labels.py, so a fresh judge run can be compared with the
+published labels on the same questions.
 """
 
 import json
@@ -17,6 +17,7 @@ JUDGE = EXPERIMENTS / "answering" / "judge_answers"
 SEVEN_MODELS = JUDGE / "seven_models.json"
 RETRIEVAL_SCORES = EXPERIMENTS / "retrieval" / "compare_with_authors" / "scores.json"
 COMPLETENESS = EXPERIMENTS / "retrieval" / "completeness"
+BY_VERDICT = EXPERIMENTS / "answering" / "retrieval_vs_answer" / "results.json"
 ENRICHMENT_SCORES = EXPERIMENTS / "enrichment" / "evaluation" / "final_scores.json"
 
 # Short model names, as the judge's tables use them (answer folder -> name).
@@ -85,52 +86,20 @@ def completeness_summary():
 
 def published_results():
     """Everything the pages show from the committed files, in one dict."""
-    from src.app.gaps import choice_gaps                          # here, as these files import this one
-    from src.app.retrieval_answers import retrieval_and_answers
+    from src.app.gaps import choice_gaps                          # here, as gaps.py imports this file
     return {
         "answers": read_json(SEVEN_MODELS),
         "retrieval": read_json(RETRIEVAL_SCORES),
         "completeness": completeness_summary(),
         "enrichment": read_json(ENRICHMENT_SCORES),
-        "joined": retrieval_and_answers(),
+        "joined": read_json(BY_VERDICT),                            # answers by retrieval verdict
         "gaps": choice_gaps(),
     }
 
 
 def published_labels():
-    """Answer set -> question id -> the published judge label, for all 84 sets and 1,071 questions.
-    The same steps as sections 1 and 2 of score_seven_models.py."""
+    """Answer set -> question id -> the published judge label, for all 84 sets and 1,071 questions
+    (judge_labels.py, the same steps as sections 1 and 2 of score_seven_models.py)."""
     sys.path.insert(0, str(JUDGE))
-    import score_answers as sa                     # the judge's own helpers (rounds 1 to 4)
-
-    # Rounds 1 to 4 (first 100 questions), then round 5 (the other 971) for the 48 old sets.
-    by_set = sa.labels_by_set(sa.load_rounds())
-    first_100 = set(next(iter(by_set.values())))
-    key5 = read_json(JUDGE / "round5" / "key.json")
-    for number, batch in enumerate(key5["batches"], start=1):
-        given = read_json(JUDGE / "round5" / f"labels_{number}.json")
-        for qid in batch["new"]:
-            for aid, names in key5["questions"][qid]["answers"].items():
-                for name in names:
-                    by_set[name][qid] = given[qid][aid]
-    for qid, record in key5["questions"].items():
-        if qid not in first_100:
-            for name in record["no_answer"]:
-                by_set[name][qid] = "no_answer"
-
-    # Round 6: the 36 sets of the three newer models.
-    key6 = read_json(JUDGE / "round6" / "key.json")
-    for name in key6["answer_sets"]:
-        by_set[name] = {}
-    for number, batch in enumerate(key6["batches"], start=1):
-        given = read_json(JUDGE / "round6" / f"labels_{number}.json")
-        for qid in batch["new"]:
-            for aid, names in key6["questions"][qid]["answers"].items():
-                for name in names:
-                    by_set[name][qid] = given[qid][aid]
-    for qid, record in key6["questions"].items():
-        for name, label in record["reused"].items():      # same text as an old answer: its label
-            by_set[name][qid] = label
-        for name in record["no_answer"]:                   # the exact "could not find" sentence
-            by_set[name][qid] = "no_answer"
-    return by_set
+    import judge_labels                            # the judge's own helper, next to its labels
+    return judge_labels.all_labels()

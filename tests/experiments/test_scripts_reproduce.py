@@ -28,6 +28,8 @@ SCRIPTS = [
      ["experiments/answering/judge_answers/winners_by_category.json"]),
     ("experiments/answering/judge_answers/extra_analysis.py",
      ["experiments/answering/judge_answers/extra_analysis.json"]),
+    ("experiments/answering/retrieval_vs_answer/score_by_verdict.py",
+     ["experiments/answering/retrieval_vs_answer/results.json"]),
     ("experiments/enrichment/evaluation/score_rules.py",
      ["experiments/enrichment/evaluation/rules_scores.json",
       "experiments/enrichment/evaluation/rules_failures.json"]),

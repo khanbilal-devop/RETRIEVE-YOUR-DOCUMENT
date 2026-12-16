@@ -1,0 +1,732 @@
+{
+ "chunks": {
+  "plain": {
+   "verdicts": {
+    "complete": {
+     "answers": 12481,
+     "questions": 506,
+     "score": 94.0,
+     "low": 92.6,
+     "high": 95.3,
+     "shares": {
+      "correct": 91.8,
+      "partly": 4.4,
+      "wrong": 1.4,
+      "no_answer": 2.4
+     },
+     "question_share": 41.6
+    },
+    "partial": {
+     "answers": 7462,
+     "questions": 347,
+     "score": 62.5,
+     "low": 58.5,
+     "high": 66.1,
+     "shares": {
+      "correct": 46.2,
+      "partly": 32.5,
+      "wrong": 6.6,
+      "no_answer": 14.7
+     },
+     "question_share": 24.9
+    },
+    "missing": {
+     "answers": 10045,
+     "questions": 422,
+     "score": 11.3,
+     "low": 9.3,
+     "high": 13.6,
+     "shares": {
+      "correct": 6.9,
+      "partly": 8.9,
+      "wrong": 19.4,
+      "no_answer": 64.8
+     },
+     "question_share": 33.5
+    }
+   },
+   "models": {
+    "Qwen3-32B": {
+     "complete": 95.7,
+     "partial": 66.1,
+     "missing": 12.5
+    },
+    "Qwen3-32B-FP8": {
+     "complete": 95.7,
+     "partial": 66.0,
+     "missing": 13.0
+    },
+    "Qwen3-30B-A3B": {
+     "complete": 95.1,
+     "partial": 66.9,
+     "missing": 14.2
+    },
+    "Qwen3-8B": {
+     "complete": 95.8,
+     "partial": 66.3,
+     "missing": 15.4
+    },
+    "Mistral 24B": {
+     "complete": 95.1,
+     "partial": 61.1,
+     "missing": 10.2
+    },
+    "Qwen2.5-32B": {
+     "complete": 92.4,
+     "partial": 55.5,
+     "missing": 5.9
+    },
+    "Qwen2.5-7B": {
+     "complete": 88.4,
+     "partial": 55.4,
+     "missing": 8.2
+    }
+   }
+  },
+  "with path": {
+   "verdicts": {
+    "complete": {
+     "answers": 22148,
+     "questions": 845,
+     "score": 94.1,
+     "low": 93.1,
+     "high": 95.0,
+     "shares": {
+      "correct": 91.7,
+      "partly": 4.7,
+      "wrong": 1.3,
+      "no_answer": 2.2
+     },
+     "question_share": 73.9
+    },
+    "partial": {
+     "answers": 5824,
+     "questions": 282,
+     "score": 70.5,
+     "low": 66.7,
+     "high": 74.3,
+     "shares": {
+      "correct": 54.5,
+      "partly": 32.1,
+      "wrong": 4.9,
+      "no_answer": 8.5
+     },
+     "question_share": 19.4
+    },
+    "missing": {
+     "answers": 2016,
+     "questions": 97,
+     "score": 15.1,
+     "low": 9.7,
+     "high": 20.7,
+     "shares": {
+      "correct": 8.7,
+      "partly": 12.8,
+      "wrong": 34.8,
+      "no_answer": 43.7
+     },
+     "question_share": 6.7
+    }
+   },
+   "models": {
+    "Qwen3-32B": {
+     "complete": 95.8,
+     "partial": 73.4,
+     "missing": 15.6
+    },
+    "Qwen3-32B-FP8": {
+     "complete": 96.2,
+     "partial": 74.2,
+     "missing": 15.6
+    },
+    "Qwen3-30B-A3B": {
+     "complete": 95.2,
+     "partial": 75.5,
+     "missing": 19.6
+    },
+    "Qwen3-8B": {
+     "complete": 95.0,
+     "partial": 76.4,
+     "missing": 18.8
+    },
+    "Mistral 24B": {
+     "complete": 95.5,
+     "partial": 67.5,
+     "missing": 12.8
+    },
+    "Qwen2.5-32B": {
+     "complete": 92.9,
+     "partial": 62.9,
+     "missing": 10.4
+    },
+    "Qwen2.5-7B": {
+     "complete": 87.9,
+     "partial": 63.9,
+     "missing": 12.7
+    }
+   }
+  },
+  "enriched": {
+   "verdicts": {
+    "complete": {
+     "answers": 21987,
+     "questions": 832,
+     "score": 93.8,
+     "low": 92.7,
+     "high": 94.7,
+     "shares": {
+      "correct": 91.4,
+      "partly": 4.7,
+      "wrong": 1.6,
+      "no_answer": 2.3
+     },
+     "question_share": 73.3
+    },
+    "partial": {
+     "answers": 6209,
+     "questions": 288,
+     "score": 71.7,
+     "low": 68.0,
+     "high": 75.4,
+     "shares": {
+      "correct": 57.5,
+      "partly": 28.5,
+      "wrong": 4.0,
+      "no_answer": 10.0
+     },
+     "question_share": 20.7
+    },
+    "missing": {
+     "answers": 1792,
+     "questions": 84,
+     "score": 15.5,
+     "low": 9.6,
+     "high": 22.2,
+     "shares": {
+      "correct": 8.5,
+      "partly": 14.1,
+      "wrong": 39.9,
+      "no_answer": 37.6
+     },
+     "question_share": 6.0
+    }
+   },
+   "models": {
+    "Qwen3-32B": {
+     "complete": 95.5,
+     "partial": 75.6,
+     "missing": 18.0
+    },
+    "Qwen3-32B-FP8": {
+     "complete": 95.8,
+     "partial": 75.9,
+     "missing": 17.6
+    },
+    "Qwen3-30B-A3B": {
+     "complete": 95.4,
+     "partial": 76.8,
+     "missing": 16.4
+    },
+    "Qwen3-8B": {
+     "complete": 94.3,
+     "partial": 75.6,
+     "missing": 19.5
+    },
+    "Mistral 24B": {
+     "complete": 94.8,
+     "partial": 70.4,
+     "missing": 13.1
+    },
+    "Qwen2.5-32B": {
+     "complete": 93.6,
+     "partial": 64.1,
+     "missing": 11.5
+    },
+    "Qwen2.5-7B": {
+     "complete": 87.1,
+     "partial": 63.6,
+     "missing": 12.5
+    }
+   }
+  }
+ },
+ "complete_by_model": {
+  "Qwen3-32B": {
+   "answers": 8088,
+   "questions": 902,
+   "score": 95.7,
+   "low": 94.6,
+   "high": 96.6,
+   "shares": {
+    "correct": 93.7,
+    "partly": 3.9,
+    "wrong": 1.4,
+    "no_answer": 1.0
+   }
+  },
+  "Qwen3-32B-FP8": {
+   "answers": 8088,
+   "questions": 902,
+   "score": 95.9,
+   "low": 94.9,
+   "high": 96.9,
+   "shares": {
+    "correct": 94.2,
+    "partly": 3.6,
+    "wrong": 1.3,
+    "no_answer": 1.0
+   }
+  },
+  "Qwen3-30B-A3B": {
+   "answers": 8088,
+   "questions": 902,
+   "score": 95.3,
+   "low": 94.4,
+   "high": 96.2,
+   "shares": {
+    "correct": 92.7,
+    "partly": 5.1,
+    "wrong": 1.2,
+    "no_answer": 1.0
+   }
+  },
+  "Qwen3-8B": {
+   "answers": 8088,
+   "questions": 902,
+   "score": 94.9,
+   "low": 93.8,
+   "high": 95.8,
+   "shares": {
+    "correct": 92.4,
+    "partly": 4.9,
+    "wrong": 1.6,
+    "no_answer": 1.1
+   }
+  },
+  "Mistral 24B": {
+   "answers": 8088,
+   "questions": 902,
+   "score": 95.1,
+   "low": 93.9,
+   "high": 96.2,
+   "shares": {
+    "correct": 93.6,
+    "partly": 3.1,
+    "wrong": 1.2,
+    "no_answer": 2.2
+   }
+  },
+  "Qwen2.5-32B": {
+   "answers": 8088,
+   "questions": 902,
+   "score": 93.1,
+   "low": 91.7,
+   "high": 94.3,
+   "shares": {
+    "correct": 91.3,
+    "partly": 3.5,
+    "wrong": 0.9,
+    "no_answer": 4.3
+   }
+  },
+  "Qwen2.5-7B": {
+   "answers": 8088,
+   "questions": 902,
+   "score": 87.7,
+   "low": 86.2,
+   "high": 89.3,
+   "shares": {
+    "correct": 83.5,
+    "partly": 8.4,
+    "wrong": 2.6,
+    "no_answer": 5.5
+   }
+  }
+ },
+ "model_by_verdict": {
+  "Qwen3-32B": {
+   "complete": 95.7,
+   "partial": 71.3,
+   "missing": 13.7
+  },
+  "Qwen3-32B-FP8": {
+   "complete": 95.9,
+   "partial": 71.6,
+   "missing": 13.9
+  },
+  "Qwen3-30B-A3B": {
+   "complete": 95.3,
+   "partial": 72.6,
+   "missing": 15.3
+  },
+  "Qwen3-8B": {
+   "complete": 94.9,
+   "partial": 72.3,
+   "missing": 16.4
+  },
+  "Mistral 24B": {
+   "complete": 95.1,
+   "partial": 66.0,
+   "missing": 11.0
+  },
+  "Qwen2.5-32B": {
+   "complete": 93.1,
+   "partial": 60.5,
+   "missing": 7.3
+  },
+  "Qwen2.5-7B": {
+   "complete": 87.7,
+   "partial": 60.6,
+   "missing": 9.4
+  }
+ },
+ "complete_answers": 56616,
+ "all_answers": 89964,
+ "same_chunk_gaps": [
+  {
+   "a": "Qwen3-8B",
+   "b": "Qwen2.5-7B",
+   "what": "newer generation, same size (8B and 7B)",
+   "all": {
+    "gap": 7.2,
+    "low": 5.8,
+    "high": 8.5,
+    "pairs": 8088
+   },
+   "by_chunks": {
+    "plain": {
+     "gap": 7.4,
+     "low": 5.4,
+     "high": 9.5,
+     "pairs": 1783
+    },
+    "with path": {
+     "gap": 7.1,
+     "low": 5.5,
+     "high": 8.7,
+     "pairs": 3164
+    },
+    "enriched": {
+     "gap": 7.1,
+     "low": 5.4,
+     "high": 8.8,
+     "pairs": 3141
+    }
+   }
+  },
+  {
+   "a": "Qwen3-32B",
+   "b": "Qwen2.5-32B",
+   "what": "newer generation, same size (32B)",
+   "all": {
+    "gap": 2.6,
+    "low": 1.7,
+    "high": 3.5,
+    "pairs": 8088
+   },
+   "by_chunks": {
+    "plain": {
+     "gap": 3.2,
+     "low": 1.7,
+     "high": 4.8,
+     "pairs": 1783
+    },
+    "with path": {
+     "gap": 2.9,
+     "low": 1.8,
+     "high": 4.1,
+     "pairs": 3164
+    },
+    "enriched": {
+     "gap": 1.9,
+     "low": 0.9,
+     "high": 3.1,
+     "pairs": 3141
+    }
+   }
+  },
+  {
+   "a": "Qwen3-32B",
+   "b": "Qwen3-8B",
+   "what": "4 times bigger, same generation",
+   "all": {
+    "gap": 0.8,
+    "low": 0.1,
+    "high": 1.5,
+    "pairs": 8088
+   },
+   "by_chunks": {
+    "plain": {
+     "gap": -0.1,
+     "low": -1.3,
+     "high": 0.9,
+     "pairs": 1783
+    },
+    "with path": {
+     "gap": 0.9,
+     "low": 0.1,
+     "high": 1.6,
+     "pairs": 3164
+    },
+    "enriched": {
+     "gap": 1.2,
+     "low": 0.4,
+     "high": 2.2,
+     "pairs": 3141
+    }
+   }
+  }
+ ],
+ "complete_by_type": {
+  "Open-Ended": {
+   "answers": 5159,
+   "questions": 85,
+   "score": 97.2,
+   "low": 95.5,
+   "high": 98.4,
+   "shares": {
+    "correct": 95.5,
+    "partly": 3.4,
+    "wrong": 0.7,
+    "no_answer": 0.4
+   }
+  },
+  "Boolean": {
+   "answers": 9464,
+   "questions": 144,
+   "score": 96.8,
+   "low": 95.1,
+   "high": 98.2,
+   "shares": {
+    "correct": 95.8,
+    "partly": 2.1,
+    "wrong": 1.2,
+    "no_answer": 0.9
+   }
+  },
+  "Analytical": {
+   "answers": 7077,
+   "questions": 117,
+   "score": 96.4,
+   "low": 94.9,
+   "high": 97.7,
+   "shares": {
+    "correct": 95.2,
+    "partly": 2.4,
+    "wrong": 0.4,
+    "no_answer": 2.1
+   }
+  },
+  "Procedural": {
+   "answers": 14231,
+   "questions": 213,
+   "score": 96.2,
+   "low": 94.9,
+   "high": 97.3,
+   "shares": {
+    "correct": 94.0,
+    "partly": 4.4,
+    "wrong": 0.7,
+    "no_answer": 0.9
+   }
+  },
+  "Descriptive": {
+   "answers": 10213,
+   "questions": 158,
+   "score": 92.5,
+   "low": 89.6,
+   "high": 95.2,
+   "shares": {
+    "correct": 89.3,
+    "partly": 6.4,
+    "wrong": 2.5,
+    "no_answer": 1.8
+   }
+  },
+  "Comparative": {
+   "answers": 8533,
+   "questions": 153,
+   "score": 88.6,
+   "low": 85.9,
+   "high": 90.8,
+   "shares": {
+    "correct": 84.1,
+    "partly": 8.9,
+    "wrong": 2.6,
+    "no_answer": 4.3
+   }
+  },
+  "Temporal": {
+   "answers": 1771,
+   "questions": 28,
+   "score": 75.0,
+   "low": 60.2,
+   "high": 88.2,
+   "shares": {
+    "correct": 73.7,
+    "partly": 2.5,
+    "wrong": 4.0,
+    "no_answer": 19.8
+   }
+  }
+ },
+ "examples": [
+  {
+   "id": "q0151",
+   "title": "Reading a table under its heading",
+   "note": "All four rows sit under the heading North Surat, but only two addresses contain the word 'North'. Two models counted the rows and said 4; four counted the word and said 2.",
+   "type": "Open-Ended",
+   "company": "ZX Bank",
+   "question": "How many branches does ZX Bank have in North Surat?",
+   "chunks": [
+    {
+     "path": "ZX Bank Surat Branch Network > North Surat",
+     "text": "- Branch Address: Shop 12-14, North Plaza, Adajan Road, Adajan | IFSC Code: ZXIN0001011 | Contact Number: 0261-2980111\n- Branch Address: 2nd Floor, Vrundavan Complex, Pal Gam, North Surat | IFSC Code: ZXIN0001012 | Contact Number: 0261-2980222\n- Branch Address: G-6, Golden Arcade, L.P. Savani Road, Surat | IFSC Code: ZXIN0001013 | Contact Number: 0261-2980333\n- Branch Address: F-5, Shree Hallmark, Nana Varachha Main Road | IFSC Code: ZXIN0001014 | Contact Number: 0261-2980444"
+    }
+   ],
+   "answers": [
+    {
+     "model": "Qwen3-32B",
+     "label": "wrong",
+     "text": "ZX Bank has 2 branches in North Surat. (Sources: [1])"
+    },
+    {
+     "model": "Qwen3-32B-FP8",
+     "label": "correct",
+     "text": "ZX Bank has 4 branches in North Surat. (Sources: [1])"
+    },
+    {
+     "model": "Qwen3-30B-A3B",
+     "label": "no_answer",
+     "text": "The passages mention that ZX Bank has branches in North Surat, but they do not specify the exact number of branches in North Surat. (Sources: [1], [2])"
+    },
+    {
+     "model": "Qwen3-8B",
+     "label": "correct",
+     "text": "There are 4 branches of ZX Bank in North Surat. (Sources: [1])"
+    },
+    {
+     "model": "Mistral 24B",
+     "label": "wrong",
+     "text": "ZX Bank has 2 branches in North Surat. (Source: [1])"
+    },
+    {
+     "model": "Qwen2.5-32B",
+     "label": "wrong",
+     "text": "ZX Bank has 2 branches in North Surat.\n\nSources: [1]"
+    },
+    {
+     "model": "Qwen2.5-7B",
+     "label": "wrong",
+     "text": "ZX Bank has 2 branches in North Surat.\n\n(Sources: [1])"
+    }
+   ]
+  },
+  {
+   "id": "q0171",
+   "title": "Giving every fact, not just the first",
+   "note": "Central Patna has two branches, each with its own IFSC code. Two models gave both; the other five stopped after the first.",
+   "type": "Procedural",
+   "company": "ZX Bank",
+   "question": "How can I find the IFSC code for the Central Patna branch of ZX Bank?",
+   "chunks": [
+    {
+     "path": "ZX Bank Branches in Patna – Regional Directory > Central Patna",
+     "text": "- Branch Address: Fraser Road, Near Patna Junction | IFSC Code: ZXIN0001501 | Contact Number: 0612-2228871\n- Branch Address: Boring Road, Next to Children’s Park | IFSC Code: ZXIN0001502 | Contact Number: 0612-2234762"
+    }
+   ],
+   "answers": [
+    {
+     "model": "Qwen3-32B",
+     "label": "correct",
+     "text": "The IFSC codes for the Central Patna branch of ZX Bank are:\n- Fraser Road, Near Patna Junction: ZXIN0001501\n- Boring Road, Next to Children’s Park: ZXIN0001502\n\n(Source: [1])"
+    },
+    {
+     "model": "Qwen3-32B-FP8",
+     "label": "correct",
+     "text": "The IFSC codes for the Central Patna branch of ZX Bank are:\n- Fraser Road, Near Patna Junction: ZXIN0001501\n- Boring Road, Next to Children’s Park: ZXIN0001502\n\n(Source: [1])"
+    },
+    {
+     "model": "Qwen3-30B-A3B",
+     "label": "partly",
+     "text": "The IFSC code for the Central Patna branch of ZX Bank is ZXIN0001501. (Sources: [1])"
+    },
+    {
+     "model": "Qwen3-8B",
+     "label": "partly",
+     "text": "The IFSC code for the Central Patna branch of ZX Bank is ZXIN0001501. (Sources: [1])"
+    },
+    {
+     "model": "Mistral 24B",
+     "label": "partly",
+     "text": "The IFSC code for the Central Patna branch of ZX Bank is ZXIN0001501. (Source: [1])"
+    },
+    {
+     "model": "Qwen2.5-32B",
+     "label": "partly",
+     "text": "The IFSC code for the Central Patna branch of ZX Bank located at Fraser Road, Near Patna Junction is ZXIN0001501. (Sources: [1])"
+    },
+    {
+     "model": "Qwen2.5-7B",
+     "label": "partly",
+     "text": "IFSC Code for the Central Patna branch of ZX Bank is ZXIN0001501.\n\n(Sources: [1])"
+    }
+   ]
+  },
+  {
+   "id": "q0190",
+   "title": "Putting two chunks together",
+   "note": "The fee is in one chunk and the two free years are in another. Three models joined them; four read only the fee. (Qwen3-30B-A3B also added the 'could not find' sentence at the end, a habit of that model; the judge still called the answer correct.)",
+   "type": "Boolean",
+   "company": "ZX Bank",
+   "question": "Is there an annual fee for the ZX Student Credit Card?",
+   "chunks": [
+    {
+     "path": "ZX Bank Credit Card Options > 4. ZX Student Credit Card > Fees",
+     "text": "- Joining Fee: ₹0\n- Annual Fee: ₹199 + GST (waived with one transaction per quarter)"
+    },
+    {
+     "path": "ZX Bank Credit Card Options > 4. ZX Student Credit Card > Features",
+     "text": "- Low credit limit: ₹20,000 (flexible for students)\n- No annual fee for first 2 years\n- 1% cashback on online purchases\n- Bill reminders & study abroad offers"
+    }
+   ],
+   "answers": [
+    {
+     "model": "Qwen3-32B",
+     "label": "partly",
+     "text": "Yes, there is an annual fee of ₹199 + GST for the ZX Student Credit Card, which is waived if you make at least one transaction per quarter. (Sources: [1])"
+    },
+    {
+     "model": "Qwen3-32B-FP8",
+     "label": "partly",
+     "text": "Yes, there is an annual fee of ₹199 + GST for the ZX Student Credit Card, which is waived if you make at least one transaction per quarter. (Sources: [1])"
+    },
+    {
+     "model": "Qwen3-30B-A3B",
+     "label": "correct",
+     "text": "Yes, there is an annual fee for the ZX Student Credit Card. The annual fee is ₹199 + GST, but it is waived if there is one transaction per quarter. Additionally, the document mentions that there is no annual fee for the first 2 years. \n\nI could not find the answer in the provided documents. (Sources: [1], [2])"
+    },
+    {
+     "model": "Qwen3-8B",
+     "label": "partly",
+     "text": "Yes, there is an annual fee for the ZX Student Credit Card, which is ₹199 + GST. However, this fee is waived if the cardholder makes at least one transaction per quarter. (Sources: [1], [2])"
+    },
+    {
+     "model": "Mistral 24B",
+     "label": "correct",
+     "text": "Yes, there is an annual fee for the ZX Student Credit Card. The annual fee is ₹199 + GST, but it is waived if you make one transaction per quarter. Additionally, there is no annual fee for the first 2 years. (Sources: [1], [2])"
+    },
+    {
+     "model": "Qwen2.5-32B",
+     "label": "correct",
+     "text": "The ZX Student Credit Card has an annual fee of ₹199 + GST, which is waived with one transaction per quarter. However, the annual fee is waived for the first 2 years. (Sources: [1], [2])"
+    },
+    {
+     "model": "Qwen2.5-7B",
+     "label": "partly",
+     "text": "There is an annual fee for the ZX Student Credit Card, but it is waived with one transaction per quarter. The annual fee is ₹199 + GST.\n\nSources: [1]"
+    }
+   ]
+  }
+ ]
+}

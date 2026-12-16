@@ -3,23 +3,48 @@
 The retrieval judge labelled, for every question and each of the 12 retrieval runs (4 sources x
 3 chunk types), whether the top 5 chunks hold all of the supporting facts (complete), part of them
 (partial) or none (missing): experiments/retrieval/completeness/<run>/results.json. Every answer set
-was written from one of those runs, so each answer gets the verdict of its own retrieval.
+was written from one of those runs, so each answer gets the verdict of its own retrieval. The answer
+labels are the published judge labels (../judge_answers/judge_labels.py, rounds 1 to 6).
 
-From that this file works out, all from committed files:
+From that this script works out, all from committed files:
   - per chunk type: for complete / partial / missing retrieval, how the answers were labelled
   - per chunk type and pooled: each model's score for complete / partial / missing retrieval
   - with complete retrieval only: each model's score, the score by question type, and the gap
     between two models on the very same chunks (so the gap is the model, not the retrieval)
   - three questions where every model had complete chunks, yet some answered well and some did not
 Scores are out of 100 (correct + half of partly). Intervals are 95% bootstrap intervals over the questions.
+
+Run it with:  python experiments/answering/retrieval_vs_answer/score_by_verdict.py
+It writes results.json next to itself (the results site shows it on its Chunk types and Beyond
+retrieval pages). Running it again writes the same file.
 """
 
+import json
 import random
-from functools import lru_cache
+import sys
+from pathlib import Path
 
-from src.app.published import (COMPLETENESS, LABELS, MODEL_NAMES, POINTS, ROOT, chunks_of, model_of,
-                               published_labels, read_json)
+HERE = Path(__file__).resolve().parent
+ROOT = HERE.parents[2]                                   # the project folder
+COMPLETENESS = ROOT / "experiments" / "retrieval" / "completeness"
+FACTS_FILE = ROOT / "output" / "retrieval" / "md" / "enriched_chunks_reranked_top5.json"
+ANSWERS = ROOT / "output" / "answers"
+OUT = HERE / "results.json"
+sys.path.insert(0, str(ROOT / "experiments" / "answering" / "judge_answers"))
+from judge_labels import all_labels, read_json           # noqa: E402  (the published labels)
 
+LABELS = ["correct", "partly", "wrong", "no_answer"]
+POINTS = {"correct": 1.0, "partly": 0.5, "wrong": 0.0, "no_answer": 0.0}
+# Short model names, as the judge's tables use them (answer folder -> name).
+MODEL_NAMES = {
+    "Qwen3-32B": "Qwen3-32B",
+    "Qwen3-32B-FP8": "Qwen3-32B-FP8",
+    "Qwen3-30B-A3B": "Qwen3-30B-A3B",
+    "Qwen3-8B": "Qwen3-8B",
+    "Mistral-Small-3.2-24B-Instruct-2506": "Mistral 24B",
+    "Qwen2.5-32B-Instruct": "Qwen2.5-32B",
+    "Qwen2.5-7B-Instruct": "Qwen2.5-7B",
+}
 CHUNKS = ["plain", "with path", "enriched"]
 VERDICTS = ["complete", "partial", "missing"]
 MODELS = list(MODEL_NAMES.values())
@@ -35,7 +60,6 @@ PAIRS = [
 DRAWS = 1000
 SEED = 13
 MIN_TYPE_QUESTIONS = 20          # question types with fewer questions are left out of that table
-FACTS_FILE = ROOT / "output" / "retrieval" / "md" / "enriched_chunks_reranked_top5.json"
 
 # Questions where every model read complete chunks (Markdown, enriched) and the answers still differ.
 # 'chunks' are the ranks (1 to 5) of the retrieved chunks that hold the facts; 'note' says what it took.
@@ -51,6 +75,22 @@ EXAMPLES = [
              "read only the fee. (Qwen3-30B-A3B also added the 'could not find' sentence at the end, a habit "
              "of that model; the judge still called the answer correct.)"},
 ]
+
+
+def model_of(answer_set):
+    """'md/Qwen3-8B/plain_chunks_filtered' -> 'Qwen3-8B'."""
+    folder = answer_set.split("/")[1]
+    return MODEL_NAMES.get(folder, folder)
+
+
+def chunks_of(answer_set):
+    """'md/Qwen3-8B/chunks_with_path_filtered' -> 'with path'."""
+    collection = answer_set.split("/")[2]
+    if collection.startswith("plain_chunks"):
+        return "plain"
+    if collection.startswith("chunks_with_path"):
+        return "with path"
+    return "enriched"
 
 
 def verdict_of_set(name, verdicts):
@@ -159,7 +199,7 @@ def same_chunk_gaps(labels, verdicts):
 def answer_texts(name):
     """Question id -> answer text of one answer set ('md/Qwen3-8B/enriched_chunks_filtered_reranked')."""
     format_name, folder, collection = name.split("/")
-    path = ROOT / "output" / "answers" / format_name / folder / (collection + "_answers.json")
+    path = ANSWERS / format_name / folder / (collection + "_answers.json")
     return {a["id"]: a["answer"] for a in read_json(path)["answers"]}
 
 
@@ -183,10 +223,9 @@ def examples(labels, verdicts):
     return out
 
 
-@lru_cache(maxsize=1)
 def retrieval_and_answers():
-    """Everything the chunk-type and 'beyond retrieval' pages show (worked out once)."""
-    labels = published_labels()
+    """Everything the results site's Chunk types and Beyond retrieval pages show, in one dict."""
+    labels = all_labels()
     verdicts = read_verdicts()
     by_verdict = {(c, v): Group() for c in CHUNKS for v in VERDICTS}       # all models and formats
     by_model = {(c, v, m): Group() for c in CHUNKS for v in VERDICTS for m in MODELS}
@@ -235,3 +274,18 @@ def retrieval_and_answers():
         "complete_by_type": dict(by_type),
         "examples": examples(labels, verdicts),
     }
+
+
+def main():
+    """Work everything out, write results.json and print the main numbers."""
+    results = retrieval_and_answers()
+    OUT.write_text(json.dumps(results, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
+    print(f"{results['all_answers']} answers, {results['complete_answers']} with complete retrieval")
+    for c in CHUNKS:
+        scores = ", ".join(f"{v} {results['chunks'][c]['verdicts'][v]['score']}" for v in VERDICTS)
+        print(f"  {c}: {scores}")
+    print(f"Written to {OUT}")
+
+
+if __name__ == "__main__":
+    main()

@@ -11,7 +11,7 @@ FORMATS = ["md", "docx", "pdf_pymupdf", "pdf_docling"]
 
 
 def summary(score=90.0):
-    """A group summary as retrieval_answers gives it."""
+    """A group summary as experiments/answering/retrieval_vs_answer/results.json holds it."""
     return {"answers": 10, "questions": 5, "score": score, "low": score - 5, "high": score + 5,
             "shares": {"correct": 85.0, "partly": 10.0, "wrong": 5.0, "no_answer": 0.0}}
 

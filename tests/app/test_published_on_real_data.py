@@ -53,6 +53,7 @@ def test_docker_image_gets_every_file_the_page_reads():
     ignore = (ROOT / ".dockerignore").read_text()
     for needed in ["output/answers/", "output/retrieval/md/enriched_chunks_reranked_top5.json",
                    "experiments/answering/judge_answers/", "experiments/retrieval/compare_with_authors/scores.json",
+                   "experiments/answering/retrieval_vs_answer/results.json",
                    "experiments/retrieval/completeness/*/results.json",
                    "experiments/enrichment/evaluation/final_scores.json", "src/app/"]:
         assert "!" + needed in ignore, needed
