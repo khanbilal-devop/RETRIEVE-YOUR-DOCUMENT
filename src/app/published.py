@@ -1,4 +1,4 @@
-"""Read the published results that the page shows: the judge's scores, the retrieval checks and
+"""Read the published results that the site shows: the judge's scores, the retrieval checks and
 the enrichment model choice. Everything here is read from committed files; nothing is computed
 by a model.
 
@@ -84,12 +84,16 @@ def completeness_summary():
 
 
 def published_results():
-    """Everything the page shows from the committed files, in one dict."""
+    """Everything the pages show from the committed files, in one dict."""
+    from src.app.gaps import choice_gaps                          # here, as these files import this one
+    from src.app.retrieval_answers import retrieval_and_answers
     return {
         "answers": read_json(SEVEN_MODELS),
         "retrieval": read_json(RETRIEVAL_SCORES),
         "completeness": completeness_summary(),
         "enrichment": read_json(ENRICHMENT_SCORES),
+        "joined": retrieval_and_answers(),
+        "gaps": choice_gaps(),
     }
 
 
