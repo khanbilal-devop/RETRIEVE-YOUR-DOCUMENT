@@ -221,6 +221,20 @@ Explorer HPC cluster. It cannot run on a laptop.
 - **One model per folder:** `output/enriched_chunks/MODEL.txt` names the model, so results from
   two models are never mixed. `run_log.jsonl` keeps the numbers of each run.
 
+**Tests** (`tests/enrichment/`, no GPU needed: vLLM is swapped for a fake model with fixed replies):
+
+```
+tests/enrichment/
+  test_steps.py                  the three step scripts: user message, reply reader, keyword and related-word checks
+  test_step_runs.py              main() of each step script, end to end with a fake vLLM; early stops before the model loads
+  test_run_full.py               run_full.py: finding chunk files, document text, helpers, full enrich and repair runs
+  test_fix_unreadable_replies.py fixing the last unreadable replies with the model's own words
+  test_enrichment_errors.py      negative tests: bad settings, broken chunk files, odd replies, folders that cannot be written
+  test_enriched_on_real_data.py  every committed enriched chunk against each rule, per source (skips if the data is not there)
+```
+
+Not tested: `load_model()`, which needs vLLM and a GPU.
+
 ## 7. Open points
 
 - The reading scores come from Claude, not a person. The 10-point gap to the 7B model is clear;
