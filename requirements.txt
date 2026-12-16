@@ -22,3 +22,6 @@ tqdm
 # For parsing PDF files (two parsers, to compare)
 pymupdf>=2.2
 docling>=2.156
+
+# For a fresh judge run with a Claude model (python -m src.app --fresh-judge claude-...)
+anthropic>=2.0

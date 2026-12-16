@@ -1,0 +1,3 @@
+# What the results page needs (python -m src.app, and the Docker image). The page itself uses only
+# Python's standard library; anthropic is for a fresh judge run with a Claude model.
+anthropic>=2.0
