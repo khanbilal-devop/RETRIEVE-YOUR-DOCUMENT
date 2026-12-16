@@ -77,15 +77,22 @@ local website with the results, in six pages: an overview (which choice moves th
 findings), chunk types (how often each chunk type's top 5 held every fact, and what the answers scored
 for complete, partial and missing retrieval), beyond retrieval (where the model still matters when
 every fact was retrieved, with worked examples), models, the judge (its checks and any fresh runs),
-and the method:
+and the method.
+
+On a new machine, clone the repo and start the site from its folder. Docker must be installed and
+running (on a Mac or Windows, open Docker Desktop first):
 
 ```bash
+git clone https://github.com/khanbilal-devop/RETRIEVE-YOUR-DOCUMENT.git
+cd RETRIEVE-YOUR-DOCUMENT
 docker compose up --build                      # then open http://localhost:8000
 ```
 
-Without Docker: `python -m src.app` (same site, same address). Any Python 3.9 or newer works and
-nothing has to be installed, as the site uses only Python's standard library. Every file it reads is
-committed, so a fresh clone is enough; the list is in [src/app/docs/app.md](src/app/docs/app.md).
+Without Docker, from the same folder: `python -m src.app` (on a Mac or Linux usually
+`python3 -m src.app`), same site, same address; if port 8000 is taken, add `--port 8001`. Any Python
+3.9 or newer works and nothing has to be installed, as the site uses only Python's standard library.
+Every file it reads is committed, so the clone is all it needs (the list is in
+[src/app/docs/app.md](src/app/docs/app.md)). The Setup section below is only for running the layers again.
 
 The same command can first judge the committed answers again with a judge model you pick, on a
 fixed sample of questions, and show that run next to the published judge (on the Judge page):
@@ -146,11 +153,14 @@ presentation/      the 10-slide deck (retrieve_your_document.pptx; the folder is
 
 ## Setup
 
+To only see the results, skip this section: [See the results](#see-the-results-one-command) needs
+nothing but the clone. This setup is for running the layers again.
+
 You need Python 3.12 and (for the laptop steps) Docker. Embedding and reranking are faster on a GPU
 but run on a laptop. Enrichment and answering need a big GPU and were run on a Slurm cluster.
 
 ```bash
-git clone git@github.com:khanbilal-devop/RETRIEVE-YOUR-DOCUMENT.git
+git clone https://github.com/khanbilal-devop/RETRIEVE-YOUR-DOCUMENT.git
 cd RETRIEVE-YOUR-DOCUMENT
 python3.12 -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
