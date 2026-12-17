@@ -61,6 +61,9 @@ in this order; stop at the first step that fails and tell the user what its mess
   The downloaded models (BGE-M3, the reranker, BM25) are in `libraries/embedding_models/`, git-ignored. `input/` is a
   separate clone of the benchmark and is git-ignored: never add or edit it.
 - `experiments/` holds the trials and the judge (prompts, batches, labels, scores). `presentation/` is the deck.
+- `src/` is a Python package: every folder in it that holds `.py` files has an `__init__.py` (a new
+  folder needs one too). `tests/test_package.py` checks that, and runs the README's "Use the code from
+  Python" examples and checks what they print: if you change one of those functions or the examples, keep the two in step.
 - `src/pipeline/` is the single command that runs every layer in order (`python -m src.pipeline`, or
   `docker compose up --build`). It calls each layer's own runner as a process with `RUN_OUTPUT_DIR`
   set, so every `output/` path points into `output/pipeline_run/`; never point it at a published folder.
@@ -124,7 +127,7 @@ Every source is handled the same way in every layer: `md`, `docx`, `pdf/pymupdf`
    and `src/enrichment/docs/rules_for_enrichment.md`. If a rule changes, change the document first, then the code and tests.
 2. **Code style.** Simple, plain Python with a short comment on each step. Small functions, clear names,
    no clever one-liners. Copy the style of the nearby files.
-3. **Tests.** `pytest` must stay green (1,187 tests (two marked as known failures), about a minute and a half, run from the repo root). Add a
+3. **Tests.** `pytest` must stay green (1,192 tests (two marked as known failures), about a minute and a half, run from the repo root). Add a
    test for new behaviour, and one for bad input. Put tests in `tests/<layer>/`; `pytest.ini` already points at `tests/`.
    `pytest --cov` reports the code coverage (99%; settings in `.coveragerc`, which also counts the scripts the tests run as programs).
 4. **Run from the repo root** with `python -m <module>`, for example `python -m src.chunking.runner`. Use the project's `.venv` (Python 3.12).

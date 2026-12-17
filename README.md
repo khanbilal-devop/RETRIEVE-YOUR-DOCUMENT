@@ -46,6 +46,8 @@ There are three ways to run it:
 | [2. The published results](#2-the-published-results) | the results site, read from the committed files | Docker, or Python 3.9 or newer; no key |
 | [3. A fresh judge run](#3-a-fresh-judge-run) | the committed answers judged again by a Claude or Ollama model you pick, next to the published judge | an Anthropic API key in `.env`, or Ollama |
 
+To call the code from your own Python instead, see [Use the code from Python](#use-the-code-from-python).
+
 ### 1. The whole pipeline, one command
 
 ```bash
@@ -230,6 +232,52 @@ another program on the port can answer there instead, and on a Mac a second serv
 127.0.0.1:8000 while Docker holds the port. `docker compose ps` shows whether the container is
 running and which port it uses.
 
+## Use the code from Python
+
+`src/` is a Python package: every folder in it has an `__init__.py`, and each layer is a subpackage
+(`src.parsing`, `src.chunking`, ...). From the repository folder, with the libraries installed
+([Setup](#setup)), its functions can be imported and called directly. These examples need no model,
+no GPU and no vector store; the last two read the committed results.
+
+```python
+# 1. Parse Markdown into sections and blocks (layer 2)
+from src.parsing.md.md_parser import parse_markdown, nest_blocks
+
+text = "# Warranty\n\nThe battery is covered for 8 years.\n\n## Exclusions\n\n- Accident damage\n- Racing\n"
+document = nest_blocks(parse_markdown(text))
+print(document["sections"][0]["title"])                 # Warranty
+
+# 2. Turn a parsed document into chunks, each with its heading path (layer 3)
+import json
+from src.chunking.chunk_builder import build_chunks
+
+with open("output/parsed/Aventro Motors/md/traction control.json", encoding="utf-8") as handle:
+    parsed = json.load(handle)
+chunks = build_chunks(parsed)
+print(len(chunks), "chunks; the first is under:", chunks[0]["path"])
+# 13 chunks; the first is under: Traction Control > What is Traction Control?
+
+# 3. Read a path from the settings in default.yaml (config)
+from src.config.config import load_config, path_setting
+from src.config.constants import CHUNKS_DIR
+
+print(path_setting(load_config(), CHUNKS_DIR))           # .../output/chunks
+
+# 4. Score the published answers and compare two chunk types, with a 95% interval (evaluation)
+from src.app.published import published_labels
+from src.app.gaps import gap, mean_score, sets_where
+
+labels = published_labels()                              # 84 answer sets x 1,071 questions
+with_path = sets_where(labels, chunks="with path")
+plain = sets_where(labels, chunks="plain")
+print(round(mean_score(labels, with_path), 1))           # 84.2 (out of 100)
+print(gap(labels, with_path, plain))                     # {'gap': 25.7, 'low': 23.5, 'high': 28.0}
+```
+
+Each layer's main functions are described in its own `docs/` folder (listed in [Folders](#folders)),
+and each runner (`python -m src.<layer>.runner`) shows how they are put together.
+`tests/test_package.py` runs this block, so these examples stay true.
+
 ## Tests and code coverage
 
 The whole test suite runs with one command from the repository folder; `pytest.ini` points pytest at
@@ -239,13 +287,13 @@ The whole test suite runs with one command from the repository folder; `pytest.i
 python3.12 -m venv .venv && source .venv/bin/activate   # once: the project's environment
 pip install -r requirements.lock                         # once: includes pytest and pytest-cov
 
-pytest                     # all 1,187 tests, about a minute and a half
+pytest                     # all 1,192 tests, about a minute and a half
 pytest --cov               # the same, plus the code coverage report, a few minutes
 pytest tests/chunking      # one layer's tests only
 ```
 
-**Result:** 1,185 tests pass and 2 are marked as known failures (`xfail`). **Code coverage is 99%**:
-6 of 6,768 lines are never run. Every line of `src/` is covered (100%); the 6 lines left are in the
+**Result:** 1,190 tests pass and 2 are marked as known failures (`xfail`). **Code coverage is 99%**:
+6 of 6,779 lines are never run. Every line of `src/` is covered (100%); the 6 lines left are in the
 experiment scripts and cannot be reached with the committed data: a folder path that exists only on
 the GPU cluster, branches the data never takes (for example an answer cut off by the token cap among
 the sampled questions), and a check on the benchmark authors' files. Coverage settings are in
@@ -265,6 +313,7 @@ the sampled questions), and a check on the benchmark authors' files. Coverage se
 | `tests/app/` | 162 | every page of the results site (with the Pipeline run page), the charts, the fresh judge run, `.env`, the port check |
 | `tests/pipeline/` | 62 | the pipeline command: its options, the guard that keeps a run off the published results, carrying on after a stop (Ctrl+C or `docker compose down`), a failing step, the comparisons, getting the benchmark |
 | `tests/experiments/` | 102 | every scoring script and batch maker re-run on a copy gives the committed files; each stops clearly on broken input |
+| `tests/test_package.py` | 5 | every code folder of `src/` has an `__init__.py`, and the examples in [Use the code from Python](#use-the-code-from-python) run and print what they say |
 
 Every layer has negative tests (bad input must stop with a message that names the file and the fault)
 and tests against the committed data (`test_*_on_real_data.py`). The tests need no GPU and no model
@@ -312,7 +361,7 @@ README.md  default.yaml  pytest.ini  .coveragerc
 requirements.txt  requirements.lock  requirements-app.txt   the libraries, at pinned versions (see Library versions)
 Dockerfile  docker-compose.yml  .dockerignore   the whole project in Docker: the pipeline, the site, Chroma and Qdrant
 .env.example       the settings of a pipeline run and a fresh judge run (copy it to .env, which git and Docker leave out)
-src/               all the code, one folder per layer (src/<layer>/)
+src/               all the code, one folder per layer (src/<layer>/); a Python package, with an __init__.py in every code folder
   config/          shared settings code; every path comes from default.yaml (keys named in src/config/constants.py)
   ingestion/       layer 1   ingest.py, runner.py, docs/ingestion.md
   parsing/         layer 2   md/, docx/, pdf/ (pymupdf_parser, docling_parser), one runner per source, common.py (shared steps), runner.py (picks the source), docs/parsing.md
@@ -329,7 +378,7 @@ src/               all the code, one folder per layer (src/<layer>/)
   app/             the results site: published.py (reads the results), gaps.py (paired differences),
                    judge.py (fresh judge run), settings.py (reads .env), port_check.py (is the port free?),
                    layout.py and charts.py (page frame, SVG charts), pages/ (one module per page), server.py, docs/app.md
-tests/             one test folder per layer (tests/<layer>/), listed in pytest.ini
+tests/             one test folder per layer (tests/<layer>/), listed in pytest.ini; test_package.py checks the package and the README examples
 libraries/         embedding_models/: BGE-M3, the reranker and BM25, downloaded on first use (git-ignored)
 input/             the RAG-Multi-Corpus clone: datasets/ (the documents and the question file), bechmark/ (git-ignored, see Setup)
 output/
@@ -406,7 +455,7 @@ them all, into its own folder); run by hand, a layer writes into `output/`, over
 results, so use them to work on a layer, not to check the results.
 
 ```bash
-pytest                                         # all 1,187 tests; pytest --cov adds coverage (see Tests and code coverage)
+pytest                                         # all 1,192 tests; pytest --cov adds coverage (see Tests and code coverage)
 
 # layers 1 to 3 (laptop)
 python -m src.ingestion.runner
