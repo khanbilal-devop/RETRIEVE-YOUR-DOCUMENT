@@ -184,6 +184,48 @@ What you can do instead are the three ways above: the site reads every committed
 judge run does the last step again with a judge of your choice. [Setup](#setup) and [Run it](#run-it)
 below are the record of how each layer was run.
 
+## Tests and code coverage
+
+The whole test suite runs with one command from the repository folder; `pytest.ini` points pytest at
+`tests/`, so nothing else is needed:
+
+```bash
+python3.12 -m venv .venv && source .venv/bin/activate   # once: the project's environment
+pip install -r requirements.txt                          # once: includes pytest and pytest-cov
+
+pytest                     # all 1,111 tests, about a minute and a half
+pytest --cov               # the same, plus the code coverage report, a few minutes
+pytest tests/chunking      # one layer's tests only
+```
+
+**Result:** 1,109 tests pass and 2 are marked as known failures (`xfail`). **Code coverage is 99%**:
+6 of 6,205 lines are never run. Every line of `src/` is covered (100%); the 6 lines left are in the
+experiment scripts and cannot be reached with the committed data: a folder path that exists only on
+the GPU cluster, branches the data never takes (for example an answer cut off by the token cap among
+the sampled questions), and a check on the benchmark authors' files. Coverage settings are in
+`.coveragerc`; it also counts the scripts that the tests run as separate programs.
+
+| Test folder | Tests | What they check |
+|---|---|---|
+| `tests/config/` | 4 | settings and paths read from `default.yaml` |
+| `tests/ingestion/` | 32 | file ids, names, format checks, rejected files |
+| `tests/parsing/` | 178 | each parser (Markdown, DOCX, PyMuPDF, Docling) on small made-up files and on the real documents |
+| `tests/chunking/` | 118 | every chunking rule, bad input, and that a fresh run gives the committed chunks |
+| `tests/enrichment/` | 181 | the three prompts, reply checks and full runs with a stand-in model; the committed enriched chunks against the rules |
+| `tests/embedding/` | 46 | the text of each chunk type, saving vectors, and that the committed vectors match the chunks |
+| `tests/indexing/` | 62 | loading Chroma and Qdrant (in memory) and every stop on bad input |
+| `tests/retrieval/` | 54 | every retrieval step with in-memory stores and stand-in models, the RRF merge and the reranker |
+| `tests/answering/` | 180 | the answer prompt and record, full runs with a stand-in vLLM, the Slurm job's checks, the 84 committed answer sets |
+| `tests/app/` | 154 | every page of the results site, the charts, the fresh judge run, `.env`, the port check |
+| `tests/experiments/` | 102 | every scoring script and batch maker re-run on a copy gives the committed files; each stops clearly on broken input |
+
+Every layer has negative tests (bad input must stop with a message that names the file and the fault)
+and tests against the committed data (`test_*_on_real_data.py`). The tests need no GPU and no model
+download: models and vector stores are replaced by stand-ins or in-memory versions. Tests that need
+the git-ignored data (`input/`, `libraries/`, `output/indexes/`) skip when it is not there, and the
+check of the real Qdrant store skips when the Qdrant server (`docker start qdrant`) is not running,
+so a fresh clone runs the rest. The counts above are with all of that in place.
+
 ## Architecture: the nine layers
 
 The system is nine layers, each in its own folder, each reading the output of the one before it
@@ -294,8 +336,7 @@ from the clone (the ones that need the git-ignored data skip); the layer command
 record of how each layer was run, and need what [this list](#running-the-pipeline-layers-again-not-possible) names.
 
 ```bash
-pytest                                         # 1,111 tests (two marked as known failures), about a minute and a half
-pytest --cov                                   # the same with code coverage (settings in .coveragerc), about 4 minutes
+pytest                                         # all 1,111 tests; pytest --cov adds coverage (see Tests and code coverage)
 
 # layers 1 to 3 (laptop)
 python -m src.ingestion.runner
