@@ -7,7 +7,8 @@ the vectors. Loading them into the vector stores is layer 6 (`src/indexing/`).
 - **Input:** `output/enriched_chunks/<Company>/<source>/*.json`, from layer 4. These files hold
   every original chunk field plus the `enrichment` block, so all variants can be built from them.
 - **Output:** `output/embeddings/<variant>/<source>/` with `vectors.npy`, `ids.json`, `info.json`.
-- **Model:** BAAI/bge-m3, from `libraries/embedding_models/` (downloaded once, git-ignored).
+- **Model:** BAAI/bge-m3 at commit `5617a9f` (`MODEL_REVISION`), from `libraries/embedding_models/`
+  (downloaded once by `python -m src.pipeline.prepare models`, git-ignored).
 - **Run:** `python -m src.embedding.runner` (all sources and variants).
 
 ---

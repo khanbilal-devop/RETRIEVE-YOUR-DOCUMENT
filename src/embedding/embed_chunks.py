@@ -25,6 +25,8 @@ from src.config.config import load_config, path_setting
 from src.config.constants import ENRICHED_CHUNKS_DIR, MODELS_DIR, VECTORS_DIR
 
 MODEL_NAME = "BAAI/bge-m3"
+# The exact model version (a commit of its Hugging Face repository), so every run uses the same weights.
+MODEL_REVISION = "5617a9f61b028005a4858fdac845db406aefb181"
 BATCH_SIZE = 16   # how many chunks the model reads at the same time
 
 # The four sources, as named under output/chunks.
@@ -123,7 +125,7 @@ def load_model():
 
     device = "mps" if torch.backends.mps.is_available() else "cpu"   # mps = the Mac's GPU
     print("device:", device)
-    return SentenceTransformer(MODEL_NAME, device=device)
+    return SentenceTransformer(MODEL_NAME, device=device, revision=MODEL_REVISION)
 
 
 def embed_variant(variant, output_folder, limit=None, source=None, model=None):

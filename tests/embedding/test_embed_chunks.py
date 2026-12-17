@@ -173,9 +173,10 @@ def test_load_model_reads_the_local_models_folder_offline(monkeypatch, mps, devi
     seen = {}
 
     class StandInSentenceTransformer:
-        def __init__(self, name, device):
+        def __init__(self, name, device, revision):
             # The two settings must be in place before the library looks for the model.
-            seen.update(name=name, device=device, home=os.environ["HF_HOME"], offline=os.environ["HF_HUB_OFFLINE"])
+            seen.update(name=name, device=device, revision=revision, home=os.environ["HF_HOME"],
+                        offline=os.environ["HF_HUB_OFFLINE"])
 
     library = ModuleType("sentence_transformers")
     library.SentenceTransformer = StandInSentenceTransformer
@@ -188,4 +189,5 @@ def test_load_model_reads_the_local_models_folder_offline(monkeypatch, mps, devi
     model = embed_chunks.load_model()
     assert isinstance(model, StandInSentenceTransformer)
     assert seen["name"] == "BAAI/bge-m3" and seen["device"] == device and seen["offline"] == "1"
+    assert seen["revision"] == embed_chunks.MODEL_REVISION                   # always the same weights
     assert seen["home"].endswith("libraries/embedding_models")
