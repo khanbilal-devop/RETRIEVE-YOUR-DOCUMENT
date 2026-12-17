@@ -1,7 +1,7 @@
 """The pages of the results site. Each module builds one page from the published results;
 PAGES maps a page's address to its builder (the top bar lists them in layout.NAV)."""
 
-from src.app.pages import beyond_retrieval, chunk_types, judge_checks, method, models, overview
+from src.app.pages import beyond_retrieval, chunk_types, judge_checks, method, models, overview, pipeline_run
 
 PAGES = {
     "/": overview.build,
@@ -10,6 +10,7 @@ PAGES = {
     "/models": models.build,
     "/judge": judge_checks.build,
     "/method": method.build,
+    "/pipeline": pipeline_run.build,
 }
 
 

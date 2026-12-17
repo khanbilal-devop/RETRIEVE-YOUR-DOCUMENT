@@ -103,6 +103,11 @@ The first time, create the Qdrant container with the store folder mounted:
 A container made before the folder moved still points at the old `data/qdrant_storage`; remove it
 (`docker rm qdrant`) and create it again with this command.
 
+The stores are found at `localhost:8000` (Chroma) and `http://localhost:6333` (Qdrant) unless
+`CHROMA_HOST`, `CHROMA_PORT` and `QDRANT_URL` say otherwise; the pipeline in Docker sets them to its
+own `chroma` and `qdrant` containers (`docker-compose.yml`), which start empty and are filled by the
+run's own indexing step.
+
 ## 5. Tests
 
 `pytest tests/indexing` (60 tests) needs no server for the load tests: Chroma and Qdrant are swapped

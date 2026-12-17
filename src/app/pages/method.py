@@ -29,7 +29,8 @@ def layers_section():
         items.append(f"<li><b>{esc(name)}.</b> {esc(what)}</li>")
     return section("Nine layers turn the benchmark's documents into judged answers",
                    "Each layer reads the output of the one before it, and every layer's output is committed, "
-                   "so nothing has to be run again to see these results.",
+                   "so nothing has to be run again to see these results. The Pipeline run page shows them "
+                   "made again by one command (python -m src.pipeline).",
                    f'<ol class="steps">{"".join(items)}</ol>')
 
 

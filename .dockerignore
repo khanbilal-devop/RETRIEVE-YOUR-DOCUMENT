@@ -1,17 +1,19 @@
-# Leave out everything, then add back only what the results site reads.
-*
-!requirements-app.txt
-!src/__init__.py
-!src/app/
-!output/answers/
-!output/retrieval/md/enriched_chunks_reranked_top5.json
-!experiments/answering/judge_answers/
-!experiments/answering/retrieval_vs_answer/results.json
-!experiments/retrieval/compare_with_authors/scores.json
-!experiments/retrieval/completeness/*/results.json
-!experiments/enrichment/evaluation/final_scores.json
-
-# Not needed inside the added folders.
+# The image holds the code, the settings and the experiments. The data folders are not copied:
+# docker-compose.yml mounts input/, output/ and libraries/ from the machine.
+.git/
+.venv/
+.claude/
+.vscode/
+.env
+input/
+output/
+libraries/
+presentation/
+images/
+htmlcov/
+.coverage
+.coverage.*
+.pytest_cache/
+REVIEW_CHECKLIST.md
 **/__pycache__
-**/batch_*.txt
-src/app/docs/
+**/.DS_Store

@@ -24,6 +24,8 @@ from src.config.constants import MODELS_DIR
 from src.retrieval.common import pick_collection, retrieval_file
 
 RERANKER_NAME = "BAAI/bge-reranker-v2-m3"
+# The exact model version (a commit of its Hugging Face repository), so every run uses the same weights.
+RERANKER_REVISION = "953dc6f6f85a1b2dbfca4c34a2796e7dde08d41e"
 COLLECTION = "enriched_chunks"   # the Markdown collection, unless another is named on the command line
 TOP_K = 5            # how many chunks to keep for each question
 BATCH_SIZE = 16      # how many pairs the reranker reads at the same time
@@ -52,8 +54,8 @@ def load_reranker():
     # Full precision (float32): the most exact scores. It uses more memory than float16.
     dtype = torch.float32
     print("device:", device, "|", dtype)
-    tokenizer = AutoTokenizer.from_pretrained(RERANKER_NAME)
-    model = AutoModelForSequenceClassification.from_pretrained(RERANKER_NAME, dtype=dtype)
+    tokenizer = AutoTokenizer.from_pretrained(RERANKER_NAME, revision=RERANKER_REVISION)
+    model = AutoModelForSequenceClassification.from_pretrained(RERANKER_NAME, revision=RERANKER_REVISION, dtype=dtype)
     model.to(device)
     model.eval()
     return tokenizer, model, device

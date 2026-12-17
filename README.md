@@ -28,41 +28,115 @@ and scored, so we can say which choice changes the answers and by how much:
 
 ![Answer score by chunk type for each of the 7 models: plain about 53 to 62, with path 78 to 87, enriched 78 to 87](images/score_by_chunk_type.png)
 
-## Run it on the existing data (three ways)
+## Run it
 
-Every layer's results are committed, so nothing has to be run again: these commands only read them.
-There are three ways to run it, all from the repository folder:
-
-| Way | What you get | Needs |
-|---|---|---|
-| [1. The published results](#1-the-published-results) | the results website, with the committed judge labels | Docker, or Python 3.9 or newer; no key |
-| [2. A fresh judge run with Claude](#2-and-3-a-fresh-judge-run) | the answers judged again by a Claude model you pick, next to the published judge | an Anthropic API key in `.env`; costs API money |
-| [3. A fresh judge run with Ollama](#2-and-3-a-fresh-judge-run) | the same, with a model running on your own machine | Ollama, with the model pulled |
-
-Running the pipeline layers again is not possible from this repository; the reasons are
-[below](#running-the-pipeline-layers-again-not-possible).
-
-On a new machine, get the code first. For the Docker commands, Docker must be installed and running
-(on a Mac or Windows, open Docker Desktop first):
+Everything runs from the repository folder. On a new machine, get the code first. For the Docker
+commands, Docker must be installed and running (on a Mac or Windows, open Docker Desktop first):
 
 ```bash
 git clone https://github.com/khanbilal-devop/RETRIEVE-YOUR-DOCUMENT.git
 cd RETRIEVE-YOUR-DOCUMENT
 ```
 
-### 1. The published results
+There are three ways to run it:
+
+| Way | What you get | Needs |
+|---|---|---|
+| [1. The whole pipeline, one command](#1-the-whole-pipeline-one-command) | every layer run again from the benchmark's files, each output compared with the published one, and the results site showing the run live | Docker; about an hour for a short run, more than a day for a full one on a laptop CPU |
+| [2. The published results](#2-the-published-results) | the results site, read from the committed files | Docker, or Python 3.9 or newer; no key |
+| [3. A fresh judge run](#3-a-fresh-judge-run) | the committed answers judged again by a Claude or Ollama model you pick, next to the published judge | an Anthropic API key in `.env`, or Ollama |
+
+### 1. The whole pipeline, one command
 
 ```bash
-docker compose up --build              # then open http://localhost:8000
+docker compose up --build              # then open http://localhost:8000/pipeline
+```
+
+This starts four containers from one image, with every library at its pinned version
+([Library versions](#library-versions)):
+
+- **pipeline** runs `python -m src.pipeline`: it gets the benchmark (cloned at a pinned commit) and the
+  models (pinned versions), then runs layers 1 to 9 in order, each with its own runner. Every layer
+  writes into `output/pipeline_run/`, and after each one the pipeline compares what it made with the
+  published files. Its container stops when the run ends (exit code 0, or 1 if a step failed).
+- **app** is the results site. Its **Pipeline run** page shows the run step by step while it goes:
+  which layer ran here and which used a committed result, how long each took, and how its output
+  compares with the published one. The other pages show the published results.
+- **chroma** and **qdrant** are the two vector stores, new and empty, filled by the run's own indexing step.
+
+The published results in `output/` are mounted read only, so no container can write over them. The
+models (about 5 GB, downloaded on the first run) stay in `libraries/`, and the benchmark in `input/`.
+
+Docker gets no GPU, so everything runs on the CPU, and a full run (all four sources, all 1,071
+questions) is slow: on a 10-core MacBook, embedding one chunk type of one source took about 14 minutes
+and the reranker about 20 seconds a question, so a full run takes more than a day. Without Docker, on
+a Mac, the same steps use the Mac's GPU (embedding is about five times faster). For a short run, put these two
+lines in `.env` (`cp .env.example .env` first):
+
+```
+PIPELINE_SOURCES=md
+PIPELINE_QUESTIONS=100
+```
+
+Stop it with Ctrl+C (or `docker compose down`). The same command carries on where it stopped: the
+steps that are done are skipped. To start again from the beginning, delete `output/pipeline_run/`.
+
+Without Docker, install the pinned libraries (`pip install -r requirements.lock`), start Chroma and
+Qdrant ([Layers 5 and 6](#run-each-layer-by-hand)), then run `python -m src.pipeline` (options:
+`--sources md --questions 100`, `--judge <model>`, `--restart`; details in
+[src/pipeline/docs/pipeline.md](src/pipeline/docs/pipeline.md)). Use stores of their own: the run's
+indexing step replaces the collections of the same names.
+
+**What a short run gave** (Markdown only, 20 questions; `PIPELINE_SOURCES=md`, `PIPELINE_QUESTIONS=20`).
+In Docker it took 54 minutes (45 of them embedding); without Docker on a MacBook, 7 minutes:
+
+| Layer | Compared with the published files |
+|---|---|
+| 1: ingestion | 5 of 5 registries the same |
+| 2: parsing | 234 of 234 parsed documents the same |
+| 3: chunking | 234 of 234 chunk files the same |
+| 5: embedding | 3 × 2,916 vectors, every one with cosine similarity 1.000000 to its published vector |
+| 7: retrieval | plain, with path and enriched: 20 of 20 questions found the same top 5 chunks, in the same order (the chunks the answers read); before reranking, 9 of 20 enriched top-50 lists were in the same order (they differ only from rank 16 down) |
+| 9: evaluation | 20 of 20 scoring scripts gave back the published scores exactly |
+
+A full run has not been done in Docker (it takes more than a day on a laptop CPU).
+
+### What the one command cannot run, and why
+
+A RAG pipeline is a chain: each layer reads the output of the one before it. Two links of this chain
+ran on a GPU cluster, so one command on one machine cannot make them again; the pipeline uses their
+committed results there, and says so on the Pipeline run page:
+
+| Layer | Why it is not run | What the pipeline does instead |
+|---|---|---|
+| 4: enrichment | Qwen2.5-32B-Instruct wrote a summary and questions for each of the 11,984 chunks, with vLLM on one NVIDIA H200 (141 GB) of Northeastern's Explorer Slurm cluster. The model's weights alone take about 64 GB of GPU memory; on a CPU it would take weeks. | copies the committed enriched chunks; its chunking step shows that the chunks it makes are the ones they were made from |
+| 8: answering | 7 models of 7 to 32 billion parameters wrote 84 answer sets of 1,071 answers each, on the same cluster. | the site uses the committed answers; its retrieval step shows how close the new retrieval is to the one those answers read |
+| 9: the published judge labels | Claude Sonnet, run by hand in Claude Code, one agent per batch of about 20 questions, in six rounds. | re-runs every scoring script on the committed labels and checks each gives back the published scores; `PIPELINE_JUDGE` adds a fresh judge run |
+
+The job files for the two GPU layers are in `src/enrichment/cluster/` and `src/answering/cluster/`;
+they use the cluster's own folders and vLLM environment, so they need an account there.
+
+Small differences from the published files are expected and are reported, not hidden: Docling and
+the embedding model can round differently on another processor, so a vector can differ in its last
+digits and a question can find its fifth chunk in another order. The answers and the enrichment were
+made at temperature 0, but GPU runs are not certain to repeat word for word on other hardware or
+another vLLM version, and an LLM judge does not always give the same label twice.
+
+### 2. The published results
+
+```bash
+docker compose up --build app          # only the site, then open http://localhost:8000
 python3 -m src.app                     # the same without Docker (on Windows: python -m src.app)
 ```
 
 No settings and no key are needed. Without Docker nothing has to be installed either, as the site
 uses only Python's standard library; if port 8000 is taken, see [Port already in use](#port-already-in-use).
-The site has six pages: an overview (which choice moves the score most, the main findings), chunk
+
+The site has seven pages: an overview (which choice moves the score most, the main findings), chunk
 types (how often each chunk type's top 5 held every fact, and what the answers scored for complete,
 partial and missing retrieval), beyond retrieval (where the model still matters when every fact was
-retrieved, with worked examples), models, the judge (its checks and any fresh runs), and the method.
+retrieved, with worked examples), models, the judge (its checks and any fresh runs), the method, and
+the pipeline run (the latest run of the one command, step by step).
 
 The models behind these results:
 
@@ -78,7 +152,7 @@ The models behind these results:
 - **Before that:** the chunks were enriched by Qwen2.5-32B-Instruct and embedded with BGE-M3, and
   the enriched chunks were reranked with bge-reranker-v2-m3.
 
-### 2 and 3. A fresh judge run
+### 3. A fresh judge run
 
 A fresh run judges the committed answers again with a judge model you pick, on a fixed sample of
 questions (100 unless you say otherwise), then starts the same site: the run is on the Judge page,
@@ -156,34 +230,6 @@ another program on the port can answer there instead, and on a Mac a second serv
 127.0.0.1:8000 while Docker holds the port. `docker compose ps` shows whether the container is
 running and which port it uses.
 
-### Running the pipeline layers again: not possible
-
-Running the nine pipeline layers again, to make the committed results anew, is not possible from this
-repository, and it is not needed to see or check the results. Each layer needs something this
-repository does not hold:
-
-| Layers | Why they cannot be run again from here |
-|---|---|
-| 1-3: ingestion, parsing, chunking | They read the benchmark's documents, which are not in this repository: the dataset is its own git repository, and `input/` is git-ignored. |
-| 4: enrichment | It needs a GPU cluster. It ran with vLLM and Qwen2.5-32B-Instruct on Northeastern's Explorer Slurm cluster, one NVIDIA H200 per job; the job files ask for that GPU and use the cluster's own folders and vLLM environment, so they need an account there. A 32B model's weights alone take about 64 GB of GPU memory (in 16-bit). |
-| 5-7: embedding, indexing, retrieval | They need the BGE-M3 and reranker models (about 6 GB, downloaded into the git-ignored `libraries/`), running Chroma and Qdrant servers, and the vector stores, which are git-ignored too: Chroma's database is over GitHub's 100 MB file limit. |
-| 8: answering | The same GPU cluster as layer 4, for 7 models of 7 to 32 billion parameters and 84 answer sets of 1,071 questions each. |
-| 9: judging | The published labels were made by Claude Sonnet run by hand in Claude Code, one agent per batch, in six rounds. No script makes them again; the closest is a fresh judge run (ways 2 and 3 above), which gives a new set of labels next to the published ones. |
-
-Two more reasons:
-
-- **The committed outputs are the evidence.** Every number in this README comes from the files in
-  `output/` and `experiments/`. Layers 1 to 8 write into `output/`, so running one again would
-  overwrite the evidence behind the published tables.
-- **A second run would not give the same results.** The answers and the enrichment were made at
-  temperature 0, but GPU runs are not certain to repeat word for word on other hardware or another
-  vLLM version; 42 enrichment replies that could not be read were asked again at temperature 0.5;
-  and an LLM judge does not always give the same label twice (the judge checks on the site show how often it does).
-
-What you can do instead are the three ways above: the site reads every committed result, and a fresh
-judge run does the last step again with a judge of your choice. [Setup](#setup) and [Run it](#run-it)
-below are the record of how each layer was run.
-
 ## Tests and code coverage
 
 The whole test suite runs with one command from the repository folder; `pytest.ini` points pytest at
@@ -191,15 +237,15 @@ The whole test suite runs with one command from the repository folder; `pytest.i
 
 ```bash
 python3.12 -m venv .venv && source .venv/bin/activate   # once: the project's environment
-pip install -r requirements.txt                          # once: includes pytest and pytest-cov
+pip install -r requirements.lock                         # once: includes pytest and pytest-cov
 
-pytest                     # all 1,111 tests, about a minute and a half
+pytest                     # all 1,187 tests, about a minute and a half
 pytest --cov               # the same, plus the code coverage report, a few minutes
 pytest tests/chunking      # one layer's tests only
 ```
 
-**Result:** 1,109 tests pass and 2 are marked as known failures (`xfail`). **Code coverage is 99%**:
-6 of 6,205 lines are never run. Every line of `src/` is covered (100%); the 6 lines left are in the
+**Result:** 1,185 tests pass and 2 are marked as known failures (`xfail`). **Code coverage is 99%**:
+6 of 6,768 lines are never run. Every line of `src/` is covered (100%); the 6 lines left are in the
 experiment scripts and cannot be reached with the committed data: a folder path that exists only on
 the GPU cluster, branches the data never takes (for example an answer cut off by the token cap among
 the sampled questions), and a check on the benchmark authors' files. Coverage settings are in
@@ -207,16 +253,17 @@ the sampled questions), and a check on the benchmark authors' files. Coverage se
 
 | Test folder | Tests | What they check |
 |---|---|---|
-| `tests/config/` | 4 | settings and paths read from `default.yaml` |
+| `tests/config/` | 6 | settings and paths read from `default.yaml`, and the run folder of a pipeline run |
 | `tests/ingestion/` | 32 | file ids, names, format checks, rejected files |
 | `tests/parsing/` | 178 | each parser (Markdown, DOCX, PyMuPDF, Docling) on small made-up files and on the real documents |
 | `tests/chunking/` | 118 | every chunking rule, bad input, and that a fresh run gives the committed chunks |
 | `tests/enrichment/` | 181 | the three prompts, reply checks and full runs with a stand-in model; the committed enriched chunks against the rules |
 | `tests/embedding/` | 46 | the text of each chunk type, saving vectors, and that the committed vectors match the chunks |
 | `tests/indexing/` | 62 | loading Chroma and Qdrant (in memory) and every stop on bad input |
-| `tests/retrieval/` | 54 | every retrieval step with in-memory stores and stand-in models, the RRF merge and the reranker |
+| `tests/retrieval/` | 58 | every retrieval step with in-memory stores and stand-in models, the RRF merge and the reranker |
 | `tests/answering/` | 180 | the answer prompt and record, full runs with a stand-in vLLM, the Slurm job's checks, the 84 committed answer sets |
-| `tests/app/` | 154 | every page of the results site, the charts, the fresh judge run, `.env`, the port check |
+| `tests/app/` | 162 | every page of the results site (with the Pipeline run page), the charts, the fresh judge run, `.env`, the port check |
+| `tests/pipeline/` | 62 | the pipeline command: its options, the guard that keeps a run off the published results, carrying on after a stop (Ctrl+C or `docker compose down`), a failing step, the comparisons, getting the benchmark |
 | `tests/experiments/` | 102 | every scoring script and batch maker re-run on a copy gives the committed files; each stops clearly on broken input |
 
 Every layer has negative tests (bad input must stop with a message that names the file and the fault)
@@ -261,9 +308,10 @@ Key design choices:
 ## Folders
 
 ```
-README.md  default.yaml  requirements.txt  pytest.ini  .coveragerc
-Dockerfile  docker-compose.yml  .dockerignore  requirements-app.txt   the one-command results site
-.env.example       the settings of a fresh judge run (copy it to .env, which git and Docker leave out)
+README.md  default.yaml  pytest.ini  .coveragerc
+requirements.txt  requirements.lock  requirements-app.txt   the libraries, at pinned versions (see Library versions)
+Dockerfile  docker-compose.yml  .dockerignore   the whole project in Docker: the pipeline, the site, Chroma and Qdrant
+.env.example       the settings of a pipeline run and a fresh judge run (copy it to .env, which git and Docker leave out)
 src/               all the code, one folder per layer (src/<layer>/)
   config/          shared settings code; every path comes from default.yaml (keys named in src/config/constants.py)
   ingestion/       layer 1   ingest.py, runner.py, docs/ingestion.md
@@ -275,6 +323,9 @@ src/               all the code, one folder per layer (src/<layer>/)
   retrieval/       layer 7   one folder per chunk type: plain/, with_path/ (Chroma), enriched/ (Qdrant: retrieve_top50.py, rerank_top5.py);
                              common.py (the questions and the Chroma search shared by plain and with_path), docs/retrieval.md
   answering/       layer 8   run_answer.py (GPU, vLLM), cluster/slurm/answer.sbatch, docs/answering.md
+  pipeline/        the single command for every layer: __main__.py (options, the step loop), steps.py, sources.py,
+                   prepare.py (benchmark and models), compare.py (a run against the published files),
+                   evaluation.py (the scoring scripts on a copy), report.py, docs/pipeline.md
   app/             the results site: published.py (reads the results), gaps.py (paired differences),
                    judge.py (fresh judge run), settings.py (reads .env), port_check.py (is the port free?),
                    layout.py and charts.py (page frame, SVG charts), pages/ (one module per page), server.py, docs/app.md
@@ -293,6 +344,7 @@ output/
                    enriched_chunks_top50.json and enriched_chunks_reranked_top5.json
   answers/         layer 8 output: <format>/<model>/ (the 84 answer sets)
   judge_runs/      fresh judge runs started from the results command: <judge>/labels.json and scores.json
+  pipeline_run/    a run of the pipeline command (git-ignored): every layer's output made again, logs/, report.json
 experiments/
   enrichment/      how we picked the enrichment model (4 models, 50 chunks)
   retrieval/       our retrieval next to the benchmark authors' (100 questions)
@@ -305,38 +357,56 @@ presentation/      the 10-slide deck (retrieve_your_document.pptx; the folder is
 
 ## Setup
 
-This section and [Run it](#run-it) are the record of how we set up and ran each layer. They cannot be
-followed from the clone alone ([why](#running-the-pipeline-layers-again-not-possible)). To see the results
-or judge them again, use [the three ways to run it](#run-it-on-the-existing-data-three-ways), which need
-nothing but the clone (and `.env` for a fresh judge run).
+This section and [Run each layer by hand](#run-each-layer-by-hand) are for working on the code
+without Docker. To run everything, the [one command](#1-the-whole-pipeline-one-command) does these
+steps by itself; to see the results or judge them again, see [Run it](#run-it).
 
-You need Python 3.12 and (for the laptop steps) Docker. Embedding and reranking are faster on a GPU
-but run on a laptop. Enrichment and answering need a big GPU and were run on a Slurm cluster.
+You need Python 3.12 and (for the vector stores) Docker. Embedding and reranking are faster on a GPU
+(a Mac's GPU is used when there is one) but run on any laptop. Enrichment and answering need a big GPU
+and were run on a Slurm cluster ([why](#what-the-one-command-cannot-run-and-why)).
 
 ```bash
 git clone https://github.com/khanbilal-devop/RETRIEVE-YOUR-DOCUMENT.git
 cd RETRIEVE-YOUR-DOCUMENT
 python3.12 -m venv .venv && source .venv/bin/activate
-pip install -r requirements.txt
+pip install -r requirements.lock                   # every library at its pinned version
 
-# The dataset is its own git repo and is git-ignored here. Clone it into input/:
-git clone https://github.com/udayallu/RAG-Multi-Corpus.git input
-# its documents are then in input/datasets and the questions in input/datasets/evaluation_queries.csv
+python -m src.pipeline.prepare dataset             # clone the benchmark into input/ (pinned commit)
+python -m src.pipeline.prepare models              # BGE-M3, the reranker and BM25 into libraries/ (pinned versions)
 ```
 
-The BGE-M3 and reranker models download from Hugging Face on first use into `libraries/embedding_models/` (git-ignored).
+The dataset is its own git repository and is git-ignored here; its documents are then in
+`input/datasets` and the questions in `input/datasets/evaluation_queries.csv`. The models (about
+5 GB) go into `libraries/embedding_models/`, git-ignored too.
+
+### Library versions
+
+Every library is pinned to the exact version the results were made with, so a new install gets the
+same code:
+
+- `requirements.txt` lists the libraries the project uses directly, each with `==`.
+- `requirements.lock` lists every library they pull in as well (about 180), also with `==`, for Linux
+  and macOS; on Linux, torch is its CPU build. The Docker image installs from it, and so should a new
+  `.venv`. To change a version, change `requirements.txt`, then make the lock again with the command in
+  its header.
+- `requirements-app.txt` is the one library the results site needs without the rest (`anthropic`, for a fresh judge run).
+- The two Hugging Face models are pinned to a commit of their repository (`MODEL_REVISION` in
+  `src/embedding/embed_chunks.py`, `RERANKER_REVISION` in `src/retrieval/enriched/rerank_top5.py`),
+  the benchmark to a commit of its repository (`src/pipeline/prepare.py`), and Chroma and Qdrant to
+  one image version each (`docker-compose.yml`).
 
 All results are already in the repo (chunks, enriched chunks, vectors, retrieval files, answers,
 judge labels), so you can read and analyse them without running any layer.
 
-## Run it
+## Run each layer by hand
 
-Everything is run from the repo root with `python -m`. Paths come from `default.yaml`. The tests run
-from the clone (the ones that need the git-ignored data skip); the layer commands below are the
-record of how each layer was run, and need what [this list](#running-the-pipeline-layers-again-not-possible) names.
+Everything is run from the repo root with `python -m`. Paths come from `default.yaml`. These are the
+commands the pipeline runs for each layer ([one command](#1-the-whole-pipeline-one-command) runs
+them all, into its own folder); run by hand, a layer writes into `output/`, over the published
+results, so use them to work on a layer, not to check the results.
 
 ```bash
-pytest                                         # all 1,111 tests; pytest --cov adds coverage (see Tests and code coverage)
+pytest                                         # all 1,187 tests; pytest --cov adds coverage (see Tests and code coverage)
 
 # layers 1 to 3 (laptop)
 python -m src.ingestion.runner
@@ -512,7 +582,7 @@ three are small. Scripts, prompts and scores are in `experiments/enrichment/`
 - **Code style.** Simple, plain Python with comments that say what each step does; small functions; no clever one-liners. Match the style of the nearby files.
 - **Tests.** Each layer has its tests in `tests/<layer>/`. `pytest` must stay green (`pytest.ini` points at `tests/`). New behaviour gets a test.
 - **Safe to rerun.** Runners, enrichment, retrieval reranking and answering are written so that a second run continues or skips finished work.
-- **Do not commit** `input/` (the dataset, a separate clone), `.venv/`, `libraries/`, `output/indexes/`, `.env` (all git-ignored), or any credentials. The results (data, vectors, labels) are committed on purpose, so the experiments can be checked.
+- **Do not commit** `input/` (the dataset, a separate clone), `.venv/`, `libraries/`, `output/indexes/`, `output/pipeline_run/`, `.env` (all git-ignored), or any credentials. The results (data, vectors, labels) are committed on purpose, so the experiments can be checked.
 - **Hard-coded cluster paths.** The Slurm jobs in `src/enrichment/cluster/slurm/` and `src/answering/cluster/slurm/`, and the scripts they run (`src/enrichment/run_full.py`, the three scripts in `src/enrichment/steps/`, `src/answering/run_answer.py`), use paths of the Northeastern Explorer cluster (`~/answering`, `~/enrichment`, `/scratch`). Change them for your own cluster.
 - **Commit messages** describe what was added and why, in one sentence.
 

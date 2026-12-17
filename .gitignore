@@ -5,6 +5,8 @@ __pycache__/
 libraries/
 output/indexes/chroma_db/
 output/indexes/qdrant_storage/
+# A pipeline run (python -m src.pipeline): made again from the benchmark, compared with output/.
+output/pipeline_run/
 node_modules/
 presentation/
 .env

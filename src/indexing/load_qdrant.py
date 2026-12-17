@@ -13,6 +13,7 @@ Start the server first:  docker start qdrant
 """
 
 import json
+import os
 import uuid
 from pathlib import Path
 
@@ -26,7 +27,8 @@ from src.config.config import load_config, path_setting
 from src.config.constants import MODELS_DIR
 from src.embedding.embed_chunks import read_chunks, where_key
 
-QDRANT_URL = "http://localhost:6333"
+# Where the Qdrant server runs. QDRANT_URL changes it (Docker runs Qdrant in its own container).
+QDRANT_URL = os.environ.get("QDRANT_URL") or "http://localhost:6333"
 COLLECTION = "enriched_chunks"   # the Markdown collection (the other sources add _docx, _pymupdf, _docling)
 BATCH_SIZE = 200   # how many records are sent at a time
 

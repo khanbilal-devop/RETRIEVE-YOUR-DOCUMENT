@@ -7,7 +7,7 @@ import html
 SITE_TITLE = "Retrieve Your Document"
 # The pages, in the order of the top bar: (address, name in the top bar).
 NAV = [("/", "Overview"), ("/chunks", "Chunk types"), ("/beyond", "Beyond retrieval"),
-       ("/models", "Models"), ("/judge", "Judge"), ("/method", "Method")]
+       ("/models", "Models"), ("/judge", "Judge"), ("/method", "Method"), ("/pipeline", "Pipeline run")]
 
 STYLE = """
 :root {
@@ -199,8 +199,9 @@ def is_tie(low, high):
     return low <= 0 <= high
 
 
-def page(path, title, eyebrow, heading, lede, body, facts=""):
-    """A whole page: the top bar with the page links, the heading and lede, the sections, the footer."""
+def page(path, title, eyebrow, heading, lede, body, facts="", reload_seconds=None):
+    """A whole page: the top bar with the page links, the heading and lede, the sections, the footer.
+    reload_seconds: the browser loads the page again after that many seconds (for a run in progress)."""
     links = []
     for href, name in NAV:
         current = ' aria-current="page"' if href == path else ""
@@ -209,7 +210,8 @@ def page(path, title, eyebrow, heading, lede, body, facts=""):
     return (
         "<!DOCTYPE html><html lang='en'><head><meta charset='utf-8'>"
         "<meta name='viewport' content='width=device-width, initial-scale=1'>"
-        f"<title>{esc(title)} · {SITE_TITLE}</title><style>{STYLE}</style></head><body>"
+        + (f"<meta http-equiv='refresh' content='{int(reload_seconds)}'>" if reload_seconds else "")
+        + f"<title>{esc(title)} · {SITE_TITLE}</title><style>{STYLE}</style></head><body>"
         f"<header class='topbar'><div class='inner'><a class='site' href='/'>{SITE_TITLE}</a>"
         f"<nav aria-label='Pages'>{''.join(links)}</nav></div></header>"
         f"<main><div class='intro'><p class='eyebrow'>{esc(eyebrow)}</p><h1>{esc(heading)}</h1>"
@@ -218,7 +220,8 @@ def page(path, title, eyebrow, heading, lede, body, facts=""):
         "<footer>Scores are out of 100: a correct answer counts 1, a partly correct answer 0.5. The labels come "
         "from an LLM judge (Claude Sonnet); no person has checked them. A difference is shown with its 95% "
         "interval, and it is a tie when the interval holds 0. Everything on these pages is read from the "
-        "committed files of the project; nothing is run again unless you start a fresh judge run.</footer>"
+        "committed files of the project; nothing is run again unless you start a fresh judge run or a "
+        "pipeline run (see the Pipeline run page).</footer>"
         "</body></html>"
     )
 

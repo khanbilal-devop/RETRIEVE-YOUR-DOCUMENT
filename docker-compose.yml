@@ -1,15 +1,27 @@
-# One command for the results site:
-#   docker compose up --build                     -> http://localhost:8000
-# Port 8000 taken? Check before Docker starts, or pick another port (APP_PORT, also in .env):
-#   python3 -m src.app --check-port && docker compose up --build
-#   APP_PORT=8003 docker compose up --build       -> http://localhost:8003
-# A fresh judge run first, then the site. The judge model and the key come from .env
-# (cp .env.example .env, then fill it in); docker compose reads .env by itself:
+# The whole project in Docker, with one command:
+#   docker compose up --build              -> http://localhost:8000 (the site), and the pipeline runs beside it
+#
+# It starts four containers:
+#   pipeline  python -m src.pipeline: every layer again from the benchmark, into output/pipeline_run/
+#             (hours on a CPU for all sources; PIPELINE_SOURCES=md PIPELINE_QUESTIONS=100 in .env is shorter)
+#   app       the results site: the published results, and the pipeline run live on /pipeline
+#   chroma    the vector store of the plain and with-path chunks (its own, empty, store)
+#   qdrant    the vector store of the enriched chunks (its own, empty, store)
+# The published results (output/) are mounted read only: no container can write over them.
+#
+# Only the site:                  docker compose up --build app
+# Port 8000 taken:                APP_PORT=8003 docker compose up --build       (or APP_PORT in .env)
+# A fresh judge run, then the site (judge model and key from .env: cp .env.example .env):
 #   docker compose run --build --rm --service-ports app --fresh-judge
 #   docker compose run --build --rm --service-ports app --fresh-judge claude-sonnet-5-5 --questions 100
+
+x-project-image: &project-image
+  build: .
+  image: retrieve-your-document:latest
+
 services:
   app:
-    build: .
+    <<: *project-image
     ports:
       - "${APP_PORT:-8000}:${APP_PORT:-8000}"                              # the same port on this machine and in the container
     environment:                                                             # filled in from .env (or the shell)
@@ -21,4 +33,42 @@ services:
     extra_hosts:
       - "host.docker.internal:host-gateway"                                  # lets Linux reach Ollama too
     volumes:
+      - ./output:/app/output:ro                                              # the published results, read only
       - ./output/judge_runs:/app/output/judge_runs                           # fresh judge runs are kept here
+
+  pipeline:
+    <<: *project-image
+    entrypoint: ["python", "-m", "src.pipeline"]
+    depends_on: [chroma, qdrant]
+    environment:
+      PIPELINE_SOURCES: ${PIPELINE_SOURCES:-}                                # all, or some of md,docx,pymupdf,docling
+      PIPELINE_QUESTIONS: ${PIPELINE_QUESTIONS:-}                            # a number or all (empty: all 1,071)
+      PIPELINE_JUDGE: ${PIPELINE_JUDGE:-}                                    # a judge model, or empty for no judge run
+      JUDGE_QUESTIONS: ${JUDGE_QUESTIONS:-}
+      ANTHROPIC_API_KEY: ${ANTHROPIC_API_KEY:-}
+      OLLAMA_HOST: ${OLLAMA_HOST:-http://host.docker.internal:11434}
+      CHROMA_HOST: chroma                                                    # the stores below, by their service names
+      CHROMA_PORT: "8000"
+      QDRANT_URL: http://qdrant:6333
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    volumes:
+      - ./output:/app/output:ro                                              # the published results, read only
+      - ./output/pipeline_run:/app/output/pipeline_run                       # the run writes only here
+      - ./output/judge_runs:/app/output/judge_runs
+      - ./input:/app/input                                                   # the benchmark (cloned here if missing)
+      - ./libraries:/app/libraries                                           # the models (downloaded once)
+
+  chroma:
+    image: chromadb/chroma:1.5.9                                             # the same version as the chromadb library
+    volumes:
+      - chroma_data:/data
+
+  qdrant:
+    image: qdrant/qdrant:v1.20.3                                             # the version the published indexes were built with
+    volumes:
+      - qdrant_data:/qdrant/storage
+
+volumes:
+  chroma_data:
+  qdrant_data:

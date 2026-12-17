@@ -33,3 +33,17 @@ def test_absolute_path_is_kept_and_tilde_is_expanded(tmp_path):
 def test_missing_key_names_the_key():
     with pytest.raises(KeyError, match="paths.dataset_dir"):
         path_setting({}, DATASET_DIR)
+
+
+def test_run_output_dir_moves_only_the_output_paths(tmp_path, monkeypatch):
+    # The pipeline sets RUN_OUTPUT_DIR: output/ paths go to the run folder, the others stay.
+    monkeypatch.setenv("RUN_OUTPUT_DIR", str(tmp_path))
+    config = load_config()
+    assert path_setting(config, REGISTRY_DIR) == tmp_path / "registry"
+    assert path_setting(config, DATASET_DIR) == REPO_ROOT / "input" / "datasets"
+    assert path_setting({"paths": {"registry_dir": "output"}}, REGISTRY_DIR) == tmp_path
+
+
+def test_empty_run_output_dir_changes_nothing(monkeypatch):
+    monkeypatch.setenv("RUN_OUTPUT_DIR", "")
+    assert path_setting(load_config(), REGISTRY_DIR) == REPO_ROOT / "output" / "registry"

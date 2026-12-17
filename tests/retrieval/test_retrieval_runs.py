@@ -101,6 +101,21 @@ def test_the_same_question_for_two_companies_is_kept_twice(tmp_path):
     assert len(common.read_questions(file)) == 2
 
 
+def test_question_limit_keeps_the_first_questions(tmp_path, monkeypatch):
+    # The pipeline sets QUESTION_LIMIT for a shorter run.
+    file = write_questions(tmp_path, ['Acme,simple,One?,"[]"', 'Acme,simple,Two?,"[]"', 'Acme,simple,Three?,"[]"'])
+    monkeypatch.setenv("QUESTION_LIMIT", "2")
+    assert [q["question"] for q in common.read_questions(file)] == ["One?", "Two?"]
+
+
+@pytest.mark.parametrize("value", ["0", "ten", "-3"])
+def test_a_bad_question_limit_stops_with_a_message(tmp_path, monkeypatch, value):
+    file = write_questions(tmp_path, ['Acme,simple,One?,"[]"'])
+    monkeypatch.setenv("QUESTION_LIMIT", value)
+    with pytest.raises(SystemExit, match="QUESTION_LIMIT must be a whole number"):
+        common.read_questions(file)
+
+
 def test_a_missing_question_file_names_the_file(tmp_path):
     with pytest.raises(SystemExit, match="question file not found: .*nope.csv"):
         common.read_questions(tmp_path / "nope.csv")
@@ -443,15 +458,16 @@ def test_the_reranker_loads_offline_from_the_local_models_folder(monkeypatch, mp
 
     class AutoTokenizer:
         @staticmethod
-        def from_pretrained(name):
+        def from_pretrained(name, revision):
             # The two settings must be in place before the library looks for the model.
-            seen.update(tokenizer=name, offline=os.environ["HF_HUB_OFFLINE"], home=os.environ["HF_HOME"])
+            seen.update(tokenizer=name, tokenizer_revision=revision, offline=os.environ["HF_HUB_OFFLINE"],
+                        home=os.environ["HF_HOME"])
             return "tokenizer"
 
     class AutoModelForSequenceClassification:
         @staticmethod
-        def from_pretrained(name, dtype):
-            seen.update(model=name, dtype=dtype)
+        def from_pretrained(name, revision, dtype):
+            seen.update(model=name, model_revision=revision, dtype=dtype)
             return StandInModel()
 
     library = ModuleType("transformers")
@@ -464,6 +480,7 @@ def test_the_reranker_loads_offline_from_the_local_models_folder(monkeypatch, mp
     tokenizer, model, chosen = rerank_top5.load_reranker()
     assert tokenizer == "tokenizer" and chosen == device and seen["device"] == device and seen["eval"]
     assert seen["tokenizer"] == seen["model"] == rerank_top5.RERANKER_NAME
+    assert seen["tokenizer_revision"] == seen["model_revision"] == rerank_top5.RERANKER_REVISION
     assert seen["offline"] == "1" and seen["home"].endswith("libraries/embedding_models")
     assert seen["dtype"] == torch.float32
 

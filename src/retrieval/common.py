@@ -13,6 +13,7 @@ the laptop (Chroma runs here) and then taken to the cluster, where a model write
 
 import csv
 import json
+import os
 from pathlib import Path
 
 import chromadb
@@ -24,9 +25,11 @@ from src.embedding.embed_chunks import SOURCES, load_model
 from src.indexing.runner import collection_name
 
 TOP_K = 5                        # how many chunks to keep for each question
-CHROMA_HOST = "localhost"
-CHROMA_PORT = 8000
+# Where the Chroma server runs. CHROMA_HOST and CHROMA_PORT change it (Docker runs Chroma in its own container).
+CHROMA_HOST = os.environ.get("CHROMA_HOST") or "localhost"
+CHROMA_PORT = int(os.environ.get("CHROMA_PORT") or 8000)
 QUESTIONS_FILE = Path("input/datasets/evaluation_queries.csv")
+QUESTION_LIMIT = "QUESTION_LIMIT"   # environment variable: search only the first N questions
 
 # The question file and the chunks spell one company differently.
 CHUNK_COMPANY = {"Cloudway 24": "CloudWay-24"}
@@ -63,6 +66,12 @@ def read_questions(questions_file=QUESTIONS_FILE):
         })
     if not questions:
         raise SystemExit(f"error: {questions_file} has no questions")
+    # QUESTION_LIMIT keeps only the first N questions (the pipeline sets it for a shorter run).
+    limit = os.environ.get(QUESTION_LIMIT, "")
+    if limit:
+        if not limit.isdigit() or int(limit) == 0:
+            raise SystemExit(f"error: {QUESTION_LIMIT} must be a whole number above 0, not {limit!r}")
+        questions = questions[:int(limit)]
     return questions
 
 

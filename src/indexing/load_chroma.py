@@ -11,6 +11,7 @@ Start the server first:  .venv/bin/chroma run --path output/indexes/chroma_db --
 """
 
 import json
+import os
 from pathlib import Path
 
 import chromadb
@@ -18,8 +19,9 @@ import numpy as np
 
 from src.embedding.embed_chunks import read_chunks, where_key
 
-CHROMA_HOST = "localhost"
-CHROMA_PORT = 8000
+# Where the Chroma server runs. CHROMA_HOST and CHROMA_PORT change it (Docker runs Chroma in its own container).
+CHROMA_HOST = os.environ.get("CHROMA_HOST") or "localhost"
+CHROMA_PORT = int(os.environ.get("CHROMA_PORT") or 8000)
 BATCH_SIZE = 500   # how many records are sent to the server at a time
 
 

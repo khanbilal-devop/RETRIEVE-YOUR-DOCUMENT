@@ -34,6 +34,7 @@ python experiments/answering/judge_answers/extra_analysis.py       # cost agains
 python experiments/answering/retrieval_vs_answer/score_by_verdict.py  # answers by retrieval verdict (all 84 sets)
 ```
 
-Each writes its `*.json` next to itself. The batch-making scripts (`make_*batches.py`) rebuild the
+Each writes its `*.json` next to itself. The pipeline command (`python -m src.pipeline`, layer 9)
+runs all 20 of them on a copy of this folder and checks each gives back its committed file. The batch-making scripts (`make_*batches.py`) rebuild the
 judge's input; they give the same batches every time (fixed seeds). Do not edit the `round*/labels_*.json`
 files: they are the evidence behind the README tables.

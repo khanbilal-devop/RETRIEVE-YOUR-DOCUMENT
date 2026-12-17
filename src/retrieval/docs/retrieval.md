@@ -10,7 +10,11 @@ per question**, saved in one file of the same shape.
 - **Output:** `output/retrieval/<md|docx|pymupdf|docling>/`, one file per chunk type (section 4).
 - **Models:** BGE-M3 for the question vectors (the same model that made the chunk vectors), BM25
   for the keyword search, and the reranker `BAAI/bge-reranker-v2-m3`. All three are in
-  `libraries/embedding_models/`.
+  `libraries/embedding_models/`; BGE-M3 and the reranker are pinned to one commit of their
+  repository (`MODEL_REVISION`, `RERANKER_REVISION`), so every run uses the same weights.
+- **Settings from the environment:** `CHROMA_HOST`, `CHROMA_PORT` and `QDRANT_URL` (where the stores
+  run; default `localhost:8000` and `http://localhost:6333`), and `QUESTION_LIMIT` (search only the
+  first N questions; the pipeline sets it for a short run).
 - **Run:** start the server the chunk type needs, then run that chunk type's module (section 6).
 
 ---

@@ -49,14 +49,16 @@ def test_every_page_builds_from_the_committed_results():
     assert "+25.7" in render("/", results)                      # the heading path over plain chunks
 
 
-def test_docker_image_gets_every_file_the_page_reads():
-    ignore = (ROOT / ".dockerignore").read_text()
-    for needed in ["output/answers/", "output/retrieval/md/enriched_chunks_reranked_top5.json",
-                   "experiments/answering/judge_answers/", "experiments/retrieval/compare_with_authors/scores.json",
-                   "experiments/answering/retrieval_vs_answer/results.json",
-                   "experiments/retrieval/completeness/*/results.json",
-                   "experiments/enrichment/evaluation/final_scores.json", "src/app/"]:
-        assert "!" + needed in ignore, needed
+def test_docker_gets_every_file_the_page_reads():
+    # The image holds the code and experiments/; the results in output/ are mounted from the machine,
+    # read only, so the site in Docker reads the same files as without Docker.
+    ignore = (ROOT / ".dockerignore").read_text().split()
+    for kept in ["src/", "experiments/", "default.yaml"]:
+        assert kept not in ignore, kept
+    for left_out in ["output/", "input/", "libraries/", ".env"]:
+        assert left_out in ignore, left_out
+    compose = (ROOT / "docker-compose.yml").read_text()
+    assert compose.count("./output:/app/output:ro") == 2                 # the site and the pipeline
 
 
 def test_read_json_errors(tmp_path):

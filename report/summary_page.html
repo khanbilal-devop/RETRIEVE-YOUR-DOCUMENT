@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Retrieve Your Document</title>
+<style>
+ .refs { columns: 2; column-gap: 18pt; } .refs p { font-size: 8.2pt; line-height: 1.22; margin: 0 0 2.5pt 0; break-inside: avoid; padding-left: 20pt; text-indent: -20pt; text-align: left; }
+ .refs h3 { font-size: 9.5pt; margin: 6pt 0 2pt 0; break-after: avoid; color:#1F3A5F; }
+ @page { size: Letter; margin: 0; }
+ body { padding: 0 1in; font-family: "Times New Roman", Times, serif; font-size: 11pt; line-height: 1.36; color:#111; margin:0; }
+ h1 { font-size: 21pt; text-align:center; margin: 0 0 4pt 0; font-weight:700; color:#1F3A5F; }
+ .sub { text-align:center; font-style:italic; font-size: 12pt; margin-bottom: 12pt; }
+ .auth { text-align:center; font-size: 11.5pt; }
+ .meta { text-align:center; font-size: 10pt; color:#333; margin: 2pt 0 12pt 0; }
+ hr { border:0; border-top: 1pt solid #1F3A5F; margin: 0 0 10pt 0; }
+ h2 { font-size: 16pt; font-weight: 700; border-bottom: 1pt solid #1F3A5F; padding-bottom: 3pt; color:#1F3A5F; margin: 0 0 6pt 0; }
+ p { margin: 0 0 8pt 0; text-align: justify; }
+ p b { color:#1F3A5F; }
+ figure { margin: 10pt 0 0 0; text-align:center; }
+ figure img { width: 68%; }
+ figcaption { font-size: 9pt; font-style: italic; color:#333; }
+
+ .pb { page-break-before: always; }
+ ul { margin: 0 0 8pt 0; padding-left: 16pt; }
+ li { margin-bottom: 4pt; text-align: justify; }
+ li b { color:#1F3A5F; }
+ figure { margin: 4pt 0 10pt 0; text-align:center; }
+ figure img { width: 100%; }
+ figcaption { font-size: 9.5pt; font-style: italic; color:#333; }
+ h3 { font-size: 12pt; font-weight:700; color:#111; margin: 4pt 0 6pt 0; }
+
+ .frame { position: fixed; top: 0.3in; left: 0.3in; right: 0.3in; bottom: 0.3in; border: 4pt double #1F3A5F; }
+</style></head><body><table style="width:100%;border-collapse:collapse"><thead><tr><td style="height:0.75in;padding:0"></td></tr></thead><tfoot><tr><td style="height:0.75in;padding:0"></td></tr></tfoot><tbody><tr><td style="padding:0;text-align:left">
+<h1>Retrieve Your Document</h1>
+<div class="sub">A controlled study of what changes the answers in a retrieval-augmented question answering system</div>
+<div class="auth">Khan Ahmed &nbsp;&middot;&nbsp; Arunachalam Thyagarajan</div>
+<div class="meta">CS 5130, Northeastern University &nbsp;|&nbsp; https://github.com/khanbilal-devop/RETRIEVE-YOUR-DOCUMENT</div>
+<hr>
+<h2>Summary</h2>
+<p><b>Problem.</b> Users need short, correct answers from company documents, with their sources, and an honest &ldquo;could not find&rdquo; when the documents do not contain the answer. A retrieval-augmented generation (RAG) system [1] finds the most relevant passages (chunks) and has a language model answer from them. Many design choices sit between the documents and the answer: how each file is parsed, how the text is chunked, how chunks are indexed, and which model answers. It is unclear which of these choices actually matter. This project measures each one in a controlled experiment.</p>
+<p><b>Dataset.</b> We use the RAG-Multi-Corpus benchmark [2]: five fictional companies, with their documents in Markdown, DOCX and PDF, and 1,071 questions, each annotated with the supporting facts a complete answer requires. Because the companies are fictional, any answer given without evidence from the documents is invented.</p>
+<p><b>Results.</b> The chunk type has the largest effect: adding the heading path to each chunk raises the answer score by 26.0 points and the share of questions whose top five chunks hold the full answer from 42% to 74%. LLM enrichment adds only 0.3 points on top of the path. The answering model is second (8.3 points): the four Qwen3 models tie at about 78, and Qwen3-8B scores 8.2 points above Qwen2.5-7B, so a newer generation matters more than a larger model. The document format matters least (3.6 points). When the retrieved chunks lack the answer, a stronger model does not help: newer models invent answers more often than older ones, which stay more grounded and refuse more often.</p>
+<h2 style="margin-top:18pt">Architecture</h2>
+<figure><img src="../images/architecture.png" style="width:66%"><figcaption>Figure 1. System architecture: the index is built once per source (layers 1&ndash;6); each question is then retrieved, answered, judged and scored (layers 7&ndash;9).</figcaption></figure>
+
+<h2 style="page-break-before: always; margin-top:0">Method</h2>
+<p>The pipeline has nine layers. Each reads the output of the one before it, so a layer can be changed and rerun on its own. Every layer is run for all four document sources. Settings are read from a YAML file [23], progress is shown with tqdm [24], the code is tested with pytest [25][26], and models load through Transformers [13] and PyTorch [14] from the Hugging Face hub [15]. We ran every combination of four sources (Markdown, DOCX, and PDF read with two parsers), three chunk types (plain, with path, enriched) and seven answering models: 84 answer sets and 89,964 answers, each judged.</p>
+
+<p><b>1. Ingestion.</b> Registers every file with a SHA-256 id and a clean name, and rejects system files, empty files, unsupported types and duplicates, each with a reason. The corpus holds 234 Markdown, 236 DOCX and 236 PDF documents; the benchmark&rsquo;s question rows reduce to 1,071 questions once duplicates are removed.</p>
+
+<p><b>2. Parsing.</b> Turns every file into the same structure, a tree of headed sections holding typed blocks (paragraph, list, table), so one set of rules serves all formats. Four parsers are used:</p>
+<ul>
+<li><b>Markdown:</b> markdown-it-py [16], headings from <code>#</code> lines.</li>
+<li><b>DOCX:</b> python-docx [17], headings from Word styles, tables with a header row.</li>
+<li><b>PDF (PyMuPDF) [18]:</b> headings from the PDF outline and bold lines, tables found by <code>find_tables()</code>.</li>
+<li><b>PDF (Docling) [19]:</b> the same outline rule on Docling&rsquo;s own reading of the layout.</li>
+</ul>
+
+<p><b>3. Chunking.</b> One block becomes one chunk, and each chunk keeps its <i>path</i> (the headings above it). Three merge rules apply, in order: a paragraph ending with a colon takes the block below it; a note or quote joins the chunk above; a chunk under ten words takes its neighbour. Lists and tables stay whole (a table row is written as <i>header: value</i>). The same rules run on every format, so any difference between formats is not caused by the rules. A chunk stays under a ceiling of about 1,200 tokens (the largest real chunk is below it). Result: 11,984 chunks.</p>
+
+<p><b>4. Enrichment.</b> Qwen2.5-32B [7], chosen after trying four open models on the same 50 chunks, adds four fields to every chunk without changing its text:</p>
+<ul>
+<li><b>Summary:</b> one or two sentences on what the chunk is about.</li>
+<li><b>Questions:</b> up to five questions the chunk fully answers.</li>
+<li><b>Keywords:</b> up to eight words copied from the chunk; a keyword not found in it is dropped.</li>
+<li><b>Related words:</b> up to eight other ways to say the same thing; a word already in the chunk is dropped.</li>
+</ul>
+<p>Enrichment and answering ran on a GPU cluster (one H200 GPU per job, with vLLM [12]); every other layer runs on a laptop.</p>
+
+<p><b>5. Embedding.</b> BGE-M3 [3] turns text into 1,024-number vectors, scaled to unit length; a text longer than the model&rsquo;s 8,192-token limit stops the run instead of being cut. Three texts are embedded: the chunk text (plain), the path plus text (with path), and the summary plus questions (enriched).</p>
+
+<p><b>6. Indexing.</b> Vectors go into 12 collections, three chunk types for each of the four sources. Chroma [20] holds the plain and with-path chunks (one vector each). Qdrant [21] holds the enriched chunks, three indexes per chunk: a vector for the text, a vector for the summary and questions, and a BM25 [5] keyword index built (made with FastEmbed [22]) from the keywords and related words.</p>
+
+<p><b>7. Retrieval.</b> Each of the 1,071 questions is searched only inside its own company, and each chunk type returns five chunks.</p>
+<ul>
+<li><b>Plain and with path:</b> nearest five by vector similarity (cosine).</li>
+<li><b>Enriched:</b> three searches (text, summary and questions, keywords) are merged by reciprocal rank fusion [4] (a chunk earns 1 / (60 + rank) points from each search) into the top 50, then the BGE reranker [3] keeps the best five.</li>
+</ul>
+
+<p><b>8. Answering.</b> Seven open models answer from the five chunks only, using one fixed prompt: no outside knowledge, keep names and numbers exact, cite the passages used, and reply with one fixed sentence when the answer is missing. The models are Qwen3-32B, Qwen3-32B-FP8, Qwen3-30B-A3B and Qwen3-8B [8], Qwen2.5-32B and Qwen2.5-7B [7], and Mistral-Small-3.2-24B [9], run with vLLM [12] at temperature 0 and a 600-token limit.</p>
+
+<p><b>9. Evaluation.</b> Claude Sonnet [10], called through the Anthropic SDK [11], judges the answers in two ways:</p>
+<ul>
+<li><b>Answer quality:</b> each answer is correct, partly correct, wrong or a refusal. The score is correct plus half of partly, out of 100. Setups are compared by the difference in score with a 95% bootstrap interval over the questions; an interval that holds 0 counts as a tie.</li>
+<li><b>Retrieval completeness:</b> for each question, whether the top five chunks hold all, part or none of the supporting facts. Answers are then split by this verdict. This judging ran in batches of 30 questions, with a script pre-check for passages already fully present in the chunks.</li>
+</ul>
+
+
+<h2 style="margin-top:20pt">Statement of Contributions</h2>
+<h3>Khan Ahmed</h3>
+<ul>
+<li><b>Document preparation (layers 1&ndash;4):</b> ingestion, the four parsers, the chunking rules and chunk builder, and the enrichment prompts and rules, with their tests.</li>
+<li><b>Answering (layer 8):</b> the answer prompt and the GPU jobs that ran the seven models on the cluster.</li>
+<li><b>Delivery:</b> the results site, the one-command pipeline and the Docker setup.</li>
+</ul>
+<h3>Arunachalam Thyagarajan</h3>
+<ul>
+<li><b>Search (layers 5&ndash;7):</b> the embedding step, the Chroma and Qdrant indexes, and retrieval for the three chunk types, including the company filter, rank fusion and reranking, with their tests.</li>
+<li><b>Evaluation (layer 9):</b> the judging method, the answer-quality scoring, the retrieval-completeness judging for all chunk types, and the analysis of answers by retrieval completeness.</li>
+<li><b>Presentation:</b> the project slides.</li>
+</ul>
+<h3>Both authors</h3>
+<ul>
+<li>Wrote the project proposal, chose the dataset and the research questions, made the design decisions together, reviewed the results, and wrote the documentation and this report.</li>
+</ul>
+<h2 style="margin-top:20pt">References</h2>
+<div class="refs">
+<h3>Benchmark and background</h3>
+<p>[1] P. Lewis et al., &ldquo;Retrieval-augmented generation for knowledge-intensive NLP tasks,&rdquo; <i>Advances in Neural Information Processing Systems (NeurIPS)</i>, 2020.</p>
+<p>[2] Uday Allu, &ldquo;RAG-Multi-Corpus,&rdquo; benchmark of five fictional companies and their questions. https://github.com/udayallu/RAG-Multi-Corpus (accessed 16 Dec 2026).</p>
+<h3>Embedding and retrieval methods</h3>
+<p>[3] J. Chen et al., &ldquo;BGE M3-Embedding: multi-lingual, multi-functionality, multi-granularity text embeddings through self-knowledge distillation,&rdquo; arXiv:2402.03216, 2024 (BGE-M3 and BGE reranker v2-m3, BAAI).</p>
+<p>[4] G. V. Cormack, C. L. A. Clarke and S. Buettcher, &ldquo;Reciprocal rank fusion outperforms Condorcet and individual rank learning methods,&rdquo; <i>Proc. ACM SIGIR</i>, 2009.</p>
+<p>[5] S. Robertson and H. Zaragoza, &ldquo;The probabilistic relevance framework: BM25 and beyond,&rdquo; <i>Foundations and Trends in Information Retrieval</i>, 3(4), 2009.</p>
+<p>[6] N. Reimers and I. Gurevych, &ldquo;Sentence-BERT: sentence embeddings using Siamese BERT-networks,&rdquo; <i>Proc. EMNLP</i>, 2019. Software: sentence-transformers 6.3.0, https://pypi.org/project/sentence-transformers/ (accessed 16 Dec 2026).</p>
+<h3>Language models and serving</h3>
+<p>[7] Qwen Team, &ldquo;Qwen2.5 technical report,&rdquo; arXiv:2412.15115, 2024.</p>
+<p>[8] A. Yang et al. (Qwen Team), &ldquo;Qwen3 technical report,&rdquo; arXiv:2505.09388, 2025.</p>
+<p>[9] Mistral AI, &ldquo;Mistral-Small-3.2-24B-Instruct-2506,&rdquo; model card. https://huggingface.co/mistralai/Mistral-Small-3.2-24B-Instruct-2506 (accessed 16 Dec 2026).</p>
+<p>[10] Anthropic, &ldquo;Claude Sonnet,&rdquo; language model used as the judge. https://www.anthropic.com (accessed 16 Dec 2026).</p>
+<p>[11] Anthropic, &ldquo;anthropic&rdquo; Python SDK, version 2.21.0. https://pypi.org/project/anthropic/ (accessed 16 Dec 2026).</p>
+<p>[12] W. Kwon et al., &ldquo;Efficient memory management for large language model serving with PagedAttention,&rdquo; <i>Proc. ACM SOSP</i>, 2023. Software: vLLM 0.11.2, https://github.com/vllm-project/vllm (accessed 16 Dec 2026).</p>
+<p>[13] T. Wolf et al., &ldquo;Transformers: state-of-the-art natural language processing,&rdquo; <i>Proc. EMNLP: System Demonstrations</i>, 2020. Software: transformers 5.24.1, https://pypi.org/project/transformers/ (accessed 16 Dec 2026).</p>
+<p>[14] A. Paszke et al., &ldquo;PyTorch: an imperative style, high-performance deep learning library,&rdquo; <i>NeurIPS</i>, 2019. Software: torch 2.15.0, https://pypi.org/project/torch/ (accessed 16 Dec 2026).</p>
+<p>[15] Hugging Face, &ldquo;huggingface-hub,&rdquo; version 1.33.0. https://pypi.org/project/huggingface-hub/ (accessed 16 Dec 2026).</p>
+<h3>Document parsing</h3>
+<p>[16] Executable Books, &ldquo;markdown-it-py,&rdquo; version 4.3.0. https://pypi.org/project/markdown-it-py/ (accessed 16 Dec 2026).</p>
+<p>[17] S. Canny et al., &ldquo;python-docx,&rdquo; version 1.2.0. https://pypi.org/project/python-docx/ (accessed 16 Dec 2026).</p>
+<p>[18] Artifex Software, &ldquo;PyMuPDF,&rdquo; version 2.2. https://pypi.org/project/PyMuPDF/ (accessed 16 Dec 2026).</p>
+<p>[19] C. Auer et al., &ldquo;Docling technical report,&rdquo; arXiv:2408.09869, 2024. Software: docling 2.156.0, https://pypi.org/project/docling/ (accessed 16 Dec 2026).</p>
+<h3>Vector stores and tooling</h3>
+<p>[20] Chroma, &ldquo;chromadb,&rdquo; version 1.5.9. https://pypi.org/project/chromadb/ (accessed 16 Dec 2026).</p>
+<p>[21] Qdrant, &ldquo;qdrant-client,&rdquo; version 1.20.0. https://pypi.org/project/qdrant-client/ (accessed 16 Dec 2026).</p>
+<p>[22] Qdrant, &ldquo;fastembed,&rdquo; version 0.9.1. https://pypi.org/project/fastembed/ (accessed 16 Dec 2026).</p>
+<p>[23] PyYAML contributors, &ldquo;PyYAML,&rdquo; version 6.0.4. https://pypi.org/project/PyYAML/ (accessed 16 Dec 2026).</p>
+<p>[24] tqdm contributors, &ldquo;tqdm,&rdquo; version 4.70.1. https://pypi.org/project/tqdm/ (accessed 16 Dec 2026).</p>
+<p>[25] pytest contributors, &ldquo;pytest,&rdquo; version 9.2.0. https://pypi.org/project/pytest/ (accessed 16 Dec 2026).</p>
+<p>[26] pytest-cov contributors, &ldquo;pytest-cov,&rdquo; version 7.1.0. https://pypi.org/project/pytest-cov/ (accessed 16 Dec 2026).</p>
+</div>
+</td></tr></tbody></table></body></html>

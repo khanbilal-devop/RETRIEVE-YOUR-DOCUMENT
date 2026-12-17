@@ -135,10 +135,10 @@ def test_settings_file_is_ignored_by_git():
 
 
 def test_settings_file_stays_out_of_the_docker_image():
-    """.dockerignore leaves out everything, then lets back in named paths: none of them is .env."""
+    """.dockerignore names .env, and no line lets it back in."""
     lines = [line.strip() for line in (ROOT / ".dockerignore").read_text().splitlines()]
     patterns = [line for line in lines if line and not line.startswith("#")]
-    assert patterns[0] == "*"
+    assert ".env" in patterns
     for pattern in patterns:
         if pattern.startswith("!"):
             assert not fnmatch.fnmatch(".env", pattern[1:].rstrip("/")), pattern

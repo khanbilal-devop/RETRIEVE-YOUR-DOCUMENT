@@ -2,12 +2,15 @@
 
 One command shows the whole project's results as a small local website. Every layer's results are
 committed, so the site only reads files; nothing is run again unless you ask for a fresh judge run.
+The Pipeline run page shows the latest run of the single pipeline command (`python -m src.pipeline`,
+see [src/pipeline/docs/pipeline.md](../../pipeline/docs/pipeline.md)), live while it goes.
 
 ## Run it
 
 | What | Command |
 |---|---|
-| The site, with Docker | `docker compose up --build`, then open http://localhost:8000 |
+| The whole pipeline and the site, with Docker | `docker compose up --build`, then open http://localhost:8000/pipeline |
+| Only the site, with Docker | `docker compose up --build app`, then open http://localhost:8000 |
 | The site, without Docker | `python -m src.app` (any Python 3.9 or newer; nothing to install) |
 | A fresh judge run, then the site | `cp .env.example .env` and fill it in ([the settings file](#the-settings-file-env)), then `docker compose run --build --rm --service-ports app --fresh-judge` or `python -m src.app --fresh-judge` |
 | The judge models you can pick | `python -m src.app --list-judges` |
@@ -20,10 +23,10 @@ Options: `--fresh-judge [MODEL]` (without a model: `JUDGE_MODEL` from `.env`), `
 `--check-port` (is the port free? then stop). A run without `--fresh-judge` never judges, even when
 `.env` names a judge.
 
-Docker installs only `requirements-app.txt` (the `anthropic` package); the site itself uses Python's
-standard library. Without Docker, a Claude judge needs that package too: `pip install -r requirements-app.txt`.
-`.dockerignore` lets in only the code of `src/app/` and the result files the site reads, so the image
-is small (about 400 MB, most of it Python).
+The site itself uses only Python's standard library. Without Docker, a Claude judge needs the
+`anthropic` package: `pip install -r requirements-app.txt`. The Docker image is the whole project's
+(every library of `requirements.lock`, so the pipeline runs in it too); `docker-compose.yml` mounts
+`output/` into it read only, with `output/judge_runs/` writable for fresh judge runs.
 
 ### Port already in use
 
@@ -53,8 +56,8 @@ so the address it prints (`Results: http://localhost:8003`) is the one to open.
 
 ## The settings file (`.env`)
 
-The site reads its port, and a fresh judge run four more settings, from `.env` at the top of the
-repository. It is git-ignored and left out of the Docker image (`.dockerignore` lets in only named
+The site reads its port, a fresh judge run four more settings, and a pipeline run three more, from
+`.env` at the top of the repository. It is git-ignored and left out of the Docker image (`.dockerignore` names it, with the data
 files), so a key written in it stays on the machine. `.env.example` is the committed template, with
 every line empty; `settings.py` reads the file when the command starts.
 
@@ -65,16 +68,19 @@ every line empty; `settings.py` reads the file when the command starts.
 | `JUDGE_QUESTIONS` | how many questions: a number or `all` | 100 |
 | `ANTHROPIC_API_KEY` | the key of a Claude judge | the `ant auth login` sign-in (without Docker); with neither, the run stops with a message |
 | `OLLAMA_HOST` | where Ollama runs | `http://localhost:11434` (Docker: `http://host.docker.internal:11434`) |
+| `PIPELINE_SOURCES` | which sources a pipeline run covers: `all`, or some of `md,docx,pymupdf,docling` | all four |
+| `PIPELINE_QUESTIONS` | how many questions a pipeline run's retrieval searches: a number or `all` | all 1,071 |
+| `PIPELINE_JUDGE` | a judge model for the pipeline to judge the committed answers again at its end | no judge run |
 
 - One `NAME=value` per line; blank lines and `#` comments are skipped, and quotes and `export ` are
   allowed. A line that is not `NAME=value` stops the run with its line number, without showing the
-  line (it may hold a key); a name that is not one of the five is named and left out.
+  line (it may hold a key); a name that is not one of the eight is named and left out.
 - A variable already set in the environment wins over the file, and the command line
   (`--fresh-judge <model>`, `--questions N`) wins over both.
 - No value is ever printed: a fresh run lists only the names it took from the file
   (`Settings from .env: JUDGE_MODEL, ANTHROPIC_API_KEY`).
-- Docker: `docker compose` reads the same `.env` by itself and passes the five settings into the
-  container (`docker-compose.yml`), and maps `APP_PORT` on the machine to the same port inside.
+- Docker: `docker compose` reads the same `.env` by itself and passes the settings into the
+  containers that use them (`docker-compose.yml`), and maps `APP_PORT` on the machine to the same port inside.
   A sign-in made with `ant auth login` stays on the machine, so in Docker a Claude judge needs the
   key in `.env`. Inside the container `localhost` is the container, so leave `OLLAMA_HOST` empty
   for Ollama on the same machine; on Linux, start Ollama with `OLLAMA_HOST=0.0.0.0 ollama serve` so
@@ -112,6 +118,7 @@ what its chart shows, so a reader who only reads the headlines still gets the re
 | Models | `/models` | The ranking with 95% intervals, the 9 head-to-head comparisons, generation time against score, how each model's answers were labelled | `seven_models.json` |
 | Judge | `/judge` | How stable the judge is, the four labels and their points, and the fresh judge runs next to the published judge (or how to start one) | `seven_models.json`, `output/judge_runs/<judge>/scores.json` |
 | Method | `/method` | The nine layers, the 4 × 3 × 7 grid, how scores and intervals are worked out, the enrichment model choice, how to read the charts | `final_scores.json` |
+| Pipeline run | `/pipeline` | The latest pipeline run step by step: which layer ran here and which used a committed GPU result (and why), its time, and how its output compares with the published files; it reloads every 15 seconds while the run goes (or says how to start one) | `output/pipeline_run/report.json` |
 
 Every page is built again on each visit, so a fresh run that finishes while the server is up shows
 on `/judge` after a reload. The paired differences (`gaps.py`) are worked out once when the server
@@ -146,7 +153,7 @@ starts (a few seconds) and kept in memory.
 | `port_check.py` | is the site's port free? The check before the site starts, its message, and `--check-port` (see above) |
 | `layout.py` | the frame of every page: styles (light and dark), the top bar, sections, figures, tables, number formats |
 | `charts.py` | the SVG charts: bars, dots with intervals (forest plots), dumbbells, 100% stacked bars, small-multiple columns, scatter, heat tables, legends |
-| `pages/` | one module per page (`overview.py`, `chunk_types.py`, `beyond_retrieval.py`, `models.py`, `judge_checks.py`, `method.py`), names in `common.py`, and `PAGES` (address → page) in `__init__.py` |
+| `pages/` | one module per page (`overview.py`, `chunk_types.py`, `beyond_retrieval.py`, `models.py`, `judge_checks.py`, `method.py`, `pipeline_run.py`), names in `common.py`, and `PAGES` (address → page) in `__init__.py` |
 
 ## How retrieval guides the answer (`experiments/answering/retrieval_vs_answer/`)
 
@@ -231,9 +238,10 @@ that cannot be read (for example while it is being written) is left off `/judge`
 | `test_charts_and_layout.py` | the scale, bar ends, every chart type is well-formed with tooltips and hover boxes, escaping, stacked parts (empty parts, widths), heat-table shades, legends, number formats (signs, real minus, ties), tables and the current link |
 | `test_gaps.py` | answer-set names and filters, a paired difference, equal options, the interval, best and worst; on the real results: the largest differences equal the published spreads, a model comparison equals the published head-to-head numbers, path beats plain and enrichment ties |
 | `test_judge.py` | judge names, reading replies (good and bad), one question (merged copies, no_answer, retry, give up), a whole run with a stand-in judge (labels, scores, carrying on, a skipped question, missing files), the Claude call with a stand-in `anthropic` module (fallback, plain call, refusal, errors, no key, a sign-in that cannot be used, other API errors, other type errors not hidden), the real `anthropic` package with no key (it stops with the message and sends nothing), and the Ollama call with a stand-in `urlopen` (request, an empty `OLLAMA_HOST`, unreachable, missing model, other errors); also a missing `anthropic` package (the install command), a Claude reply with no text (a skipped question), which judge a model name goes to, answer-set names, the score of no points, and that the batch helpers are the judge scripts' own |
+| `test_pipeline_page.py` | the Pipeline run page: no run yet (how to start one), a run in progress reloads itself, a finished run with its comparison tables and why the GPU layers are not run (escaped), a failed step and its reason, a result with no table, times in seconds, minutes and hours |
 | `test_settings.py` | reading `.env` (comments, quotes, `export`, inline comments, a byte-order mark), a bad line stops without showing it, a file that is not UTF-8, the environment wins, empty values, unknown names, a missing file; `.env.example` names every setting and holds no value, `.env` is git-ignored and kept out of the Docker image, `docker-compose.yml` passes every setting, and Docker uses `APP_PORT` on the machine and in the container (no fixed port in the Dockerfile) |
 | `test_port_check.py` | with real sockets on spare ports: a listener on this machine and one on all addresses count as taken, a free port does not, the message (what is wrong, `lsof`, `docker compose ps`, both fixes), `check_port` stops or lets through, a port held but not listening counts as taken, and a machine without IPv6 is checked on IPv4 |
-| `test_published_on_real_data.py` | the rebuilt labels cover 84 sets x 1,071 questions and give the published scores, the 12 completeness runs, every page from the real files, `.dockerignore` lets in every file the site reads, and the file errors (skips when the results are not there) |
+| `test_published_on_real_data.py` | the rebuilt labels cover 84 sets x 1,071 questions and give the published scores, the 12 completeness runs, every page from the real files, Docker gets every file the site reads (code and experiments in the image, `output/` mounted read only), and the file errors (skips when the results are not there) |
 
 The tests of the retrieval-versus-answer experiment, and of the label loader the site shares with it, are in
 `tests/experiments/test_retrieval_vs_answer.py`.
